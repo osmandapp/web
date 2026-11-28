@@ -1,5 +1,5 @@
 ---
-source-hash: f17497492330ccbdb83e2cb6e939d79cf38266954f5756f1c8b58bc5e4beec12
+source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
 sidebar_position: 2
 title:  Mapy i zasoby
 ---
@@ -179,7 +179,7 @@ Przeczytaj więcej w artykule [**Pakiet niestandardowy**](../plugins/custom).
 
 </Tabs>
 
-Dla krajów składających się z **wielu map regionalnych** można użyć masowego ładowania wielu map. Mapy dostępne do tego typu pobierania są wyświetlane z ikoną podwójnej strzałki pobierania i etykietą z liczbą regionów wewnątrz (np. Linie konturowe / Wszystkie regiony: 10). Możesz wybrać, ile map chcesz pobrać. Masowe ładowanie obsługuje kilka typów map, w tym Standardowe, Linie konturowe, Wikipedia i Teren.
+Dla krajów składających się z **wielu map regionalnych** można użyć masowego ładowania wielu map. Mapy dostępne do tego typu pobierania są wyświetlane z ikoną podwójnej strzałki pobierania i etykietą z liczbą regionów wewnątrz (np. Linie konturowe / Wszystkie regiony: 10). Możesz wybrać, ile map chcesz pobrać. Masowe ładowanie obsługuje kilka typów map, w tym Standardowe, Linie konturowe, Wikipedia i Teren. Jeśli region leży w całości wewnątrz innego regionu tego samego kraju, na przykład stolica w otaczającym ją regionie, jego mapa nie jest uwzględniana w masowym pobieraniu ani w liczbie regionów, ponieważ mapa większego regionu zawiera już jego dane. Tę mapę możesz pobrać osobno ze strony kraju.
 
 Po otwarciu elementu zgrupowanego dla kraju wyświetlany jest arkusz dolny z pełną listą map dla tego kraju, co umożliwia wybranie pojedynczych map lub pobranie wszystkich naraz.
 

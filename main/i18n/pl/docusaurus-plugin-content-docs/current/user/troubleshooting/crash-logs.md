@@ -1,5 +1,5 @@
 ---
-source-hash: 3bc842959661dd828d9755b0f44afc2e5abbc0efe8dd436c70f19058082f43e0
+source-hash: 2e48c3b33b0a1b2f2052d01d162cbc2eea2150966936da2a46c59204f2985986
 sidebar_position: 5
 title:  Dzienniki awarii
 ---
@@ -50,8 +50,8 @@ Zachowaj ostrożność podczas wysyłania dzienników aplikacji, ponieważ mogą
 </Tabs>
 
 1. Przejdź do *<Translate android="true" ids="shared_string_menu,shared_string_help,send_crash_log"/>* lub *<Translate android="true" ids="send_logcat_log"/>* (Android)/*Wyślij bieżący dziennik aplikacji* (iOS). W zależności od sytuacji wybierz odpowiedni typ dziennika. Szczegóły dotyczące różnic między typami dzienników można znaleźć w sekcji [Dzienniki awarii i dzienniki aplikacji](#crash-and-app-logs).
-2. W wyskakującym menu wybierz Gmaila lub preferowaną aplikację pocztową. Zalecamy wysłanie dzienników na adres `support@osmand.net`.
-3. Stuknij przycisk *Wyślij*.
+2. W wyskakującym menu wybierz, gdzie wysłać lub zapisać dzienniki: aplikację pocztową, aplikację magazynu w chmurze lub menedżer plików, aby zapisać je na urządzeniu. Zalecamy wysłanie dzienników na adres `support@osmand.net`.
+3. Jeśli wysyłasz dzienniki e-mailem, stuknij przycisk *Wyślij*.
 
 <!--
 ### Send Logs from iOS Devices {#send-logs-from-ios-devices}

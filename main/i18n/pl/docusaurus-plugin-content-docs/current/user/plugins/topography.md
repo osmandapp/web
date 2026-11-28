@@ -1,5 +1,5 @@
 ---
-source-hash: 419b1d3181228e789d47319998bd398df009d2ef58e3e1bfcd5ea61047213c4f
+source-hash: 1dedf30fcafbdd4bf9df2e543bf8db14623c9186c879536ea1c090f7aff4544b
 sidebar_position: 16
 title: Topografia
 ---
@@ -155,7 +155,7 @@ Linie konturowe to [płatna funkcja](../purchases/index.md).
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,download_srtm_maps"/>*
 
-![Menu linii konturowych Android](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_andr.png)
+![Menu linii konturowych Android](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_andr.webp)
 
 </TabItem>
 
@@ -163,7 +163,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,sr
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/> → Linie konturowe*
 
-![Menu linii konturowych iOS](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_ios.png)
+![Menu linii konturowych iOS](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_ios.webp)
 
 </TabItem>
 
@@ -185,6 +185,14 @@ Podczas korzystania z [Silnika renderowania mapy](../personal/global-settings.md
 - *<Translate android="true" ids="rendering_attr_contourDensity_name"/>*. Wybierz gędze linii konturowych (Niska, Średnia, Wysoka). Wyższa gęstość może wpłynąć na szybkość ładowania.
 - *<Translate android="true" ids="maps_and_resources"/>*. Przeglądaj i pobieraj mapy linii konturowych dla bieżącego regionu i pobliskich obszarów.
 
+**Ustawienia etykiet**:
+
+- *<Translate android="true" ids="rendering_attr_contourLabelDirection_name"/>*. Wybierz, jak zorientowane są liczby wysokości na liniach konturowych:
+    - *<Translate android="true" ids="rendering_value_upright_name"/>*. Liczby obracają się wraz z mapą, dzięki czemu pozostają czytelne na ekranie.
+    - *<Translate android="true" ids="rendering_value_uphill_name"/>*. Górna część każdej liczby jest zwrócona w stronę wyżej położonego terenu, jak na papierowych mapach topograficznych. Liczby zachowują ten kierunek podczas obracania mapy, więc mogą pojawiać się na ekranie do góry nogami.
+
+Krótkie kreski na liniach konturowych wskazują w dół stoku.
+
 
 ## Teren {#terrain}
 
@@ -198,7 +206,7 @@ Teren to [płatna funkcja](../purchases/index.md).
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,shared_string_terrain"/>*
 
-![Menu terenu Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_1_andr.png)  ![Menu terenu Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_4_andr.png)
+![Menu terenu Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_1_andr.webp)  ![Menu terenu Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_4_andr.webp)
 
 </TabItem>
 
@@ -212,13 +220,14 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_p
 
 </Tabs>  
 
-Opcja **Teren** włącza i pozwala dostosować trzy funkcje, takie jak *Cieniowanie wzgórz*, *Nachylenie* i *Wysokość*. W systemie iOS menu Wizualizacja zawiera również *Cienie terenu*, tryb cieniowania terenu w czasie rzeczywistym oparty na Rzeźbie 3D.  
+Opcja **Teren** włącza i pozwala dostosować trzy funkcje, takie jak *Cieniowanie wzgórz*, *Nachylenie* i *Wysokość*. W systemie iOS menu Wizualizacja zawiera również [*Cienie terenu*](#terrain-shadows), tryb cieniowania terenu w czasie rzeczywistym oparty na Rzeźbie 3D.  
 Cechy szczególne:  
 
-- Tylko jedna opcja może być włączona w tym samym czasie: Cieniowanie wzgórz, Nachylenie, Wysokość lub Cienie terenu.
+- Tylko jedna opcja może być włączona w tym samym czasie: Cieniowanie wzgórz, Nachylenie, Wysokość lub Cienie terenu (ta ostatnia jest dostępna tylko w systemie iOS).
 - Jeśli po pobraniu i włączeniu odpowiedniej mapy nie widać żadnych zmian, zaleca się ponowne uruchomienie aplikacji.
+- W systemie Android ekran Teren pokazuje również wiersze [Rzeźba 3D](#3d-relief) i [Budynki 3D](#3d-buildings), które otwierają ich ustawienia. Wiersze te pozostają widoczne, gdy przełącznik Teren jest wyłączony.
 
-Menu **Teren** zawiera wybór [schematu kolorów](#default-color-scheme) (**wizualizacja** w systemie iOS) z opcją [modyfikacji](#modify-color-scheme) (dla [subskrybentów Pro](../../user/purchases/index.md)), możliwość zmiany przezroczystości warstwy na mapie ([widoczność](#visibility)) i wyboru [poziomu powiększenia](#zoom-levels) dla jej wyświetlania, informacje o rozmiarze [danych w pamięci podręcznej](#cache-size) oraz listę [map](../../user/personal/maps-resources.md) potrzebnych do wyświetlenia warstwy.
+Menu **Teren** zawiera wybór [wizualizacji](#default-color-scheme) z opcją [modyfikacji](#modify-color-scheme) (dla [subskrybentów Pro](../../user/purchases/index.md)), możliwość zmiany przezroczystości warstwy na mapie ([widoczność](#visibility)) i wyboru [poziomu powiększenia](#zoom-levels) dla jej wyświetlania, informacje o rozmiarze [danych w pamięci podręcznej](#cache-size) oraz listę [map](../../user/personal/maps-resources.md) potrzebnych do wyświetlenia warstwy.
 
 
 ## Warstwy Cieniowanie wzgórz, Nachylenie i Wysokość {#hillshade-slope-and-altitude-layers}
@@ -274,7 +283,7 @@ Cienie terenu wymagają Rzeźby 3D i automatycznie ją włączają po wybraniu. 
 
 <TabItem value="android" label="Android">
 
-![Zmień schemat kolorów](@site/static/img/plugins/contour-lines/modify_color_scheme_slope_andr_new.png)   ![Zmień schemat kolorów](@site/static/img/plugins/contour-lines/modify_color_scheme_2_2_andr_new.png)
+![Zmień schemat kolorów](@site/static/img/plugins/contour-lines/modify_color_scheme_slope_andr_new.webp)   ![Zmień schemat kolorów](@site/static/img/plugins/contour-lines/modify_color_scheme_2_2_andr_new.png)
 
 </TabItem>
 
@@ -309,7 +318,7 @@ Aby uzyskać zaawansowaną personalizację palet za pomocą plików palet, zobac
 | ------ | ------- |
 | ![Widoczność ](../../../blog/2023-08-28-terrain/img/31.png) | ![Widoczność ](../../../blog/2023-08-28-terrain/img/74.png) |
 
-Funkcja *Widoczność* służy do regulacji przezroczystości cieni dla Cieniowania wzgórz oraz kolorów używanych do reprezentowania kąta w parametrze Nachylenie. W przypadku Cieni terenu, Widoczność kontroluje siłę efektu cieniowania terenu.
+Funkcja *Widoczność* służy do regulacji przezroczystości cieni dla Cieniowania wzgórz oraz kolorów używanych do reprezentowania kąta w parametrze Nachylenie. W przypadku [Cieni terenu](#terrain-shadows) w systemie iOS Widoczność kontroluje siłę efektu cieniowania terenu.
 
 ### Poziomy powiększenia {#zoom-levels}
 
@@ -317,7 +326,7 @@ Funkcja *Widoczność* służy do regulacji przezroczystości cieni dla Cieniowa
 
 Funkcja *Poziomy powiększenia* pozwala ustawić minimalne i maksymalne wartości poziomów powiększenia mapy, w zakresie od 4 do 19, przy których będą wyświetlane warstwy mapy Cieniowanie wzgórz lub Nachylenie.
 
-Poziomy powiększenia nie są dostępne dla Cieni terenu, ponieważ ta wizualizacja jest renderowana dynamicznie i nie zależy od zakresów widoczności warstwy rastrowej.
+Poziomy powiększenia nie są dostępne dla Cieni terenu w systemie iOS, ponieważ ta wizualizacja jest renderowana dynamicznie i nie zależy od zakresów widoczności warstwy rastrowej.
 
 ### Rozmiar pamięci podręcznej {#cache-size}
 
@@ -358,7 +367,7 @@ Główne ustawienia *Pokaż lub ukryj typy map* znajdują się w sekcji Topograf
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>* 
 
-![Budynki 3D](@site/static/img/map/3d_buildings_4_new.png) ![Budynki 3D](@site/static/img/map/3d_buildings_3_new.png)
+![Budynki 3D](@site/static/img/map/3d_buildings_4_new.webp) ![Budynki 3D](@site/static/img/map/3d_buildings_3_new.png)
 
 </TabItem>
 
@@ -387,7 +396,7 @@ Użyj głównego przełącznika, aby włączyć lub wyłączyć renderowanie 3D 
 Na Androidzie ta opcja jest dostępna tylko wtedy, gdy wtyczka Topografia jest włączona.  
 Przejdź do: *<Translate android="true" ids="shared_string_menu,plugin_settings,srtm_plugin_name"/>*
 
-Ustawienia budynków 3D są podzielone na dwie grupy: **Wygląd** i **Wydajność**.
+Ustawienia budynków 3D są podzielone na dwie grupy, **Wygląd** i **Wydajność**, a po nich następuje osobne ustawienie [**Pozycja słońca**](#sun-position) (*tylko Android*).
 
 ### Wygląd {#appearance}
 
@@ -425,7 +434,7 @@ Na ekranach podglądu (Kolor / Widoczność) możesz użyć Resetuj do domyślny
 
 ### Wydajność {#performance}
 
-Elementy sterujące **<Translate android="true" ids="performance"/>** określają, jak renderowane są budynki 3D. Obejmują one dwa ustawienia: Poziom szczegółowości i Odległość widoku.
+Elementy sterujące **<Translate android="true" ids="performance"/>** określają, jak renderowane są budynki 3D. Obejmują one trzy ustawienia: Poziom szczegółowości, Odległość widoku i Cienie.
 
 **<Translate android="true" ids="level_of_details"/>** określa złożoność geometrii budynku 3D:
 - Niski (domyślny) — prostsza geometria.
@@ -435,23 +444,32 @@ Elementy sterujące **<Translate android="true" ids="performance"/>** określaj�
 - Blisko (domyślny) — renderuje budynki bliżej Ciebie.
 - Daleko — renderuje budynki z większej odległości.
 
-Obie opcje wydajności używają dwupozycyjnego przełącznika bezpośrednio na ekranie ustawień budynków 3D.
+**<Translate android="true" ids="cast_shadows"/>** (*tylko Android*) kontroluje cienie słoneczne na mapie:
+- Wyłączone (domyślnie) — budynki są rysowane bez cieni.
+- Włączone — budynki rzucają cienie na ziemię i na ściany sąsiednich budynków w kierunku ustawionym w [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position). Gdy [Rzeźba 3D](#3d-relief) jest włączona, teren również rzuca cienie. Ciemność cieni budynków zależy od [Widoczności](#appearance) budynków 3D.
+
+Wszystkie trzy opcje wydajności używają dwupozycyjnego przełącznika bezpośrednio na ekranie ustawień budynków 3D. Cienie są ustawiane osobno dla każdego profilu i są dostępne tylko w silniku renderowania [Wersja 2 (OpenGL)](#rendering-engine-android).
 
 **Uwaga:** Używanie *Wysokiego szczegółu* i *Dalekiej odległości widoku* poprawia wygląd wizualny, ale może wpłynąć na wydajność i zwiększyć zużycie baterii.
 
 
-<!--
-### Sun {#sun}
+### Pozycja słońca {#sun-position}
 
-![3D Buildings](@site/static/img/map/sun_setting.png)
+<InfoAndroidOnly />
 
-The **Sun** setting controls the lighting direction used for rendering 3D buildings. It affects how light and shadows appear on buildings in the 3D view. When you tap Sun, OsmAnd opens a preview screen where you can adjust the lighting using two sliders:
+![Słońce](@site/static/img/map/sun_setting.webp) ![Cienie słońca](@site/static/img/map/sun_shadows.webp)
 
-- Azimuth — controls the horizontal direction of the light source (the compass direction of the sun).
-- Altitude — controls the height of the sun above the horizon.
+Ustawienie **<Translate android="true" ids="map_widget_sun_position"/>** określa kierunek światła dla cieni budynków oraz dla Cieni terenu Rzeźby 3D. Możesz je otworzyć z ekranu budynków 3D i z ekranu Rzeźby 3D. Wiersz pokazuje bieżący kierunek słońca, a dotknięcie go otwiera panel podglądu z trzema trybami:
 
-Changing these parameters modifies how shadows fall on buildings and can improve the visual perception of building shapes in 3D view. Tap Apply to confirm the selected lighting parameters.
--->
+- **<Translate android="true" ids="sun_light_live"/>** — używa rzeczywistego położenia słońca nad środkiem mapy w bieżącym czasie. Azymut i Wysokość są pokazane informacyjnie.
+- **<Translate android="true" ids="shared_string_date"/>** — używa rzeczywistego położenia słońca nad środkiem mapy w wybranej dacie i godzinie. Czas jest ustawiany w strefie czasowej Twojego urządzenia.
+- **<Translate android="true" ids="shared_string_manual"/>** — pozwala ustawić kierunek światła za pomocą dwóch suwaków:
+    - *<Translate android="true" ids="shared_string_azimuth"/>* — kontroluje poziomy kierunek źródła światła (kierunek słońca według kompasu).
+    - *<Translate android="true" ids="altitude"/>* — kontroluje wysokość słońca nad horyzontem.
+
+Zmiany są natychmiast widoczne na mapie. Dotknij Zastosuj, aby potwierdzić wybraną pozycję słońca. Resetuj do domyślnych przełącza na tryb Ręczny z azymutem 315° i wysokością 45°.
+
+**Uwaga:** Pozycja słońca jest dostępna tylko w silniku renderowania [Wersja 2 (OpenGL)](#rendering-engine-android).
 
 
 ## Rzeźba 3D {#3d-relief}
@@ -466,7 +484,7 @@ Rzeźba 3D to płatna funkcja [**OsmAnd Pro**](../purchases/index.md) <ProFeatur
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d"/>*
 
-![Rzeźba 3D](@site/static/img/plugins/contour-lines/3drelief_switch_andr.png)
+![Rzeźba 3D](@site/static/img/map/configure_map_topography_andr_new.webp) ![Rzeźba 3D](@site/static/img/plugins/contour-lines/3drelief_screen_andr.webp)
 
 </TabItem>
 
@@ -481,6 +499,8 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_p
 </Tabs>  
 
 Funkcja Rzeźba 3D tworzy wypukłą rzeźbę i zapewnia trójwymiarową reprezentację krajobrazu. Rzeźba 3D działa w trybie offline i może być używana z [mapami wektorowymi OsmAnd](../map/vector-maps.md) lub dowolnymi [mapami rastrowymi](../map/raster-maps.md#layers) jako [Źródło mapy](../map/raster-maps.md#main) lub jako [Podkład/Nakładka](../map/raster-maps.md#overlay).
+
+W systemie Android Rzeźba 3D ma własny ekran ustawień z głównym przełącznikiem, [<Translate android="true" ids="vertical_exaggeration"/>](#vertical-exaggeration), [<Translate android="true" ids="terrain_shadows"/>](#terrain-shadows-android) i [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position). Pozycja Rzeźba 3D w menu Konfiguruj mapę pokazuje, czy Rzeźba 3D jest włączona, oraz bieżącą intensywność Cieni terenu. Rzeźbę 3D możesz też otworzyć z ekranu Teren.
 
 ***Jak wyświetlić Rzeźbę 3D na mapie.***
 
@@ -536,6 +556,18 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_p
 
 *Przewyższenie pionowe* to specjalny współczynnik dla *rzeźby 3D*. Można zmieniać skalę (*Przewyższenie pionowe*) od x1 do x3. Funkcja ta pozwala na oglądanie gładszych konturów terenu ze zwiększoną szczegółowością.
 
+### Cienie terenu (Android) {#terrain-shadows-android}
+
+Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d,terrain_shadows"/>*
+
+![Cienie terenu Android](@site/static/img/plugins/contour-lines/terrain_shadows_andr.webp)
+
+**<Translate android="true" ids="terrain_shadows"/>** cieniują rzeźbę 3D w czasie rzeczywistym, na podstawie geometrii terenu i [Pozycji słońca](#sun-position). Są rysowane zawsze, gdy Rzeźba 3D jest włączona.
+
+Dotknij *Cienie terenu*, aby otworzyć panel podglądu, ustaw intensywność od 10% do 100% (domyślnie 40%) i dotknij Zastosuj. Intensywność jest ustawiana osobno dla każdego profilu.
+
+**Uwaga:** Gdy Teren pokazuje Cieniowanie wzgórz, Cienie terenu są wyłączone, ponieważ Cieniowanie wzgórz już cieniuje rzeźbę.
+
 
 ### Cieniowanie wzgórz i Rzeźba 3D {#hillshade-and-3d-relief}
 
@@ -546,7 +578,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_p
 **Cieniowanie wzgórz** to typ mapy, który wyświetla teren za pomocą cieni, tworząc wizualną reprezentację nachylenia i kształtu powierzchni ziemi.  
 **Rzeźba 3D** to funkcja, która dodaje do mapy efekty trójwymiarowe.  
 
-Jeśli **wyłączysz** *Cieniowanie wzgórz* i **włączysz** *Rzeźbę 3D*, cienie rzeźby będą nadal widoczne, ponieważ *Cieniowanie wzgórz* i *Rzeźba 3D* to dwa różne sposoby wizualizacji mapy. *Cieniowanie wzgórz* tworzy cienie na podstawie terenu i dodaje je do mapy, podczas gdy *Rzeźba 3D* modeluje elementy 3D, aby pokazać głębię i kształt terenu, a cienie są częścią wizualizacji. Funkcje te mogą działać równolegle, a wyłączenie *Cieniowania wzgórz* nie wpływa na sposób wyświetlania efektów 3D.  
+Jeśli **wyłączysz** *Cieniowanie wzgórz* i **włączysz** *Rzeźbę 3D*, cienie rzeźby będą nadal widoczne, ponieważ *Cieniowanie wzgórz* i *Rzeźba 3D* to dwa różne sposoby wizualizacji mapy. *Cieniowanie wzgórz* tworzy cienie na podstawie terenu i dodaje je do mapy, podczas gdy *Rzeźba 3D* modeluje elementy 3D, aby pokazać głębię i kształt terenu, a cienie są częścią wizualizacji. Funkcje te mogą działać równolegle, a wyłączenie *Cieniowania wzgórz* nie wpływa na sposób wyświetlania efektów 3D. W systemie Android te cienie rzeźby to [Cienie terenu](#terrain-shadows-android), które są wyłączone, gdy Teren pokazuje Cieniowanie wzgórz.  
 
 Gdy **Cieniowanie wzgórz** jest **włączone**, obraz z cieniami rzeźby wydaje się bardziej szczegółowy, ciemniejszy i bardziej schodkowy niż obraz *Rzeźby 3D*. Wyjaśnieniem jest to, że *Cieniowanie wzgórz* podkreśla gradienty i kontrasty terenu, tworząc ostrzejszy i bardziej szczegółowy obraz. Funkcja *Rzeźba 3D* nadaje mapie bardziej płynny i wygładzony wygląd, łagodząc teren i potencjalnie zmniejszając widoczność niektórych drobniejszych szczegółów.
 

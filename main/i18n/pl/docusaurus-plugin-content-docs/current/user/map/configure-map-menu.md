@@ -1,5 +1,5 @@
 ---
-source-hash: 2adb13c68e6d1304b673a152f725cd4104801bab877937f4358a34e107b72449
+source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
 sidebar_position: 4
 title:  Konfiguruj mapę
 ---
@@ -27,7 +27,7 @@ Sekcja **Pokaż**:
 
 Sekcja **Topografia**:  
 
-![Konfiguruj mapę android](@site/static/img/map/configure_map_topography_andr_new.png)  
+![Konfiguruj mapę android](@site/static/img/map/configure_map_topography_andr_new.webp)  
 
 Sekcja **OpenStreetMap**:  
 
@@ -84,7 +84,7 @@ Menu **<Translate android="true" ids="configure_map"/>** jest podzielone na dwie
 ## Warstwy mapy {#map-layers}
 
 - [Warstwa mapy wektorowej](../map/vector-maps.md) - wyświetla wszystkie informacje z mapy wektorowej, w tym OpenStreetMap, linie konturowe i dane nautyczne.
-- [Źródła map rastrowych](../map/raster-maps.md#layers) - pozwala na wybór podkładu / głównego źródła / nakładki mapy z poziomami przezroczystości.
+- [Źródła map rastrowych](../map/raster-maps.md#layers) - pozwala na wybór podkładu / głównego źródła / nakładki mapy z poziomami widoczności.
 - [Teren](../plugins/topography.md#hillshade-slope-and-altitude-layers) - wyświetla informacje o nachyleniu / cieniowaniu wzgórz, rzeźbę 3D.
 - [Budynki 3D](../map/vector-maps.md#3d-buildings) - wyświetla modele budynków objętościowych na mapie.
 - [Granice pobranych map](../map/vector-maps.md#show-borders) - wyświetla wszystkie granice pobranych map na głównej warstwie mapy.
@@ -101,7 +101,6 @@ Menu **<Translate android="true" ids="configure_map"/>** jest podzielone na dwie
    - [Zdjęcia na poziomie ulicy](../plugins/mapillary.md#map-layer) - wyświetla punkty z dostępnymi zdjęciami na poziomie ulicy.
    - [Przewodniki turystyczne](../plan-route/travel-guides.md) - wyświetla przewodniki turystyczne na mapie.
    - [Popularne miejsca](../map/popular_places.md) - podświetla popularne miejsca na podstawie artykułów z Wikipedii i wyświetla je na mapie.
-   - [Wikipedia](../plugins/wikipedia.md) - podświetla artykuły z Wikipedii powiązane z mapą.
    - [Edycja OSM](../plugins/osm-editing.md#osm-editing-layer) - wyświetla edycje OpenStreetMap, notatki i warstwy pomocnicze związane z mapowaniem.
    - [Inne warstwy wtyczek](../plugins/index.md#configure-plugin) - wiele wtyczek dodaje swoje warstwy z dodatkowymi informacjami.
 

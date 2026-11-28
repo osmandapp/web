@@ -1,5 +1,5 @@
 ---
-source-hash: 7e74d8e729a7775c93238e36743008fee12f77b91a8c85d8e584e27960d9c988
+source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
 sidebar_position: 4
 title:  Widżety nawigacyjne
 ---
@@ -191,6 +191,8 @@ Widżet *Informacje o trasie* dostarcza dane w czasie rzeczywistym o bieżącej 
 - Włącz lub wyłącz opcję **Pokaż przycisk rozwijania**, aby wyświetlić lub ukryć przycisk rozwijania interfejsu nawigacji. Ta opcja jest domyślnie włączona.
 
 > UWAGA: Widżet jest widoczny tylko podczas nawigacji.
+
+Na telefonach z Androidem w orientacji poziomej widżet *<Translate android="true" ids="map_widget_route_information"/>* jest domyślnie ukryty. Zamiast niego *<Translate android="true" ids="map_widget_right"/>* pokazuje widżety [<Translate android="true" ids="map_widget_distance_to_destination"/>](#distance-to-destination), [<Translate android="true" ids="map_widget_time_to_destination"/>](#time-to-destination), [<Translate android="true" ids="map_widget_distance_to_intermediate"/>](#distance-to-intermediate) i [<Translate android="true" ids="map_widget_time_to_intermediate"/>](#time-to-intermediate). Możesz pokazać lub ukryć dowolny z tych widżetów w [<Translate android="true" ids="map_widget_config"/>](../widgets/configure-screen.md).
 
 | | |
 |:------------|:------------|

@@ -30,17 +30,17 @@ W tej sekcji omówiono interfejs mapy internetowej OsmAnd, w tym menu mapy, konf
 
 W tej sekcji wyjaśniono, jak wyświetlać warunki pogodowe i prognozy na mapie internetowej, w tym prognozy oparte na czasie i nakładki pogodowe.
 
-### [Ścieżki](./web-tracks.md) {#tracks}
+### [Ślady](./web-tracks.md) {#tracks}
 
-W tej sekcji omówiono pracę z osobistymi trasami GPX w sieci, w tym ich przeglądanie, edytowanie, organizowanie i synchronizowanie z OsmAnd Cloud.
+W tej sekcji omówiono pracę z osobistymi śladami GPX w sieci, w tym ich przeglądanie, edytowanie, organizowanie i synchronizowanie z OsmAnd Cloud.
 
 ### [Ulubione](./web-favorites.md) {#favorites}
 
 Zapisane miejsca wyświetlane na mapie, z opcjami organizowania ich w foldery, zarządzania dostępem i ponownego użycia do nawigacji lub planowania tras.
 
-### [Analizator ścieżek](./web-tracks-analyzer.md) {#tracks-analyzer}
+### [Analizator śladów](./web-tracks-analyzer.md) {#tracks-analyzer}
 
-W tej sekcji skupiono się na analizie segmentów ścieżek między wybranymi punktami na mapie i porównywaniu kluczowych parametrów między wieloma ścieżkami.
+W tej sekcji skupiono się na analizie segmentów śladów między wybranymi punktami na mapie i porównywaniu kluczowych parametrów między wieloma śladami.
 
 ### [Nawigacja](./web-navigation.md) {#navigation}
 

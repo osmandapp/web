@@ -1,5 +1,5 @@
 ---
-source-hash: 78e245c1e063aac9bf1a68ebcf4b78f4b69ef4d4a502bff60caed4a8d533517b
+source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
 sidebar_position: 3
 title: Menu kontekstowe mapy
 ---
@@ -151,15 +151,18 @@ Dostępne szczegóły obejmują:
 Dodatkowo panel może zawierać [Szczegóły OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_features), takie jak:
 
 - [Strona internetowa](https://wiki.openstreetmap.org/wiki/Key:website)
-- [Numer telefonu](https://wiki.openstreetmap.org/wiki/Key:contact)
-- [Godziny otwarcia](https://wiki.openstreetmap.org/wiki/Key:opening_hours)
+- [Numer telefonu](https://wiki.openstreetmap.org/wiki/Key:contact) — numery zawierające [kod kraju](https://wiki.openstreetmap.org/wiki/Key:phone) są podzielone na grupy cyfr, aby łatwiej je odczytać, na przykład `+33 6 12 34 56 78`. Podczas dzwonienia lub kopiowania numeru OsmAnd używa wartości zapisanej w [OpenStreetMap](https://www.openstreetmap.org/).
+- [Godziny otwarcia](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — wyświetlane w języku aplikacji, wraz z dniami tygodnia, miesiącami, świętami państwowymi i feriami szkolnymi. Dni, w których miejsce nie pracuje, są oznaczone jako *zamknięte*. Jeśli OpenStreetMap zawiera datę ostatniej weryfikacji godzin otwarcia ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), dotknij wiersza, aby go rozwinąć. *<Translate android="true" ids="poi_check_date"/>* jest wyświetlana pod godzinami w skróconym formacie daty języka aplikacji.
+- **<Translate android="true" ids="poi_xmas_opening_hours"/>** — godziny otwarcia wydarzenia bożonarodzeniowego, takiego jak jarmark bożonarodzeniowy, z okresem wydarzenia w następnym wierszu. Jeśli godzin nie można w pełni rozpoznać, są wyświetlane tak, jak zapisano w OpenStreetMap. Te godziny nie wpływają na status otwarcia lub zamknięcia miejsca.
+- [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — data ostatniej weryfikacji danych obiektu w OpenStreetMap.
 - [Opłata](https://wiki.openstreetmap.org/wiki/Key:fee)
+- [<Translate android="true" ids="poi_zone"/>](https://wiki.openstreetmap.org/wiki/Key:zone) — strefa parkowania w miejskim systemie parkowania, na przykład *M*. Wyświetlana dla parkingów.
 - [Dostępność](https://wiki.openstreetmap.org/wiki/Key:wheelchair)
 - [Szerokość](https://wiki.openstreetmap.org/wiki/Key:width) / [Wysokość](https://wiki.openstreetmap.org/wiki/Key:height) 
 
 Jeśli pole kontaktowe (takie jak *Strona internetowa, Numer telefonu* lub *Adres e-mail*) zawiera wiele wartości, dotknięcie go wyświetla listę dostępnych wpisów. Wybierz żądany wpis, aby wykonać odpowiednią czynność.
 
-Poza polami wymienionymi powyżej, OsmAnd może również wyświetlać dodatkowe opisowe informacje pobrane z OpenStreetMap. Te atrybuty pomagają lepiej zrozumieć cechy miejsca i mogą obejmować szczegóły takie jak wysokość, kierunek, rok budowy, typ nawierzchni lub pokrycia, poziom wewnątrz budynku, opcje płatności, dostępność dostawy lub na wynos oraz wiele innych. OsmAnd wyświetla te atrybuty z wyraźnymi etykietami i, jeśli to możliwe, ikonami, co ułatwia ich odczytywanie i rozpoznawanie. Dokładny zestaw atrybutów zależy od danych dostępnych w OpenStreetMap dla wybranego obiektu.
+Poza polami wymienionymi powyżej, OsmAnd może również wyświetlać dodatkowe opisowe informacje pobrane z OpenStreetMap. Te atrybuty pomagają lepiej zrozumieć cechy miejsca i mogą obejmować szczegóły takie jak wysokość, kierunek, rok budowy, typ nawierzchni lub pokrycia, poziom wewnątrz budynku, opcje płatności, dostępność dostawy lub na wynos oraz wiele innych. OsmAnd wyświetla te atrybuty z wyraźnymi etykietami i, jeśli to możliwe, ikonami, co ułatwia ich odczytywanie i rozpoznawanie. Każdy atrybut jest wyświetlany jako jego nazwa z wartością poniżej, na przykład *Palenie* / *Zabronione* lub *Na wynos* / *Tak*. Jeśli atrybut ma kilka opcji, są one wymienione w jednym wierszu, oddzielone `•`, na przykład *Wypożyczane łodzie* / *Kajaki • Kanu*. Dokładny zestaw atrybutów zależy od danych dostępnych w OpenStreetMap dla wybranego obiektu.
 
 
 ### Opis artykułu {#article-description}
@@ -262,9 +265,9 @@ Funkcja **W obszarze** wyświetla listę **obszarów**, w których znajduje się
 
 |Format współrzędnych| |
 |:------|:------|
-| <ul><li>DDD.DDDDD (Stopnie dziesiętne bez przyrostków)</li><li>DDD.DDDDD (N/S, E/W z przecinkiem)</li><li>DDD MM.MMM</li><li> DDD MM SS.S</li><li>[Standard UTM](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)</li><li>[Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code)</li><li>[MGRS](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)</li><li>[Szwajcarska siatka CH1903 i CH1903+](https://en.wikipedia.org/wiki/Swiss_coordinate_system)</li><li>[Link internetowy OsmAnd](https://osmand.net/map)</li><li>[Link internetowy OpenStreetMap](../map/map-context-menu.md#openstreetmap-link)</li></ul> | ![Współrzędne](@site/static/img/map/map_context_menu_Coordinates.png) |
+| <ul><li>DDD.DDDDD (Stopnie dziesiętne bez przyrostków)</li><li>DDD.DDDDD (N/S, E/W z przecinkiem)</li><li>DDD MM.MMM</li><li> DDD MM SS.S</li><li>[Standard UTM](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)</li><li>[Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code)</li><li>[MGRS](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)</li><li>[Szwajcarska siatka CH1903 i CH1903+](https://en.wikipedia.org/wiki/Swiss_coordinate_system)</li><li>[Maidenhead](https://en.wikipedia.org/wiki/Maidenhead_Locator_System)</li><li>[Formaty EPSG](../search/search-coordinates.md#customize-coordinate-format)</li><li>[Link internetowy OsmAnd](https://osmand.net/map)</li><li>[Link internetowy OpenStreetMap](../map/map-context-menu.md#openstreetmap-link)</li></ul> | ![Współrzędne](@site/static/img/map/map_context_menu_Coordinates.png) |
 
-W menu kontekstowym można znaleźć [współrzędne geograficzne](../search/search-coordinates.md#coordinate-format) punktu w różnych formatach, a także udostępniane linki OsmAnd i [OpenStreetMap](../map/map-context-menu.md#openstreetmap-link) (ostatnia opcja jest dostępna tylko wtedy, gdy włączona jest [wtyczka do edycji OpenStreetMap](../plugins/osm-editing.md)). Jeśli rozwiniesz sekcję współrzędnych i długo dotkniesz dowolnej linii z listy, jej wartości zostaną automatycznie skopiowane do schowka (**Android**) lub opcja *Kopiuj* stanie się dostępna w wyskakującym komunikacie (**iOS**).  
+W menu kontekstowym można znaleźć [współrzędne geograficzne](../search/search-coordinates.md#coordinate-format) punktu w formatach z [listy formatów współrzędnych](../search/search-coordinates.md#customize-coordinate-format) profilu, z formatem podstawowym na pierwszym miejscu, a także udostępniane linki OsmAnd i [OpenStreetMap](../map/map-context-menu.md#openstreetmap-link) (ostatnia opcja jest dostępna tylko wtedy, gdy włączona jest [wtyczka do edycji OpenStreetMap](../plugins/osm-editing.md)). Jeśli rozwiniesz sekcję współrzędnych i długo dotkniesz dowolnej linii z listy, jej wartości zostaną automatycznie skopiowane do schowka (**Android**) lub opcja *Kopiuj* stanie się dostępna w wyskakującym komunikacie (**iOS**).  
 
 Link internetowy OsmAnd może być automatycznie rozpoznawany przez OsmAnd (przykład: `https://osmand.net/map?pin=52.51628,13.37771#15/52.51628/13.37771`). Zarówno linki OsmAnd, jak i [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Browsing#Adding_a_Marker) otwierają się na odpowiednich stronach z pinezką wskazującą interesujące miejsce.  
 
@@ -403,7 +406,7 @@ Link OpenStreetMap zapewnia bezpośredni link do obiektu OpenStreetMap, gdzie mo
 
 </Tabs>
 
-Gdy dotkniesz Popularnego Miejsca na mapie, sekcja **Zdjęcia online** w *menu kontekstowym POI* wyświetla podglądy obrazów pochodzących z [Wikipedii](https://www.wikipedia.org/) i [Wikimedia Commons](https://www.wikimedia.org/).
+Gdy dotkniesz Popularnego Miejsca na mapie, sekcja **Zdjęcia online** w *menu kontekstowym POI* wyświetla podglądy obrazów pochodzących z [Wikipedii](https://www.wikipedia.org/) i [Wikimedia Commons](https://www.wikimedia.org/). Jeśli POI ma obraz [Mapillary](../plugins/mapillary.md) powiązany w OpenStreetMap (tag `mapillary`), ten obraz jest wyświetlany jako pierwszy w sekcji **Zdjęcia online**. Wtyczka Mapillary nie musi być włączona.
 
 Dotknięcie zdjęcia otwiera widok **Galerii**, gdzie możesz:
 
@@ -591,7 +594,7 @@ Przykład: `https://osmand.net/map/poi/?name=Tour+Eiffel&type=Tourism&pin=48.858
 
 </Tabs>
 
-Aby rozpocząć nawigację lub planowanie trasy, musisz najpierw wybrać cel za pomocą [<Translate android="true" ids="get_directions"/>](../widgets/map-buttons.md#directions). Jeśli masz już punkt docelowy, menu zasugeruje zastąpienie punktu docelowego lub wstawienie go jako kolejnego punktu pośredniego lub początkowego.
+Aby rozpocząć nawigację lub planowanie trasy, musisz najpierw wybrać cel za pomocą [<Translate android="true" ids="get_directions"/>](../widgets/map-buttons.md#navigation). Jeśli masz już punkt docelowy, menu zasugeruje zastąpienie punktu docelowego lub wstawienie go jako kolejnego punktu pośredniego lub początkowego.
 
 Możliwe jest również wybranie najpierw celu *Od* za pomocą menu kontekstowego mapy (<Translate android="true" ids="context_menu_item_directions_from"/>).
 

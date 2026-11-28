@@ -1,5 +1,5 @@
 ---
-source-hash: 043c3d053988abe0ba83e837d783f54de689b5001b7403f71bb4437218bfb9e4
+source-hash: 36e97b90c3769611facb2ea509fb7332fc9cfadf389290599e8b1eb4dd90b35a
 sidebar_position: 7
 title:  Mapy rastrowe (Online / Offline)
 ---
@@ -61,7 +61,7 @@ Możesz także zmienić [główne źródło](#main) map z map wektorowych na kaf
 - **iOS**. W przypadku *iOS* ta funkcja działa domyślnie.
 - **Android**. W przypadku *Androida*, aby używać map rastrowych w OsmAnd, musisz włączyć [wtyczkę Mapy online](../plugins/online-map.md). Wykonaj następujące kroki: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_online_maps"/> → &#8942; → <Translate android="true" ids="shared_string_enable"/>*
 
-**[Zmień parametry warstwy](#layers)**. Aby poprawić widoczność i mieszanie warstw map rastrowych, możesz dostosować przezroczystość warstwy za pomocą suwaka na ekranie. Dodatkowo możesz modyfikować styl mapy wektorowej, ukrywając wielokąty, co sprawia, że warstwy podkładu są bardziej widoczne. Jest to szczególnie przydatne podczas oglądania zdjęć satelitarnych.
+**[Zmień parametry warstwy](#layers)**. Aby łączyć warstwy map rastrowych, możesz dostosować widoczność warstwy za pomocą suwaka na ekranie. Dodatkowo możesz modyfikować styl mapy wektorowej, ukrywając wielokąty, co sprawia, że warstwy podkładu są bardziej widoczne. Jest to szczególnie przydatne podczas oglądania zdjęć satelitarnych.
 
 
 ## Warstwy {#layers}
@@ -84,7 +84,7 @@ Możesz także zmienić [główne źródło](#main) map z map wektorowych na kaf
 
 W OsmAnd mapy rastrowe mogą służyć jako dodatkowe źródło map obok domyślnych map wektorowych, które są zoptymalizowane do użytku offline.  
 
-Masz możliwość dodania jednej lub dwóch warstw kafelków online, aby uzupełnić swoją mapę bazową. Pozwala to na jednoczesne wyświetlanie do trzech warstw map na ekranie (plus Teren). Pomyśl o nich jak o cieście: [**Podkład**](#underlay) (rastrowa baza poniżej), [**Główna**](#main) (wektorowa lub rastrowa rdzeń), [**Nakładka**](#overlay) (rastrowa na wierzchu), z [**Terenem**](#terrain) cieniowaniem nad wszystkim. Na przykład możesz mieć zdjęcie satelitarne jako podkład, offline’ową mapę wektorową OsmAnd jako warstwę główną ze zwiększoną przezroczystością oraz mapę ścieżek rowerowych jako nakładkę na wierzchu.
+Masz możliwość dodania jednej lub dwóch warstw kafelków online, aby uzupełnić swoją mapę bazową. Pozwala to na jednoczesne wyświetlanie do trzech warstw map na ekranie (plus Teren). Pomyśl o nich jak o cieście: [**Podkład**](#underlay) (rastrowa baza poniżej), [**Główna**](#main) (wektorowa lub rastrowa rdzeń), [**Nakładka**](#overlay) (rastrowa na wierzchu), z [**Terenem**](#terrain) cieniowaniem nad wszystkim. Na przykład możesz mieć zdjęcie satelitarne jako podkład, offline’ową mapę wektorową OsmAnd jako warstwę główną ze zmniejszoną widocznością oraz mapę ścieżek rowerowych jako nakładkę na wierzchu.
 
 >[Mapy wektorowe](./vector-maps.md) są dostępne **tylko** w warstwie [Głównej](#main) (i są tam domyślne). Mapy rastrowe mogą być używane we wszystkich trzech warstwach: Głównej, Podkładu i Nakładki.
 
@@ -92,7 +92,7 @@ Masz możliwość dodania jednej lub dwóch warstw kafelków online, aby uzupeł
 
 Jeśli chcesz szybciej przełączać te warstwy ([Główne źródło mapy](#main), [Nakładka](#overlay), [Podkład](#underlay) i [Teren](#terrain)), możesz dodać [Szybką akcję (Niestandardowy przycisk)](../widgets/quick-action.md) na ekran mapy i przypisać do niej odpowiednie akcje map.
 
-Możesz również dostosować przezroczystość mapy bazowej, aby połączyć ją z warstwami. W razie potrzeby możesz włączyć suwak przezroczystości na głównym ekranie, aby szybko dokonywać regulacji.
+Możesz również dostosować widoczność mapy bazowej, aby połączyć ją z warstwami. W razie potrzeby możesz włączyć suwak na głównym ekranie, aby szybko dokonywać regulacji.
 
 ### Główna {#main}
 
@@ -126,7 +126,7 @@ Domyślnie główna mapa jest ustawiona na [Mapy wektorowe offline](./vector-map
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,layer_overlay"/>*  
 
-![Konfiguracja podkładu / nakładki Android](@site/static/img/plugins/online-maps/overlay-andr.png)  
+![Konfiguracja podkładu / nakładki Android](@site/static/img/plugins/online-maps/overlay-andr.webp)  
 
 </TabItem>
 
@@ -134,15 +134,15 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,la
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,map_settings_over"/>*  
 
-![Konfiguracja podkładu / nakładki iOS](@site/static/img/plugins/online-maps/overlay-ios.png)  
+![Konfiguracja podkładu / nakładki iOS](@site/static/img/plugins/online-maps/overlay-ios.webp)  
 
 </TabItem>
 
 </Tabs>
 
 1. *Włącz/wyłącz* warstwę mapy nakładki.
-2. *Przezroczystość nakładki* (*Android*) / *Przezroczystość* mapy nakładki (*iOS*).
-3. *Pokaż suwak przezroczystości* (*Android*) / *Pokaż suwak na mapie* (*iOS*). Szybki dostęp do ustawienia przezroczystości.
+2. *<Translate android="true" ids="overlay_transparency"/>* (*Android*) / *<Translate ios="true" ids="visibility"/>* (*iOS*). Przy 0% mapa nakładki jest ukryta; przy 100% jest w pełni widoczna.
+3. *<Translate android="true" ids="show_transparency_seekbar"/>* (*Android*) / *<Translate ios="true" ids="map_settings_show_slider_map"/>* (*iOS*). Szybki dostęp do ustawienia widoczności.
 4. *Źródło mapy nakładki* (*Android*) / *Dostępne warstwy* (*iOS*). Wybierz mapę kafelkową online z listy, aby dodać ją bezpośrednio jako warstwę nakładki.
 5. *Pokaż symbole mapy* - takie jak tekst, znaki drogowe i inne.  
 6. *Dodaj źródło online* (*iOS*). [Dodaj nowe źródło online](#add-new-online-source).
@@ -156,7 +156,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_se
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,layer_underlay"/>*  
 
-![Konfiguracja podkładu / nakładki Android](@site/static/img/plugins/online-maps/underlay-andr.png)
+![Konfiguracja podkładu / nakładki Android](@site/static/img/plugins/online-maps/underlay-andr.webp)
 
 </TabItem>
 
@@ -164,15 +164,15 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,la
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,map_settings_under"/>*
 
-![Konfiguracja podkładu / nakładki iOS](@site/static/img/plugins/online-maps/underlay-ios.png)  
+![Konfiguracja podkładu / nakładki iOS](@site/static/img/plugins/online-maps/underlay-ios.webp)  
 
 </TabItem>
 
 </Tabs>
 
 1. *Włącz/wyłącz* mapę podkładu.
-2. *Przezroczystość mapy bazowej*.
-3. *Pokaż suwak przezroczystości* (*Android*) / *Pokaż suwak na mapie* (*iOS*). Szybki dostęp do ustawienia przezroczystości.
+2. *<Translate android="true" ids="map_transparency"/>*. Przy 100% mapa bazowa jest w pełni widoczna; przy 0% wyświetlana jest tylko mapa podkładu.
+3. *<Translate android="true" ids="show_transparency_seekbar"/>* (*Android*) / *<Translate ios="true" ids="map_settings_show_slider_map"/>* (*iOS*). Szybki dostęp do ustawienia widoczności.
 4. *Źródło mapy podkładu* (*Android*) / *Dostępne warstwy* (*iOS*). Wybierz mapę kafelkową online z listy, aby dodać ją bezpośrednio jako warstwę podkładu.
 5. *Pokaż/Ukryj wielokąty*.
 6. *Dodaj źródło online* (*iOS*). [Dodaj nowe źródło online](#add-new-online-source).

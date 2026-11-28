@@ -1,5 +1,5 @@
 ---
-source-hash: fa323937a6f8b9e71f3965a64b9e36b00b79538a81a6cd1b22920fdc762da5cf
+source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
 sidebar_position: 4
 title:  Profile (Ustawienia)
 ---
@@ -123,7 +123,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_profil
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_appearance"/>*
 
-![Ustawienia ogólne profili Wygląd iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.png)
+![Ustawienia ogólne profili Wygląd iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.webp)
 
 </TabItem>
 
@@ -148,6 +148,12 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settin
   - *<Translate android="true" ids="map_orientation_default"/>*  
 
 - **[<Translate android="true" ids="screen_control"/>](../navigation/guidance/voice-navigation.md#screen-control)** (*tylko Android*). Otwiera menu sterowania ekranem, w którym można wybrać opcje ekranu urządzenia podczas nawigacji w celu oszczędzania zużycia baterii urządzenia.  
+
+- **Pozostaw ekran włączony** (*tylko iOS*). Określa, kiedy ekran urządzenia pozostaje włączony, gdy OsmAnd jest otwarty.
+  - *<Translate ios="true" ids="shared_string_system_default"/>*. Ekran wyłącza się zgodnie z czasem automatycznej blokady ustawionym w ustawieniach urządzenia.
+  - *Podczas nawigacji*. Ekran pozostaje włączony, gdy nawigacja jest aktywna, a po jej wstrzymaniu lub zatrzymaniu wyłącza się zgodnie z czasem automatycznej blokady. Ta opcja nie jest dostępna dla profilu *<Translate ios="true" ids="rendering_value_browse_map_name"/>*.
+  - *<Translate ios="true" ids="shared_string_always"/>*. Ekran pozostaje włączony przez cały czas, gdy OsmAnd jest otwarty.
+  - Domyślnie profil *<Translate ios="true" ids="rendering_value_browse_map_name"/>* używa opcji *<Translate ios="true" ids="shared_string_system_default"/>*, a pozostałe profile używają opcji *Podczas nawigacji*.
 
 
 ### Jednostki i formaty {#units--formats}
@@ -225,9 +231,9 @@ W sekcji **Jednostki i formaty** można dostosować jednostki miary i formaty, a
 |          | <Translate android="true" ids="navigate_point_format_utm"/> | 34N 5552876 423678 (Strefa Współrzędna północna Współrzędna wschodnia) . [<Translate android="true" ids="utm_format_descr"/>](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system) |
 |          | <Translate android="true" ids="navigate_point_format_mgrs"/> | Przykład: 34U DA 23678 52873 . [<Translate android="true" ids="mgrs_format_descr"/>](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)  |
 |          | <Translate android="true" ids="navigate_point_format_olc"/> | Przykład:  9F2X4WFJ+7W ([Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code) reprezentuje obszar 9m x 14m)  |
-|          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> (tylko wersja na Androida) | Przykład: 2 215 227.87, 830 915.9 ([Szwajcarski system współrzędnych](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
-|          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> (tylko wersja na Androida) | Przykład: 4 215 227.87, 1 830 915.9 ([Szwajcarski system współrzędnych](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
-|          | <Translate android="true" ids="navigate_point_format_maidenhead"/> (tylko wersja na Androida) | Przykład: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
+|          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> | Przykład: 2 215 227.87, 830 915.9 ([Szwajcarski system współrzędnych](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
+|          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> | Przykład: 4 215 227.87, 1 830 915.9 ([Szwajcarski system współrzędnych](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
+|          | <Translate android="true" ids="navigate_point_format_maidenhead"/> | Przykład: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
 |  |  |  |
 | **<Translate android="true" ids="angular_measeurement"/>** (*Android*) / **<Translate ios="true" ids="angular_units"/>** (iOS)| Stopnie 180° | Wszystkie wartości kątowe mają odczyty od 0° do 180° i od 0° do -180°.  |
 |          | Stopnie 360° | Wszystkie wartości kątowe mają odczyty od 0° do 360°.  |
@@ -448,7 +454,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settin
 
 Ustawienia **Wygląd mojej pozycji** pozwalają dostosować sposób wyświetlania pozycji na mapie, zarówno w spoczynku (Odpoczynek), jak i w ruchu (Nawigacja). Ruch jest wykrywany przez system operacyjny, gdy prędkość urządzenia jest **większa od zera**.
 
-Użyń **<Translate ios="true" ids="icon_size"/>**, aby dostosować rozmiar ikony pozycji Moja pozycja niezależnie od rozmiu tekstu w aplikacji. Możesz ustawić różne rozmiary dla trybów Odpoczynek i Nawigacja. Rozmiar można dostosować od 50% do 300% (50, 75, 100, 125, 150, 200, 250, 300%). Domyślna wartość to 100%. Dotknij <Translate ios="true" ids="icon_size"/>, aby otworzyć ustawienia rozmiaru, a następnie użyj suwaka lub przycisków krokowych + / – do zmiany wartości. Użyj **<Translate ios="true" ids="reset_to_default"/>**, aby wrócić do 100%.
+Użyj **<Translate ios="true" ids="icon_size"/>**, aby dostosować rozmiar ikony pozycji Moja pozycja niezależnie od rozmiu tekstu w aplikacji. Możesz ustawić różne rozmiary dla trybów Odpoczynek i Nawigacja. Rozmiar można dostosować od 50% do 300% (50, 75, 100, 125, 150, 200, 250, 300%). Domyślna wartość to 100%. Dotknij Rozmiar ikony, aby otworzyć ustawienia rozmiaru, a następnie użyj suwaka lub przycisków krokowych + / – do zmiany wartości. Użyj **<Translate ios="true" ids="reset_to_default"/>**, aby wrócić do 100%.
 
 </TabItem>
 
@@ -475,8 +481,8 @@ Aby uzyskać bardziej spersonalizowane wrażenia, możesz tworzyć i dodawać **
    - Opracuj [niestandardową wtyczkę](../plugins/custom.md), korzystając z dostarczonego [przykładu wtyczki](https://osmand.net/uploads/plugins/model.plugin/1/model.plugin-1.osf).  
    - Umieść pliki ikon 3D w następujących ścieżkach:  
 
-     `..osmand/models/nazwa_folderu_ikony/niestandardowy_plik_3d.mtl`  
-     `..osmand/models/nazwa_folderu_ikony/niestandardowy_plik_3d.obj`
+     `..osmand/models/icon_folder_name/custom_3d_file.mtl`  
+     `..osmand/models/icon_folder_name/custom_3d_file.obj`
 
    - Alternatywnie, skopiuj pliki **MTL i OBJ** bezpośrednio do folderu OsmAnd, używając tej samej struktury katalogów.  
 
@@ -581,7 +587,7 @@ Wtyczki odblokowują dodatkowe funkcje aplikacji i mogą być [płatne lub bezp�
 
   > ***Zmiana ustawień wtyczki deweloperskiej OsmAnd wpływa na wszystkie profile.***
 
-- **Wikipedia** (tylko iOS). To menu otwiera *[ustawienia wtyczki Wikipedia](../plugins/wikipedia.md#wikipedia-settings)*. Możesz wybrać język, w którym będą wyświetlane artykuły i zdecydować, czy pobierać obrazy z Wikipedii. Posiadanie Wikipedii podczas podróży wzbogaca wrażenia, dostarczając informacji o odwiedzanych miejscach. Działa w trybie offline i wyświetla odpowiednie artykuły z Wikipedii bezpośrednio na mapie, związane z punktami POI.
+- **Wikipedia**. To menu otwiera *[ustawienia wtyczki Wikipedia](../plugins/wikipedia.md#wikipedia-settings)* dla wybranego profilu. Możesz wybrać język, w którym będą wyświetlane artykuły, zdecydować, czy pobierać obrazy z Wikipedii, oraz wyczyścić pamięć podręczną obrazów. Posiadanie Wikipedii podczas podróży wzbogaca wrażenia, dostarczając informacji o odwiedzanych miejscach. Działa w trybie offline i wyświetla odpowiednie artykuły z Wikipedii bezpośrednio na mapie, związane z punktami POI.
 
 - **Metryki pojazdu**. To menu otwiera *[ustawienia wtyczki metryk pojazdu](../plugins/vehicle-metrics.md#scanner-settings)*. Umożliwia podłączenie skanera OBD-II do OsmAnd.
 

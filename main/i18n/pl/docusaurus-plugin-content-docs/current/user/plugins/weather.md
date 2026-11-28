@@ -1,5 +1,5 @@
 ---
-source-hash: 4cb2ed2e64ad67932de85f92c1b0ee0610ca8ce9b931abadf70fab7f4c01d2b9
+source-hash: d675bf78b7d5f02b9e16ef27beaba0dfa88409214edd570ed49a75ad00bd2d71
 sidebar_position: 19
 title:  Pogoda
 ---
@@ -139,7 +139,7 @@ Przejdź do: *Włączona wtyczka → <Translate ios="true" ids="shared_string_me
 
 Aby wyświetlić warstwy pogodowe na ekranie mapy OsmAnd, należy użyć menu *Konfiguruj mapę*. Przejdź do menu, znajdź na liście pozycję *Pogoda* (dostępną tylko wtedy, gdy wtyczka jest włączona) i dotknij jej.  
 
-W tym menu można zmienić **widoczność** i [ustawienia](#weather-settings) dla każdej warstwy, wybrać typ izoliniii oraz pobrać [7-dniową prognozę pogody offline](#offline-forecast) (*dostępne tylko dla Androida w tym miejscu*).
+W tym menu można zmienić **widoczność** i [ustawienia](#weather-settings) dla każdej warstwy, wybrać typ izoliniii oraz pobrać [7-dniową prognozę pogody offline](#offline-forecast) (*dostępne tylko dla Androida w tym miejscu*). Przy widoczności 0% warstwa jest ukryta, przy 100% jest w pełni widoczna.
 
 
 ### Ustawienia pogody {#weather-settings}
@@ -168,7 +168,7 @@ W tym menu można zmienić **widoczność** i [ustawienia](#weather-settings) dl
 Ważne jest, aby zdecydować, w jakich jednostkach miary wygodnie jest widzieć [dane pogodowe](#weather-layers) na mapie i w sekcji [Widżety pogodowe](#weather-widgets) na ekranie. Możesz wybrać odpowiednie jednostki miary dla każdego parametru. Możesz też użyć wartości domyślnych — na iOS dla wszystkich parametrów, na Androidzie tylko dla temperatury. Jednostkę temperatury wybiera się w: *Menu → Profil → Ustawienia ogólne → Jednostki i formaty → Temperatura*. W wersji aplikacji OsmAnd na iOS można również włączyć opcję prognozy offline, aby uniknąć korzystania z mobilnego transferu danych podczas podróży.  
 
 :::note
-W wersji OsmAnd na iOS można zmienić jednostki miary i poziom przezroczystości w menu, które otwiera się po długim dotknięciu ikony wymaganej warstwy mapy.  
+W wersji OsmAnd na iOS można zmienić jednostki miary i poziom widoczności w menu, które otwiera się po długim dotknięciu ikony wymaganej warstwy mapy.  
 :::
 
 ### Warstwy pogodowe {#weather-layers}

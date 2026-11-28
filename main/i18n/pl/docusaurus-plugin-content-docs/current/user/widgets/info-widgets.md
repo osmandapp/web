@@ -1,5 +1,5 @@
 ---
-source-hash: 28da3c8e50c83852f7ae6bc8230206e0c213ee65bd5af30e3431826db73d30bf
+source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
 sidebar_position: 3
 title:  Widżety informacyjne
 ---
@@ -346,7 +346,7 @@ Widżet **Poziem baterii** wyświetla procent naładowania baterii urządzenia b
 
 <TabItem value="ios" label="iOS">
 
-![Widżet współrzędnych Android](@site/static/img/widgets/coordinates_widget_ios_2.png)  
+![Widżet współrzędnych iOS](@site/static/img/widgets/coordinates_widget_ios_2.png)  
 
 </TabItem>
 
@@ -359,12 +359,17 @@ OsmAnd oferuje dwa rodzaje widżetów współrzędnych:
 
 Widżety współrzędnych są wyświetlane u góry ekranu. Ikony z zielonym tłem pokazują szerokość i długość geograficzną punktu w środku widocznej części mapy, a te z niebieskim tłem pokazują współrzędne bieżącej lokalizacji. Informacje o obsługiwanych *formatach współrzędnych* można znaleźć w artykule *[Wyszukiwanie współrzędnych](../search/search-coordinates.md#coordinate-format)*.
 
+Każdy widżet współrzędnych ma własne ustawienie *Format*. Domyślnie widżet pokazuje współrzędne w formacie podstawowym z [listy formatów współrzędnych](../search/search-coordinates.md#customize-coordinate-format) profilu. Aby wybrać inny format, długo dotknij widżetu i wybierz *Ustawienia* w [menu kontekstowym widżetu](../widgets/configure-screen.md#widget-context-menu). Dwa widżety współrzędnych mogą pokazywać współrzędne w różnych formatach.
+
+Wybrany format jest zapisywany w ustawieniach widżetu: jest kopiowany razem z ustawieniami profilu, a zresetowanie ustawień widżetu przywraca format podstawowy.
+
 | | |
 |:------------|:------------|
 | Włącz | **Android:** *<Translate android="true" ids="shared_string_menu,map_widget_config"/> → <Translate android="true" ids="top_widgets_panel"/>/<Translate android="true" ids="bottom_widgets_panel"/> → <Translate android="true" ids="coordinates_widget"/>* |
 |   | **iOS:** *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → <Translate ios="true" ids="top_widgets_panel"/>/<Translate ios="true" ids="bottom_widgets_panel"/> → <Translate ios="true" ids="coordinates"/>* |
 | Poprzez dotknięcie | Kopiuje współrzędne do schowka. |
-| Format | *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/> (iOS) lub <Translate android="true" ids="configure_profile"/> (Android) → <br/> <Translate ios="true" ids="general_settings_2,units_and_formats,coords_format"/>* |
+| Format | **Android:** *[Menu kontekstowe widżetu](../widgets/configure-screen.md#widget-context-menu) → <Translate android="true" ids="shared_string_settings,navigate_point_format"/>* |
+|   | **iOS:** *[Menu kontekstowe widżetu](../widgets/configure-screen.md#widget-context-menu) → <Translate ios="true" ids="shared_string_settings,coords_format"/>* |
 
 
 ## Informacje GPS   {#gps-info}

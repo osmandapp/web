@@ -1,5 +1,5 @@
 ---
-source-hash: 12859aed31054d27571dc9a0910d7e62a38fcd714e1d7bfee71f8429a0d97b36
+source-hash: b4619639adb2d5e3d6b6f586ec94e6848cf1ff4a970a0e9fc0c20c0320aa4f1e
 sidebar_position: 2
 title:  Przewodniki turystyczne
 ---
@@ -30,13 +30,13 @@ Informacje z Wikivoyage obejmują główne fakty o danym miejscu, transport, atr
 
 <TabItem value="android" label="Android">
 
-![Travel guides view General](@site/static/img/guides/travel_guides_view_android.png)
+![Widok ogólny przewodników turystycznych](@site/static/img/guides/travel_guides_view_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Maps menu iOS](@site/static/img/personal/maps/travel_guides_overview_ios.png)
+![Menu map iOS](@site/static/img/personal/maps/travel_guides_overview_ios.png)
 
 </TabItem>
 
@@ -67,7 +67,7 @@ Artykuły *Przewodników turystycznych* są przechowywane w OsmAnd jako ślady G
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_travel_guides"/>*
 
-![Travel guides download menu](@site/static/img/guides/travel_guides_download.png)
+![Menu pobierania przewodników turystycznych](@site/static/img/guides/travel_guides_download.png)
 
 </TabItem>
 
@@ -75,7 +75,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_tr
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,travel_guides_beta"/>*
 
-![Maps menu iOS](@site/static/img/guides/travel_guides_download_1_ios.png)
+![Menu map iOS](@site/static/img/guides/travel_guides_download_1_ios.png)
 
 </TabItem>
 
@@ -100,13 +100,13 @@ Po otwarciu *Przewodników turystycznych* (*<Translate android="true" ids="share
 
 <TabItem value="android" label="Android">
 
-![Travel guides main screen](@site/static/img/guides/travel_guides_main_screen_1.png) ![Travel guides main screen 2](@site/static/img/guides/travel_guides_main_screen_2.png)
+![Ekran główny przewodników turystycznych](@site/static/img/guides/travel_guides_main_screen_1.png) ![Ekran główny przewodników turystycznych 2](@site/static/img/guides/travel_guides_main_screen_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides main screen](@site/static/img/guides/travel_guides_main_screen_1_ios.webp) ![Travel guides main screen 2](@site/static/img/guides/travel_guides_main_screen_2_ios.webp)
+![Ekran główny przewodników turystycznych](@site/static/img/guides/travel_guides_main_screen_1_ios.webp) ![Ekran główny przewodników turystycznych 2](@site/static/img/guides/travel_guides_main_screen_2_ios.webp)
 
 </TabItem>
 
@@ -125,13 +125,13 @@ Jeśli dotkniesz przycisku *Zakładka*, artykuł zostanie zapisany do późniejs
 
 <TabItem value="android" label="Android">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_search_android.png)
+![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_search_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_search_1_ios.webp)
+![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_search_1_ios.webp)
 
 </TabItem>
 
@@ -155,13 +155,13 @@ Obok każdego wyniku wyszukiwania wymienione są 3 najczęściej używane język
 
 <TabItem value="android" label="Android">
 
-![Travel guides options menu](@site/static/img/guides/travel_guides_options_android.png)
+![Menu opcji przewodników turystycznych](@site/static/img/guides/travel_guides_options_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_options_ios.png)
+![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_options_ios.png)
 
 </TabItem>
 
@@ -171,7 +171,7 @@ W tym menu można dostosować wygląd artykułów podczas pracy w trybie offline
 W menu Opcje można wybrać, czy zapisywać obrazy w przeglądanych artykułach, aby używać ich w trybie offline. Można również wyczyścić istniejącą pamięć podręczną obrazów lub usunąć historię wyszukiwania (działa tylko podczas wyszukiwania w *Przewodnikach turystycznych*).
 
 - &nbsp;**<Translate android="true" ids="wikivoyage_download_pics"/>**. Obrazy w artykułach można pobrać do użytku w trybie offline.  
-- &nbsp;**<Translate android="true" ids="images_cache"/>**. Czyści pamięć podręczną obrazów, aby zwolnić pamięć.
+- &nbsp;**<Translate android="true" ids="images_cache"/>**. Czyści pamięć podręczną obrazów, aby zwolnić pamięć. Pamięć podręczna jest współdzielona z wtyczką Wikipedia, więc jej wyczyszczenie usuwa również zapisane obrazy artykułów z Wikipedii.
 - &nbsp;**<Translate android="true" ids="delete_search_history"/>**. Czyści [historię wyszukiwania](#search).
 
 ## Artykuł podróżniczy {#travel-article}
@@ -180,13 +180,13 @@ W menu Opcje można wybrać, czy zapisywać obrazy w przeglądanych artykułach,
 
 <TabItem value="android" label="Android">
 
-![Travel guides article](@site/static/img/guides/travel_guides_article.png)
+![Artykuł przewodnika turystycznego](@site/static/img/guides/travel_guides_article.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_article_ios.png)
+![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_article_ios.png)
 
 </TabItem>
 
@@ -213,13 +213,13 @@ Na dole ekranu znajdują się przyciski takie jak:
 
 <TabItem value="android" label="Android">
 
-![Travel guides contents menu](@site/static/img/guides/travel_guides_navigation_menu.png)
+![Menu spisu treści przewodnika turystycznego](@site/static/img/guides/travel_guides_navigation_menu.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_navigation_menu_ios.png)
+![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_navigation_menu_ios.png)
 
 </TabItem>
 
@@ -235,13 +235,13 @@ Jeśli dotkniesz strzałki w lewym górnym rogu ekranu, przejdziesz bezpośredni
 
 <TabItem value="android" label="Android">
 
-![Travel guides contents menu](@site/static/img/guides/travel_guides_contents_menu_android.png)
+![Menu spisu treści przewodnika turystycznego](@site/static/img/guides/travel_guides_contents_menu_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_contents_menu_ios.png)
+![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_contents_menu_ios.png)
 
 </TabItem>
 
@@ -265,13 +265,13 @@ Większość *Artykułów przewodników turystycznych* ma tę samą strukturę t
 
 <TabItem value="android" label="Android">
 
-![Travel guides points  menu](@site/static/img/guides/travel_guides_points_on_the_map_2.png) ![Travel guides points menu](@site/static/img/guides/travel_guides_articles_three_dots_point.png)  
+![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_points_on_the_map_2.png) ![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_articles_three_dots_point.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_points_on_the_map_1_ios.png) ![Travel guides search menu](@site/static/img/guides/travel_guides_points_on_the_map_2_ios.png)
+![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_points_on_the_map_1_ios.png) ![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_points_on_the_map_2_ios.png)
 
 </TabItem>
 
@@ -293,12 +293,12 @@ Możesz również *[dodać punkty do mapy](#travel-routes)* w menu *Konfiguruj m
 
 Alternatywnym sposobem przeglądania *Przewodników turystycznych* jest wyświetlanie ich na mapie za pomocą menu *Konfiguruj mapę*. Ta funkcja nie dotyczy możliwości oferowanej przez OsmAnd do korzystania z Wikivoyage, dotyczy ona tylko śladów. Więcej można przeczytać na naszym [blogu](https://osmand.net/blog/routes#generated-travel-routes).
 
-![Travel guides points menu](@site/static/img/guides/travel_guides_travel_routes_path.png) ![Travel guides points menu](@site/static/img/guides/travel_guides_travel_routes_view.png)
+![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_travel_routes_path.png) ![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_travel_routes_view.png)
 
 
 ### Trasy podróży i artykuły na mapie {#travel-routes-and-articles-on-the-map}
 
-![Travel guides points  menu](@site/static/img/guides/travel_guides_articles_routes_on_the_map.png) ![Travel guides points  menu](@site/static/img/guides/travel_guides_articles_routes_context_menu.png)  
+![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_articles_routes_on_the_map.png) ![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_articles_routes_context_menu.png)  
 
 Po włączeniu wyświetlania *Tras podróży* w menu *Konfiguruj mapę*, na mapie pojawią się okręgi w różnych kolorach. Pomarańczowe reprezentują ślady tras, artykuły o trasach i niektóre punkty trasy. Dotknij określonej trasy, artykułu lub punktu, a następnie dotknij przycisku *Pobierz* (&#9047;), a będziesz mógł [zarządzać nimi jako śladem](#manage-as-gpx-track).
 
@@ -315,7 +315,7 @@ https://osmand.net/blog/routes/#generated-travel-routes
 
 ## Zarządzaj jako ślad GPX {#manage-as-gpx-track}
 
-![Travel guides points menu 2](@site/static/img/guides/travel_guides_points_on_the_map.png) ![Travel guides points menu 2](@site/static/img/guides/travel_guides_articles_my_places.png)  
+![Menu punktów przewodnika turystycznego 2](@site/static/img/guides/travel_guides_points_on_the_map.png) ![Menu punktów przewodnika turystycznego 2](@site/static/img/guides/travel_guides_articles_my_places.png)  
 
 Po dodaniu *Przewodników turystycznych* do mapy, *Artykuły podróżnicze* można zapisać jako ślad GPX i zarządzać nimi za pomocą menu *[Moje miejsca](../personal/myplaces.md)* (*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_tracks,icon_group_travel"/>*). Można je wyświetlać na mapie, udostępniać, zmieniać nazwę, umieszczać w innym folderze, eksportować lub usuwać.  
 
@@ -335,13 +335,13 @@ W *[menu kontekstowym śladu](../map/tracks/track-context-menu.md)* pliku GPX mo
 
 <TabItem value="android" label="Android">
 
-![Travel guides combine with Wikipedia 1](@site/static/img/guides/travel_guides_wikipedia_1.png) ![Travel guides combine with Wikipedia 2](@site/static/img/guides/travel_guides_wikipedia_2.png)
+![Przewodniki turystyczne połączone z Wikipedią 1](@site/static/img/guides/travel_guides_wikipedia_1.png) ![Przewodniki turystyczne połączone z Wikipedią 2](@site/static/img/guides/travel_guides_wikipedia_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_wikipedia_1_ios.png)  ![Travel guides search menu](@site/static/img/guides/travel_guides_wikipedia_2_ios.png)
+![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_wikipedia_1_ios.png)  ![Menu wyszukiwania przewodników turystycznych](@site/static/img/guides/travel_guides_wikipedia_2_ios.png)
 
 </TabItem>
 
@@ -351,7 +351,7 @@ W *Artykułach przewodników turystycznych* można znaleźć przydatne informacj
 
 W niektórych przypadkach, *[zakładka Zakładki](#explore-and-bookmark)* OsmAnd zaproponuje pobranie [warstwy mapy Wikipedii](../plugins/wikipedia.md#download-wikipedia-packages), aby przeglądać powiązane artykuły w trybie offline.
 
-![Travel guides download Wikipedia](@site/static/img/guides/travel_guides_wikipedia_download.png)
+![Pobieranie Wikipedii dla przewodników turystycznych](@site/static/img/guides/travel_guides_wikipedia_download.png)
 
 :::info UWAGA
 [Wtyczka Wikipedia](../plugins/wikipedia.md) jest [płatną funkcją](../purchases/index.md) aplikacji OsmAnd.

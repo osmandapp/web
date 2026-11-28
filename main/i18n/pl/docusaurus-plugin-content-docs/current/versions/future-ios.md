@@ -1,5 +1,5 @@
 ---
-source-hash: 229c58068a74b06d3fc63b8f92df8a4ca008fa25b9819b9b8d8243b8790942ed
+source-hash: 767578704635d01030c776c1a29804d758e70785b56523fd818befdf7a58df10
 sidebar_position: 5
 ---
 
@@ -13,7 +13,7 @@ import Translate from '@site/src/components/Translate.js';
 import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.mdx';
 import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
-# iOS 5.4 {#ios-54}
+# iOS 5.5 {#ios-55}
 
 ## Dołącz do wersji Beta {#join-beta}
 
@@ -28,40 +28,29 @@ Wersje beta iOS (TestFlight) są zazwyczaj udostępniane co tydzień (po demo Te
 
 ## Co nowego {#whats-new}
 
-- Zaktualizowano wyszukiwanie o nową zakładkę **[Eksploruj](https://osmand.net/docs/user/map/popular_places#explore-in-search)** z popularnymi miejscami w pobliżu.
-- Nowy eksperymentalny **[Plugin astronomiczny](https://osmand.net/docs/user/plugins/astronomy)** z nakładką astronomiczną pokazującą ścieżki Słońca, planet i gwiazd.
-- Dodano **[edytor palet](https://osmand.net/docs/user/map/tracks/appearance#color-palette-editor)** do tworzenia i dostosowywania schematów kolorów dla tras i terenu.
-- Inteligentniejsza organizacja śladów dzięki **[Inteligentnym folderom](https://osmand.net/docs/user/personal/tracks/smart-folder)** i jaśniejszym statystykom podsumowującym.
-- Bardziej elastyczny **[układ widżetów i przycisków mapy](https://osmand.net/docs/user/widgets/configure-screen#map-screen-layout)**, szczególnie w trybie poziomym.
-- Ulepszono **[Planowanie trasy](https://osmand.net/docs/user/plan-route/create-route)** o wykres wysokości, obliczanie wysokości w trybie offline i parametry trasy.
-- Dodano segmenty podjazdów, zjazdów i płaskie do **[analizy śladu](https://osmand.net/docs/user/map/tracks/track-context-menu#analyze-by-intervals)**.
-
-<!--
-- Last Uphill / Last Downhill mode for **[Trip recording widgets](https://osmand.net/docs/user/plugins/trip-recording#widgets)**, with switching between total and last ascent/descent.
-- Updated **[Distance widget](https://osmand.net/docs/user/plugins/trip-recording#distance-start-stop)** with modes for total distance, last uphill/downhill distance.
-- **[Max Speed widget](https://osmand.net/docs/user/plugins/trip-recording#max-speed--average-slope)** showing maximum speed for the whole trip or for the most recent uphill/downhill section.
-- **[Average Slope widget](https://osmand.net/docs/user/plugins/trip-recording#max-speed--average-slope)** showing the average slope of the latest ascent or descent.
-- *Show track on map* quick action added to the Trip recording widget group.
-- Improvements in route selection and altitude graph integration under the updated rendering scheme.
-- Elevation graph widget for navigation, displaying a compact profile along routes or GPX tracks.
-- **[Popular places](https://osmand.net/docs/user/map/popular_places/)** layer updated with POI source selection and optional image previews on the map.
-- New Explore section in Search with “Popular places nearby” and improved offline/no-data states.
-- Enhanced POI search results with consistent city display, refined layout, and optional thumbnails.
-- Default appearance settings for track folders, allowing new tracks to inherit a unified folder style.
--->
-
+- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** jest bezpłatny dla wszystkich użytkowników i oferuje nowe [ustawienia](https://osmand.net/docs/user/navigation/car-play#settings) orientacji mapy i liczby klatek na sekundę, a ekran główny jest dostępny jednym dotknięciem z menu Nawigacja.
+- **[Darmowa wersja](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** zawiera wszystkie mapy jednego regionu.
+- Nowe **[formaty współrzędnych](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, w tym systemy EPSG, lokalizator Maidenhead i siatka szwajcarska, z formatem podstawowym i listą preferowanych formatów.
+- Osobne **[układy widżetów](https://osmand.net/docs/user/widgets/configure-screen#single-and-separate-layouts)** dla orientacji pionowej i poziomej, a także **[szerokie lub kompaktowe](https://osmand.net/docs/user/widgets/configure-screen#panels-layout)** panele górne i dolne.
+- Konfigurowalny **[wygląd panelu widżetów](https://osmand.net/docs/user/widgets/configure-screen#widget-panel-appearance)** z rozmiarem widżetów, ikonami oraz kolorami tekstu i tła.
+- Nowe ustawienie **[Utrzymuj ekran włączony](https://osmand.net/docs/user/personal/profiles#appearance)** dla każdego profilu: zgodnie z limitem czasu systemu, włączony tylko podczas nawigacji lub zawsze włączony.
+- Etykiety **[warstwic](https://osmand.net/docs/user/plugins/topography#contour-lines)** mogą być skierowane w górę stoku, jak na papierowych mapach topograficznych.
+- Pełne ustawienia wyglądu przy **[zmianie kilku Ulubionych](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** jednocześnie.
+- **[Punkty pośrednie](https://osmand.net/docs/user/navigation/setup/route-details#turn-by-turn-information)** pojawiają się w szczegółach trasy z numerem, nazwą oraz odległością i czasem od startu.
 
 ## Poprawki błędów {#bug-fixes}
 
-- Naprawiono problem, w którym [Inteligentne foldery](https://github.com/osmandapp/OsmAnd-iOS/issues/5358) nie synchronizowały się z OsmAnd Cloud ani nie pojawiały się w eksporcie ustawień.
-- Zaktualizowano [menu kontekstowe Wikipedii](https://github.com/osmandapp/OsmAnd-Issues/issues/3215) z nowym wyglądem i dodano zdjęcia online.
-- Naprawiono brakujące [nazwy POI](https://github.com/osmandapp/OsmAnd-iOS/issues/5253) w menu „Co tu jest”.
-- Naprawiono otwieranie [Przewodników turystycznych](https://github.com/osmandapp/OsmAnd-Issues/issues/3212) z wyników wyszukiwania, aby bezpośrednio wyświetlać artykuł.
-- Dostosowano pozycję sekcji [Zdjęcia online](https://github.com/osmandapp/OsmAnd-iOS/issues/5336) w menu kontekstowym regionu.
+- Naprawiono [problem](https://github.com/osmandapp/OsmAnd-iOS/issues/5696), w którym opróżnienie kosza OsmAnd Cloud przywracało usunięte mapy i Ulubione.
+- Poprawiono [spadek wysokości do 0](https://github.com/osmandapp/OsmAnd-iOS/issues/5526) w śladach nagranych w tle.
+- Rozwiązano [konflikty synchronizacji OsmAnd Cloud](https://github.com/osmandapp/OsmAnd-iOS/issues/5463) po aktualizacji map na kilku urządzeniach.
+- Zapobiegnięto pojawianiu się [Ulubionych z ukrytych folderów](https://github.com/osmandapp/OsmAnd-iOS/issues/5558) w wynikach wyszukiwania.
+- Naprawiono [zamykanie Planowania trasy](https://github.com/osmandapp/OsmAnd-iOS/issues/5947) po dotknięciu śladu na mapie.
+- Poprawiono [czas podróży pieszej](https://github.com/osmandapp/OsmAnd-iOS/issues/5787) wyświetlany dla tras samochodowych po użyciu Dołącz do dróg.
+- Naprawiono [punkty trasy dodane do nagrywanego śladu](https://github.com/osmandapp/OsmAnd-iOS/issues/5893), które nie reagowały na dotknięcia.
+- Zatrzymano [miganie ikony punktu trasy](https://github.com/osmandapp/OsmAnd-iOS/issues/2764) podczas nagrywania śladu.
 
 <!--
-- Faster opening of context menus when tapping POIs, Favorites, tracks and buildings.
-- Correct handling of relation-based POIs on multipolygons.
-- Fixed “null” appearing instead of a city name in POI search results and improved night-mode background consistency.
-- Restored tappable behaviour for fitness, running and canoe routes with shields.
+- Fixed map updates for mappers with Devanagari and Eastern Arabic numerals.
+- Fixed the map zooming out when you add a Quick Action while moving.
+- Fixed KML import creating an empty track.
 -->

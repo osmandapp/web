@@ -1,5 +1,5 @@
 ---
-source-hash: c07d2e93086e78f1bbd8bfeef486d35d111d3a7a1584a0d958e67bda2131fdaa
+source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
 sidebar_position: 3
 title:  Ustawienia globalne
 ---
@@ -208,7 +208,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settin
 
 </Tabs>
 
-Ustawienie **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) lub **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) pozwala wybrać, czy udostępniać anonimowe dane o *Pobranych mapach* i *Odwiedzonych ekranach* (*Android*).  
+Ustawienie **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) lub **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) pozwala wybrać, czy udostępniać anonimowe dane o *Pobranych mapach* i *Odwiedzonych ekranach* (*Android*). W systemie iOS to ustawienie określa również, czy aplikacja wysyła informacje o kampanii Apple Ads, która doprowadziła do instalacji aplikacji.  
 
 :::note
 Dane o Twojej lokalizacji lub miejscach, które przeglądasz na mapie, nie są gromadzone.
@@ -226,7 +226,8 @@ Dane o Twojej lokalizacji lub miejscach, które przeglądasz na mapie, nie są g
 
 - Losowy identyfikator UUID jest używany do pobierania map offline z serwerów OsmAnd w celu kontrolowania racjonalnego wykorzystania zasobów serwera, przewidywania wykorzystania ruchu i dostarczania ogólnych miesięcznych raportów na temat pobierania map.
 - Identyfikator UUID zmienia się co 3 miesiące.  
-- Począwszy od wersji 4.3 OsmAnd, można wyłączyć gromadzenie danych użytkownika podczas korzystania z aplikacji OsmAnd. Wówczas identyfikator UUID nie będzie wysyłany z żadnym żądaniem pobrania.  
+- Począwszy od wersji 4.3 OsmAnd, można wyłączyć gromadzenie danych użytkownika podczas korzystania z aplikacji OsmAnd. Wówczas identyfikator UUID nie będzie wysyłany z żadnym żądaniem pobrania.
+- W przypadku instalacji z Google Play aplikacja wysyła również informacje o kampanii reklamowej, która doprowadziła do instalacji (źródło, medium i nazwę kampanii oraz informację, czy instalacja pochodziła z kliknięcia reklamy), wraz z żądaniami sprawdzania aktualizacji i zakupu. Gdy wysyłanie identyfikatora UUID jest wyłączone, te informacje nie są odczytywane ani wysyłane.
 - Więcej informacji można znaleźć w [Warunkach użytkowania (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier).
 
 

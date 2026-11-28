@@ -1,5 +1,5 @@
 ---
-source-hash: 3d7c0440f81fe7d7c68aa8cdc03f7757d017ff3c9522e4e2e9666eb2f8516db1
+source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
 sidebar_position: 2
 sidebar_label: Konto
 title: Konto OsmAnd
@@ -95,15 +95,15 @@ Więcej informacji o korzystaniu z zakupów na różnych platformach znajdziesz 
 
 ### Synchronizacja w chmurze {#cloud-sync}
 
-Synchronizacja w chmurze pozwala na dostęp do danych zsynchronizowanych z OsmAnd Cloud bezpośrednio na [Portalu map internetowych](https://osmand.net/map/). Po zalogowaniu się za pomocą konta OsmAnd Start lub OsmAnd Pro strona wyświetla Ulubione, Ścieżki i pliki kopii zapasowych, które wcześniej zsynchronizowałeś z aplikacji mobilnej. To prosty sposób na przeglądanie zawartości chmury na większym ekranie i pobieranie kopii zapasowych, kiedy tylko potrzebujesz.
+Synchronizacja w chmurze pozwala na dostęp do danych zsynchronizowanych z OsmAnd Cloud bezpośrednio na [Portalu map internetowych](https://osmand.net/map/). Po zalogowaniu się za pomocą konta OsmAnd Start lub OsmAnd Pro strona wyświetla Ulubione, Ślady i pliki kopii zapasowych, które wcześniej zsynchronizowałeś z aplikacji mobilnej. To prosty sposób na przeglądanie zawartości chmury na większym ekranie i pobieranie kopii zapasowych, kiedy tylko potrzebujesz.
 
 Te elementy stają się widoczne w menu zaraz po zalogowaniu się na stronie. Aby zaktualizować te informacje, musisz zsynchronizować dane z urządzeń za pomocą akcji [Synchronizuj teraz](https://osmand.net/docs/user/personal/osmand-cloud#last-sync) w aplikacji mobilnej.
 
 Dostępność synchronizacji w chmurze zależy od typu konta:
 - [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchronizuje [Ulubione](../web/web-favorites.md) i wyświetla je w sieci.
-- OsmAnd Pro – synchronizuje [Ścieżki](../web/web-tracks.md), Ulubione i [Kopie zapasowe](#my-data), oraz odblokowuje pełny dostęp w sieci do danych chmurowych.
+- OsmAnd Pro – synchronizuje [Ślady](../web/web-tracks.md), Ulubione i [Kopie zapasowe](#my-data), oraz odblokowuje pełny dostęp w sieci do danych chmurowych.
 
-![Ścieżka w wersji internetowej](@site/static/img/web/web_track_start.png) ![Ścieżka w wersji internetowej](@site/static/img/web/web_track_pro.png)
+![Ślad w wersji internetowej](@site/static/img/web/web_track_start.png) ![Ślad w wersji internetowej](@site/static/img/web/web_track_pro.png)
 
 ### OsmAnd Cloud {#osmand-cloud}
 
@@ -123,13 +123,13 @@ Integracja z Garmin Connect jest dostępna tylko dla użytkowników [OsmAnd Pro]
 
 Aby połączyć konto Garmin Connect™, kliknij **Połącz**. Zostaniesz przekierowany na stronę autoryzacji Garmin, gdzie musisz się zalogować i udzielić dostępu do danych Garmin Connect™. Podczas autoryzacji możesz włączyć synchronizację ostatnich aktywności, aby zaimportować dane z ostatnich 30 dni. Aktywności starsze niż 30 dni nie mogą być importowane automatycznie.
 
-Po połączeniu OsmAnd tworzy dedykowany folder Garmin Connect w sekcji [Ścieżki](./web-tracks.md) i rozpoczyna automatyczne importowanie aktywności. Nowe aktywności zarejestrowane w Garmin Connect™ są dodawane do tego folderu bez ręcznego importu. Folder jest również synchronizowany z aplikacjami mobilnymi OsmAnd, gdy włączona jest funkcja [OsmAnd Cloud](../personal/osmand-cloud.md).
+Po połączeniu OsmAnd tworzy dedykowany folder Garmin Connect w sekcji [Ślady](./web-tracks.md) i rozpoczyna automatyczne importowanie aktywności. Nowe aktywności zarejestrowane w Garmin Connect™ są dodawane do tego folderu bez ręcznego importu. Folder jest również synchronizowany z aplikacjami mobilnymi OsmAnd, gdy włączona jest funkcja [OsmAnd Cloud](../personal/osmand-cloud.md).
 
 Menu Garmin Connect zawiera dwie sekcje: **Moje dane** i **Ustawienia**. W sekcji Moje dane możesz wyświetlić liczbę zsynchronizowanych aktywności, otworzyć ostatnio pobraną aktywność lub otworzyć stronę Aktywności Garmin Connect™ za pomocą przycisku **Zobacz w Garmin Connect™**. W sekcji Ustawienia możesz skonfigurować, które typy aktywności mają być synchronizowane za pomocą opcji Aktywności do synchronizacji.
 
 Aktywności są pogrupowane w kategorie takie jak Cycling, Walking & Running, Water Sports oraz Winter & Other Sports. Poszczególne typy aktywności można włączać lub wyłączać. Domyślnie po połączeniu wybrane są wszystkie obsługiwane typy aktywności.
 
-Aby odłączyć konto Garmin Connect™, przejdź do *Ustawienia → Rozłącz* i potwierdź czynność. Wcześniej zaimportowane ścieżki pozostają w folderze Garmin Connect, ale nowe aktywności nie będą już synchronizowane.
+Aby odłączyć konto Garmin Connect™, przejdź do *Ustawienia → Rozłącz* i potwierdź czynność. Wcześniej zaimportowane ślady pozostają w folderze Garmin Connect, ale nowe aktywności nie będą już synchronizowane.
 
 ![Garmin Connect](@site/static/img/web/garmin_connect_new.png) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
 
@@ -144,10 +144,10 @@ Jeśli nie pamiętasz hasła, użyj linku **Nie mam lub zapomniałem hasła** w 
 
 ### Zmiana adresu e-mail {#change-email-address}
 
-Aby zaktualizować adres e-mail,
-Przejdź do *Menu Główne → Konto → E-mail → ⋮ → Zmień e-mail*
+Aby zaktualizować adres e-mail,  
+Przejdź do *Menu Główne → Konto → E-mail → ⋮ → Zmień adres e-mail*
 
-Pojawia się okno dialogowe Zmiana e-mail. Kod weryfikacyjny zostanie wysłany na aktualny adres e-mail. Wprowadź ten kod w polu **Kod z starego e-maila**, podaj nowy adres w **Nowy e-mail**, a następnie wybierz **Dalej**. Z powodów bezpieczeństwa wiadomość potwierdzająca zostanie wysłana na nowy adres e-mail z informacją, że e-mail konta został zaktualizowany.
+Pojawia się okno dialogowe Zmień adres e-mail. Kod weryfikacyjny zostanie wysłany na aktualny adres e-mail. Wprowadź ten kod w polu **Kod ze starego e-maila**, podaj nowy adres w **Nowy adres e-mail**, a następnie wybierz **Dalej**. Drugi kod weryfikacyjny zostanie wysłany na nowy adres e-mail. Wprowadź go w polu **Kod z nowego e-maila** i wybierz **Zakończ**. Gdy kod zostanie zaakceptowany, pojawi się komunikat *Adres e-mail został zmieniony*. Z powodów bezpieczeństwa powiadomienie zostanie również wysłane na poprzedni adres e-mail.
 
 ![Konto w wersji internetowej](@site/static/img/web/web_email_new.png)
 
@@ -159,9 +159,9 @@ Panel Konto OsmAnd zawiera elementy sterujące do zakończenia bieżącej sesji 
 
 Aby się wylogować, otwórz Konto OsmAnd i użyj przycisku **Wyloguj** w prawym górnym rogu panelu (ikona ze strzałką wychodzącą z kwadratu). Wybranie Wyloguj zamyka panel konta i kończy aktywną sesję na stronie internetowej.
 
-Aby usunąć konto, wybierz **Usuń konto** na dole panelu Konto OsmAnd. Pojawia się okno dialogowe potwierdzające z komunikatem *„Czy na pewno chcesz to zrobić?”* i krótkim wyjaśnieniem, że wszystkie dane i szczegóły konta zostaną usunięte z OsmAnd Cloud, a urządzenia drugorzędne stracą dostęp do płatnych funkcji. Kod weryfikacyjny zostanie wysłany na adres e-mail konta. Wprowadź kod w polu Kod z e-maila i wybierz **USUŃ TO KONTO**, aby ukończyć proces. Ta operacja jest trwała i nie może być cofnięta.
+Aby usunąć konto, wybierz **Usuń konto** na dole panelu Konto OsmAnd. Pojawia się okno dialogowe potwierdzające z komunikatem *„Czy na pewno chcesz to zrobić?”* i krótkim wyjaśnieniem, że wszystkie dane i szczegóły konta zostaną usunięte z OsmAnd Cloud, a urządzenia drugorzędne stracą dostęp do płatnych funkcji. Kod weryfikacyjny zostanie wysłany na adres e-mail konta. Wprowadź adres e-mail swojego konta w polu **Twój adres e-mail**. Jeśli pole jest puste lub adres nie pasuje do konta, na którym jesteś zalogowany, pod polem pojawi się błąd i nic nie zostanie wysłane. Wprowadź kod w polu **Kod z e-maila**. Jeśli kod jest nieprawidłowy, pod tym polem pojawi się błąd. Wybierz **USUŃ KONTO**, aby ukończyć proces. Ta operacja jest trwała i nie może być cofnięta.
 
-![Konto w wersji internetowej](@site/static/img/web/web_delete.png)
+![Konto w wersji internetowej](@site/static/img/web/web_delete.webp)
 
 
 ## Powiązane artykuły {#related-articles}
@@ -169,4 +169,4 @@ Aby usunąć konto, wybierz **Usuń konto** na dole panelu Konto OsmAnd. Pojawia
 - [Wprowadzenie](./web-overview.md)
 - [Zakupy wieloplatformowe](../purchases/cross.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)
-- [Ścieżki](./web-tracks.md)
+- [Ślady](./web-tracks.md)

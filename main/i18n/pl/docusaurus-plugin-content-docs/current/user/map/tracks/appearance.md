@@ -103,7 +103,7 @@ Dotknij przycisku + na ekranie Wszystkie kolory. Dostępne są dwa typy palet:
 
 :::info Pro feature
 Tworzenie niestandardowych palet to płatna [funkcja **OsmAnd Pro**](../../purchases/index.md) <ProFeature />.
-::;
+:::
 
 Aby dowiedzieć się więcej o schematach palet kolorów jako formacie danych i ich użyciu w trasach i trasach, zobacz artykuł [Schematy palet kolorów](../../personal/color-palette-schemes.md#tracks-routes).
 
@@ -183,7 +183,7 @@ Przywraca wszystkie **ustawienia wyglądu trasy** do ich wartości domyślnych.
 
 :::tip Purchase
 Wizualizacja trasy 3D to [płatna funkcja](../../purchases/index.md).  
-::;
+:::
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

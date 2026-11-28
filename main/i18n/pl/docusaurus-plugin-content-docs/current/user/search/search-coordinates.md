@@ -1,5 +1,5 @@
 ---
-source-hash: 30ffc7f0d41543a8f54731ed3262469f812497db1848deacdc4b0eb554ec2b26
+source-hash: 19d6ff7c55c3913d09f5ad722d1053eb202a843057869e98633ff5ce9589d713
 sidebar_position: 6
 title:  Wyszukiwanie według współrzędnych
 ---
@@ -43,7 +43,7 @@ OsmAnd zapewnia kilka sposobów dotarcia do *Narzędzia wyszukiwania → [zakła
 
 </Tabs>
 
-Współrzędne można wprowadzać w dowolnym dostępnym formacie, ale znaleziona lokalizacja jest wyświetlana w formacie określonym w *Konfiguruj profil → Ustawienia ogólne → Jednostki i formaty*.
+Współrzędne można wprowadzać w dowolnym dostępnym formacie, ale znaleziona lokalizacja jest wyświetlana w formatach z listy określonej w *Konfiguruj profil → Ustawienia ogólne → Jednostki i formaty*.
 
 - Aby skorzystać z wyszukiwania współrzędnych, można je wpisać w każdym odpowiednim polu osobno, wkleić wcześniej skopiowane współrzędne w pole wyszukiwania lub wprowadzić je w nim. Aplikacja poprosi o wybranie odpowiedniej lokalizacji.
 - Wyszukiwanie według współrzędnych automatycznie konwertuje jeden format współrzędnych na inny, gdy określony format zostanie zmieniony w polu z ich listą.
@@ -115,7 +115,7 @@ Istnieje kilka sposobów wprowadzania współrzędnych do wyszukiwania. Aby skor
 - *Zasady wprowadzania*. Współrzędne składają się ze strefy MGRS, kwadratu i dwóch kolejnych cyfr wskazujących przesunięcia na wschód i północ.
 - *Najczęstsze zastosowanie*. Format MGRS jest szeroko stosowany w nawigacji i komunikacji wojskowej, a także może być przydatny dla entuzjastów outdooru i turystów pieszych.
 
-### Siatka szwajcarska (tylko Android) {#swiss-grid}
+### Siatka szwajcarska {#swiss-grid}
 
 ![Wyszukiwanie według współrzędnych Android](@site/static/img/search/coordinates_search_Swiss_andr.png)  
 
@@ -128,7 +128,7 @@ Istnieje kilka sposobów wprowadzania współrzędnych do wyszukiwania. Aby skor
     - CH1903+ zawiera poprawki uwzględniające przesunięcia współrzędnych spowodowane zmianami ruchów tektonicznych w Szwajcarii.
 - *Najczęstsze zastosowanie*. Formaty Swiss Grid (CH1903) i Swiss Grid (CH1903+) są używane w Szwajcarii do pomiarów geodezyjnych, kartografii, systemów informacji geograficznej oraz w budownictwie i inżynierii. Formaty te zapewniają lokalny system współrzędnych specyficzny dla Szwajcarii.
 
-### System lokalizatora Maidenhead (tylko Android) {#maidenhead-locator-system}
+### System lokalizatora Maidenhead {#maidenhead-locator-system}
 
 ![Wyszukiwanie według współrzędnych Android](@site/static/img/search/coordinates_search_maidenhead.webp)
 
@@ -136,22 +136,41 @@ Istnieje kilka sposobów wprowadzania współrzędnych do wyszukiwania. Aby skor
 - *Zasady wprowadzania*. Współrzędne składają się z naprzemiennych par liter i cyfr. Dłuższe lokalizatory zapewniają większą dokładność pozycyjną.  
 - *Najczęstsze zastosowanie*. System lokalizatora Maidenhead jest szeroko stosowany przez radioamatorów do określania lokalizacji stacji, łączności radiowej i zawodów.
 
-Dla każdego profilu można osobno ustawić inny format współrzędnych. Aby to zrobić, przejdź do *Ustawienia ogólne → [Format współrzędnych](../personal/profiles.md#units--formats)*.
+Dla każdego profilu można osobno ustawić inną listę formatów współrzędnych. Aby to zrobić, przejdź do *Ustawienia ogólne → [Format współrzędnych](../personal/profiles.md#units--formats)*.
 
 
-## Dostosuj format współrzędnych (tylko Android) {#customize-coordinate-format}
+## Dostosuj format współrzędnych {#customize-coordinate-format}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Wyszukiwanie według współrzędnych Android](@site/static/img/search/customising_format.webp) ![Wyszukiwanie według współrzędnych Android](@site/static/img/search/searching_format.webp)
 
 Można dostosować listę formatów współrzędnych dostępnych dla bieżącego profilu.  
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,coordinates_format"/>*
 
-Na tym ekranie można:  
-- Dotknąć przycisku *Edytuj*, aby ustawić podstawowy format współrzędnych, zmienić kolejność lub usunąć formaty współrzędnych.
-- Dotknąć +, aby dodać inny format współrzędnych.
-- Otworzyć menu ⋮, aby przywrócić domyślną listę formatów współrzędnych lub skopiować formaty współrzędnych z innego profilu.
+</TabItem>
 
-Podczas wyszukiwania według współrzędnych można wybrać format współrzędnych z listy Ostatnie lub dotknąć *Wybierz inny format*, aby przeglądać wszystkie dostępne systemy współrzędnych. Można również wyszukiwać według nazwy systemu współrzędnych lub kodu EPSG.
+<TabItem value="ios" label="iOS">
+
+![Wyszukiwanie według współrzędnych iOS](@site/static/img/search/customising_format_ios.webp) ![Wyszukiwanie według współrzędnych iOS](@site/static/img/search/searching_format_ios.webp)
+
+Można dostosować listę formatów współrzędnych dostępnych dla bieżącego profilu.  
+Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,units_and_formats,coords_format"/>*
+
+</TabItem>
+
+</Tabs>
+
+Pierwszy format na liście to format **podstawowy**. Jest on wyświetlany jako pierwszy w [menu kontekstowym mapy](../map/map-context-menu.md) i jest domyślnie używany w [widżetach współrzędnych](../widgets/info-widgets.md#coordinates-widget).
+
+Na tym ekranie można:  
+- Dotknąć przycisku *Edytuj*, aby ustawić podstawowy format współrzędnych, zmienić kolejność lub usunąć formaty współrzędnych. Na liście musi pozostać co najmniej jeden format współrzędnych.
+- Dotknąć +, aby dodać inny format współrzędnych. Na ekranie *Dodaj format* można przeszukać bazę ponad 5000 lokalnych i krajowych kodów EPSG według kraju, nazwy lub identyfikatora. Każdy dodany format pojawia się na końcu listy.
+- Otworzyć menu ⋮, aby przywrócić domyślną listę formatów współrzędnych lub skopiować formaty współrzędnych z innego profilu. 
+
+Podczas wyszukiwania według współrzędnych można wybrać format współrzędnych z listy Ostatnie lub dotknąć *Wybierz inny format*, aby przeglądać wszystkie dostępne systemy współrzędnych. Można również wyszukiwać według nazwy systemu współrzędnych lub kodu EPSG. Lista *Ostatnie* pokazuje 5 ostatnio dodanych formatów. W przypadku formatów EPSG pola współrzędnych to *Easting / X* i *Northing / Y*.
 
 
 <!--

@@ -1,5 +1,5 @@
 ---
-source-hash: 6ab59e8a8e177b3e1c1a06bbd48f1c4d1199ad73025623d89aee58bf02fe8195
+source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
 sidebar_position: 4
 title:  Parametry pojazdu
 ---
@@ -24,7 +24,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
-![Ustawienia nawigacji Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_1_andr.png)
+![Ustawienia nawigacji Android](@site/static/img/navigation/vehicle-parameters_andr.webp)
 
 </TabItem>
 
@@ -40,7 +40,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settin
 
 W celu optymalnego obliczania trasy w OsmAnd należy wziąć pod uwagę następujące parametry pojazdu:
 
-1. Ustaw [*Domyślną prędkość* lub *Prędkości na drogach*](#road-speeds) jako [minimalną i maksymalną prędkość](#road-speeds) pojazdu. Pomoże to aplikacji określić czas potrzebny na pokonanie trasy i pozwoli wybrać najlepszą trasę, biorąc pod uwagę ograniczenia prędkości na różnych odcinkach dróg.
+1. Ustaw [*Domyślną prędkość*](#default-speed) i [*Zakres prędkości*](#speed-range) — minimalną i maksymalną prędkość pojazdu. Pomoże to aplikacji określić czas potrzebny na pokonanie trasy i pozwoli wybrać najlepszą trasę, biorąc pod uwagę ograniczenia prędkości na różnych odcinkach dróg.
 2. Określ [*rodzaj*](#fuel-used-by-motor) paliwa używanego przez silnik. Pozwoli to aplikacji oszacować emisję CO2.
 3. Wprowadź [*pojemność zbiornika*](#fuel-tank-capacity), aby dokładnie śledzić poziom i zużycie paliwa.
 4. Zdefiniuj [*parametry rozmiaru i wagi*](#size-parameters) swojego pojazdu, co pomoże aplikacji obliczyć optymalną trasę i uniknąć przeszkód na drodze wynikających z ograniczeń.
@@ -171,6 +171,7 @@ Parametr **Pojemność zbiornika paliwa** pozwala dokładniej śledzić [poziom 
 
 Ustawienie **Pojemność zbiornika paliwa** jest dostępna tylko w nawigacji opartej na pojazdach. W przypadku typów nawigacji, takich jak *Rower*, *Jazda konna*, *Pieszo* i *Narty*, ten parametr nie jest wyświetlany w Parametrach pojazdu.
 
+
 ## Parametry prędkości
 
 ### Domyślna prędkość {#default-speed}
@@ -179,7 +180,18 @@ Ustawienie **Pojemność zbiornika paliwa** jest dostępna tylko w nawigacji opa
 
 <TabItem value="android" label="Android">
 
-![Ustawienia nawigacji](@site/static/img/navigation/navigation_settings_speeds_andr.png)
+Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,vehicle_parameters,travel_speed"/>*
+
+![Prędkość podróży Android](@site/static/img/navigation/navigation_settings_travel_speed_andr.webp)
+
+Ekran *Prędkość podróży* zawiera ustawienia profilu: *Domyślna prędkość*, *Zakres prędkości* i *Szacowany czas przybycia*. Zmiany są zapisywane natychmiast. Przycisk *Przywróć domyślne* na górnym pasku przywraca domyślne wartości wszystkich ustawień na ekranie.
+
+**Domyślna prędkość** to domyślna prędkość poruszania się dla tego środka transportu ([Domyślne ograniczenia prędkości](https://wiki.openstreetmap.org/wiki/Default_speed_limits)). Dla profili *Pieszo*, *Jazda konna* i *Rower* w małych przyrostach odpowiadających 0,1 km/h (mph) ([Jednostki i formaty](https://osmand.net/docs/user/personal/profiles#units--formats)), a dla pozostałych profili w przyrostach odpowiadających 1 km/h (1 mph). Jest używana:
+- Do oszacowania [czasu trasy](../../widgets/nav-widgets.md#time-to-intermediate), gdy prędkość nie może być określona na podstawie dróg, jak w przypadku [Nawigacji GPX](../setup/gpx-navigation.md), [tras narciarskich](../routing/ski-routing.md), [tras łodzią](../routing/boat-navigation.md), [tras pieszych](../routing/pedestrian-routing.md) i innych podobnych profili.
+- Do określenia, kiedy aktywowane są [komunikaty głosowe](../guidance/voice-navigation.md).
+- Do określenia szacowanego czasu przybycia (ETA) dla znaczników na mapie przy nawigacji w linii prostej, jeśli średnia prędkość nie została jeszcze obliczona.
+
+*Domyślną prędkość* można ustawić tylko w ramach [*Zakresu prędkości*](#speed-range): gdy zawęzisz zakres, *Domyślna prędkość* przesuwa się razem z nim.
 
 </TabItem>
 
@@ -187,34 +199,39 @@ Ustawienie **Pojemność zbiornika paliwa** jest dostępna tylko w nawigacji opa
 
 ![Ustawienia nawigacji](@site/static/img/navigation/navigation_settings_speeds_ios.png)
 
-</TabItem>
-
-</Tabs>  
-
 **Domyślna prędkość** to domyślna prędkość poruszania się dla tego środka transportu ([Domyślne ograniczenia prędkości](https://wiki.openstreetmap.org/wiki/Default_speed_limits)). Dla profili *Pieszo*, *Jazda konna* i *Rower* w małych przyrostach odpowiadających 0,1 km/h (mph) ([Jednostki i formaty](https://osmand.net/docs/user/personal/profiles#units--formats)), a dla pozostałych profili w przyrostach odpowiadających 1 km/h (1 mph). Jest używana:
 - Do oszacowania [czasu trasy](../../widgets/nav-widgets.md#time-to-intermediate), gdy prędkość nie może być określona na podstawie dróg, jak w przypadku [Nawigacji GPX](../setup/gpx-navigation.md), [tras narciarskich](../routing/ski-routing.md), [tras łodzią](../routing/boat-navigation.md), [tras pieszych](../routing/pedestrian-routing.md) i innych podobnych profili.
 - Do określenia, kiedy aktywowane są [komunikaty głosowe](../guidance/voice-navigation.md).
 - Do określenia szacowanego czasu przybycia (ETA) dla znaczników na mapie przy nawigacji w linii prostej, jeśli średnia prędkość nie została jeszcze obliczona.
 
+</TabItem>
+
+</Tabs>
 
 
- Służy do obliczania czasu przybycia i określania optymalnej trasy na podstawie prędkości poruszania się, którą aplikacja uważa za typową. Na przykład samochód, transport publiczny, pieszy lub prędkość ustawiona ręcznie.
+### Zakres prędkości {#speed-range}
+
+<InfoAndroidOnly />
+
+Dla niektórych typów nawigacji można ustawić minimalną i maksymalną dopuszczalną prędkość. Obie wartości ustawia się jednym suwakiem z dwoma uchwytami. Jeśli są ustawione, silnik routingu zakłada, że pojazd lub środek transportu nie będzie poruszał się szybciej niż prędkość maksymalna i nie będzie poruszał się wolniej niż prędkość minimalna. *Zakres prędkości* jest używany zarówno do obliczania trasy, jak i czasu przybycia.
+Na przykład pozwala to na stworzenie trasy **oszczędzającej paliwo**, gdzie zużycie paliwa jest optymalne przy ustawionej **prędkości maksymalnej**, a silnik znajdzie krótszą trasę, omijając dłuższe, ale szybsze drogi.
+
+- **Prędkość minimalna** — ustawia minimalną prędkość jazdy dla wszystkich typów dróg na trasie. Zwiększa priorytet dla dróg o zalecanej prędkości niższej niż prędkość minimalna.
+- **Prędkość maksymalna** — ustawia maksymalną prędkość jazdy i obniża priorytet dla dróg o możliwej prędkości wyższej niż maksymalna.
+
+*Zakres prędkości* nie jest dostępny dla profili z routingiem w linii prostej, na przykład *Samolot*.
 
 
-### Prędkości na drogach {#road-speeds}
+### Szacowany czas przybycia {#estimated-arrival-time}
 
+<InfoAndroidOnly />
 
-![Ustawienia nawigacji](@site/static/img/navigation/navigation_settings_speeds-r_andr.png)
+Ustawienia *Szacowanego czasu przybycia* określają, jak OsmAnd oblicza czas przybycia podczas nawigacji.
 
-Dla niektórych typów nawigacji można ustawić minimalną i maksymalną dopuszczalną prędkość. Jeśli jest ustawiona, silnik routingu zakłada, że pojazd lub środek transportu nie będzie poruszał się szybciej niż limit i nie będzie poruszał się wolniej niż prędkość minimalna. 
-Na przykład, pozwala to na stworzenie trasy **oszczędzającej paliwo**, gdzie zużycie paliwa jest optymalne przy ustawionej **prędkości maksymalnej**, a silnik znajdzie krótszą trasę, omijając dłuższe, ale szybsze drogi.
+- **Dostosuj do mojej prędkości** — domyślnie wyłączone. Gdy ustawienie jest wyłączone, czas przybycia wynika z oczekiwanej prędkości na każdej drodze trasy. Gdy jest włączone, OsmAnd dzieli pozostałą odległość przez Twoją średnią prędkość z wybranego *Interwału*. Liczony jest tylko ruch podczas nawigacji, postoje są pomijane. Tuż po rozpoczęciu nawigacji czas przybycia łączy szacunek trasy z Twoją średnią prędkością, dopóki nie będziesz poruszać się przez cały *Interwał*.
+- **Interwał** — okres, w którym mierzona jest Twoja średnia prędkość, od 15 sekund do 60 minut. Domyślna wartość to 15 minut. Ustawienie jest dostępne, gdy włączona jest opcja *Dostosuj do mojej prędkości*.
 
-- **Prędkość minimalna**  
-    Ustawienie to określa minimalną prędkość jazdy dla wszystkich typów dróg na trasie. Zwiększa priorytet dla dróg o zalecanej prędkości niższej niż prędkość minimalna.  
-- **Prędkość maksymalna**  
-    Ustawienie to określa maksymalną prędkość jazdy i obniża priorytet dla dróg o możliwej prędkości wyższej niż maksymalna.
-
-
+Dostosowany czas przybycia jest wyświetlany w widżetach [*Czas do celu*](../../widgets/nav-widgets.md#time-to-destination) i [*Czas do punktu pośredniego*](../../widgets/nav-widgets.md#time-to-intermediate), w powiadomieniu nawigacyjnym oraz w [Android Auto](../auto-car.md). Czas do następnego zakrętu i komunikaty głosowe pozostają bez zmian.
 
 
 ## Powiązane artykuły {#related-articles}

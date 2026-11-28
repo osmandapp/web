@@ -1,5 +1,5 @@
 ---
-source-hash: 715cc1866e8798c8281f4c91efad6ff24fa2900fae1dcbd29b577e03c5511a04
+source-hash: 5749833ed8004e11c20c4de19dd862afbe945281e8dc7187719f962bcf51fca1
 sidebar_position: 9
 title:  Mapy online
 ---
@@ -34,7 +34,7 @@ Możliwość korzystania z map online jest automatycznie włączona w wersji Osm
 Szczegółowe informacje na temat wizualizacji i dostosowywania map rastrowych można znaleźć w artykule [Mapy rastrowe](../map/raster-maps.md). Jak używać:
 
 1. [Wybierz](../map/raster-maps.md#layers) mapę rastrową jako warstwę *Główną*, *Podkład* lub *Nakładkę*.
-    - [Zmień](../map/raster-maps.md#overlay) parametry warstwy (przezroczystość).
+    - [Zmień](../map/raster-maps.md#overlay) parametry warstwy (widoczność).
 
 2. [Przygotuj / skopiuj](../map/raster-maps.md#preparecopy-maps) mapy rastrowe na urządzenie.
     - [Dodaj nowe źródło mapy rastrowej online](../map/raster-maps.md#add-new-online-source)
@@ -51,7 +51,7 @@ Szczegółowe informacje na temat wizualizacji i dostosowywania map rastrowych m
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,layer_overlay"/> / <Translate android="true" ids="layer_underlay"/>*
 
-![Konfiguracja podkładu / nakładki Android](@site/static/img/plugins/online-maps/config-underlay-overlay-android.png)
+![Konfiguracja podkładu / nakładki Android](@site/static/img/plugins/online-maps/config-underlay-overlay-android.webp)
 
 </TabItem>
 
@@ -59,7 +59,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,la
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder"/>*
 
-![Konfiguracja podkładu / nakładki iOS](@site/static/img/plugins/online-maps/config-underlay-overlay-ios.png)
+![Konfiguracja podkładu / nakładki iOS](@site/static/img/plugins/online-maps/config-underlay-overlay-ios.webp)
 
 </TabItem>
 

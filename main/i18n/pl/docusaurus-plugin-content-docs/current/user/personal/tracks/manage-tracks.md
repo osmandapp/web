@@ -1,5 +1,5 @@
 ---
-source-hash: 21a646047bc3c8d5503776f8551f9275bc2e25b9c61f75a0006ab1cd26152e14
+source-hash: 0a04e7c5b81da2f4a24b1d70406494efb02bf28fb32a1d087fb5772ae29bca04
 sidebar_position: 2
 title:  Zarządzaj trasami
 ---
@@ -74,6 +74,10 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_my
 
 ![Moje miejsca z trasami w systemie Android](@site/static/img/personal/tracks/view_all_tracks_andr.png)
 
+Wszystkie kiedykolwiek nagrane, utworzone lub zaimportowane trasy są automatycznie wyświetlane w folderze [Moje miejsca](../../personal/myplaces.md) w zakładce *Trasy*. Są one uporządkowane według folderów lub wyświetlane na liście pod nimi.
+
+Każda trasa na liście wyświetla nazwę folderu nadrzędnego w drugim wierszu, oddzieloną znakiem `|` (na przykład `Hiking | Tracks`), co ułatwia identyfikację miejsca przechowywania trasy. Dotyczy to [Wyszukiwania](#search), [Folderów inteligentnych](../../personal/tracks/smart-folder.md) oraz [Konfiguruj mapę → Trasy](../../map/tracks/index.md#configure-map).
+
 </TabItem>
 
 <TabItem value="ios" label="iOS">
@@ -82,13 +86,15 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_my_pla
 
 ![Moje miejsca z trasami w systemie iOS](@site/static/img/personal/tracks/my_places_tracks_menu_1_ios.webp)
 
+Wszystkie kiedykolwiek nagrane, utworzone lub zaimportowane trasy są automatycznie wyświetlane w folderze [Moje miejsca](../../personal/myplaces.md) w zakładce *Trasy*. Są one uporządkowane według folderów lub wyświetlane na liście pod nimi.
+
+Każda trasa na liście wyświetla nazwę folderu nadrzędnego w drugim wierszu, oddzieloną znakiem `|` (na przykład `Hiking | Tracks`), co ułatwia identyfikację miejsca przechowywania trasy. Dotyczy to [Wyszukiwania](#search), [Folderów inteligentnych](../../personal/tracks/smart-folder.md) oraz [Konfiguruj mapę → Trasy](../../map/tracks/index.md#configure-map).
+
+**Uwaga:** Gdy OsmAnd oblicza statystyki tras, na przykład po jednoczesnym dodaniu wielu tras, na górze listy wyświetlany jest wiersz *<Translate ios="true" ids="tracks_stats_are_being_calculated"/>* z kołem postępu. Wszystkie trasy są wyświetlane od razu, a ich statystyki pojawiają się w miarę postępu obliczeń. Podczas obliczeń możesz otworzyć, zmienić nazwę, przenieść, udostępnić lub usunąć dowolną trasę. Wiersz znika po obliczeniu wszystkich statystyk.
+
 </TabItem>
 
 </Tabs>
-
-Wszystkie kiedykolwiek nagrane, utworzone lub zaimportowane trasy są automatycznie wyświetlane w folderze [Moje miejsca](../../personal/myplaces.md) w zakładce *Trasy*. Są one uporządkowane według folderów lub wyświetlane na liście pod nimi.
-
-Każda trasa na liście wyświetla nazwę folderu nadrzędnego w drugim wierszu, oddzieloną znakiem `|` (na przykład `Wędrówki | Trasy`), co ułatwia identyfikację miejsca przechowywania trasy. Dotyczy to [Wyszukiwania](#search), [Folderów inteligentnych](../../personal/tracks/smart-folder.md) oraz [Konfiguruj mapę → Trasy](../../map/tracks/index.md#configure-map).
 
 
 ### Menu trasy {#track-menu}
@@ -217,13 +223,13 @@ Po dokonaniu wyboru dostępne są następujące kroki:
 
 <TabItem value="android" label="Android">
 
-![Funkcja sortowania tras w Moich miejscach Android](@site/static/img/personal/tracks/my_places_tracks_sort_by_andr.png)  
+![Funkcja sortowania tras w Moich miejscach Android](@site/static/img/personal/tracks/my_places_tracks_sort_by_andr.webp)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Funkcja sortowania tras w Moich miejscach iOS](@site/static/img/personal/tracks/my_places_tracks_sort_by_2_ios.webp)
+![Funkcja sortowania tras w Moich miejscach iOS](@site/static/img/personal/tracks/my_places_tracks_sort_by_3_ios.webp)
 
 </TabItem>
 
@@ -233,7 +239,8 @@ OsmAnd oferuje łatwy sposób sortowania tras, pomagając w zarządzaniu dużą 
 
 ***Opcje sortowania:***
 
-- **Najbliższe** — Pokazuje trasy najbliższe Twojej bieżącej lokalizacji.
+- **Najbliższe bieżącej lokalizacji** — Pokazuje trasy najbliższe Twojej bieżącej lokalizacji.
+- **Najbliższe środka mapy** — Pokazuje trasy najbliższe bieżącemu środkowi mapy. Przy każdej trasie wyświetlana jest odległość oraz pomarańczowa strzałka kierunku wskazująca od środka mapy.
 - **Ostatnio zmodyfikowane** — Wyświetla trasy posortowane według daty ostatniej modyfikacji.
 - **Nazwa: A - Z** — Układa trasy alfabetycznie od A do Z.
 - **Nazwa: Z - A** — Układa trasy alfabetycznie od Z do A.
@@ -275,7 +282,7 @@ Wybrana opcja sortowania jest stosowana nie tylko do bieżącego podfolderu, ale
 
 Dotknij *menu z trzema kropkami* w polu folderu, aby **otworzyć** menu folderu.
 
-![import multitrack](@site/static/img/personal/tracks/tracks_folder_menu.png)
+![Menu folderu tras](@site/static/img/personal/tracks/tracks_folder_menu.png)
 
 </TabItem>
 
@@ -311,7 +318,7 @@ Menu folderu tras pozwala przeglądać, zmieniać nazwy, eksportować i zarządz
 
 Przejdź do: *zakładka <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_tracks"/>*
 
-![Moje miejsca z trasami w systemie Android](@site/static/img/personal/tracks/dashboard_andr.png)
+![Moje miejsca z trasami w systemie Android](@site/static/img/personal/tracks/dashboard_andr.webp)
 
 </TabItem>
 
@@ -325,14 +332,14 @@ Przejdź do: *zakładka <Translate ios="true" ids="shared_string_menu,shared_str
 
 </Tabs>
 
-Na dole listy w zakładce *Trasy* oraz pod listą tras **w każdym z Twoich folderów** znajduje się sekcja informacyjna, która pozwala na przeglądanie ogólnych statystyk podsumowujących dla tras w wybranym folderze. Wszystkie wartości są wyświetlane w wybranych przez Ciebie [jednostkach](../../personal/profiles.md#units--formats).
+Na dole listy w zakładce *Trasy* oraz pod listą tras w folderze znajduje się sekcja informacyjna, która pozwala na przeglądanie ogólnych statystyk podsumowujących dla tras w wybranym folderze. W systemie Android sekcja jest wyświetlana tylko wtedy, gdy folder lub jego podfoldery zawierają co najmniej jedną trasę. Wszystkie wartości są wyświetlane w wybranych przez Ciebie [jednostkach](../../personal/profiles.md#units--formats).
 
 - *Liczba **Tras** w folderze* — Wyświetla liczbę tras zawartych w wybranym folderze.
 - *Całkowita suma* **Dystansów** — Wyświetlana jest całkowita długość wszystkich tras w wybranym folderze, mierzona w wybranych przez Ciebie jednostkach.
 - *Suma* **Wzniesień** — Dane wskazują całkowite przewyższenie na wszystkich trasach w wybranym folderze.
 - *Suma* **Spadków** — Ten parametr to suma spadków pionowych na wszystkich trasach w wybranym folderze.
 - *Suma* **Czasu trwania** *czasu* — Wyświetla całkowity czas potrzebny na pokonanie wszystkich tras w wybranym folderze.
-- *Całkowity **Rozmiar** pobranych plików w MB* — Całkowity rozmiar pobranych plików w megabajtach pokazuje, ile miejsca zajmują wszystkie trasy w wybranym folderze na Twoim urządzeniu.
+- *Całkowity* **Rozmiar** — Całkowity rozmiar wszystkich plików tras w wybranym folderze, który pokazuje, ile miejsca zajmują na Twoim urządzeniu.
 
 
 ### Działania w folderze {#folder-actions}
@@ -436,7 +443,7 @@ Narzędzie importu pozwala na dodawanie tras z zewnętrznych plików do nawigacj
 
 <TabItem value="android" label="Android">
 
-![import multitrack](@site/static/img/personal/tracks/import_multitrack.png) ![import multitrack](@site/static/img/personal/tracks/import_multitrack_1.png)
+![Import wielu tras](@site/static/img/personal/tracks/import_multitrack.png) ![Import wielu tras](@site/static/img/personal/tracks/import_multitrack_1.png)
 
 </TabItem>
 
@@ -444,7 +451,7 @@ Narzędzie importu pozwala na dodawanie tras z zewnętrznych plików do nawigacj
 
 | Eksportuj | Importuj |
 |:------------|:---------------|
-| ![import multitrack](@site/static/img/personal/tracks/import_gpx_ios_1.png) <details><summary> Eksportuj </summary> ![import multitrack](@site/static/img/personal/tracks/import_gpx_ios.png) </details> | ![import multitrack](@site/static/img/personal/tracks/import_gpx_ios_3.png) <details><summary> Eksportuj </summary> ![import multitrack](@site/static/img/personal/tracks/import_gpx_ios_2.png) </details> |
+| ![Import wielu tras](@site/static/img/personal/tracks/import_gpx_ios_1.png) <details><summary> Eksportuj </summary> ![Import wielu tras](@site/static/img/personal/tracks/import_gpx_ios.png) </details> | ![Import wielu tras](@site/static/img/personal/tracks/import_gpx_ios_3.png) <details><summary> Eksportuj </summary> ![Import wielu tras](@site/static/img/personal/tracks/import_gpx_ios_2.png) </details> |
 
 <!--
 <table class="blogimage">

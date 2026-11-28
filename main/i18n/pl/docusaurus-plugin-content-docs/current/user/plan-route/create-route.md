@@ -1,5 +1,5 @@
 ---
-source-hash: 0c391d35a3129ebecc88e3b06164672e3d2eb1e956124269d90ae604b5ee4b32
+source-hash: 2a64e0aeff55cd96db9ba2213903853f49b98bb5accbd0b25bd10e61fe1c29aa
 sidebar_position: 1
 title:  Planowanie trasy
 ---
@@ -17,21 +17,27 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Przegląd {#overview}
 
-Narzędzie **Planowanie trasy** (*Menu → Planowanie trasy*) to zaawansowana funkcja aplikacji OsmAnd, która pozwala na [tworzenie nowych tras](#create-new-route) jako śladów GPX, [edycję i dodawanie nowych segmentów](#segments) do już zapisanych śladów, [mierzenie odległości](#distance-measurement) na mapie oraz [dołączanie śladu](#attach-track-to-roads) do najbliższej dostępnej drogi przy użyciu różnych profili nawigacyjnych. Funkcja ta została zaprojektowana do pracy w *trybie offline*.
-
-Trasa składa się z zestawu segmentów pomiędzy określonymi punktami. Segmenty mogą być liniami prostymi lub trasami dostosowanymi do wybranego profilu. Trasę można zapisać jako plik GPX w celu późniejszego importu, edycji i [nawigacji](../navigation/setup/gpx-navigation.md).
-
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
 ![Planowanie trasy android](@site/static/img/plan-route/plan_route_overview_andr.png)
 
+Narzędzie **Planowanie trasy** (*Menu → Planowanie trasy*) to zaawansowana funkcja aplikacji OsmAnd, która pozwala na [tworzenie nowych tras](#create-new-route) jako śladów GPX, [edycję i dodawanie nowych segmentów](#segments) do już zapisanych śladów, [mierzenie odległości](#distance-measurement) na mapie oraz [dołączanie śladu](#attach-track-to-roads) do najbliższej dostępnej drogi przy użyciu różnych profili nawigacyjnych. Funkcja ta została zaprojektowana do pracy w *trybie offline*.
+
+Trasa składa się z zestawu segmentów pomiędzy określonymi punktami. Segmenty mogą być liniami prostymi lub trasami dostosowanymi do wybranego profilu. Trasę można zapisać jako plik GPX w celu późniejszego importu, edycji i [nawigacji](../navigation/setup/gpx-navigation.md).
+
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
 ![Planowanie trasy ios](@site/static/img/plan-route/plan_route_overview_ios.webp)
+
+Narzędzie **Planowanie trasy** (*Menu → Planowanie trasy*) to zaawansowana funkcja aplikacji OsmAnd, która pozwala na [tworzenie nowych tras](#create-new-route) jako śladów GPX, [edycję i dodawanie nowych segmentów](#segments) do już zapisanych śladów, [mierzenie odległości](#distance-measurement) na mapie oraz [dołączanie śladu](#attach-track-to-roads) do najbliższej dostępnej drogi przy użyciu różnych profili nawigacyjnych. Funkcja ta została zaprojektowana do pracy w *trybie offline*.
+
+Trasa składa się z zestawu segmentów pomiędzy określonymi punktami. Segmenty mogą być liniami prostymi lub trasami dostosowanymi do wybranego profilu. Trasę można zapisać jako plik GPX w celu późniejszego importu, edycji i [nawigacji](../navigation/setup/gpx-navigation.md).
+
+**Uwaga:** Na iPadzie i Macu oraz na iPhonie w orientacji poziomej panel *Planowanie trasy* otwiera się po lewej stronie ekranu na pełną wysokość, a przyciski *+ POI*, *Cofnij*, *Ponów* i *Route +* znajdują się na mapie. Na iPhonie w orientacji pionowej oraz w wąskich oknach iPada, takich jak Split View lub Slide Over, panel otwiera się u dołu ekranu.
 
 </TabItem>
 
@@ -207,7 +213,7 @@ Możesz także dodać punkt pośredni bezpośrednio z mapy, dotykając POI lub U
 
 ![Planowanie trasy ios](@site/static/img/plan-route/plan_route_points_list_ios.webp)
 
-Aby zmierzyć odległość lub zaplanować podróż, dodawaj punkty w lokalizacji *Wskaźnika* jeden po drugim i dotykaj przycisku *Route +*. Uzyskując dostęp do **listy punktów** poniżej, możesz zmieniać kolejność punktów, usuwać je lub uzyskać dostęp do [menu kontekstowego](#point-context-menu) danego punktu.
+Aby zmierzyć odległość lub zaplanować podróż, dodawaj punkty w lokalizacji *Wskaźnika* jeden po drugim i dotykaj przycisku *Route +*. Uzyskując dostęp do **listy punktów** w panelu *Planowanie trasy*, możesz zmieniać kolejność punktów, usuwać je lub uzyskać dostęp do [menu kontekstowego](#point-context-menu) danego punktu. Punkt można przeciągać tylko w obrębie jego [sekcji](#multimodal-routes), czyli wśród punktów osiąganych tym samym typem trasy.
 
 </TabItem>
 
@@ -308,11 +314,11 @@ W zakładce Trasa każdy segment jest wyświetlany wraz z jego typem trasy i odl
 Możesz zarządzać segmentem za pomocą menu z trzema kropkami:
 - **Zmień typ trasy** — dostępne dla segmentu z jednym typem trasy. Otwiera Trasa między punktami, w którym możesz wybrać inny typ trasy.
 - **Ustaw pojedynczy typ trasy** — dostępne, gdy segment zawiera wiele sekcji z różnymi typami trasy. Otwiera Trasa między punktami, w którym możesz zastosować jeden typ trasy do segmentu. Cały segment zostanie przeliczony przy użyciu wybranego typu nawigacji.
-- **Sortuj** — ręcznie zmień kolejność punktów trasy lub użyj Sortuj door-to-door, aby zmienić ich kolejność w celu zminimalizowania całkowitej odległości podróży.
+- **Sortuj** — ręcznie zmień kolejność punktów trasy lub użyj Sortuj door-to-door, aby zmienić ich kolejność w celu zminimalizowania całkowitej odległości podróży. W segmencie z kilkoma sekcjami punkty są sortowane w obrębie każdej sekcji.
 - **Zapisz jako…** — zapisz segment jako osobny plik.
 - **Usuń segment** — usuń segment.
 
-Aby utworzyć nowy, niepołączony segment, dotknij *Rozpocznij nowy segment* u dołu zakładki Trasa. Aby kontynuować bieżący segment z innym typem nawigacji, dotknij *Kontynuuj z innym typem* pod ostatnim segmentem, a następnie wybierz typ nawigacji dla następnej sekcji.
+Aby utworzyć nowy, niepołączony segment, dotknij *Rozpocznij nowy segment* u dołu zakładki Trasa. Aby kontynuować bieżący segment z innym typem nawigacji, dotknij *Kontynuuj z innym typem* pod ostatnim segmentem, a następnie wybierz typ nawigacji dla następnej sekcji. Wybrany typ jest wyświetlany w tym wierszu jako *Następny: …*, a nowa sekcja zaczyna się od kolejnego dodanego punktu.
 
 Segment można podzielić na [sekcje](#multimodal-routes), gdy dla różnych części segmentu używane są różne typy trasy. Każda sekcja wyświetla swój typ trasy i odległość.
 

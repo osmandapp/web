@@ -1,5 +1,5 @@
 ---
-source-hash: 26310b5387d94c669aae27cba7406330850ca09a7b6238073df255b366a97c99
+source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
 sidebar_position: 1
 title:  Konfiguracja ekranu
 ---
@@ -27,7 +27,7 @@ Możesz:
 - Organizować widżety w panelach (górnym, dolnym, lewym, prawym, środkowym).
 - Tworzyć wiele **stron** w panelach bocznych, wybierać rozmiar widżetów.
 - Wybierać wysokość wiersza i przełączać ikony widżetów.
-- Na Androidzie dostosowywać [wygląd panelu widżetów](#widget-panel-appearance).
+- Dostosowywać [wygląd panelu widżetów](#widget-panel-appearance).
 
 Wszystkie widżety są [zależne od profilu](../personal/profiles.md) — każdy profil ma swój własny układ, kolejność, widoczność i ustawienia.
 
@@ -38,7 +38,7 @@ Wszystkie widżety są [zależne od profilu](../personal/profiles.md) — każdy
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_overview.webp)  ![Configure screen menu](@site/static/img/widgets/configure_screen_overview_2.webp)  
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_overview.webp)  ![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_overview_2.webp)  
 
 </TabItem>
 
@@ -46,7 +46,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_confi
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_overview_ios_1.png)  
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_overview_ios.webp)  
 
 </TabItem>
 
@@ -61,7 +61,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_confi
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/>*  
 
-![Configure screen](@site/static/img/widgets/configure_screen_andr.png)
+![Konfiguracja ekranu](@site/static/img/widgets/configure_screen_andr.png)
 
 </TabItem>
 
@@ -69,7 +69,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_confi
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/>*  
 
-![Configure screen](@site/static/img/widgets/configure_screen_ios.png)
+![Konfiguracja ekranu](@site/static/img/widgets/configure_screen_ios.png)
 
 </TabItem>
 
@@ -95,13 +95,13 @@ Każdy panel obsługuje różne zachowania układu:
 
 <TabItem value="android" label="Android">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_panels_andr.png)
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_widgets_panels_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_panels_ios.png)
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_widgets_panels_ios.png)
 
 </TabItem>
 
@@ -230,13 +230,13 @@ Każdy panel obsługuje różne zachowania układu:
 
 <TabItem value="android" label="Android">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_rows_1_andr.png)  ![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_rows_andr.png)
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_widgets_rows_1_andr.png)  ![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_widgets_rows_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_rows_1_ios.png)  ![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_rows_ios.png) 
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_widgets_rows_1_ios.png)  ![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_widgets_rows_ios.png) 
 
 </TabItem>
 
@@ -272,13 +272,13 @@ Tryb ten pozwala na dodanie **więcej niż jednego widżetu w jednym wierszu** n
 
 <TabItem value="android" label="Android">  
 
-![Widget stroke Android](@site/static/img/widgets/simple_widgets_andr.png) 
+![Obrys widżetu Android](@site/static/img/widgets/simple_widgets_andr.png) 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Widget stroke IOS](@site/static/img/widgets/simple_widgets_ios.png) 
+![Obrys widżetu iOS](@site/static/img/widgets/simple_widgets_ios.png) 
 
 </TabItem>
 
@@ -293,7 +293,7 @@ Tryb ten pozwala na dodanie **więcej niż jednego widżetu w jednym wierszu** n
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate android="true" ids="map_widget_left"/> → Edytuj → Dodaj stronę*  
 
-![Widget page](@site/static/img/widgets/widget_page_1_andr.png) ![Widget page](@site/static/img/widgets/widget_page_2_andr.png)
+![Strona widżetu](@site/static/img/widgets/widget_page_1_andr.png) ![Strona widżetu](@site/static/img/widgets/widget_page_2_andr.png)
 
 </TabItem>
 
@@ -301,7 +301,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appear
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate ios="true" ids="map_widget_left"/> → Edytuj → Dodaj stronę*
 
-![Widget page](@site/static/img/widgets/widget_page_1_ios.png) ![Widget page](@site/static/img/widgets/widget_page_2_ios.png)  
+![Strona widżetu](@site/static/img/widgets/widget_page_1_ios.png) ![Strona widżetu](@site/static/img/widgets/widget_page_2_ios.png)  
 
 </TabItem>
 
@@ -318,7 +318,7 @@ Widżety w prawym i lewym panelu można grupować w **Strony**. Funkcja **Tryb s
 
 ## Ustawienia widżetu {#widget-settings}
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_settings_1_andr.png)   ![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_settings_2_andr.png)
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_widgets_settings_1_andr.png)   ![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_widgets_settings_2_andr.png)
 
 Te ustawienia dotyczą tylko wybranego widżetu.
 
@@ -360,11 +360,27 @@ Te ustawienia dotyczą tylko wybranego widżetu.
     - Przełącz na pozycję Wyłączone w polu *Pokaż ikonę*.
 
 
-## Wygląd panelu widżetów (tylko Android) {#widget-panel-appearance}
+## Wygląd panelu widżetów {#widget-panel-appearance}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_appearance"/>*
 
-![Widget Panel Appearance](@site/static/img/widgets/widget_appearance.webp) ![Widget Panel Appearance](@site/static/img/widgets/widget_appearance_2.webp)
+![Wygląd panelu widżetów](@site/static/img/widgets/widget_appearance.webp) ![Wygląd panelu widżetów](@site/static/img/widgets/widget_appearance_2.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_appearance"/>*
+
+![Wygląd panelu widżetów](@site/static/img/widgets/widget_appearance_ios.webp) ![Wygląd panelu widżetów](@site/static/img/widgets/widget_appearance_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 Ustawienia wyglądu pozwalają dostosować wygląd wszystkich widżetów w wybranym panelu. Każdy panel (*Górny*, *Dolny*, *Lewy*, *Prawy*) ma własne ustawienia wyglądu.
 
@@ -374,13 +390,13 @@ Ustawienia wyglądu pozwalają dostosować wygląd wszystkich widżetów w wybra
 
 3. **Kolor tekstu**. Zmienia kolor głównego tekstu widżetu. Dostępne opcje: *Domyślny*, *Automatyczny*, *Niestandardowy*. Gdy wybrano **Niestandardowy**, możesz skonfigurować oddzielne kolory dla trybów **Dzień** i **Noc**. Podgląd na żywo wyświetla wybrane kolory przed ich zastosowaniem.
 
-:::tip Zakup
-Niestandardowe kolory widżetów to [funkcja płatna](../purchases/index.md).  
-:::
-
 4. **Kolor tekstu dodatkowego**. Zmienia kolor nazw widżetów i jednostek. Dostępne opcje: *Domyślny*, *Automatyczny*, *Niestandardowy*.
 
 5. **Kolor tła**. Zmienia kolor tła widżetów w wybranym panelu. Dostępne opcje: *Domyślny*, *Przezroczysty*, *Niestandardowy*.
+
+:::tip Zakup
+Niestandardowy kolor tła to [funkcja płatna](../purchases/index.md).  
+:::
 
 6. **Podgląd**. Obszar podglądu pokazuje, jak będą wyglądać widżety z aktualnie wybranymi ustawieniami wyglądu.
 
@@ -389,6 +405,11 @@ Niestandardowe kolory widżetów to [funkcja płatna](../purchases/index.md).
     - Dotknij menu ⋮ w prawym górnym rogu.
     - Wybierz Kopiuj z.
     - Wybierz jedną z następujących opcji: *Inny profil* lub *Jeden z pozostałych paneli*.
+
+8. **Przywróć domyślne**. Przywraca wszystkie ustawienia wyglądu wybranego panelu do wartości domyślnych.
+
+    - *Android*. Dotknij ikony resetowania w prawym górnym rogu.
+    - *iOS*. Dotknij *Przywróć domyślne* u dołu ekranu i potwierdź akcję.
 
 
 ## Dostosowywanie paneli {#panels-customization}
@@ -399,13 +420,13 @@ Niestandardowe kolory widżetów to [funkcja płatna](../purchases/index.md).
 
 <TabItem value="android" label="Android">  
 
-![Widget context menu](@site/static/img/widgets/widget_context_menu_andr_new.png)
+![Menu kontekstowe widżetu](@site/static/img/widgets/widget_context_menu_andr_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Widget context menu](@site/static/img/widgets/widget_context_menu_ios_new.png)
+![Menu kontekstowe widżetu](@site/static/img/widgets/widget_context_menu_ios_new.png)
 
 </TabItem>
 
@@ -442,7 +463,7 @@ Niestandardowe kolory widżetów to [funkcja płatna](../purchases/index.md).
 
 *Menu OsmAnd → Konfiguracja ekranu → Widżety → Panel*  
 
-![Widget dublicate](@site/static/img/widgets/widget_dublicate.png)  
+![Duplikat widżetu](@site/static/img/widgets/widget_dublicate.png)  
 
 OsmAnd pozwala na dodawanie wielu instancji tego samego widżetu do różnych paneli lub stron. Ta funkcja jest szczególnie przydatna, gdy potrzebujesz spójnych informacji w różnych widokach lub profilach.  
 
@@ -461,13 +482,13 @@ OsmAnd pozwala na dodawanie wielu instancji tego samego widżetu do różnych pa
 
 <TabItem value="android" label="Android">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_remove_andr.png)
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_remove_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_remove_ios.png) 
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_remove_ios.png) 
 
 </TabItem>
 
@@ -490,19 +511,41 @@ Możesz zmieniać układ lub usuwać widżety z ekranu aplikacji za pomocą tryb
 
 ## Układ ekranu mapy {#map-screen-layout}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
 
-![Map Screen Layout](@site/static/img/widgets/map_screen_layout_1.png) ![Map Screen Layout](@site/static/img/widgets/map_screen_layout_2.png)
+<TabItem value="android" label="Android">  
+
+Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*
+
+![Układ ekranu mapy](@site/static/img/widgets/map_screen_layout_1.png) ![Układ ekranu mapy](@site/static/img/widgets/map_screen_layout_2.png)
 
 Ustawienie **Układ ekranu mapy** pozwala kontrolować, jak panele widżetów są rozmieszczone na ekranie mapy. Pomaga zapobiegać nakładaniu się widżetów i przycisków oraz poprawia wykorzystanie przestrzeni na ekranie, zwłaszcza podczas przełączania między orientacjami pionową a poziomą.
 
 Możesz otworzyć ustawienia układu ekranu mapy z menu Konfiguracja ekranu, bezpośrednio z akcji na ekranie lub za pośrednictwem menu z trzema kropkami.
 
-### Pojedynczy i oddzielne układy {#single-and-separate-layouts}
+</TabItem>
 
-![Map Screen Layout](@site/static/img/widgets/screen_layout_single.png) ![Map Screen Layout](@site/static/img/widgets/screen_layout_separate.png)
+<TabItem value="ios" label="iOS"> 
+
+Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/>*
+
+![Układ ekranu mapy](@site/static/img/widgets/map_screen_layout_ios.webp) ![Układ ekranu mapy](@site/static/img/widgets/map_screen_layout_ios_2.webp) 
+
+Ustawienia układu ekranu mapy pozwalają kontrolować, jak panele widżetów są rozmieszczone na ekranie mapy w orientacji **<Translate ios="true" ids="map_orientation_portrait"/>** i **<Translate ios="true" ids="map_orientation_landscape"/>**. Aby wybrać, jak orientacje współdzielą elementy ekranu, dotknij **⋮** i wybierz **<Translate ios="true" ids="screen_elements"/>**.
+
+</TabItem>
+
+</Tabs>
+
+### Pojedynczy i oddzielne układy / Elementy ekranu {#single-and-separate-layouts}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → ⋮ → <Translate android="true" ids="map_screen_layout"/>*
+
+![Układ ekranu mapy](@site/static/img/widgets/screen_layout_single.png) ![Układ ekranu mapy](@site/static/img/widgets/screen_layout_separate.png)
 
 OsmAnd obsługuje dwa tryby układu dla ekranu mapy:
 - **<Translate android="true" ids="single_layout"/>** – używa tego samego układu widżetów dla wszystkich orientacji ekranu. Ta opcja jest wybrona domyślnie.
@@ -510,9 +553,35 @@ OsmAnd obsługuje dwa tryby układu dla ekranu mapy:
 
 Gdy włączone są oddzielne układy, zmiany wprowadzone w jednej orientacji nie wpływają na drugą. Jest to przydatne, jeśli chcesz zoptymalizować ekran mapy w różny sposób dla użytku w orientacji pionowej i poziomej.
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → ⋮ → <Translate ios="true" ids="screen_elements"/>*
+
+![Układ ekranu mapy](@site/static/img/widgets/screen_shared.webp) ![Układ ekranu mapy](@site/static/img/widgets/screen_independent.webp)
+
+Ustawienie **<Translate ios="true" ids="screen_elements"/>** określa, czy orientacje **<Translate ios="true" ids="map_orientation_portrait"/>** i **<Translate ios="true" ids="map_orientation_landscape"/>** używają tych samych elementów ekranu, czy niezależnych zestawów:
+
+- **<Translate ios="true" ids="screen_elements_shared"/>** – orientacja pozioma używa tych samych elementów ekranu co pionowa. Zmiany w jednej orientacji dotyczą obu. Ta opcja jest wybrana domyślnie.
+- **<Translate ios="true" ids="screen_elements_independent"/>** – orientacje pionowa i pozioma mają niezależne zestawy elementów ekranu. Zmiany wprowadzone w jednej orientacji nie wpływają na drugą.
+
+Dotknij **✓**, aby zastosować wybraną opcję.
+
+Gdy wybrano **<Translate ios="true" ids="screen_elements_independent"/>**, panele widżetów i wygląd paneli widżetów są konfigurowane oddzielnie dla każdej orientacji.
+
+</TabItem>
+
+</Tabs>
+
+
 ### Zakładki pionowa i pozioma {#portrait-and-landscape-tabs}
 
-![Map Screen Layout](@site/static/img/widgets/screen_layout_tabs.png)
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Układ ekranu mapy](@site/static/img/widgets/screen_layout_tabs.png)
 
 Gdy włączone są oddzielne układy, w menu Konfiguracja ekranu dostępne stają się dwie zakładki: **Pionowa** i **Pozioma**. Każda zakładka reprezentuje niezależny układ dla odpowiadającej orientacji ekranu. Możesz przełączać się między zakładkami, dotykając ich.
 
@@ -522,11 +591,43 @@ Możesz kopizować układ między orientacjami. Aby uzyskać dostęp do tych akc
 
 Kopiowana jest tylko lista widżetów, a operacja dotyczy tego samego profilu.
 
-![Map Screen Layout](@site/static/img/widgets/screen_layout_portrait.png) ![Map Screen Layout](@site/static/img/widgets/screen_layout_landscape.png)
+![Układ ekranu mapy](@site/static/img/widgets/screen_layout_portrait.png) ![Układ ekranu mapy](@site/static/img/widgets/screen_layout_landscape.png)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Układ ekranu mapy](@site/static/img/widgets/screen_layout_landscape.webp)
+
+Zakładki **<Translate ios="true" ids="map_orientation_portrait"/>** i **<Translate ios="true" ids="map_orientation_landscape"/>** są zawsze dostępne u góry menu **<Translate ios="true" ids="layer_map_appearance"/>**. Każda zakładka pokazuje ustawienia dla odpowiadającej orientacji ekranu. Gdy **<Translate ios="true" ids="screen_elements"/>** jest ustawione na **<Translate ios="true" ids="screen_elements_independent"/>**, menu otwiera się na zakładce bieżącej orientacji urządzenia. W przeciwnym razie otwiera się na zakładce Pionowa.
+
+Gdy **<Translate ios="true" ids="screen_elements"/>** jest ustawione na **<Translate ios="true" ids="screen_elements_shared"/>**, zakładka Pozioma pokazuje:
+
+- Kartę **<Translate ios="true" ids="screen_elements"/>** – opisuje bieżący tryb. Dotknij **<Translate ios="true" ids="switch_to_independent"/>**, aby otworzyć ustawienia Elementów ekranu.
+- **<Translate ios="true" ids="panels_layout"/>** i **<Translate ios="true" ids="shared_string_appearance"/>** – ustawienia dla orientacji poziomej.
+
+Panele widżetów, przyciski i inne ustawienia są konfigurowane na zakładce Pionowa i dotyczą obu orientacji.
+
+Gdy **<Translate ios="true" ids="screen_elements"/>** jest ustawione na **<Translate ios="true" ids="screen_elements_independent"/>**, możesz skopiować listę widżetów panelu z drugiej orientacji. Otwórz panel widżetów, dotknij **⋮** i wybierz:
+
+- **<Translate ios="true" ids="copy_from_landscape_layout"/>** – dostępne na zakładce Pionowa. Kopiuje listę widżetów panelu z układu poziomego.
+- **<Translate ios="true" ids="copy_from_portrait_layout"/>** – dostępne na zakładce Pozioma. Kopiuje listę widżetów panelu z układu pionowego.
+
+Kopiowana jest tylko lista widżetów, a operacja dotyczy tego samego profilu.
+
+</TabItem>
+
+</Tabs>
 
 ### Układ paneli {#panels-layout}
 
-![Map Screen Layout](@site/static/img/widgets/screen_layout_wide.png) ![Map Screen Layout](@site/static/img/widgets/screen_layout_compact.png)
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_config,panels_layout"/>*
+
+![Układ ekranu mapy](@site/static/img/widgets/screen_layout_wide.png) ![Układ ekranu mapy](@site/static/img/widgets/screen_layout_compact.png)
 
 Ustawienie **Układ paneli** kontroluje, jak wyświetlane są panele widżetów górny i dolny. 
 
@@ -537,6 +638,27 @@ Możesz wybrać między dwoma trybami:
 - **<Translate android="true" ids="panels_layout_compact"/>** – panele górny i dolny mieszczą się między panelami bocznymi a przyciskami mapy.
 
 Układ paneli można skonfigurować niezależnie dla orientacji pionowej i poziomej, co pozwala na lepsze dostosowanie do różnych rozmiarów i orientacji ekranu.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,panels_layout"/>*
+
+![Układ ekranu mapy](@site/static/img/widgets/screen_layout_wide.webp) ![Układ ekranu mapy](@site/static/img/widgets/screen_layout_compact.webp)
+
+Ustawienie **<Translate ios="true" ids="panels_layout"/>** kontroluje, jak wyświetlane są panele widżetów górny i dolny. Możesz wybrać między dwoma trybami:
+
+- **<Translate ios="true" ids="panels_layout_wide"/>** – panele górny i dolny rozciągają się na całą szerokość ekranu. Ta opcja jest wybrana domyślnie.
+- **<Translate ios="true" ids="panels_layout_compact"/>** – panele górny i dolny mieszczą się między panelami bocznymi a przyciskami mapy.
+
+Podgląd pokazuje wybrany tryb dla bieżącej orientacji. Dotknij **✓**, aby zastosować wybrany tryb.
+
+Układ paneli jest konfigurowany oddzielnie na zakładkach **<Translate ios="true" ids="map_orientation_portrait"/>** i **<Translate ios="true" ids="map_orientation_landscape"/>**, zarówno przy współdzielonych (**<Translate ios="true" ids="screen_elements_shared"/>**), jak i niezależnych (**<Translate ios="true" ids="screen_elements_independent"/>**) elementach ekranu.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Przyciski {#buttons}
@@ -549,7 +671,7 @@ Układ paneli można skonfigurować niezależnie dla orientacji pionowej i pozio
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_buttons_andr.png)
+![Strona widżetu](@site/static/img/widgets/conf_screen_buttons_andr.png)
 
 </TabItem>
 
@@ -557,7 +679,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appear
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_buttons_2_ios.png)
+![Strona widżetu](@site/static/img/widgets/conf_screen_buttons_2_ios.png)
 
 </TabItem>
 
@@ -573,7 +695,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_buttons_3_andr_new.png)
+![Strona widżetu](@site/static/img/widgets/conf_screen_buttons_3_andr_new.png)
 
 </TabItem>
 
@@ -581,7 +703,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appear
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_buttons_3_ios.png)
+![Strona widżetu](@site/static/img/widgets/conf_screen_buttons_3_ios.png)
 
 </TabItem>
 
@@ -619,7 +741,7 @@ Menu z **trzema kropkami** na ekranie Przycisków domyślnych zawiera takie akcj
 
 <TabItem value="android" label="Android">  
 
-![Button Appearance](@site/static/img/widgets/button_appearance_settings_andr.png)
+![Wygląd przycisku](@site/static/img/widgets/button_appearance_settings_andr.png)
 
 **Przejdź do** (dla przycisków niestandardowych): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,quick_action_item"/>* → menu z trzema kropkami → *<Translate android="true" ids="shared_string_appearance"/>*  
 **Przejdź do** (dla wszystkich przycisków domyślnych): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → menu z trzema kropkami → *<Translate android="true" ids="shared_string_appearance"/>*  
@@ -629,7 +751,7 @@ Menu z **trzema kropkami** na ekranie Przycisków domyślnych zawiera takie akcj
 
 <TabItem value="ios" label="iOS">  
 
-![Button Appearance](@site/static/img/widgets/button_appearance_settings_ios.png)
+![Wygląd przycisku](@site/static/img/widgets/button_appearance_settings_ios.png)
 
 **Przejdź do** (dla przycisków niestandardowych): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,shared_string_quick_actions"/>* → menu z trzema kropkami → *<Translate ios="true" ids="shared_string_appearance"/>*
 **Przejdź do** (dla konkretnego przycisku domyślnego): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → wybierz przycisk → *<Translate ios="true" ids="shared_string_appearance"/>*
@@ -656,7 +778,7 @@ Funkcja *Wygląd przycisku* umożliwia pełne dostosowanie wyglądu przycisków 
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_other"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_other_andr.png)  
+![Strona widżetu](@site/static/img/widgets/conf_screen_other_andr.png)  
 
 </TabItem>
 
@@ -664,7 +786,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appear
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/>* *→ Inne*
 
-![Widget page](@site/static/img/widgets/conf_screen_other_ios.png)
+![Strona widżetu](@site/static/img/widgets/conf_screen_other_ios.png)
 
 </TabItem>
 
@@ -681,13 +803,13 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance
 
 <TabItem value="android" label="Android">  
 
-![Widget page](@site/static/img/widgets/conf_screen_display_position_andr.png)  
+![Strona widżetu](@site/static/img/widgets/conf_screen_display_position_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Widget page](@site/static/img/widgets/conf_screen_display_position_ios.png)
+![Strona widżetu](@site/static/img/widgets/conf_screen_display_position_ios.png)
 
 </TabItem>
 
@@ -708,13 +830,13 @@ Pozwala ustawić umiejscowienie kursora *[Moja lokalizacja](../map/interact-with
 
 <TabItem value="android" label="Android">
 
-![Distance by Tap Android](@site/static/img/widgets/distance_tap_android.png)
+![Odległość po dotknięciu Android](@site/static/img/widgets/distance_tap_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Distance by Tap IOS](@site/static/img/widgets/distance_tap_ios.png)
+![Odległość po dotknięciu iOS](@site/static/img/widgets/distance_tap_ios.png)
 
 </TabItem>
 
@@ -741,7 +863,7 @@ Możesz również dostosować rozmiar tekstu etykiety odległości. Przejdź do:
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_actions"/>*  
 
-![Widget page](@site/static/img/widgets/widget_actions_andr.png)
+![Strona widżetu](@site/static/img/widgets/widget_actions_andr.png)
 
 </TabItem>
 
@@ -749,7 +871,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,layer_map_appear
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → Dowolny panel*
 
-![Widget page](@site/static/img/widgets/widget_actions_ios.png)  
+![Strona widżetu](@site/static/img/widgets/widget_actions_ios.png)  
 
 </TabItem>
 
@@ -772,13 +894,13 @@ Dostępne akcje:
 
 <TabItem value="android" label="Android">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_switch_2_andr.png)
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_switch_2_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_switch_ios.png)
+![Menu Konfiguracja ekranu](@site/static/img/widgets/configure_screen_switch_ios.png)
 
 </TabItem>
 

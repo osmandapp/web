@@ -1,5 +1,5 @@
 ---
-source-hash: 97f2c33a4074c4cc756ff122bf583a92e9a6275e2f47dd97dda9ca19c19cf16f
+source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
 sidebar_position: 4
 title:  Wyszukiwanie POI
 ---
@@ -127,9 +127,9 @@ Przykład:
 `Sport = soccer; beachvolleyball`
 
 To miejsce może pojawić się podczas wyszukiwania:  
-- soccer
-- beach volleyball
-- sports centre
+- piłka nożna
+- siatkówka plażowa
+- centrum sportowe
 
 
 ## Wyszukiwanie POI według kategorii {#poi-search-by-categories}
@@ -152,9 +152,9 @@ To miejsce może pojawić się podczas wyszukiwania:
 
 Narzędzie **Wyszukiwania według kategorii** pozwala szybko znaleźć obiekty, miejsca i trasy sklasyfikowane w różnych kategoriach. 
 
-Kategorie POI w OsmAnd opierają się na tagach OpenStreetMap. Niektóre miejsca mogą pojawić się pod bardziej ogólną kategorią, jeśli bardziej szczegółowy typ nie jest dostępny w danych mapy (na przykład, kościół może pojawić się pod `Place of worship`).
+Kategorie POI w OsmAnd opierają się na tagach OpenStreetMap. Niektóre miejsca mogą pojawić się pod bardziej ogólną kategorią, jeśli bardziej szczegółowy typ nie jest dostępny w danych mapy (na przykład, kościół może pojawić się pod `Place of worship`). Biura typu, którego OsmAnd nie rozpoznaje, pojawiają się pod kategorią `Company`.
 
-Każda kategoria ma unikalny zestaw cech, a to narzędzie posiada filtry, które pozwalają zawęzić wyniki wyszukiwania poprzez wybór różnych wartości dla dodatkowych cech.
+Każda kategoria ma unikalny zestaw cech, a to narzędzie posiada filtry, które pozwalają zawęzić wyniki wyszukiwania poprzez wybór różnych wartości dla dodatkowych cech. Możesz też znaleźć miejsca według cechy: wpisz jej nazwę w pasku wyszukiwania, na przykład `Smoking`, i wybierz proponowaną kategorię, aby zobaczyć miejsca, w których ta cecha jest dostępna.
 
 Jak to działa:
 
@@ -183,13 +183,13 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 
 <TabItem value="android" label="Android">
 
-![Wyszukiwanie POI Android](@site/static/img/search/search_poi_filter_andr.png)
+![Wyszukiwanie POI Android](@site/static/img/search/search_poi_filter_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Wyszukiwanie POI iOS](@site/static/img/search/search_poi_filter_ios.png)
+![Wyszukiwanie POI iOS](@site/static/img/search/search_poi_filter_ios.webp)
 
 </TabItem>
 
@@ -202,6 +202,11 @@ Dzięki funkcji **Filtruj** możesz wybrać niezbędne cechy i w rezultacie otrz
 - W filtrze wybierz typ cech.
 
 ![Wyszukiwanie POI Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
+
+Cechy są pokazywane w filtrze na dwa sposoby:
+
+- *Cecha z jedną wartością* — przełącznik, na przykład *Rower*. Włącz go, aby pokazać tylko miejsca, które mają tę cechę.
+- *Cecha z kilkoma wartościami* — grupa z nazwą cechy jako nagłówkiem. Rozwiń ją i wybierz potrzebne wartości, na przykład *Dostęp dla przyczep kempingowych* → *Wyznaczony*, *Tak*.
 
 Filtr może składać się z dość dużej liczby pozycji, których obecność zależy od wybranej kategorii. Każda kategoria ma szereg specyficznych dla niej filtrów, uporządkowanych w folderach według typu. W sumie istnieją *21 domyślne kategorie*. Są one wymienione tutaj:
 
@@ -379,10 +384,9 @@ Aby utworzyć niestandardowe filtry do znajdowania miejsc na mapie, wybierz odpo
 
 1. **<Translate android="true" ids="amenity_type_administrative"/>**. Obejmuje 25 typów: *Działki, Atol, Dzielnica, Miasto, Kwartał miejski, Kraj, Sąd, Urząd celny, Placówka dyplomatyczna, Gospodarstwo, Rząd, Przysiółek, Wyspa, Wysepka, Odosobnione domostwo, Miejscowość, Sąsiedztwo, Policja, Więzienie, Dzielnica, Obszar mieszkalny, Przedmieście, Miasteczko, Ratusz, Wieś*.  
 
-2. **Boże Narodzenie**. Obejmuje 5 typów filtrów:  
-    *Wydarzenie bożonarodzeniowe, Jarmark bożonarodzeniowy, Piramida bożonarodzeniowa, Sklep bożonarodzeniowy, Choinka*.
+2. **Boże Narodzenie**. Obejmuje 5 typów filtrów: *Wydarzenie bożonarodzeniowe, Jarmark bożonarodzeniowy, Piramida bożonarodzeniowa, Sklep bożonarodzeniowy, Choinka*.
 
-3. **<Translate android="true" ids="amenity_type_education"/>**. Obejmuje 16 typów: *Działki, Atol, Dzielnica, Miasto, Kwartał miejski, Kraj, Sąd, Urząd celny, Placówka dyplomatyczna, Gospodarstwo, Rząd, Przysiółek, Wyspa, Wysepka, Odosobnione domostwo, Miejscowość, Sąsiedztwo, Policja, Więzienie, Dzielnica, Obszar mieszkalny, Przedmieście, Miasteczko, Ratusz, Wieś*.  
+3. **<Translate android="true" ids="amenity_type_education"/>**. Obejmuje 18 typów: *Szkolenie zwierząt, Opieka nad dziećmi, Kolegium, Szkoła tańca, Dojo, Miejsce szkolenia kierowców, Szkoła jazdy, Placówka edukacyjna, Przedszkole, Szkoła językowa, Biblioteka, Przystanek biblioteki mobilnej, Szkoła muzyczna, Szkoła, Zakwaterowanie studenckie, Ośrodek szkoleniowy, Szkoła korepetycyjna, Uniwersytet*.  
 
 4. **<Translate android="true" ids="amenity_type_emergency"/>**. Obejmuje 26 typów filtrów.  
 
