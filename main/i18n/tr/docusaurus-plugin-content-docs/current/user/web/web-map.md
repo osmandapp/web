@@ -1,5 +1,5 @@
 ---
-source-hash: 670b993ab89a49a8c970ddd6ea7f743e8db7a6d237b593694ef4dc494322f65b
+source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
 sidebar_position: 3
 sidebar_label: Harita
 title: Web Sitesindeki Küresel Harita
@@ -98,7 +98,7 @@ Harita Menüsünü Yapılandır menüsü, POI katmanları, favoriler, parkurlar,
 - [Arazi](#terrain). Haritada arazi renk şemasını etkinleştirin veya devre dışı bırakın.
 - [Raster (karolar) / OsmAnd vektör (beta)](#map-type). Kullanılan harita türünü gösterir ve raster ile vektör harita arasında geçiş yapmanızı sağlar.
 
-![İÇN menüsü](@site/static/img/web/configure_map_web_new.webp)
+![POI menüsü](@site/static/img/web/configure_map_web_new.webp)
 
 
 ### POI katmanı {#poi-overlay}
@@ -119,7 +119,7 @@ POI ayrıntı panelinde, eylem düğmelerinden hızlı eylemler kullanılabilir:
 - *Buradan yol tarifi* — Seçilen POI'yi başlangıç noktası olarak ayarlar ve varış noktası ile profil seçebilmeniz için Rota panelini açar.
 - *Navigasyon* — Seçilen POI'yi navigasyon için varış noktası olarak ayarlar.
 
-![İÇN menüsü](@site/static/img/web/poi_categories.png) ![İÇN menüsü](@site/static/img/web/poi_photo_new.png)
+![POI menüsü](@site/static/img/web/poi_categories.png) ![POI menüsü](@site/static/img/web/poi_photo_new.png)
 
 
 ### Favoriler {#favorites}
@@ -150,7 +150,7 @@ Parkur paneli aşağıdaki sekmeleri içerir:
 
 - Genel bakış — genel parkur bilgilerini gösterir.
 - Parkur — şu anda uygulanmadı.
-- Noktalar — türlerine göre gruplandırılmış yol noktaları ve rota noktalarını gösterir.
+- Noktalar — türlerine göre gruplandırılmış ara noktaları ve rota noktalarını gösterir.
 
 ![Haritayı yapılandır menüsü Parkurlar](@site/static/img/web/configure_map_track_new.png) ![Haritayı yapılandır menüsü Parkurlar](@site/static/img/web/configure_map_track_2_new.png)
 
@@ -277,6 +277,8 @@ Bu URL'ler, cihazınız tarafından desteklenen herhangi bir ortam kullanılarak
   https://osmand.net/map/?pin=52.491143,7.116394#9/52.3924/6.3116
 
   ![OsmAnd Web parkur oluşturma](@site/static/img/plan-route/web_url_pin.png)
+
+  Harita, iğneyi merkez alarak açılır. Yakınlaştırma düzeyi URL'nin `#` işaretinden sonraki kısmından alınır. URL'de böyle bir kısım yoksa harita 9 yakınlaştırma düzeyinde açılır. Bu, [POI Bağlam Menüsü](../web/web-search.md#poi-actions) içindeki *Paylaş* düğmesiyle oluşturulan bağlantılar için de geçerlidir.
 
 2. **Haritada iğne bulunmayan URL:**
 

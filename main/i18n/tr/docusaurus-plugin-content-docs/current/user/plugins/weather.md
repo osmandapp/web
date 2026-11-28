@@ -1,5 +1,5 @@
 ---
-source-hash: 4cb2ed2e64ad67932de85f92c1b0ee0610ca8ce9b931abadf70fab7f4c01d2b9
+source-hash: d675bf78b7d5f02b9e16ef27beaba0dfa88409214edd570ed49a75ad00bd2d71
 sidebar_position: 19
 title: Hava Durumu
 ---
@@ -58,7 +58,7 @@ Hava Durumu eklentisi yalnızca Harita oluşturma motoru [Sürüm 2](../personal
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *Etkin eklenti → <Translate android="true" ids="shared_string_menu,shared_string_weather"/>*
+Şuraya gidin: *Etkin eklenti → <Translate android="true" ids="shared_string_menu,shared_string_weather"/>*
 
 ![Hava durumu panosu Android 2](@site/static/img/plugins/weather/weather_dashbord_andr_new_3.png)  
 
@@ -66,7 +66,7 @@ Hava Durumu eklentisi yalnızca Harita oluşturma motoru [Sürüm 2](../personal
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *Etkin eklenti → <Translate ios="true" ids="shared_string_menu,shared_string_weather"/>*
+Şuraya gidin: *Etkin eklenti → <Translate ios="true" ids="shared_string_menu,shared_string_weather"/>*
 
 ![iOS'ta hava durumu panosu](@site/static/img/plugins/weather/weather_dashbord_ios_new_2.png)
 
@@ -121,7 +121,7 @@ Veri Kaynağının Hava Durumu Görüntülemeyi Etkileme Şekli:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *Etkin eklenti → <Translate android="true" ids="shared_string_menu,quick_action_add_configure_map,shared_string_show,shared_string_weather"/>*
+Şuraya gidin: *Etkin eklenti → <Translate android="true" ids="shared_string_menu,quick_action_add_configure_map,shared_string_show,shared_string_weather"/>*
 
 ![Hava durumu panosu Android 2](@site/static/img/plugins/weather/weather_customize_andr.png)  
 
@@ -129,7 +129,7 @@ Veri Kaynağının Hava Durumu Görüntülemeyi Etkileme Şekli:
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *Etkin eklenti → <Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,shared_string_weather"/>*
+Şuraya gidin: *Etkin eklenti → <Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,shared_string_weather"/>*
 
 ![iOS'ta hava durumu panosu](@site/static/img/plugins/weather/weather_customize_ios.png)
 
@@ -139,7 +139,7 @@ Veri Kaynağının Hava Durumu Görüntülemeyi Etkileme Şekli:
 
 OsmAnd harita ekranında hava durumu katmanlarını görüntülemek için *Haritayı Yapılandır menüsünü* kullanmanız gerekir. Menüye gidin, listede *Hava Durumu* öğesini bulun (yalnızca eklenti etkinleştirildiğinde kullanılabilir) ve üzerine dokunun.  
 
-Bu menüde, her katman için **görünürlüğü** ve [ayarları](#weather-settings) değiştirebilir, kontur çizgilerinin türünü seçebilir ve [çevrimdışı 7 günlük hava durumu tahminini](#offline-forecast) indirebilirsiniz (*yalnızca Android için burada mevcuttur*).
+Bu menüde, her katman için **görünürlüğü** ve [ayarları](#weather-settings) değiştirebilir, kontur çizgilerinin türünü seçebilir ve [çevrimdışı 7 günlük hava durumu tahminini](#offline-forecast) indirebilirsiniz (*yalnızca Android için burada mevcuttur*). %0 görünürlükte katman gizlenir; %100'de tamamen görünür.
 
 
 ### Hava Durumu Ayarları {#weather-settings}
@@ -168,7 +168,7 @@ Bu menüde, her katman için **görünürlüğü** ve [ayarları](#weather-setti
 Harita üzerindeki [Hava Durumu verilerini](#weather-layers) ve ekranın [Hava Durumu widget'ları](#weather-widgets) bölümünü hangi ölçü birimlerinde görmenin sizin için uygun olduğuna karar vermek önemlidir. Her parametre için uygun ölçü birimlerini seçebilirsiniz. Ayrıca varsayılan değerleri de kullanabilirsiniz — iOS'ta tüm parametreler için, Android'de yalnızca sıcaklık için. Sıcaklık birimi şuradan seçilir: *Menü → Profil → Genel ayarlar → Birimler ve biçimler → Sıcaklık*. OsmAnd uygulamasının iOS sürümünde, seyahat ederken mobil trafiği kullanmaktan kaçınmak için çevrimdışı tahmin seçeneğini de etkinleştirebilirsiniz.  
 
 :::note
-OsmAnd'ın iOS sürümünde, gerekli harita katmanının simgesine uzun dokunuşla açılan menüde ölçü birimlerini ve şeffaflık seviyesini değiştirebilirsiniz.  
+OsmAnd'ın iOS sürümünde, gerekli harita katmanının simgesine uzun dokunuşla açılan menüde ölçü birimlerini ve görünürlük seviyesini değiştirebilirsiniz.  
 :::
 
 ### Hava Durumu Katmanları {#weather-layers}
@@ -277,7 +277,7 @@ Hava durumu verileri her 6 saatte bir güncellenir ([GFS](https://www.ncei.noaa.
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/> → Bir panel seçin → <Translate android="true" ids="shared_string_weather"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/> → Bir panel seçin → <Translate android="true" ids="shared_string_weather"/>*
 
 ![Android'de hava durumu widget'ları](@site/static/img/plugins/weather/weather_widgets_1_android.png) ![Android'de hava durumu widget'ları](@site/static/img/plugins/weather/weather_widgets_2_android.png)  
 
@@ -285,7 +285,7 @@ Hava durumu verileri her 6 saatte bir güncellenir ([GFS](https://www.ncei.noaa.
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_widgets"/> → Bir panel seçin → <Translate ios="true" ids="shared_string_weather"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_widgets"/> → Bir panel seçin → <Translate ios="true" ids="shared_string_weather"/>*
 
 ![iOS'ta hava durumu widget'ları](@site/static/img/plugins/weather/weather_widgets_1_ios.png)  
 

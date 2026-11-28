@@ -1,5 +1,5 @@
 ---
-source-hash: c07d2e93086e78f1bbd8bfeef486d35d111d3a7a1584a0d958e67bda2131fdaa
+source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
 sidebar_position: 3
 title:  Küresel Ayarlar
 ---
@@ -208,7 +208,7 @@ Daha fazla bilgi [*OsmAnd Gizlilik ve Güvenlik Politikası*](../../legal/privac
 
 </Tabs>
 
-**<Translate android="true" ids="analytics_pref_title"/>** (*Android*) veya **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) ayarı, *İndirilen Haritalar* ve *Ziyaret Edilen Ekranlar* (*Android*) hakkında anonim veri sağlayıp sağlamayacağınızı seçmenize olanak tanır.  
+**<Translate android="true" ids="analytics_pref_title"/>** (*Android*) veya **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) ayarı, *İndirilen Haritalar* ve *Ziyaret Edilen Ekranlar* (*Android*) hakkında anonim veri sağlayıp sağlamayacağınızı seçmenize olanak tanır. iOS'ta bu ayar, uygulamanın kuruluma yol açan Apple Ads kampanyasına ilişkin bilgileri gönderip göndermeyeceğini de kontrol eder.  
 
 :::note
 Konumunuz veya haritada görüntülediğiniz yerler hakkında veri toplanmaz.
@@ -226,7 +226,8 @@ Her OsmAnd uygulama yüklemesi için bir **UUID** (*Benzersiz Kullanıcı Tanım
 
 - Sunucu kaynaklarının rasyonel kullanımını kontrol etmek, trafik kullanımını tahmin etmek ve harita indirmeleri hakkında genel aylık raporlar sağlamak için OsmAnd sunucularından çevrimdışı haritaları indirmek için rastgele bir UUID kullanılır.
 - UUID her 3 ayda bir değişir.  
-- OsmAnd sürüm 4.3'ten itibaren, OsmAnd uygulamasını kullanırken kullanıcı verilerinin toplanmasını devre dışı bırakabilirsiniz. O zaman UUID herhangi bir indirme isteğiyle gönderilmeyecektir.  
+- OsmAnd sürüm 4.3'ten itibaren, OsmAnd uygulamasını kullanırken kullanıcı verilerinin toplanmasını devre dışı bırakabilirsiniz. O zaman UUID herhangi bir indirme isteğiyle gönderilmeyecektir.
+- Google Play'den yapılan kurulumlarda uygulama, kuruluma yol açan reklam kampanyasını (kampanya kaynağı, ortamı ve adı ile kurulumun bir reklam tıklamasından gelip gelmediği) güncelleme denetimi ve satın alma istekleriyle birlikte gönderir. UUID gönderimi devre dışı bırakıldığında bu bilgi okunmaz ve gönderilmez.
 - Daha fazla bilgiyi [Kullanım Koşulları (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier) bölümünde okuyabilirsiniz.
 
 

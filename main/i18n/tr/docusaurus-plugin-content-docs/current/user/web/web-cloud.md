@@ -1,5 +1,5 @@
 ---
-source-hash: 3d7c0440f81fe7d7c68aa8cdc03f7757d017ff3c9522e4e2e9666eb2f8516db1
+source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
 sidebar_position: 2
 sidebar_label:  Hesap
 title: OsmAnd Hesabı
@@ -82,7 +82,7 @@ Burada e-postanıza bağlı tüm satın alımların bir listesini görebilirsini
 Liste her öğe için şunları gösterir:
 - Ürün adı ve simgesi.
 - Tür – aylık abonelik, yıllık abonelik veya tek seferlik ödeme.
-- Durum – *Aktif, Süresi Dolmuş veya İptal Edilmiş*.
+- Durum – *Aktif, Süresi doldu veya İptal edildi*.
 - Tarih bilgileri.
 
 Listede bir ürüne tıklarsanız, detay sayfası açılır. Orada ürünün nerede satın alındığını (*Google Play, Apple App Store, Huawei AppGallery, Amazon* veya *OsmAnd Web*) görebilir ve abonelik yönetimini veya iptalini ilgili mağazada yönetmek için bağlantı veya talimatlar bulabilirsiniz. Ürün OsmAnd Web'de (FastSpring) satın alınmışsa, detay sayfası **Aboneliği Yönet** bağlantısını gösterir; bu bağlantı FastSpring hesap yönetim portalını açar, burada ödeme yönteminizi güncelleyebilir, aboneliği iptal edebilir veya yeniden etkinleştirebilir, planı değiştirebilir veya faturaları indirebilirsiniz.
@@ -144,10 +144,10 @@ Parolanızı hatırlamıyorsanız, giriş diyaloğundaki **Parolam yok veya unut
 
 ### E-posta Adresini Değiştir {#change-email-address}
 
-E-posta adresinizi güncellemek için,
+E-posta adresinizi güncellemek için,  
 Şuraya gidin: *Genel Menü → Hesap → E-posta → ⋮ → E-postayı değiştir*
 
-E-postayı değiştir diyaloğu görünür. Mevcut e-posta adresine bir doğrulama kodu gönderilir. Bu kodu **Eski E-postadan Gelen Kod** alanına girin, **Yeni E-posta**'da yeni adresi belirtin, ardından **İleri**'yi seçin. Güvenlik nedenleriyle, hesabınızın e-postasının güncellendiğini bildiren bir onay mesajı yeni e-posta adresinize gönderilir.
+E-postayı değiştir diyaloğu görünür. Mevcut e-posta adresine bir doğrulama kodu gönderilir. Bu kodu **Eski e-postadaki kod** alanına girin, **Yeni e-posta**'da yeni adresi belirtin, ardından **İleri**'yi seçin. Yeni e-posta adresine ikinci bir doğrulama kodu gönderilir. Bu kodu **Yeni e-postadaki kod** alanına girin ve **Bitir**'i seçin. Kod kabul edildiğinde *E-posta başarıyla değiştirildi* mesajı görünür. Güvenlik nedenleriyle, önceki e-posta adresinize de bir bildirim gönderilir.
 
 ![Web hesabı](@site/static/img/web/web_email_new.png)
 
@@ -159,9 +159,9 @@ OsmAnd Hesap paneli, mevcut web oturumunu sonlandırmak ve hesabı kalıcı olar
 
 Çıkış yapmak için, OsmAnd Hesap'ı açın ve panelin sağ üst köşindeki **Çıkış Yap** düğmesini kullanın (kareyi terk eden ok simgesi). Çıkış Yap'ı seçmek, hesap panelini kapatır ve web sitesindeki aktif oturumu sonlandırır.
 
-Hesabı silmek için, OsmAnd Hesap panelinin en altında **Hesabı sil**'i seçin. *“Bunu yapmak istediğinizden emin misiniz?”* mesajı ve tüm verilerin ve hesap detaylarının OsmAnd Cloud'dan kaldırılacağı, ikincil cihazların ücretli özelliklere erişimi kaybedeceği kısa bir açıklamayla bir onay diyaloğu görünür. Hesap e-posta adresine bir doğrulama kodu gönderilir. Kodu E-postadan Gelen Kod alanına girin ve işlemi tamamlamak için **BU HESABI SİL**'i seçin. Bu işlem kalıcıdır ve geri alınamaz.
+Hesabı silmek için, OsmAnd Hesap panelinin en altında **Hesabı sil**'i seçin. *“Bunu yapmak istediğinizden emin misiniz?”* mesajı ve tüm verilerin ve hesap detaylarının OsmAnd Cloud'dan kaldırılacağı, ikincil cihazların ücretli özelliklere erişimi kaybedeceği kısa bir açıklamayla bir onay diyaloğu görünür. Hesap e-posta adresine bir doğrulama kodu gönderilir. Hesabınızın e-posta adresini **E-posta adresiniz** alanına girin. Alan boşsa veya adres giriş yaptığınız hesapla eşleşmiyorsa, alanın altında bir hata görünür ve hiçbir şey gönderilmez. Kodu **E-postadaki kod** alanına girin. Kod yanlışsa, bu alanın altında bir hata görünür. İşlemi tamamlamak için **HESABI SİL**'i seçin. Bu işlem kalıcıdır ve geri alınamaz.
 
-![Web hesabı](@site/static/img/web/web_delete.png)
+![Web hesabı](@site/static/img/web/web_delete.webp)
 
 
 ## İlgili Makaleler {#related-articles}

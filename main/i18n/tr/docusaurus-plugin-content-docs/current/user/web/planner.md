@@ -95,7 +95,7 @@ Parkur panelinden ayrıca parkuru yerel listenizden **Sil**'ebilirsiniz.
 
 ## Parkur Ayrıntı Panelleri {#track-details-panels}
 
-Yerel parkur menüsü, üç panel içerir: **Genel Bakış**, **Parkur** ve **Noktalar**. Parkur bilgilerini görüntülemek ve rota noktalarını ile yol noktalarını yönetmek için bunları kullanın.
+Yerel parkur menüsü, üç panel içerir: **Genel Bakış**, **Parkur** ve **Noktalar**. Parkur bilgilerini görüntülemek ve rota noktalarını ve ara noktaları yönetmek için bunları kullanın.
 
 ### Genel Bakış Paneli {#overview-panel}
 
@@ -118,7 +118,7 @@ Genel Bakış paneli, seçili parkuru özetler ve ana rota ile yükseklik verile
 Aşağıdaki seçenekleri etkinleştirebilir veya devre dışı bırakabilirsiniz:
 
 - Parkur noktalarını göster — parkur noktalarını haritada görüntüler.
-- Yol noktalarını göster — yol noktalarını haritada görüntüler.
+- Ara noktaları göster — ara noktaları haritada görüntüler.
 
 Ek parkur ayrıntıları için analiz bölümlerini açın:
 
@@ -136,11 +136,11 @@ Parkur paneli, parkuru oluşturmak için kullanılan rota noktalarının listesi
 
 ### Noktalar Paneli {#points-panel}
 
-Noktalar paneli, seçili parkur için yol noktalarını görüntülemek ve yönetmek için kullanılır. Yol noktaları harita bağlam menüsünden eklenebilir — haritaya sağ tıklayın ve **Yol noktası ekle** seçeneğini seçin, ardından yol noktası ayrıntılarını (ad, simge ve renk gibi) doldurun ve kaydedin.
+Noktalar paneli, seçili parkur için ara noktaları görüntülemek ve yönetmek için kullanılır. Ara noktalar harita bağlam menüsünden eklenebilir — haritaya sağ tıklayın ve **Ara nokta ekle** seçeneğini seçin, ardından ara nokta ayrıntılarını (ad, simge ve renk gibi) doldurun ve kaydedin.
 
-Yol noktası düzenleme, [Sık kullanılanları düzenleme](../web/web-favorites.md#edit-favorites) ile aynı arayüzü kullanır. Birleşik Düzenleme panelini kullanarak yol noktası özelliklerini (ad, adres, açıklama, simge, renk ve şekil gibi) değiştirebilirsiniz. Seçilen görünüm hem düzenleme panelinde hem de doğrudan haritada önizlenir.
+Ara nokta düzenleme, [Favorileri düzenleme](../web/web-favorites.md#edit-favorites) ile aynı arayüzü kullanır. Birleşik Düzenleme panelini kullanarak ara nokta özelliklerini (ad, adres, açıklama, simge, renk ve şekil gibi) değiştirebilirsiniz. Seçilen görünüm hem düzenleme panelinde hem de doğrudan haritada önizlenir.
 
-Yol Noktaları listesinde, yol noktalarının haritada gösterilip gösterilmeyeceğini kontrol edebilir ve gerektiğinde bireysel yol noktalarını kaldırabilirsiniz. Parkurdan tüm yol noktalarını bir kerede kaldırmak için *Tüm yol noktalarını temizle*'yi kullanın.
+Ara Noktalar listesinde, ara noktaların haritada gösterilip gösterilmeyeceğini kontrol edebilir ve gerektiğinde bireysel ara noktaları kaldırabilirsiniz. Parkurdan tüm ara noktaları bir kerede kaldırmak için *Tüm ara noktaları temizle*'yi kullanın.
 
 ![OsmAnd Web Noktalar Paneli](@site/static/img/web/points_panel_new.png)
 

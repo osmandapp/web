@@ -1,5 +1,5 @@
 ---
-source-hash: 10cbeafd902c636e09520ab4df9f764d8c01529060c7ee38d4e0bf4ae741b6a2
+source-hash: 83c6b3cc35441b3510683f9cda657be179761027b2c6e5d5aac6777b74251f2f
 sidebar_position: 1
 title: Tümünü Ara
 ---
@@ -190,8 +190,13 @@ Uzamsal Arama ile şunları yapabilirsiniz:
 - Belirli bir yerdeki POI'yi arayın. Tek bir sorguda bir kategori ve bir yer adı girin, örneğin Hotel Berlin. Yer adı arama alanı olarak kullanılır ve kategori bunun içinde aranır.
 - İki koşulla eşleşen yerleri arayın. İkisini de karşılayan yerleri bulmak için iki kategori veya bir kategori ile bir özellik girin, örneğin Fuel Diesel veya Cafe Vegan. Fuel McDonald's gibi bir sorgu, McDonald's yakınında bulunan akaryakıt istasyonlarını bulur. Kelimelerin sırası önemlidir. İlk kelime neyi aradığınızı, ikincisi ise onun neyin yakınında olması gerektiğini belirler. Örneğin, McDonald’s Fuel akaryakıt istasyonlarının yakınında bulunan McDonald’s restoranlarını bulur.
 - Bulunan bir yerin çevresinde arayın. Bir kategori ve bir yer adı girin, örneğin *Hotel Berlin*, ardından arama sonuçlarının üstündeki *Hotel near Berlin* öğesine dokunun. Bu yerin adı [Etrafta ara](#search-around) çipine eklenir.
-- Sorgularınızda cadde adlarının farklı biçimlerini ve çevrilmiş kategori adlarını kullanın.
+- Sorgularınızda cadde adlarının farklı biçimlerini ve çevrilmiş kategori adlarını kullanın. Kategoriler; uygulama dilindeki adlarıyla, İngilizce adlarıyla, [harita dilindeki](../map/vector-maps.md#map-language) adlarıyla ve arama yaptığınız bölgenin ana dilindeki adlarıyla bulunur. Örneğin, uygulama Ukraynaca iken Leipzig'de `schule` araması Okul kategorisini bulur.
+- Bir kategoriyi, insanların onun için sık kullandığı başka sözcüklerle bulun. Örneğin, `RV park` Karavan alanı kategorisini bulur.
 - Eczane, otopark veya restoran gibi popüler POI kategorilerine göre arama yaparken daha hızlı sonuç alın.
+
+Bir sözcük yazarken arama sonuçları, eşleşen POI kategorilerini satırlar halinde ve adı eşleşen yerleri gösterir. Bir kategorinin yerleri, kategori adındaki bir sözcüğü tam olarak yazdıktan sonra sonuçlarda görünür. Örneğin, `ca` kategori satırlarını ve eşleşen adları gösterir, `cafe` ise kafeleri listeler.
+
+**Not:** Kısa bir sözcük indirilen haritalarınızdaki çok sayıda nesneyle eşleşiyorsa, yalnızca tam sözcük olarak eşleştirilir. Bu sözcükle başlayan sonuçları görmek için daha fazla harf yazın.
 
 ### Etrafta Ara {#search-around}
 

@@ -105,7 +105,7 @@ Mevcut harita stilini Deniz olarak değiştirmek için aşağıdaki ayarları ya
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres,region_nautical"/>*  
+Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres,nautical_maps"/>*  
 
 ![iOS'ta Deniz eklentisi haritaları görünümü](@site/static/img/plugins/nautical-charts/plugin_nautical_view_ios.png)
 

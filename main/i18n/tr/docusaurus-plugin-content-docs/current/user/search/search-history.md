@@ -1,5 +1,5 @@
 ---
-source-hash: e750c3ad7de0205a9500f893c56be0ee9d096f570987bbd67c2ad004df8b1816
+source-hash: f790174db079e7201b2947913d3a0d224ce27c6741666d1a3964ee54c47c6f3e
 sidebar_position: 3
 title:  Keşfet Ara
 ---
@@ -104,7 +104,7 @@ Daha fazla ayrıntı için [Popüler Yerler](../map/popular_places.md#explore-in
 
 ![Geçmiş bölümü](@site/static/img/search/history_section_list.webp)
 
-Keşfet sekmesinin **Geçmiş** bölümü en son 25 öğeye kadarını görüntüler. Bölümü daraltmak veya genişletmek için bölüm başlığına dokunun. Tam *Geçmiş* ekranını açmak için *Tümünü görüntüle*'ye dokunun.
+Keşfet sekmesinin **Geçmiş** bölümü en son 25 öğeye kadarını görüntüler. Bölüm varsayılan olarak genişletilmiş durumdadır. Bölümü daraltmak veya genişletmek için bölüm başlığına dokunun; OsmAnd seçiminizi hatırlar. Tam *Geçmiş* ekranını açmak için *Tümünü görüntüle*'ye dokunun.
 
 *Arama geçmişi* ve *Navigasyon geçmişi* kapalıysa, bölüm *Geçmiş kapalı* kartını görüntüler. Bunları etkinleştirmek için *Geçmiş ayarlarını aç*'a dokunun.
 

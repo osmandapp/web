@@ -1,5 +1,5 @@
 ---
-source-hash: 78e245c1e063aac9bf1a68ebcf4b78f4b69ef4d4a502bff60caed4a8d533517b
+source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
 sidebar_position: 3
 title: Harita Bağlam Menüsü
 ---
@@ -152,15 +152,18 @@ Mevcut ayrıntılar şunları içerir:
 Ek olarak, panel [OpenStreetMap Detaylarını](https://wiki.openstreetmap.org/wiki/Map_features) içerebilir, örneğin:
 
 - [Web sitesi](https://wiki.openstreetmap.org/wiki/Key:website)
-- [Telefon numarası](https://wiki.openstreetmap.org/wiki/Key:contact)
-- [Çalışma saatleri](https://wiki.openstreetmap.org/wiki/Key:opening_hours)
+- [Telefon numarası](https://wiki.openstreetmap.org/wiki/Key:contact) — [ülke kodu](https://wiki.openstreetmap.org/wiki/Key:phone) içeren numaralar daha kolay okunsun diye rakam gruplarına ayrılır, örneğin `+33 6 12 34 56 78`. Bir numarayı aradığınızda veya kopyaladığınızda OsmAnd, [OpenStreetMap](https://www.openstreetmap.org/)'te saklanan değeri kullanır.
+- [Çalışma saatleri](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — uygulama dilinde görüntülenir; haftanın günlerini, ayları, resmi tatilleri ve okul tatillerini içerir. Yerin çalışmadığı günler *kapalı* olarak işaretlenir. OpenStreetMap çalışma saatlerinin en son doğrulandığı tarihi içeriyorsa ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), genişletmek için satıra dokunun. *<Translate android="true" ids="poi_check_date"/>*, saatlerin altında uygulama dilinin kısa tarih biçiminde gösterilir.
+- **<Translate android="true" ids="poi_xmas_opening_hours"/>** — Noel pazarı gibi bir Noel etkinliğinin çalışma saatleri; etkinlik dönemi bir sonraki satırda gösterilir. Saatler tam olarak tanınamazsa, OpenStreetMap'te saklandığı şekliyle gösterilir. Bu saatler yerin açık veya kapalı durumunu etkilemez.
+- [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — nesnenin verilerinin OpenStreetMap'te en son doğrulandığı tarih.
 - [Ücret](https://wiki.openstreetmap.org/wiki/Key:fee)
+- [<Translate android="true" ids="poi_zone"/>](https://wiki.openstreetmap.org/wiki/Key:zone) — bir şehrin otopark sistemi içindeki otopark bölgesi, örneğin *M*. Otoparklar için gösterilir.
 - [Erişilebilirlik](https://wiki.openstreetmap.org/wiki/Key:wheelchair)
 - [Genişlik](https://wiki.openstreetmap.org/wiki/Key:width) / [Yükseklik](https://wiki.openstreetmap.org/wiki/Key:height) 
 
 Bir iletişim alanı (örneğin *Web sitesi, Telefon numarası* veya *E-posta*) birden fazla değer içeriyorsa, dokunulduğunda mevcut girişlerin bir listesi görüntülenir. İlgili eylemi gerçekleştirmek için istediğiniz girişi seçin.
 
-Yukarıda listelenen alanların ötesinde, OsmAnd ayrıca OpenStreetMap'ten alınan ekstra tanımlayıcı bilgileri de gösterebilir. Bu öznitelikler, bir yerin özelliklerini daha iyi anlamanıza yardımcı olur ve yükseklik, yön, yapım yılı, yüzey veya kaplama türü, iç mekan seviyesi, ödeme seçenekleri, teslimat veya paket servis kullanılabilirliği ve daha birçok detayı içerebilir. OsmAnd bu öznitelikleri net etiketler ve mümkün olduğunda simgelerle görüntüler, böylece bilgileri okumak ve tanımak daha kolay hale gelir. Tam öznitelik kümesi, seçilen nesne için OpenStreetMap'te mevcut olan verilere bağlıdır.
+Yukarıda listelenen alanların ötesinde, OsmAnd ayrıca OpenStreetMap'ten alınan ekstra tanımlayıcı bilgileri de gösterebilir. Bu öznitelikler, bir yerin özelliklerini daha iyi anlamanıza yardımcı olur ve yükseklik, yön, yapım yılı, yüzey veya kaplama türü, iç mekan seviyesi, ödeme seçenekleri, teslimat veya paket servis kullanılabilirliği ve daha birçok detayı içerebilir. OsmAnd bu öznitelikleri net etiketler ve mümkün olduğunda simgelerle görüntüler, böylece bilgileri okumak ve tanımak daha kolay hale gelir. Her öznitelik, adı ve altında değeriyle gösterilir, örneğin *Sigara içmek* / *Yasak* veya *Paket servis* / *Evet*. Bir özniteliğin birden fazla seçeneği varsa, bunlar tek satırda `•` ile ayrılarak listelenir, örneğin *Kiralık tekneler* / *Kayaklar • Kano*. Tam öznitelik kümesi, seçilen nesne için OpenStreetMap'te mevcut olan verilere bağlıdır.
 
 
 ### Makale Açıklaması {#article-description}
@@ -171,21 +174,20 @@ Yukarıda listelenen alanların ötesinde, OsmAnd ayrıca OpenStreetMap'ten alı
 
 ![Açıklama listesi](@site/static/img/map/description_list_new_android.png) ![Açıklama listesi](@site/static/img/map/description_list_dialog.png)
 
-Bu bölüm, [Wikipedia makalesinden](../plugins/wikipedia.md#wikipedia-article), [Favori](../personal/favorites.md) veya Yol Noktası açıklamasından bir açıklama bölümü içerir, dokunarak tam açıklamayı açabilirsiniz.
-
-Seçilen yerin bir Wikipedia makalesi varsa, bu bölümde kısa bir önizleme gösterilir. Tam makale çevrimdışı olarak mevcut değilse, *Wikipedia'da Oku* düğmesi görünür. Buna dokunmak, kullanıcının erişimine bağlı olarak seçenekler içeren bir iletişim kutusunu açar: satın alınmış plana sahip kullanıcılar bölgesel Wikipedia verilerini indirebilir veya makaleyi tarayıcıda açabilir, ücretsiz kullanıcılar ise makaleyi çevrimiçi açabilir veya çevrimdışı erişim sunan ekrana geçebilir.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
 ![Açıklama listesi](@site/static/img/map/description_list_ios.webp) ![Açıklama listesi](@site/static/img/map/description_list_dialog.webp)
 
-Bu bölüm, [Wikipedia makalesinden](../plugins/wikipedia.md#wikipedia-article), [Favori](../personal/favorites.md) veya Yol Noktası açıklamasından bir açıklama bölümü içerir, dokunarak tam açıklamayı açabilirsiniz.
-
 </TabItem>
 
 </Tabs>
+
+Bu bölüm, [Wikipedia makalesinden](../plugins/wikipedia.md#wikipedia-article), [Favori](../personal/favorites.md) veya Yol Noktası açıklamasından bir açıklama bölümü içerir, dokunarak tam açıklamayı açabilirsiniz.
+
+Seçilen yerin bir Wikipedia makalesi varsa, bu bölümde kısa bir önizleme gösterilir. Tam makale çevrimdışı olarak mevcut değilse, *Wikipedia'da Oku* düğmesi görünür. Buna dokunmak, kullanıcının erişimine bağlı olarak seçenekler içeren bir iletişim kutusunu açar: satın alınmış plana sahip kullanıcılar bölgesel Wikipedia verilerini indirebilir veya makaleyi tarayıcıda açabilir, ücretsiz kullanıcılar ise makaleyi çevrimiçi açabilir veya çevrimdışı erişim sunan ekrana geçebilir.
+
 
 
 ### Alternatif Adlar {#alternative-names}
@@ -267,9 +269,9 @@ Listedeki herhangi bir öğeye dokunarak harita bağlam menüsünü açabilirsin
 
 |Koordinat formatı| |
 |:------|:------|
-| <ul><li>DDD.DDDDD (Düz Ondalık Dereceler)</li><li>DDD.DDDDD (K/G, D/B virgül)</li><li>DDD MM.MMM</li><li> DDD MM SS.S</li><li>[UTM Standardı](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)</li><li>[Açık Konum Kodu](https://en.wikipedia.org/wiki/Open_Location_Code)</li><li>[MGRS](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)</li><li>[İsviçre Izgarası CH1903 ve CH1903+](https://en.wikipedia.org/wiki/Swiss_coordinate_system)</li><li>[OsmAnd Web Bağlantısı](https://osmand.net/map)</li><li>[OpenStreetMap Web Bağlantısı](../map/map-context-menu.md#openstreetmap-link)</li></ul> | ![Koordinatlar](@site/static/img/map/map_context_menu_Coordinates.png) |
+| <ul><li>DDD.DDDDD (Düz Ondalık Dereceler)</li><li>DDD.DDDDD (K/G, D/B virgül)</li><li>DDD MM.MMM</li><li> DDD MM SS.S</li><li>[UTM Standardı](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)</li><li>[Açık Konum Kodu](https://en.wikipedia.org/wiki/Open_Location_Code)</li><li>[MGRS](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)</li><li>[İsviçre Izgarası CH1903 ve CH1903+](https://en.wikipedia.org/wiki/Swiss_coordinate_system)</li><li>[Maidenhead](https://en.wikipedia.org/wiki/Maidenhead_Locator_System)</li><li>[EPSG formatları](../search/search-coordinates.md#customize-coordinate-format)</li><li>[OsmAnd Web Bağlantısı](https://osmand.net/map)</li><li>[OpenStreetMap Web Bağlantısı](../map/map-context-menu.md#openstreetmap-link)</li></ul> | ![Koordinatlar](@site/static/img/map/map_context_menu_Coordinates.png) |
 
-Bağlam menüsünde, bir noktanın çeşitli formatlardaki [coğrafi koordinatlarını](../search/search-coordinates.md#coordinate-format) ve ayrıca paylaşılabilir OsmAnd ve [OpenStreetMap Bağlantılarını](../map/map-context-menu.md#openstreetmap-link) bulabilirsiniz (son seçenek yalnızca [OpenStreetMap düzenleme eklentisi](../plugins/osm-editing.md) etkinleştirildiğinde kullanılabilir). Koordinatlar bölümünü genişletir ve listeden herhangi bir satıra uzun dokunursanız, değerleri otomatik olarak panoya kopyalanır (**Android**) veya açılır mesajda *Kopyala* seçeneği kullanılabilir hale gelir (**iOS**).
+Bağlam menüsünde, bir noktanın [coğrafi koordinatlarını](../search/search-coordinates.md#coordinate-format) profilin [koordinat formatı listesindeki](../search/search-coordinates.md#customize-coordinate-format) formatlarda (Birincil format en başta) ve ayrıca paylaşılabilir OsmAnd ve [OpenStreetMap Bağlantılarını](../map/map-context-menu.md#openstreetmap-link) bulabilirsiniz (son seçenek yalnızca [OpenStreetMap düzenleme eklentisi](../plugins/osm-editing.md) etkinleştirildiğinde kullanılabilir). Koordinatlar bölümünü genişletir ve listeden herhangi bir satıra uzun dokunursanız, değerleri otomatik olarak panoya kopyalanır (**Android**) veya açılır mesajda *Kopyala* seçeneği kullanılabilir hale gelir (**iOS**).
 
 OsmAnd Web Bağlantısı OsmAnd tarafından otomatik olarak tanınabilir (örnek: `https://osmand.net/map?pin=52.51628,13.37771#15/52.51628/13.37771`). Hem OsmAnd hem de [OpenStreetMap bağlantıları](https://wiki.openstreetmap.org/wiki/Browsing#Adding_a_Marker) ilgili sitelerde ilgi çekici yere bir işaretleyici ile açılır.
 
@@ -408,7 +410,7 @@ OpenStreetMap bağlantısı, hakkında tam bilgi bulabileceğiniz OpenStreetMap 
 
 </Tabs>
 
-Harita üzerinde Popüler bir Yere dokunduğunuzda, *İÇN bağlam menüsündeki* **Çevrimiçi Fotoğraflar** bölümü, [Wikipedia](https://www.wikipedia.org/) ve [Wikimedia Commons](https://www.wikimedia.org/) kaynaklı görüntü önizlemelerini görüntüler.
+Harita üzerinde Popüler bir Yere dokunduğunuzda, *İÇN bağlam menüsündeki* **Çevrimiçi Fotoğraflar** bölümü, [Wikipedia](https://www.wikipedia.org/) ve [Wikimedia Commons](https://www.wikimedia.org/) kaynaklı görüntü önizlemelerini görüntüler. Bir İÇN'ye OpenStreetMap'te bir [Mapillary](../plugins/mapillary.md) görüntüsü bağlıysa (`mapillary` etiketi), bu görüntü **Çevrimiçi Fotoğraflar** bölümünde ilk sırada gösterilir. Mapillary eklentisinin etkinleştirilmesi gerekmez.
 
 Bir fotoğrafa dokunmak, şunları yapabileceğiniz **Galeri** görünümünü açar:
 

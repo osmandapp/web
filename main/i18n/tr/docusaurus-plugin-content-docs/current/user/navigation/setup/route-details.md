@@ -1,5 +1,5 @@
 ---
-source-hash: 83ba44a6b8120924bf8226fd362d0affe753ea82cd98cf22d3340db50c6c23f1
+source-hash: b076e363549de89788d39e28c794e1ab1884f389ec642e5833a3ff1b49f7e267
 sidebar_position: 4
 title: Rota Detayları
 ---
@@ -178,7 +178,7 @@ Veri mevcutsa, aşağıdaki türlerden birini seçebilirsiniz:
 
 - *Dokun ve Kaydır*. Parkur noktası ve üzerindeki hareket hakkında bilgi görüntülemek için grafiğe dokunun. Grafik, noktanın haritadaki konumunu vurgular ve cetvel üzerinde hakkında bilgi görüntüler.
 - *Ölçek*. [İki parmak hareketiyle](../../map/interact-with-map.md#gestures) grafiği ölçeklendirin.
-- *Konumumu Takip Et* (*Yalnızca Android*). Harita görünümünü ve grafiği konumunuzla senkronize etmek için [Konumum'a](../../map/interact-with-map.md#my-location-and-zoom) dokunabilirsiniz. Hareket ettikçe, grafik soldan sağa kayacak ve yolunuzun ilerisindeki bilgileri gösterecektir.  
+- *Konumumu Takip Et* (*Yalnızca Android*). Harita görünümünü ve grafiği konumunuzla senkronize etmek için [Konumum'a](../../map/interact-with-map.md#my-position-and-zoom) dokunabilirsiniz. Hareket ettikçe, grafik soldan sağa kayacak ve yolunuzun ilerisindeki bilgileri gösterecektir.  
 
 
 ## Yol Özellikleri {#road-attributes}
@@ -248,7 +248,7 @@ Yol özellikleri, [Rota Detayları](#how-to-access) bölümünde erişilebilir v
 
 Adım adım bilgiler, bir rotada nasıl gezineceğinize dair ayrıntılı [talimatlar](#instructions) sağlar. *Detaylar* menüsüne ek olarak, [*Rota manevraları*](../../widgets/nav-widgets.md#route-guidance) ve [*Şeritler*](../../widgets/nav-widgets.md#lanes) widget'larında da görüntülenir. Bu bilgiler, rotanızda daha iyi gezinmenize yardımcı olur ve önceden plan yapmanızı sağlar.
 
-Ayrıntılı bilgileri görüntülemek veya gerektiği gibi değişiklik yapmak için listedeki rotanın belirli bir bölümüne dokunun. Harita büyür ve bir [Bağlam menüsü](../../map/map-context-menu.md) açılır.
+Ayrıntılı bilgileri görüntülemek veya gerektiği gibi değişiklik yapmak için listedeki rotanın belirli bir bölümüne dokunun. Harita büyür ve bir [Bağlam menüsü](../../map/map-context-menu.md) açılır. Listedeki bir ara hedefe dokunarak haritayı o hedefte açın (*Yalnızca Android*).
 
 
 ### Talimatlar {#instructions}
@@ -257,13 +257,13 @@ Ayrıntılı bilgileri görüntülemek veya gerektiği gibi değişiklik yapmak 
 
 <TabItem value="android" label="Android">
 
-![Navigasyon rotası Android](@site/static/img/navigation/route/navigation_turn_andr.png)
+![Navigasyon rotası Android](@site/static/img/navigation/route/navigation_turn_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigasyon rotası Android](@site/static/img/navigation/route/navigation_turn_ios.png)
+![Navigasyon rotası Android](@site/static/img/navigation/route/navigation_turn_ios.webp)
 
 </TabItem>
 
@@ -276,13 +276,15 @@ Talimatlar, rota boyunca hareket etme hakkında aşağıdaki bilgileri içerir:
 - *Ne yapılacağına dair bir açıklama*, bu açıklama *sokağın veya patikanın adını* içerir.
 - *Toplam mesafe* ve *rotanın süresi*.
 - Mevcut yol için [*Şeritler*](../../widgets/nav-widgets.md#lanes) düzeni.
+- *Ara hedefler*, rota boyunca sıralarına göre; her biri numarası, adı veya koordinatları ile başlangıçtan itibaren mesafe ve süre bilgisiyle gösterilir.
+- *Son hedef*, hedef simgesiyle işaretlenir (*Yalnızca Android*).
 - [*Yol kenarı göstergesi*](#roadside-indicator) (*Yalnızca iOS*).
 
 
 ### Yol Kenarı Göstergesi {#roadside-indicator}
 
-:::caution iOS only
-This type of instruction is currently *not available for the Android* version of the OsmAnd app.
+:::caution Yalnızca iOS
+Bu tür talimat şu anda OsmAnd uygulamasının *Android sürümünde mevcut değildir*.
 :::
 
 ![Yan gösterge](@site/static/img/navigation/route/side_indication.png)

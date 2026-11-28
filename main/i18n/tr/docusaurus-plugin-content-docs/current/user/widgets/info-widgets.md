@@ -1,5 +1,5 @@
 ---
-source-hash: 28da3c8e50c83852f7ae6bc8230206e0c213ee65bd5af30e3431826db73d30bf
+source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
 sidebar_position: 3
 title:  Bilgi Widget'ları
 ---
@@ -346,7 +346,7 @@ Widget modları arasında doğrudan widget'a dokunarak geçiş yapabilirsiniz.
 
 <TabItem value="ios" label="iOS">
 
-![Koordinatlar widget'ı Android](@site/static/img/widgets/coordinates_widget_ios_2.png)  
+![Koordinatlar widget'ı iOS](@site/static/img/widgets/coordinates_widget_ios_2.png)  
 
 </TabItem>
 
@@ -359,12 +359,17 @@ OsmAnd iki tür koordinat widget'ı sunar:
 
 Koordinatlar widget'ları ekranın üst kısmında görüntülenir. Yeşil arka plana sahip simgeler, haritanın görünür kısmının merkezindeki noktanın enlem ve boylamını gösterirken, mavi arka plana sahip simgeler mevcut konumunuzun koordinatlarını gösterir. Desteklenen *Koordinat biçimleri* hakkında bilgiyi *[Koordinatları ara makalesinde](../search/search-coordinates.md#coordinate-format)* bulabilirsiniz.
 
+Her koordinatlar widget'ının kendi *Biçim* ayarı vardır. Varsayılan olarak widget, koordinatları profilin [koordinat biçimi listesindeki](../search/search-coordinates.md#customize-coordinate-format) Birincil biçimde gösterir. Başka bir biçim seçmek için widget'a uzun dokunun ve [widget bağlam menüsünden](../widgets/configure-screen.md#widget-context-menu) *Ayarlar*'ı seçin. İki koordinatlar widget'ı koordinatları farklı biçimlerde gösterebilir.
+
+Seçilen biçim widget ayarlarına kaydedilir: profil ayarlarıyla birlikte kopyalanır ve widget ayarlarının sıfırlanması onu Birincil biçime döndürür.
+
 | | |
 |:------------|:------------|
 | Etkinleştir | **Android:** *<Translate android="true" ids="shared_string_menu,map_widget_config"/> → <Translate android="true" ids="top_widgets_panel"/>/<Translate android="true" ids="bottom_widgets_panel"/> → <Translate android="true" ids="coordinates_widget"/>* |
 |   | **iOS:** *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → <Translate ios="true" ids="top_widgets_panel"/>/<Translate ios="true" ids="bottom_widgets_panel"/> → <Translate ios="true" ids="coordinates"/>* |
 | Dokunarak | Koordinatları panoya kopyalar. |
-| Biçim | *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/> (iOS) veya <Translate android="true" ids="configure_profile"/> (Android) → <br/> <Translate ios="true" ids="general_settings_2,units_and_formats,coords_format"/>* |
+| Biçim | **Android:** *[Widget bağlam menüsü](../widgets/configure-screen.md#widget-context-menu) → <Translate android="true" ids="shared_string_settings,navigate_point_format"/>* |
+|   | **iOS:** *[Widget bağlam menüsü](../widgets/configure-screen.md#widget-context-menu) → <Translate ios="true" ids="shared_string_settings,coords_format"/>* |
 
 
 ## GPS Bilgisi   {#gps-info}
@@ -512,13 +517,13 @@ Daha ayrıntılı bir açıklamayı burada okuyabilirsiniz: **[<Translate androi
 
 <TabItem value="android" label="Android">  
 
-![trip_recording_widget](@site/static/img/widgets/wid_trip_rec.png)
+![Gezi kaydı widget'ı Android](@site/static/img/widgets/wid_trip_rec.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![trip_recording_widget](@site/static/img/widgets/widget_trip_recording-_rec_ios.png)
+![Gezi kaydı widget'ı iOS](@site/static/img/widgets/widget_trip_recording-_rec_ios.png)
 
 </TabItem>
 
@@ -550,7 +555,7 @@ Harici Sensörler widget'larını harita ekranına eklemek için OsmAnd [Harici 
 
 <TabItem value="ios" label="iOS">
 
-![trip_recording_widget](@site/static/img/widgets/external-sensors-widgets_ios.png)
+![Harici sensör widget'ları iOS](@site/static/img/widgets/external-sensors-widgets_ios.png)
 
 </TabItem>
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 419b1d3181228e789d47319998bd398df009d2ef58e3e1bfcd5ea61047213c4f
+source-hash: 1dedf30fcafbdd4bf9df2e543bf8db14623c9186c879536ea1c090f7aff4544b
 sidebar_position: 16
 title: Topografya
 ---
@@ -155,7 +155,7 @@ Eşyükselti eğrileri, [ücretli bir özelliktir](../purchases/index.md).
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,download_srtm_maps"/>*
 
-![Eşyükselti eğrileri menüsü Android](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_andr.png)
+![Eşyükselti eğrileri menüsü Android](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_andr.webp)
 
 </TabItem>
 
@@ -163,7 +163,7 @@ Eşyükselti eğrileri, [ücretli bir özelliktir](../purchases/index.md).
 
 Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/> → Eşyükselti eğrileri*
 
-![Eşyükselti eğrileri menüsü iOS](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_ios.png)
+![Eşyükselti eğrileri menüsü iOS](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_ios.webp)
 
 </TabItem>
 
@@ -185,6 +185,14 @@ Eşyükselti eğrileri, [ücretli bir özelliktir](../purchases/index.md).
 - *<Translate android="true" ids="rendering_attr_contourDensity_name"/>*. Eşyükselti eğrilerinin yoğunluğunu seçin (Düşük, Orta, Yüksek). Daha yüksek yoğunluklar yükleme hızını etkileyebilir.
 - *<Translate android="true" ids="maps_and_resources"/>*. Mevcut bölge ve yakın bölgeler için eşyükselti eğrisi haritalarını görüntüleyin ve indirin.
 
+**Etiket ayarları**:
+
+- *<Translate android="true" ids="rendering_attr_contourLabelDirection_name"/>*. Eşyükselti eğrileri üzerindeki yükseklik sayılarının yönünü seçin:
+    - *<Translate android="true" ids="rendering_value_upright_name"/>*. Sayılar harita ile birlikte döner ve ekranda okunabilir kalır.
+    - *<Translate android="true" ids="rendering_value_uphill_name"/>*. Her sayının üst kısmı, kâğıt topografik haritalarda olduğu gibi yüksek araziye bakar. Harita döndüğünde sayılar bu yönü korur, bu nedenle ekranda ters görünebilirler.
+
+Eşyükselti eğrileri üzerindeki kısa çentikler yokuş aşağıyı gösterir.
+
 
 ## Arazi {#terrain}
 
@@ -198,7 +206,7 @@ Arazi, [ücretli bir özelliktir](../purchases/index.md).
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,shared_string_terrain"/>*
 
-![Arazi menüsü Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_1_andr.png)  ![Arazi menüsü Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_4_andr.png)
+![Arazi menüsü Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_1_andr.webp)  ![Arazi menüsü Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_4_andr.webp)
 
 </TabItem>
 
@@ -212,13 +220,14 @@ Arazi, [ücretli bir özelliktir](../purchases/index.md).
 
 </Tabs>  
 
-**Arazi** seçeneği, *Gölgelendirme*, *Eğim* ve *Rakım* gibi üç özelliği etkinleştirir ve özelleştirmenize olanak tanır. iOS'ta Görselleştirme menüsü ayrıca 3B Rölyef'e dayalı gerçek zamanlı bir arazi gölgelendirme modu olan *Arazi Gölgeleri*'ni de içerir.  
+**Arazi** seçeneği, *Gölgelendirme*, *Eğim* ve *Rakım* gibi üç özelliği etkinleştirir ve özelleştirmenize olanak tanır. iOS'ta Görselleştirme menüsü ayrıca 3B Rölyef'e dayalı gerçek zamanlı bir arazi gölgelendirme modu olan [*Arazi Gölgeleri*](#terrain-shadows)'ni de içerir.  
 Özel özellikler:  
 
-- Aynı anda yalnızca bir seçenek etkinleştirilebilir: Gölgelendirme, Eğim, Rakım veya Arazi Gölgeleri.
+- Aynı anda yalnızca bir seçenek etkinleştirilebilir: Gölgelendirme, Eğim, Rakım veya Arazi Gölgeleri (sonuncusu yalnızca iOS'ta mevcuttur).
 - İlgili haritayı indirip etkinleştirdikten sonra herhangi bir değişiklik görmüyorsanız, uygulamayı yeniden başlatmanız önerilir.
+- Android'de Arazi ekranı ayrıca ayarlarını açan [3B Rölyef](#3d-relief) ve [3B binalar](#3d-buildings) satırlarını da gösterir. Bu satırlar, Arazi anahtarı kapalıyken de görünür kalır.
 
-**Arazi** menüsü, [renk şeması](#default-color-scheme) (**görselleştirme** iOS'ta) seçimi ile [değiştirme](#modify-color-scheme) seçeneğini ( [Pro aboneleri](../../user/purchases/index.md) için), harita üzerindeki katmanın şeffaflığını değiştirme ([görünürlük](#visibility)), ve görüntülenmesi için [yakınlaştırma seviyesini](#zoom-levels) seçme, [önbelleğe alınmış verilerin](#cache-size) boyutu hakkında bilgi ve katmanı görüntülemek için gereken [haritaların](../../user/personal/maps-resources.md) bir listesini içerir.
+**Arazi** menüsü, [görselleştirme](#default-color-scheme) seçimi ile [değiştirme](#modify-color-scheme) seçeneğini ( [Pro aboneleri](../../user/purchases/index.md) için), harita üzerindeki katmanın şeffaflığını değiştirme ([görünürlük](#visibility)), ve görüntülenmesi için [yakınlaştırma seviyesini](#zoom-levels) seçme, [önbelleğe alınmış verilerin](#cache-size) boyutu hakkında bilgi ve katmanı görüntülemek için gereken [haritaların](../../user/personal/maps-resources.md) bir listesini içerir.
 
 
 ## Gölgelendirme, Eğim ve Rakım Katmanları {#hillshade-slope-and-altitude-layers}
@@ -274,7 +283,7 @@ Arazi Gölgeleri, 3B Rölyef gerektirir ve seçildiğinde otomatik olarak etkinl
 
 <TabItem value="android" label="Android">
 
-![Renk şemasını değiştir](@site/static/img/plugins/contour-lines/modify_color_scheme_slope_andr_new.png)   ![Renk şemasını değiştir](@site/static/img/plugins/contour-lines/modify_color_scheme_2_2_andr_new.png)
+![Renk şemasını değiştir](@site/static/img/plugins/contour-lines/modify_color_scheme_slope_andr_new.webp)   ![Renk şemasını değiştir](@site/static/img/plugins/contour-lines/modify_color_scheme_2_2_andr_new.png)
 
 </TabItem>
 
@@ -309,7 +318,7 @@ Palet dosyalarını kullanarak gelişmiş palet özelleştirmesi için [Renk Şe
 | ------ | ------- |
 | ![Görünürlük ](../../../blog/2023-08-28-terrain/img/31.png) | ![Görünürlük ](../../../blog/2023-08-28-terrain/img/74.png) |
 
-*Görünürlük* işlevi, Gölgelendirme için gölgelerin şeffaflığını ve Eğim parametresindeki açıyı temsil etmek için kullanılan renkleri ayarlamak için kullanılır. Arazi Gölgeleri için Görünürlük, arazi gölgelendirme etkisinin gücünü kontrol eder.
+*Görünürlük* işlevi, Gölgelendirme için gölgelerin şeffaflığını ve Eğim parametresindeki açıyı temsil etmek için kullanılan renkleri ayarlamak için kullanılır. iOS'ta [Arazi Gölgeleri](#terrain-shadows) için Görünürlük, arazi gölgelendirme etkisinin gücünü kontrol eder.
 
 ### Yakınlaştırma Seviyeleri {#zoom-levels}
 
@@ -317,7 +326,7 @@ Palet dosyalarını kullanarak gelişmiş palet özelleştirmesi için [Renk Şe
 
 *Yakınlaştırma Seviyeleri* işlevi, Gölgelendirme veya Eğim harita katmanlarının görüntüleneceği harita yakınlaştırma seviyelerinin minimum ve maksimum değerlerini 4'ten 19'a kadar ayarlamanıza olanak tanır.
 
-Arazi Gölgeleri için Yakınlaştırma Seviyeleri mevcut değildir çünkü bu görselleştirme dinamik olarak oluşturulur ve raster katman görünürlük aralıklarına bağlı değildir.
+iOS'ta Arazi Gölgeleri için Yakınlaştırma Seviyeleri mevcut değildir çünkü bu görselleştirme dinamik olarak oluşturulur ve raster katman görünürlük aralıklarına bağlı değildir.
 
 ### Önbellek Boyutu {#cache-size}
 
@@ -358,7 +367,7 @@ Arazi Gölgeleri için Yakınlaştırma Seviyeleri mevcut değildir çünkü bu 
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>* 
 
-![3B Binalar](@site/static/img/map/3d_buildings_4_new.png) ![3B Binalar](@site/static/img/map/3d_buildings_3_new.png)
+![3B Binalar](@site/static/img/map/3d_buildings_4_new.webp) ![3B Binalar](@site/static/img/map/3d_buildings_3_new.png)
 
 </TabItem>
 
@@ -387,7 +396,7 @@ Eğer [OpenStreetMap verileri](https://wiki.openstreetmap.org/wiki/Tag:tunnel%3D
 Android'de bu seçenek yalnızca Topografya eklentisi etkinleştirildiğinde kullanılabilir.  
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,plugin_settings,srtm_plugin_name"/>*
 
-3B binalar ayarları, iki gruba ayrılır: **Görünüm** ve **Performans**.
+3B binalar ayarları iki gruba ayrılır, **Görünüm** ve **Performans**, ardından ayrı bir [**Güneş konumu**](#sun-position) ayarı gelir (*Yalnızca Android*).
 
 ### Görünüm {#appearance}
 
@@ -425,7 +434,7 @@ Android'de bu seçenek yalnızca Topografya eklentisi etkinleştirildiğinde kul
 
 ### Performans {#performance}
 
-**<Translate android="true" ids="performance"/>**, 3B binaların nasıl oluşturulduğunu kontrol eder. Detay seviyesi ve Görünüm mesafesi olmak üzere iki ayarı içerir.
+**<Translate android="true" ids="performance"/>**, 3B binaların nasıl oluşturulduğunu kontrol eder. Detay seviyesi, Görünüm mesafesi ve Gölgeler olmak üzere üç ayarı içerir.
 
 **<Translate android="true" ids="level_of_details"/>**, 3B bina geometrisinin karmaşıklığını belirler:
 - Düşük (varsayılan) — daha basit geometri.
@@ -435,22 +444,32 @@ Android'de bu seçenek yalnızca Topografya eklentisi etkinleştirildiğinde kul
 - Yakın (varsayılan) — size daha yakın binaları oluşturur.
 - Uzak — binaları daha uzun mesafeden oluşturur.
 
-Her iki performans seçeneği de 3B binalar ayar ekranında doğrudan iki konumlu bir geçiş kullanır.
+**<Translate android="true" ids="cast_shadows"/>** (*Yalnızca Android*) haritadaki güneş gölgelerini kontrol eder:
+- Kapalı (varsayılan) — binalar gölgesiz çizilir.
+- Açık — binalar, [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position) bölümünde ayarlanan yönde zemine ve komşu binaların duvarlarına gölge düşürür. [3B Rölyef](#3d-relief) etkinleştirildiğinde arazi de gölge düşürür. Bina gölgelerinin koyuluğu, 3B binaların [Görünürlük](#appearance) ayarına bağlıdır.
+
+Her üç performans seçeneği de 3B binalar ayar ekranında doğrudan iki konumlu bir geçiş kullanır. Gölgeler her profil için ayrı ayarlanır ve yalnızca [Sürüm 2 (OpenGL)](#rendering-engine-android) oluşturma motoruyla kullanılabilir.
 
 **Not:** *Yüksek detay* ve *Uzak görünüm mesafesi* kullanmak görsel görünümü iyileştirir ancak performansı etkileyebilir ve pil kullanımını artırabilir.
 
-<!--
-### Güneş {#sun}
 
-![3D Buildings](@site/static/img/map/sun_setting.png)
+### Güneş Konumu {#sun-position}
 
-**Güneş** ayarı, 3B binaların oluşturma işlemi için kullanılan aydınlatma yönünü kontrol eder. 3B görünümde binalar üzerindeki ışık ve gölgelerin nasıl göründüğünü etkiler. Güneş'e dokunduğunuzda, iki kaydırıcı kullanarak aydınlatmayı ayarlayabileceğiniz bir önizleme ekranı açar:
+<InfoAndroidOnly />
 
-- Azimut — ışık kaynağının yatay yönünü kontrol eder (güneşin pusla yönü).
-- İrtifa — ufuk çizgisi üzerindeki güneş yüksekliğini kontrol eder.
+![Güneş](@site/static/img/map/sun_setting.webp) ![Güneş gölgeleri](@site/static/img/map/sun_shadows.webp)
 
-Bu parametreleri değiştirmek, binalar üzerindeki gölgelerin nasıl düştüğünü değiştirir ve 3B görünümde bina şekillerinin görsel algısını iyileştirebilir. Seçilen aydınlatma parametrelerini onaylamak için Uygula'ya dokunun.
--->
+**<Translate android="true" ids="map_widget_sun_position"/>** ayarı, bina gölgeleri ve 3B Rölyef'in Arazi gölgeleri için ışık yönünü belirler. Bu ayarı 3B binalar ekranından ve 3B Rölyef ekranından açabilirsiniz. Satır mevcut güneş yönünü gösterir ve dokunduğunuzda üç modlu bir önizleme paneli açılır:
+
+- **<Translate android="true" ids="sun_light_live"/>** — haritanın merkezi üzerindeki güneşin o andaki gerçek konumunu kullanır. Azimut ve İrtifa bilgi amaçlı gösterilir.
+- **<Translate android="true" ids="shared_string_date"/>** — haritanın merkezi üzerindeki güneşin seçtiğiniz tarih ve saatteki gerçek konumunu kullanır. Saat, cihazınızın saat diliminde ayarlanır.
+- **<Translate android="true" ids="shared_string_manual"/>** — ışık yönünü iki kaydırıcıyla ayarlamanızı sağlar:
+    - *<Translate android="true" ids="shared_string_azimuth"/>* — ışık kaynağının yatay yönünü kontrol eder (güneşin pusla yönü).
+    - *<Translate android="true" ids="altitude"/>* — güneşin ufuk çizgisi üzerindeki yüksekliğini kontrol eder.
+
+Değişiklikler haritada anında görünür. Seçilen güneş konumunu onaylamak için Uygula'ya dokunun. Varsayılana sıfırla, Manuel moda 315° azimut ve 45° irtifa ile geçer.
+
+**Not:** Güneş konumu yalnızca [Sürüm 2 (OpenGL)](#rendering-engine-android) oluşturma motoruyla kullanılabilir.
 
 
 ## 3B Rölyef {#3d-relief}
@@ -465,7 +484,7 @@ Bu parametreleri değiştirmek, binalar üzerindeki gölgelerin nasıl düştü�
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d"/>*
 
-![3B Rölyef](@site/static/img/plugins/contour-lines/3drelief_switch_andr.png)
+![3B Rölyef](@site/static/img/map/configure_map_topography_andr_new.webp) ![3B Rölyef](@site/static/img/plugins/contour-lines/3drelief_screen_andr.webp)
 
 </TabItem>
 
@@ -480,6 +499,8 @@ Bu parametreleri değiştirmek, binalar üzerindeki gölgelerin nasıl düştü�
 </Tabs>  
 
 3B Rölyef özelliği, yükseltilmiş bir rölyef üretir ve manzalanın üç boyutlu bir temsilini sağlar. 3B Rölyef çevrimdışı çalışır ve [OsmAnd vektör haritaları](../map/vector-maps.md) veya herhangi bir [raster harita](../map/raster-maps.md#layers) ile [Harita Kaynağı](../map/raster-maps.md#main) veya [Alt Katman/Üst Katman](../map/raster-maps.md#overlay) olarak kullanılabilir.
+
+Android'de 3B Rölyef'in ana anahtar, [<Translate android="true" ids="vertical_exaggeration"/>](#vertical-exaggeration), [<Translate android="true" ids="terrain_shadows"/>](#terrain-shadows-android) ve [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position) öğelerini içeren kendi ayar ekranı vardır. Haritayı yapılandır menüsündeki 3B Rölyef öğesi, 3B Rölyef'in açık olup olmadığını ve mevcut Arazi gölgeleri yoğunluğunu gösterir. 3B Rölyef'i Arazi ekranından da açabilirsiniz.
 
 ***Haritada 3B Rölyef nasıl görüntülenir.***
 
@@ -536,6 +557,19 @@ Bu parametreleri değiştirmek, binalar üzerindeki gölgelerin nasıl düştü�
 *Dikey abartı*, *3B rölyef* için özel bir katsayıdır. Ölçeği (*Dikey abartı*) x1'den x3'e değiştirebilirsiniz. Bu özellik, artırılmış detaylarla daha pürüzsüz arazi konturlarını görüntülemenizi sağlar.
 
 
+### Arazi Gölgeleri (Android) {#terrain-shadows-android}
+
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d,terrain_shadows"/>*
+
+![Arazi gölgeleri Android](@site/static/img/plugins/contour-lines/terrain_shadows_andr.webp)
+
+**<Translate android="true" ids="terrain_shadows"/>**, 3B rölyefi arazi geometrisine ve [Güneş konumuna](#sun-position) dayalı olarak gerçek zamanlı gölgelendirir. 3B Rölyef açık olduğu sürece çizilirler.
+
+Bir önizleme paneli açmak için *Arazi gölgeleri*'ne dokunun, yoğunluğu %10 ile %100 arasında ayarlayın (varsayılan %40) ve Uygula'ya dokunun. Yoğunluk her profil için ayrı ayarlanır.
+
+**Not:** Arazi Gölgelendirme gösterirken Arazi gölgeleri kapalıdır, çünkü Gölgelendirme rölyefi zaten gölgelendirir.
+
+
 ### Gölgelendirme ve 3B Rölyef {#hillshade-and-3d-relief}
 
 | Gölgelendirme | 3B Rölyef |
@@ -545,7 +579,7 @@ Bu parametreleri değiştirmek, binalar üzerindeki gölgelerin nasıl düştü�
 **Gölgelendirme**, arazinin eğimini ve şeklini görsel olarak temsil eden gölgeler kullanarak araziyi gösteren bir harita türüdür.  
 **3B Rölyef**, haritaya üç boyutlu efektler ekleyen bir özelliktir.  
 
-*Gölgelendirme*'yi **devre dışı bırakır** ve *3B Rölyef*'i **etkinleştirirseniz**, rölyef gölgeleri hala görünür olacaktır çünkü *Gölgelendirme* ve *3B Rölyef* haritayı görselleştirmenin iki farklı yoludur. *Gölgelendirme*, araziye dayalı gölgeler oluşturur ve bunları haritaya eklerken, *3B Rölyef*, arazinin derinliğini ve şeklini göstermek için 3B öğeleri modeller ve gölgeler görselleştirmenin bir parçasıdır. Bu özellikler paralel olarak çalışabilir ve *Gölgelendirme*'yi devre dışı bırakmak 3B efektlerin nasıl görüntülendiğini etkilemez.  
+*Gölgelendirme*'yi **devre dışı bırakır** ve *3B Rölyef*'i **etkinleştirirseniz**, rölyef gölgeleri hala görünür olacaktır çünkü *Gölgelendirme* ve *3B Rölyef* haritayı görselleştirmenin iki farklı yoludur. *Gölgelendirme*, araziye dayalı gölgeler oluşturur ve bunları haritaya eklerken, *3B Rölyef*, arazinin derinliğini ve şeklini göstermek için 3B öğeleri modeller ve gölgeler görselleştirmenin bir parçasıdır. Bu özellikler paralel olarak çalışabilir ve *Gölgelendirme*'yi devre dışı bırakmak 3B efektlerin nasıl görüntülendiğini etkilemez. Android'de bu rölyef gölgeleri [Arazi gölgeleridir](#terrain-shadows-android) ve Arazi Gölgelendirme gösterirken kapalıdır.  
 
 **Gölgelendirme** **etkinleştirildiğinde**, rölyef gölgeleri olan bir görüntü, *3B Rölyef* görüntüsünden daha ayrıntılı, daha koyu ve daha basamaklı görünür. Bunun açıklaması, *Gölgelendirme*'nin arazinin gradyanlarını ve kontrastlarını vurgulayarak daha keskin ve daha ayrıntılı bir görüntü oluşturmasıdır. *3B Rölyef* özelliği, haritaya daha akıcı ve pürüzsüz bir görünüm kazandırarak araziyi yumuşatır ve bazı ince detayların görünürlüğünü potansiyel olarak azaltır.
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 69a15a23cc725f22e2dd8962fb91debccdaa86603e6f39ec18ec3c598315a9c5
+source-hash: 863d3df7ebcb8f1a0a362a1a56c188f42daa47139cbfa9d9825346e82b510df5
 sidebar_position: 6
 title: Harici Sensörler
 ---
@@ -87,7 +87,8 @@ Yeni bir sensör eşleştirmek için şu adımları izleyin:
 - **iOS**'ta, donanım sınırlamaları nedeniyle yalnızca **Bluetooth Düşük Enerji (BLE)** sensörleri desteklenir. ANT+ sensörleri mevcut değildir.
 - **Android**'de, cihazınıza bağlı olarak hem BLE hem de ANT+ sensörleri desteklenebilir. Daha fazla ayrıntı için [ANT+ uyumluluk kılavuzuna](https://www.thisisant.com/consumer/ant-101/ant-in-phones) bakın.
 - Bir sensör her bağlandığında veya bağlantısı kesildiğinde bir **açılır bildirim** görünecektir.
-- **Bisiklet güç sensörleri** yalnızca Android'de ANT+ aracılığıyla kullanılabilir.
+- **Bisiklet güç sensörleri** yalnızca Android'de ANT+ ve BLE aracılığıyla kullanılabilir.
+- **Android**'de, birden fazla veri türü ileten bir sensör (örneğin koşu hızını ve kadansı da ölçen bir kalp atış hızı monitörü veya kalp atış hızı ve sıcaklık ölçen kulaklıklar) listede tek bir cihaz olarak görünür. OsmAnd, bu sensörden desteklenen tüm veri türlerini okur.
 
 
 ## Sensör Ayarları {#sensor-settings}
@@ -123,7 +124,7 @@ OsmAnd'de listelenen her eşleştirilmiş harici sensörün aşağıdaki seçene
 - **Bağlan / Bağlantıyı Kes** – bağlantı durumunu değiştirir.
 - **Yeniden Adlandır** – sensöre özel bir ad atar.
 - **Sensörü Unut** – sensörü listeden kaldırır (daha sonra tekrar eşleştirilebilir).
-- **Ayarlar** – sensör ayrıntıları ekranını açar (sensör tipi, değerler, pil seviyesi, tekerlek çevresi ayarı).
+- **Ayarlar** – sensör ayrıntıları ekranını açar (sensör tipi, değerler, pil seviyesi, tekerlek çevresi ayarı). **Android**'de, birden fazla veri türüne sahip bir sensör için ekran tüm değerlerini gösterir.
 
 ***Notlar:***
 
@@ -139,7 +140,7 @@ OsmAnd'de listelenen her eşleştirilmiş harici sensörün aşağıdaki seçene
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,data_settings,external_sensor_widgets"/>*
 
-![Harici sensörler](@site/static/img/plugins/sensors/external_sensors_trip_recording_1.png)  ![Harici sensörler](@site/static/img/plugins/sensors/external_sensors_trip_recording_2.png)  
+![Harici sensörler](@site/static/img/plugins/sensors/external_sensors_trip_recording_1.webp)  ![Harici sensörler](@site/static/img/plugins/sensors/external_sensors_trip_recording_2.webp)  
 
 </TabItem>
 
@@ -147,7 +148,7 @@ OsmAnd'de listelenen her eşleştirilmiş harici sensörün aşağıdaki seçene
 
 Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,shared_string_external"/>*
 
-![Harici sensörler eklentisi](@site/static/img/plugins/sensors/external_sensors_pair_sensors_5_ios.png)  ![Harici sensörler eklentisi](@site/static/img/plugins/sensors/external_sensors_pair_sensors_6_ios.png)  
+![Harici sensörler eklentisi](@site/static/img/plugins/sensors/external_sensors_pair_sensors_5_ios.webp)  ![Harici sensörler eklentisi](@site/static/img/plugins/sensors/external_sensors_pair_sensors_6_ios.webp)  
 
 </TabItem>
 
@@ -157,7 +158,7 @@ Yolculuğunuz sırasında [Yolculuk kaydı eklentisini](../plugins/trip-recordin
 
 1. **Harici Sensörler eklentisinin** etkinleştirildiğinden emin olun.
 2. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,data_settings,external_sensor_widgets"/>*'a gidin.
-3. Kaydetmek istediğiniz sensör tiplerini seçin (örn. kadans, kalp atış hızı, hız).
+3. Kaydetmek istediğiniz her veri türü için (örn. kadans, kalp atış hızı, hız), veri kaynağı olarak kullanılacak sensörü seçin.
 4. Yolculuğunuzu kaydetmeye başlayın. OsmAnd, seçilen sensör verilerini GPX izine kaydedecektir.
 
 ***Notlar:***
@@ -165,6 +166,9 @@ Yolculuğunuz sırasında [Yolculuk kaydı eklentisini](../plugins/trip-recordin
 - Mevcut sensör tiplerinin listesi, hiçbir sensör bağlı olmasa bile gösterilir.
 - Henüz hiçbir sensör eşleştirilmediyse, eklenti ayarlarındaki [Yeni sensör eşleştir](#pair-new-sensor) düğmesini kullanın.
 - Pil seviyesi verileri GPX dosyalarına kaydedilmez ve harita üzerinde analiz için kullanılamaz.
+- **Android**'de, birden fazla veri türüne sahip tek bir sensör, bu veri türlerinin her biri için kaynak olarak seçilebilir.
+- Her veri türü için varsayılan kaynak *Bağlı herhangi biri*'dir. OsmAnd, bu türde bağlı bir sensörden veri kaydeder. Bir veri türünü kaydetmeyi durdurmak için *Hiçbiri*'ni seçin.
+- **Android**'de, eşleşen eşleştirilmiş sensörün adı *Bağlı herhangi biri*'nin yanında gösterilir. Seçilen bir sensörü unutursanız, kaynak *Bağlı herhangi biri*'ne döner.
 
 :::note Biçim uyumluluğu
 OsmAnd, sensör verilerini GPX dosyalarına gömmek için [iz kaydını](../plugins/trip-recording.md#recorded-gpx-file) kullanır. Bu biçim birçok spor ve antrenman uygulamasıyla (örn. Strava, Runkeeper) uyumludur.
@@ -235,7 +239,7 @@ Desteklenen widget türleri:
 
 1. **<Translate android="true" ids="map_widget_ant_heart_rate"/>** – eşleştirilmiş bir monitörden gerçek zamanlı kalp atış hızını görüntüler.
 2. **<Translate android="true" ids="map_widget_ant_bicycle_power"/>** (*yalnızca Android*) – mevcut pedal çevirme gücünü watt cinsinden gösterir.
-3. **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>** – dakikadaki pedal devir sayısını gösterir.
+3. **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>** – dakikadaki pedal devir sayısını gösterir. Kadans verisi bir kadans sensöründen veya kadans ileten bir bisiklet güç sensöründen gelebilir.
 4. **<Translate android="true" ids="map_widget_ant_bicycle_speed"/>** – mevcut bisiklet hızı.
 5. **<Translate android="true" ids="map_widget_ant_bicycle_dist"/>** – sensör tarafından ölçülen toplam mesafe.
 6. **<Translate android="true" ids="external_device_characteristic_temperature"/>** – mevcut ortam sıcaklığı.
@@ -266,7 +270,7 @@ Desteklenen widget türleri:
 
 </Tabs>
 
-Varsayılan olarak, widget bu türdeki ilk bağlı sensörü gösterir. Belirli bir sensörü kullanmak istiyorsanız, **Veri kaynağı**'na dokunun ve bağlı sensörler listesinden seçim yapın.
+Varsayılan olarak, widget bu türdeki ilk bağlı sensörü gösterir. Belirli bir sensörü kullanmak istiyorsanız, **Veri kaynağı**'na dokunun ve bağlı sensörler listesinden seçim yapın. **Android**'de, birden fazla veri türüne sahip bir sensör, eşleşen her widget'ta kaynak olarak kullanılabilir; örneğin *Kalp atış hızı*, *Bisiklet hızı* ve *Bisiklet kadansı*.
 
 **iOS**'ta, widget'ta hangi değeri görüntüleyeceğinizi seçebilirsiniz:  
 

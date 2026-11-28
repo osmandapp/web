@@ -44,19 +44,19 @@ Ayrıca, seçilen klasörü incelemeyi kolaylaştırmak için diğer tüm favori
 
 **Paylaş** seçeneğini belirlemek, paylaşım ekranını açar; burada bir Favoriler klasörüne erişim yapılandırılabilir. Aşağıdaki erişim modlarından biri seçilebilir:
 - *Özel*. Yalnızca siz klasörü görüntüleyebilirsiniz. Özel'e geçiş, daha önce onaylanmış tüm kullanıcıların erişimini iptal eder. Değişiklik uygulanmadan önce bir onay iletişim kutusu gösterilir.
-- *Sadece Talep Üzerine*. Linke sahip herkes erişim isteyebilir. İstekler Bekleyen listesinde görünür; burada onaylanabilir, reddedilebilir veya engellenebilir.
+- *Sadece Talep Üzerine*. Linke sahip herkes erişim isteyebilir. İstekler Beklemede listesinde görünür; burada onaylanabilir, reddedilebilir veya engellenebilir.
 - *Herkes*. Linke sahip herkes, onay olmadan hemen klasörü görüntüleyebilir.  
 Seçilen erişim moduna bağlı olarak, **Bağlantıyı kopyala** düğmesi kullanılabilir hale gelir. Link, görüntüleme veya erişim isteği için paylaşılabilir.
 
 Paylaşım ekranı üç kullanıcı listesi içerir:
-- Onaylanmış — klasöre şu anda erişimi olan kullanıcılar.
-- Bekleyen — erişim isteyen ve onay veya ret bekleyen kullanıcılar.
-- Engellenmiş — erişim veya erişim isteği izin verilmeyen kullanıcılar.  
+- Onaylandı — klasöre şu anda erişimi olan kullanıcılar.
+- Beklemede — erişim isteyen ve onay veya ret bekleyen kullanıcılar.
+- Engellendi — erişim veya erişim isteği izin verilmeyen kullanıcılar.  
 Her kullanıcı girişi, durumlarını değiştirme veya erişimi kaldırma olanağı sağlayan bir menü içerir.
 
 Erişim yapılandırması sırasında aşağıdaki iletişim kutuları görünebilir:
 - *Erişimi değiştir*. Klasörü Özel'e geçirirken görüntülenir. İletişim kutusu, değişikliği onaylamadan önce tüm mevcut kullanıcı erişiminin iptal edileceğini uyarır.
-- *Erişim istekleri*. Bekleyen listesinde kullanıcıları yönetirken görüntülenir; erişim isteklerinin onaylanmasına veya reddedilmesine olanak tanır.
+- *Erişim istekleri*. Beklemede listesinde kullanıcıları yönetirken görüntülenir; erişim isteklerinin onaylanmasına veya reddedilmesine olanak tanır.
 
 ![OsmAnd Web bulut favorileri düzenleme](@site/static/img/web/favorites_share.png) ![OsmAnd Web bulut favorileri düzenleme](@site/static/img/web/favorites_share_2.png)
 
@@ -127,7 +127,7 @@ Görünüm önizlemesi, simge, renk veya şekil değiştirildiğinde hem düzenl
 Düzenlemenin yanı sıra, her favori Detaylar panelinden veya Favoriler listesindeki üç nokta menüsünden (⋮) erişilebilen birkaç başka eylem sağlar:
 - *Sil* - seçilen favoriyi kalıcı olarak kaldırır. Bu eylem hem Detaylar panelinden hem de üç nokta menüsünden kullanılabilir. Silme, senkronizasyondan sonra tüm cihazlardaki favoriyi etkiler.
 - *Paylaş* - bu eylem, yere doğrudan bir bağlantı paylaşmanıza olanak tanır.
-- *Yol tarifi al* - seçilen favoriyi rota planlama için başlangıç noktası olarak ayarlar. Rota paneli otomatik olarak açılır; hedef seçmenize ve navigasyon profilini belirlemenize olanak tanır.
+- *Buradan yol tarifi* - seçilen favoriyi rota planlama için başlangıç noktası olarak ayarlar. Rota paneli otomatik olarak açılır; hedef seçmenize ve navigasyon profilini belirlemenize olanak tanır.
 - *Navigasyon* - seçilen favoriyi hedef noktası olarak ayarlar. 
 
 

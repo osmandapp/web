@@ -1,5 +1,5 @@
 ---
-source-hash: 7e74d8e729a7775c93238e36743008fee12f77b91a8c85d8e584e27960d9c988
+source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
 sidebar_position: 4
 title: Navigasyon Widget'ları
 ---
@@ -191,6 +191,8 @@ Yönü görüntülemek için bir **hedef nokta** seçilmelidir. Navigasyon için
 - **Genişlet düğmesini göster** seçeneğini etkinleştirerek veya devre dışı bırakarak Navigasyon kullanıcı arayüzü genişletme düğmesini gösterebilir veya gizleyebilirsiniz. Bu seçenek varsayılan olarak etkindir.
 
 > NOT: Widget yalnızca navigasyon sırasında görünür.
+
+Yatay yönlendirmedeki Android telefonlarda *<Translate android="true" ids="map_widget_route_information"/>* widget'ı varsayılan olarak gizlidir. Bunun yerine *<Translate android="true" ids="map_widget_right"/>*, [<Translate android="true" ids="map_widget_distance_to_destination"/>](#distance-to-destination), [<Translate android="true" ids="map_widget_time_to_destination"/>](#time-to-destination), [<Translate android="true" ids="map_widget_distance_to_intermediate"/>](#distance-to-intermediate) ve [<Translate android="true" ids="map_widget_time_to_intermediate"/>](#time-to-intermediate) widget'larını gösterir. Bu widget'ların herhangi birini [<Translate android="true" ids="map_widget_config"/>](../widgets/configure-screen.md) bölümünden gösterebilir veya gizleyebilirsiniz.
 
 | | |
 |:------------|:------------|

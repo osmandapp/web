@@ -1,5 +1,5 @@
 ---
-source-hash: 0ff7364a256b1982c1f9ac7f66d9ab349e65572382849506fac7f1774a3047d0
+source-hash: ff258064d779b26129f3ed54a6c4982b439d96449a0d7c6d702aefdfb1ea57ae
 sidebar_position: 8
 title: Popüler Yerler
 ---
@@ -175,7 +175,7 @@ Haritadaki bir İÇN'ye dokunmak, [çevrimiçi fotoğrafları](#online-photos) g
 
 </Tabs>
 
-Bu, seçilen Popüler Yer'in (Wikipedia) bir fotoğraf önizlemesini görüntüleyen [İÇN bağlam menüsü](./map-context-menu.md) içindeki bir bölümdür. Mevcut fotoğraflar arasında gezinmek için yatay olarak kaydırabilir veya [tam ekran modunda](#gallery) açmak için herhangi bir görüntüye dokunabilirsiniz.
+Bu, seçilen Popüler Yer'in (Wikipedia) bir fotoğraf önizlemesini ve OpenStreetMap'te İÇN'ye bağlı fotoğrafları görüntüleyen [İÇN bağlam menüsü](./map-context-menu.md) içindeki bir bölümdür. İÇN'nin [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) etiketindeki fotoğraf, [Mapillary eklentisi](../plugins/mapillary.md) devre dışı olsa bile ilk sırada gösterilir. Android'de [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) etiketindeki fotoğraflar bunu izler, yani sıralama Mapillary, Panoramax, Wikimedia şeklindedir. Mevcut fotoğraflar arasında gezinmek için yatay olarak kaydırabilir veya [tam ekran modunda](#gallery) açmak için herhangi bir görüntüye dokunabilirsiniz.
 
 Çevrimiçi görüntülenen görüntüler, çevrimdışı erişim için otomatik olarak önbelleğe alınır. Önbelleğe alınmış fotoğraflar köşede küçük bir çevrimdışı rozet gösterir. Önizleme ızgarası iPadOS ve macOS'ta ekran boyutuna uyum sağlar ve büyük ekranlarda rahat bir görüntü düzeni sağlar. OsmAnd ayrıca Çevrimiçi Fotoğraflar bölümü kapatıldığında tekrarlanan ağ isteklerini tetiklemeyi önler ve farklı İÇN'ler arasında hızlı geçişlerde önceki istekleri iptal eder.
 
@@ -209,12 +209,12 @@ Her fotoğraf üzerinde aşağıdaki eylemleri de gerçekleştirebilirsiniz:
   Seçilen görüntüyü cihazınızda yüklü herhangi bir uyumlu uygulama (örn. mesajlaşma, e-posta veya sosyal medya) kullanarak paylaşın. Paylaşılan içerik, görüntüyü ve kaynak bağlantısını (varsa) içerir.
 
 - **Ayrıntılar**  
-  Görüntü hakkında meta verileri gösteren ayrıntılı bir görünüm açın: *Açıklama (tam metin)*, *Ad*, *Eklenme tarihi*, *Yazar*, *Lisans*, *Kaynak* ve *Doğrudan bağlantı*.
+  Görüntü hakkında meta verileri gösteren ayrıntılı bir görünüm açın: *Açıklama (tam metin)*, *Ad*, *Eklenme tarihi*, *Yazar*, *Lisans*, *Kaynak* ve *Doğrudan bağlantı*. Android'de Mapillary fotoğrafları *Yazar*, *Eklenme* (çekim tarihi), *Kaynak*, *Lisans* ve fotoğraf sayfasına [Mapillary](https://www.mapillary.com/) üzerinde bir *Bağlantı* gösterir.
 
   **Not:** Açıklama dili, uygulamanın görüntüleme diline bağlıdır. Seçili dilde açıklama mevcut değilse, OsmAnd İngilizce sürümü veya ilk mevcut çeviriyi gösterir.
 
 - **Tarayıcıda aç**  
-  Görüntünün kaynak sayfasını (genellikle [Wikimedia Commons](https://commons.wikimedia.org/)) varsayılan tarayıcınızda başlatın. Bu, tam görüntüyü, lisans bilgilerini ve ilgili içeriği görüntülemenizi sağlar.
+  Görüntünün kaynak sayfasını (genellikle [Wikimedia Commons](https://commons.wikimedia.org/) veya Mapillary fotoğrafları için fotoğraf görüntüleyici sayfası) varsayılan tarayıcınızda başlatın. Bu, tam görüntüyü, lisans bilgilerini ve ilgili içeriği görüntülemenizi sağlar.
 
 - **İndir**  
   Görüntüyü cihazınızın depolama alanına kaydedin. İndirilen görüntü, cihazınızın varsayılan İndirilenler klasöründe bulunabilir ve çevrimdışı erişilebilir.

@@ -1,5 +1,5 @@
 ---
-source-hash: 12859aed31054d27571dc9a0910d7e62a38fcd714e1d7bfee71f8429a0d97b36
+source-hash: b4619639adb2d5e3d6b6f586ec94e6848cf1ff4a970a0e9fc0c20c0320aa4f1e
 sidebar_position: 2
 title: Seyahat Rehberleri
 ---
@@ -171,7 +171,7 @@ Bu menüde, çevrimdışı çalışırken makalelerin görünümünü özelleşt
 Seçenekler menüsünde, çevrimdışı olduğunuzda kullanmak üzere görüntülenen makalelerdeki resimleri kaydedip kaydetmeyeceğinizi seçebilirsiniz. Ayrıca mevcut resim önbelleğini temizleyebilir veya arama geçmişini silebilirsiniz (yalnızca *Seyahat rehberlerinde* arama yaparken çalışır).
 
 - &nbsp;**<Translate android="true" ids="wikivoyage_download_pics"/>**. Makalelerdeki resimler çevrimdışı kullanım için indirilebilir.  
-- &nbsp;**<Translate android="true" ids="images_cache"/>**. Belleği boşaltmak için resim önbelleğini temizler.
+- &nbsp;**<Translate android="true" ids="images_cache"/>**. Belleği boşaltmak için resim önbelleğini temizler. Önbellek Wikipedia eklentisiyle paylaşılır, bu nedenle önbelleği temizlemek Wikipedia makalelerinin kaydedilmiş görsellerini de siler.
 - &nbsp;**<Translate android="true" ids="delete_search_history"/>**. [Arama geçmişini](#search) temizler.
 
 ## Seyahat Makalesi {#travel-article}

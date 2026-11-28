@@ -1,5 +1,5 @@
 ---
-source-hash: 29aee15aa7d6e1296c66724ac7bbabc3ae16f2dfc66408b0df93bdc937bf4164
+source-hash: 178d141932f7b8720f2c8c3d8aecc4e60ae376a12c49b662bf86080720fb83d6
 sidebar_position: 5
 title: Vektör Haritalar
 ---
@@ -416,7 +416,7 @@ Android'de bu seçenek, Topografya eklentisi etkinleştirildiğinde kullanılabi
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_and.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_and.png)
+![Deniz derinliği çizgi kalınlığı](@site/static/img/map/nautical_depth_width_and.png)  ![Deniz derinliği rengi](@site/static/img/map/nautical_depth_color_and.png)
 
 </TabItem>
 
@@ -424,7 +424,7 @@ Android'de bu seçenek, Topografya eklentisi etkinleştirildiğinde kullanılabi
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_ios.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_ios.png)
+![Deniz derinliği çizgi kalınlığı](@site/static/img/map/nautical_depth_width_ios.png)  ![Deniz derinliği rengi](@site/static/img/map/nautical_depth_color_ios.png)
 
 </TabItem>
 
@@ -469,7 +469,7 @@ Deniz haritası görünümü hakkında daha fazla ayrıntı için [Deniz Haritas
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
-![show-borders-andr](@site/static/img/map/show-borders-andr.png)  
+![Harita sınırlarını göster](@site/static/img/map/show-borders-andr.png)  
 
 </TabItem>
 
@@ -477,7 +477,7 @@ Deniz haritası görünümü hakkında daha fazla ayrıntı için [Deniz Haritas
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
-![show-borders-ios](@site/static/img/map/show-borders-ios.png)
+![Harita sınırlarını göster](@site/static/img/map/show-borders-ios.png)
 
 </TabItem>
 
@@ -506,12 +506,22 @@ Koordinat Izgarasının Renk Özelleştirmesi [ücretli bir özelliktir](../purc
 
 <TabItem value="android" label="Android">  
 
-![Koordinat ızgarası menüsü](@site/static/img/map/coordinates_grid_settings_andr.png) ![Koordinat ızgarası menüsü](@site/static/img/map/coordinates_grid_format_andr.webp)
+![Koordinat ızgarası menüsü](@site/static/img/map/coordinates_grid_settings_andr.webp) ![Koordinat ızgarası menüsü](@site/static/img/map/coordinates_grid_format_andr.webp)
 
-**Koordinat Izgarası** özelliği, harita üzerine bir referans ızgarası yerleştirerek farklı koordinat sistemlerine dayalı enlem ve boylam çizgilerini görselleştirmenizi sağlar. Bu özellik, hassas konum referansı ve jeo-uzamsal navigasyon için kullanışlıdır. 
+</TabItem>
+
+<TabItem value="ios" label="iOS">  
+
+![Koordinat ızgarası menüsü](@site/static/img/map/coordinates_grid_settings_ios.webp) ![Koordinat ızgarası menüsü](@site/static/img/map/coordinates_grid_format_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+**Koordinat Izgarası** özelliği, harita üzerine bir referans ızgarası yerleştirerek seçilen koordinat sistemine bağlı olarak enlem ve boylam çizgilerini veya metrik ızgara çizgilerini görselleştirmenizi sağlar. Bu özellik, hassas konum referansı ve jeo-uzamsal navigasyon için kullanışlıdır. 
 
 Aşağıdaki seçenekleri yapılandırabilirsiniz:
-- **Yakınlaştırma seviyeleri:** ızgaranın görünür olduğu minimum ve maksimum yakınlaştırma seviyelerini (2 - 22) ayarlayın.
+- **Yakınlaştırma seviyeleri:** ızgaranın görünür olduğu minimum ve maksimum yakınlaştırma seviyelerini (0 - 22) ayarlayın.
 - **Etiket konumu:** ızgara etiketleri için *Kenarlar* (varsayılan) veya *Merkez* arasında seçim yapın.
 - **Izgara rengi:** Gündüz/Gece modu için ayrı ayrı mevcuttur. 
 - **Koordinat formatı:** mevcut birkaç formattan birini seçin (aşağıdaki listeye bakın).
@@ -529,41 +539,11 @@ Aşağıdaki seçenekleri yapılandırabilirsiniz:
 
 **Son kullanılan** bölümü, yakın zamanda kullanılan koordinat sistemlerini gösterir. Desteklenen başka bir koordinat sistemini eklemek için *Diğer formatı seç* öğesine dokunun. Koordinat sistemi adı veya EPSG koduyla arama yapabilir, ardından listeye eklemek için *+* öğesine dokunabilirsiniz.
 
-Varsayılan olarak, uygulama [Genel ayarlar](../personal/profiles.md#units--formats) bölümünde seçilen koordinat formatını kullanır, ancak bu menüde doğrudan değiştirebilirsiniz.
+**Not:** Liste yalnızca ızgaranın doğru şekilde görüntüleyebildiği koordinat sistemlerini içerir: metre cinsinden ölçülen ve sistemin tüm alanında geçerli, WGS 84'e tek bir datum dönüşümü olan sistemler. Fit veya diğer metrik olmayan birimlerle ölçülen sistemler ile birden fazla bölgesel dönüşüm gerektiren sistemler ızgara için kullanılamaz.
+
+Varsayılan olarak ızgara DDD.DDDDD formatını kullanır. Bu menüde seçtiğiniz format yalnızca koordinat ızgarasına uygulanır.
 
 [Hızlı eylem](../widgets/quick-action.md#overview): [Haritayı Yapılandır](../widgets/quick-action.md#configure-map) grubuna hızlı erişim için *Koordinat Izgarasını Göster/Gizle* hızlı geçişini de ekleyebilirsiniz.
-
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">  
-
-![show-borders-ios](@site/static/img/map/coordinates_grid_settings_ios.png)
-
-**Koordinat Izgarası** özelliği, harita üzerine bir referans ızgarası yerleştirerek farklı koordinat sistemlerine dayalı enlem ve boylam çizgilerini görselleştirmenizi sağlar. Bu özellik, hassas konum referansı ve jeo-uzamsal navigasyon için kullanışlıdır. 
-
-Aşağıdaki seçenekleri yapılandırabilirsiniz:
-- **Yakınlaştırma seviyeleri:** ızgaranın görünür olduğu minimum ve maksimum yakınlaştırma seviyelerini (2 - 22) ayarlayın.
-- **Etiket konumu:** ızgara etiketleri için *Kenarlar* (varsayılan) veya *Merkez* arasında seçim yapın.
-- **Izgara rengi:** Gündüz/Gece modu için ayrı ayrı mevcuttur. 
-- **Koordinat formatı:** mevcut birkaç formattan birini seçin (aşağıdaki listeye bakın).
-
-***Mevcut koordinat formatları:***
-
-- **WGS84** (EPSG:4326) -  **DD°MM′SS″** (Derece, Dakika, Saniye)
-- **WGS84** (EPSG:4326) - **DD.DDDDD°** (Ondalık Dereceler - WGS84 varsayılan formatı)
-- **WGS84** (EPSG:4326) - **DD°MM.MMM′** (Derece, Ondalık Dakika)
-- **UTM** (EPSG:6387, Evrensel Enine Merkatör - bölge tabanlı ızgara sistemi). Minimum yakınlaştırma seviyesi 9'dur, her 6°'de bir meridyenlerle ayrıldığı için aynı anda yalnızca bir UTM bölgesi görüntülenir.
-- **MGRS** (Askeri Izgara Referans Sistemi)
-
-Varsayılan olarak, uygulama [Genel ayarlar](../personal/profiles.md#units--formats) bölümünde seçilen koordinat formatını kullanır, ancak bu menüde doğrudan değiştirebilirsiniz.
-
-[Hızlı eylem](../widgets/quick-action.md#overview): [Haritayı Yapılandır](../widgets/quick-action.md#configure-map) grubuna hızlı erişim için *Koordinat Izgarasını Göster/Gizle* hızlı geçişini de ekleyebilirsiniz.
-
-
-</TabItem>
-
-</Tabs>
 
 
 ## Rotalar {#routes}

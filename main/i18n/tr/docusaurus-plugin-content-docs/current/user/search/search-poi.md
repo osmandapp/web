@@ -1,5 +1,5 @@
 ---
-source-hash: 97f2c33a4074c4cc756ff122bf583a92e9a6275e2f47dd97dda9ca19c19cf16f
+source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
 sidebar_position: 4
 title: POI Ara
 ---
@@ -152,9 +152,9 @@ Bu yer, şunlar için aranırken görünebilir:
 
 **Kategorilere Göre Ara** aracı, farklı kategorilere ayrılmış nesneleri, yerleri ve rotaları hızlı bir şekilde bulmanızı sağlar. 
 
-OsmAnd'daki POI kategorileri OpenStreetMap etiketlerine dayanır. Bazı yerler, harita verilerinde daha spesifik bir tür mevcut değilse daha genel bir kategori altında görünebilir (örneğin, bir kilise `Place of worship` altında görünebilir).
+OsmAnd'daki POI kategorileri OpenStreetMap etiketlerine dayanır. Bazı yerler, harita verilerinde daha spesifik bir tür mevcut değilse daha genel bir kategori altında görünebilir (örneğin, bir kilise `Place of worship` altında görünebilir). OsmAnd'ın tanımadığı türdeki ofisler `Company` altında görünür.
 
-Her kategorinin benzersiz bir özellik kümesi vardır ve bu araç, ek özellikler için farklı değerler seçerek arama sonuçlarını iyileştirmenize olanak tanıyan filtrelere sahiptir.
+Her kategorinin benzersiz bir özellik kümesi vardır ve bu araç, ek özellikler için farklı değerler seçerek arama sonuçlarını iyileştirmenize olanak tanıyan filtrelere sahiptir. Yerleri bir özelliğe göre de bulabilirsiniz: özelliğin adını arama çubuğuna yazın, örneğin `Smoking`, ve bu özelliğin mevcut olduğu yerleri görmek için önerilen kategoriyi seçin.
 
 Nasıl çalışır:
 
@@ -183,13 +183,13 @@ Listedeki seçilen POI'ye dokunmak, POI'nin [Harita Bağlam menüsünü](../map/
 
 <TabItem value="android" label="Android">
 
-![POI Ara Android](@site/static/img/search/search_poi_filter_andr.png)
+![POI Ara Android](@site/static/img/search/search_poi_filter_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![POI Ara iOS](@site/static/img/search/search_poi_filter_ios.png)
+![POI Ara iOS](@site/static/img/search/search_poi_filter_ios.webp)
 
 </TabItem>
 
@@ -202,6 +202,11 @@ Listedeki seçilen POI'ye dokunmak, POI'nin [Harita Bağlam menüsünü](../map/
 - Filtrede özellik türünü seçin.
 
 ![POI Ara Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
+
+Özellikler filtrede iki şekilde gösterilir:
+
+- *Tek değerli özellik* — bir anahtar, örneğin *Bisiklet*. Yalnızca bu özelliğe sahip yerleri göstermek için açın.
+- *Birden çok değerli özellik* — başlık olarak özellik adına sahip bir grup. Grubu genişletin ve ihtiyacınız olan değerleri seçin, örneğin *Karavan erişimi* → *Ayrılmış*, *Evet*.
 
 Bir filtre, seçilen kategoriye bağlı olarak oldukça fazla sayıda öğeden oluşabilir. Her kategorinin, türe göre klasörler halinde düzenlenmiş, kendisine özgü bir dizi filtresi vardır. Toplamda *21 varsayılan kategori* vardır. Bazıları burada listelenmiştir:
 
@@ -378,10 +383,9 @@ Haritada yerleri bulmak için özel filtreler oluşturmak üzere, ilgili kategor
 
 1. **<Translate android="true" ids="amenity_type_administrative"/>**. 25 tür içerir: *Parseller, Mercan adası, İlçe, Şehir, Şehir bloğu, Ülke, Adliye, Gümrü, Diplomatik ofis, Çiftlik, Hükümet, Mezra, Ada, Adacık, İzole edilmiş konut, Yerleşim yeri, Mahalle, Polis, Cezaevi, Mahalle, Yerleşim alanı, Banliyö, Kasaba, Belediye binası, Köy*.  
 
-2. **Noel**. 5 tür filtre içerir:  
-    *Noel etkinliği, Noel pazarı, Noel piramidi, Noel mağazası, Noel ağacı*.
+2. **Noel**. 5 tür filtre içerir: *Noel etkinliği, Noel pazarı, Noel piramidi, Noel mağazası, Noel ağacı*.
 
-3. **<Translate android="true" ids="amenity_type_education"/>**. 16 tür içerir: *Parseller, Mercan adası, İlçe, Şehir, Şehir bloğu, Ülke, Adliye, Gümrü, Diplomatik ofis, Çiftlik, Hükümet, Mezra, Ada, Adacık, İzole edilmiş konut, Yerleşim yeri, Mahalle, Polis, Cezaevi, Mahalle, Yerleşim alanı, Banliyö, Kasaba, Belediye binası, Köy*.  
+3. **<Translate android="true" ids="amenity_type_education"/>**. 18 tür içerir: *Hayvan eğitimi, Çocuk bakımı, Kolej, Dans okulu, Dojo, Sürücü eğitim yeri, Sürücü kursu, Eğitim kurumu, Anaokulu, Dil okulu, Kütüphane, Gezici kütüphane durağı, Müzik okulu, Okul, Öğrenci yurdu, Eğitim tesisi, Özel ders okulu, Üniversite*.  
 
 4. **<Translate android="true" ids="amenity_type_emergency"/>**. 26 tür filtre içerir.  
 

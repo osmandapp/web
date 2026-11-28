@@ -1,5 +1,5 @@
 ---
-source-hash: 9f605668d58af560cd42ef64d15f56577a03661cd8b6c24cb599d9fe82542af1
+source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -17,10 +17,6 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 
 ## Genel Bakış {#overview}
-
-:::tip Satın Alma
-CarPlay, [ücretli bir özelliktir](../purchases/index.md).  
-:::
 
 Araç kullanırken telefonunuzu veya tabletinizi aynı anda kullanmak, güvenlik nedenleriyle genellikle yasa dışıdır. [***CarPlay***](https://www.apple.com/ios/carplay/), sürüş sırasında güvenli kullanım için OsmAnd uygulamasının uyarlanmış ve optimize edilmiş bir sürümünü sağlayan, uygulamanın navigasyon işlevlerine erişimi daha kolay ve güvenli hâle getiren bir yazılımdır.
 
@@ -61,7 +57,6 @@ Cihazınız *CarPlay*'e bağlıyken, uygulama ekranındaki harita kilitlenir. Bu
     - *CarPlay* kullanmak için uygun bir profil *Sürüş* olabilir ve rota türü [Araç rotası](../navigation/routing/car-based-routing.md) olabilir.
     - OsmAnd, *CarPlay*'e bağlanmak için mevcut profiller listesine hızlı erişim için ayrı bir [CarPlay Profili](#carplay-profile) öğesine sahiptir.
 - OsmAnd'ın çalışması için [iOS cihazınızı](#overview) araç multimedya sistemine bağlamanız gerekir. Cihazınızı nasıl bağlayacağınız ve kuracağınız hakkında daha fazla bilgi edinmek için [**CarPlay**](https://support.apple.com/en-us/HT205634) web sitesini ziyaret edebilirsiniz.
-- [OsmAnd ücretli veya abonelik](../purchases/ios#free-and-paid-features) seçeneklerinden birine sahip olmanız gerekir. Bunu *Menü → Ayarlar → Satın Almalar* bölümünden kontrol edin.
 - Bağlandıktan sonra, bir hedef belirleyebilir ve *CarPlay*'de OsmAnd navigasyonunu başlatabilirsiniz.  
 
 :::note
@@ -72,8 +67,6 @@ Cihazınız *CarPlay*'e bağlıyken, uygulama ekranındaki harita kilitlenir. Bu
 ### Navigasyonu Başlat {#start-navigation}
 
 ![CarPlay ekranı](@site/static/img/navigation/auto-car/car-play-start(1).png)  
-
-*CarPlay*'de OsmAnd uygulamasının iOS sürümünü kullanmak için, uygulamanın [ücretli bir sürümünü satın almanız veya abone olmanız](../purchases/ios#free-and-paid-features) gerekir.  
 
 1. Bir rota oluşturmak için, *CarPlay ekranında* veya [OsmAnd uygulamasında](../navigation/setup/route-navigation.md) [rota bitiş noktasını](#select-a-route-endpoint) seçmeniz gerekir.
 2. Yol üzerindeki sorunlar hakkında yol tariflerini veya mesajları dinlemek için [sesli komutları](#voice-prompts) kullanabilirsiniz.  
@@ -325,15 +318,15 @@ Ayrıca *CarPlay*'de doğrudan Mesajları Duyur özelliğini etkinleştirebilir 
 
 ![Harita Modu](@site/static/img/navigation/auto-car/map_mode_carplay.webp) ![Harita Modu](@site/static/img/navigation/auto-car/map_mode_carplay_2.webp)
 
-OsmAnd, CarPlay için harita görünümünü telefonunuzdaki harita modundan bağımsız olarak yapılandırmanıza olanak tanır. Bu ayarı açmak için, CarPlay navigasyon çubuğundaki *Ayarlar* düğmesine dokunun, ardından *Harita modu*'nu seçin. Geçerli mod, satırın ayrıntı metni olarak gösterilir.
+OsmAnd, CarPlay için harita görünümünü telefonunuzdaki harita modundan bağımsız olarak yapılandırmanıza olanak tanır. Bu ayarı açmak için, CarPlay navigasyon çubuğundaki *Ayarlar* düğmesine (kaydırma düğmesinin yanındaki dişli simgesi) dokunun, ardından *Harita modu*'nu seçin. Düğme, haritaya göz atarken, gezi önizlemesinde ve navigasyon sırasında kullanılabilir. Seçilen mod, *Harita modu* öğesinin yanında gösterilir.
 
 Aşağıdaki görünüm modlarından birini seçebilirsiniz:
-- **Araç görünümü** — Harita görünümü, iPhone'unuzdaki CarPlay Görünüm ayarına (*Otomatik* veya *Her Zaman Koyu*) ve günün saatine göre aracınızın kendi ekran stiline uyar. *Her Zaman Koyu Haritaları Göster* bu ayarda etkinleştirildiğinde, harita araç far durumu veya günün saatinden bağımsız olarak her zaman Koyu Modda kalır.
+- **Araç görünümü** — Harita görünümü, iPhone'unuzdaki CarPlay Görünüm ayarına (*Otomatik* veya *Her Zaman Koyu*) ve günün saatine göre aracınızın kendi ekran stiline uyar. *Her Zaman Koyu Haritaları Göster* bu ayarda etkinleştirildiğinde, harita araç far durumu veya günün saatinden bağımsız olarak her zaman Koyu Modda kalır. Bu mod varsayılan olarak kullanılır.
 - **Gündüz** — Harita, araç görünüm ayarlarından bağımsız olarak CarPlay'de her zaman açık temayı kullanır.
 - **Gece** — Harita, araç görünüm ayarlarından bağımsız olarak CarPlay'de her zaman koyu temayı kullanır.
 - **Gün doğumu/gün batımı** — Harita, mevcut konumunuz için hesaplanan gün doğumu ve gün batımı saatlerine göre otomatik olarak açık ve koyu temalar arasında geçiş yapar.
 
-**Not:** CarPlay'deki Harita modu ayarı yalnızca CarPlay'deki harita görünümünü etkiler. Telefon ekranındaki Harita modunu değiştirmez.
+**Not:** CarPlay'deki Harita modu ayarı yalnızca CarPlay'deki harita görünümünü etkiler. Telefon ekranındaki Harita modunu değiştirmez. Telefonunuzdaki Harita modu da CarPlay haritasını değiştirmez. CarPlay ekranındaki POI simgeleri, rota çizgisi ve konum işaretçisi dahil tüm harita öğeleri CarPlay Harita modunu izler. Ayar tüm profiller için ortaktır ve CarPlay'i yeniden bağladıktan veya uygulamayı yeniden başlattıktan sonra da korunur.
 
 ### Harita Yönlendirmesi {#map-orientation}
 
