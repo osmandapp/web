@@ -1,5 +1,5 @@
 ---
-source-hash: 83ba44a6b8120924bf8226fd362d0affe753ea82cd98cf22d3340db50c6c23f1
+source-hash: b076e363549de89788d39e28c794e1ab1884f389ec642e5833a3ff1b49f7e267
 sidebar_position: 4
 title:  Szczegóły trasy
 ---
@@ -248,7 +248,7 @@ Atrybuty drogi są dostępne w [Szczegółach trasy](#how-to-access) i wyświetl
 
 Informacje o zakrętach dostarczają szczegółowych [instrukcji](#instructions) dotyczących nawigacji po trasie. Oprócz menu *Szczegóły*, są one również wyświetlane w widżetach [*Manewry na trasie*](../../widgets/nav-widgets.md#route-guidance) i [*Pasy ruchu*](../../widgets/nav-widgets.md#lanes). Informacje te pomagają lepiej nawigować po trasie i pozwalają planować z wyprzedaniem.
 
-Dotknij określonego odcinka trasy na liście, aby wyświetlić szczegółowe informacje lub wprowadzić wymagane zmiany. Mapa powiększa się i otwiera się [Menu kontekstowe](../../map/map-context-menu.md).
+Dotknij określonego odcinka trasy na liście, aby wyświetlić szczegółowe informacje lub wprowadzić wymagane zmiany. Mapa powiększa się i otwiera się [Menu kontekstowe](../../map/map-context-menu.md). Dotknij punktu pośredniego na liście, aby otworzyć mapę w tym punkcie (*tylko Android*).
 
 
 ### Instrukcje {#instructions}
@@ -257,13 +257,13 @@ Dotknij określonego odcinka trasy na liście, aby wyświetlić szczegółowe in
 
 <TabItem value="android" label="Android">
 
-![Trasa nawigacji Android](@site/static/img/navigation/route/navigation_turn_andr.png)
+![Trasa nawigacji Android](@site/static/img/navigation/route/navigation_turn_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Trasa nawigacji Android](@site/static/img/navigation/route/navigation_turn_ios.png)
+![Trasa nawigacji Android](@site/static/img/navigation/route/navigation_turn_ios.webp)
 
 </TabItem>
 
@@ -276,12 +276,14 @@ Instrukcje zawierają informacje o poruszaniu się po trasie, takie jak:
 - Opis *co należy zrobić*, który zawiera *nazwę ulicy lub szlaku*.
 - *Całkowity dystans* i *czas trasy*.
 - *Układ [pasów ruchu](../../widgets/nav-widgets.md#lanes)* dla bieżącej drogi.
+- *Punkty pośrednie* w kolejności wzdłuż trasy, każdy z numerem, nazwą lub współrzędnymi oraz odległością i czasem od początku.
+- *Punkt docelowy*, oznaczony ikoną celu (*tylko Android*).
 - [*Wskaźnik strony drogi*](#roadside-indicator) (*tylko iOS*).
 
 
 ### Wskaźnik strony drogi {#roadside-indicator}
 
-:::caution iOS only
+:::caution Tylko iOS
 Ten typ instrukcji jest obecnie *niedostępny dla wersji Android* aplikacji OsmAnd.
 :::
 

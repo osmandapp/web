@@ -1,5 +1,5 @@
 ---
-source-hash: 804ba145e63b29075a1cef3ed702f61c360a6aa3e9bf4ee2ca0ecd259ef4f39b
+source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
 sidebar_position: 17
 title:  Nagrywanie trasy
 ---
@@ -268,7 +268,7 @@ Przed rozpoczęciem śledzenia podróży należy odpowiednio skonfigurować **wt
 
 <TabItem value="android" label="Android">  
 
-![Konfiguracja nagrywania trasy w Androidzie](@site/static/img/plugins/trip-recording/recording_sett_1_andr.png)  ![Konfiguracja nagrywania trasy w Androidzie](@site/static/img/plugins/trip-recording/recording_sett_3_andr.png)
+![Konfiguracja nagrywania trasy w Androidzie](@site/static/img/plugins/trip-recording/recording_sett_1_andr.png)  ![Konfiguracja nagrywania trasy w Androidzie](@site/static/img/plugins/trip-recording/recording_sett_3_andr.webp)
 
 </TabItem>
 
@@ -296,7 +296,7 @@ Przed rozpoczęciem śledzenia podróży należy odpowiednio skonfigurować **wt
 | **Czujniki zewnętrzne** <br/> *Wymaga włączonej wtyczki* | Dane z [czujników zewnętrznych](../plugins/external-sensors.md#trip-recording), takie jak *<Translate android="true" ids="map_widget_ant_heart_rate"/>*, lub *<Translate android="true" ids="map_widget_ant_bicycle_speed"/>* są zapisywane w pliku GPX. Dane *Dystans* nie są rejestrowane w systemie Android ani iOS. Wyświetlane tylko wtedy, gdy włączona jest [wtyczka Czujniki zewnętrzne](../plugins/external-sensors.md). |
 | **Metryki pojazdu** <br/> *Wymaga włączonej wtyczki* | Dane ze [skanera OBD-II](../plugins/vehicle-metrics.md#trip-recording) są zapisywane w pliku GPX. Wyświetlane tylko wtedy, gdy włączona jest [wtyczka Metryki pojazdu](../plugins/vehicle-metrics.md).<br />*Uwaga*: Możesz dodać, które metryki mają być rejestrowane w pliku GPX z listy: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Folder przechowywania tras** (*Android*) | Określa, gdzie w zakładce *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* przechowywane są zarejestrowane trasy. Opcje obejmują przechowywanie wszystkich tras w folderze Rec lub organizowanie ich według miesięcy, np. Rec/rrrr-mm. |
-| **Powiadomienie** | Kontroluje wyświetlanie powiadomienia systemowego [nagrywania trasy](#notifications) w obszarze powiadomień urządzenia, które pozwala na rozpoczęcie nagrywania podróży. |
+| **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Kontroluje wyświetlanie powiadomienia systemowego [nagrywania trasy](#notifications) w obszarze powiadomień urządzenia, które pozwala na rozpoczęcie nagrywania podróży. Domyślnie wyłączone. |
 | **Śledzenie online** (*Android*) | Umożliwia śledzenie lokalizacji w czasie rzeczywistym poprzez wysyłanie zarejestrowanych punktów na określony adres URL. Interwał śledzenia określa, jak często wysyłane są punkty, a bufor czasowy przechowuje punkty, gdy nie ma połączenia z Internetem.<details><summary>*Uwaga*</summary>Jeśli ta opcja jest włączona, a nagrywanie trasy jest w toku, widżet Dystans/Start-Stop (REC) zmienia kolor na **zielony** zamiast **czerwony**, wskazując, że każdy zarejestrowany punkt jest przesyłany na określony adres URL. Pole **Adres internetowy** umożliwia wprowadzenie adresu URL przy użyciu następującego formatu parametrów:<ul><li>`lat={0}`: Szerokość geograficzna</li><li>`lon={1}`: Długość geograficzna</li><li>`timestamp={2}`: Znacznik czasu (czas uniksowy)</li><li>`hdop={3}`: Horyzontalne rozmycie precyzji</li><li>`altitude={4}`: Wysokość</li><li>`speed={5}`: Prędkość</li><li>`bearing={6}`: Namiar (kierunek ruchu)</li><li>`eta={7}`: Szacowany czas przybycia (czas uniksowy)</li><li>`etfa={8}`: Szacowany czas do pierwszego punktu pośredniego lub punktu końcowego (czas uniksowy)</li><li>`eda={9}`: Szacowana odległość do przybycia lub znacznika (w metrach)</li><li>`edfa={10}`: Szacowana odległość do pierwszego punktu pośredniego lub punktu końcowego (w metrach)</li><li>`batproc={11}`: Poziom baterii urządzenia (w procentach)</li></ul>Można ustawić **Interwał śledzenia**, aby określić, jak często wysyłane są punkty lokalizacji, z opcjami od 0 sekund do 5 minut. Dodatkowo parametr **Bufor czasu** określa, jak długo punkty lokalizacji są przechowywane w przypadku braku połączenia z Internetem, zapewniając zapisanie i przesłanie danych po przywróceniu połączenia.<br />OsmAnd przechowuje niesłane punkty lokalizacji tylko w tymczasowej pamięci aplikacji podczas działania aplikacji. Oznacza to, że bufor nie jest zapisywany na stałym nośniku. Jeśli aplikacja zostanie zamknięta, wymuszona do zatrzymania lub urządzenie zrestartowane, wszystkie buforowane punkty zostaną utracone.<br />Ustawienie Bufor czasu nie określa, jak długo punkty są przechowywane w pamięci — działa tylko jako filtr w momencie przesyłania. Gdy OsmAnd próbuje wysłać buforowane punkty, każdy punkt jest sprawdzany pod kątem limitu Buforu czasu. Punkty starsze niż wybrany limit (np. 24 godziny) są usuwane zamiast być przesłane. W rezultacie bufor może tymczasowo zawierać punkty starsze niż wybrana wartość Buforu czasu, ale te punkty zostaną odrzucone podczas procesu przesyłania.</details> |
 | **Trasy** | Szybkie odniesienie do folderu, w którym zapisywane są trasy w zakładce *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. |
 | **Zresetuj ustawienia wtyczki do domyślnych** | Resetuje wszystkie ustawienia nagrywania trasy dla bieżącego profilu do wartości domyślnych. |
@@ -320,7 +320,7 @@ Ta funkcja pozwala zarządzać ustawieniami optymalizacji baterii dla OsmAnd, ab
 
 ![Powiadomienie o nagrywaniu trasy](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
-Jeśli w ustawieniach wtyczki włączona jest opcja [Powiadomienie](#recording-settings), powiadomienia o nagrywaniu trasy będą zawsze wyświetlane w obszarze powiadomień systemowych, gdy nagrywanie jest aktywne. To powiadomienie zapewnia, że proces nagrywania nie zostanie przerwany przez system i nie można go wyłączyć podczas aktywnego nagrywania.
+Jeśli w ustawieniach wtyczki włączona jest opcja [<Translate android="true" ids="trip_rec_start_from_notification"/>](#recording-settings), powiadomienia o nagrywaniu trasy będą zawsze wyświetlane w obszarze powiadomień systemowych, gdy nagrywanie jest aktywne. To powiadomienie zapewnia, że proces nagrywania nie zostanie przerwany przez system i nie można go wyłączyć podczas aktywnego nagrywania.
 
 - Obszar powiadomień otwiera się po przesunięciu palcem w dół od góry ekranu i zamyka po przesunięciu w górę. Komunikaty te powiadamiają o działaniach, takich jak rozpoczynanie/zatrzymywanie nagrywania trasy, zwłaszcza gdy włączone jest automatyczne nagrywanie podczas nawigacji.
 - Powiadomienia pozostają widoczne niezależnie od tego, czy aplikacja działa na pierwszym planie, w tle, czy jest zamknięta. Możesz ręcznie wyczyścić stare powiadomienie, jeśli nie jest już potrzebne, ale nie zatrzyma to trwającego nagrywania.
@@ -330,7 +330,7 @@ Jeśli w ustawieniach wtyczki włączona jest opcja [Powiadomienie](#recording-s
 To zachowanie jest wymagane przez system Android dla każdej usługi działającej na pierwszym planie, takiej jak nagrywanie trasy, aby pozostała ona widoczna dla użytkownika.
 
 - Jeśli powiadomienie zostanie usunięte, system Android automatycznie zatrzyma nagrywanie. Można użyć ustawienia [Zapobiegaj samodzielnemu rejestrowaniu](#recording-settings).
-- Ustawienie **Powiadomienie** w OsmAnd wpływa na to, czy na pasku powiadomień wyświetlany jest skrót do rozpoczęcia nagrywania, gdy żadne nagrywanie nie jest aktywne. **Nie** kontroluje ono widoczności powiadomienia podczas aktywnego nagrywania.
+- Ustawienie **<Translate android="true" ids="trip_rec_start_from_notification"/>** w OsmAnd wpływa na to, czy na pasku powiadomień wyświetlany jest skrót do rozpoczęcia nagrywania, gdy żadne nagrywanie nie jest aktywne. **Nie** kontroluje ono widoczności powiadomienia podczas aktywnego nagrywania.
 
 **Dodatkowe opcje Androida**.
 

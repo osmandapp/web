@@ -49,9 +49,9 @@ Wybranie **Udostępnij** otwiera ekran udostępniania, w którym można skonfigu
 W zależności od wybranego trybu dostępu przycisk **Kopiuj link** staje się dostępny. Link można udostępnić, aby umożliwić przeglądanie lub zażądać dostępu.
 
 Ekran udostępniania zawiera trzy listy użytkowników:
-- Zatwierdzeni — users who currently have access to the folder.
-- Oczekujące — users who have requested access and are awaiting approval or rejection.
-- Zablokowani — users who are not allowed to access or request access.  
+- Zatwierdzono — użytkownicy, którzy mają obecnie dostęp do folderu.
+- Oczekujące — użytkownicy, którzy poprosili o dostęp i czekają na zatwierdzenie lub odrzucenie.
+- Zablokowano — użytkownicy, którzy nie mogą uzyskać dostępu ani o niego poprosić.  
 Każdy wpis użytkownika zawiera menu, które pozwala na zmianę jego statusu lub usunięcie dostępu.
 
 Podczas konfigurowania dostępu mogą pojawić się następujące okna dialogowe:
@@ -128,7 +128,7 @@ Oprócz edycji każdy ulubiony zapewnia kilka innych czynności, które można u
 - *Usuń* - trwale usuwa wybrany ulubiony punkt. Ta czynność jest dostępna zarówno w panelu Szczegóły, jak i w menu trzech kropek. Po synchronizacji usunięcie obejmuje ulubiony punkt na wszystkich urządzeniach.
 - *Udostępnij* - ta czynność pozwala udostępnić bezpośredni link do miejsca.
 - *Kierunki z* - ustawia wybrany ulubiony punkt jako punkt początkowy planowania trasy. Panel Trasa otwiera się automatycznie, umożliwiając wybór celu i profilu nawigacji.
-- *Nawigacja* - sets the selected favorite as the destination point. 
+- *Nawigacja* - ustawia wybrany ulubiony punkt jako punkt docelowy. 
 
 
 ## Powiązane Artykuły {#related-articles}

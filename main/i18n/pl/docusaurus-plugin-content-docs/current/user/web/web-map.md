@@ -1,5 +1,5 @@
 ---
-source-hash: 670b993ab89a49a8c970ddd6ea7f743e8db7a6d237b593694ef4dc494322f65b
+source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
 sidebar_position: 3
 sidebar_label: Mapa
 title: Globalna mapa na stronie internetowej
@@ -31,7 +31,7 @@ We created the [Discussion theme](https://github.com/osmandapp/OsmAnd/discussion
 
 ## Przegląd {#overview}
 
-Mapa internetowa OsmAnd to globalna mapa oparta na danych [OpenStreetMap (OSM)](https://www.openstreetmap.org/). Umożliwia użytkownikom przeglądanie własnych danych, takich jak ścieżki i ulubione, tworzenie tras nawigacyjnych dla dowolnego profilu oraz dostęp do dodatkowych funkcji, takich jak pogoda, publiczne ścieżki GPX, POI i obrazy z Wikimedii. Przeglądaj i dostosowuj doświadczenie ze swoimi danymi bezpośrednio w przeglądarce.
+Mapa internetowa OsmAnd to globalna mapa oparta na danych [OpenStreetMap (OSM)](https://www.openstreetmap.org/). Umożliwia użytkownikom przeglądanie własnych danych, takich jak ślady i ulubione, tworzenie tras nawigacyjnych dla dowolnego profilu oraz dostęp do dodatkowych funkcji, takich jak pogoda, publiczne ślady GPX, POI i obrazy z Wikimedii. Przeglądaj i dostosowuj doświadczenie ze swoimi danymi bezpośrednio w przeglądarce.
 
 ![OsmAnd Web — widok ogólny](@site/static/img/web/web_map_all.png)
 
@@ -89,11 +89,11 @@ Jeśli w wybranym punkcie znajduje się kilka obiektów, panel pokazuje je pojed
 
 ## Menu Konfiguruj mapę {#configure-map-menu}
 
-Menu Konfiguruj mapę umożliwia zarządzanie ustawieniami wyświetlania danych mapy, takich jak warstwy POI, ulubione, ścieżki, rzeźba terenu i typ mapy. To menu jest dostępne po zalogowaniu się na konto OsmAnd. Aby je otworzyć, kliknij przycisk w **lewym górnym rogu** lub uzyskaj dostęp przez **Menu**.
+Menu Konfiguruj mapę umożliwia zarządzanie ustawieniami wyświetlania danych mapy, takich jak warstwy POI, ulubione, ślady, rzeźba terenu i typ mapy. To menu jest dostępne po zalogowaniu się na konto OsmAnd. Aby je otworzyć, kliknij przycisk w **lewym górnym rogu** lub uzyskaj dostęp przez **Menu**.
 
 - [Nakładka POI...](#poi-overlay). Umożliwia wybór i wyświetlanie potrzebnych kategorii POI na mapie.
 - [Ulubione](#favorites). Przełączanie wyświetlania ulubionych na mapie.
-- [Ścieżki](#tracks). Zawiera ścieżki GPX widoczne na mapie.
+- [Ślady](#tracks). Zawiera ślady GPX widoczne na mapie.
 - [Przystanki transportu](#transport-stops). Przełączanie wyświetlania przystanków transportu publicznego na mapie. 
 - [Teren](#terrain). Włącz lub wyłącz schemat kolorów terenu na mapie.
 - [Raster (kafelki) / OsmAnd wektorowa (beta)](#map-type). Pokazuje aktualnie używany typ mapy i umożliwia przełączanie między mapą rastrową a wektorową.
@@ -127,32 +127,32 @@ W panelu szczegółów POI dostępne są szybkie działania z przycisków akcji:
 Z jednym kliknięciem możesz przełączać ulubione włączone lub wyłączone na mapie. Jednak wyświetlane będą tylko ulubione z włączoną opcją [**Pokaż na mapie**](../web/web-favorites.md#manage-favorites).
 
 
-### Ścieżki {#tracks}
+### Ślady {#tracks}
 
-Ta sekcja zawiera listę twoich [**ścieżek GPX widocznych na mapie**](../web/web-tracks.md#visible-on-the-map) oraz **Ostatnio widoczne** ścieżki.
+Ta sekcja zawiera listę twoich [**śladów GPX widocznych na mapie**](../web/web-tracks.md#visible-on-the-map) oraz **Ostatnio widoczne** ślady.
 
-- Możesz bezpośrednio włączać i wyłączać ścieżki.  
-- Włączaj lub wyłączaj ścieżki z listy **Ostatnio widoczne**.  
+- Możesz bezpośrednio włączać i wyłączać ślady.  
+- Włączaj lub wyłączaj ślady z listy **Ostatnio widoczne**.  
 
-Każda ścieżka ma **Menu** (⋮) z następującymi poleceniami:
+Każdy ślad ma **Menu** (⋮) z następującymi poleceniami:
 
-- **Ukryj ślad**: Ukrywa aktualnie widoczną ścieżkę na mapie.  
-- **Uczyń ślad widocznym**: Wyświetla ścieżkę z listy Ostatnio widoczne na mapie.  
-- **Zmień nazwę**: Umożliwia zmianę nazwy ścieżki w celu łatwiejszej identyfikacji.  
-- **Duplikuj**: Tworzy kopię ścieżki.
+- **Ukryj ślad**: Ukrywa aktualnie widoczny ślad na mapie.  
+- **Uczyń ślad widocznym**: Wyświetla ślad z listy Ostatnio widoczne na mapie.  
+- **Zmień nazwę**: Umożliwia zmianę nazwy śladu w celu łatwiejszej identyfikacji.  
+- **Duplikuj**: Tworzy kopię śladu.
 - **Udostępnij**: Otwiera ekran udostępniania (taki sam jak dla [Ulubionych](../web/web-favorites.md#share)).
-- **Pobierz**: Zapisuje ścieżkę na urządzeniu lokalnym.  
-- **Usuń**: Trwale usuwa ścieżkę z listy.
+- **Pobierz**: Zapisuje ślad na urządzeniu lokalnym.  
+- **Usuń**: Trwale usuwa ślad z listy.
 
-Gdy otworzysz ścieżkę, wyświetlany jest panel z górnym paskiem akcji. Pasek pokazuje nazwę ścieżki i zapewnia szybki dostęp do działań. Oprócz poleceń menu z trzema kropkami, górny pasek zawiera **Edytuj**. **Wygląd** jest obecnie nieaktywne.
+Gdy otworzysz ślad, wyświetlany jest panel z górnym paskiem akcji. Pasek pokazuje nazwę śladu i zapewnia szybki dostęp do działań. Oprócz poleceń menu z trzema kropkami, górny pasek zawiera **Edytuj**. **Wygląd** jest obecnie nieaktywne.
 
-Panel ścieżki zawiera następujące zakładki:
+Panel śladu zawiera następujące zakładki:
 
-- Przegląd — pokazuje ogólne informacje o ścieżce.
-- Ścieżka — obecnie niezaimplementowane.
+- Przegląd — pokazuje ogólne informacje o śladzie.
+- Ślad — obecnie niezaimplementowane.
 - Punkty — pokazuje punkty trasy i punkty nawigacyjne pogrupowane według typu.
 
-![Menu Konfiguruj mapę — Ścieżki](@site/static/img/web/configure_map_track_new.png) ![Menu Konfiguruj mapę — Ścieżki](@site/static/img/web/configure_map_track_2_new.png)
+![Menu Konfiguruj mapę — Ślady](@site/static/img/web/configure_map_track_new.png) ![Menu Konfiguruj mapę — Ślady](@site/static/img/web/configure_map_track_2_new.png)
 
 ### Przystanki transportu {#transport-stops}
 
@@ -268,7 +268,7 @@ In this section of the menu, you can change the map style. You can read more abo
 
 ## Schematy URL {#url-schemes}
 
-Aby ułatwić korzystanie z serwisu internetowego (i aplikacji) OsmAnd, można skorzystać z bezpośrednich linków. Są to specjalne adresy URL, które umożliwiają przesyłanie danych o lokalizacji i zawierają szczegółowe informacje o pinezkach, ścieżkach, pogodzie i nie tylko.
+Aby ułatwić korzystanie z serwisu internetowego (i aplikacji) OsmAnd, można skorzystać z bezpośrednich linków. Są to specjalne adresy URL, które umożliwiają przesyłanie danych o lokalizacji i zawierają szczegółowe informacje o pinezkach, śladach, pogodzie i nie tylko.
 
 Te adresy URL można kopiować i udostępniać za pomocą dowolnego nośnika obsługiwanego przez urządzenie i są one zgodne zarówno z wersją OsmAnd na Androida, jak i iOS.
 
@@ -276,19 +276,21 @@ Te adresy URL można kopiować i udostępniać za pomocą dowolnego nośnika obs
 
   https://osmand.net/map/?pin=52.491143,7.116394#9/52.3924/6.3116
 
-  ![OsmAnd Web — tworzenie ścieżki](@site/static/img/plan-route/web_url_pin.png)
+  ![OsmAnd Web — tworzenie śladu](@site/static/img/plan-route/web_url_pin.png)
+
+  Mapa otwiera się wycentrowana na pinezce. Poziom przybliżenia jest pobierany z części adresu URL po znaku `#`. Jeśli adres URL nie ma takiej części, mapa otwiera się na poziomie przybliżenia 9. Dotyczy to również linków utworzonych przyciskiem *Udostępnij* w [menu kontekstowym POI](../web/web-search.md#poi-actions).
 
 2. **URL bez pinezki na mapie:**
 
   https://osmand.net/map/#9/52.3924/6.3116
 
-  ![OsmAnd Web — tworzenie ścieżki](@site/static/img/plan-route/web_url_without.png)
+  ![OsmAnd Web — tworzenie śladu](@site/static/img/plan-route/web_url_without.png)
 
 3. **URL z nawigacją:** `osmand.net/map/navigate`
 
   https://osmand.net/map/navigate/?start=52.236210,5.119629&finish=52.412472,4.855957&type=osmand&profile=car&pin=52.491143,7.116394#9/52.3873/5.2570
 
-  ![OsmAnd Web — tworzenie ścieżki](@site/static/img/plan-route/web_url_track.png)
+  ![OsmAnd Web — tworzenie śladu](@site/static/img/plan-route/web_url_track.png)
 
 W zależności od określonych parametrów, ciągi URL mogą zawierać:
 
@@ -307,7 +309,7 @@ W zależności od określonych parametrów, ciągi URL mogą zawierać:
 
 6. **Konfiguruj mapę**&nbsp; – &nbsp;`osmand.net/map/configure/`
 
-7. **Ścieżki**&nbsp; – &nbsp;`osmand.net/map/mydata/tracks`
+7. **Ślady**&nbsp; – &nbsp;`osmand.net/map/mydata/tracks`
 
 8. **Ulubione**&nbsp; – &nbsp;`osmand.net/map/mydata/favorites`
 
@@ -326,6 +328,6 @@ W zależności od określonych parametrów, ciągi URL mogą zawierać:
 
 - [Menu kontekstowe mapy](../map/map-context-menu.md)
 - [Konto OsmAnd](./web-cloud.md)
-- [Ścieżki](./web-tracks.md)
+- [Ślady](./web-tracks.md)
 - [Ulubione](./web-favorites.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)

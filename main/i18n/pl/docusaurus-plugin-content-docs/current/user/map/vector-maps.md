@@ -1,5 +1,5 @@
 ---
-source-hash: 29aee15aa7d6e1296c66724ac7bbabc3ae16f2dfc66408b0df93bdc937bf4164
+source-hash: 178d141932f7b8720f2c8c3d8aecc4e60ae376a12c49b662bf86080720fb83d6
 sidebar_position: 5
 title:  Mapy wektorowe 
 ---
@@ -25,7 +25,7 @@ Mapy wektorowe reprezentują dane przestrzenne, takie jak drogi, budynki, punkty
 
 Ponieważ dane wektorowe nie są przechowywane jako stałe obrazy, ich wygląd, w tym kolor, szerokość linii, przezroczystość lub wzór, można łatwo modyfikować. To podejście umożliwia efektywne renderowanie, niskie zużycie pamięci i płynne skalowanie na dowolnym poziomie powiększenia bez utraty jakości.
 
-:::info note
+:::info Uwaga
 Bardzo małe wielokąty mogą być uproszczone lub zniekształcone podczas generowania danych mapy. Obiekty o powierzchni mniejszej niż około jeden metr kwadratowy mogą nie być wyświetlane. Aby uzyskać poprawną wizualizację, małe elementy powinny być mapowane jako pojedyncze węzły zamiast wielokątów.
 :::
 
@@ -51,7 +51,7 @@ Szczegółowy opis dostępnych stylów oraz instrukcje tworzenia niestandardowyc
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_mode"/>*  
 
-![Map Mode](@site/static/img/map/map_mode_andr.png)
+![Tryb mapy](@site/static/img/map/map_mode_andr.png)
 
 </TabItem>
 
@@ -59,7 +59,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,ma
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,map_mode"/>*
 
-![Map Mode](@site/static/img/map/map_mode_4-9_ios.png)
+![Tryb mapy](@site/static/img/map/map_mode_4-9_ios.png)
 
 </TabItem>
 
@@ -98,21 +98,21 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_wi
 Specjalne ustawienia dla dróg, w których można zmienić kolory, aby pasowały do atlasu drogowego lub dodać drogi o wysokim kontraście lub pogrubione kontury dróg.
 
 - **<Translate android="true" ids="rendering_value_default_name"/>**. Domyślny styl dla autostrad. Spójrz na [Legendę mapy](../map-legend/index.md).  
-![Map road style default](@site/static/img/map/map-road-style-default.png)
+![Styl dróg na mapie - domyślny](@site/static/img/map/map-road-style-default.png)
 
 - **<Translate android="true" ids="rendering_value_germanRoadAtlas_name"/>**. Styl niemieckiego atlasu drogowego.  
-![Map road style german](@site/static/img/map/map-road-style-german.png)
+![Styl dróg na mapie - niemiecki](@site/static/img/map/map-road-style-german.png)
 
 - **<Translate android="true" ids="rendering_value_americanRoadAtlas_name"/>**. Styl amerykańskiego atlasu drogowego.  
-![Map road style american](@site/static/img/map/map-road-style-american.png)
+![Styl dróg na mapie - amerykański](@site/static/img/map/map-road-style-american.png)
 
 - **<Translate android="true" ids="rendering_value_highContrastRoads_name"/>**. Wysoki kontrast dróg.  
-![Map road style high contrast](@site/static/img/map/map-road-style-high-contrast.png)
+![Styl dróg na mapie - wysoki kontrast](@site/static/img/map/map-road-style-high-contrast.png)
 - **Blady**. Mniej kontrastowe kolory dróg.  
-![Map road style bold outline](@site/static/img/map/map-road-style-pale.png)
+![Styl dróg na mapie - pogrubiony kontur](@site/static/img/map/map-road-style-pale.png)
 
 - **<Translate android="true" ids="rendering_value_boldOutline_name"/>**. Pogrubiony kontur dla dróg.  
-![Map road style bold outline](@site/static/img/map/map-road-style-bold-outline.png)
+![Styl dróg na mapie - pogrubiony kontur](@site/static/img/map/map-road-style-bold-outline.png)
 
 ### Szczegóły {#details}
 
@@ -134,36 +134,36 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,ma
 </Tabs>
 
 - **<Translate ios="true" ids="rendering_attr_moreDetailed_name"/>**. Pokazuje wielokąty, szlaki, punkty i znaki na mapie przy małym powiększeniu. Oznacza to, że można zobaczyć więcej szczegółów na mapie przy małym powiększeniu. Należy pamiętać, że renderowanie na urządzeniu może nie być szybkie.  
-    ![Map parameter - More detailed](@site/static/img/map/map-parameter-more-details.png)
+    ![Parametr mapy - Więcej szczegółów](@site/static/img/map/map-parameter-more-details.png)
 
 - **<Translate ios="true" ids="rendering_attr_showSurfaces_name"/>**. Pokazuje rodzaj nawierzchni drogi. Kolor drogi pomaga zrozumieć, jaka jest nawierzchnia drogi, na przykład asfalt, trawa lub piasek. Zobacz [Legendę mapy](../map-legend/index.md).  
-    ![Map parameter - Road surface](@site/static/img/map/map-parameter-road-surface.png)
+    ![Parametr mapy - Nawierzchnia drogi](@site/static/img/map/map-parameter-road-surface.png)
 
 - **<Translate ios="true" ids="rendering_attr_showSurfaceGrade_name"/>**. Wskazuje jakość drogi. Wskazuje gładkość (nachylenie) drogi. Jak gładkie są twoje drogi: dobre, złe, być może okropne itp. Spójrz na [Legendę mapy](../map-legend/index.md), aby określić gładkość drogi.  
-    ![Map parameter - Road smoothness](@site/static/img/map/map-parameter-road-smoothness.png)
+    ![Parametr mapy - Gładkość drogi](@site/static/img/map/map-parameter-road-smoothness.png)
 
 - **<Translate ios="true" ids="rendering_attr_showAccess_name"/>**.  Pokazuje dostępność drogi: prywatna lub dozwolona, tylko dla służb ratunkowych lub droga płatna. Zobacz [Legendę mapy](../map-legend/index.md), aby znaleźć dostępne drogi.  
-    ![Map parameter - Road access](@site/static/img/map/map-parameter-road-access.png)
+    ![Parametr mapy - Dostęp do drogi](@site/static/img/map/map-parameter-road-access.png)
 
 - **<Translate ios="true" ids="rendering_attr_showLez_name"/>**. Funkcja [Strefy Niskiej Emisji (LEZ)](https://wiki.openstreetmap.org/wiki/Tag:boundary%3Dlow_emission_zone) wyświetla zielone granice i etykiety "LEZ" na mapach dla obszarów w miastach, gdzie dostęp jest ograniczony dla niektórych zanieczyszczających pojazdów. Strefy LEZ mają na celu poprawę jakości powietrza poprzez ograniczenie wjazdu pojazdów, które spełniają określone normy emisji. Korzystanie z tej funkcji pomaga użytkownikom unikać kar poprzez identyfikację i omijanie tych zielonych stref, zapewniając zgodność z lokalnymi przepisami ochrony środowiska podczas podróży przez centra miast.  
 
-    ![Map parameter - Low emission zones](@site/static/img/map/map-parameter-low-emission-zones.png)
+    ![Parametr mapy - Strefy niskiej emisji](@site/static/img/map/map-parameter-low-emission-zones.png)
 
 - **<Translate ios="true" ids="rendering_attr_coloredBuildings_name"/>**. Różne kategorie budynków, takie jak mieszkalne, przemysłowe i handlowe, są oznaczone kolorami. Szczegóły można znaleźć w [Legendzie mapy](../map-legend/index.md).  
-    ![Map parameter - Coloured buildings](@site/static/img/map/map-parameter-coloured-buildings.png)
+    ![Parametr mapy - Kolorowe budynki](@site/static/img/map/map-parameter-coloured-buildings.png)
 
 - **<Translate ios="true" ids="rendering_attr_streetLighting_name"/>**. Wyświetla oświetlone i nieoświetlone ulice, a także drogi podziemne i tymczasowo oświetlone. Sprawdź [Legendę mapy](../map-legend/index.md) w celu uzyskania szczegółów.  
-    ![Map parameter - Street lightning](@site/static/img/map/map-parameter-street-lighting.png)
+    ![Parametr mapy - Oświetlenie ulic](@site/static/img/map/map-parameter-street-lighting.png)
 
 - **<Translate ios="true" ids="rendering_attr_OSMMapperAssistant_name"/>**. Zaprojektowana dla maperów, ta funkcja pokazuje odniesienia, uwagi i komentarze innych użytkowników na mapie.  
-    ![Map parameter - Map assistant](@site/static/img/map/map-parameter-map-assistant.png)
+    ![Parametr mapy - Asystent mapy](@site/static/img/map/map-parameter-map-assistant.png)
 
 - **<Translate ios="true" ids="rendering_attr_depthContours_name"/>**. Pokazuje izobaty. Musisz zainstalować [wtyczkę Morską](../plugins/nautical-charts) i pobrać mapy morskie.  
-    ![Map parameter - Depth contours](@site/static/img/map/map-parameter-depth-contours.png)
+    ![Parametr mapy - Izobaty](@site/static/img/map/map-parameter-depth-contours.png)
 
 - **<Translate android="true" ids="rendering_attr_natureReserves_name"/>**. Pokazuje zieloną ramkę i etykiety "NR" dla [terytorium rezerwatu przyrody](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve). Podkreśla obszary chronione zieloną granicą i etykietą "NR" dla stref ochrony dzikiej przyrody.  
 
-    &nbsp;&nbsp;&nbsp;![Map parameter - Nature reserve](@site/static/img/map/nature-reserve.png)
+    &nbsp;&nbsp;&nbsp;![Parametr mapy - Rezerwat przyrody](@site/static/img/map/nature-reserve.png)
 
 ### Ukryj {#hide}
 
@@ -217,16 +217,16 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_wi
 Podczas nawigacji po miastach potrzebny jest bardziej kontrastowy widok transportu publicznego i przystanków. Możesz dotknąć przystanku transportu publicznego i wybrać jedną z tras lub przystanków z listy. W tym ustawieniu wyświetlane są również trasy pociągów.
 
 - **<Translate android="true" ids="rendering_attr_transportStops_name"/>**. Pokazuje przystanki transportu publicznego.  
-    ![Map transport stops](@site/static/img/map/map-transport-stops.png)
+    ![Transport na mapie - przystanki](@site/static/img/map/map-transport-stops.png)
 
 - **<Translate android="true" ids="rendering_attr_publicTransportMode_name"/>**. Pokazuje trasy autobusowe, trolejbusowe i minibusowe.  
-    ![Map transport bus](@site/static/img/map/map-transport-bus.png)
+    ![Transport na mapie - autobus](@site/static/img/map/map-transport-bus.png)
 
 - **<Translate android="true" ids="rendering_attr_tramTrainRoutes_name"/>**. Pokazuje trasy tramwajowe i kolejowe.  
-    ![Map transport tram](@site/static/img/map/map-transport-tram.png)
+    ![Transport na mapie - tramwaj](@site/static/img/map/map-transport-tram.png)
 
 - **<Translate android="true" ids="rendering_attr_subwayMode_name"/>**. Pokazuje trasy podziemne.  
-    ![Map transport subway](@site/static/img/map/map-transport-subway.png)
+    ![Transport na mapie - metro](@site/static/img/map/map-transport-subway.png)
 
 
 ## Renderowanie tekstu {#text-rendering}
@@ -254,10 +254,10 @@ Możesz wybrać to ustawienie przez długie naciśnięcie przycisku "+" lub "-" 
 To ustawienie pomaga zmienić powiększenie mapy. Ma zastosowanie do map rastrowych i wektorowych. W przypadku map rastrowych stosuje efekt powiększenia, dzięki czemu etykiety tekstowe wyglądają na większe lub mniejsze. W przypadku map wektorowych sprawia, że mapa wygląda na bardziej lub mniej szczegółową, jeśli ustawisz ją na niską wartość, mapa będzie wyglądać na zaszumioną/wolną.  
 
 - **75%**  
-    ![Map magnifier 75%](@site/static/img/map/map-magnifier-75.png)
+    ![Lupa mapy 75%](@site/static/img/map/map-magnifier-75.png)
 
 - **200%**  
-    ![Map magnifier 200%](@site/static/img/map/map-magnifier-200.png)
+    ![Lupa mapy 200%](@site/static/img/map/map-magnifier-200.png)
 
 ### Rozmiar tekstu {#text-size}
 
@@ -278,10 +278,10 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_wi
 </Tabs>  
 
 - **100%**  
-    ![Map text size 100%](@site/static/img/map/map-text-size-100.png)
+    ![Rozmiar tekstu mapy 100%](@site/static/img/map/map-text-size-100.png)
 
 - **200%**  
-    ![Map text size 200%](@site/static/img/map/map-text-size-200.png)
+    ![Rozmiar tekstu mapy 200%](@site/static/img/map/map-text-size-200.png)
 
 ### Język mapy {#map-language}
 
@@ -296,13 +296,13 @@ Jeśli nazwy na mapie nie są przetłumaczone na wymagany język przez społeczn
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_locale"/>*
 
 - **Nazwy lokalne**   
-    ![Map language local names](@site/static/img/map/map-language-local-names_2.png)
+    ![Język mapy - nazwy lokalne](@site/static/img/map/map-language-local-names_2.png)
 
 - **Preferowany język** (ukraiński)   
-    ![Map language ukrainian](@site/static/img/map/map-language-urkanian_2.png)
+    ![Język mapy - ukraiński](@site/static/img/map/map-language-urkanian_2.png)
 
 - **Użyj nazwy łacińskiej, jeśli brakuje**   
-    ![Map language transliterate](@site/static/img/map/map-language-transliterate_2.png)
+    ![Język mapy - transliteracja](@site/static/img/map/map-language-transliterate_2.png)
 
 </TabItem>
 
@@ -311,16 +311,16 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,ma
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_language,map_locale"/>*
 
 - **Nazwy lokalne**    
-    ![Map language local names](@site/static/img/map/map-language-local-names_2.png)
+    ![Język mapy - nazwy lokalne](@site/static/img/map/map-language-local-names_2.png)
 
 - **Preferowany język** (ukraiński)  
-    ![Map language ukrainian](@site/static/img/map/map-language-urkanian_2.png)
+    ![Język mapy - ukraiński](@site/static/img/map/map-language-urkanian_2.png)
 
 - **Pokaż nazwy lokalne**  (dodaje drugą etykietę, jeśli nazwa lokalna jest inna)  
-    ![Map language local](@site/static/img/map/map-language-show-local_2.png)
+    ![Język mapy - lokalny](@site/static/img/map/map-language-show-local_2.png)
 
 - **Transliteruj nazwy**    
-    ![Map language transliterate](@site/static/img/map/map-language-transliterate_2.png)
+    ![Język mapy - transliteracja](@site/static/img/map/map-language-transliterate_2.png)
 
 </TabItem>
 
@@ -330,7 +330,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,shared
 
 *<Translate android="true" ids="shared_string_menu,maps_and_resources,other_menu_group,fonts_header"/>*  
 
-![Map fonts Android version](@site/static/img/map/map_fonts.png) ![Map fonts version](@site/static/img/map/map_fonts_1.png)
+![Wersja czcionek mapy Android](@site/static/img/map/map_fonts.png) ![Wersja czcionek mapy](@site/static/img/map/map_fonts_1.png)
 
 W przypadku map w języku chińskim uproszczonym/tradycyjnym, japońskim i koreańskim mogą pojawić się nieprawidłowe znaki lub symbole (takie jak kwadraty), jeśli na urządzeniu brakuje niezbędnych czcionek. Ten problem występuje podczas renderowania nazw lokalnych i można go rozwiązać, pobierając wymagane czcionki za pośrednictwem OsmAnd.  
 
@@ -357,7 +357,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_p
 
 </Tabs>
 
-![Contour lines map style](@site/static/img/map/contour_lines.png)
+![Styl mapy linii konturowych](@site/static/img/map/contour_lines.png)
 
 Linie konturowe w OsmAnd są wyświetlane jako linie wysokości na mapach wektorowych. Aby z nich korzystać, należy najpierw włączyć [wtyczkę Rzeźba terenu](../plugins/topography.md), pobrać niezbędne dane regionalne i skonfigurować wyświetlanie. Ta funkcja nie jest domyślnie włączona i wymaga [zakupu](../purchases/index.md).  
 
@@ -377,7 +377,7 @@ Opcja Teren pozwala dostosować trzy funkcje, takie jak zacienienie wzgórz, nac
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*  
 
-![3D Buildings](@site/static/img/map/3d_buildings_1_new.png) ![3D Buildings](@site/static/img/map/3d_buildings_2.png)
+![Budynki 3D](@site/static/img/map/3d_buildings_1_new.png) ![Budynki 3D](@site/static/img/map/3d_buildings_2.png)
 
 </TabItem>
 
@@ -385,7 +385,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,sr
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*
 
-![3D Buildings](@site/static/img/map/3d_buildings_1_ios_new.png) ![3D Buildings](@site/static/img/map/3d_buildings_2_ios.png)
+![Budynki 3D](@site/static/img/map/3d_buildings_1_ios_new.png) ![Budynki 3D](@site/static/img/map/3d_buildings_2_ios.png)
 
 </TabItem>
 
@@ -409,7 +409,7 @@ Funkcja Rzeźba 3D tworzy wypukłą rzeźbę terenu i zapewnia trójwymiarową r
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_and.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_and.png)
+![Szerokość głębokości morskich Android](@site/static/img/map/nautical_depth_width_and.png)  ![Kolor głębokości morskich Android](@site/static/img/map/nautical_depth_color_and.png)
 
 </TabItem>
 
@@ -417,7 +417,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,sr
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_ios.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_ios.png)
+![Szerokość głębokości morskich Android](@site/static/img/map/nautical_depth_width_ios.png)  ![Kolor głębokości morskich Android](@site/static/img/map/nautical_depth_color_ios.png)
 
 </TabItem>
 
@@ -435,7 +435,7 @@ Aby uzyskać więcej szczegółów na temat widoku mapy morskiej, odwiedź stron
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
-![Globe View](@site/static/img/map/globe_view_1.png) ![Globe View](@site/static/img/map/globe_view_2.png)
+![Widok globusa](@site/static/img/map/globe_view_1.png) ![Widok globusa](@site/static/img/map/globe_view_2.png)
 
 </TabItem>
 
@@ -443,7 +443,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,sr
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
-![Globe View](@site/static/img/map/globe_view_1_ios.png) ![Globe View](@site/static/img/map/globe_view_2_ios_new.png)
+![Widok globusa](@site/static/img/map/globe_view_1_ios.png) ![Widok globusa](@site/static/img/map/globe_view_2_ios_new.png)
 
 </TabItem>
 
@@ -462,7 +462,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_p
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
-![show-borders-andr](@site/static/img/map/show-borders-andr.png)  
+![Granice map Android](@site/static/img/map/show-borders-andr.png)  
 
 </TabItem>
 
@@ -470,7 +470,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,sh
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
-![show-borders-ios](@site/static/img/map/show-borders-ios.png)
+![Granice map iOS](@site/static/img/map/show-borders-ios.png)
 
 </TabItem>
 
@@ -498,12 +498,22 @@ Przejdź do: *Menu → Konfiguruj mapę → Pokaż → Siatka współrzędnych*
 
 <TabItem value="android" label="Android">  
 
-![Coordinates grid menu](@site/static/img/map/coordinates_grid_settings_andr.png) ![Coordinates grid menu](@site/static/img/map/coordinates_grid_format_andr.webp)
+![Menu siatki współrzędnych](@site/static/img/map/coordinates_grid_settings_andr.webp) ![Menu siatki współrzędnych](@site/static/img/map/coordinates_grid_format_andr.webp)
 
-Funkcja **Siatka współrzędnych** nakłada na mapę siatkę odniesienia, umożliwiając wizualizację linii szerokości i długości geograficznej w oparciu o różne systemy współrzędnych. Ta funkcja jest przydatna do precyzyjnego odniesienia lokalizacji i nawigacji geoprzestrzennej. 
+</TabItem>
+
+<TabItem value="ios" label="iOS">  
+
+![Menu siatki współrzędnych](@site/static/img/map/coordinates_grid_settings_ios.webp) ![Menu siatki współrzędnych](@site/static/img/map/coordinates_grid_format_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Funkcja **Siatka współrzędnych** nakłada na mapę siatkę odniesienia, umożliwiając wizualizację linii szerokości i długości geograficznej lub linii siatki metrycznej, w zależności od wybranego systemu współrzędnych. Ta funkcja jest przydatna do precyzyjnego odniesienia lokalizacji i nawigacji geoprzestrzennej. 
 
 Możesz skonfigurować następujące opcje:
-- **Poziomy powiększenia:** ustaw minimalny i maksymalny poziom powiększenia (2 - 22), na którym siatka jest widoczna.
+- **Poziomy powiększenia:** ustaw minimalny i maksymalny poziom powiększenia (0 - 22), na którym siatka jest widoczna.
 - **Pozycja etykiet:** wybierz między *Krawędziami* (domyślnie) lub *Środkiem* dla etykiet siatki.
 - **Kolor siatki:** dostępny oddzielnie dla trybu Dzień/Noc. 
 - **Format współrzędnych:** wybierz spośród kilku dostępnych formatów (patrz lista poniżej).
@@ -513,7 +523,7 @@ Możesz skonfigurować następujące opcje:
 - **WGS84** (EPSG:4326) -  **DD°MM′SS″** (Stopnie, Minuty, Sekundy)
 - **WGS84** (EPSG:4326) - **DD.DDDDD°** (Stopnie dziesiętne - domyślny format WGS84)
 - **WGS84** (EPSG:4326) - **DD°MM.MMM′** (Stopnie, Minuty dziesiętne)
-- **UTM** (EPSG:6387, Uniwersalny poprzeczny odwzorowanie Mercatora - system siatki strefowej). Minimalny poziom powiększenia to 9, jednocześnie wyświetlana jest tylko jedna strefa UTM, ponieważ strefy są oddzielone południkami co 6°
+- **UTM** (EPSG:6387, Uniwersalny poprzeczny odwzorowanie Mercatora - system siatki strefowej). Minimalny poziom powiększenia to 9, jednocześnie wyświetlana jest tylko jedna strefa UTM, ponieważ strefy są oddzielone południkami co 6°.
 - **OLC** (Kod lokalizacji Open Location Code, znany również jako Plus Code)
 - **MGRS** (Wojskowy System Siatki Odniesienia)
 - **Szwajcarski system współrzędnych** - Swiss Grid (CH1903) i Swiss Grid (CH1903+)
@@ -521,39 +531,11 @@ Możesz skonfigurować następujące opcje:
 
 Sekcja **Ostatnie** pokazuje ostatnio używane systemy współrzędnych. Aby dodać inny obsługiwany system współrzędnych, dotknij *Wybierz inny format*. Możesz wyszukać według nazwy systemu współrzędnych lub kodu EPSG, a następnie dotknąć *+*, aby dodać go do listy.
 
-Domyślnie aplikacja używa formatu współrzędnych wybranego w [Ustawieniach ogólnych](../personal/profiles.md#units--formats), ale możesz go zmienić bezpośrednio w tym menu.
+**Uwaga:** Lista zawiera tylko systemy współrzędnych, które siatka może wyświetlić dokładnie: systemy mierzone w metrach, z jedną transformacją układu odniesienia do WGS 84, obowiązującą na całym obszarze systemu. Systemy mierzone w stopach lub innych jednostkach niemetrycznych oraz systemy wymagające kilku transformacji regionalnych nie są dostępne dla siatki.
+
+Domyślnie siatka używa formatu DDD.DDDDD. Format wybrany w tym menu dotyczy tylko siatki współrzędnych.
 
 [Szybka akcja](../widgets/quick-action.md#overview): Możesz również dodać szybki przełącznik *Pokaż/Ukryj siatkę współrzędnych* do grupy [Konfiguruj mapę](../widgets/quick-action.md#configure-map) dla szybkiego dostępu.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">  
-
-![show-borders-ios](@site/static/img/map/coordinates_grid_settings_ios.png)
-
-Funkcja **Siatka współrzędnych** nakłada na mapę siatkę odniesienia, umożliwiając wizualizację linii szerokości i długości geograficznej w oparciu o różne systemy współrzędnych. Ta funkcja jest przydatna do precyzyjnego odniesienia lokalizacji i nawigacji geoprzestrzennej. 
-
-Możesz skonfigurować następujące opcje:
-- **Poziomy powiększenia:** ustaw minimalny i maksymalny poziom powiększenia (2 - 22), na którym siatka jest widoczna.
-- **Pozycja etykiet:** wybierz między *Krawędziami* (domyślnie) lub *Środkiem* dla etykiet siatki.
-- **Kolor siatki:** dostępny oddzielnie dla trybu Dzień/Noc. 
-- **Format współrzędnych:** wybierz spośród kilku dostępnych formatów (patrz lista poniżej).
-
-***Dostępne formaty współrzędnych:***
-
-- **WGS84** (EPSG:4326) -  **DD°MM′SS″** (Stopnie, Minuty, Sekundy)
-- **WGS84** (EPSG:4326) - **DD.DDDDD°** (Stopnie dziesiętne - domyślny format WGS84)
-- **WGS84** (EPSG:4326) - **DD°MM.MMM′** (Stopnie, Minuty dziesiętne)
-- **UTM** (EPSG:6387, Uniwersalny poprzeczny odwzorowanie Mercatora - system siatki strefowej). Minimalny poziom powiększenia to 9, jednocześnie wyświetlana jest tylko jedna strefa UTM, ponieważ strefy są oddzielone południkami co 6°
-- **MGRS** (Wojskowy System Siatki Odniesienia)
-
-Domyślnie aplikacja używa formatu współrzędnych wybranego w [Ustawieniach ogólnych](../personal/profiles.md#units--formats), ale możesz go zmienić bezpośrednio w tym menu.
-
-[Szybka akcja](../widgets/quick-action.md#overview): Możesz również dodać szybki przełącznik *Pokaż/Ukryj siatkę współrzędnych* do grupy [Konfiguruj mapę](../widgets/quick-action.md#configure-map) dla szybkiego dostępu.
-
-</TabItem>
-
-</Tabs>
 
 
 ## Trasy {#routes}
@@ -574,7 +556,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,render
 
 </Tabs>
 
-![Map routes - cycle routes](@site/static/img/map/map-routes-cycle-routes.png)  ![Map routes - hiking network](@site/static/img/map/map-routes-hiking-network.png)
+![Trasy na mapie - trasy rowerowe](@site/static/img/map/map-routes-cycle-routes.png)  ![Trasy na mapie - sieć szlaków pieszych](@site/static/img/map/map-routes-hiking-network.png)
 
 Trasa to ścieżka, która jest z góry określona i należy nią podążać, aby dotrzeć do określonego celu. Trasa może być zoptymalizowana dla różnych rodzajów podróży, takich jak jazda na rowerze, piesze wędrówki, bieganie, transport publiczny i inne. Możesz przeczytać więcej o trasach i ich typach w artykule [Trasy](../map/routes/index.md).
 

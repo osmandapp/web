@@ -1,5 +1,5 @@
 ---
-source-hash: e750c3ad7de0205a9500f893c56be0ee9d096f570987bbd67c2ad004df8b1816
+source-hash: f790174db079e7201b2947913d3a0d224ce27c6741666d1a3964ee54c47c6f3e
 sidebar_position: 3
 title:  Eksploruj w wyszukiwaniu
 ---
@@ -105,7 +105,7 @@ Więcej szczegółów znajdziesz w artykule [Popularne miejsca](../map/popular_p
 
 ![Sekcja historii](@site/static/img/search/history_section_list.webp)
 
-Sekcja **Historia** zakładki Eksploruj wyświetla do 25 najnowszych elementów. Dotknij tytułu sekcji, aby ją zwinąć lub rozwinąć. Dotknij *Zobacz wszystko*, aby otworzyć pełny ekran *Historia*.
+Sekcja **Historia** zakładki Eksploruj wyświetla do 25 najnowszych elementów. Sekcja jest domyślnie rozwinięta. Dotknij tytułu sekcji, aby ją zwinąć lub rozwinąć; OsmAnd zapamiętuje Twój wybór. Dotknij *Zobacz wszystko*, aby otworzyć pełny ekran *Historia*.
 
 Jeśli zarówno *Historia wyszukiwania*, jak i *Historia nawigacji* są wyłączone, w sekcji wyświetlana jest karta *Historia jest wyłączona*. Dotknij *Otwórz ustawienia Historii*, aby je włączyć.
 

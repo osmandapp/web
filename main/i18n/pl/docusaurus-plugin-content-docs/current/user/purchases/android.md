@@ -1,5 +1,5 @@
 ---
-source-hash: e0c18098e22e7ff020fd15511b7790d4f4a1c00cd0da7eb0148c8a01309bf2bc
+source-hash: ac4b1ef2a793eeac796124826048717fd7b712c23f6ffb664ab0c28b45623390
 sidebar_position: 1
 title:  Zakupy w systemie Android
 ---
@@ -126,7 +126,6 @@ Poniższa tabela szczegółowo opisuje funkcje zawarte zarówno w darmowych, jak
 | [Nielimitowane pobieranie map](../start-with/download-maps.md) | <details><summary>**7 pobrań map**</summary>  - Pobranie lub aktualizacja mapy oznacza tylko pobranie-aktualizację mapy kraju (regionu). <br/> - **Mapa przeglądowa świata**, **Korekta wysokości na świecie**, **Czcionki map** i **Komunikaty głosowe** nie są wliczane do 7 możliwości pobierania. </details> | ✔ | ✔ |
 | [Miesięczne aktualizacje map](../personal/maps-resources.md#updates-menu)<br/>Raz w miesiącu (z 2-dniowym opóźnieniem) | <details><summary>**7 pobrań map**</summary> Aktualizacja mapy liczy się jako pobranie.</details> | ✔ | ✔ |
 | [Godzinowe aktualizacje map](../personal/maps-resources.md#live-updates)<br/>Aktualizacje na żywo (opóźnienie 1 godzina) - [**](#-map-updates) | **-** | **-** | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | **-** | ✔ | ✔ |
 | [Obsługa zewnętrznych czujników](../plugins/external-sensors.md) | **-** | ✔ | ✔ |
 | [Dane topograficzne](../plugins/topography.md#overview)<br/>(Poziomice i rzeźba terenu) | **-** | ✔ | ✔ |
 | [Siatka współrzędnych — Dostosowanie kolorów](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -139,8 +138,9 @@ Poniższa tabela szczegółowo opisuje funkcje zawarte zarówno w darmowych, jak
 | [Wtyczka Astronomia](../plugins/astronomy.md) — [Interaktywny tryb AR](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Wtyczka Astronomia](../plugins/astronomy.md) — [Mapa nieba offline](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Wtyczka Astronomia](../plugins/astronomy.md) — [Eksplorator zaćmień](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
-| [Niestandardowe kolory widżetów](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
+| [Niestandardowy kolor tła widżetów](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Nawigacja offline i online](../navigation/index.md)<br/>ze wskazówkami zakręt po zakręt | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
 | [Błyskawiczne wyszukiwanie offline](../search/index.md) | ✔ | ✔ | ✔ |
 | [Nagrywanie podróży](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Eksport tras GPX](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -250,7 +250,7 @@ Aby przywrócić zakup, sprawdź, który plan OsmAnd kupiłeś.
 
 ### Inne przypadki {#other-cases}
 
-**If none of the methods worked:**
+**Jeśli żadna z metod nie zadziałała:**
 
 1. Wyczyść pamięć podręczną dla Google Play (Huawei AppGallery).
 2. Wyczyść pamięć podręczną dla OsmAnd.

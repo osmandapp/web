@@ -1,8 +1,8 @@
 ---
 source-hash: 0c19d193401abb84484ff5570c24cad44445840c466f64041a7446ed6afebfa6
 sidebar_position: 5
-sidebar_label: Trasy
-title: Trasy
+sidebar_label: Ślady
+title: Ślady
 ---
 
 import Tabs from '@theme/Tabs';
@@ -19,7 +19,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Przegląd {#overview}
 
-Web Planner oferuje prosty sposób pracy z Twoimi osobistymi danymi bezpośrednio w przeglądarce. Po zalogowaniu możesz otworzyć swoje trasy, dostosować je, utworzyć nowe lub wgrać pliki z komputera. 
+Web Planner oferuje prosty sposób pracy z Twoimi osobistymi danymi bezpośrednio w przeglądarce. Po zalogowaniu możesz otworzyć swoje ślady, dostosować je, utworzyć nowe lub wgrać pliki z komputera. 
 
 Wszystkie zmiany są automatycznie synchronizowane za pośrednictwem [OsmAnd Cloud](../personal/osmand-cloud.md), więc wszystko, co zaktualizujesz w sieci, pojawi się na Twoich urządzeniach, a wszystko, co utworzysz na telefonie, pojawi się tutaj. Ułatwia to przechodzenie między platformami i utrzymywanie spójności danych, gdziekolwiek używasz OsmAnd.
 
@@ -28,64 +28,64 @@ Wszystkie zmiany są automatycznie synchronizowane za pośrednictwem [OsmAnd Clo
 
 To funkcja płatna <ProFeature/>. Aby z niej skorzystać, zaloguj się na konto OsmAnd Pro.
 
-![Logowanie do tras](@site/static/img/web/track_login.png) ![Logowanie do tras](@site/static/img/web/track_login_2.png)
+![Logowanie do śladów](@site/static/img/web/track_login.png) ![Logowanie do śladów](@site/static/img/web/track_login_2.png)
 
-Sekcja Trasy zawiera wszystkie narzędzia i akcje związane z trasami. Dostępne są następujące opcje:
+Sekcja Ślady zawiera wszystkie narzędzia i akcje związane ze śladami. Dostępne są następujące opcje:
 
-- Wyświetlanie tras z [OsmAnd Cloud](#cloud-tracks).
-- Dodawanie tras na mapie (folder **Widoczne na mapie**).
-- Przeglądanie informacji o trasach i wykresów.
-- Modyfikowanie tras i dodawanie ich do chmury.
-- Pobieranie i usuwanie tras.
+- Wyświetlanie śladów z [OsmAnd Cloud](#cloud-tracks).
+- Dodawanie śladów na mapie (folder **Widoczne na mapie**).
+- Przeglądanie informacji o śladach i wykresów.
+- Modyfikowanie śladów i dodawanie ich do chmury.
+- Pobieranie i usuwanie śladów.
 - Tworzenie nowych folderów lub usuwanie ich.
 - Pobieranie folderów jako kolekcja OSF lub OBF.
 
 
-## Import tras {#import-tracks}
+## Import śladów {#import-tracks}
 
-Możesz importować trasy GPX do Web Plannera za pomocą przycisku Import lub przeciągając i upuszczając pliki GPX bezpośrednio na mapę.
+Możesz importować ślady GPX do Web Plannera za pomocą przycisku Import lub przeciągając i upuszczając pliki GPX bezpośrednio na mapę.
 
-Aby zaimportować trasę metodą przeciągnij i upuść:
-- Otwórz sekcję Trasy.
+Aby zaimportować ślad metodą przeciągnij i upuść:
+- Otwórz sekcję Ślady.
 - Przeciągnij jeden lub więcej plików GPX z komputera.
-- Upuść pliki na mapę lub do określonego folderu tras.
+- Upuść pliki na mapę lub do określonego folderu śladów.
 
-Gdy plik jest przeciągany nad mapę, dostępny obszar upuszczania jest podświetlony. Jeśli upuścisz plik bezpośrednio na mapę, zostanie zaimportowany do folderu Import. Jeśli upuścisz go do istniejącego folderu, zostanie zaimportowany do tego folderu. Bez aktywnej subskrypcji [OsmAnd Pro](../purchases/index.md) upuszczenie pliku otwiera okno z informacją, że import tras wymaga OsmAnd Pro.
+Gdy plik jest przeciągany nad mapę, dostępny obszar upuszczania jest podświetlony. Jeśli upuścisz plik bezpośrednio na mapę, zostanie zaimportowany do folderu Import. Jeśli upuścisz go do istniejącego folderu, zostanie zaimportowany do tego folderu. Bez aktywnej subskrypcji [OsmAnd Pro](../purchases/index.md) upuszczenie pliku otwiera okno z informacją, że import śladów wymaga OsmAnd Pro.
 
-Maksymalny rozmiar pliku to 20 MB dla plików GPX i KML oraz 2 MB dla plików KMZ. Większe pliki nie są importowane, zamiast tego pojawia się ostrzeżenie. Podczas importu kilku plików naraz wszystkie odrzucone pliki są wymienione w jednym komunikacie. Tras większych niż 20 MB, które są już przechowywane w OsmAnd Cloud, również nie można otworzyć w wersji internetowej, a powiadomienie sugeruje otwarcie ich w aplikacji OsmAnd.
+Maksymalny rozmiar pliku to 20 MB dla plików GPX i KML oraz 2 MB dla plików KMZ. Większe pliki nie są importowane, zamiast tego pojawia się ostrzeżenie. Podczas importu kilku plików naraz wszystkie odrzucone pliki są wymienione w jednym komunikacie. Śladów większych niż 20 MB, które są już przechowywane w OsmAnd Cloud, również nie można otworzyć w wersji internetowej, a powiadomienie sugeruje otwarcie ich w aplikacji OsmAnd.
 
-Po zakończeniu importu trasa pojawia się na liście tras, jest synchronizowana z [OsmAnd Cloud](../personal/osmand-cloud.md) i staje się dostępna na wszystkich urządzeniach podłączonych do tego samego konta.
+Po zakończeniu importu ślad pojawia się na liście śladów, jest synchronizowany z [OsmAnd Cloud](../personal/osmand-cloud.md) i staje się dostępny na wszystkich urządzeniach podłączonych do tego samego konta.
 
-Jeśli trasy nie można zaimportować lub zapisać w OsmAnd Cloud, okno błędu pokazuje nazwę pliku oraz, jeśli jest dostępny, powód zgłoszony przez serwer.
+Jeśli śladu nie można zaimportować lub zapisać w OsmAnd Cloud, okno błędu pokazuje nazwę pliku oraz, jeśli jest dostępny, powód zgłoszony przez serwer.
 
 ![Przeciągnij i upuść](@site/static/img/web/drag_and_drop.png)
 
 
 ## Widoczne na mapie {#visible-on-the-map}
 
-Widok **Widoczne na mapie** zawiera listę wszystkich tras, które są obecnie wyświetlane na mapie. Dowolną trasę można dodać do tej listy z głównego panelu Tras, korzystając z opcji **⋮ → Uczyń ślad widocznym**.
+Widok **Widoczne na mapie** zawiera listę wszystkich śladów, które są obecnie wyświetlane na mapie. Dowolny ślad można dodać do tej listy z głównego panelu Ślady, korzystając z opcji **⋮ → Uczyń ślad widocznym**.
 
-Trasy widoczne na mapie są podświetlone na niebiesko, natomiast trasy obecnie ukryte pojawiają się na szaro. Przełącznik obok każdej trasy pozwala szybko ją pokazać lub ukryć. Przycisk **Ukryj wszystkie** wyłącza wszystkie widoczne trasy naraz.
+Ślady widoczne na mapie są podświetlone na niebiesko, natomiast ślady obecnie ukryte pojawiają się na szaro. Przełącznik obok każdego śladu pozwala szybko go pokazać lub ukryć. Przycisk **Ukryj wszystkie** wyłącza wszystkie widoczne ślady naraz.
 
-Pod główną listą sekcja **Ostatnio widoczne** wyświetla trasy, które były wcześniej pokazywane na mapie. Ułatwia to ponowne włączenie trasy bez ponownego wyszukiwania jej w folderach lub w OsmAnd Cloud.
+Pod główną listą sekcja **Ostatnio widoczne** wyświetla ślady, które były wcześniej pokazywane na mapie. Ułatwia to ponowne włączenie śladu bez ponownego wyszukiwania go w folderach lub w OsmAnd Cloud.
 
 ![Widoczne na mapie](@site/static/img/web/visible_new.png) ![Widoczne na mapie](@site/static/img/web/visible_new_2.png)
 
 
-## Menu folderu tras {#track-folder-menu}
+## Menu folderu śladów {#track-folder-menu}
 
-![Menu folderu tras](@site/static/img/web/collection_new.png)
+![Menu folderu śladów](@site/static/img/web/collection_new.png)
 
-Kliknij przycisk z trzema kropkami (⋮), aby otworzyć menu *Folder tras*. Stąd możesz:
+Kliknij przycisk z trzema kropkami (⋮), aby otworzyć menu *Folder śladów*. Stąd możesz:
 
  - Pobierz jako OSF.
  - Pobierz jako kolekcję OBF. Eksportuj folder w formacie binarnym OsmAnd, wybierając plik [OBF](https://osmand.net/docs/technical/osmand-file-formats/osmand-obf/) lub [Travel OBF](https://osmand.net/blog/routes#generated-travel-routes).
-      -  **Plik OBF**. Możesz pobrać mapę offline OBF i otworzyć ją w OsmAnd na urządzeniu. Jest odpowiednia do wyświetlania dużej liczby tras na mapie.
-      -  **Travel OBF**. Możesz również zaimportować mapę tras jako książkę podróży, co pozwala na wybór indywidualnych tras na mapie i używanie ich jak zwykłych plików GPX. Książka podróży obsługuje również funkcje takie jak wyświetlanie tras jako punktów, filtrowanie tras według typu aktywności oraz filtrowanie punktów trasy.
+      -  **Plik OBF**. Możesz pobrać mapę offline OBF i otworzyć ją w OsmAnd na urządzeniu. Jest odpowiednia do wyświetlania dużej liczby śladów na mapie.
+      -  **Travel OBF**. Możesz również zaimportować mapę śladów jako książkę podróży, co pozwala na wybór indywidualnych śladów na mapie i używanie ich jak zwykłych plików GPX. Książka podróży obsługuje również funkcje takie jak wyświetlanie śladów jako punktów, filtrowanie śladów według typu aktywności oraz filtrowanie punktów trasy.
  - Zmień nazwę. Otwiera okno dialogowe, w którym możesz wprowadzić nową nazwę dla wybranego folderu. Zmiana jest synchronizowana z OsmAnd Cloud i pojawi się na wszystkich podłączonych urządzeniach.
- - Usuń. Otwiera okno dialogowe z potwierdzeniem. Usunięcie folderu usuwa go na stałe wraz ze wszystkimi zawartymi w nim trasami. Ta akcja jest również synchronizowana za pośrednictwem OsmAnd Cloud.
+ - Usuń. Otwiera okno dialogowe z potwierdzeniem. Usunięcie folderu usuwa go na stałe wraz ze wszystkimi zawartymi w nim śladami. Ta akcja jest również synchronizowana za pośrednictwem OsmAnd Cloud.
 
-![Menu folderu tras](@site/static/img/web/collection_rename.png) ![Menu folderu tras](@site/static/img/web/collection_delete.png)
+![Menu folderu śladów](@site/static/img/web/collection_rename.png) ![Menu folderu śladów](@site/static/img/web/collection_delete.png)
 
 ### Foldery inteligentne {#smart-folders}
 
@@ -94,9 +94,9 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_se
 
 Foldery inteligentne są obecnie przechowywane jako część ustawień globalnych, więc są przesyłane do Chmury tylko wtedy, gdy synchronizacja Ustawień jest aktywna. Po utworzeniu lub edytowaniu folderu inteligentnego zaleca się uruchomienie ręcznej synchronizacji w celu zaktualizowania danych.
 
-W wersji webowej Foldery inteligentne są wyświetlane na liście tras z charakterystyczną ikoną gwiazdki, co ułatwia ich odróżnienie od zwykłych folderów. Nazwa folderu jest synchronizowana w pierwszej kolejności, natomiast lista tras zależy od konfiguracji folderu na urządzeniu.
+W wersji webowej Foldery inteligentne są wyświetlane na liście śladów z charakterystyczną ikoną gwiazdki, co ułatwia ich odróżnienie od zwykłych folderów. Nazwa folderu jest synchronizowana w pierwszej kolejności, natomiast lista śladów zależy od konfiguracji folderu na urządzeniu.
 
-Trasy są wyświetlane tylko wtedy, gdy konfiguracja folderu inteligentnego jest obsługiwana w wersji webowej. Obejmuje to zarówno [ustawienia filtrów](../personal/tracks/smart-folder.md#search-filter), jak i [opcje grupowania](../personal/tracks/smart-folder.md#managing-smart-folders). Jeśli używane są nieobsługiwane parametry (na przykład najbliższe miasto), folder może pojawić się bez tras. Aby zapewnić najlepszą kompatybilność, używaj popularnych parametrów, takich jak aktywność, data, odległość lub czas trwania.
+Ślady są wyświetlane tylko wtedy, gdy konfiguracja folderu inteligentnego jest obsługiwana w wersji webowej. Obejmuje to zarówno [ustawienia filtrów](../personal/tracks/smart-folder.md#search-filter), jak i [opcje grupowania](../personal/tracks/smart-folder.md#managing-smart-folders). Jeśli używane są nieobsługiwane parametry (na przykład najbliższe miasto), folder może pojawić się bez śladów. Aby zapewnić najlepszą kompatybilność, używaj popularnych parametrów, takich jak aktywność, data, odległość lub czas trwania.
 
 Synchronizacja folderów inteligentnych może się różnić w zależności od platformy i konfiguracji synchronizacji. Aby uzyskać najbardziej spójne wyniki, upewnij się, że synchronizacja Chmury jest włączona i aktualna na wszystkich urządzeniach.
 
@@ -105,22 +105,22 @@ W menu z trzema kropkami (⋮) dostępne są dodatkowe działania dla folderu in
 ![Inteligentne foldery](@site/static/img/web/smart_folder_new.png) ![Inteligentne foldery](@site/static/img/web/smart_folder_menu_new.png)
 
 
-## Trasy w chmurze {#cloud-tracks}
+## Ślady w chmurze {#cloud-tracks}
 
-Trasy GPX, które masz w [OsmAnd Cloud](../personal/osmand-cloud.md), będą dostępne do wyświetlania i edycji po zalogowaniu. Tylko użytkownicy **Pro** <ProFeature/> mają do nich dostęp. Użytkownicy [**OsmAnd Start**](../personal/osmand-cloud.md#osmand-start) mogą pobrać swoje dane z Chmury nawet po wygaśnięciu subskrypcji Pro.
+Ślady GPX, które masz w [OsmAnd Cloud](../personal/osmand-cloud.md), będą dostępne do wyświetlania i edycji po zalogowaniu. Tylko użytkownicy **Pro** <ProFeature/> mają do nich dostęp. Użytkownicy [**OsmAnd Start**](../personal/osmand-cloud.md#osmand-start) mogą pobrać swoje dane z Chmury nawet po wygaśnięciu subskrypcji Pro.
 
-Po wybraniu trasy mapa automatycznie centruje się i dostosowuje poziom powiększenia, aby wyświetlić całą trasę w obszarze widocznym na mapie.
+Po wybraniu śladu mapa automatycznie centruje się i dostosowuje poziom powiększenia, aby wyświetlić cały ślad w obszarze widocznym na mapie.
 
-Możesz również użyć przycisku **Focus**, aby ukryć wszystkie inne punkty ulubione i trasy na mapie, co ułatwia przeglądanie wybranej trasy. Wyłącz tryb Focus, aby przywrócić widoczność innych obiektów mapy.
+Możesz również użyć przycisku **Focus**, aby ukryć wszystkie inne punkty ulubione i ślady na mapie, co ułatwia przeglądanie wybranego śladu. Wyłącz tryb Focus, aby przywrócić widoczność innych obiektów mapy.
 
-Po wybraniu trasy z chmury dostępne są następujące funkcje:
-- *Informacje* - wyświetlanie danych trasy.
+Po wybraniu śladu z chmury dostępne są następujące funkcje:
+- *Informacje* - wyświetlanie danych śladu.
 - *Wysokość* - wykres wysokości.
 - *Prędkość* - wykres prędkości.
 - *Nachylenie* - wykres nachylenia.
-- *Przelicz Wysokość (Satelita)* - przelicza wartości wysokości dla wybranej trasy i wyświetla je na wykresie wysokości.
-- *Typ drogi* - dzieli trasę na segmenty według klasyfikacji dróg.
-- *Nawierzchnia* - pokazuje typy nawierzchni trasy wzdłuż trasy.
+- *Przelicz Wysokość (Satelita)* - przelicza wartości wysokości dla wybranego śladu i wyświetla je na wykresie wysokości.
+- *Typ drogi* - dzieli ślad na segmenty według klasyfikacji dróg.
+- *Nawierzchnia* - pokazuje typy nawierzchni śladu wzdłuż trasy.
 - *Gładkość* - wyświetla gładność segmentów na podstawie tagów OSM.
 
 ![OsmAnd Web — edycja GPX w chmurze](@site/static/img/web/cloud_track_new.png) ![OsmAnd Web — edycja GPX w chmurze](@site/static/img/web/cloud_track_details_new.png)
@@ -129,5 +129,5 @@ Po wybraniu trasy z chmury dostępne są następujące funkcje:
 ## Powiązane artykuły {#related-articles}
 
 - [Zarządzanie trasami](../personal/tracks/manage-tracks.md)
-- [Analizator tras](../web/web-tracks-analyzer.md)
+- [Analizator śladów](../web/web-tracks-analyzer.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)

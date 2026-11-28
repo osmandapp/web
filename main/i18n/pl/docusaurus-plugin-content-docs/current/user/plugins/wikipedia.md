@@ -1,5 +1,5 @@
 ---
-source-hash: 3a1b19203e3a6ba30e182f8b8c57f3ac468e000ae98042c571c03b94e20ce825
+source-hash: 15d49bb0a51bde6a96859143a096fc9ae43659fa8e1fada3dc9753b8a8f92c70
 sidebar_position: 20
 title:  Wikipedia
 ---
@@ -121,26 +121,6 @@ Po dotknięciu przycisku Wyszukaj pojawia się dodatkowy panel umożliwiający [
 
 - W wersji na **Androida** można otworzyć [Wyszukiwanie](../search/index.md), dotykając *ikony Wyszukaj* w lewym górnym rogu ekranu i/lub dotykając *opcji Wyszukaj* w menu.
 - W wersji na **iOS**, aby otworzyć [Wyszukiwanie](../search/index.md), ikona Wyszukaj znajduje się w lewym górnym rogu ekranu.
-
-<!--
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-![Wikipedia search on Android](@site/static/img/map/map-wikipedia-search.png)
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![Wikipedia search on iOS](@site/static/img/map/map-wikipedia-search_ios.png)
-
-</TabItem>
-
-</Tabs>
-
--->
-
 - Aby wyszukać według [kategorii](../search/search-poi.md#poi-search-by-categories) Wikipedii, wybierz: *<Translate android="true" ids="map_widget_search,search_categories,shared_string_wikipedia"/>*
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -202,7 +182,12 @@ Aby otworzyć artykuł z Wikipedii:
 
 ## Ustawienia Wikipedii {#wikipedia-settings}
 
-Możesz [ustawić język (języki)](#set-preferred-language), w którym wolisz czytać [artykuły](#wikipedia-article), a także skonfigurować [opcje pobierania obrazów](#download-images) dla każdego [profilu](../personal/profiles.md).
+Możesz [ustawić język (języki)](#set-preferred-language), w którym wolisz czytać [artykuły](#wikipedia-article), dla każdego [profilu](../personal/profiles.md), skonfigurować [opcje pobierania obrazów](#download-images) oraz zarządzać [pamięcią podręczną obrazów](#image-cache). W systemie iOS opcje pobierania obrazów są ustawiane dla każdego profilu. W systemie Android dotyczą wszystkich profili.
+
+Wszystkie ustawienia Wikipedii są zebrane w ustawieniach wtyczki Wikipedia:
+
+- **Android**. Przejdź do: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings"/>*. Użyj przycisku profilu u góry ekranu, aby wybrać profil, którego ustawienia chcesz zmienić.
+- **iOS**. Przejdź do: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699;*
 
 ### Ustaw preferowany język {#set-preferred-language}
 
@@ -230,10 +215,11 @@ W wersjach aplikacji OsmAnd na **Androida** i **iOS** można ustawić preferowan
 </Tabs>
 
 :::note
-W wersji na **iOS** można również ustawić preferowany język dla artykułów z Wikipedii, używając:  
+Preferowany język artykułów z Wikipedii można również ustawić w ustawieniach wtyczki Wikipedia:
 
-- *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps"/>*  
-- *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/>* → &#x2699
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,shared_string_languages"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699;*
 
 :::
 
@@ -281,12 +267,38 @@ Możesz wybrać, czy chcesz pobierać obrazy z Wikipedii na swoje urządzenie, c
 
 </Tabs>
 
-W wersji aplikacji na **iOS** można również uzyskać dostęp do opcji pobierania obrazów za pomocą *ustawień wtyczki Wikipedia*:
+Dostęp do opcji pobierania obrazów można również uzyskać w *ustawieniach wtyczki Wikipedia*:
 
-- *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps,wikivoyage_download_pics"/>*  
-- *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699 → <Translate ios="true" ids="wikivoyage_download_pics"/>*
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,download_images"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps,wikivoyage_download_pics"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699; → <Translate ios="true" ids="wikivoyage_download_pics"/>*
 
 ![Przełączanie obrazów](@site/static/img/plugins/wikipedia/images_menu_ios.png)
+
+### Pamięć podręczna obrazów {#image-cache}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Pamięć podręczna obrazów w systemie Android](@site/static/img/plugins/wikipedia/image_cache_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Pamięć podręczna obrazów w systemie iOS](@site/static/img/plugins/wikipedia/image_cache_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Ustawienia wtyczki Wikipedia pokazują rozmiar obrazów zapisanych na Twoim urządzeniu. Pamięć podręczna obrazów jest współdzielona z Przewodnikami podróży, więc jej wyczyszczenie usuwa również zapisane obrazy przewodników podróży.
+
+Aby usunąć zapisane obrazy, przejdź do:
+
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,images_cache"/>* → *<Translate android="true" ids="shared_string_clear"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699; → <Translate ios="true" ids="wikivoyage_download_pics,remove_cache"/>*
 
 
 ## Powiązane artykuły {#related-articles}

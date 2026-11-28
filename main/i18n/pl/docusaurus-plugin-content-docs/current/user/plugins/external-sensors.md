@@ -1,5 +1,5 @@
 ---
-source-hash: 69a15a23cc725f22e2dd8962fb91debccdaa86603e6f39ec18ec3c598315a9c5
+source-hash: 863d3df7ebcb8f1a0a362a1a56c188f42daa47139cbfa9d9825346e82b510df5
 sidebar_position: 6
 title:  Czujniki zewnętrzne
 ---
@@ -87,7 +87,8 @@ Aby sparować nowy czujnik, wykonaj następujące kroki:
 - W systemie **iOS** obsługiwane są tylko czujniki **Bluetooth Low Energy (BLE)** ze względu na ograniczenia sprzętowe. Czujniki ANT+ nie są dostępne.
 - W systemie **Android** mogą być obsługiwane zarówno czujniki BLE, jak i ANT+, w zależności od urządzenia. Więcej szczegółów można znaleźć w [przewodniku zgodności ANT+](https://www.thisisant.com/consumer/ant-101/ant-in-phones).
 - **Powiadomienie wyskakujące** pojawi się za każdym razem, gdy czujnik połączy się lub rozłączy.
-- **Czujniki mocy roweru** są dostępne tylko na Androidzie przez ANT+.
+- **Czujniki mocy roweru** są dostępne tylko na Androidzie przez ANT+ i BLE.
+- W systemie **Android** czujnik przesyłający kilka typów danych (na przykład pulsometr, który mierzy także prędkość biegu i kadencję, albo słuchawki douszne z pomiarem tętna i temperatury) jest wyświetlany na liście jako jedno urządzenie. OsmAnd odczytuje z niego wszystkie obsługiwane typy danych.
 
 
 ## Ustawienia czujnika {#sensor-settings}
@@ -98,8 +99,8 @@ Aby sparować nowy czujnik, wykonaj następujące kroki:
 
 Użyj jednej z następujących ścieżek, aby otworzyć ustawienia czujnika:
 
-- *<Translate android="true" ids="shared_string_menu,plugin_settings,external_sensors_plugin_name"/> → Available device → Settings*
-- *<Translate android="true" ids="shared_string_menu,configure_profile,plugins_settings,external_sensors_plugin_name"/> → Available device → Settings*
+- *<Translate android="true" ids="shared_string_menu,plugin_settings,external_sensors_plugin_name"/> → Dostępne urządzenie → Ustawienia*
+- *<Translate android="true" ids="shared_string_menu,configure_profile,plugins_settings,external_sensors_plugin_name"/> → Dostępne urządzenie → Ustawienia*
 
 ![Wtyczka Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_sett_sensors_andr.png)  
 
@@ -120,10 +121,10 @@ Użyj jednej z następujących ścieżek, aby otworzyć ustawienia czujnika:
 
 Każdy sparowany czujnik zewnętrzny wymieniony w OsmAnd ma własny ekran konfiguracji z następującymi opcjami:
 
-- **Connect / Disconnect** – toggle the connection state.
-- **Rename** – assign a custom name to the sensor.
-- **Forget sensor** – remove the sensor from the list (can be re-paired later).
-- **Settings** – open the sensor details screen (sensor type, values, battery level, wheel circumference setting).
+- **Połącz / Rozłącz** – przełącza stan połączenia.
+- **Zmień nazwę** – nadaje czujnikowi własną nazwę.
+- **Zapomnij czujnik** – usuwa czujnik z listy (można go później sparować ponownie).
+- **Ustawienia** – otwiera ekran szczegółów czujnika (typ czujnika, wartości, poziom baterii, ustawienie obwodu koła). W systemie **Android** dla czujnika z kilkoma typami danych ekran pokazuje wszystkie jego wartości.
 
 ***Uwagi:***
 
@@ -139,7 +140,7 @@ Każdy sparowany czujnik zewnętrzny wymieniony w OsmAnd ma własny ekran konfig
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,data_settings,external_sensor_widgets"/>*
 
-![Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_trip_recording_1.png)  ![Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_trip_recording_2.png)  
+![Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_trip_recording_1.webp)  ![Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_trip_recording_2.webp)  
 
 </TabItem>
 
@@ -147,7 +148,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,plugins_menu_gro
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,shared_string_external"/>*
 
-![Wtyczka Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_pair_sensors_5_ios.png)  ![Wtyczka Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_pair_sensors_6_ios.png)  
+![Wtyczka Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_pair_sensors_5_ios.webp)  ![Wtyczka Czujniki zewnętrzne](@site/static/img/plugins/sensors/external_sensors_pair_sensors_6_ios.webp)  
 
 </TabItem>
 
@@ -157,7 +158,7 @@ Aby rejestrować dane z czujników za pomocą [wtyczki Nagrywanie trasy](../plug
 
 1. Upewnij się, że wtyczka **Czujniki zewnętrzne** jest włączona.
 2. Przejdź do *<Translate android="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,data_settings,external_sensor_widgets"/>*.
-3. Wybierz typy czujników, które chcesz rejestrować (np. kadencja, tętno, prędkość).
+3. Dla każdego typu danych, które chcesz rejestrować (np. kadencja, tętno, prędkość), wybierz czujnik, który ma być źródłem danych.
 4. Rozpocznij nagrywanie podróży. OsmAnd zapisze wybrane dane z czujników w śladzie GPX.
 
 ***Uwagi:***
@@ -165,6 +166,9 @@ Aby rejestrować dane z czujników za pomocą [wtyczki Nagrywanie trasy](../plug
 - Lista dostępnych typów czujników jest wyświetlana nawet wtedy, gdy żadne czujniki nie są podłączone.
 - Jeśli żadne czujniki nie są jeszcze sparowane, użyj przycisku [Sparuj nowy czujnik](#pair-new-sensor) w ustawieniach wtyczki.
 - Dane o poziomie naładowania baterii **nie są** zapisywane w plikach GPX i nie są dostępne do analizy na mapie.
+- W systemie **Android** jeden czujnik z kilkoma typami danych można wybrać jako źródło dla każdego z nich.
+- Domyślnym źródłem dla każdego typu danych jest *Dowolny podłączony*. OsmAnd rejestruje dane z podłączonego czujnika tego typu. Aby przestać rejestrować dany typ danych, wybierz *Brak*.
+- W systemie **Android** obok opcji *Dowolny podłączony* wyświetlana jest nazwa pasującego sparowanego czujnika. Jeśli zapomnisz wybrany czujnik, źródło wraca do opcji *Dowolny podłączony*.
 
 :::note Zgodność formatu
 OsmAnd używa [nagrywania śladu](../plugins/trip-recording.md#recorded-gpx-file) do osadzania danych z czujników w plikach GPX. Ten format jest kompatybilny z wieloma aplikacjami sportowymi i treningowymi (np. Strava, Runkeeper).
@@ -235,7 +239,7 @@ Obsługiwane typy widżetów:
 
 1. **<Translate android="true" ids="map_widget_ant_heart_rate"/>** – wyświetla tętno w czasie rzeczywistym z sparowanego monitora.
 2. **<Translate android="true" ids="map_widget_ant_bicycle_power"/>** (*tylko Android*) – pokazuje aktualną moc pedałowania w watach.
-3. **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>** – pokazuje liczbę obrotów pedałów na minutę.
+3. **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>** – pokazuje liczbę obrotów pedałów na minutę. Dane o kadencji mogą pochodzić z czujnika kadencji lub z czujnika mocy roweru, który przesyła kadencję.
 4. **<Translate android="true" ids="map_widget_ant_bicycle_speed"/>** – aktualna prędkość jazdy na rowerze.
 5. **<Translate android="true" ids="map_widget_ant_bicycle_dist"/>** – całkowity dystans zmierzony przez czujnik.
 6. **<Translate android="true" ids="external_device_characteristic_temperature"/>** – aktualna temperatura otoczenia.
@@ -266,7 +270,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance
 
 </Tabs>
 
-Domyślnie widżet pokazuje pierwszy aktualnie podłączony czujnik tego typu. Jeśli chcesz użyć określonego czujnika, stuknij **Źródło danych** i wybierz z listy podłączonych czujników.
+Domyślnie widżet pokazuje pierwszy aktualnie podłączony czujnik tego typu. Jeśli chcesz użyć określonego czujnika, stuknij **Źródło danych** i wybierz z listy podłączonych czujników. W systemie **Android** czujnik z kilkoma typami danych jest dostępny jako źródło w każdym pasującym widżecie, na przykład *Tętno*, *Prędkość roweru* i *Kadencja roweru*.
 
 W systemie **iOS** możesz wybrać, jaka wartość ma być wyświetlana w widżecie:  
 

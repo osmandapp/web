@@ -1,5 +1,5 @@
 ---
-source-hash: dbc282b79505cd384a0dba6c8257a5b1313a439b1bd859b4b218fc6afef21aae
+source-hash: 91b3fc79e7f46347f28f33c9cff2ea7076efea72fe581a2fb0449136f979aece
 sidebar_position: 5
 title:  Schematy kolorów
 ---
@@ -57,7 +57,7 @@ Przejdź do: *Menu → Mapy i zasoby → Lokalne → Kolory*
 
 <TabItem value="android" label="Android">
 
-![Palety](@site/static/img/personal/color-schemes/palette_new.png) ![Palety](@site/static/img/personal/color-schemes/palette_new_2.png)
+![Palety](@site/static/img/personal/color-schemes/palette_new.webp) ![Palety](@site/static/img/personal/color-schemes/palette_new_2.png)
 
 </TabItem>
 

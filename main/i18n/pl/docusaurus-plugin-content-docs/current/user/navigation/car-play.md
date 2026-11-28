@@ -1,5 +1,5 @@
 ---
-source-hash: 9f605668d58af560cd42ef64d15f56577a03661cd8b6c24cb599d9fe82542af1
+source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -17,10 +17,6 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 
 ## Przegląd {#overview}
-
-:::tip Zakup
-*CarPlay* to [płatna funkcja](../purchases/index.md).  
-:::
 
 Prowadzenie pojazdu i jednoczesne korzystanie z telefonu lub tabletu jest zwykle zabronione przez prawo ze względów bezpieczeństwa. [***CarPlay***](https://www.apple.com/ios/carplay/) to oprogramowanie, które zapewnia dostosowaną i zoptymalizowaną wersję aplikacji OsmAnd do bezpiecznego użytkowania podczas jazdy, ułatwiając i zwiększając bezpieczeństwo dostępu do funkcji nawigacyjnych aplikacji.
 
@@ -61,7 +57,6 @@ Gdy urządzenie jest podłączone do *CarPlay*, mapa na ekranie aplikacji jest z
     - Wygodnym profilem do korzystania z *CarPlay* może być *Jazda samochodem*, a typem wyznaczania trasy może być [Nawigacja samochodowa](../navigation/routing/car-based-routing.md).
     - OsmAnd ma osobną pozycję [Profil CarPlay](#carplay-profile) do szybkiego dostępu do listy profili dostępnych do połączenia z *CarPlay*.
 - Aby OsmAnd działał, [podłącz swoje urządzenie iOS](#overview) do systemu multimedialnego pojazdu. Aby dowiedzieć się więcej o tym, jak podłączyć i skonfigurować urządzenie, możesz odwiedzić stronę [**CarPlay**](https://support.apple.com/en-us/HT205634).
-- Musisz mieć jedną z [płatnych wersji lub subskrypcji OsmAnd](../purchases/ios#free-and-paid-features). Sprawdź to tutaj *Menu → Ustawienia → Zakupy*.
 - Po podłączeniu możesz ustawić cel i rozpocząć nawigację OsmAnd w *CarPlay*.  
 
 :::note
@@ -72,8 +67,6 @@ Do korzystania z OsmAnd w *CarPlay* może być potrzebne połączenie z Internet
 ### Rozpocznij nawigację {#start-navigation}
 
 ![Ekran CarPlay](@site/static/img/navigation/auto-car/car-play-start(1).png)  
-
-Aby korzystać z wersji OsmAnd na iOS w *CarPlay*, musisz kupić [płatną wersję aplikacji lub subskrypcję](../purchases/ios#free-and-paid-features).  
 
 1. Aby utworzyć trasę, musisz wybrać [punkt końcowy trasy](#select-a-route-endpoint) na *ekranie CarPlay* lub w [aplikacji OsmAnd](../navigation/setup/route-navigation.md).
 2. Możesz używać [komunikatów głosowych](#voice-prompts), aby słuchać wskazówek lub komunikatów o problemach na drodze.  
@@ -325,15 +318,15 @@ Możesz również włączyć lub wyłączyć ogłaszanie wiadomości bezpośredn
 
 ![Tryb mapy](@site/static/img/navigation/auto-car/map_mode_carplay.webp) ![Tryb mapy](@site/static/img/navigation/auto-car/map_mode_carplay_2.webp)
 
-OsmAnd umożliwia niezależne skonfigurowanie wyglądu mapy dla CarPlay w stosunku do trybu mapy na telefonie. Aby otworzyć to ustawienie, dotknij przycisku *Ustawienia* na pasku nawigacji CarPlay, a następnie wybierz *Tryb mapy*. Bieżący tryb jest wyświetlany jako tekst szczegółowy wiersza.
+OsmAnd umożliwia niezależne skonfigurowanie wyglądu mapy dla CarPlay w stosunku do trybu mapy na telefonie. Aby otworzyć to ustawienie, dotknij przycisku *Ustawienia* (ikona zębatki obok przycisku przesuwania) na pasku nawigacji CarPlay, a następnie wybierz *Tryb mapy*. Przycisk jest dostępny podczas przeglądania mapy, w podglądzie trasy i podczas nawigacji. Wybrany tryb jest wyświetlany obok pozycji *Tryb mapy*.
 
 Możesz wybrać jeden z następujących trybów wyglądu:
-- **Wygląd pojazdu** — Wygląd mapy jest zgodny ze stylem wyświetlacza pojazdu, na podstawie ustawienia Wygląd CarPlay na iPhonie (*Automatyczny* lub *Zawsze ciemny*) oraz pory dnia. Gdy w tym ustawieniu włączona jest opcja *Zawsze pokazuj ciemne mapy*, mapa zawsze pozostaje w trybie ciemnym niezależnie od stanu świateł pojazdu lub pory dnia.
+- **Wygląd pojazdu** — Wygląd mapy jest zgodny ze stylem wyświetlacza pojazdu, na podstawie ustawienia Wygląd CarPlay na iPhonie (*Automatyczny* lub *Zawsze ciemny*) oraz pory dnia. Gdy w tym ustawieniu włączona jest opcja *Zawsze pokazuj ciemne mapy*, mapa zawsze pozostaje w trybie ciemnym niezależnie od stanu świateł pojazdu lub pory dnia. Ten tryb jest używany domyślnie.
 - **Dzień** — Mapa zawsze używa jasnego motywu w CarPlay, niezależnie od ustawień wyglądu pojazdu.
 - **Noc** — Mapa zawsze używa ciemnego motywu w CarPlay, niezależnie od ustawień wyglądu pojazdu.
 - **Wschód/zachód słońca** — Mapa automatycznie przełącza się między jasnym a ciemnym motywem na podstawie obliczonych czasów wschodu i zachodu słońca dla bieżącej lokalizacji.
 
-**Uwaga:** Ustawienie Tryb mapy w CarPlay dotyczy tylko wyglądu mapy w CarPlay. Nie zmienia trybu mapy na ekranie telefonu.
+**Uwaga:** Ustawienie Tryb mapy w CarPlay dotyczy tylko wyglądu mapy w CarPlay. Nie zmienia trybu mapy na ekranie telefonu. Tryb mapy na telefonie również nie zmienia mapy w CarPlay. Wszystkie elementy mapy na ekranie CarPlay, w tym ikony POI, linia trasy i znacznik pozycji, są zgodne z trybem mapy CarPlay. Ustawienie jest wspólne dla wszystkich profili i jest zachowywane po ponownym połączeniu CarPlay lub ponownym uruchomieniu aplikacji.
 
 ### Orientacja mapy {#map-orientation}
 

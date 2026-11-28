@@ -1,5 +1,5 @@
 ---
-source-hash: 2455ddb532c89fb83aa7353d256f542e27354d6009bb2c1842942dd55583b54b
+source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
 sidebar_position: 11
 title:  Wtyczka deweloperska OsmAnd
 ---
@@ -68,7 +68,7 @@ Użyj jednej z następujących ścieżek, aby otworzyć ustawienia wtyczki:
 ### Rozwiązywanie problemów {#troubleshooting}
 
 - **Symuluj swoją pozycję** (*Android* / *iOS*). [Symuluje](#gpx-track-simulation) lokalizację i ruch przy użyciu śladu GPX.
-- **Tryb oszczędzania baterii** (*Android* / *iOS*). To ustawienie zmniejsza [częstotliwość odświeżania ekranu](#map-rendering-fps-widget) o 20 klatek na sekundę, aby pomóc oszczędzać energię baterii podczas korzystania z aplikacji.
+- **Tryb oszczędzania baterii** (*Android* / *iOS*). To ustawienie zmniejsza [częstotliwość odświeżania ekranu](#map-rendering-fps-widget) o 20 klatek na sekundę, aby pomóc oszczędzać energię baterii podczas korzystania z aplikacji. Wyłącza także płynne pojawianie się i znikanie ikon oraz etykiet na mapie.
 - **Użyj ikon pozycji lokalizacji 3D** (*iOS*). Pozwala wybrać ikonę 3D dla [ikony Moja lokalizacja](../personal/profiles.md#my-location-appearance).
 - **Symuluj dane OBD** (*Android* / *iOS*). Umożliwia symulację użycia [skanera OBD](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Wyświetla wydajność renderowania i nawigacji.

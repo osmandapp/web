@@ -1,5 +1,5 @@
 ---
-source-hash: 10cbeafd902c636e09520ab4df9f764d8c01529060c7ee38d4e0bf4ae741b6a2
+source-hash: 83c6b3cc35441b3510683f9cda657be179761027b2c6e5d5aac6777b74251f2f
 sidebar_position: 1
 title:  Wyszukaj wszystko
 ---
@@ -190,8 +190,13 @@ Dzięki wyszukiwaniu przestrzennemu możesz:
 - Wyszukiwać POI w określonym miejscu. Wprowadź kategorię i nazwę miejsca w jednym zapytaniu, na przykład Hotel Berlin. Nazwa miejsca jest używana jako obszar wyszukiwania, a kategoria jest wyszukiwana w jego obrębie.
 - Wyszukiwać miejsca spełniające dwa warunki. Wprowadź dwie kategorie lub kategorię i właściwość, na przykład Fuel Diesel lub Cafe Vegan, aby znaleźć miejsca spełniające oba warunki. Zapytanie takie jak Fuel McDonald's znajduje stacje paliw położone w pobliżu McDonald's. Kolejność słów ma znaczenie. Pierwsze słowo określa, czego szukasz, a drugie – w pobliżu czego to ma się znajdować. Na przykład McDonald’s Fuel znajduje restauracje McDonald’s położone w pobliżu stacji paliw.
 - Wyszukiwać wokół znalezionego miejsca. Wprowadź kategorię i nazwę miejsca, na przykład *Hotel Berlin*, a następnie dotknij *Hotel w pobliżu Berlin* u góry wyników wyszukiwania. Nazwa tego miejsca zostanie dodana do chipa [Wyszukiwanie w pobliżu](#search-around).
-- Używać w zapytaniach różnych formatów nazw ulic i przetłumaczonych nazw kategorii.
+- Używać w zapytaniach różnych formatów nazw ulic i przetłumaczonych nazw kategorii. Kategorie są wyszukiwane według ich nazw w języku aplikacji, po angielsku, w [języku mapy](../map/vector-maps.md#map-language) oraz w głównym języku regionu, w którym szukasz. Na przykład przy aplikacji w języku ukraińskim `schule` w Lipsku znajduje kategorię Szkoła.
+- Znajdować kategorię według innych słów, których ludzie powszechnie używają na jej określenie. Na przykład `RV park` znajduje kategorię Kemping dla caravaningu.
 - Uzyskiwać szybsze wyniki podczas wyszukiwania według popularnych kategorii POI, takich jak apteka, parking lub restauracja.
+
+Podczas wpisywania słowa wyniki wyszukiwania pokazują pasujące kategorie POI jako wiersze oraz miejsca o pasujących nazwach. Miejsca danej kategorii pojawiają się w wynikach po wpisaniu w całości słowa z nazwy kategorii. Na przykład `ca` pokazuje wiersze kategorii i pasujące nazwy, a `cafe` wyświetla kawiarnie.
+
+**Uwaga:** Jeśli krótkie słowo pasuje do bardzo dużej liczby obiektów na pobranych mapach, jest dopasowywane tylko jako całe słowo. Wpisz więcej liter, aby zobaczyć wyniki zaczynające się od niego.
 
 ### Wyszukiwanie w pobliżu {#search-around}
 
