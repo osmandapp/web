@@ -1,5 +1,5 @@
 ---
-source-hash: 7e74d8e729a7775c93238e36743008fee12f77b91a8c85d8e584e27960d9c988
+source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
 sidebar_position: 4
 title: Widgets de Navegação
 ---
@@ -191,6 +191,8 @@ O widget *Informações da Rota* fornece dados em tempo real sobre a rota de nav
 - Habilite ou desabilite a opção **Mostrar botão de expansão** para mostrar ou ocultar o botão de expansão da UI de Navegação. Esta opção está habilitada por padrão.
 
 > NOTA: O widget é visível apenas durante a navegação.
+
+Em celulares Android na orientação paisagem, o widget *<Translate android="true" ids="map_widget_route_information"/>* fica oculto por padrão. Em vez disso, o *<Translate android="true" ids="map_widget_right"/>* mostra os widgets [<Translate android="true" ids="map_widget_distance_to_destination"/>](#distance-to-destination), [<Translate android="true" ids="map_widget_time_to_destination"/>](#time-to-destination), [<Translate android="true" ids="map_widget_distance_to_intermediate"/>](#distance-to-intermediate) e [<Translate android="true" ids="map_widget_time_to_intermediate"/>](#time-to-intermediate). Você pode mostrar ou ocultar qualquer um desses widgets em [<Translate android="true" ids="map_widget_config"/>](../widgets/configure-screen.md).
 
 | | |
 |:------------|:------------|

@@ -1,7 +1,7 @@
 ---
-source-hash: 18bdcf0d20caf5aabbea26b8ec6fcda7bc035763be0d7facfcec6e68cdb29d7d
+source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
 sidebar_position: 3
-title:  Astronomy
+title:  Astronomia
 unlistead: true
 ---
 
@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Overview {#overview}
 
-:::tip Purchase
+:::tip Compra
 O plugin de Astronomia é um [recurso pago](../purchases/index.md).  
 :::
 
@@ -27,7 +27,7 @@ O plugin de Astronomia exibe uma sobreposição do céu com estrelas, constelaç
 O plugin funciona completamente offline usando catálogos de estrelas integrados, permitindo a exploração do céu mesmo sem uma conexão com a internet.
 
 
-## Required Setup Parameters {#required-setup-parameters}
+## Parâmetros de Configuração Necessários {#required-setup-parameters}
   
 As seguintes configurações são necessárias para exibir a sobreposição de Astronomia:
 
@@ -39,7 +39,7 @@ As seguintes configurações são necessárias para exibir a sobreposição de A
 
 No Android, o plugin funciona com ambos os motores de renderização de mapa, mas tem o melhor desempenho no modo OpenGL.
 
-## Star Map Screen {#star-map-screen}
+## Tela do Mapa Estelar {#star-map-screen}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -47,7 +47,7 @@ No Android, o plugin funciona com ambos os motores de renderização de mapa, ma
 
 **Go to:** *Enabled plugin → <Translate android="true" ids="shared_string_menu,star_map"/>* 
 
-![Star map screen](@site/static/img/plugins/starwatcher/view_new_1.png)
+![Tela do Mapa estelar](@site/static/img/plugins/starwatcher/view_new_1.png)
 
 </TabItem>
 
@@ -55,7 +55,7 @@ No Android, o plugin funciona com ambos os motores de renderização de mapa, ma
 
 **Go to:** *Enabled plugin → <Translate ios="true" ids="shared_string_menu,star_map"/>* 
 
-![Star map screen](@site/static/img/plugins/starwatcher/view_ios.webp)
+![Tela do Mapa estelar](@site/static/img/plugins/starwatcher/view_ios.webp)
 
 </TabItem>
 
@@ -65,26 +65,29 @@ A tela dedicada **Mapa estelar** exibe um domo celeste interativo com estrelas, 
 - [**Pesquisa**](#search) — abre a tela de Pesquisa onde você pode pesquisar objetos celestes e navegar por catálogos e categorias do céu. 
 - **Hora e data** — permite alterar a data e hora para observar o céu em diferentes momentos no passado ou futuro. Isso é útil para planejar observações, rastrear o movimento de objetos ou aprender como o céu muda ao longo do tempo. Se você definir uma data/hora personalizada, o chip mostra a data e hora completas, e um botão de reset aparece ao lado para retornar ao horário atual do sistema.
 - **<Translate android="true" ids="magnitude_filter"/>** — permite limitar quais estrelas são exibidas com base em seu brilho. Use o controle deslizante para definir o valor máximo de magnitude. Valores mais baixos mostram apenas as estrelas mais brilhantes, enquanto valores mais altos revelam estrelas mais fracas e objetos de céu profundo. Isso ajuda a reduzir a desordem visual ou simular o que é visível a olho nu.
+- **<Translate android="true" ids="zoomIn"/> / <Translate android="true" ids="zoomOut"/>** — altera a escala do Mapa estelar suavemente, um passo por toque. Os botões são exibidos em tablets Android e no Mac, em uma coluna acima do botão <Translate android="true" ids="magnitude_filter"/>.
 - [**<Translate android="true" ids="astro_configure_view"/>**](#configure-view) — abre as configurações de exibição que controlam como objetos, trajetórias e linhas de referência são exibidos no Mapa estelar.
 
-A tela renderiza o hemisfério completo do céu acima da sua localização, alinhado com a direção da bússola. O Mapa estelar pode ser rotacionado manualmente arrastando a tela. A rotação manual do Mapa estelar não afeta a orientação do mapa da Terra. O mapa da Terra sempre segue o [modo de orientação do mapa](../map/interact-with-map.md#map-orientation-modes) selecionado nas suas configurações. Toque em objetos celestes para detalhes como magnitude, horários de nascer/pôr ou trajetórias.
+A tela renderiza o hemisfério completo do céu acima da sua localização, alinhado com a direção da bússola. O Mapa estelar pode ser rotacionado manualmente arrastando a tela. Após um deslize rápido, o céu continua se movendo por um instante e depois desacelera gradualmente. A rotação manual do Mapa estelar não afeta a orientação do mapa da Terra. O mapa da Terra sempre segue o [modo de orientação do mapa](../map/interact-with-map.md#map-orientation-modes) selecionado nas suas configurações. Toque em objetos celestes para detalhes como magnitude, horários de nascer/pôr ou trajetórias.
+
+O Mapa estelar mantém sua última visualização. Quando você o abre novamente, inclusive após reiniciar o aplicativo, ele mostra a mesma direção e o mesmo nível de zoom de quando você o fechou.
 
 O Mapa estelar também pode se alinhar com a orientação do seu dispositivo quando o modo bússola está ativado. Nesse modo, o céu rotaciona de acordo com os sensores de acelerômetro e bússola do dispositivo, permitindo que você explore o céu movendo fisicamente o telefone.
 
 
-## Context Menu {#context-menu}
+## Menu de Contexto {#context-menu}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Context Menu](@site/static/img/plugins/starwatcher/context_menu_view.png)
+![Menu de Contexto](@site/static/img/plugins/starwatcher/context_menu_view.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Context Menu](@site/static/img/plugins/starwatcher/context_menu_view_ios.webp)
+![Menu de Contexto](@site/static/img/plugins/starwatcher/context_menu_view_ios.webp)
 
 </TabItem>
 
@@ -96,19 +99,19 @@ Quando um objeto é selecionado, ele é destacado no Mapa estelar com um marcado
 
 O Menu de Contexto aparece na parte inferior da tela e contém informações do objeto, ações rápidas e abas para explorar a visibilidade e o cronograma de observação do objeto.
 
-### Object Information {#object-information}
+### Informações do Objeto {#object-information}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Object Information](@site/static/img/plugins/starwatcher/object_view_new.png) ![Object Information](@site/static/img/plugins/starwatcher/object_view_2.png)
+![Informações do Objeto](@site/static/img/plugins/starwatcher/object_view_new.png) ![Informações do Objeto](@site/static/img/plugins/starwatcher/object_view_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Object Information](@site/static/img/plugins/starwatcher/object_view_ios.webp) ![Object Information](@site/static/img/plugins/starwatcher/object_view_2_ios.webp)
+![Informações do Objeto](@site/static/img/plugins/starwatcher/object_view_ios.webp) ![Informações do Objeto](@site/static/img/plugins/starwatcher/object_view_2_ios.webp)
 
 </TabItem>
 
@@ -131,11 +134,11 @@ Esses valores são atualizados dinamicamente com base no horário selecionado e 
 
 Abaixo dos blocos de informações rápidas, o menu pode incluir informações e recursos adicionais sobre o objeto:
 - <Translate android="true" ids="astro_offline_knowledge_base_title"/> – Permite que você baixe um banco de dados estendido com artigos da Wikipedia e catálogos de céu profundo para uso offline. Após o download, informações detalhadas sobre objetos celestes podem ser visualizadas diretamente no app sem uma conexão com a internet.
-- <Translate android="true" ids="read_on_wiki"/> – Abre o artigo da Wikipedia do objeto no navegador.
+- <Translate android="true" ids="read_on_wiki"/> – Abre o artigo da Wikipedia do objeto no navegador. Se o artigo estiver disponível em outros idiomas, um botão de idioma com o código do idioma atual (por exemplo, `En`) aparece no artigo. Toque nele para escolher outro idioma da lista.
 - <Translate android="true" ids="astro_designations"/> – Mostra nomes alternativos e identificadores de catálogo para o objeto (por exemplo, HD, HIP, NGC). Esta seção está disponível para objetos que têm entradas em catálogos, como estrelas e objetos de céu profundo. Se o objeto não tiver um nome comum, uma dessas designações é usada como o nome principal.
 - <Translate android="true" ids="online_photos"/> – Exibe fotos disponíveis relacionadas ao objeto celeste selecionado.
 
-### Actions {#actions}
+### Ações {#actions}
 
 Abaixo das informações do objeto, o Menu de Contexto fornece várias ações para interagir com o objeto celeste selecionado:
 - **<Translate android="true" ids="shared_string_save"/>** – Adiciona o objeto à sua lista de Favoritos para acesso rápido.
@@ -143,19 +146,19 @@ Abaixo das informações do objeto, o Menu de Contexto fornece várias ações p
 - **<Translate android="true" ids="astro_direction"/>** – Mostra a direção para o objeto no mapa, ajudando você a se orientar enquanto observa o céu.
 - **<Translate android="true" ids="astro_path"/>** – Exibe a trajetória diária do objeto pelo céu, permitindo que você veja como ele se move durante o dia.
 
-### Visibility Graph {#visibility-graph}
+### Gráfico de Visibilidade {#visibility-graph}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Visibility Graph](@site/static/img/plugins/starwatcher/visibility_new.png)
+![Gráfico de Visibilidade](@site/static/img/plugins/starwatcher/visibility_new.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Visibility Graph](@site/static/img/plugins/starwatcher/visibility_ios.webp)
+![Gráfico de Visibilidade](@site/static/img/plugins/starwatcher/visibility_ios_new.webp)
 
 </TabItem>
 
@@ -168,7 +171,7 @@ O gráfico exibe a altitude do objeto acima do horizonte ao longo do tempo.
 - O eixo horizontal representa o tempo de 12:00 a 12:00 do dia seguinte.
 - O eixo vertical representa a altitude de −30° a +90°.
 
-A curva colorida mostra a altitude do objeto ao longo do dia.
+A curva colorida mostra a altitude do objeto ao longo do dia. Uma seta para cima no gráfico marca o nascer do objeto, e uma seta para baixo marca o pôr.
 
 O fundo do gráfico representa o estado do céu e muda dependendo da posição do Sol. Isso ajuda a identificar quando as observações são possíveis.
 
@@ -190,21 +193,21 @@ Abaixo do gráfico, eventos importantes de observação são exibidos:
 - **<Translate android="true" ids="astro_culmination"/>** – quando o objeto atinge sua altitude mais alta.
 - **<Translate android="true" ids="astro_set"/>** – quando o objeto se põe abaixo do horizonte. Se o objeto nunca nasce ou nunca se põe, os valores correspondentes são ocultados.
 
-O gráfico abre com o indicador posicionado no horário atual do sistema. A localização usada para os cálculos é mostrada abaixo do gráfico. A localização é exibida como o nome da cidade.
+O gráfico abre com o indicador posicionado no horário atual do sistema. A localização usada para os cálculos é mostrada abaixo do gráfico. A localização é exibida como o nome da cidade. No iOS, o nome da cidade é seguido pelo fuso horário dos horários exibidos, por exemplo, `Canberra · Kyiv time (UTC+2)`. Todos os horários na aba Visibilidade são mostrados no fuso horário do seu dispositivo. Se o relógio mudar durante o dia exibido, ambos os deslocamentos UTC são mostrados, por exemplo, `UTC+3 → UTC+2`.
 
-### Observation Schedule {#observation-schedule}
+### Cronograma de Observação {#observation-schedule}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Observation Schedule](@site/static/img/plugins/starwatcher/schedule_new.png)
+![Cronograma de Observação](@site/static/img/plugins/starwatcher/schedule_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Observation Schedule](@site/static/img/plugins/starwatcher/schedule_ios.webp)
+![Cronograma de Observação](@site/static/img/plugins/starwatcher/schedule_ios_new.webp)
 
 </TabItem>
 
@@ -220,6 +223,8 @@ A aba **Cronograma** exibe a visibilidade do objeto selecionado para a semana at
 O mini gráfico mostra quando o objeto é visível durante o dia e como sua altitude muda. A seção colorida da barra representa o período em que o objeto está acima do horizonte. O mini gráfico representa o intervalo de tempo de 00:00 a 23:59 para o dia selecionado.
 
 Você pode navegar entre semanas usando os botões de seta no cabeçalho do Cronograma. O botão de calendário permite retornar à semana atual.
+
+No iOS, a nota abaixo do cronograma mostra o fuso horário dos horários exibidos, por exemplo, `Kyiv time (UTC+3)`. Todos os horários na aba Cronograma são mostrados no fuso horário do seu dispositivo. Se o relógio mudar durante a semana exibida, ambos os deslocamentos UTC são mostrados.
 
 <!--
 ## Celestial Object Info {#celestial-object-info}
@@ -242,13 +247,13 @@ Tap any **star, planet, constellation, or Sun/Moon** on the **Star map screen** 
 This feature helps identify objects in real sky, plan observations, and learn astronomy facts directly from OsmAnd.
 -->
 
-## AR Star Finding (Camera Mode) {#ar-star-finding}
+## Localização de Estrelas em AR (Modo Câmera) {#ar-star-finding}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![AR View](@site/static/img/plugins/starwatcher/ar_view_android.webp)
+![Visualização AR](@site/static/img/plugins/starwatcher/ar_view_android.webp)
 
 **Go to:** *Enabled plugin → <Translate android="true" ids="shared_string_menu,star_map"/> → AR mode* 
 
@@ -256,7 +261,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 <TabItem value="ios" label="iOS">
 
-![AR View](@site/static/img/plugins/starwatcher/ar_view_ios.webp)
+![Visualização AR](@site/static/img/plugins/starwatcher/ar_view_ios.webp)
 
 **Go to:** *Enabled plugin → <Translate ios="true" ids="shared_string_menu,star_map"/> → AR mode*
 
@@ -266,7 +271,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 A camada **Astronomia** funciona com a **câmera do dispositivo** para habilitar **observação de estrelas em Realidade Aumentada (AR)**. Aponte a câmera do telefone para o céu noturno real e veja estrelas, planetas, constelações, Sol/Lua sobrepostos em tempo real.
 
-**How AR Star Finding works:**
+**Como funciona a localização de estrelas em AR:**
 - **Visualização da câmera ao vivo** mostra o céu real com sobreposições astronômicas transparentes alinhadas ao horizonte/bússola.
 - **Mova a câmera** para escanear o céu — objetos são destacados quando aparecem no seu campo de visão.
 - **Toque em objetos destacados** para ver azimute, altitude, magnitude, horários de nascer/pôr e link da Wikipedia.
@@ -280,19 +285,19 @@ O modo AR usa sensores do dispositivo (giroscópio, acelerômetro e bússola) pa
 - Navegação no céu em tempo real durante caminhadas ou acampamentos.
 
 
-## Configure View {#configure-view}
+## Configurar Visualização {#configure-view}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Configure View](@site/static/img/plugins/starwatcher/half_state_new.png) ![Configure View](@site/static/img/plugins/starwatcher/full_state.png)
+![Configurar Visualização](@site/static/img/plugins/starwatcher/half_state_new.png) ![Configurar Visualização](@site/static/img/plugins/starwatcher/full_state.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Configure View](@site/static/img/plugins/starwatcher/half_state_ios.webp) ![Configure View](@site/static/img/plugins/starwatcher/full_state_ios.webp)
+![Configurar Visualização](@site/static/img/plugins/starwatcher/half_state_ios.webp) ![Configurar Visualização](@site/static/img/plugins/starwatcher/full_state_ios.webp)
 
 </TabItem>
 
@@ -300,21 +305,21 @@ O modo AR usa sensores do dispositivo (giroscópio, acelerômetro e bússola) pa
 
 **<Translate android="true" ids="astro_configure_view"/>** permite que você controle como o Mapa estelar é exibido ativando ou desativando modos visuais, objetos e auxílios de renderização.
 
-Para abrir <Translate android="true" ids="astro_configure_view"/>, toque no botão <Translate android="true" ids="astro_configure_view"/> no canto inferior direito da tela do Mapa estelar. O botão é representado por um ícone no estilo de camada (formas empilhadas), indicando configurações de exibição e camada. <Translate android="true" ids="astro_configure_view"/> abre em um estado *Meio*, mostrando as opções principais de exibição. Deslize o painel para cima para expandi-lo para o estado *Completo* e acessar todas as configurações disponíveis. Para fechar <Translate android="true" ids="astro_configure_view"/>, deslize o painel para baixo uma vez para retornar ao estado Meio, deslize para baixo novamente para fechá-lo completamente, ou toque em qualquer lugar no mapa fora do painel. Você também pode tocar no botão Fechar (X) no canto superior direito do painel.
+Para abrir Configurar Visualização, toque no botão Configurar Visualização no canto inferior direito da tela do Mapa estelar. O botão é representado por um ícone no estilo de camada (formas empilhadas), indicando configurações de exibição e camada. Configurar Visualização abre em um estado *Meio*, mostrando as opções principais de exibição. Deslize o painel para cima para expandi-lo para o estado *Completo* e acessar todas as configurações disponíveis. Para fechar Configurar Visualização, deslize o painel para baixo uma vez para retornar ao estado Meio, deslize para baixo novamente para fechá-lo completamente, ou toque em qualquer lugar no mapa fora do painel. Você também pode tocar no botão Fechar (X) no canto superior direito do painel.
 
-### Modes and Actions {#modes-and-actions}
+### Modos e Ações {#modes-and-actions}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Configure View](@site/static/img/plugins/starwatcher/view_with_map_new.png) ![Configure View](@site/static/img/plugins/starwatcher/red_filter_new.png)
+![Configurar Visualização](@site/static/img/plugins/starwatcher/view_with_map_new.png) ![Configurar Visualização](@site/static/img/plugins/starwatcher/red_filter_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Configure View](@site/static/img/plugins/starwatcher/view_with_map_ios.webp) ![Configure View](@site/static/img/plugins/starwatcher/red_filter_ios.webp)
+![Configurar Visualização](@site/static/img/plugins/starwatcher/view_with_map_ios.webp) ![Configurar Visualização](@site/static/img/plugins/starwatcher/red_filter_ios.webp)
 
 </TabItem>
 
@@ -326,19 +331,19 @@ Esta seção controla os principais modos de exibição do Mapa estelar.
 - **<Translate android="true" ids="shared_string_map"/>**. Habilita uma visualização adicional do mapa da Terra exibida abaixo do Mapa estelar, permitindo que você relacione objetos celestes ao seu entorno geográfico real.
 - **<Translate android="true" ids="red_filter"/>**. Aplica um filtro de cor vermelha à tela inteira para reduzir a poluição luminosa e preservar a visão noturna durante observações em céus escuros.
 
-### Visible Objects {#visible-objects}
+### Objetos Visíveis {#visible-objects}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Configure View](@site/static/img/plugins/starwatcher/solar_system.png) ![Configure View](@site/static/img/plugins/starwatcher/constellations.png)
+![Configurar Visualização](@site/static/img/plugins/starwatcher/solar_system.png) ![Configurar Visualização](@site/static/img/plugins/starwatcher/constellations.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Configure View](@site/static/img/plugins/starwatcher/solar_system_ios.webp) ![Configure View](@site/static/img/plugins/starwatcher/constellations_ios.webp)
+![Configurar Visualização](@site/static/img/plugins/starwatcher/solar_system_ios.webp) ![Configurar Visualização](@site/static/img/plugins/starwatcher/constellations_ios.webp)
 
 </TabItem>
 
@@ -355,7 +360,7 @@ Esta seção permite que você escolha quais tipos de objetos celestes são exib
 | <Translate android="true" ids="astro_star_clusters"/> | Exibe aglomerados de estrelas como objetos celestes separados. |
 | <Translate android="true" ids="astro_deep_sky"/> | Alterna objetos de céu profundo como galáxias, aglomerados de galáxias e buracos negros. |
 
-### Personal Display Options {#personal-display-options}
+### Opções de Exibição Pessoal {#personal-display-options}
 
 **Opções de exibição pessoal** controlam auxílios visuais adicionais relacionados ao foco e observação do usuário.
 
@@ -365,7 +370,7 @@ Esta seção permite que você escolha quais tipos de objetos celestes são exib
 | <Translate android="true" ids="astro_daily_path"/> | Exibe a trajetória diária de objetos celestes selecionados pelo céu. |
 | <Translate android="true" ids="shared_string_favorites"/> | Destaca ou exibe objetos marcados como favoritos. |
 
-### Rendering Aids {#rendering-aids}
+### Auxílios de Renderização {#rendering-aids}
 
 **Auxílios de renderização** adicionam linhas de referência e grades para ajudar a orientar o Mapa estelar.
 
@@ -399,19 +404,19 @@ All astronomical data appears as map overlays, visible at zoom scales 5-15. Laye
 
 -->
 
-## Search {#search}
+## Pesquisa {#search}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Search](@site/static/img/plugins/starwatcher/explore_screen.webp)
+![Pesquisa](@site/static/img/plugins/starwatcher/explore_screen.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Search](@site/static/img/plugins/starwatcher/explore_screen_ios.webp)
+![Pesquisa](@site/static/img/plugins/starwatcher/explore_screen_ios.webp)
 
 </TabItem>
 
@@ -431,9 +436,9 @@ As ferramentas [Eclipse Solar](#solar-eclipse) e [Eclipse Lunar](#lunar-eclipse)
 
 A seção Categorias permite que você navegue por objetos por tipo: Sistema solar, Constelações, Estrelas, Nébulas, Aglomerados de estrelas e Céu profundo. Cada categoria abre uma lista de objetos com informações principais: nome do objeto, tipo ou constelação, magnitude (brilho) e horário de nascer ou pôr (se aplicável).
 
-### Solar Eclipse (Android only) {#solar-eclipse}
+### Eclipse Solar (somente Android) {#solar-eclipse}
 
-![Solar Eclipse](@site/static/img/plugins/starwatcher/solar_eclipse_andr.webp) ![Solar Eclipse](@site/static/img/plugins/starwatcher/solar_eclipse_path_andr.webp)
+![Eclipse Solar](@site/static/img/plugins/starwatcher/solar_eclipse_andr.webp) ![Eclipse Solar](@site/static/img/plugins/starwatcher/solar_eclipse_path_andr.webp)
 
 O **Explorador de Eclipse Solar** permite que você explore eclipses solares passados e futuros em todo o mundo. Ele combina o Mapa Estelar com uma linha do tempo interativa e visualização de mapa para mostrar como um eclipse se desenvolve em diferentes locais.
 
@@ -450,9 +455,9 @@ Nunca olhe diretamente para o Sol sem proteção adequada para visualização so
 
 :::
 
-### Lunar Eclipse (Android only) {#lunar-eclipse}
+### Eclipse Lunar (somente Android) {#lunar-eclipse}
 
-![Lunar Eclipse](@site/static/img/plugins/starwatcher/lunar_eclipse_andr.webp) ![Lunar Eclipse](@site/static/img/plugins/starwatcher/lunar_eclipse_path_andr.webp)
+![Eclipse Lunar](@site/static/img/plugins/starwatcher/lunar_eclipse_andr.webp) ![Eclipse Lunar](@site/static/img/plugins/starwatcher/lunar_eclipse_path_andr.webp)
 
 O **Explorador de Eclipse Lunar** permite que você explore eclipses lunares em todo o mundo e observe como a Lua passa pela sombra da Terra.
 
@@ -470,19 +475,19 @@ As cores e o brilho das sombras são esquemáticos e destinados apenas à visual
 
 :::
 
-### Sorting and Filters {#sorting-and-filters}
+### Ordenação e Filtros {#sorting-and-filters}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Sorting](@site/static/img/plugins/starwatcher/sorting.png) ![Filters](@site/static/img/plugins/starwatcher/filters.png)
+![Ordenação](@site/static/img/plugins/starwatcher/sorting.png) ![Filtros](@site/static/img/plugins/starwatcher/filters.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Sorting](@site/static/img/plugins/starwatcher/sorting_ios.webp) ![Filters](@site/static/img/plugins/starwatcher/filters_ios.webp)
+![Ordenação](@site/static/img/plugins/starwatcher/sorting_ios.webp) ![Filtros](@site/static/img/plugins/starwatcher/filters_ios.webp)
 
 </TabItem>
 
@@ -510,19 +515,19 @@ Os filtros ajudam a reduzir os objetos visíveis.
 **Categorias**  
 Você pode filtrar resultados por tipo de objeto. Selecionar categorias específicas desativa automaticamente a opção Todos.
 
-### My Data {#my-data}
+### Meus Dados {#my-data}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![My Data](@site/static/img/plugins/starwatcher/my_data_new.png)
+![Meus Dados](@site/static/img/plugins/starwatcher/my_data_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![My Data](@site/static/img/plugins/starwatcher/my_data_ios.webp)
+![Meus Dados](@site/static/img/plugins/starwatcher/my_data_ios.webp)
 
 </TabItem>
 
@@ -536,19 +541,19 @@ A seção Meus Dados contém objetos com os quais o usuário interageu. Esta se�
 
 Selecionar um item abre o menu de contexto do objeto.
 
-### Catalogs {#catalogs}
+### Catálogos {#catalogs}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Catalogs](@site/static/img/plugins/starwatcher/catalogs_new.png)
+![Catálogos](@site/static/img/plugins/starwatcher/catalogs_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Catalogs](@site/static/img/plugins/starwatcher/catalogs_ios.webp)
+![Catálogos](@site/static/img/plugins/starwatcher/catalogs_ios.webp)
 
 </TabItem>
 
@@ -558,7 +563,7 @@ A seção Catálogos fornece acesso aos catálogos astronômicos disponíveis no
 
 Os catálogos contêm grandes coleções de objetos celestes como estrelas, galáxias, nebulosas e aglomerados de estrelas. Abrir um catálogo exibe uma lista de objetos incluídos nesse catálogo.
 
-## Related Articles {#related-articles}
+## Artigos Relacionados {#related-articles}
 
 - [Interagir com o Mapa](../../user/map/interact-with-map.md)
 - [Configurações Globais](../../user/personal/global-settings.md)

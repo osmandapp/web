@@ -1,5 +1,5 @@
 ---
-source-hash: 3d7c0440f81fe7d7c68aa8cdc03f7757d017ff3c9522e4e2e9666eb2f8516db1
+source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
 sidebar_position: 2
 sidebar_label: Conta
 title: Conta OsmAnd
@@ -111,7 +111,7 @@ Quando você está logado, a seção **OsmAnd Cloud** aparece em Menu → Config
 
 A opção **Alterações** mostra uma lista cronológica de arquivos armazenados na sua conta **OsmAnd Cloud**. Os itens são agrupados por mês e incluem o nome do arquivo, o tipo de alteração (por exemplo, adicionado, modificado ou excluído), o horário da última atualização e o dispositivo que o criou. Para cada entrada, você pode abrir o menu de três pontos e escolher *Baixar* para salvar o arquivo selecionado no seu computador, ou *Excluir*.
 
-A opção **Lixeira** contém arquivos que foram excluídos do **OsmAnd Cloud**. A lista também é agrupada por mês e mostra quando cada arquivo foi removido e de qual dispositivo. Use o menu de três pontos ao lado de um arquivo para *Baixar* uma cópia, *Restaurar da lixeira* (retornar o arquivo para o **OsmAnd Cloud** para que fique disponível novamente nos seus dados), ou *Excluir imediatamente* para removê-lo permanentemente. Isso ajuda a prevenir perda acidental de dados, enquanto ainda permite liberar espaço de armazenamento em nuvem quando você tem certeza de que um arquivo não é mais necessário. Você também pode limpar todos os itens excluídos de uma vez clicando no ícone da Lixeira no cabeçalho do painel Lixeira. Isso abre a caixa de diálogo **Esvaziar lixeira**, onde você confirma a exclusão para remover permanentemente todos os arquivos da Trash.
+A opção **Lixeira** contém arquivos que foram excluídos do **OsmAnd Cloud**. A lista também é agrupada por mês e mostra quando cada arquivo foi removido e de qual dispositivo. Use o menu de três pontos ao lado de um arquivo para *Baixar* uma cópia, *Restaurar da lixeira* (retornar o arquivo para o **OsmAnd Cloud** para que fique disponível novamente nos seus dados), ou *Excluir imediatamente* para removê-lo permanentemente. Isso ajuda a prevenir perda acidental de dados, enquanto ainda permite liberar espaço de armazenamento em nuvem quando você tem certeza de que um arquivo não é mais necessário. Você também pode limpar todos os itens excluídos de uma vez clicando no ícone da Lixeira no cabeçalho do painel Lixeira. Isso abre a caixa de diálogo **Esvaziar lixeira**, onde você confirma a exclusão para remover permanentemente todos os arquivos da Lixeira.
 
 ![Cloud na web](@site/static/img/web/web_changes.png) ![Cloud na web](@site/static/img/web/web_trash.png)
 
@@ -125,7 +125,7 @@ Para conectar sua conta Garmin Connect™, clique em **Conectar**. Você será r
 
 Após a conexão, o OsmAnd cria uma pasta dedicada do Garmin Connect na [seção Trilhas](./web-tracks.md) e começa a importar atividades automaticamente. Novas atividades registradas no Garmin Connect™ são adicionadas a esta pasta sem importação manual. A pasta também é sincronizada com os aplicativos móveis do OsmAnd quando o [OsmAnd Cloud](../personal/osmand-cloud.md) está ativado.
 
-O menu do Garmin Connect contém duas seções: **Meus dados** e **Configurações**. Em Meus dados, você pode visualizar o número de atividades sincronizadas, abrir a última atividade recuperada ou abrir a página de Atividades do Garmin Connect™ usando o botão **Ver no Garmin Connect™**. Em Configurações, você pode configurar quais tipos de atividade devem ser sincronizados usando a opção Atividades a sincronizar.
+O menu do Garmin Connect contém duas seções: **Meus dados** e **Configurações**. Em Meus dados, você pode visualizar o número de atividades sincronizadas, abrir a última atividade recuperada ou abrir a página de Atividades do Garmin Connect™ usando o botão **Ver no Garmin Connect™**. Em Configurações, você pode configurar quais tipos de atividade devem ser sincronizados usando a opção Atividades para sincronizar.
 
 As atividades são agrupadas em categorias como Ciclismo, Caminhada e Corrida, Esportes Aquáticos e Esportes de Inverno e Outros. Tipos de atividade individuais podem ser ativados ou desativados. Por padrão, todos os tipos de atividade suportados são selecionados após a conexão.
 
@@ -144,10 +144,10 @@ Se você não se lembrar da sua senha, use o link **Não tenho ou esqueci a senh
 
 ### Alterar Endereço de E-mail {#change-email-address}
 
-Para atualizar seu endereço de e-mail,
+Para atualizar seu endereço de e-mail,  
 Vá para *Menu geral → Conta → E-mail → ⋮ → Alterar e-mail*
 
-A caixa de diálogo Alterar e-mail aparece. Um código de verificação é enviado para o endereço de e-mail atual. Insira este código no campo **Código do e-mail antigo**, especifique o novo endereço em **Novo e-mail**, depois selecione **Avançar**. Por razões de segurança, uma mensagem de confirmação é enviada para seu novo endereço de e-mail informando que o e-mail da conta foi atualizado.
+A caixa de diálogo Alterar e-mail aparece. Um código de verificação é enviado para o endereço de e-mail atual. Insira este código no campo **Código do e-mail antigo**, especifique o novo endereço em **Novo e-mail**, depois selecione **Avançar**. Um segundo código de verificação é enviado para o novo endereço de e-mail. Insira-o no campo **Código do novo e-mail** e selecione **Concluir**. Quando o código for aceito, aparece a mensagem *E-mail alterado com sucesso*. Por razões de segurança, uma notificação também é enviada para seu endereço de e-mail anterior.
 
 ![Conta Web](@site/static/img/web/web_email_new.png)
 
@@ -159,14 +159,14 @@ O painel Conta OsmAnd contém controles para encerrar a sessão web atual e remo
 
 Para sair, abra a Conta OsmAnd e use o botão **Sair** no canto superior direito do painel (ícone com uma seta saindo de um quadrado). Selecionar Sair fecha o painel da conta e encerra a sessão ativa no site.
 
-Para excluir uma conta, selecione **Excluir conta** na parte inferior do painel Conta OsmAnd. Uma caixa de diálogo de confirmação aparece com a mensagem *“Tem certeza de que deseja fazer isso?”* e uma breve explicação de que todos os dados e detalhes da conta serão removidos do **OsmAnd Cloud** e dispositivos secundários perderão acesso a recursos pagos. Um código de verificação é enviado para o endereço de e-mail da conta. Insira o código no campo Código do e-mail e escolha **EXCLUIR ESTA CONTA** para completar o processo. Esta operação é permanente e não pode ser desfeita.
+Para excluir uma conta, selecione **Excluir conta** na parte inferior do painel Conta OsmAnd. Uma caixa de diálogo de confirmação aparece com a mensagem *“Tem certeza de que deseja fazer isso?”* e uma breve explicação de que todos os dados e detalhes da conta serão removidos do **OsmAnd Cloud** e dispositivos secundários perderão acesso a recursos pagos. Um código de verificação é enviado para o endereço de e-mail da conta. Insira o endereço de e-mail da sua conta no campo **Seu endereço de e-mail**. Se o campo estiver vazio ou o endereço não corresponder à conta com a qual você fez login, aparece um erro abaixo do campo e nada é enviado. Insira o código no campo **Código do e-mail**. Se o código estiver incorreto, aparece um erro abaixo deste campo. Escolha **EXCLUIR CONTA** para completar o processo. Esta operação é permanente e não pode ser desfeita.
 
-![Conta Web](@site/static/img/web/web_delete.png)
+![Conta Web](@site/static/img/web/web_delete.webp)
 
 
 ## Artigos Relacionados {#related-articles}
 
-- [Introduction](./web-overview.md)
-- [Cross-Platform Purchases](../purchases/cross.md)
+- [Introdução](./web-overview.md)
+- [Compras Multiplataforma](../purchases/cross.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)
-- [Tracks](./web-tracks.md)
+- [Trilhas](./web-tracks.md)

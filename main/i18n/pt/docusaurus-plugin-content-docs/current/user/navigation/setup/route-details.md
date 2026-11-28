@@ -1,5 +1,5 @@
 ---
-source-hash: 83ba44a6b8120924bf8226fd362d0affe753ea82cd98cf22d3340db50c6c23f1
+source-hash: b076e363549de89788d39e28c794e1ab1884f389ec642e5833a3ff1b49f7e267
 sidebar_position: 4
 title: Detalhes da Rota
 ---
@@ -25,13 +25,13 @@ O OsmAnd permite que você encontre a melhor rota e explore seus detalhes. O apl
 
 <TabItem value="android" label="Android">
 
-![Route details Android](@site/static/img/navigation/route/route_detail_overview_4_andr.png)  
+![Detalhes da rota Android](@site/static/img/navigation/route/route_detail_overview_4_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route details iOS](@site/static/img/navigation/route/route_detail_overview_4_ios.png)
+![Detalhes da rota iOS](@site/static/img/navigation/route/route_detail_overview_4_ios.png)
 
 </TabItem>
 
@@ -56,13 +56,13 @@ Dependendo das [configurações de perfil](../../personal/profiles.md) seleciona
 
 <TabItem value="android" label="Android">
 
-![Route details](@site/static/img/navigation/route/route_details_distance-time-CO2_2_andr.png)
+![Detalhes da rota](@site/static/img/navigation/route/route_details_distance-time-CO2_2_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation route iOS](@site/static/img/navigation/route/route_details_distance-time-CO2_2_ios.png)
+![Rota de navegação iOS](@site/static/img/navigation/route/route_details_distance-time-CO2_2_ios.png)
 
 </TabItem>
 
@@ -83,13 +83,13 @@ Dependendo das [configurações de perfil](../../personal/profiles.md) seleciona
 
 <TabItem value="android" label="Android">
 
-![Route details](@site/static/img/navigation/route/route_details_info-block_andr.png)
+![Detalhes da rota](@site/static/img/navigation/route/route_details_info-block_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation route iOS](@site/static/img/navigation/route/route_details_info-block_ios.png)
+![Rota de navegação iOS](@site/static/img/navigation/route/route_details_info-block_ios.png)
 
 </TabItem>
 
@@ -122,13 +122,13 @@ Os dados de altitude no mapa (entre 70 graus de latitude norte e 70 graus de lat
 
 <TabItem value="android" label="Android">
 
-![Route details](@site/static/img/navigation/route/route_details_el_graph_andr.png)
+![Detalhes da rota](@site/static/img/navigation/route/route_details_el_graph_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation route iOS](@site/static/img/navigation/route/route_details_el_graph_ios.png)
+![Rota de navegação iOS](@site/static/img/navigation/route/route_details_el_graph_ios.png)
 
 </TabItem>
 
@@ -147,13 +147,13 @@ Os [gráficos](../../map/tracks/track-context-menu.md#altitude--speed-graphs) ex
 
 <TabItem value="android" label="Android">
 
-![Route details Android](@site/static/img/navigation/route/navigation_route_analiz_andr.png)  
+![Detalhes da rota Android](@site/static/img/navigation/route/navigation_route_analiz_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route details iOS](@site/static/img/navigation/route/navigation_route_analiz_ios.png)
+![Detalhes da rota iOS](@site/static/img/navigation/route/navigation_route_analiz_ios.png)
 
 </TabItem>
 
@@ -189,7 +189,7 @@ Se os dados estiverem presentes, você pode selecionar um dos seguintes tipos:
 
 Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_details"/>*
 
-![Navigation route Android](@site/static/img/navigation/route/route_details_attributes_andr.png)
+![Rota de navegação Android](@site/static/img/navigation/route/route_details_attributes_andr.png)
 
 </TabItem>
 
@@ -197,7 +197,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_navig
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_navigation,shared_string_details,shared_string_analysis"/> tab*
 
-![Navigation route iOS](@site/static/img/navigation/route/route_details_attributes_ios.png)
+![Rota de navegação iOS](@site/static/img/navigation/route/route_details_attributes_ios.png)
 
 </TabItem>
 
@@ -234,13 +234,13 @@ Os atributos da estrada são acessíveis nos [Detalhes da Rota](#how-to-access) 
 
 <TabItem value="android" label="Android">
 
-![Navigation route Android](@site/static/img/navigation/route/navigation_route_android_turn.png)
+![Rota de navegação Android](@site/static/img/navigation/route/navigation_route_android_turn.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation route Android](@site/static/img/navigation/route/navigation_route_turn_2_ios.png)
+![Rota de navegação Android](@site/static/img/navigation/route/navigation_route_turn_2_ios.png)
 
 </TabItem>
 
@@ -248,7 +248,7 @@ Os atributos da estrada são acessíveis nos [Detalhes da Rota](#how-to-access) 
 
 As informações de curva a curva fornecem [instruções](#instructions) detalhadas sobre como navegar em uma rota. Além do menu *Detalhes*, elas também são exibidas nos widgets [*Manobras da rota*](../../widgets/nav-widgets.md#route-guidance) e [*Faixas*](../../widgets/nav-widgets.md#lanes). Essas informações ajudam você a navegar melhor em sua rota e permitem que você planeje com antecedência.
 
-Toque em uma seção específica da rota na lista para visualizar informações detalhadas ou fazer alterações conforme necessário. O mapa aumenta e um [menu de contexto](../../map/map-context-menu.md) é aberto.
+Toque em uma seção específica da rota na lista para visualizar informações detalhadas ou fazer alterações conforme necessário. O mapa aumenta e um [menu de contexto](../../map/map-context-menu.md) é aberto. Toque em um destino intermediário na lista para abrir o mapa nesse destino (*somente Android*).
 
 
 ### Instruções {#instructions}
@@ -257,13 +257,13 @@ Toque em uma seção específica da rota na lista para visualizar informações 
 
 <TabItem value="android" label="Android">
 
-![Navigation route Android](@site/static/img/navigation/route/navigation_turn_andr.png)
+![Rota de navegação Android](@site/static/img/navigation/route/navigation_turn_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation route Android](@site/static/img/navigation/route/navigation_turn_ios.png)
+![Rota de navegação Android](@site/static/img/navigation/route/navigation_turn_ios.webp)
 
 </TabItem>
 
@@ -276,6 +276,8 @@ As instruções incluem informações sobre o movimento ao longo da rota, como:
 - Uma descrição do *que fazer*, que inclui o *nome da rua ou trilha*.
 - *Distância total* e *tempo da rota*.
 - *[Layout das faixas](../../widgets/nav-widgets.md#lanes)* para a estrada atual.
+- *Destinos intermediários* em sua ordem ao longo da rota, cada um com seu número, nome ou coordenadas, e a distância e o tempo desde o início.
+- *Destino final*, marcado com o ícone de destino (*somente Android*).
 - [*Indicador de acostamento*](#roadside-indicator) (*somente iOS*).
 
 
@@ -285,7 +287,7 @@ As instruções incluem informações sobre o movimento ao longo da rota, como:
 Este tipo de instrução atualmente *não está disponível para a versão Android* do aplicativo OsmAnd.
 :::
 
-![Side indication](@site/static/img/navigation/route/side_indication.png)
+![Indicação de lado](@site/static/img/navigation/route/side_indication.png)
 
 Na lista de instruções, o **indicador de acostamento** mostra qual direção da sua localização atual e direção de movimento para o seu ponto final é o seu destino, isso pode ser esquerda, direita e em frente.  
 
@@ -300,7 +302,7 @@ O ângulo entre o seu destino (*[Rumo](https://en.wikipedia.org/w/index.php?titl
 
 <InfoAndroidOnly/>
 
-![route details](@site/static/img/navigation/route/route_details_print-2.png)  
+![detalhes da rota](@site/static/img/navigation/route/route_details_print-2.png)  
 
 O recurso **Imprimir** de uma descrição de rota curva a curva pode ser útil se você preferir ter uma cópia física da sua descrição de rota em vez de usar dispositivos eletrônicos, ou se você não tiver acesso a aplicativos de navegação ou navegadores GPS, sem acesso à Internet, ou se precisar de informações para outras pessoas que viajam com você.
 
@@ -317,13 +319,13 @@ A capacidade **de imprimir** ou **salvar** informações curva a curva **em form
 
 <TabItem value="android" label="Android">
 
-![Navigation route Android](@site/static/img/navigation/route/navigation_route_share_andr.png)
+![Rota de navegação Android](@site/static/img/navigation/route/navigation_route_share_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation route iOS](@site/static/img/navigation/route/navigation_route_share_ios.webp)
+![Rota de navegação iOS](@site/static/img/navigation/route/navigation_route_share_ios.webp)
 
 </TabItem>
 

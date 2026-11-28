@@ -1,5 +1,5 @@
 ---
-source-hash: b9d29f72bcf2d43d5cc26838609d63efd31b5183a4de6ef652bd49117b2c1149
+source-hash: c35b48b75c008612b036302e055181306b64e216afa3939f782a05d93c7ed8f5
 sidebar_position: 7
 sidebar_label: Analisador de Trilhas
 title: Analisador de Trilhas
@@ -24,7 +24,7 @@ O **Analisador de trilhas** é uma ferramenta web que ajuda a analisar segmentos
 ## Como Usar {#how-to-use}
 
 1. Faça [login](./web-cloud.md#login) na sua conta OsmAnd Pro no Web Map Portal. Suas trilhas devem estar sincronizadas com o [OsmAnd Cloud](./web-cloud.md#cloud-sync).
-2. Abra *Menu → Analisador de trilhas* (o ícone de chave inglesa).
+2. Abra *Menu → Analisador de trilhas* (o ícone de gráfico com lupa).
 3. No painel **Selecionar trilhas**, escolha **Todas as trilhas** ou apenas as pastas de que você precisa.
 4. Clique com o botão direito no mapa e selecione **Ponto A**. Para analisar um segmento entre dois pontos, defina também o **Ponto B**.
 5. Revise a lista de segmentos encontrados, [classifique-a e escolha quais parâmetros exibir](#sorting-and-visible-parameters).
@@ -39,8 +39,8 @@ Após o analisador encontrar segmentos correspondentes, os resultados são mostr
 
 Os parâmetros disponíveis incluem:
 
-- Vel. máx., Vel. média e Vel. mín.
-- Alt. máx., Alt. média e Alt. mín.
+- Velocidade máxima, Velocidade média e Velocidade mínima.
+- Altitude máxima, Altitude média e Altitude mínima.
 - Subida e Descida.
 - Data.
 - Período de tempo, Hora de início, Hora de fim, Duração e Tempo em movimento.

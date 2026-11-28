@@ -1,5 +1,5 @@
 ---
-source-hash: 715cc1866e8798c8281f4c91efad6ff24fa2900fae1dcbd29b577e03c5511a04
+source-hash: 5749833ed8004e11c20c4de19dd862afbe945281e8dc7187719f962bcf51fca1
 sidebar_position: 9
 title: Mapas Online
 ---
@@ -34,7 +34,7 @@ A capacidade de usar mapas online é ativada automaticamente na versão iOS do O
 Você pode encontrar informações detalhadas sobre a visualização e personalização de mapas raster no artigo [Mapas Raster](../map/raster-maps.md). Como usar:
 
 1. [Selecione](../map/raster-maps.md#layers) o mapa raster como camada *Principal*, *Subcamada* ou *Sobreposta*.
-    - [Altere](../map/raster-maps.md#overlay) os parâmetros da camada (transparência).
+    - [Altere](../map/raster-maps.md#overlay) os parâmetros da camada (visibilidade).
 
 2. [Prepare / copie](../map/raster-maps.md#preparecopy-maps) mapas raster para o dispositivo.
     - [Adicione nova fonte de mapa raster online](../map/raster-maps.md#add-new-online-source)
@@ -51,7 +51,7 @@ Você pode encontrar informações detalhadas sobre a visualização e personali
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,layer_overlay"/> / <Translate android="true" ids="layer_underlay"/>*
 
-![Configurar subcamada / sobreposição Android](@site/static/img/plugins/online-maps/config-underlay-overlay-android.png)
+![Configurar subcamada / sobreposição Android](@site/static/img/plugins/online-maps/config-underlay-overlay-android.webp)
 
 </TabItem>
 
@@ -59,7 +59,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,layer
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder"/>*
 
-![Configurar subcamada / sobreposição iOS](@site/static/img/plugins/online-maps/config-underlay-overlay-ios.png)
+![Configurar subcamada / sobreposição iOS](@site/static/img/plugins/online-maps/config-underlay-overlay-ios.webp)
 
 </TabItem>
 

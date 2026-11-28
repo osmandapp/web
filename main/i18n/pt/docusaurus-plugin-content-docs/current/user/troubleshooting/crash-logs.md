@@ -1,5 +1,5 @@
 ---
-source-hash: 3bc842959661dd828d9755b0f44afc2e5abbc0efe8dd436c70f19058082f43e0
+source-hash: 2e48c3b33b0a1b2f2052d01d162cbc2eea2150966936da2a46c59204f2985986
 sidebar_position: 5
 title: Logs de Falhas
 ---
@@ -50,8 +50,8 @@ Tenha cuidado ao enviar logs do aplicativo, pois eles podem conter informações
 </Tabs>
 
 1. Vá para *<Translate android="true" ids="shared_string_menu,shared_string_help,send_crash_log"/>* ou *<Translate android="true" ids="send_logcat_log"/>* (Android)/*Enviar log do app atual* (iOS). Dependendo da sua situação, selecione o tipo de log apropriado. Você pode consultar a seção [Logs de Falhas e Logs do Aplicativo](#crash-and-app-logs) para obter detalhes sobre as diferenças entre os tipos de log.
-2. No menu pop-up, escolha o Gmail ou seu aplicativo de e-mail preferido. Recomendamos enviar os logs para `support@osmand.net`.
-3. Toque no botão *Enviar*.
+2. No menu pop-up, escolha onde enviar ou salvar os logs: um aplicativo de e-mail, um aplicativo de armazenamento em nuvem ou um gerenciador de arquivos para salvá-los no seu dispositivo. Recomendamos enviar os logs para `support@osmand.net`.
+3. Se você enviar os logs por e-mail, toque no botão *Enviar*.
 
 <!--
 ### Send Logs from iOS Devices {#send-logs-from-ios-devices}

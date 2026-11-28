@@ -1,5 +1,5 @@
 ---
-source-hash: 2adb13c68e6d1304b673a152f725cd4104801bab877937f4358a34e107b72449
+source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
 sidebar_position: 4
 title: Configurar Mapa
 ---
@@ -27,7 +27,7 @@ Seção **Mostrar**:
 
 Seção **Topografia**:  
 
-![Configurar mapa Android](@site/static/img/map/configure_map_topography_andr_new.png)  
+![Configurar mapa Android](@site/static/img/map/configure_map_topography_andr_new.webp)  
 
 Seção **OpenStreetMap**:  
 
@@ -84,7 +84,7 @@ O menu **<Translate android="true" ids="configure_map"/>** é dividido em duas c
 ## Camadas do mapa {#map-layers}
 
 - [Camada de mapa vetorial](../map/vector-maps.md) - exibe todas as informações do mapa vetorial, incluindo OpenStreetMap, linhas de contorno e dados náuticos.
-- [Fontes raster do mapa](../map/raster-maps.md#layers) - permite selecionar subposição / fonte principal / sobreposição com níveis de transparência.
+- [Fontes raster do mapa](../map/raster-maps.md#layers) - permite selecionar subposição / fonte principal / sobreposição com níveis de visibilidade.
 - [Terreno](../plugins/topography.md#hillshade-slope-and-altitude-layers) - exibe informações de inclinação / sombreamento de relevo, Relevo 3D.
 - [Edifícios 3D](../map/vector-maps.md#3d-buildings) - exibe modelos volumétricos de edifícios no mapa.
 - [Bordas de mapas baixados](../map/vector-maps.md#show-borders) - exibe todas as bordas de mapas baixados na camada principal do mapa.

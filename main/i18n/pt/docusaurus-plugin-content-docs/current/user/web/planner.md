@@ -115,7 +115,7 @@ Abaixo do resumo, o painel fornece gráficos:
 - Inclinação — um gráfico de inclinação mostrando mudanças de gradiente ao longo da trilha.
 - Velocidade — um gráfico de velocidade ao longo da trilha.
 
-Você você pode ativar ou desativar as seguintes opções:
+Você pode ativar ou desativar as seguintes opções:
 
 - Mostrar pontos de trilha — exibe pontos de trilha no mapa.
 - Mostrar pontos de passagem — exibe pontos de passagem no mapa.
@@ -138,7 +138,7 @@ O Painel de Trilha mostra a lista de pontos de rota usados para construir a tril
 
 O Painel de Pontos é usado para visualizar e gerenciar pontos de passagem para a trilha selecionada. Os pontos de passagem podem ser adicionados a partir do menu de contexto do mapa — clique com o botão direito no mapa e escolha a opção para **Adicionar ponto de passagem**, depois preencha os detalhes do ponto de passagem (como nome, ícone e cor) e salve-o.
 
-A edição de pontos de passagem usa a mesma interface que a [edição de Favoritos](../web/web-favorites.md#edit-favorites). Você você pode modificar as propriedades dos pontos de passagem, como nome, endereço, descrição, ícone, cor e forma, usando o painel de edição unificado. A aparência selecionada é pré-visualizada tanto no painel de edição como diretamente no mapa.
+A edição de pontos de passagem usa a mesma interface que a [edição de Favoritos](../web/web-favorites.md#edit-favorites). Você pode modificar as propriedades dos pontos de passagem, como nome, endereço, descrição, ícone, cor e forma, usando o painel de edição unificado. A aparência selecionada é pré-visualizada tanto no painel de edição como diretamente no mapa.
 
 Na lista de Pontos de Passagem, você pode controlar se os pontos de passagem são mostrados no mapa e remover pontos de passagem individuais quando necessário. Para remover todos os pontos de passagem da trilha de uma só vez, use *Limpar todos os pontos de passagem*.
 

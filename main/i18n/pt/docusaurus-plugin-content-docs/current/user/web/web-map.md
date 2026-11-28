@@ -1,5 +1,5 @@
 ---
-source-hash: 670b993ab89a49a8c970ddd6ea7f743e8db7a6d237b593694ef4dc494322f65b
+source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
 sidebar_position: 3
 sidebar_label: Mapa
 title: Mapa Global no Site
@@ -46,7 +46,7 @@ Para abri-lo, clique com o botão direito em qualquer lugar do mapa. Este menu i
 
 - **Abrir clima** – Acesse o [menu Clima](../web/web-weather.md) para ver os detalhes do clima.
 - **Criar nova rota** – Abre a ferramenta [*Planejar uma rota*](../web/web-navigation.md) com o local selecionado como ponto de partida ou destino.
-- **Adicionar Favorito** –  Permite criar e salvar um [favorito](../web/web-favorites.md#favorites-actions) em qualquer ponto do mapa para fácil acesso.
+- **Adicionar favorito** –  Permite criar e salvar um [favorito](../web/web-favorites.md#favorites-actions) em qualquer ponto do mapa para fácil acesso.
 - **Rotas de** –  Define o ponto selecionado como o [local de partida](../web/web-navigation.md#start-a-route) para navegação.
 - **Rotas para** – Define o ponto selecionado como o [destino para navegação](../web/web-navigation.md#start-a-route).
 - **Copiar coordenadas** – Copia as coordenadas do ponto selecionado para uso externo.
@@ -174,7 +174,7 @@ Botões de navegação permitem mover-se entre paradas ao longo da rota usando o
 
 **3. Filtro de tipo de transporte**
 
-Um filtro de tipo de transporte permite filtrar as rotas mostradas na lista. Por padrão, o filtro está definido como *Todos* e exibe todas as rotas disponíveis. Você pode selecionar um tipo de transporte específico (por exemplo, Ônibus, Bonde ou Metrô) para mostrar apenas rotas desse tipo. O filtro é redefinido para *Todas* toda vez que o painel da parada é aberto.
+Um filtro de tipo de transporte permite filtrar as rotas mostradas na lista. Por padrão, o filtro está definido como *Todos* e exibe todas as rotas disponíveis. Você pode selecionar um tipo de transporte específico (por exemplo, Ônibus, Bonde ou Metrô) para mostrar apenas rotas desse tipo. O filtro é redefinido para *Todos* toda vez que o painel da parada é aberto.
 
 **4. Rotas próximas**
 
@@ -188,8 +188,8 @@ A seção **Terreno** é um recurso pago <ProFeature/>. Para usar este recurso, 
 
 Nesta seção, você pode:
 
-- Escolher um **esquema de cores** para o terreno:
-  - **Relevo sombreado**
+- Escolher um **Esquema de cores** para o terreno:
+  - **Relevo Sombreado**
   - **Inclinação**
   - **Altura**
 - Ajustar a visibilidade da camada de terreno selecionada de **0% a 100%**.
@@ -277,6 +277,8 @@ Esses URLs podem ser copiados e compartilhados usando qualquer meio suportado pe
   https://osmand.net/map/?pin=52.491143,7.116394#9/52.3924/6.3116
 
   ![OsmAnd Web, URL com pino](@site/static/img/plan-route/web_url_pin.png)
+
+  O mapa abre centralizado no pino. O nível de zoom é tirado da parte do URL após `#`. Se o URL não tiver essa parte, o mapa abre no nível de zoom 9. Isso também se aplica a links criados com o botão *Compartilhar* no [Menu de Contexto de POI](../web/web-search.md#poi-actions).
 
 2. **URL sem um pino no mapa:**
 

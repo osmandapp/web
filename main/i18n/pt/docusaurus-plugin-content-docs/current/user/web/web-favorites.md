@@ -45,7 +45,7 @@ Você também pode usar o botão **Foco** para ocultar todos os outros favoritos
 Selecionando **Compartilhar** abre a tela de compartilhamento, onde o acesso a uma pasta de Favoritos pode ser configurado. Um dos seguintes modos de acesso pode ser selecionado:
 - *Privado*. Apenas você pode visualizar a pasta. Mudar para Privado revoga o acesso para todos os usuários aprovados anteriormente. Um diálogo de confirmação é exibido antes que a alteração seja aplicada.
 - *Somente solicitação*. Qualquer pessoa com o link pode solicitar acesso. As solicitações aparecem na lista Pendente, onde podem ser aprovadas, negadas ou bloqueadas.
-- *Qualquer um*. Qualquer pessoa com o link pode visualizar a pasta imediatamente, sem aprovação.  
+- *Qualquer pessoa*. Qualquer pessoa com o link pode visualizar a pasta imediatamente, sem aprovação.  
 Dependendo do modo de acesso selecionado, o botão **Copiar link** fica disponível. O link pode ser compartilhado para permitir visualização ou para solicitar acesso.
 
 A tela de compartilhamento inclui três listas de usuários:

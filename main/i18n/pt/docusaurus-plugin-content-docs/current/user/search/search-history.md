@@ -1,5 +1,5 @@
 ---
-source-hash: e750c3ad7de0205a9500f893c56be0ee9d096f570987bbd67c2ad004df8b1816
+source-hash: f790174db079e7201b2947913d3a0d224ce27c6741666d1a3964ee54c47c6f3e
 sidebar_position: 3
 title: Explorar na Pesquisa
 ---
@@ -105,7 +105,7 @@ Para mais detalhes, consulte o artigo [Locais Populares](../map/popular_places.m
 
 ![Seção de histórico](@site/static/img/search/history_section_list.webp)
 
-A seção **Histórico** da aba Explorar exibe até 25 itens mais recentes. Toque no título da seção para recolhê-la ou expandi-la. Toque em *Ver tudo* para abrir a tela completa do *Histórico*.
+A seção **Histórico** da aba Explorar exibe até 25 itens mais recentes. A seção vem expandida por padrão. Toque no título da seção para recolhê-la ou expandi-la; o OsmAnd lembra da sua escolha. Toque em *Ver tudo* para abrir a tela completa do *Histórico*.
 
 Se *Histórico de pesquisa* e *Histórico de navegação* estiverem desativados, a seção exibe o cartão *O histórico está desativado*. Toque em *Abrir configurações do Histórico* para ativá-los.
 

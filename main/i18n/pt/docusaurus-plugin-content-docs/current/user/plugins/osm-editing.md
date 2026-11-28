@@ -89,7 +89,7 @@ Se tiver uma assinatura [OsmAnd Pro](../purchases/android.md#pro-features), as a
 Faça login para contribuir com alterações e arquivos GPX.  
 
 - Vá para [openstreetmap.org](https://www.openstreetmap.org/login?referer=%2F#map=16/51.5110/0.0550) e *faça login* ou *cadastre-se*.
-- Toque no campo *Login no OpenStreetMap* na aplicação OsmAnd e, em seguida, toque no botão *Entrar com OpenStreetMap*.  
+- Toque no campo *Login no OpenStreetMap* no aplicativo OsmAnd e, em seguida, toque no botão *Entrar com OpenStreetMap*.  
 
 
 ### Atualizações de mapa gratuitas para mapeadores {#free-map-updates-for-mappers}
@@ -182,7 +182,7 @@ Você pode visualizar, carregar para o OSM ou excluir POIs em *Meus locais → E
 
 ### Adicionar tipos de POI não suportados {#add-unsupported-poi-types}
 
-Na aba *Avançado*, você pode adicionar tipos de POI não suportados que podem ser úteis para a sua tarefa específica. Esta opção permite inserir dados de POI manualmente, estendendo assim a funcionalidade da aplicação.  
+Na aba *Avançado*, você pode adicionar tipos de POI não suportados que podem ser úteis para a sua tarefa específica. Esta opção permite inserir dados de POI manualmente, estendendo assim a funcionalidade do aplicativo.  
 
 Um exemplo de tipos de POI não suportados que você pode adicionar é *amenity=freeshops*. Este tipo pode ser útil se quiser marcar lojas gratuitas ou locais que fornecem produtos gratuitos.
 
@@ -194,7 +194,7 @@ Para adicionar tipos de POI não suportados, siga estes passos:
 4. Preencha o restante dos dados necessários para este POI.
 5. Toque em *Adicionar Tag* para adicionar o novo POI ao seu banco de dados.
 
-Lembre-se que, ao adicionar tipos de POI não suportados, é importante garantir que os dados são inseridos corretamente para garantir o funcionamento correto da aplicação e o processamento subsequente das informações.
+Lembre-se que, ao adicionar tipos de POI não suportados, é importante garantir que os dados são inseridos corretamente para garantir o funcionamento correto do aplicativo e o processamento subsequente das informações.
 
 
 ## Criar / Modificar Nota OSM {#create--modify-osm-note}
@@ -241,7 +241,7 @@ As Notas OSM carregadas não são visíveis nos mapas OsmAnd no modo offline.
 As trilhas GPS que gravou são úteis para:
 
 - **Mapeadores**. As trilhas podem ser usadas para mapear todos os tipos de caminhos.
-- **Navegação**. Com base nos dados do arquivo GPX que carregou, as aplicações de navegação e dispositivos especiais podem calcular trilhas.
+- **Navegação**. Com base nos dados do arquivo GPX que carregou, os aplicativos de navegação e dispositivos especiais podem calcular trilhas.
 - **Para compartilhar informações** sobre as trilhas e rotas que gravou em [mapas baseados no OpenStreetMap](https://wiki.openstreetmap.org/wiki/Track_drawing_websites).  
 
 :::info NOTE

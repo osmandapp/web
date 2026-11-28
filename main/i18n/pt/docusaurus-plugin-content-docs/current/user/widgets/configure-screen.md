@@ -1,5 +1,5 @@
 ---
-source-hash: 26310b5387d94c669aae27cba7406330850ca09a7b6238073df255b366a97c99
+source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
 sidebar_position: 1
 title:  Configurar Tela
 ---
@@ -27,7 +27,7 @@ Você pode:
 - Organizar widgets em painéis (superior, inferior, esquerdo, direito, central).
 - Criar várias **páginas** dentro dos painéis laterais, escolher o tamanho dos widgets.
 - Escolher a altura da linha e alternar os ícones dos widgets.
-- No Android, personalizar a [aparência do painel de widgets](#widget-panel-appearance).
+- Personalizar a [aparência do painel de widgets](#widget-panel-appearance).
 
 Todos os widgets são [dependentes do perfil](../personal/profiles.md) — cada perfil tem seu próprio layout, ordem, visibilidade e configurações.
 
@@ -46,7 +46,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,map_widget_config"/
 
 Vá para: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
-![Menu Configurar tela](@site/static/img/widgets/configure_screen_overview_ios_1.png)  
+![Menu Configurar tela](@site/static/img/widgets/configure_screen_overview_ios.webp)  
 
 </TabItem>
 
@@ -362,11 +362,27 @@ Essas configurações se aplicam apenas ao widget selecionado.
     - Mude para a posição Desligado, no campo *Mostrar ícone*.
 
 
-## Aparência do Painel de Widgets (somente Android) {#widget-panel-appearance}
+## Aparência do Painel de Widgets {#widget-panel-appearance}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 Vá para: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_appearance"/>*
 
 ![Aparência do Painel de Widgets](@site/static/img/widgets/widget_appearance.webp) ![Aparência do Painel de Widgets](@site/static/img/widgets/widget_appearance_2.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Vá para: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_appearance"/>*
+
+![Aparência do Painel de Widgets](@site/static/img/widgets/widget_appearance_ios.webp) ![Aparência do Painel de Widgets](@site/static/img/widgets/widget_appearance_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 As configurações de aparência permitem personalizar a aparência de todos os widgets no painel selecionado. Cada painel (*Superior*, *Inferior*, *Esquerdo*, *Direito*) tem suas próprias configurações de aparência.
 
@@ -376,13 +392,13 @@ As configurações de aparência permitem personalizar a aparência de todos os 
 
 3. **Cor do texto**. Altera a cor do texto principal do widget. Opções disponíveis: *Padrão*, *Automático*, *Personalizado*. Quando **Personalizado** é selecionado, você pode configurar cores separadas para os modos **Dia** e **Noite**. Uma visualização ao vivo exibe as cores selecionadas antes de serem aplicadas.
 
-:::tip Compra
-Cores personalizadas de widgets são um [recurso pago](../purchases/index.md).  
-:::
-
 4. **Cor do texto secundário**. Altera a cor dos nomes e unidades dos widgets. Opções disponíveis: *Padrão*, *Automático*, *Personalizado*.
 
 5. **Cor de fundo**. Altera a cor de fundo dos widgets no painel selecionado. Opções disponíveis: *Padrão*, *Transparente*, *Personalizado*.
+
+:::tip Compra
+Cor de fundo personalizada é um [recurso pago](../purchases/index.md).  
+:::
 
 6. **Visualização**. A área de visualização mostra como os widgets ficarão com as configurações de aparência atualmente selecionadas.
 
@@ -391,6 +407,11 @@ Cores personalizadas de widgets são um [recurso pago](../purchases/index.md).
     - Toque no menu ⋮ no canto superior direito.
     - Selecione Copiar de.
     - Escolha uma das seguintes opções: *Outro perfil* ou *Um dos outros painéis*.
+
+8. **Redefinir para o padrão**. Retorna todas as configurações de aparência do painel selecionado aos valores padrão.
+
+    - *Android*. Toque no ícone de redefinição no canto superior direito.
+    - *iOS*. Toque em *Redefinir para o padrão* na parte inferior da tela e confirme a ação.
 
 
 ## Personalização de Painéis {#panels-customization}
@@ -492,7 +513,11 @@ Você pode reorganizar ou remover widgets da tela do aplicativo usando o modo **
 
 ## Layout da Tela do Mapa {#map-screen-layout}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">  
+
+Vá para: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*
 
 ![Layout da Tela do Mapa](@site/static/img/widgets/map_screen_layout_1.png) ![Layout da Tela do Mapa](@site/static/img/widgets/map_screen_layout_2.png)
 
@@ -500,11 +525,29 @@ A configuração **Layout da tela do mapa** permite controlar como os painéis d
 
 Você pode abrir as configurações de Layout da tela do mapa a partir do menu Configurar tela, diretamente das ações da tela ou via o menu de três pontos.
 
-### Layouts Único e Separado {#single-and-separate-layouts}
+</TabItem>
 
-![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_single.png) ![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_separate.png)
+<TabItem value="ios" label="iOS"> 
+
+Vá para: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/>*
+
+![Layout da Tela do Mapa](@site/static/img/widgets/map_screen_layout_ios.webp) ![Layout da Tela do Mapa](@site/static/img/widgets/map_screen_layout_ios_2.webp) 
+
+As configurações de layout da tela do mapa permitem controlar como os painéis de widgets são organizados na tela do mapa nas orientações **<Translate ios="true" ids="map_orientation_portrait"/>** e **<Translate ios="true" ids="map_orientation_landscape"/>**. Para escolher como as orientações compartilham os elementos da tela, toque em **⋮** e selecione **<Translate ios="true" ids="screen_elements"/>**.
+
+</TabItem>
+
+</Tabs>
+
+### Layouts Único e Separado / Elementos da Tela {#single-and-separate-layouts}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → ⋮ → <Translate android="true" ids="map_screen_layout"/>*
+
+![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_single.png) ![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_separate.png)
 
 O OsmAnd suporta dois modos de layout para a tela do mapa:
 - **<Translate android="true" ids="single_layout"/>** – usa o mesmo layout de widgets para todas as orientações de tela. Esta opção é selecionada por padrão.
@@ -512,7 +555,33 @@ O OsmAnd suporta dois modos de layout para a tela do mapa:
 
 Quando Layouts separados está ativado, as alterações feitas em uma orientação não afetam a outra. Isso é útil se você quiser otimizar a tela do mapa de forma diferente para uso em retrato e paisagem.
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Vá para: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → ⋮ → <Translate ios="true" ids="screen_elements"/>*
+
+![Layout da Tela do Mapa](@site/static/img/widgets/screen_shared.webp) ![Layout da Tela do Mapa](@site/static/img/widgets/screen_independent.webp)
+
+A configuração **<Translate ios="true" ids="screen_elements"/>** define se as orientações **<Translate ios="true" ids="map_orientation_portrait"/>** e **<Translate ios="true" ids="map_orientation_landscape"/>** usam os mesmos elementos de tela ou conjuntos independentes:
+
+- **<Translate ios="true" ids="screen_elements_shared"/>** – a orientação Paisagem usa os mesmos elementos de tela que a Retrato. As alterações em uma orientação se aplicam a ambas. Esta opção é selecionada por padrão.
+- **<Translate ios="true" ids="screen_elements_independent"/>** – Retrato e Paisagem têm conjuntos independentes de elementos de tela. As alterações feitas em uma orientação não afetam a outra.
+
+Toque em **✓** para aplicar a opção selecionada.
+
+Quando **<Translate ios="true" ids="screen_elements_independent"/>** está selecionado, os painéis de widgets e a aparência dos painéis de widgets são configurados separadamente para cada orientação.
+
+</TabItem>
+
+</Tabs>
+
+
 ### Abas Retrato e Paisagem {#portrait-and-landscape-tabs}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_tabs.png)
 
@@ -526,7 +595,39 @@ Apenas a lista de widgets é copiada, e a operação se aplica dentro do mesmo p
 
 ![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_portrait.png) ![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_landscape.png)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_landscape.webp)
+
+As abas **<Translate ios="true" ids="map_orientation_portrait"/>** e **<Translate ios="true" ids="map_orientation_landscape"/>** estão sempre disponíveis na parte superior do menu **<Translate ios="true" ids="layer_map_appearance"/>**. Cada aba mostra as configurações da orientação de tela correspondente. Quando **<Translate ios="true" ids="screen_elements"/>** está definido como **<Translate ios="true" ids="screen_elements_independent"/>**, o menu abre na aba da orientação atual do dispositivo. Caso contrário, ele abre na aba Retrato.
+
+Quando **<Translate ios="true" ids="screen_elements"/>** está definido como **<Translate ios="true" ids="screen_elements_shared"/>**, a aba Paisagem mostra:
+
+- Cartão **<Translate ios="true" ids="screen_elements"/>** – descreve o modo atual. Toque em **<Translate ios="true" ids="switch_to_independent"/>** para abrir as configurações de Elementos da tela.
+- **<Translate ios="true" ids="panels_layout"/>** e **<Translate ios="true" ids="shared_string_appearance"/>** – configurações para a orientação Paisagem.
+
+Os painéis de widgets, botões e outras configurações são definidos na aba Retrato e se aplicam a ambas as orientações.
+
+Quando **<Translate ios="true" ids="screen_elements"/>** está definido como **<Translate ios="true" ids="screen_elements_independent"/>**, você pode copiar a lista de widgets de um painel da outra orientação. Abra o painel de widgets, toque em **⋮** e selecione:
+
+- **<Translate ios="true" ids="copy_from_landscape_layout"/>** – disponível na aba Retrato. Copia a lista de widgets do painel do layout Paisagem.
+- **<Translate ios="true" ids="copy_from_portrait_layout"/>** – disponível na aba Paisagem. Copia a lista de widgets do painel do layout Retrato.
+
+Apenas a lista de widgets é copiada, e a operação se aplica dentro do mesmo perfil.
+
+</TabItem>
+
+</Tabs>
+
 ### Layout de Painéis {#panels-layout}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Vá para: *<Translate android="true" ids="shared_string_menu,map_widget_config,panels_layout"/>*
 
 ![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_wide.png) ![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_compact.png)
 
@@ -539,6 +640,28 @@ Você pode escolher entre dois modos:
 - **<Translate android="true" ids="panels_layout_compact"/>** – os painéis superior e inferior se ajustam entre os painéis laterais e os botões do mapa.
 
 O Layout de painéis pode ser configurado independentemente para orientações Retrato e Paisagem, permitindo uma melhor adaptação a diferentes tamanhos e orientações de tela.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Vá para: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,panels_layout"/>*
+
+![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_wide.webp) ![Layout da Tela do Mapa](@site/static/img/widgets/screen_layout_compact.webp)
+
+A configuração **<Translate ios="true" ids="panels_layout"/>** controla como os painéis de widgets superior e inferior são exibidos. Você pode escolher entre dois modos:
+
+- **<Translate ios="true" ids="panels_layout_wide"/>** – os painéis superior e inferior se estendem pela largura total da tela. Esta opção é selecionada por padrão.
+- **<Translate ios="true" ids="panels_layout_compact"/>** – os painéis superior e inferior se ajustam entre os painéis laterais e os botões do mapa.
+
+A visualização mostra o modo selecionado para a orientação atual. Toque em **✓** para aplicar o modo selecionado.
+
+O Layout de painéis é configurado separadamente nas abas **<Translate ios="true" ids="map_orientation_portrait"/>** e **<Translate ios="true" ids="map_orientation_landscape"/>**, tanto com elementos de tela **<Translate ios="true" ids="screen_elements_shared"/>** quanto **<Translate ios="true" ids="screen_elements_independent"/>**.
+
+</TabItem>
+
+</Tabs>
+
 
 
 ## Botões {#buttons}

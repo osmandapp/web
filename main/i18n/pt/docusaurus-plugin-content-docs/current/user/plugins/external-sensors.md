@@ -1,5 +1,5 @@
 ---
-source-hash: 69a15a23cc725f22e2dd8962fb91debccdaa86603e6f39ec18ec3c598315a9c5
+source-hash: 863d3df7ebcb8f1a0a362a1a56c188f42daa47139cbfa9d9825346e82b510df5
 sidebar_position: 6
 title: Sensores Externos
 ---
@@ -87,7 +87,8 @@ Para emparelhar um novo sensor, siga estas etapas:
 - No **iOS**, apenas sensores **Bluetooth Low Energy (BLE)** são suportados devido a limitações de hardware. Sensores ANT+ não estão disponíveis.
 - No **Android**, tanto sensores BLE quanto ANT+ podem ser suportados dependendo do seu dispositivo. Consulte o [guia de compatibilidade ANT+](https://www.thisisant.com/consumer/ant-101/ant-in-phones) para mais detalhes.
 - Uma **notificação pop-up** aparecerá cada vez que um sensor se conectar ou desconectar.
-- **Sensores de potência de bicicleta** estão disponíveis apenas no Android via ANT+.
+- **Sensores de potência de bicicleta** estão disponíveis apenas no Android via ANT+ e BLE.
+- No **Android**, um sensor que transmite vários tipos de dados (por exemplo, um monitor de frequência cardíaca que também mede velocidade e cadência de corrida, ou fones de ouvido com frequência cardíaca e temperatura) aparece na lista como um único dispositivo. O OsmAnd lê todos os tipos de dados compatíveis dele.
 
 
 ## Configurações do Sensor {#sensor-settings}
@@ -123,7 +124,7 @@ Cada sensor externo emparelhado listado no OsmAnd tem sua própria tela de confi
 - **Conectar / Desconectar** – alternar o estado da conexão.
 - **Renomear** – atribuir um nome personalizado ao sensor.
 - **Esquecer sensor** – remover o sensor da lista (pode ser emparelhado novamente mais tarde).
-- **Configurações** – abrir a tela de detalhes do sensor (tipo de sensor, valores, nível da bateria, configuração da circunferência da roda).
+- **Configurações** – abrir a tela de detalhes do sensor (tipo de sensor, valores, nível da bateria, configuração da circunferência da roda). No **Android**, para um sensor com vários tipos de dados, a tela mostra todos os seus valores.
 
 ***Notas:***
 
@@ -139,7 +140,7 @@ Cada sensor externo emparelhado listado no OsmAnd tem sua própria tela de confi
 
 Vá para: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,data_settings,external_sensor_widgets"/>*
 
-![Sensores externos](@site/static/img/plugins/sensors/external_sensors_trip_recording_1.png)  ![Sensores externos](@site/static/img/plugins/sensors/external_sensors_trip_recording_2.png)  
+![Sensores externos](@site/static/img/plugins/sensors/external_sensors_trip_recording_1.webp)  ![Sensores externos](@site/static/img/plugins/sensors/external_sensors_trip_recording_2.webp)  
 
 </TabItem>
 
@@ -147,7 +148,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,shared_string_external"/>*
 
-![Plugin de sensores externos](@site/static/img/plugins/sensors/external_sensors_pair_sensors_5_ios.png)  ![Plugin de sensores externos](@site/static/img/plugins/sensors/external_sensors_pair_sensors_6_ios.png)  
+![Plugin de sensores externos](@site/static/img/plugins/sensors/external_sensors_pair_sensors_5_ios.webp)  ![Plugin de sensores externos](@site/static/img/plugins/sensors/external_sensors_pair_sensors_6_ios.webp)  
 
 </TabItem>
 
@@ -157,7 +158,7 @@ Para registrar dados do sensor usando o [plugin Gravação de Viagem](../plugins
 
 1. Certifique-se de que o **plugin Sensores Externos** esteja ativado.
 2. Vá para *<Translate android="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,data_settings,external_sensor_widgets"/>*.
-3. Selecione os tipos de sensor que você deseja registrar (por exemplo, cadência, frequência cardíaca, velocidade).
+3. Para cada tipo de dado que você deseja registrar (por exemplo, cadência, frequência cardíaca, velocidade), selecione o sensor a ser usado como fonte de dados.
 4. Comece a gravar sua viagem. O OsmAnd salvará os dados dos sensores selecionados na trilha GPX.
 
 ***Notas:***
@@ -165,6 +166,9 @@ Para registrar dados do sensor usando o [plugin Gravação de Viagem](../plugins
 - A lista de tipos de sensores disponíveis é mostrada mesmo que nenhum sensor esteja conectado.
 - Se nenhum sensor estiver emparelhado ainda, use o botão [Emparelhar novo sensor](#pair-new-sensor) nas configurações dos plugins.
 - Os dados de nível da bateria **não** são registrados em arquivos GPX e não estão disponíveis para análise no mapa.
+- No **Android**, um sensor com vários tipos de dados pode ser selecionado como fonte para cada um deles.
+- A fonte padrão para cada tipo de dado é *Qualquer conectado*. O OsmAnd registra os dados de um sensor conectado desse tipo. Para parar de registrar um tipo de dado, selecione *Nenhum*.
+- No **Android**, o nome do sensor emparelhado correspondente é mostrado ao lado de *Qualquer conectado*. Se você esquecer um sensor selecionado, a fonte volta para *Qualquer conectado*.
 
 :::note Compatibilidade de formato
 O OsmAnd usa [gravação de trilha](../plugins/trip-recording.md#recorded-gpx-file) para incorporar dados de sensores em arquivos GPX. Este formato é compatível com muitos aplicativos de esportes e treinamento (por exemplo, Strava, Runkeeper).
@@ -235,7 +239,7 @@ Tipos de widget suportados:
 
 1. **<Translate android="true" ids="map_widget_ant_heart_rate"/>** – exibe a frequência cardíaca em tempo real de um monitor emparelhado.
 2. **<Translate android="true" ids="map_widget_ant_bicycle_power"/>** (*Somente Android*) – mostra a potência atual de pedalada em watts.
-3. **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>** – mostra o número de revoluções do pedal por minuto.
+3. **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>** – mostra o número de revoluções do pedal por minuto. Os dados de cadência podem vir de um sensor de cadência ou de um sensor de potência de bicicleta que transmite cadência.
 4. **<Translate android="true" ids="map_widget_ant_bicycle_speed"/>** – velocidade atual da bicicleta.
 5. **<Translate android="true" ids="map_widget_ant_bicycle_dist"/>** – distância total medida pelo sensor.
 6. **<Translate android="true" ids="external_device_characteristic_temperature"/>** – temperatura ambiente atual.
@@ -266,7 +270,7 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,sh
 
 </Tabs>
 
-Por padrão, o widget mostra o primeiro sensor conectado desse tipo. Se você quiser usar um sensor específico, toque em **Fonte de dados** e escolha na lista de sensores conectados.
+Por padrão, o widget mostra o primeiro sensor conectado desse tipo. Se você quiser usar um sensor específico, toque em **Fonte de dados** e escolha na lista de sensores conectados. No **Android**, um sensor com vários tipos de dados fica disponível como fonte em cada widget correspondente, por exemplo, *Frequência cardíaca*, *Velocidade da bicicleta* e *Cadência da bicicleta*.
 
 No **iOS**, você pode escolher qual valor exibir no widget:  
 

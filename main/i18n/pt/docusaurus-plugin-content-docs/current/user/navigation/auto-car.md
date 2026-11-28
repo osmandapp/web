@@ -1,5 +1,5 @@
 ---
-source-hash: 472be5fc6c10b891a9754cdb8b5b1ca64022989917b9172be3a1d85fcf65e66f
+source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
 sidebar_position: 9
 title: Android Auto
 ios: false
@@ -18,10 +18,6 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 
 ## Visão Geral {#overview}
-
-:::tip Compra
-O Android Auto é um [recurso pago](../purchases/index.md).  
-:::
 
 ![Tela do Android Auto](@site/static/img/navigation/auto-car/android_auto_overview.png)  
 
@@ -80,8 +76,6 @@ Para que o OsmAnd funcione no *Android Auto*, você deve [conectar](#connection-
 
 - Nem todos os veículos suportam a capacidade de conexão de dispositivos. Verifique a [lista para *Android Auto*](https://www.android.com/auto/compatibility/#compatibility-vehicles).  
 
-- Você precisa adquirir uma **versão paga** do aplicativo ou fazer uma [assinatura](../purchases/android.md#free-and-paid-features). Verifique sua assinatura atual aqui *Menu → Configurações → Compras*.  
-
 - O *Android Auto* usa o primeiro [perfil de Condução do OsmAnd](#profile-first) na lista de Perfis para navegação. Defina o perfil preferido como o primeiro, exceto o perfil *Navegar no mapa*, ele não é lido pelo *Android Auto*. Para fazer isso, vá para OsmAnd *Menu → Configurações → Perfis de aplicativo → Editar lista de perfis* → mova seu [**Condução**](#profile-first) perfil para o primeiro lugar ou depois do perfil *Navegar no mapa*.  
 
 - É importante lembrar que o *Android Auto* é um aplicativo que consome muitos dados, incluindo dados móveis, e a qualidade do sistema pode depender da qualidade da sua conexão e da velocidade do seu acesso à Internet.
@@ -106,7 +100,7 @@ Se você não tem nenhum perfil de *Condução* selecionado em seu dispositivo q
 
 ![Tela do Android Auto](@site/static/img/navigation/auto-car/android_auto_landing_screen_1.png)
 
-Você pode selecionar POIs [previamente definidos e adicionados](../map/point-layers-on-map.md#points-of-interest-pois), ou [Favoritos](../personal/favorites.md), ou [Marcadores](../personal/markers.md) como ponto de destino. Também é possível selecionar uma [Trilha](../personal/tracks/manage-tracks.md) gravada ou baixada para a rota, usar a [Pesquisa](../search/index.md), ou selecionar um destino do [Histórico](../search/search-history.md) da rota ou fazer um *Passeio livre*.
+Você pode selecionar POIs [previamente definidos e adicionados](../map/point-layers-on-map.md#points-of-interest-pois), ou [Favoritos](../personal/favorites.md), ou [Marcadores](../personal/markers.md) como ponto de destino. Também é possível selecionar uma [Trilha](../personal/tracks/manage-tracks.md) gravada ou baixada para a rota, usar a [Pesquisa](../search/index.md), ou selecionar um destino do [Histórico](../search/search-history.md) da rota ou fazer um *Passeio livre*. Sua rota anterior e os destinos recentes também estão disponíveis como [cartões no painel do Android Auto](#dashboard-suggestions).
 
 1. Se você deseja uma localização específica no mapa como ponto final, selecione a categoria apropriada de pontos na lista, [POIs](#poi-categories), [Favoritos](#favorites), ou [Marcadores de Mapa](#map-markers).  
   
@@ -119,7 +113,7 @@ Você pode selecionar POIs [previamente definidos e adicionados](../map/point-la
 
 3. Selecione [Pesquisar](#search) para inserir um destino das categorias de pesquisa disponíveis.  
 
-4. Escolha **Passeio livre** para fazer uma viagem sem um ponto final especificado.
+4. Escolha **Passeio livre** para fazer uma viagem sem um ponto final especificado. Se nenhuma rota estiver calculada e você não selecionar nenhuma categoria, o OsmAnd inicia o *Passeio livre* automaticamente depois que seu veículo se mover a mais de 5 km/h por 15 segundos. Assim, o mapa aparece após a reconexão ao Android Auto sem nenhuma interação com a tela do veículo.
 
 :::note
 Durante a condução, os pontos selecionados podem ser [anunciados](#voice-prompts) quando você se aproxima ou passa por eles. Consulte as configurações de [Avisos de voz](../navigation/guidance/voice-navigation.md) no artigo apropriado para configurar as notificações de voz.
@@ -131,6 +125,28 @@ Durante a condução, os pontos selecionados podem ser [anunciados](#voice-promp
 ![Android Auto](@site/static/img/navigation/auto-car/android_auto_history.png)  
 
 Na categoria Histórico, você pode selecionar um destino de uma lista de pontos finais. Eles são classificados pelo uso mais recente, começando pelo mais novo. Isso pode ser conveniente para acesso rápido a rotas frequentemente usadas. Para saber como usar ou excluir um destino, leia o artigo [Histórico de Pesquisa](../search/search-history.md).  
+
+
+### Sugestões no Painel {#dashboard-suggestions}
+
+![Android Auto](@site/static/img/navigation/auto-car/android_auto_dashboard_suggestions.webp)
+
+Quando nenhuma navegação está ativa, o OsmAnd mostra até cinco cartões de sugestão no painel do Android Auto, para que você possa iniciar uma rota sem abrir o menu do aplicativo. Os cartões ficam disponíveis quando o *Histórico de navegação* está ativado nas [configurações do Histórico](../search/search-history.md#sort-and-filter).
+
+- **Rota anterior** — o primeiro cartão. Ele restaura o ponto de partida, os pontos intermediários e o destino da sua última rota.
+- **Destinos recentes** — os cartões seguintes, tirados do [Histórico](#history) e classificados do mais novo para o mais antigo. Cada cartão mostra o nome do destino, seu endereço ou tipo e um ícone do tipo de destino.
+
+![Android Auto](@site/static/img/navigation/auto-car/android_auto_card_countdown.webp)
+
+Para iniciar uma rota a partir de um cartão:
+
+1. Toque em um cartão. O OsmAnd abre em tela cheia e mostra a pré-visualização da rota.
+2. O botão **Iniciar** faz uma contagem regressiva a partir de 10, e a navegação começa automaticamente. Para começar imediatamente, toque em **Iniciar**.
+3. Para fechar a pré-visualização sem iniciar a navegação, toque em **Voltar**. Se você abrir outra tela ou aplicativo durante a contagem regressiva, a contagem para, e a navegação só começa quando você tocar em **Iniciar**.
+
+Se a rota precisar de mapas que não foram baixados, o OsmAnd mostra a tela *Mapas ausentes* e não inicia a navegação.
+
+**Nota:** Os cartões ficam ocultos durante a navegação. Depois que você toca em um cartão ou desliza os cartões para o lado, o Android Auto os mostra novamente quando sua próxima navegação terminar ou quando você reconectar ao carro.
 
 
 ### Categorias de POI {#poi-categories}
@@ -192,7 +208,7 @@ As trilhas também podem ser selecionadas diretamente na tela do veículo no *An
 
 ![Android Auto](@site/static/img/navigation/auto-car/android_auto_search.png)
 
-Ir para Pesquisar oferece acesso rápido a uma lista do [histórico de destinos](#history) recente. Da mesma forma com o [menu de Navegação](../navigation/setup/route-navigation.md#navigation-menu), onde todos os métodos de destino do OsmAnd, como um endereço, POIs ou coordenadas, são coletados.
+Ir para Pesquisar oferece acesso rápido a uma lista do [histórico de destinos](#history) recente. Da mesma forma com o [menu de Navegação](../navigation/setup/route-navigation.md#navigation-menu), onde todos os métodos de destino do OsmAnd, como um endereço, POIs ou coordenadas, são coletados. O item *Rota anterior* restaura o ponto de partida, os pontos intermediários e o destino da sua última rota. Ele é exibido quando o *Histórico de navegação* está ativado.
 
 Você pode usar a ferramenta de Pesquisa para encontrar o local necessário no mapa para planejamento de rotas a partir de qualquer categoria de pesquisa disponível.
 
@@ -306,6 +322,29 @@ Comportamento ao desconectar do Android Auto:
 
 Esta atualização também garante que as sessões do Android Auto agora sejam fechadas corretamente, evitando o uso desnecessário de bateria e parando as notificações de “viagem em andamento” uma vez que a navegação termine.
 
+### Controle por Voz {#voice-control}
+
+Você pode controlar o OsmAnd na tela do *Android Auto* por voz com o Google Assistente ou o Gemini. As ações de voz funcionam tanto online quanto offline.
+
+Ações de navegação:
+
+- *Encerrar navegação* — interrompe a rota atual.
+- *Silenciar ou reativar a orientação por voz* — desativa ou ativa os [avisos de voz](#voice-prompts). O interruptor *Avisos de voz* nas configurações do *Android Auto* muda de acordo.
+- *Evitar ou permitir pedágios, rodovias ou balsas* — altera o parâmetro de rota correspondente do perfil usado para a navegação, e a rota é recalculada.
+- *Voltar à minha localização* — centraliza o mapa na sua posição atual.
+- *Voltar* — retorna à tela anterior.
+
+Informações da rota. A resposta aparece como uma mensagem na tela do *Android Auto*:
+
+- *Horário de chegada* — o horário estimado de chegada.
+- *Distância até o destino* — a distância restante.
+- *Tempo ou distância até a próxima curva* — em quanto tempo ocorre a próxima curva.
+- *Próxima curva* — uma descrição da próxima manobra.
+- *Destino* — o nome ou as coordenadas do ponto de destino.
+- *Via atual* — o nome da via em que você está.
+
+Se nenhuma rota estiver calculada, o OsmAnd mostra uma mensagem de que a rota não foi calculada. Solicitações de recursos que não estão disponíveis no OsmAnd, como trânsito, visão de satélite ou relato de eventos na estrada, mostram uma mensagem de que a ação não é suportada.
+
 
 ## Configurações {#settings}
 
@@ -338,7 +377,7 @@ Para ativar ou desativar as [**Informações da rota** para um ponto intermediá
 
 O *Android Auto* e o OsmAnd oferecem a capacidade de ajustar o mapa para corresponder às condições de iluminação. No *modo de mapa Diurno*, o esquema de cores permanece brilhante e contrastante, facilitando a leitura mesmo sob luz solar intensa. No *modo Noturno*, os mapas ficam mais escuros, o que ajuda o motorista a navegar melhor no escuro.  
 
-O OsmAnd no *Android Auto* tem sua própria configuração de modo de mapa, separada das opções de [modo de mapa](../map/vector-maps.md#map-mode) do aplicativo OsmAnd no seu dispositivo. Para alterá-la, vá para *Android Auto (OsmAnd) → Botão de configuração → Modo de mapa*, selecione uma opção e toque em *Aplicar*. O mapa muda para o modo selecionado depois que você toca em *Aplicar*. Se você sair da tela com a seta de voltar sem tocar em *Aplicar*, o modo anterior continua selecionado.
+O OsmAnd no *Android Auto* tem sua própria configuração de modo de mapa, separada das opções de [modo de mapa](../map/vector-maps.md#map-mode) do aplicativo OsmAnd no seu dispositivo. Para alterá-la, vá para *Android Auto (OsmAnd) → Botão de configuração → Modo de mapa* e selecione uma opção. O modo selecionado é aplicado imediatamente, e a tela volta para a lista de Configurações.
 
 - Selecione *Diurno* ou *Noturno* para manter a exibição do mapa inalterada, independentemente dos sinais do seu veículo.
 - Se você deseja que o modo de exibição do mapa mude automaticamente com base nos sinais do seu veículo, selecione *Automático* (padrão).  
@@ -348,7 +387,7 @@ O OsmAnd no *Android Auto* tem sua própria configuração de modo de mapa, sepa
 
 ![Ampliação do mapa do Android Auto](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-A *Ampliação do mapa* altera o nível de ampliação do mapa na tela do *Android Auto*. Para alterá-la, vá para *Android Auto (OsmAnd) → Botão de configuração → Ampliação do mapa*, selecione um valor de 50% a 125% e toque em *Aplicar*. O valor atual é exibido abaixo de *Ampliação do mapa* na lista de configurações.  
+A *Ampliação do mapa* altera o nível de ampliação do mapa na tela do *Android Auto*. Para alterá-la, vá para *Android Auto (OsmAnd) → Botão de configuração → Ampliação do mapa*, selecione um valor e toque em *Aplicar*. O valor atual é exibido abaixo de *Ampliação do mapa* na lista de configurações.  
 
 Para saber como a ampliação afeta a exibição do mapa, consulte [Ampliação do mapa](../map/vector-maps.md#map-magnifier).
 

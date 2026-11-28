@@ -1,5 +1,5 @@
 ---
-source-hash: fa323937a6f8b9e71f3965a64b9e36b00b79538a81a6cd1b22920fdc762da5cf
+source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
 sidebar_position: 4
 title: Perfis (Configurações)
 ---
@@ -36,7 +36,7 @@ OsmAnd oferece uma variedade de perfis padrão adaptados para diferentes ativida
 - *<Translate android="true" ids="shared_string_menu,configure_profile"/>* (Browse map or any other profile)
 - *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*  
 
-![Profiles Settings Android](@site/static/img/personal/profiles/profile_settings_overview_2_andr.png)
+![Configurações de Perfis Android](@site/static/img/personal/profiles/profile_settings_overview_2_andr.png)
 
 </TabItem>
 
@@ -44,7 +44,7 @@ OsmAnd oferece uma variedade de perfis padrão adaptados para diferentes ativida
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*
 
-![Profiles Settings iOS](@site/static/img/personal/profiles/profile_settings_ios.png)
+![Configurações de Perfis iOS](@site/static/img/personal/profiles/profile_settings_ios.png)
 
 </TabItem>
 
@@ -61,13 +61,13 @@ Todas as configurações se aplicam exclusivamente ao perfil de aplicativo atual
 
 <TabItem value="android" label="Android">
 
-![Profiles Settings Android](@site/static/img/personal/profiles/profile_settings_menu_1_andr.png)  ![Profiles Settings Android](@site/static/img/personal/profiles/profile_settings_menu_2_andr.png)
+![Configurações de Perfis Android](@site/static/img/personal/profiles/profile_settings_menu_1_andr.png)  ![Configurações de Perfis Android](@site/static/img/personal/profiles/profile_settings_menu_2_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Profiles Settings iOS](@site/static/img/personal/profiles/profile_settings_menu_2_ios.png)
+![Configurações de Perfis iOS](@site/static/img/personal/profiles/profile_settings_menu_2_ios.png)
 
 </TabItem>
 
@@ -84,7 +84,7 @@ Esta seção contém todas as configurações relacionadas à aparência, opçõ
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile"/>*
 
-![Favorites folder functions android](@site/static/img/personal/profile_settings_free_backup_andr.png)
+![Funções da pasta de Favoritos Android](@site/static/img/personal/profile_settings_free_backup_andr.png)
 
 </TabItem>
 
@@ -92,7 +92,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile"/
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*
 
-![Favorites actions ios](@site/static/img/personal/profile_settings_free_backup_ios.png)
+![Ações de Favoritos iOS](@site/static/img/personal/profile_settings_free_backup_ios.png)
 
 </TabItem>
 
@@ -115,7 +115,7 @@ Esta seção contém configurações para o tema do aplicativo e botão da búss
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,shared_string_appearance"/>*
 
-![Profiles General Settings Appearance Android](@site/static/img/personal/profiles/profiles_appearance_2_andr.png)
+![Configurações Gerais de Perfis Aparência Android](@site/static/img/personal/profiles/profiles_appearance_2_andr.png)
 
 </TabItem>
 
@@ -123,7 +123,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,g
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_appearance"/>*
 
-![Profiles General Settings Apperance iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.png)
+![Configurações Gerais de Perfis Aparência iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.webp)
 
 </TabItem>
 
@@ -149,6 +149,12 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,
 
 - **[<Translate android="true" ids="screen_control"/>](../navigation/guidance/voice-navigation.md#screen-control)** (*Somente Android*). Abre o menu de controle de tela, onde você pode selecionar opções para a tela do dispositivo durante a navegação para economizar o consumo da bateria do dispositivo.  
 
+- **Manter a tela ligada** (*Somente iOS*). Define quando a tela do dispositivo permanece ligada enquanto o OsmAnd está aberto.
+  - *<Translate ios="true" ids="shared_string_system_default"/>*. A tela desliga de acordo com o tempo de Bloqueio Automático definido nas configurações do dispositivo.
+  - *Durante a navegação*. A tela permanece ligada enquanto a navegação está ativa e desliga de acordo com o tempo de Bloqueio Automático quando a navegação é pausada ou interrompida. Esta opção não está disponível para o perfil *<Translate ios="true" ids="rendering_value_browse_map_name"/>*.
+  - *<Translate ios="true" ids="shared_string_always"/>*. A tela permanece ligada o tempo todo enquanto o OsmAnd está aberto.
+  - Por padrão, o perfil *<Translate ios="true" ids="rendering_value_browse_map_name"/>* usa *<Translate ios="true" ids="shared_string_system_default"/>*, e os outros perfis usam *Durante a navegação*.
+
 
 ### Unidades e Formatos {#units--formats}
 
@@ -156,13 +162,13 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,
 
 <TabItem value="android" label="Android">
 
-![Profiles General Settings Units & formats Android](@site/static/img/personal/profiles/units_formats_android.png)
+![Configurações Gerais de Perfis Unidades e formatos Android](@site/static/img/personal/profiles/units_formats_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Profiles General Settings Units & formats iOS](@site/static/img/personal/profiles/units_formats_ios.png)
+![Configurações Gerais de Perfis Unidades e formatos iOS](@site/static/img/personal/profiles/units_formats_ios.png)
 
 </TabItem>
 
@@ -215,19 +221,19 @@ Na seção **Unidades e Formatos**, você pode ajustar as unidades de medida e o
 |          | <Translate android="true" ids="si_mi_feet"/> | 0.62 ml / 3281 ft (1000 m) |
 |          | <Translate android="true" ids="si_mi_meters"/> | 0.62 ml / 1000 m |
 |          | <Translate android="true" ids="si_mi_yard"/> | 1094 ya / 0.62 ml (1000 m) |
-|          | <Translate android="true" ids="si_nm_ft"/>, <Translate android="true" ids="si_nm_mt"/> | 0.54 nmi / 3280.84 ft / 1000 m<br/>Length applies to horizontal distance values (e.g., driving/route distances and maneuver distances in navigation).|
+|          | <Translate android="true" ids="si_nm_ft"/>, <Translate android="true" ids="si_nm_mt"/> | 0.54 nmi / 3280.84 ft / 1000 m<br/>O comprimento se aplica a valores de distância horizontal (por exemplo, distâncias de condução/rota e distâncias de manobra na navegação).|
 |  |  |  |
-| **Altitude** | <ul><li><Translate android="true" ids="shared_string_meters"/></li><li><Translate android="true" ids="shared_string_feet"/></li></ul> | 1 m / 3.28 ft<br/>Altitude applies to altitude/elevation values and related metrics (uphill/downhill, altitude range) in Altitude widgets, Navigation route info, Track statistics, and mountain peak elevation labels on the map.<br/>By default, Altitude is synced with Length and becomes independent only after the user manually changes it. |
+| **Altitude** | <ul><li><Translate android="true" ids="shared_string_meters"/></li><li><Translate android="true" ids="shared_string_feet"/></li></ul> | 1 m / 3.28 ft<br/>A altitude se aplica a valores de altitude/elevação e métricas relacionadas (subida/descida, faixa de altitude) nos widgets de Altitude, nas informações da rota de navegação, nas estatísticas da trilha e nos rótulos de elevação de picos de montanhas no mapa.<br/>Por padrão, a altitude é sincronizada com o comprimento e só se torna independente depois que o usuário a altera manualmente. |
 |  |  |  |
-| **<Translate android="true" ids="coordinates_format"/>** | <Translate android="true" ids="dd_mm_mmmm_format"/> | Example: 50.12333° 19.93233° (Lat Long) |
-|          | <Translate android="true" ids="dd_mm_mmm_format"/> | Example: 50°7.393′ 19°55.941′ (Lat Long)  |
-|          | <Translate android="true" ids="dd_mm_ss_format"/> | Example: 50°7′23.6″ 19°55′56.4″ (Lat Long) 23°27′30″ |
-|          | <Translate android="true" ids="navigate_point_format_utm"/> | 34N 5552876 423678 (Zone Northing Easting) . [<Translate android="true" ids="utm_format_descr"/>](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system) |
-|          | <Translate android="true" ids="navigate_point_format_mgrs"/> | Example: 34U DA 23678 52873 . [<Translate android="true" ids="mgrs_format_descr"/>](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)  |
-|          | <Translate android="true" ids="navigate_point_format_olc"/> | Example:  9F2X4WFJ+7W ([Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code) represents area 9m x 14m)  |
-|          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> (Android version only) | Example: 2 215 227.87, 830 915.9 ([Swiss coordinate system](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
-|          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> (Android version only) | Example: 4 215 227.87, 1 830 915.9 ([Swiss coordinate system](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
-|          | <Translate android="true" ids="navigate_point_format_maidenhead"/> (Android version only) | Example: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
+| **<Translate android="true" ids="coordinates_format"/>** | <Translate android="true" ids="dd_mm_mmmm_format"/> | Exemplo: 50.12333° 19.93233° (Lat Long) |
+|          | <Translate android="true" ids="dd_mm_mmm_format"/> | Exemplo: 50°7.393′ 19°55.941′ (Lat Long)  |
+|          | <Translate android="true" ids="dd_mm_ss_format"/> | Exemplo: 50°7′23.6″ 19°55′56.4″ (Lat Long) 23°27′30″ |
+|          | <Translate android="true" ids="navigate_point_format_utm"/> | 34N 5552876 423678 (Zona Norte Leste) . [<Translate android="true" ids="utm_format_descr"/>](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system) |
+|          | <Translate android="true" ids="navigate_point_format_mgrs"/> | Exemplo: 34U DA 23678 52873 . [<Translate android="true" ids="mgrs_format_descr"/>](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)  |
+|          | <Translate android="true" ids="navigate_point_format_olc"/> | Exemplo:  9F2X4WFJ+7W ([Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code) representa uma área de 9 m x 14 m)  |
+|          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> | Exemplo: 2 215 227.87, 830 915.9 ([Sistema de coordenadas suíço](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
+|          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> | Exemplo: 4 215 227.87, 1 830 915.9 ([Sistema de coordenadas suíço](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
+|          | <Translate android="true" ids="navigate_point_format_maidenhead"/> | Exemplo: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
 |  |  |  |
 | **<Translate android="true" ids="angular_measeurement"/>** (*Android*) / **<Translate ios="true" ids="angular_units"/>** (iOS)| Graus 180° | Todos os valores angulares têm leituras de 0° a 180° e de 0° a -180°.  |
 |          | Graus 360° | Todos os valores angulares têm leituras de 0° a 360°.  |
@@ -260,7 +266,7 @@ Na seção **Unidades e Formatos**, você pode ajustar as unidades de medida e o
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,shared_string_other"/>*
 
-![Profiles General Settings Other Android](@site/static/img/personal/profiles/other_settings_android.png)
+![Configurações Gerais de Perfis Outras Android](@site/static/img/personal/profiles/other_settings_android.png)
 
 </TabItem>
 
@@ -268,7 +274,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,g
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_others"/>*
 
-![Profiles General Settings Other iOS](@site/static/img/personal/profiles/profile_general_settings_other_ios.png)  
+![Configurações Gerais de Perfis Outras iOS](@site/static/img/personal/profiles/profile_general_settings_other_ios.png)  
 
 </TabItem>
 
@@ -300,7 +306,7 @@ A seção **Outros** fornece configurações de perfil adicionais para personali
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_overview_andr.png)
+![Configurações de Navegação Android](@site/static/img/navigation/navigation_settings_overview_andr.png)
 
 </TabItem>
 
@@ -308,7 +314,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,r
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
-![Navigation Settings iOS](@site/static/img/navigation/navigation_settings_overview_2_ios.png)
+![Configurações de Navegação iOS](@site/static/img/navigation/navigation_settings_overview_2_ios.png)
 
 </TabItem>
 
@@ -346,7 +352,7 @@ Não há configurações de navegação no perfil *Navegar no mapa*.
 - *<Translate android="true" ids="shared_string_menu,configure_profile,configure_map"/>*  
 - *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>* *→ Configurar mapa*
 
-![Profiles Configure map Settings Android](@site/static/img/personal/profiles/profile_configure_map_1_andr.png)
+![Configurações de Perfis Configurar mapa Android](@site/static/img/personal/profiles/profile_configure_map_1_andr.png)
 
 </TabItem>
 
@@ -354,7 +360,7 @@ Não há configurações de navegação no perfil *Navegar no mapa*.
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,configure_map"/>*  
 
-![Profiles Configure map Settings iOS](@site/static/img/personal/profiles/profile_configure_map_ios.png)
+![Configurações de Perfis Configurar mapa iOS](@site/static/img/personal/profiles/profile_configure_map_ios.png)
 
 </TabItem>
 
@@ -384,7 +390,7 @@ Com este menu, você pode:
 - Vá para: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 - Vá para: *Menu → Configurações → Perfil do aplicativo → Configurar tela*
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_overview_1-1_andr.png)  ![Configure screen menu](@site/static/img/widgets/configure_screen_overview_3_andr.png)  
+![Menu Configurar tela](@site/static/img/widgets/configure_screen_overview_1-1_andr.png)  ![Menu Configurar tela](@site/static/img/widgets/configure_screen_overview_3_andr.png)  
 
 </TabItem>
 
@@ -392,7 +398,7 @@ Com este menu, você pode:
 
 Vá para: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_overview_ios_1.png)  ![Configure screen menu](@site/static/img/widgets/configure_screen_overview_ios_2.png)
+![Menu Configurar tela](@site/static/img/widgets/configure_screen_overview_ios_1.png)  ![Menu Configurar tela](@site/static/img/widgets/configure_screen_overview_ios_2.png)
 
 </TabItem>
 
@@ -409,7 +415,7 @@ O [<Translate android="true" ids="map_widget_config"/>](../widgets/configure-scr
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,profile_appearance"/>*
 
-![Profiles Appearance](@site/static/img/personal/profiles/profile_appearance_1_andr.png)
+![Aparência de Perfis](@site/static/img/personal/profiles/profile_appearance_1_andr.png)
 
 </TabItem>
 
@@ -417,7 +423,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,p
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,profile_appearance"/>*  
 
-![Profiles Appearance](@site/static/img/personal/profiles/profile_appearance_1_ios_new.png)
+![Aparência de Perfis](@site/static/img/personal/profiles/profile_appearance_1_ios_new.png)
 
 </TabItem>
 
@@ -434,7 +440,7 @@ As configurações de **Aparência do perfil** permitem personalizar o nome e a 
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,profile_appearance"/>*
 
-![My location Appearance](@site/static/img/personal/profiles/location_appearance_andr.png)
+![Aparência de Minha localização](@site/static/img/personal/profiles/location_appearance_andr.png)
 
 As configurações de **Aparência da Minha Localização** permitem que você personalize como sua localização é exibida no mapa, tanto quando parado (Repouso) quanto em movimento (Navegação). O movimento é detectado pelo sistema operacional quando a velocidade do dispositivo é **maior que zero**.
 
@@ -444,11 +450,11 @@ As configurações de **Aparência da Minha Localização** permitem que você p
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,profile_appearance"/>*  
 
-![My location Appearance](@site/static/img/personal/profiles/location_appearance_2_ios_new.png)
+![Aparência de Minha localização](@site/static/img/personal/profiles/location_appearance_2_ios_new.png)
 
 As configurações de **Aparência da Minha Localização** permitem que você personalize como sua localização é exibida no mapa, tanto quando parado (Repouso) quanto em movimento (Navegação). O movimento é detectado pelo sistema operacional quando a velocidade do dispositivo é **maior que zero**.
 
-Use **<Translate ios="true" ids="icon_size"/>** para ajustar o tamanho do ícone de posição da Minha Localização independentemente do tamanho do texto do aplicativo. Você pode definir tamanhos diferentes para os modos Repouso e Navegação. O tamanho pode ser ajustado de 50% a 300% (50, 75, 100, 125, 150, 200, 250, 300%). O valor padrão é 100%. Toque em <Translate ios="true" ids="icon_size"/> para abrir as configurações de tamanho, em seguida, use o controle deslizante ou os botões de etapa + / – para alterar o valor. Use **<Translate ios="true" ids="reset_to_default"/>** para retornar a 100%.
+Use **<Translate ios="true" ids="icon_size"/>** para ajustar o tamanho do ícone de posição da Minha Localização independentemente do tamanho do texto do aplicativo. Você pode definir tamanhos diferentes para os modos Repouso e Navegação. O tamanho pode ser ajustado de 50% a 300% (50, 75, 100, 125, 150, 200, 250, 300%). O valor padrão é 100%. Toque em Tamanho do ícone para abrir as configurações de tamanho, em seguida, use o controle deslizante ou os botões de etapa + / – para alterar o valor. Use **<Translate ios="true" ids="reset_to_default"/>** para retornar a 100%.
 
 </TabItem>
 
@@ -475,8 +481,8 @@ Para uma experiência mais personalizada, você pode criar e adicionar **ícones
    - Desenvolva um [plugin personalizado](../plugins/custom.md) usando o [exemplo de plugin](https://osmand.net/uploads/plugins/model.plugin/1/model.plugin-1.osf) fornecido.  
    - Coloque seus arquivos de ícone 3D nos seguintes caminhos:  
 
-     `..osmand/models/nome_da_pasta_do_ícone/arquivo_3d_personalizado.mtl`  
-     `..osmand/models/nome_da_pasta_do_ícone/arquivo_3d_personalizado.obj`
+     `..osmand/models/icon_folder_name/custom_3d_file.mtl`  
+     `..osmand/models/icon_folder_name/custom_3d_file.obj`
 
    - Alternativamente, copie os **arquivos MTL e OBJ** diretamente para a pasta OsmAnd usando a mesma estrutura de diretórios.  
 
@@ -499,14 +505,14 @@ Para ocultar todos os parâmetros de controle de [plugins](../plugins/index.md#c
 
 *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,ui_customization"/>*
 
-![Profile UI Customization Android](@site/static/img/personal/profiles/profile_ui_customization_android.png)  
+![Personalização da interface do perfil Android](@site/static/img/personal/profiles/profile_ui_customization_android.png)  
 
 Com o recurso de personalização da UI, você pode ajustar o número de itens em ações como [<Translate android="true" ids="shared_string_drawer"/>](../start-with/main-menu.md#customize-advanced-use-of-android), [<Translate android="true" ids="configure_map"/>](../map/configure-map-menu.md) e [<Translate android="true" ids="context_menu_actions"/>](../map/map-context-menu.md). Informações sobre o número de itens adicionados de todos os itens possíveis podem ser encontradas sob o título de cada recurso.
 
 
 ### Gaveta {#drawer}
 
-![Profile Drawer Android](@site/static/img/personal/profiles/profile_drawer_moving_android.png)  ![Profile Reset Android](@site/static/img/personal/profiles/profile_drawer_reset_item_android.png)  
+![Menu lateral do perfil Android](@site/static/img/personal/profiles/profile_drawer_moving_android.png)  ![Redefinir perfil Android](@site/static/img/personal/profiles/profile_drawer_reset_item_android.png)  
 
 - **Principais itens visíveis** - Na seção *Personalizar UI*, você pode *reordenar, ocultar e restaurar* itens da [Gaveta](../start-with/main-menu.md#customize-advanced-use-of-android) para corresponder às suas preferências.
 
@@ -516,7 +522,7 @@ Com o recurso de personalização da UI, você pode ajustar o número de itens e
 
 ### Configurando o Mapa {#configuring-the-map}
 
-![Profile Configure map menu Android](@site/static/img/personal/profiles/profile_configure_map_visible_andr.png) ![Profile Configure map menu Android](@site/static/img/personal/profiles/profile_configure_map_show_andr.png)
+![Menu Configurar mapa do perfil Android](@site/static/img/personal/profiles/profile_configure_map_visible_andr.png) ![Menu Configurar mapa do perfil Android](@site/static/img/personal/profiles/profile_configure_map_show_andr.png)
 
 - **Menu Configurar mapa** - Na seção *Personalizar UI*, você pode *reordenar ou ocultar itens* do [Configurar mapa](../map/configure-map-menu.md), permitindo acesso rápido às configurações usadas com frequência.
 
@@ -527,7 +533,7 @@ Com o recurso de personalização da UI, você pode ajustar o número de itens e
 
 ### Ações do Menu de Contexto {#context-menu-actions}
 
-![Profile Context menu Android](@site/static/img/personal/profiles/profile_context_menu_visible_andr.png)  ![Profile Configure map menu Reset Android](@site/static/img/personal/profiles/profile_context_menu_hidden_2_andr.png)
+![Menu de contexto do perfil Android](@site/static/img/personal/profiles/profile_context_menu_visible_andr.png)  ![Redefinir menu Configurar mapa do perfil Android](@site/static/img/personal/profiles/profile_context_menu_hidden_2_andr.png)
 
 - **Menu de contexto do mapa** - Na seção Personalizar UI, você pode reordenar ou ocultar itens no [menu de contexto do mapa](../map/map-context-menu.md) para otimizar o acesso a recursos usados com frequência.
 
@@ -548,7 +554,7 @@ Para acessar as configurações do plugin, você deve primeiro [**ativar o plugi
 
 Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugin_settings"/>*  
 
-![Profile Settings Plugins Android](@site/static/img/personal/profiles/profile_plugins_1_andr.png)
+![Configurações de Plugins do perfil Android](@site/static/img/personal/profiles/profile_plugins_1_andr.png)
 
 </TabItem>
 
@@ -556,7 +562,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_setti
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group"/>*
 
-![Profile Settings Plugins iOS](@site/static/img/personal/profiles/profile_plugins_1_ios.png)
+![Configurações de Plugins do perfil iOS](@site/static/img/personal/profiles/profile_plugins_1_ios.png)
 
 </TabItem>
 
@@ -581,7 +587,7 @@ Os plugins desbloqueiam recursos adicionais do aplicativo e podem ser [pagos ou 
 
   > ***A alteração das configurações do plugin de desenvolvimento OsmAnd afeta todos os perfis.***
 
-- **Wikipedia** (somente iOS). Este menu abre as *[configurações do plugin Wikipedia](../plugins/wikipedia.md#wikipedia-settings)*. Você pode selecionar o idioma em que os artigos serão exibidos e escolher se deseja baixar imagens da Wikipedia. Ter a Wikipedia em sua viagem aprimora sua experiência, fornecendo informações sobre os locais que você visita. Funciona offline e exibe artigos relevantes da Wikipedia diretamente no mapa relacionados a pontos de interesse.
+- **Wikipedia**. Este menu abre as *[configurações do plugin Wikipedia](../plugins/wikipedia.md#wikipedia-settings)* do perfil selecionado. Você pode selecionar o idioma em que os artigos serão exibidos, escolher se deseja baixar imagens da Wikipedia e limpar o cache de imagens. Ter a Wikipedia em sua viagem aprimora sua experiência, fornecendo informações sobre os locais que você visita. Funciona offline e exibe artigos relevantes da Wikipedia diretamente no mapa relacionados a pontos de interesse.
 
 - **Métricas do Veículo**. Este menu abre as *[configurações do plugin Métricas do Veículo](../plugins/vehicle-metrics.md#scanner-settings)*. Ele permite conectar um scanner OBD-II ao OsmAnd.
 
@@ -595,13 +601,13 @@ Os plugins desbloqueiam recursos adicionais do aplicativo e podem ser [pagos ou 
 
 <TabItem value="android" label="Android">
 
-![Profiles Actions Settings Android](@site/static/img/personal/profiles/profile_actions_settings_android.png)  
+![Ações de Configurações de Perfis Android](@site/static/img/personal/profiles/profile_actions_settings_android.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Profiles Actions Settings iOS](@site/static/img/personal/profiles/profile_actions_settings_ios.png)  
+![Ações de Configurações de Perfis iOS](@site/static/img/personal/profiles/profile_actions_settings_ios.png)  
 
 </TabItem>
 
