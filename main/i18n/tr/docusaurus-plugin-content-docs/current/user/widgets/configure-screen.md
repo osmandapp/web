@@ -1,5 +1,5 @@
 ---
-source-hash: 26310b5387d94c669aae27cba7406330850ca09a7b6238073df255b366a97c99
+source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
 sidebar_position: 1
 title: Ekranı Yapılandır
 ---
@@ -26,7 +26,7 @@ OsmAnd'daki **Ekranı Yapılandır** menüsü, birden çok panelde widget'lar, d
 - Widget'ları panellerde (üst, alt, sol, sağ, orta) düzenleyin.
 - Yan panellerde birden çok **sayfa** oluşturun, widget'ların boyutunu seçin.
 - Satır yüksekliğini seçin ve widget simgelerini açıp kapatın.
-- Android'de [widget paneli görünümünü](#widget-panel-appearance) özelleştirin.
+- [Widget paneli görünümünü](#widget-panel-appearance) özelleştirin.
 
 Tüm widget'lar [profile bağımlıdır](../personal/profiles.md) — her profilin kendi düzeni, sırası, görünürlüğü ve ayarları vardır.
 
@@ -45,7 +45,7 @@ Tüm widget'lar [profile bağımlıdır](../personal/profiles.md) — her profil
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
-![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_ios_1.png)  
+![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_ios.webp)  
 
 </TabItem>
 
@@ -361,11 +361,27 @@ Bu ayarlar yalnızca seçilen widget için geçerlidir.
     - *Simgeyi göster* alanında Kapalı konumuna geçin.
 
 
-## Widget Paneli Görünümü (Yalnızca Android) {#widget-panel-appearance}
+## Widget Paneli Görünümü {#widget-panel-appearance}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_appearance"/>*
 
 ![Widget Paneli Görünümü](@site/static/img/widgets/widget_appearance.webp) ![Widget Paneli Görünümü](@site/static/img/widgets/widget_appearance_2.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_appearance"/>*
+
+![Widget Paneli Görünümü](@site/static/img/widgets/widget_appearance_ios.webp) ![Widget Paneli Görünümü](@site/static/img/widgets/widget_appearance_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 Görünüm ayarları, seçilen paneldeki tüm widget'ların görünümünü özelleştirmenize olanak tanır. Her panelin (*Üst*, *Alt*, *Sol*, *Sağ*) kendi görünüm ayarları vardır.
 
@@ -375,13 +391,13 @@ Görünüm ayarları, seçilen paneldeki tüm widget'ların görünümünü öze
 
 3. **Metin rengi**. Birincil widget metninin rengini değiştirir. Kullanılabilir seçenekler: *Varsayılan*, *Otomatik*, *Özel*. **Özel** seçildiğinde, **Gündüz** ve **Gece** modları için ayrı renkler yapılandırabilirsiniz. Seçilen renklerin uygulanmadan önce canlı bir önizlemesi görüntülenir.
 
-:::tip Satın alma
-Özel widget renkleri [ücretli bir özelliktir](../purchases/index.md).  
-:::
-
 4. **İkincil metin rengi**. Widget adlarının ve birimlerinin rengini değiştirir. Kullanılabilir seçenekler: *Varsayılan*, *Otomatik*, *Özel*.
 
 5. **Arka plan rengi**. Seçilen paneldeki widget'ların arka plan rengini değiştirir. Kullanılabilir seçenekler: *Varsayılan*, *Saydam*, *Özel*.
+
+:::tip Satın alma
+Özel arka plan rengi [ücretli bir özelliktir](../purchases/index.md).  
+:::
 
 6. **Önizleme**. Önizleme alanı, widget'ların şu anda seçilen görünüm ayarlarıyla nasıl görüneceğini gösterir.
 
@@ -390,6 +406,11 @@ Görünüm ayarları, seçilen paneldeki tüm widget'ların görünümünü öze
     - Sağ üst köşedeki ⋮ menüsüne dokunun.
     - Kopyala öğesini seçin.
     - Aşağıdaki seçeneklerden birini seçin: *Başka bir profil* veya *Diğer panellerden biri*.
+
+8. **Varsayılana sıfırla**. Seçilen panelin tüm görünüm ayarlarını varsayılan değerlerine döndürür.
+
+    - *Android*. Sağ üst köşedeki sıfırlama simgesine dokunun.
+    - *iOS*. Ekranın altındaki *Varsayılana sıfırla*'ya dokunun ve işlemi onaylayın.
 
 
 ## Panelleri Özelleştirme {#panels-customization}
@@ -493,7 +514,11 @@ OsmAnd, aynı widget'ın birden çok örneğini farklı panellere veya sayfalara
 
 ## Harita Ekranı Düzeni {#map-screen-layout}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">  
+
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*
 
 ![Harita Ekranı Düzeni](@site/static/img/widgets/map_screen_layout_1.png) ![Harita Ekranı Düzeni](@site/static/img/widgets/map_screen_layout_2.png)
 
@@ -501,11 +526,29 @@ OsmAnd, aynı widget'ın birden çok örneğini farklı panellere veya sayfalara
 
 Harita ekranı düzeni ayarlarını Ekranı Yapılandır menüsünden açabilirsiniz, doğrudan ekran eylemlerinden veya üç nokta menüsü aracılığıyla.
 
-### Tek ve Ayrı Düzenler {#single-and-separate-layouts}
+</TabItem>
 
-![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_single.png) ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_separate.png)
+<TabItem value="ios" label="iOS"> 
+
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/>*
+
+![Harita Ekranı Düzeni](@site/static/img/widgets/map_screen_layout_ios.webp) ![Harita Ekranı Düzeni](@site/static/img/widgets/map_screen_layout_ios_2.webp) 
+
+Harita ekranı düzeni ayarları, widget panellerinin harita ekranında **<Translate ios="true" ids="map_orientation_portrait"/>** ve **<Translate ios="true" ids="map_orientation_landscape"/>** yönelimlerinde nasıl düzenleneceğini kontrol etmenize olanak tanır. Yönelimlerin ekran öğelerini nasıl paylaşacağını seçmek için **⋮**'ye dokunun ve **<Translate ios="true" ids="screen_elements"/>**'i seçin.
+
+</TabItem>
+
+</Tabs>
+
+### Tek ve Ayrı Düzenler / Ekran Öğeleri {#single-and-separate-layouts}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → ⋮ → <Translate android="true" ids="map_screen_layout"/>*
+
+![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_single.png) ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_separate.png)
 
 OsmAnd, harita ekranı için iki düzen modu destekler:
 - **<Translate android="true" ids="single_layout"/>** – tüm ekran yönelimleri için aynı widget düzenini kullanır. Bu seçenek varsayılan olarak seçilidir.
@@ -513,7 +556,33 @@ OsmAnd, harita ekranı için iki düzen modu destekler:
 
 Ayrı düzenler etkinleştirildiğinde, bir yönelimde yapılan değişiklikler diğerini etkilemez. Bu, portre ve yatay kullanım için harita ekranını farklı optimize etmek istiyorsanız kullanışlıdır.
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → ⋮ → <Translate ios="true" ids="screen_elements"/>*
+
+![Harita Ekranı Düzeni](@site/static/img/widgets/screen_shared.webp) ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_independent.webp)
+
+**<Translate ios="true" ids="screen_elements"/>** ayarı, **<Translate ios="true" ids="map_orientation_portrait"/>** ve **<Translate ios="true" ids="map_orientation_landscape"/>** yönelimlerinin aynı ekran öğelerini mi yoksa bağımsız kümeleri mi kullanacağını belirler:
+
+- **<Translate ios="true" ids="screen_elements_shared"/>** – Yatay, Portre ile aynı ekran öğelerini kullanır. Bir yönelimdeki değişiklikler her ikisine de uygulanır. Bu seçenek varsayılan olarak seçilidir.
+- **<Translate ios="true" ids="screen_elements_independent"/>** – Portre ve Yatay yönelimlerin bağımsız ekran öğeleri kümeleri vardır. Bir yönelimde yapılan değişiklikler diğerini etkilemez.
+
+Seçilen seçeneği uygulamak için **✓**'ya dokunun.
+
+**<Translate ios="true" ids="screen_elements_independent"/>** seçildiğinde, widget panelleri ve widget paneli görünümü her yönelim için ayrı yapılandırılır.
+
+</TabItem>
+
+</Tabs>
+
+
 ### Portre ve Yatay Sekmeler {#portrait-and-landscape-tabs}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_tabs.png)
 
@@ -527,7 +596,39 @@ Yalnızca widget listesi kopyalanır ve işlem aynı profil içinde uygulanır.
 
 ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_portrait.png) ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_landscape.png)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_landscape.webp)
+
+**<Translate ios="true" ids="map_orientation_portrait"/>** ve **<Translate ios="true" ids="map_orientation_landscape"/>** sekmeleri, **<Translate ios="true" ids="layer_map_appearance"/>** menüsünün üstünde her zaman kullanılabilir. Her sekme, ilgili ekran yönelimi için ayarları gösterir. **<Translate ios="true" ids="screen_elements"/>** **<Translate ios="true" ids="screen_elements_independent"/>** olarak ayarlandığında, menü cihazın geçerli yönelimine ait sekmede açılır. Aksi halde Portre sekmesinde açılır.
+
+**<Translate ios="true" ids="screen_elements"/>** **<Translate ios="true" ids="screen_elements_shared"/>** olarak ayarlandığında, Yatay sekmesi şunları gösterir:
+
+- **<Translate ios="true" ids="screen_elements"/>** kartı – geçerli modu açıklar. Ekran öğeleri ayarlarını açmak için **<Translate ios="true" ids="switch_to_independent"/>**'a dokunun.
+- **<Translate ios="true" ids="panels_layout"/>** ve **<Translate ios="true" ids="shared_string_appearance"/>** – Yatay yönelimi için ayarlar.
+
+Widget panelleri, düğmeler ve diğer ayarlar Portre sekmesinde yapılandırılır ve her iki yönelime de uygulanır.
+
+**<Translate ios="true" ids="screen_elements"/>** **<Translate ios="true" ids="screen_elements_independent"/>** olarak ayarlandığında, bir panelin widget listesini diğer yönelimden kopyalayabilirsiniz. Widget panelini açın, **⋮**'ye dokunun ve şunlardan birini seçin:
+
+- **<Translate ios="true" ids="copy_from_landscape_layout"/>** – Portre sekmesinde kullanılabilir. Panelin widget listesini Yatay düzeninden kopyalar.
+- **<Translate ios="true" ids="copy_from_portrait_layout"/>** – Yatay sekmesinde kullanılabilir. Panelin widget listesini Portre düzeninden kopyalar.
+
+Yalnızca widget listesi kopyalanır ve işlem aynı profil içinde uygulanır.
+
+</TabItem>
+
+</Tabs>
+
 ### Paneller Düzeni {#panels-layout}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config,panels_layout"/>*
 
 ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_wide.png) ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_compact.png)
 
@@ -540,6 +641,27 @@ Yalnızca widget listesi kopyalanır ve işlem aynı profil içinde uygulanır.
 - **<Translate android="true" ids="panels_layout_compact"/>** – üst ve alt paneller yan paneller ve harita düğmeleri arasında sığar.
 
 Paneller düzeni, Portre ve Yatay yönelimler için bağımsız olarak yapılandırılabilir, farklı ekran boyutlarına ve yönelimlere daha iyi uyum sağlar.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,panels_layout"/>*
+
+![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_wide.webp) ![Harita Ekranı Düzeni](@site/static/img/widgets/screen_layout_compact.webp)
+
+**<Translate ios="true" ids="panels_layout"/>** ayarı, üst ve alt widget panellerinin nasıl görüntüleneceğini kontrol eder. İki mod arasında seçim yapabilirsiniz:
+
+- **<Translate ios="true" ids="panels_layout_wide"/>** – üst ve alt paneller ekranın tam genişliğini kaplar. Bu seçenek varsayılan olarak seçilidir.
+- **<Translate ios="true" ids="panels_layout_compact"/>** – üst ve alt paneller yan paneller ve harita düğmeleri arasında sığar.
+
+Önizleme, geçerli yönelim için seçilen modu gösterir. Seçilen modu uygulamak için **✓**'ya dokunun.
+
+Paneller düzeni, hem **<Translate ios="true" ids="screen_elements_shared"/>** hem de **<Translate ios="true" ids="screen_elements_independent"/>** ekran öğeleriyle **<Translate ios="true" ids="map_orientation_portrait"/>** ve **<Translate ios="true" ids="map_orientation_landscape"/>** sekmelerinde ayrı ayrı yapılandırılır.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Düğmeler {#buttons}

@@ -1,5 +1,5 @@
 ---
-source-hash: 804ba145e63b29075a1cef3ed702f61c360a6aa3e9bf4ee2ca0ecd259ef4f39b
+source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
 sidebar_position: 17
 title:  Gezi Kaydı
 ---
@@ -268,7 +268,7 @@ Gezilerinizi izlemeye başlamadan önce, en iyi performans için **Gezi Kaydı e
 
 <TabItem value="android" label="Android">  
 
-![Android'de Gezi kaydını yapılandırma](@site/static/img/plugins/trip-recording/recording_sett_1_andr.png)  ![Android'de Gezi kaydını yapılandırma](@site/static/img/plugins/trip-recording/recording_sett_3_andr.png)
+![Android'de Gezi kaydını yapılandırma](@site/static/img/plugins/trip-recording/recording_sett_1_andr.png)  ![Android'de Gezi kaydını yapılandırma](@site/static/img/plugins/trip-recording/recording_sett_3_andr.webp)
 
 </TabItem>
 
@@ -296,7 +296,7 @@ Gezilerinizi izlemeye başlamadan önce, en iyi performans için **Gezi Kaydı e
 | **Harici sensörler** <br/> *Eklentinin etkinleştirilmesi gerekir* | *<Translate android="true" ids="map_widget_ant_heart_rate"/>* veya *<Translate android="true" ids="map_widget_ant_bicycle_speed"/>* gibi [harici sensörlerden](../plugins/external-sensors.md#trip-recording) gelen veriler GPX dosyasına kaydedilir. *Mesafe* verileri Android veya iOS'ta kaydedilmez. Yalnızca [Harici Sensörler eklentisi](../plugins/external-sensors.md) etkinleştirildiğinde görüntülenir. |
 | **Araç Metrikleri** <br/> *Eklentinin etkinleştirilmesi gerekir* | [OBD-II tarayıcısından](../plugins/vehicle-metrics.md#trip-recording) gelen veriler GPX dosyasına kaydedilir. Yalnızca [Araç Metrikleri eklentisi](../plugins/vehicle-metrics.md) etkinleştirildiğinde görüntülenir.<br />*Not*: Listeden GPX dosyasına hangi metriklerin kaydedileceğini ekleyebilirsiniz: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Parkur depolama klasörü** (*Android*) | *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* sekmesinde kaydedilen parkurların nerede depolanacağını tanımlar. Seçenekler arasında tüm parkurları Rec klasöründe depolamak veya bunları Rec/yyyyy-mm gibi aylara göre düzenlemek bulunur. |
-| **Bildirim** | Gezileri kaydetmeye başlamanıza olanak tanıyan cihazın bildirim alanında bir [gezi kaydı](#notifications) sistem bildiriminin görüntülenmesini kontrol eder. |
+| **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Gezileri kaydetmeye başlamanıza olanak tanıyan cihazın bildirim alanında bir [gezi kaydı](#notifications) sistem bildiriminin görüntülenmesini kontrol eder. Varsayılan olarak devre dışıdır. |
 | **Çevrimiçi izleme** (*Android*) | Kaydedilen noktaları belirtilen bir URL'ye göndererek konumunuzun gerçek zamanlı olarak izlenmesine olanak tanır. İzleme aralığı, noktaların ne sıklıkta gönderileceğini belirler ve zaman arabelleği, İnternet bağlantısı olmadığında noktaları depolar.<details><summary>*Açıklama*</summary>Bu seçenek etkinleştirilirse ve parkur kaydı devam ediyorsa, Mesafe/Başlat-Durdur (REC) widget'ı **kırmızı** yerine **yeşil** renge döner ve kaydedilen her noktanın belirtilen bir URL'ye iletildiğini gösterir. **Web adresi** alanı, aşağıdaki parametre formatını kullanarak URL'yi girmenize olanak tanır:<ul><li>`lat={0}`: Enlem</li><li>`lon={1}`: Boylam</li><li>`timestamp={2}`: Zaman damgası (Unix zamanı)</li><li>`hdop={3}`: Yatay doğruluk azaltma</li><li>`altitude={4}`: Rakım</li><li>`speed={5}`: Hız</li><li>`bearing={6}`: Yön (hareket yönü)</li><li>`eta={7}`: Tahmini varış zamanı (Unix zamanı)</li><li>`etfa={8}`: İlk ara noktaya veya bitiş noktasına tahmini süre (Unix zamanı)</li><li>`eda={9}`: Varışa veya bir işaretleyiciye tahmini mesafe (metre cinsinden)</li><li>`edfa={10}`: İlk ara noktaya veya bitiş noktasına tahmini mesafe (metre cinsinden)</li><li>`batproc={11}`: Cihaz pil seviyesi (yüzde)</li></ul>Konum noktalarının ne sıklıkta gönderileceğini belirtmek için **İzleme Aralığı**nı 0 saniyeden 5 dakikaya kadar seçeneklerle ayarlayabilirsiniz. Ayrıca, **Zaman Arabelleği** parametresi, İnternet bağlantısı olmadığında konum noktalarının ne kadar süreyle depolanacağını belirleyerek, bağlantı geri geldiğinde verilerin kaydedilmesini ve iletilmesini sağlar.</details><br />OsmAnd, gönderilmemiş konum noktalarını yalnızca uygulama çalışırken uygulamanın geçici belleğinde depolar. Bu, arabelleğin kalıcı depolamaya yazılmadığı anlamına gelir. Uygulama kapatılırsa, zorla durdurulursa veya cihaz yeniden başlarsa, tüm arabelleğe alınmış noktalar kaybolur.<br />Zaman Arabelleği ayarı, noktaların bellekte ne kadar süre tutulacağını tanımlamaz — yalnızca yükleme anında filtre olarak çalışır. OsmAnd arabelleğe alınmış noktaları göndermeye çalıştığında, her nokta Zaman Arabelleği sınırına karşı kontrol edilir. Seçilen sınırdan (örneğin, 24 saat) eski noktalar yüklenmek yerine kaldırılır. Sonuç olarak, aralıklı olarak seçilen Zaman Arabelleği değerinden eski noktalar içerebilir, ancak bu noktalar yükleme işlemi sırasında atılır. |
 | **Parkurlar** | Parkurların kaydedildiği klasöre hızlı bir referans *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* sekmesi. |
 | **Eklenti ayarlarını varsayılana sıfırla** | Mevcut profil için tüm gezi kaydı ayarlarını varsayılanlarına sıfırlar. |
@@ -320,7 +320,7 @@ Bu özellik, OsmAnd için pil optimizasyon ayarlarını yönetmenize olanak tan�
 
 ![Gezi Kaydı Bildirimi](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
-Eklenti ayarlarında [Bildirim](#recording-settings) etkinleştirilirse, kayıt etkin olduğunda gezi kaydı bildirimleri her zaman sistem bildirim alanında görüntülenecektir. Bu bildirim, kayıt işleminin sistem tarafından kesintiye uğramamasını sağlar ve aktif bir kayıt sırasında devre dışı bırakılamaz.
+Eklenti ayarlarında [<Translate android="true" ids="trip_rec_start_from_notification"/>](#recording-settings) etkinleştirilirse, kayıt etkin olduğunda gezi kaydı bildirimleri her zaman sistem bildirim alanında görüntülenecektir. Bu bildirim, kayıt işleminin sistem tarafından kesintiye uğramamasını sağlar ve aktif bir kayıt sırasında devre dışı bırakılamaz.
 
 - Bildirim alanı, ekranın üstünden aşağı kaydırıldığında açılır ve yukarı kaydırıldığında kapanır. Bu mesajlar, özellikle navigasyon sırasında otomatik kayıt etkinleştirildiğinde, gezi kaydını başlatma/durdurma gibi eylemleri size bildirir.
 - Bildirimler, uygulama ön planda, arka planda çalışıyor veya kapalı olsa bile görünür kalır. Artık gerekli değilse eski bildirimi manuel olarak temizleyebilirsiniz, ancak bu devam eden kaydı durdurmaz.
@@ -330,7 +330,7 @@ Eklenti ayarlarında [Bildirim](#recording-settings) etkinleştirilirse, kayıt 
 Bu davranış, Android tarafından gezi kaydı gibi herhangi bir ön plan hizmetinin size görünür kalması için gereklidir.
 
 - Bildirim kaldırılırsa, Android kaydı otomatik olarak durduracaktır. [Bağımsız günlük kaydını önle](#recording-settings) ayarını kullanabilirsiniz.
-- OsmAnd'daki **Bildirim** ayarı, bildirim çubuğunun aktif bir kayıt olmadığında bir kaydı başlatmak için bir kısayol gösterip göstermediğini etkiler. Aktif bir kayıt sırasında bildirimin görünürlüğünü kontrol etmez.
+- **<Translate android="true" ids="trip_rec_start_from_notification"/>** ayarı, bildirim çubuğunun aktif bir kayıt olmadığında bir kaydı başlatmak için bir kısayol gösterip göstermediğini etkiler. Aktif bir kayıt sırasında bildirimin görünürlüğünü kontrol etmez.
 
 **Ek Android seçenekleri**.
 

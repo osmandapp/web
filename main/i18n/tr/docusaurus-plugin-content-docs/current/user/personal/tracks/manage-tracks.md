@@ -1,5 +1,5 @@
 ---
-source-hash: 21a646047bc3c8d5503776f8551f9275bc2e25b9c61f75a0006ab1cd26152e14
+source-hash: 0a04e7c5b81da2f4a24b1d70406494efb02bf28fb32a1d087fb5772ae29bca04
 sidebar_position: 2
 title:  İzleri Yönet
 ---
@@ -74,6 +74,10 @@ OsmAnd'e aşağıdaki yollarla iz ekleyebilirsiniz:
 
 ![İzlerle Yerlerim Android](@site/static/img/personal/tracks/view_all_tracks_andr.png)
 
+Kaydedilen, oluşturulan veya içe aktarılan tüm izler, *İzler* sekmesindeki [Yerlerim](../../personal/myplaces.md) klasöründe otomatik olarak görüntülenir. Bunlar klasöre göre düzenlenir veya altlarında bir listede görüntülenir.
+
+Listedeki her iz, ikinci satırda üst klasör adını `|` ile ayrılmış şekilde görüntüler (örneğin, `Hiking | Tracks`), böylece izin nerede saklandığını belirlemek daha kolay olur. Bu, [Arama](#search), [Akıllı Klasörler](../../personal/tracks/smart-folder.md) ve [Haritayı Yapılandır → İzler](../../map/tracks/index.md#configure-map) içinde geçerlidir.
+
 </TabItem>
 
 <TabItem value="ios" label="iOS">
@@ -82,13 +86,15 @@ OsmAnd'e aşağıdaki yollarla iz ekleyebilirsiniz:
 
 ![İzlerle Yerlerim iOS](@site/static/img/personal/tracks/my_places_tracks_menu_1_ios.webp)
 
-</TabItem>
-
-</Tabs>
-
 Kaydedilen, oluşturulan veya içe aktarılan tüm izler, *İzler* sekmesindeki [Yerlerim](../../personal/myplaces.md) klasöründe otomatik olarak görüntülenir. Bunlar klasöre göre düzenlenir veya altlarında bir listede görüntülenir.
 
 Listedeki her iz, ikinci satırda üst klasör adını `|` ile ayrılmış şekilde görüntüler (örneğin, `Hiking | Tracks`), böylece izin nerede saklandığını belirlemek daha kolay olur. Bu, [Arama](#search), [Akıllı Klasörler](../../personal/tracks/smart-folder.md) ve [Haritayı Yapılandır → İzler](../../map/tracks/index.md#configure-map) içinde geçerlidir.
+
+**Not:** OsmAnd iz istatistiklerini hesaplarken, örneğin aynı anda çok sayıda iz eklendikten sonra, listenin en üstünde ilerleme halkası olan *<Translate ios="true" ids="tracks_stats_are_being_calculated"/>* satırı gösterilir. Tüm izler hemen listelenir ve istatistikleri hesaplama ilerledikçe görünür. Hesaplama sırasında herhangi bir izi açabilir, yeniden adlandırabilir, taşıyabilir, paylaşabilir veya silebilirsiniz. Tüm istatistikler hesaplandığında satır kaybolur.
+
+</TabItem>
+
+</Tabs>
 
 
 ### İz Menüsü {#track-menu}
@@ -217,13 +223,13 @@ Seçiminizi yaptıktan sonra aşağıdaki adımlar sağlanır:
 
 <TabItem value="android" label="Android">
 
-![Yerlerim iz sıralama işlevi Android](@site/static/img/personal/tracks/my_places_tracks_sort_by_andr.png)  
+![Yerlerim iz sıralama işlevi Android](@site/static/img/personal/tracks/my_places_tracks_sort_by_andr.webp)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Yerlerim iz sıralama işlevi iOS](@site/static/img/personal/tracks/my_places_tracks_sort_by_2_ios.webp)
+![Yerlerim iz sıralama işlevi iOS](@site/static/img/personal/tracks/my_places_tracks_sort_by_3_ios.webp)
 
 </TabItem>
 
@@ -233,7 +239,8 @@ OsmAnd, izlerinizi sıralamanın kolay bir yolunu sunarak, geniş bir koleksiyon
 
 ***Sıralama seçenekleri:***
 
-- **En Yakın** — Mevcut konumunuza en yakın izleri gösterir.
+- **Mevcut konuma en yakın** — Mevcut konumunuza en yakın izleri gösterir.
+- **Harita merkezine en yakın** — Mevcut harita merkezine en yakın izleri gösterir. Her iz, harita merkezinden başlayarak mesafeyi ve turuncu bir yön okunu görüntüler.
 - **Son Değiştirilen** — İzleri en son değiştirilme tarihlerine göre sıralar.
 - **Ad: A - Z** — İzleri A'dan Z'ye alfabetik olarak düzenler.
 - **Ad: Z - A** — İzleri Z'den A'ya alfabetik olarak düzenler.
@@ -311,7 +318,7 @@ Klasör alanındaki *üç nokta menüsüne* dokunarak klasör menüsünü **aç�
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_tracks"/> sekmesi*
 
-![İzlerle Yerlerim Android](@site/static/img/personal/tracks/dashboard_andr.png)
+![İzlerle Yerlerim Android](@site/static/img/personal/tracks/dashboard_andr.webp)
 
 </TabItem>
 
@@ -325,14 +332,14 @@ Klasör alanındaki *üç nokta menüsüne* dokunarak klasör menüsünü **aç�
 
 </Tabs>
 
-*İzler* sekmesindeki listenin altında ve **her bir klasörünüzdeki** izler listesinin altında, seçilen klasördeki izler için genel özet istatistiklerini görüntülemenizi sağlayan bir bilgi bölümü bulunur. Tüm değerler seçtiğiniz [birimlerde](../../personal/profiles.md#units--formats) görüntülenir.
+*İzler* sekmesindeki listenin altında ve bir klasördeki izler listesinin altında, seçilen klasördeki izler için genel özet istatistiklerini görüntülemenizi sağlayan bir bilgi bölümü bulunur. Android'de bu bölüm yalnızca klasör veya alt klasörleri en az bir iz içerdiğinde gösterilir. Tüm değerler seçtiğiniz [birimlerde](../../personal/profiles.md#units--formats) görüntülenir.
 
 - Klasördeki **İz** sayısı — Seçilen klasörde bulunan iz sayısını görüntüler.
 - **Mesafeler** toplamı — Seçilen klasördeki tüm izlerin toplam uzunluğu, seçtiğiniz birimlerde ölçülerek görüntülenir.
 - **Yokuşlar** toplamı — Veriler, seçilen klasördeki tüm izlerdeki toplam dikey yükselişi gösterir.
 - **Yokuş aşağılar** toplamı — Bu parametre, seçilen klasördeki tüm izlerdeki dikey inişlerin toplamıdır.
 - **Süre** zamanı toplamı — Bu, seçilen klasördeki tüm izleri tamamlamak için geçen toplam süreyi görüntüler.
-- İndirilen dosyaların toplam **Boyutu** MB cinsinde — Megabayt cinsinden toplam indirilen dosya boyutu, seçilen klasördeki tüm izlerin cihazınızda ne kadar yer kapladığını gösterir.
+- Toplam **Boyut** — Seçilen klasördeki tüm iz dosyalarının toplam boyutu; bunların cihazınızda ne kadar yer kapladığını gösterir.
 
 
 ### Klasör Eylemleri {#folder-actions}

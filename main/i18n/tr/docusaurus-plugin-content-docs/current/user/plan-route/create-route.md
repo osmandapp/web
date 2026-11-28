@@ -1,5 +1,5 @@
 ---
-source-hash: 0c391d35a3129ebecc88e3b06164672e3d2eb1e956124269d90ae604b5ee4b32
+source-hash: 2a64e0aeff55cd96db9ba2213903853f49b98bb5accbd0b25bd10e61fe1c29aa
 sidebar_position: 1
 title: Rota Planla
 ---
@@ -17,21 +17,27 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Genel Bakış {#overview}
 
-**Rota Planla** (*Menü → Rota Planla*) aracı, OsmAnd uygulamasının güçlü bir özelliğidir. Bu araç, GPX izleri olarak [yeni rotalar oluşturmanıza](#create-new-route), zaten kaydedilmiş izlere [yeni segmentler eklemenize ve düzenlemenize](#segments), harita üzerinde [mesafeleri ölçmenize](#distance-measurement) ve farklı navigasyon profilleri kullanarak [iz](#attach-track-to-roads) segmentlerini en yakın mevcut yola bağlamanıza olanak tanır. Özellik, *çevrimdışı modda* çalışmak üzere tasarlanmıştır.
-
-Bir rota, belirtilen noktalar arasındaki bir dizi segmentten oluşur. Segmentler düz çizgiler veya seçilen profile uyarlanmış rotalar olabilir. Rota, daha sonra içe aktarma, düzenleme ve [navigasyon](../navigation/setup/gpx-navigation.md) için GPX olarak kaydedilebilir.
-
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
 ![Rota planla android](@site/static/img/plan-route/plan_route_overview_andr.png)
 
+**Rota Planla** (*Menü → Rota Planla*) aracı, OsmAnd uygulamasının güçlü bir özelliğidir. Bu araç, GPX izleri olarak [yeni rotalar oluşturmanıza](#create-new-route), zaten kaydedilmiş izlere [yeni segmentler eklemenize ve düzenlemenize](#segments), harita üzerinde [mesafeleri ölçmenize](#distance-measurement) ve farklı navigasyon profilleri kullanarak [iz](#attach-track-to-roads) segmentlerini en yakın mevcut yola bağlamanıza olanak tanır. Özellik, *çevrimdışı modda* çalışmak üzere tasarlanmıştır.
+
+Bir rota, belirtilen noktalar arasındaki bir dizi segmentten oluşur. Segmentler düz çizgiler veya seçilen profile uyarlanmış rotalar olabilir. Rota, daha sonra içe aktarma, düzenleme ve [navigasyon](../navigation/setup/gpx-navigation.md) için GPX olarak kaydedilebilir.
+
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
 ![Rota planla ios](@site/static/img/plan-route/plan_route_overview_ios.webp)
+
+**Rota Planla** (*Menü → Rota Planla*) aracı, OsmAnd uygulamasının güçlü bir özelliğidir. Bu araç, GPX izleri olarak [yeni rotalar oluşturmanıza](#create-new-route), zaten kaydedilmiş izlere [yeni segmentler eklemenize ve düzenlemenize](#segments), harita üzerinde [mesafeleri ölçmenize](#distance-measurement) ve farklı navigasyon profilleri kullanarak [iz](#attach-track-to-roads) segmentlerini en yakın mevcut yola bağlamanıza olanak tanır. Özellik, *çevrimdışı modda* çalışmak üzere tasarlanmıştır.
+
+Bir rota, belirtilen noktalar arasındaki bir dizi segmentten oluşur. Segmentler düz çizgiler veya seçilen profile uyarlanmış rotalar olabilir. Rota, daha sonra içe aktarma, düzenleme ve [navigasyon](../navigation/setup/gpx-navigation.md) için GPX olarak kaydedilebilir.
+
+**Not:** iPad'de ve Mac'te ve yatay yönlendirmedeki iPhone'da *Rota Planla* paneli ekranın sol tarafında tam yükseklikte açılır; *+ İÇN*, *Geri al*, *Yinele* ve *Rota +* düğmeleri haritada bulunur. Dikey yönlendirmedeki iPhone'da ve Split View veya Slide Over gibi dar iPad pencerelerinde panel ekranın altında açılır.
 
 </TabItem>
 
@@ -207,7 +213,7 @@ Ayrıca, bir POI veya Favoriye dokunarak bağlam menüsünü açıp ardından *N
 
 ![Rota planla ios](@site/static/img/plan-route/plan_route_points_list_ios.webp)
 
-Bir mesafeyi ölçmek veya bir gezi planlamak için, *İşaretçi* konumuna tek tek noktalar ekleyin ve *Rota +* düğmesine dokunun. Aşağıdaki **noktalar listesine** erişerek noktaları yeniden sıralayabilir, silebilir veya belirli bir [nokta bağlam menüsüne](#point-context-menu) erişebilirsiniz.
+Bir mesafeyi ölçmek veya bir gezi planlamak için, *İşaretçi* konumuna tek tek noktalar ekleyin ve *Rota +* düğmesine dokunun. *Rota Planla* panelindeki **noktalar listesine** erişerek noktaları yeniden sıralayabilir, silebilir veya belirli bir [nokta bağlam menüsüne](#point-context-menu) erişebilirsiniz. Bir nokta yalnızca kendi [bölümü](#multimodal-routes) içinde, yani aynı rota türüyle ulaşılan noktalar arasında sürüklenebilir.
 
 </TabItem>
 
@@ -308,11 +314,11 @@ Rota sekmesinde her segment, rota türü ve mesafesiyle birlikte görüntülenir
 Bir segmenti üç nokta menüsünü kullanarak yönetebilirsiniz:
 - **Rota türünü değiştir** — tek rota türüne sahip bir segment için kullanılabilir. Farklı bir rota türü seçebileceğiniz *Noktalar arası rota* öğesini açar.
 - **Tek rota türü ayarla** — bir segment farklı rota türlerine sahip birden fazla bölüm içerdiğinde kullanılabilir. Segment için tek bir rota türü uygulayabileceğiniz *Noktalar arası rota* öğesini açar. Segmentin tamamı seçilen yönlendirme türü kullanılarak yeniden hesaplanır.
-- **Sırala** — rota noktalarını el ile yeniden sıralayın veya toplam seyahat mesafesini en aza indirmek için Kapıdan kapıya sırala seçeneğini kullanın.
+- **Sırala** — rota noktalarını el ile yeniden sıralayın veya toplam seyahat mesafesini en aza indirmek için Kapıdan kapıya sırala seçeneğini kullanın. Birden fazla bölümü olan bir segmentte noktalar her bölüm içinde sıralanır.
 - **Farklı kaydet** — segmenti ayrı bir dosya olarak kaydedin.
 - **Segmenti sil** — segmenti silin.
 
-Yeni bağlantısız bir segment oluşturmak için Rota sekmesinin altındaki *Yeni segment başlat* öğesine dokunun. Geçerli segmenti farklı bir yönlendirme türüyle sürdürmek için son segmentin altındaki *Farklı bir türle devam et* öğesine dokunun, ardından sonraki bölüm için bir yönlendirme türü seçin.
+Yeni bağlantısız bir segment oluşturmak için Rota sekmesinin altındaki *Yeni segment başlat* öğesine dokunun. Geçerli segmenti farklı bir yönlendirme türüyle sürdürmek için son segmentin altındaki *Farklı bir türle devam et* öğesine dokunun, ardından sonraki bölüm için bir yönlendirme türü seçin. Seçilen tür bu satırda *Sonraki: …* olarak gösterilir ve yeni bölüm, eklediğiniz bir sonraki noktayla başlar.
 
 Bir segment, farklı bölümlerinde farklı rota türleri kullanıldığında [bölümlere](#multimodal-routes) ayrılabilir. Her bölüm kendi rota türünü ve mesafesini gösterir.
 

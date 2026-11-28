@@ -1,5 +1,5 @@
 ---
-source-hash: b9d29f72bcf2d43d5cc26838609d63efd31b5183a4de6ef652bd49117b2c1149
+source-hash: c35b48b75c008612b036302e055181306b64e216afa3939f782a05d93c7ed8f5
 sidebar_position: 7
 sidebar_label: Parkur Analizörü
 title: Parkur Analizörü
@@ -24,7 +24,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ## Nasıl Kullanılır {#how-to-use}
 
 1. OsmAnd Web Harita Portalı'nda OsmAnd Pro hesabınıza [giriş yapın](./web-cloud.md#login). Parkurlarınız [OsmAnd Cloud](./web-cloud.md#cloud-sync) ile senkronize edilmiş olmalıdır.
-2. *Menü → Parkur analizörü* (anahtar simgesi) seçeneğini açın.
+2. *Menü → Parkur analizörü* (büyüteçli grafik simgesi) seçeneğini açın.
 3. **Parkurları seç** panelinde **Tüm parkurlar**'i veya yalnızca ihtiyacınız olan klasörleri seçin.
 4. Haritaya sağ tıklayın ve **A Noktası**'nı seçin. İki nokta arasındaki bir segmenti analiz etmek için ayrıca **B Noktası**'nı de ayarlayın.
 5. Bulunan segmentlerin listesini inceleyin, [sıralayın ve hangi parametrelerin gösterileceğini seçin](#sorting-and-visible-parameters).
@@ -40,7 +40,7 @@ Analizör eşleşen segmentleri bulduktan sonra, sonuçlar bir liste olarak gös
 Mevcut parametreler şunları içerir:
 
 - Maks. hız, Ort. hız ve Min. hız.
-- Maks. yükseklik, Ort. yükseklik ve Min. yükseklik.
+- Maks. rakım, Ort. rakım ve Min. rakım.
 - Yokuş yukarı ve Yokuş aşağı.
 - Tarih.
 - Zaman aralığı, Başlangıç saati, Bitiş saati, Süre ve Hareket süresi.

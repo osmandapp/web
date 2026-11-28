@@ -100,7 +100,7 @@ Parkurlar yalnızca Akıllı Klasör yapılandırması web'de destekleniyorsa g�
 
 Akıllı Klasör senkronizasyonu, platforma ve senkronizasyon yapılandırmasına bağlı olarak değişebilir. En tutarlı sonuçlar için, tüm cihazlarda Cloud senkronizasyonunun etkin ve güncel olduğundan emin olun.
 
-Üç nokta menüsünde (⋮), Akıllı Klasörü OBF koleksiyonu olarak indirebilir, klasörü yeniden adlandırabilir veya silebilirsiniz.
+Üç nokta menüsü (⋮), Akıllı Klasör için ek eylemler sunar. Klasörü *OSF olarak indir*, *OBF koleksiyonu olarak indir*, *Yeniden adlandır* veya *Sil* seçenekleriyle yönetebilirsiniz.
 
 ![Akıllı Klasörler](@site/static/img/web/smart_folder_new.png) ![Akıllı Klasörler](@site/static/img/web/smart_folder_menu_new.png)
 

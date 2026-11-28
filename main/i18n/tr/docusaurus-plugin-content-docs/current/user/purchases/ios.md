@@ -1,5 +1,5 @@
 ---
-source-hash: 128c6a3c0461bcc75584d56b095a0ae9e2c8bab17befa8ebaf8ed344af899b90
+source-hash: fd62270946384571ddb0174dfd6f8910f5b39a06592a0da455d7339a651cd91e
 sidebar_position: 2
 title:  iOS Satın Almaları
 ---
@@ -98,7 +98,6 @@ Listede, ABD ve Avrupa bölgesi için OsmAnd ürün fiyatları hakkında bilgile
 | [Harita indirmeleri](../start-with/download-maps.md) |  <details><summary>**5 harita indirme** <br /> (harita güncellemesi indirme olarak sayılır):</summary> <br /> - Harita indirme veya güncelleme, yalnızca bir ülke (bölge) haritasının indirilmesi-güncellenmesi anlamına gelir.<br /> - **Dünya genel haritası**, **Dünya yükseklik düzeltmesi**, **Harita yazı tipleri** ve **Sesli komutlar** 5 indirme imkanı olarak sayılmaz.</details> | ✔ | ✔ |
 | [Aylık harita güncellemeleri](../personal/maps-resources.md#updates-menu) |  <details><summary>**Ayda bir kez** <br /> (2 gün gecikmeyle):</summary> * 5 indirme ile sınırlıdır (harita güncellemesi indirme olarak sayılır) </details> |  ✔ | ✔ |
 | [Saatlik harita güncellemeleri](../personal/maps-resources.md#live-updates)<br/>Canlı güncellemeler (1 saat gecikme) - [**](#-map-updates) | **-** | **-**| ✔ |
-| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [3D Rölyef](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Topografya verileri](../plugins/topography.md#overview)<br/>(Kontur çizgileri ve Arazi) | **-** | ✔ | ✔ |
 | [Koordinat Izgara — Renk Özelleştirme](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -110,7 +109,9 @@ Listede, ABD ve Avrupa bölgesi için OsmAnd ürün fiyatları hakkında bilgile
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Gözlem Planlaması](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Etkileşimli AR Modu](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Çevrimdışı Gökyüzü Haritası](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
+| [Özel widget arka plan rengi](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Çevrimdışı ve çevrimiçi navigasyon](../navigation/index.md)<br/>adım adım yol tarifleriyle | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Çevrimdışı anında arama](../search/index.md) | ✔ | ✔ | ✔ |
 | [Gezi kaydı](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX izlerini dışa aktar](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

@@ -1,5 +1,5 @@
 ---
-source-hash: 472be5fc6c10b891a9754cdb8b5b1ca64022989917b9172be3a1d85fcf65e66f
+source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
 sidebar_position: 9
 title:  Android Auto
 ios: false
@@ -17,10 +17,6 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Genel Bakış {#overview}
-
-:::tip Satın Alma
-Android Auto, [ücretli bir özelliktir](../purchases/index.md).  
-:::
 
 ![Android Auto ekranı](@site/static/img/navigation/auto-car/android_auto_overview.png)  
 
@@ -79,8 +75,6 @@ OsmAnd'ın *Android Auto*'da çalışması için Android cihazınızı araç mul
 
 - Tüm araçlar cihaz bağlantı özelliğini desteklemez. *Android Auto* için [uyumluluk listesini](https://www.android.com/auto/compatibility/#compatibility-vehicles) kontrol edin.  
 
-- Uygulamanın **ücretli sürümünü** satın almanız veya bir [abonelik](../purchases/android.md#free-and-paid-features) almanız gerekir. Mevcut aboneliğinizi buradan kontrol edin *Menü → Ayarlar → Satın Almalar*.  
-
 - *Android Auto*, navigasyon için Profiller listesindeki ilk [OsmAnd Sürüş profili](#profile-first) kullanır. Tercih edilen profili ilk sıraya ayarlayın, *Haritaya Göz At* profili hariç, *Android Auto* tarafından okunmaz. Bunu yapmak için OsmAnd *Menü → Ayarlar → Uygulama profilleri → Profil listesini düzenle* → [**Sürüş**](#profile-first) profilinizi ilk sıraya veya *Haritaya Göz At* profilinden sonra taşıyın.  
 
 - *Android Auto*'nun mobil veri de dahil olmak üzere veri yoğun bir uygulama olduğunu ve sistemin kalitesinin bağlantınızın kalitesine ve İnternet erişim hızınıza bağlı olabileceğini unutmamak önemlidir.
@@ -105,7 +99,7 @@ Cihazınızda araç tipinize karşılık gelen herhangi bir *Sürüş* profili s
 
 ![Android Auto ekranı](@site/static/img/navigation/auto-car/android_auto_landing_screen_1.png)
 
-Önceden ayarlanmış ve eklenmiş [İlgi Çekici Noktaları (POI'ler)](../map/point-layers-on-map.md#points-of-interest-pois), [Favorileri](../personal/favorites.md) veya [İşaretleyicileri](../personal/markers.md) hedef noktası olarak seçebilirsiniz. Ayrıca rota için kaydedilmiş veya indirilmiş bir [İz](../personal/tracks/manage-tracks.md) seçmek, [Ara'yı](../search/index.md) kullanmak veya rota [Geçmişi'nden](../search/search-history.md) bir hedef seçmek veya *Serbest sürüş* yapmak da mümkündür.
+Önceden ayarlanmış ve eklenmiş [İlgi Çekici Noktaları (POI'ler)](../map/point-layers-on-map.md#points-of-interest-pois), [Favorileri](../personal/favorites.md) veya [İşaretleyicileri](../personal/markers.md) hedef noktası olarak seçebilirsiniz. Ayrıca rota için kaydedilmiş veya indirilmiş bir [İz](../personal/tracks/manage-tracks.md) seçmek, [Ara'yı](../search/index.md) kullanmak veya rota [Geçmişi'nden](../search/search-history.md) bir hedef seçmek veya *Serbest sürüş* yapmak da mümkündür. Önceki rotanız ve son hedefleriniz de [Android Auto gösterge panelindeki kartlarda](#dashboard-suggestions) bulunur.
 
 1. Haritada belirli bir konumu bitiş noktası olarak istiyorsanız, listeden uygun nokta kategorisini, [POI'ler](#poi-categories), [Favoriler](#favorites) veya [Harita İşaretleyicileri](#map-markers) öğesini seçin.  
   
@@ -118,7 +112,7 @@ Cihazınızda araç tipinize karşılık gelen herhangi bir *Sürüş* profili s
 
 3. Mevcut arama kategorilerinden bir hedef girmek için [Ara](#search) öğesini seçin.  
 
-4. Belirli bir bitiş noktası olmadan bir yolculuk yapmak için **Serbest sürüş** öğesini seçin.
+4. Belirli bir bitiş noktası olmadan bir yolculuk yapmak için **Serbest sürüş** öğesini seçin. Hesaplanmış bir rota yoksa ve hiçbir kategori seçmezseniz, aracınız 15 saniye boyunca 5 km/saatten hızlı hareket ettikten sonra OsmAnd *Serbest sürüş*'ü otomatik olarak başlatır. Böylece harita, Android Auto'ya yeniden bağlandıktan sonra araç ekranıyla hiç etkileşime girmeden görünür.
 
 :::note
 Sürüş sırasında, seçilen noktalar yaklaştığınızda veya geçtiğinizde [duyurulabilir](#voice-prompts). Sesli bildirimleri ayarlamak için ilgili makaledeki [Sesli komutlar](../navigation/guidance/voice-navigation.md) ayarlarına bakın.
@@ -130,6 +124,28 @@ Sürüş sırasında, seçilen noktalar yaklaştığınızda veya geçtiğinizde
 ![Android Auto](@site/static/img/navigation/auto-car/android_auto_history.png)  
 
 Geçmiş kategorisinde, bitiş noktaları listesinden bir hedef seçebilirsiniz. En yeni olandan başlayarak en son kullanıma göre sıralanırlar. Bu, sık kullanılan rotalara hızlı erişim için uygun olabilir. Bir hedefi nasıl kullanacağınızı veya sileceğinizi öğrenmek için [Arama Geçmişi](../search/search-history.md) makalesini okuyun.  
+
+
+### Gösterge Paneli Önerileri {#dashboard-suggestions}
+
+![Android Auto](@site/static/img/navigation/auto-car/android_auto_dashboard_suggestions.webp)
+
+Navigasyon etkin değilken OsmAnd, Android Auto gösterge panelinde en fazla beş öneri kartı gösterir; böylece uygulama menüsünü açmadan bir rotayı başlatabilirsiniz. Kartlar, [Geçmiş ayarlarında](../search/search-history.md#sort-and-filter) *Navigasyon geçmişi* açıkken kullanılabilir.
+
+- **Önceki rota** — ilk karttır. Son rotanızın başlangıç noktasını, ara noktalarını ve hedefini geri yükler.
+- **Son hedefler** — [Geçmiş](#history)'ten alınan ve en yeniden en eskiye sıralanan sonraki kartlardır. Her kart hedefin adını, adresini veya türünü ve hedef türünün simgesini gösterir.
+
+![Android Auto](@site/static/img/navigation/auto-car/android_auto_card_countdown.webp)
+
+Bir karttan rota başlatmak için:
+
+1. Bir karta dokunun. OsmAnd tam ekran açılır ve rota önizlemesini gösterir.
+2. **Başlat** düğmesi 10'dan geriye sayar ve navigasyon otomatik olarak başlar. Hemen başlamak için **Başlat**'a dokunun.
+3. Önizlemeyi navigasyonu başlatmadan kapatmak için **Geri**'ye dokunun. Geri sayım sırasında başka bir ekran veya uygulama açarsanız geri sayım durur ve navigasyon yalnızca **Başlat**'a dokunduğunuzda başlar.
+
+Rota için indirilmemiş haritalar gerekiyorsa OsmAnd *Eksik haritalar* ekranını gösterir ve navigasyonu başlatmaz.
+
+**Not:** Kartlar navigasyon sırasında gizlenir. Bir karta dokunduktan veya kartları kaydırarak kaldırdıktan sonra Android Auto, bunları bir sonraki navigasyonunuz bittiğinde veya araca yeniden bağlandığınızda tekrar gösterir.
 
 
 ### POI Kategorileri {#poi-categories}
@@ -191,7 +207,7 @@ Bir hedefe rota oluşturmak için OsmAnd uygulamasında mevcut bir izi seçebili
 
 ![Android Auto](@site/static/img/navigation/auto-car/android_auto_search.png)
 
-Ara'ya gitmek, son [hedef geçmişi](#history) listesine hızlı erişim sağlar. [Navigasyon menüsü](../navigation/setup/route-navigation.md#navigation-menu) ile benzer şekilde, bir adres, POI'ler veya koordinatlar gibi tüm OsmAnd hedef yöntemleri toplanır.
+Ara'ya gitmek, son [hedef geçmişi](#history) listesine hızlı erişim sağlar. [Navigasyon menüsü](../navigation/setup/route-navigation.md#navigation-menu) ile benzer şekilde, bir adres, POI'ler veya koordinatlar gibi tüm OsmAnd hedef yöntemleri toplanır. *Önceki rota* öğesi, son rotanızın başlangıç noktasını, ara noktalarını ve hedefini geri yükler. *Navigasyon geçmişi* açıkken gösterilir.
 
 Rota planlaması için haritada gerekli yeri bulmak için mevcut herhangi bir arama kategorisinden Arama aracını kullanabilirsiniz.
 
@@ -305,6 +321,29 @@ Android Auto'dan bağlantı kesildiğinde davranış:
 
 Bu güncelleme ayrıca Android Auto oturumlarının artık doğru şekilde kapandığından emin olur, gereksiz pil kullanımı önler ve navigasyon sona erdiğinde "devam eden gezi" bildirimlerini durdurur.
 
+### Sesli Kontrol {#voice-control}
+
+OsmAnd'ı *Android Auto* ekranında Google Assistant veya Gemini ile sesle kontrol edebilirsiniz. Sesli eylemler hem çevrimiçi hem de çevrimdışı çalışır.
+
+Navigasyon eylemleri:
+
+- *Navigasyonu bitir* — mevcut rotayı durdurur.
+- *Sesli yönlendirmeyi sessize al veya sesini aç* — [sesli komutları](#voice-prompts) kapatır veya açar. *Android Auto* ayarlarındaki *Sesli komutlar* anahtarı buna göre değişir.
+- *Paralı yollardan, otoyollardan veya feribotlardan kaçın ya da izin ver* — navigasyon için kullanılan profilin ilgili rota parametresini değiştirir ve rota yeniden hesaplanır.
+- *Konumuma dön* — haritayı mevcut konumunuza ortalar.
+- *Geri git* — önceki ekrana döner.
+
+Rota bilgisi. Yanıt, *Android Auto* ekranında bir mesaj olarak görünür:
+
+- *Varış zamanı* — tahmini varış zamanı.
+- *Hedefe uzaklık* — kalan mesafe.
+- *Sonraki dönüşe kalan süre veya mesafe* — sonraki dönüşün ne kadar yakın olduğu.
+- *Sonraki dönüş* — bir sonraki manevranın açıklaması.
+- *Hedef* — hedef noktasının adı veya koordinatları.
+- *Mevcut yol* — bulunduğunuz yolun adı.
+
+Rota hesaplanmamışsa OsmAnd, rotanın hesaplanmadığını belirten bir mesaj gösterir. Trafik, uydu görünümü veya yol olaylarını bildirme gibi OsmAnd'da bulunmayan özellikler için yapılan istekler, eylemin desteklenmediğini belirten bir mesaj gösterir.
+
 
 ## Ayarlar {#settings}
 
@@ -337,7 +376,7 @@ Bir ara nokta (sonraki durak) için [**Rota bilgisi**](#next-turn) öğesini etk
 
 *Android Auto* ve OsmAnd, haritayı aydınlatma koşullarına uyacak şekilde ayarlama yeteneği sunar. *Gündüz harita modunda*, renk şeması parlak ve kontrastlı kalır, bu da parlak güneş ışığında bile okunmasını kolaylaştırır. *Gece modunda*, haritalar kararır, bu da sürücünün karanlıkta daha iyi gezinmesine yardımcı olur.  
 
-*Android Auto*'daki OsmAnd'ın, cihazınızdaki OsmAnd uygulamasındaki [harita modu](../map/vector-maps.md#map-mode) seçeneklerinden ayrı, kendi harita modu ayarı vardır. Değiştirmek için *Android Auto (OsmAnd) → Ayarlar düğmesi → Harita modu* öğesine gidin, bir seçenek belirleyin ve *Uygula*'ya dokunun. Harita, *Uygula*'ya dokunduktan sonra seçilen moda geçer. *Uygula*'ya dokunmadan geri okuyla ekrandan çıkarsanız, önceki mod seçili kalır.
+*Android Auto*'daki OsmAnd'ın, cihazınızdaki OsmAnd uygulamasındaki [harita modu](../map/vector-maps.md#map-mode) seçeneklerinden ayrı, kendi harita modu ayarı vardır. Değiştirmek için *Android Auto (OsmAnd) → Ayarlar düğmesi → Harita modu* öğesine gidin ve bir seçenek belirleyin. Seçilen mod hemen uygulanır ve ekran Ayarlar listesine döner.
 
 - Aracınızdan gelen sinyallerden bağımsız olarak harita görüntüsünü değiştirmeden tutmak için *Gündüz* veya *Gece* seçeneğini seçin.
 - Harita görüntüleme modunun aracınızdan gelen sinyallere göre otomatik olarak değişmesini istiyorsanız, *Otomatik* (varsayılan) seçeneğini seçin.  
@@ -347,7 +386,7 @@ Bir ara nokta (sonraki durak) için [**Rota bilgisi**](#next-turn) öğesini etk
 
 ![Android Auto Harita Büyüteci](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-*Harita büyüteci*, *Android Auto* ekranındaki haritanın büyütme oranını değiştirir. Değiştirmek için *Android Auto (OsmAnd) → Ayarlar düğmesi → Harita büyüteci* öğesine gidin, %50 ile %125 arasında bir değer seçin ve *Uygula*'ya dokunun. Geçerli değer, ayarlar listesinde *Harita büyüteci* altında gösterilir.  
+*Harita büyüteci*, *Android Auto* ekranındaki haritanın büyütme oranını değiştirir. Değiştirmek için *Android Auto (OsmAnd) → Ayarlar düğmesi → Harita büyüteci* öğesine gidin, bir değer seçin ve *Uygula*'ya dokunun. Geçerli değer, ayarlar listesinde *Harita büyüteci* altında gösterilir.  
 
 Büyütmenin harita görünümünü nasıl etkilediğini öğrenmek için [Harita büyüteci](../map/vector-maps.md#map-magnifier) bölümüne bakın.
 

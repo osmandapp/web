@@ -1,5 +1,5 @@
 ---
-source-hash: 2adb13c68e6d1304b673a152f725cd4104801bab877937f4358a34e107b72449
+source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
 sidebar_position: 4
 title: Haritayı Yapılandır
 ---
@@ -27,7 +27,7 @@ import Translate from '@site/src/components/Translate.js';
 
 **Topografya** bölümü:  
 
-![Haritayı yapılandır android](@site/static/img/map/configure_map_topography_andr_new.png)  
+![Haritayı yapılandır android](@site/static/img/map/configure_map_topography_andr_new.webp)  
 
 **OpenStreetMap** bölümü:  
 
@@ -47,7 +47,7 @@ import Translate from '@site/src/components/Translate.js';
 
 **Topografya** bölümü:  
 
-![Haritayı yapılandır iOS](@site/static/img/map/configure_map_topography_ios.png)  
+![Haritayı yapılandır iOS](@site/static/img/map/configure_map_topography_ios_new.png)  
 
 **OpenStreetMap** bölümü:  
 
@@ -84,7 +84,7 @@ import Translate from '@site/src/components/Translate.js';
 ## Harita Katmanları {#map-layers}
 
 - [Vektör Harita Katmanı](../map/vector-maps.md) - OpenStreetMap, Kontur çizgileri ve Denizcilik verileri dahil tüm vektör harita bilgilerini görüntüler.
-- [Harita Raster kaynakları](../map/raster-maps.md#layers) - şeffaflık seviyeleri ile alt katman / ana kaynak / üst katman haritası seçmenize olanak tanır.
+- [Harita Raster kaynakları](../map/raster-maps.md#layers) - görünürlük seviyeleri ile alt katman / ana kaynak / üst katman haritası seçmenize olanak tanır.
 - [Arazi](../plugins/topography.md#hillshade-slope-and-altitude-layers) - eğim / gölgelendirme bilgilerini, 3D Rölyefi görüntüler.
 - [3D binalar](../map/vector-maps.md#3d-buildings) - haritada hacimli bina modellerini görüntüler.
 - [İndirilen haritaların sınırları](../map/vector-maps.md#show-borders) - indirilen tüm haritaların sınırlarını ana harita katmanında görüntüler.

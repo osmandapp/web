@@ -1,5 +1,5 @@
 ---
-source-hash: f17497492330ccbdb83e2cb6e939d79cf38266954f5756f1c8b58bc5e4beec12
+source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
 sidebar_position: 2
 title: Haritalar ve Kaynaklar
 ---
@@ -179,7 +179,7 @@ Daha fazla bilgi için [**Özel paket**](../plugins/custom) makalesine bakın.
 
 </Tabs>
 
-**Birden çok bölge haritasından** oluşan ülkeler için, birden çok haritanın toplu yüklemesini kullanabilirsiniz. Bu tür indirme için mevcut haritalar, çift indirme oku simgeleri ve içinde bölge sayısını gösteren bir etiketle (örneğin Eşyükselti çizgileri / Tüm Bölgeler: 10) görüntülenir. Kaç harita indireceğinizi seçebilirsiniz. Toplu yükleme, Standart, Eşyükselti çizgileri, Wikipedia ve Arazi dahil olmak üzere birkaç harita türünü destekler.
+**Birden çok bölge haritasından** oluşan ülkeler için, birden çok haritanın toplu yüklemesini kullanabilirsiniz. Bu tür indirme için mevcut haritalar, çift indirme oku simgeleri ve içinde bölge sayısını gösteren bir etiketle (örneğin Eşyükselti çizgileri / Tüm Bölgeler: 10) görüntülenir. Kaç harita indireceğinizi seçebilirsiniz. Toplu yükleme, Standart, Eşyükselti çizgileri, Wikipedia ve Arazi dahil olmak üzere birkaç harita türünü destekler. Bir bölge, aynı ülkedeki başka bir bölgenin tamamen içinde yer alıyorsa (örneğin çevreleyen bölgenin içindeki bir başkent gibi), daha büyük bölge haritası zaten verilerini içerdiğinden haritası toplu indirmeye ve bölge sayısına dahil edilmez. Bu haritayı ülke sayfasından ayrıca indirebilirsiniz.
 
 Gruplanmış bir ülke öğesi açıldığında, o ülke için tam harita listesini içeren bir alt sayfa görüntülenir ve bireysel haritaların seçilmesine veya hepsinin bir kerede indirilmesine olanak tanır.
 

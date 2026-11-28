@@ -19,7 +19,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Genel Bakış {#overview}
 
-OsmAnd Web Haritası'ndaki Hava Durumu özelliği, mevcut hava koşullarını ve tahmin verilerini doğrudan harita üzerinde görüntüler. Birden fazla tahmin kaynağından hava bilgilerine erişim sağlar, zaman ayarlamasını destekler ve sıcaklık, rüzgar, basınç, bulut örtüsü ve yağış gibi hava katmanlarını görüntülemeye olanak tanır.
+OsmAnd Web Haritası'ndaki Hava Durumu özelliği, mevcut hava koşullarını ve tahmin verilerini doğrudan harita üzerinde görüntüler. Birden fazla tahmin kaynağından hava bilgilerine erişim sağlar, zaman ayarlamasını destekler ve sıcaklık, rüzgar, basınç, bulut örtüsü ve yağış gibi hava durumu katmanlarını görüntülemeye olanak tanır.
 
 Hava durumu verileri oturum açmadan kullanılabilir. Hava Durumu görünümü, harita arayüzünden doğrudan açılabilir; menü panelindeki şemsiye simgesine tıklayarak veya haritaya sağ tıklayıp bağlam menüsünden Open weather'ı seçerek.
 
@@ -38,7 +38,7 @@ Bunlar arasında geçiş yapmak için Hava Durumu menüsündeki **şemsiye düğ
 
 ## Hava Durumu Menüsü {#weather-menu}
 
-**Hava Durumu menüsü**, haritada seçilen konum için mevcut hava koşullarını ve tahmin verilerini görüntüler. Özet görünüm, zaman kontrolleri ve hava katmanlarını tek bir panelde birleştirir.
+**Hava Durumu menüsü**, haritada seçilen konum için mevcut hava koşullarını ve tahmin verilerini görüntüler. Özet görünüm, zaman kontrolleri ve hava durumu katmanlarını tek bir panelde birleştirir.
 
 Menünün üst kısmında, mevcut konum adı, tarih, saat ve hava sıcaklığı gösterilir. Bunun altında, mevcut aralık içindeki tahmin günleri arasında geçiş yapmaya olanak tanıyan bir gün seçici bulunur.
 
@@ -58,20 +58,20 @@ Panelin alt kısmında, hava durumu verilerinin oluşturulma zamanı hakkında b
 ![OsmAnd Web Hava Durumu](@site/static/img/web/weather_menu.png)
 
 
-## Hava Katmanları {#weather-layers}
+## Hava Durumu Katmanları {#weather-layers}
 
-Hava katmanları, tahmin verilerini doğrudan harita üzerinde bir katman olarak görselleştirmeye olanak tanır. Tek bir nokta için değerleri görüntülemek yerine, hava koşullarını daha geniş bir alanda hızlıca değerlendirmeye yardımcı olurlar.
+Hava durumu katmanları, tahmin verilerini doğrudan harita üzerinde bir katman olarak görselleştirmeye olanak tanır. Tek bir nokta için değerleri görüntülemek yerine, hava koşullarını daha geniş bir alanda hızlıca değerlendirmeye yardımcı olurlar.
 
-Hava katmanları panelini açmak için Hava Durumu menüsündeki katmanlar simgesine tıklayın. Bu, bağımsız olarak etkinleştirilebilir veya devre dışı bırakılabilir mevcut hava örtülerinin bir listesini açar.
+Hava durumu katmanları panelini açmak için Hava Durumu menüsündeki katmanlar simgesine tıklayın. Bu, bağımsız olarak etkinleştirilebilir veya devre dışı bırakılabilir mevcut hava örtülerinin bir listesini açar.
 
-Aşağıdaki hava katmanları kullanılabilir:
+Aşağıdaki hava durumu katmanları kullanılabilir:
 - *Sıcaklık* — harita üzerinde hava sıcaklığı dağılımını renk gradyanı kullanarak görüntüler.
 - *Yağış* — seçilen alanda yağış yoğunluğunu gösterir.
 - *Rüzgar* — rüzgar hızını ve yönünü görselleştirir.
 - *Hava basıncı* — atmosferik basınç desenlerini görüntüler.
 - *Bulut* — bulut örtüsünü gösterir.
 
-Tüm hava katmanları, Hava Durumu menüsündeki seçilen tarih ve saatle senkronize edilir. Tahmin gününü değiştirmek veya zaman kaydırıcısını ayarlamak, harita örtülerini seçilen ana yansıtacak şekilde hemen günceller.
+Tüm hava durumu katmanları, Hava Durumu menüsündeki seçilen tarih ve saatle senkronize edilir. Tahmin gününü değiştirmek veya zaman kaydırıcısını ayarlamak, harita örtülerini seçilen ana yansıtacak şekilde hemen günceller.
 
 ![OsmAnd Web Hava Durumu](@site/static/img/web/weather_layers.png)
 

@@ -70,13 +70,13 @@ Tipik bölümler şunlardır:
 
 ## Parkur Ekleme {#attaching-track}
 
-**[Yollara Ekle](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)** bloğu, mevcut bir GPX parkurunu navigasyonun temeli olarak kullanmanızı sağlar. OsmAnd Web parkuru yakındaki yollarla eşleştirir dönüş dönüş rehberliği sağlamak için.
+**[Yollara yapıştır](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)** bloğu, mevcut bir GPX parkurunu navigasyonun temeli olarak kullanmanızı sağlar. OsmAnd Web parkuru yakındaki yollarla eşleştirir dönüş dönüş rehberliği sağlamak için.
 
 Parkur Seç'e tıkladığınızda, tarayıcı bilgisayarınızdan bir .gpx dosyası seçebileceğiniz bir dosya seçici açar. Bir parkur seçtikten sonra:
 - Parkur haritada görüntülenir ve rotayı hesaplamak için kullanılır.
 - Rota özeti (mesafe ve süre) Rota panelinde gösterilir.
-- Seçilen dosya Seçilen parkur altında görünür (parkur dosyasının adıyla).
-- Eklenmiş parkuru Seçilen parkur yanındaki eksi (–) düğmesi kullanarak kaldırabilirsiniz.
+- Seçilen dosya Seçili parkur altında görünür (parkur dosyasının adıyla).
+- Eklenmiş parkuru Seçili parkur yanındaki eksi (–) düğmesi kullanarak kaldırabilirsiniz.
 
 
 ## Rota Detayları {#route-details}

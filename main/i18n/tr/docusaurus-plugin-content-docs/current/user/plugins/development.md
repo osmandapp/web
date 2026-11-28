@@ -1,5 +1,5 @@
 ---
-source-hash: 2455ddb532c89fb83aa7353d256f542e27354d6009bb2c1842942dd55583b54b
+source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
 sidebar_position: 11
 title:  OsmAnd Geliştirme
 ---
@@ -18,42 +18,42 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Genel Bakış {#overview}
 
-Test functions of the app are collected in the OsmAnd development plugin. Use them at your own risk.
+Uygulamanın test işlevleri OsmAnd geliştirme eklentisinde toplanmıştır. Kullanımları sizin sorumluluğunuzdadır.
 
-The OsmAnd development plugin allows you to try new features of the app or to configure OsmAnd for testing: simulate navigation routes, check the screen rendering performance, etc. Plugin is designed for *developers and experienced users* and not required for daily use of the application.  
+OsmAnd geliştirme eklentisi, uygulamanın yeni özelliklerini denemenize veya OsmAnd'ı test için yapılandırmanıza olanak tanır: navigasyon rotalarını simüle etme, ekran oluşturma performansını kontrol etme vb. Eklenti *geliştiriciler ve deneyimli kullanıcılar* için tasarlanmıştır ve uygulamanın günlük kullanımı için gerekli değildir.  
 
 
 ## Gerekli Kurulum Parametreleri {#required-setup-parameters}
 
-To activate special features for developers and testers:
+Geliştiriciler ve test edenler için özel özellikleri etkinleştirmek için:
 
-1. [Enable](../plugins/index.md#enable--disable) OsmAnd development plugin in the Plugins section of the *Main Menu*.
-2. Make the necessary settings in the plugin's [Settings menu](#plugin-settings).  
-3. Enable **developer widgets** if necessary.  
+1. *Ana Menü*'nün Eklentiler bölümünde OsmAnd geliştirme eklentisini [etkinleştirin](../plugins/index.md#enable--disable).
+2. Eklentinin [Ayarlar menüsünde](#plugin-settings) gerekli ayarları yapın.  
+3. Gerekirse **geliştirici widget'larını** etkinleştirin.  
 
 
 ## Eklenti Ayarları {#plugin-settings}
 
-:::info info  
-OsmAnd development plugin settings are global and apply to all profiles.  
+:::info bilgi  
+OsmAnd geliştirme eklentisi ayarları geneldir ve tüm profillere uygulanır.  
 :::  
 
-Use one of the following paths to open the plugin settings:  
+Eklenti ayarlarını açmak için aşağıdaki yollardan birini kullanın:  
 
-- *Main Menu → Plugins → OsmAnd development → Settings*.
-- *Main Menu → [Global Settings](../personal/global-settings.md) → Profile → OsmAnd development plugin settings*.  
+- *Ana Menü → Eklentiler → OsmAnd geliştirme → Ayarlar*.
+- *Ana Menü → [Genel Ayarlar](../personal/global-settings.md) → Profil → OsmAnd geliştirme eklentisi ayarları*.  
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-![Development Settings Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Development Settings 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Geliştirme Ayarları Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Geliştirme Ayarları 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Development Settings iOS](@site/static/img/plugins/development/development_ios_3_new.png)
+![Geliştirme Ayarları iOS](@site/static/img/plugins/development/development_ios_3_new.png)
 
 </TabItem>
 
@@ -62,135 +62,135 @@ Use one of the following paths to open the plugin settings:
 
 ### Arazi {#terrain}
 
-- **Use raster [SQLite format](../../technical/osmand-file-formats/osmand-sqlite) for hillshade and slope** (*Android*). When using the V2 rendering engine, instead of calculating hillshading or slopes from the 3D Terrain map, use the old format raster maps for this purpose. Can speed up rendering significantly.
+- **Gölgelendirme ve eğim için raster [SQLite biçimini](../../technical/osmand-file-formats/osmand-sqlite) kullan** (*Android*). V2 oluşturma motoru kullanılırken, gölgelendirme veya eğimleri 3D Arazi haritasından hesaplamak yerine bu amaçla eski biçimdeki raster haritalar kullanılır. Oluşturmayı önemli ölçüde hızlandırabilir.
 
 
 ### Sorun Giderme {#troubleshooting}
 
-- **Simulate your position** (*Android* / *iOS*). [Simulate](#gpx-track-simulation) the location and movement using a GPX track.
-- **Battery saving mode** (*Android* / *iOS*). This setting reduces [the screen refresh rate](#map-rendering-fps-widget) by 20 frames per second to help save battery power while using applications.
-- **Use 3D location position icons** (*iOS*). Allows you to select a 3D icon for the [My Location icon](../personal/profiles.md#my-location-appearance).
-- **Simulate obd data** (*Android* / *iOS*). Allows simulation of [OBD scanner](./vehicle-metrics.md) usage.
-- **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Displays rendering and navigation performance.
-- **<Translate android="true" ids="show_debug_tile"/>** (*Android* / *iOS*). Displays tile rasterization debug information.
-- **Disable map layers** (*Android*). Disables all map layers over the vector map (restart required).
-- **Logcat buffer** (*Android*). Check and share detailed logs of the app.  
-- **Show toast about pressed key** (*Android*). Display a message about the key.
-- **<Translate android="true" ids="write_bearing"/>** (*Android*). <Translate android="true" ids="write_bearing_description"/>. Bearing is the compass direction from your current position to your intended destination. Affects *[track recording](../plugins/trip-recording.md)*.  
-- **<Translate android="true" ids="write_heading"/>** (*Android*). <Translate android="true" ids="write_heading_description"/>. Heading is the compass direction from your current position towards true north. This option is enabled by default. Affects *[track recording](../plugins/trip-recording.md)*.
-- **<Translate android="true" ids="enable_msaa"/>** (*Android*) / **<Translate ios="true" ids="enable_msaa_carplay"/>** (*iOS*). Enables multisample anti-aliasing to smooth map rendering. Improves visual quality of the [My Location icon](../personal/profiles.md#my-location-appearance) and route line by reducing pixelated edges. On Android, this option affects map rendering on the device and when using [Android Auto](../navigation/auto-car.md). On iOS, it applies to [CarPlay](../navigation/car-play.md) only.
+- **Konumunuzu simüle edin** (*Android* / *iOS*). Konumu ve hareketi bir GPX parkuru kullanarak [simüle edin](#gpx-track-simulation).
+- **Pil tasarruf modu** (*Android* / *iOS*). Bu ayar [ekran yenileme hızını](#map-rendering-fps-widget) saniyede 20 kare azaltarak uygulamaları kullanırken pil gücünden tasarruf etmeye yardımcı olur. Ayrıca harita simgelerinin ve etiketlerinin yumuşak belirme ve kaybolma efektini de kapatır.
+- **3D konum simgelerini kullan** (*iOS*). [Konumum simgesi](../personal/profiles.md#my-location-appearance) için 3D simge seçmenize olanak tanır.
+- **OBD verilerini simüle et** (*Android* / *iOS*). [OBD tarayıcı](./vehicle-metrics.md) kullanımının simüle edilmesine olanak tanır.
+- **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Oluşturma ve navigasyon performansını görüntüler.
+- **<Translate android="true" ids="show_debug_tile"/>** (*Android* / *iOS*). Döşeme rasterleştirme hata ayıklama bilgilerini görüntüler.
+- **Harita katmanlarını devre dışı bırak** (*Android*). Vektör haritasının üzerindeki tüm harita katmanlarını devre dışı bırakır (yeniden başlatma gerekir).
+- **Logcat arabelleği** (*Android*). Uygulamanın ayrıntılı günlüklerini kontrol edin ve paylaşın.  
+- **Basılan tuş hakkında bildirim göster** (*Android*). Tuş hakkında bir mesaj görüntüler.
+- **<Translate android="true" ids="write_bearing"/>** (*Android*). <Translate android="true" ids="write_bearing_description"/>. Yön açısı (bearing), mevcut konumunuzdan hedeflediğiniz varış noktasına olan pusula yönüdür. *[Parkur kaydını](../plugins/trip-recording.md)* etkiler.  
+- **<Translate android="true" ids="write_heading"/>** (*Android*). <Translate android="true" ids="write_heading_description"/>. Baş yönü (heading), mevcut konumunuzdan gerçek kuzeye doğru olan pusula yönüdür. Bu seçenek varsayılan olarak etkindir. *[Parkur kaydını](../plugins/trip-recording.md)* etkiler.
+- **<Translate android="true" ids="enable_msaa"/>** (*Android*) / **<Translate ios="true" ids="enable_msaa_carplay"/>** (*iOS*). Harita oluşturmayı yumuşatmak için çoklu örnekleme kenar yumuşatmayı (MSAA) etkinleştirir. Pikselli kenarları azaltarak [Konumum simgesinin](../personal/profiles.md#my-location-appearance) ve rota çizgisinin görsel kalitesini artırır. Android'de bu seçenek hem cihazdaki harita oluşturmayı hem de [Android Auto](../navigation/auto-car.md) kullanımını etkiler. iOS'ta yalnızca [CarPlay](../navigation/car-play.md) için geçerlidir.
 
 
 ### Uygulama Testi {#application-testing}
 
-- **Simulate first app start** (*Android*). Sets the flag indicating first app startup, keeps all other settings unchanged.  
-- **Test voice prompts** (*Android*). Select a voice and test by playing announcements.
-- **<Translate ios="true" ids="show_touches"/>** (*iOS*). Highlights screen touches with visual indicators.
-- **Transparent status bar** (*Android*). The map becomes visible under the status bar.  
-- **Show free version banner** (*Android*). Display the free version banner even in the paid version.  
-- **Show debug information** (*Android*). Display graphical information about the placement of each text on the map.
-- **Allow display on top** (*Android*). Allows map texts to be displayed on top of each other.
+- **İlk uygulama başlangıcını simüle et** (*Android*). İlk uygulama başlangıcını gösteren bayrağı ayarlar, diğer tüm ayarları değiştirmeden bırakır.  
+- **Sesli yönlendirmeleri test et** (*Android*). Bir ses seçin ve anonsları oynatarak test edin.
+- **<Translate ios="true" ids="show_touches"/>** (*iOS*). Ekran dokunuşlarını görsel göstergelerle vurgular.
+- **Şeffaf durum çubuğu** (*Android*). Harita durum çubuğunun altında görünür hale gelir.  
+- **Ücretsiz sürüm bannerını göster** (*Android*). Ücretli sürümde bile ücretsiz sürüm bannerını görüntüler.  
+- **Hata ayıklama bilgilerini göster** (*Android*). Haritadaki her metnin yerleşimi hakkında grafiksel bilgi görüntüler.
+- **Üst üste görüntülemeye izin ver** (*Android*). Harita metinlerinin birbirinin üzerinde görüntülenmesine izin verir.
 
 
 ### Dahili Algoritmalar {#internal-algorithms}
 
-:::caution Android only
+:::caution Yalnızca Android
 :::
 
-- **Safe mode**. Runs OsmAnd without the native C++ library, using Java implementations for map rendering and route calculation instead. The app switches to this mode automatically if the native library fails during startup, allowing it to start and remain usable. Map rendering and route calculation are noticeably slower while safe mode is active. 
+- **Güvenli mod**. OsmAnd'ı yerel C++ kütüphanesi olmadan çalıştırır; bunun yerine harita oluşturma ve rota hesaplama için Java uygulamalarını kullanır. Yerel kütüphane başlangıç sırasında başarısız olursa uygulama otomatik olarak bu moda geçer; böylece uygulama başlayabilir ve kullanılabilir kalır. Güvenli mod etkinken harita oluşturma ve rota hesaplama belirgin şekilde daha yavaştır. 
 - **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
 
 
 ### Bellek Ayarları {#memory-settings}
 
-:::caution Android only
+:::caution Yalnızca Android
 :::  
 
-- **Memory allocated for routing** option allows you to determine the amount of memory allocated for calculating long routes. You can use this option if the [Standard routing A*](../navigation/guidance/navigation-settings.md#development-settings) is selected in the *Navigation settings*.
+- **Rota hesaplama için ayrılan bellek** seçeneği, uzun rotaların hesaplanması için ayrılan bellek miktarını belirlemenize olanak tanır. *Navigasyon ayarlarında* [Standart A* rota hesaplama](../navigation/guidance/navigation-settings.md#development-settings) seçiliyse bu seçeneği kullanabilirsiniz.
 
-***Calculation of extra-long routes:***
+***Çok uzun rotaların hesaplanması:***
 
-- Higher memory allocation may impact the performance of other apps.
-- [Calculation of 50 km routes for pedestrians](../troubleshooting/navigation.md#calculation-of-50-km-routes-for-pedestrians)
+- Daha yüksek bellek tahsisi diğer uygulamaların performansını etkileyebilir.
+- [Yayalar için 50 km'lik rotaların hesaplanması](../troubleshooting/navigation.md#calculation-of-50-km-routes-for-pedestrians)
 
-- **Java memory** shows how much Java memory the app uses and opens the heap histogram tools: *Collect & analyze now*, *Share report*, and *Collect on high usage* (off by default). See [Heap Histogram for Memory Problems](../troubleshooting/crash-logs.md#heap-histogram-for-memory-problems-android) for when to use them.
+- **Java belleği**, uygulamanın ne kadar Java belleği kullandığını gösterir ve yığın histogramı araçlarını açar: *Şimdi topla ve analiz et*, *Raporu paylaş* ve *Yüksek kullanımda topla* (varsayılan olarak kapalı). Ne zaman kullanılacaklarını öğrenmek için [Bellek Sorunları için Yığın Histogramı](../troubleshooting/crash-logs.md#heap-histogram-for-memory-problems-android) bölümüne bakın.
 
 
 ### Bilgi ve İstatistikler {#info-and-statistics}
 
-:::caution Android only
+:::caution Yalnızca Android
 :::  
 
-- **Allocated memory**. Displays the allocated system memory for the OsmAnd application.  
-- **Total native memory**. Displays the total amount of native memory allocated to the application, including proportional memory.  
-- **A-GPS info**. Indicates when A-GPS data was last downloaded.  
-- **Day/night info**.  Indicates today's sunrise and sunset times.  
-- **Energy statistics (average 1 / 5 / 15 minutes)**. Displays battery level per minute (%) and average energy consumption (mAh) over 1, 5, and 15-minute intervals.  
-- **Rendering statistics (average 1 / 5 / 15 minutes)**. Shows rendering statistics, including FPS over the last 1k frames, CPU (tiles), CPU (idle time), and CPU (standby) averages over 1, 5, and 15-minute intervals.  
+- **Ayrılan bellek**. OsmAnd uygulaması için ayrılan sistem belleğini görüntüler.  
+- **Toplam yerel bellek**. Orantılı bellek dahil, uygulamaya ayrılan toplam yerel bellek miktarını görüntüler.  
+- **A-GPS bilgisi**. A-GPS verilerinin en son ne zaman indirildiğini gösterir.  
+- **Gündüz/gece bilgisi**.  Bugünün gün doğumu ve gün batımı saatlerini gösterir.  
+- **Enerji istatistikleri (ortalama 1 / 5 / 15 dakika)**. Dakika başına pil seviyesini (%) ve 1, 5 ve 15 dakikalık aralıklardaki ortalama enerji tüketimini (mAh) görüntüler.  
+- **Oluşturma istatistikleri (ortalama 1 / 5 / 15 dakika)**. Son 1k karedeki FPS, CPU (döşemeler), CPU (boşta kalma süresi) ve CPU (bekleme) ortalamaları dahil, 1, 5 ve 15 dakikalık aralıklardaki oluşturma istatistiklerini gösterir.  
 
-**Button:**
+**Düğme:**
 
-- **Reset plugin settings to default**. Resets all plugin settings to their default values.
+- **Eklenti ayarlarını varsayılana sıfırla**. Tüm eklenti ayarlarını varsayılan değerlerine sıfırlar.
 
-    ![Development Settings Android](@site/static/img/plugins/development/devplugin_stat_and.png)
+    ![Geliştirme Ayarları Android](@site/static/img/plugins/development/devplugin_stat_and.png)
 
 
 ## Harita Oluşturma FPS Widget'ı {#map-rendering-fps-widget}
 
-:::info  Important
-OsmAnd developer Widgets can be added to the screen only when OsmAnd development plugin is enabled.  
+:::info  Önemli
+OsmAnd geliştirici widget'ları yalnızca OsmAnd geliştirme eklentisi etkinken ekrana eklenebilir.  
 :::
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Go to: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate android="true" ids="map_widget_left,developer_widgets,map_widget_rendering_fps"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate android="true" ids="map_widget_left,developer_widgets,map_widget_rendering_fps"/>*
 
-![Development widget fps 1](@site/static/img/plugins/development/dev_widgets_fps_1.png) ![Development widget fps 2](@site/static/img/plugins/development/dev_widgets_fps_2.png)
+![Geliştirme FPS widget'ı 1](@site/static/img/plugins/development/dev_widgets_fps_1.png) ![Geliştirme FPS widget'ı 2](@site/static/img/plugins/development/dev_widgets_fps_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Go to: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate ios="true" ids="map_widget_left,developer_widgets,map_widget_rendering_fps"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate ios="true" ids="map_widget_left,developer_widgets,map_widget_rendering_fps"/>*  
 
-![Development widget iOS 2](@site/static/img/plugins/development/dev_widgets_ios_fps_2.png)
+![Geliştirme widget'ı iOS 2](@site/static/img/plugins/development/dev_widgets_ios_fps_2.png)
 
 </TabItem>
 
 </Tabs>  
 
-The [FPS Widget](../widgets/info-widgets.md#map-rendering-fps) shows how fast the map and map elements are displayed and refreshed. The numeric value is indicated in frames per second (FPS).
+[FPS Widget'ı](../widgets/info-widgets.md#map-rendering-fps), haritanın ve harita öğelerinin ne kadar hızlı görüntülendiğini ve yenilendiğini gösterir. Sayısal değer saniyedeki kare sayısı (FPS) olarak belirtilir.
 
 
 ## Kamera Konumu Widget'ları {#camera-position-widgets}
 
-:::info  Important
-OsmAnd developer Widgets can be added to the screen only when OsmAnd development plugin is enabled.  
+:::info  Önemli
+OsmAnd geliştirici widget'ları yalnızca OsmAnd geliştirme eklentisi etkinken ekrana eklenebilir.  
 :::
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Go to: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate android="true" ids="map_widget_left,developer_widgets"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate android="true" ids="map_widget_left,developer_widgets"/>*  
 
-![Camera position Widgets 1](@site/static/img/plugins/development/dev_widgets_camera.png) ![Camera position Widgets 2](@site/static/img/plugins/development/dev_widgets_camera_2.png)
+![Kamera konumu widget'ları 1](@site/static/img/plugins/development/dev_widgets_camera.png) ![Kamera konumu widget'ları 2](@site/static/img/plugins/development/dev_widgets_camera_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Go to: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate ios="true" ids="map_widget_left,developer_widgets"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate ios="true" ids="map_widget_left,developer_widgets"/>*
 
-![Camera position Widgets 1](@site/static/img/plugins/development/dev_widgets_camera_ios.png) ![Camera position Widgets 2](@site/static/img/plugins/development/dev_widgets_camera_2_ios.png)
+![Kamera konumu widget'ları 1](@site/static/img/plugins/development/dev_widgets_camera_ios.png) ![Kamera konumu widget'ları 2](@site/static/img/plugins/development/dev_widgets_camera_2_ios.png)
 
 </TabItem>
 
 </Tabs>  
 
-You can use [Camera position widgets](../widgets/info-widgets.md#camera-widgets) to give the OsmAnd map a realistic look and match photos of the Earth taken both from above and from space.  
+OsmAnd haritasına gerçekçi bir görünüm kazandırmak ve Dünya'nın hem yukarıdan hem de uzaydan çekilmiş fotoğraflarıyla eşleştirmek için [Kamera konumu widget'larını](../widgets/info-widgets.md#camera-widgets) kullanabilirsiniz.  
 
 
 ### Kamera Eğimi {#camera-tilt}
@@ -199,23 +199,23 @@ You can use [Camera position widgets](../widgets/info-widgets.md#camera-widgets)
 
 <TabItem value="android" label="Android">  
 
-![Camera tilt widget Android 1](@site/static/img/plugins/development/developer_widg_cam_tilt_1.png) ![Camera tilt widget Android 2](@site/static/img/plugins/development/developer_widg_cam_tilt_2.png)  
+![Kamera eğimi widget'ı Android 1](@site/static/img/plugins/development/developer_widg_cam_tilt_1.png) ![Kamera eğimi widget'ı Android 2](@site/static/img/plugins/development/developer_widg_cam_tilt_2.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Camera tilt widget ios 1](@site/static/img/plugins/development/developer_widg_cam_tilt_ios_1.png) ![Camera tilt widget ios 2](@site/static/img/plugins/development/developer_widg_cam_tilt_ios_2.png)  
+![Kamera eğimi widget'ı ios 1](@site/static/img/plugins/development/developer_widg_cam_tilt_ios_1.png) ![Kamera eğimi widget'ı ios 2](@site/static/img/plugins/development/developer_widg_cam_tilt_ios_2.png)  
 
 </TabItem>
 
 </Tabs>  
 
-The Camera tilt widget displays the incline between the central view vector of the camera (viewer) and an imaginary flat ground of the earth. The default value is 90 degrees (no tilt).  
+Kamera eğimi widget'ı, kameranın (izleyicinin) merkezi görüş vektörü ile Dünya'nın hayali düz zemini arasındaki eğimi görüntüler. Varsayılan değer 90 derecedir (eğim yok).  
 
 :::note  
-The camera tilt is changed by moving the camera (viewer) while the center point on the map (we are looking at) remains the same. The distance to it (in fact, zoom) does not change.
-At the same time, due to the imaginary movement of the viewer, the distance from the camera to the surface changes.
+Kamera eğimi, haritadaki merkez nokta (baktığımız nokta) aynı kalırken kameranın (izleyicinin) hareket ettirilmesiyle değişir. Ona olan mesafe (aslında yakınlaştırma) değişmez.
+Aynı zamanda, izleyicinin hayali hareketi nedeniyle kameradan yüzeye olan mesafe değişir.
 :::
 
 
@@ -225,19 +225,19 @@ At the same time, due to the imaginary movement of the viewer, the distance from
 
 <TabItem value="android" label="Android">  
 
-![Camera elevation widget Android 1](@site/static/img/plugins/development/developer_widg_cam_elevation_1.png) ![Camera elevation widget Android 2](@site/static/img/plugins/development/developer_widg_cam_elevation_2.png)  
+![Kamera yüksekliği widget'ı Android 1](@site/static/img/plugins/development/developer_widg_cam_elevation_1.png) ![Kamera yüksekliği widget'ı Android 2](@site/static/img/plugins/development/developer_widg_cam_elevation_2.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Camera elevation widget ios 1](@site/static/img/plugins/development/developer_widg_cam_elevation_ios_1.png) ![Camera elevation widget ios 2](@site/static/img/plugins/development/developer_widg_cam_elevation_ios_2.png)  
+![Kamera yüksekliği widget'ı ios 1](@site/static/img/plugins/development/developer_widg_cam_elevation_ios_1.png) ![Kamera yüksekliği widget'ı ios 2](@site/static/img/plugins/development/developer_widg_cam_elevation_ios_2.png)  
 
 </TabItem>
 
 </Tabs>  
 
-The Camera Elevation widget shows the camera elevation above the surface level. Camera elevation is indicated in meters / kilometers.  
+Kamera yüksekliği widget'ı, kameranın yüzey seviyesinden yüksekliğini gösterir. Kamera yüksekliği metre / kilometre olarak belirtilir.  
 
 
 ### Yakınlaştırma Seviyesi {#zoom-level}
@@ -246,27 +246,27 @@ The Camera Elevation widget shows the camera elevation above the surface level. 
 
 <TabItem value="android" label="Android">  
 
-![Zoom level widget Android 1](@site/static/img/plugins/development/developer_widget_zoom_2_andr.png) ![Zoom level widget Android 2](@site/static/img/plugins/development/developer_widg_zoom_2.png)  
+![Yakınlaştırma seviyesi widget'ı Android 1](@site/static/img/plugins/development/developer_widget_zoom_2_andr.png) ![Yakınlaştırma seviyesi widget'ı Android 2](@site/static/img/plugins/development/developer_widg_zoom_2.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Zoom level widget ios 1](@site/static/img/plugins/development/developer_widget_zoom_ios_1_ios.png) ![Zoom level widget ios 2](@site/static/img/plugins/development/developer_widget_zoom_ios_2_ios.png)  
+![Yakınlaştırma seviyesi widget'ı ios 1](@site/static/img/plugins/development/developer_widget_zoom_ios_1_ios.png) ![Yakınlaştırma seviyesi widget'ı ios 2](@site/static/img/plugins/development/developer_widget_zoom_ios_2_ios.png)  
 
 </TabItem>
 
 </Tabs>  
 
-The widget has two views that are switched by tapping it:  
+Widget, üzerine dokunarak geçiş yapılan iki görünüme sahiptir:  
 
-- **<Translate android="true" ids="map_widget_zoom_level"/>**. Shows the current map zoom level.
-- **<Translate android="true" ids="map_widget_map_scale"/>**. Shows the current ratio between a distance on a map and the corresponding distance on the earth. Examples: "1 : 3 000", "1 : 3,3 M" "1: 340 K".  
+- **<Translate android="true" ids="map_widget_zoom_level"/>**. Geçerli harita yakınlaştırma seviyesini gösterir.
+- **<Translate android="true" ids="map_widget_map_scale"/>**. Haritadaki bir mesafe ile yeryüzündeki karşılık gelen mesafe arasındaki geçerli oranı gösterir. Örnekler: "1 : 3 000", "1 : 3,3 M" "1: 340 K".  
 
 :::note
 
-- The initial zoom level (0) is the level at which the entire surface of the earth (the full map) is displayed on the screen, and its size is 256 by 256 pixels.  
-- Each next zoom level reduces the imaginary distance to the ground by about 2 times.
+- Başlangıç yakınlaştırma seviyesi (0), Dünya'nın tüm yüzeyinin (tam haritanın) ekranda görüntülendiği seviyedir ve boyutu 256 x 256 pikseldir.  
+- Sonraki her yakınlaştırma seviyesi, zemine olan hayali mesafeyi yaklaşık 2 kat azaltır.
 
 :::
 
@@ -276,46 +276,46 @@ The widget has two views that are switched by tapping it:
 
 <TabItem value="android" label="Android">  
 
-![Distance to target widget 1 Android](@site/static/img/plugins/development/developer_widg_distance_to_target_1.png) ![Distance to target widget 2 Android](@site/static/img/plugins/development/developer_widg_distance_to_target_2.png)  
+![Hedefe uzaklık widget'ı 1 Android](@site/static/img/plugins/development/developer_widg_distance_to_target_1.png) ![Hedefe uzaklık widget'ı 2 Android](@site/static/img/plugins/development/developer_widg_distance_to_target_2.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Distance to target widget 1 iOS](@site/static/img/plugins/development/developer_widg_distance_to_target_ios_1.png) ![Distance to target widget 2 iOS](@site/static/img/plugins/development/developer_widg_distance_to_target_ios_2.png)  
+![Hedefe uzaklık widget'ı 1 iOS](@site/static/img/plugins/development/developer_widg_distance_to_target_ios_1.png) ![Hedefe uzaklık widget'ı 2 iOS](@site/static/img/plugins/development/developer_widg_distance_to_target_ios_2.png)  
 </TabItem>
 
 </Tabs>  
 
-The Distance from camera to target widget shows the distance between the camera (viewer) and the center of the map. This distance is displayed in meters / kilometers.  
+Kameradan hedefe uzaklık widget'ı, kamera (izleyici) ile haritanın merkezi arasındaki mesafeyi gösterir. Bu mesafe metre / kilometre olarak görüntülenir.  
 
 
 ### Uydu Görüntüleri ile Karşılaştırma {#comparison-with-a-satellite-imagery}
 
-![Comparison](@site/static/img/plugins/development/comparison.png)
+![Karşılaştırma](@site/static/img/plugins/development/comparison.png)
 
-A comparison of the OsmAnd map and the earth's surface reveals the following patterns:  
+OsmAnd haritasının ve Dünya yüzeyinin karşılaştırılması aşağıdaki örüntüleri ortaya koyar:  
 
-- Maximum distortion is observed at large zooms (6-7 zoom for camera incline 90 degrees).  
-- As the camera tilt decreases (from 90 to 10 degrees), the distortion of the map increases.  
-- Distortions begin to be observed earlier in high latitudes.
+- Maksimum bozulma büyük yakınlaştırmalarda gözlemlenir (90 derece kamera eğimi için 6-7 yakınlaştırma).  
+- Kamera eğimi azaldıkça (90 dereceden 10 dereceye), haritanın bozulması artar.  
+- Bozulmalar yüksek enlemlerde daha erken gözlemlenmeye başlar.
 
-The table below contains information about the tilt of the camera and the distance to the target and zoom level at which the OsmAnd map distortions become visible. If the camera continues to move away from the target, the observed distortion of the OsmAnd map will increase.  
+Aşağıdaki tablo, kameranın eğimi ile OsmAnd haritası bozulmalarının görünür hale geldiği hedefe uzaklık ve yakınlaştırma seviyesi hakkında bilgi içerir. Kamera hedeften uzaklaşmaya devam ederse OsmAnd haritasında gözlemlenen bozulma artacaktır.  
 
-|Incline (90) |Latitude |Max Zoom |Height, km |Distortion|  
+|Eğim (90) |Enlem |Maks. Yakınlaştırma |Yükseklik, km |Bozulma|  
 |-----|-----|-----|-----|-----|
 |90|26|6|5500|5%|
 |90|50|6|2500|5%|
 |90|66|7|1300|5%|
-|**Incline (60)** |**Latitude** |**Max Zoom** |**Height, km** |**Distortion**|
+|**Eğim (60)** |**Enlem** |**Maks. Yakınlaştırma** |**Yükseklik, km** |**Bozulma**|
 |65|26|8|1100|6.5%|
 |65|50|8|800|6.5%|
 |65|66|9|630|6.5%|
-|**Incline (45)** |**Latitude** |**Max Zoom** |**Height, km** |**Distortion**|
+|**Eğim (45)** |**Enlem** |**Maks. Yakınlaştırma** |**Yükseklik, km** |**Bozulma**|
 |45|26|9|350|7.5%|
 |45|50|9|320|7.5%|
 |45|66|8|210|7.5%|
-|**Incline (20)** |**Latitude** |**Max Zoom** |**Height, km** |**Distortion**|
+|**Eğim (20)** |**Enlem** |**Maks. Yakınlaştırma** |**Yükseklik, km** |**Bozulma**|
 |20| 26|12|30|10%|
 |20| 50|11|30|10%|
 |20| 66|11|30|10%|
@@ -323,44 +323,44 @@ The table below contains information about the tilt of the camera and the distan
 
 ## Bellek Bilgisi Widget'ı {#memory-info-widget}
 
-This widget is designed specifically for you when using OsmAnd to provide a more convenient and informative interaction with device memory usage. It allows you to easily and quickly monitor different types of memory used by the application, which is especially useful when using OsmAnd for navigation. Read more about the widget in the [Information widgets](../widgets/info-widgets.md#memory-info) article.
+Bu widget, OsmAnd kullanırken cihaz belleği kullanımıyla daha kullanışlı ve bilgilendirici bir etkileşim sağlamak için özel olarak tasarlanmıştır. Uygulama tarafından kullanılan farklı bellek türlerini kolay ve hızlı bir şekilde izlemenize olanak tanır; bu, OsmAnd'ı navigasyon için kullanırken özellikle faydalıdır. Widget hakkında daha fazla bilgiyi [Bilgi widget'ları](../widgets/info-widgets.md#memory-info) makalesinde okuyun.
 
 
 ## GPX-Parkur Simülasyonu {#gpx-track-simulation}
 
-OsmAnd provides an opportunity to simulate the location and movement of your device using a GPX track. For these purposes, use *<Translate android="true" ids="simulate_location_by_gpx"/>* option in the OsmAnd development plugin [settings](#plugin-settings):  
+OsmAnd, cihazınızın konumunu ve hareketini bir GPX parkuru kullanarak simüle etme olanağı sunar. Bu amaçla, OsmAnd geliştirme eklentisi [ayarlarındaki](#plugin-settings) *<Translate android="true" ids="simulate_location_by_gpx"/>* seçeneğini kullanın:  
 
-- Tap *<Translate android="true" ids="simulate_location_by_gpx"/>*.  
-- Select a track to simulate the location and movement of the device.
-- Select movement simulation speed.
-- Tap Start buton.  
+- *<Translate android="true" ids="simulate_location_by_gpx"/>* seçeneğine dokunun.  
+- Cihazın konumunu ve hareketini simüle etmek için bir parkur seçin.
+- Hareket simülasyon hızını seçin.
+- Başlat düğmesine dokunun.  
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-![Development Settings Android](@site/static/img/plugins/development/simulate_position_andr_1.png) ![Development Settings Android](@site/static/img/plugins/development/simulate_position_andr_2.png)
+![Geliştirme Ayarları Android](@site/static/img/plugins/development/simulate_position_andr_1.png) ![Geliştirme Ayarları Android](@site/static/img/plugins/development/simulate_position_andr_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Development Settings iOS](@site/static/img/plugins/development/development_plugin_choose_track_1_ios.png) ![Development Settings iOS](@site/static/img/plugins/development/development_plugin_choose_track_ios.png)  
+![Geliştirme Ayarları iOS](@site/static/img/plugins/development/development_plugin_choose_track_1_ios.png) ![Geliştirme Ayarları iOS](@site/static/img/plugins/development/development_plugin_choose_track_ios.png)  
 
 </TabItem>
 
 </Tabs>  
 
-After running the simulation, you will see on the main screen of the app that navigation mark is moving according to GPX track. Tap [my position button](../map/interact-with-map.md#my-position-and-zoom) to synchronize *My Location* (simulated geolocation of the device) with the center of the map.  
-To stop simulation of the movement of your device, go back to the OsmAnd development [settings](#plugin-settings) and tap **stop** in the **simulate your position** option.
+Simülasyonu çalıştırdıktan sonra, uygulamanın ana ekranında navigasyon işaretinin GPX parkuruna göre hareket ettiğini göreceksiniz. *Konumum* (cihazın simüle edilmiş coğrafi konumu) ile haritanın merkezini eşitlemek için [konumum düğmesine](../map/interact-with-map.md#my-position-and-zoom) dokunun.  
+Cihazınızın hareket simülasyonunu durdurmak için OsmAnd geliştirme [ayarlarına](#plugin-settings) geri dönün ve **konumunuzu simüle edin** seçeneğinde **durdur**'a dokunun.
 
-- *<Translate android="true" ids="simulate_location_by_gpx"/>* can be also accessed through **[Quick action menu](../widgets/quick-action.md#navigation)**.
-- The location movement speed during the simulation can be set equal to the recorded speed (1), or faster (x2, x3, x4).
-- You can also simulate movement along a GPX-track from the [navigation menu](../navigation/setup/route-navigation.md#simulated-navigation) without enabling the OsmAnd development plugin. In that case, your location will not be synchronized with the track.
+- *<Translate android="true" ids="simulate_location_by_gpx"/>* ayrıca **[Hızlı eylem menüsü](../widgets/quick-action.md#navigation)** üzerinden de erişilebilir.
+- Simülasyon sırasında konum hareket hızı kaydedilen hıza (1) eşit veya daha hızlı (x2, x3, x4) ayarlanabilir.
+- OsmAnd geliştirme eklentisini etkinleştirmeden de [navigasyon menüsünden](../navigation/setup/route-navigation.md#simulated-navigation) bir GPX parkuru boyunca hareketi simüle edebilirsiniz. Bu durumda konumunuz parkurla eşitlenmez.
 
 
 ## İlgili Makaleler {#related-articles}
 
-- [Interact with Map](../../user/map/interact-with-map.md)
-- [Global Settings](../../user/personal/global-settings.md)
-- [Vector Maps (Map Styles)](../../user/map/vector-maps.md)
+- [Harita ile Etkileşim](../../user/map/interact-with-map.md)
+- [Genel Ayarlar](../../user/personal/global-settings.md)
+- [Vektör Haritalar (Harita Stilleri)](../../user/map/vector-maps.md)

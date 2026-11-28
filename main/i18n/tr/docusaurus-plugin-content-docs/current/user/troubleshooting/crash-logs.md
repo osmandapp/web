@@ -1,5 +1,5 @@
 ---
-source-hash: 3bc842959661dd828d9755b0f44afc2e5abbc0efe8dd436c70f19058082f43e0
+source-hash: 2e48c3b33b0a1b2f2052d01d162cbc2eea2150966936da2a46c59204f2985986
 sidebar_position: 5
 title:  Kilitlenme Günlükleri
 ---
@@ -50,8 +50,8 @@ Uygulama günlüklerini gönderirken dikkatli olun, çünkü cihaz konumu, arama
 </Tabs>
 
 1. *<Translate android="true" ids="shared_string_menu,shared_string_help,send_crash_log"/>* veya *<Translate android="true" ids="send_logcat_log"/>* bölümüne gidin (Android)/*Geçerli uygulama günlüğünü gönder* (iOS). Durumunuza bağlı olarak uygun günlük türünü seçin. Günlük türleri arasındaki farklar için [Kilitlenme ve Uygulama Günlükleri](#crash-and-app-logs) bölümüne başvurabilirsiniz.
-2. Açılır menüde Gmail'i veya tercih ettiğiniz e-posta uygulamasını seçin. Günlükleri `support@osmand.net` adresine göndermenizi öneririz.
-3. *Gönder* düğmesine dokunun.
+2. Açılır menüde günlükleri nereye göndereceğinizi veya kaydedeceğinizi seçin: bir e-posta uygulaması, bir bulut depolama uygulaması veya günlükleri cihazınıza kaydetmek için bir dosya yöneticisi. Günlükleri `support@osmand.net` adresine göndermenizi öneririz.
+3. Günlükleri e-postayla gönderiyorsanız *Gönder* düğmesine dokunun.
 
 <!--
 ### Send Logs from iOS Devices {#send-logs-from-ios-devices}

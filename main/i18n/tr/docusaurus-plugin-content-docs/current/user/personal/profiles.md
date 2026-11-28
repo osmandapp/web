@@ -1,5 +1,5 @@
 ---
-source-hash: fa323937a6f8b9e71f3965a64b9e36b00b79538a81a6cd1b22920fdc762da5cf
+source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
 sidebar_position: 4
 title:  Profiller (Ayarlar)
 ---
@@ -36,7 +36,7 @@ OsmAnd, sürüş, bisiklet, yürüyüş ve kayak ile tekne gezintisi gibi daha �
 - *<Translate android="true" ids="shared_string_menu,configure_profile"/>* (Haritaya göz at veya başka bir profil)
 - *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*  
 
-![Profiles Settings Android](@site/static/img/personal/profiles/profile_settings_overview_2_andr.png)
+![Profil ayarları Android](@site/static/img/personal/profiles/profile_settings_overview_2_andr.png)
 
 </TabItem>
 
@@ -44,7 +44,7 @@ OsmAnd, sürüş, bisiklet, yürüyüş ve kayak ile tekne gezintisi gibi daha �
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*
 
-![Profiles Settings iOS](@site/static/img/personal/profiles/profile_settings_ios.png)
+![Profil ayarları iOS](@site/static/img/personal/profiles/profile_settings_ios.png)
 
 </TabItem>
 
@@ -61,13 +61,13 @@ Tüm ayarlar yalnızca o anda seçili olan uygulama profiline uygulanır.
 
 <TabItem value="android" label="Android">
 
-![Profiles Settings Android](@site/static/img/personal/profiles/profile_settings_menu_1_andr.png)  ![Profiles Settings Android](@site/static/img/personal/profiles/profile_settings_menu_2_andr.png)
+![Profil ayarları Android](@site/static/img/personal/profiles/profile_settings_menu_1_andr.png)  ![Profil ayarları Android](@site/static/img/personal/profiles/profile_settings_menu_2_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Profiles Settings iOS](@site/static/img/personal/profiles/profile_settings_menu_2_ios.png)
+![Profil ayarları iOS](@site/static/img/personal/profiles/profile_settings_menu_2_ios.png)
 
 </TabItem>
 
@@ -84,7 +84,7 @@ Bu bölüm, görünüm, navigasyon seçenekleri, harita gösterimi, ayarlar men�
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile"/>*
 
-![Favorites folder functions android](@site/static/img/personal/profile_settings_free_backup_andr.png)
+![Favori klasörü işlevleri Android](@site/static/img/personal/profile_settings_free_backup_andr.png)
 
 </TabItem>
 
@@ -92,7 +92,7 @@ Bu bölüm, görünüm, navigasyon seçenekleri, harita gösterimi, ayarlar men�
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*
 
-![Favorites actions ios](@site/static/img/personal/profile_settings_free_backup_ios.png)
+![Favori işlemleri iOS](@site/static/img/personal/profile_settings_free_backup_ios.png)
 
 </TabItem>
 
@@ -115,7 +115,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,shared_string_appearance"/>*
 
-![Profiles General Settings Appearance Android](@site/static/img/personal/profiles/profiles_appearance_2_andr.png)
+![Profil genel ayarları Görünüm Android](@site/static/img/personal/profiles/profiles_appearance_2_andr.png)
 
 </TabItem>
 
@@ -123,7 +123,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_appearance"/>*
 
-![Profiles General Settings Apperance iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.png)
+![Profil genel ayarları Görünüm iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.webp)
 
 </TabItem>
 
@@ -149,6 +149,12 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 - **[<Translate android="true" ids="screen_control"/>](../navigation/guidance/voice-navigation.md#screen-control)** (*Yalnızca Android*). Cihaz pil tüketimini azaltmak için navigasyon sırasında cihaz ekranı için seçenekleri seçebileceğiniz ekran kontrol menüsünü açar.  
 
+- **Ekranı açık tut** (*Yalnızca iOS*). OsmAnd açıkken cihaz ekranının ne zaman açık kalacağını belirler.
+  - *<Translate ios="true" ids="shared_string_system_default"/>*. Ekran, cihaz ayarlarınızda belirlenen Otomatik Kilit süresine göre kapanır.
+  - *Navigasyon sırasında*. Navigasyon etkinken ekran açık kalır; navigasyon duraklatıldığında veya durdurulduğunda Otomatik Kilit süresine göre kapanır. Bu seçenek *<Translate ios="true" ids="rendering_value_browse_map_name"/>* profili için kullanılamaz.
+  - *<Translate ios="true" ids="shared_string_always"/>*. OsmAnd açıkken ekran her zaman açık kalır.
+  - Varsayılan olarak *<Translate ios="true" ids="rendering_value_browse_map_name"/>* profili *<Translate ios="true" ids="shared_string_system_default"/>* seçeneğini, diğer profiller ise *Navigasyon sırasında* seçeneğini kullanır.
+
 
 ### Birimler ve Formatlar {#units--formats}
 
@@ -156,13 +162,13 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 <TabItem value="android" label="Android">
 
-![Profiles General Settings Units & formats Android](@site/static/img/personal/profiles/units_formats_android.png)
+![Profil genel ayarları Birimler ve biçimler Android](@site/static/img/personal/profiles/units_formats_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Profiles General Settings Units & formats iOS](@site/static/img/personal/profiles/units_formats_ios.png)
+![Profil genel ayarları Birimler ve biçimler iOS](@site/static/img/personal/profiles/units_formats_ios.png)
 
 </TabItem>
 
@@ -225,9 +231,9 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 |          | <Translate android="true" ids="navigate_point_format_utm"/> | 34N 5552876 423678 (Bölge Kuzey Doğu) . [<Translate android="true" ids="utm_format_descr"/>](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system) |
 |          | <Translate android="true" ids="navigate_point_format_mgrs"/> | Örnek: 34U DA 23678 52873 . [<Translate android="true" ids="mgrs_format_descr"/>](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)  |
 |          | <Translate android="true" ids="navigate_point_format_olc"/> | Örnek:  9F2X4WFJ+7W ([Açık Konum Kodu](https://en.wikipedia.org/wiki/Open_Location_Code) 9m x 14m alanı temsil eder)  |
-|          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> (Yalnızca Android sürümü) | Örnek: 2 215 227.87, 830 915.9 ([İsviçre koordinat sistemi](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
-|          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> (Yalnızca Android sürümü) | Örnek: 4 215 227.87, 1 830 915.9 ([İsviçre koordinat sistemi](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
-|          | <Translate android="true" ids="navigate_point_format_maidenhead"/> (Yalnızca Android sürümü) | Örnek: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
+|          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> | Örnek: 2 215 227.87, 830 915.9 ([İsviçre koordinat sistemi](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
+|          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> | Örnek: 4 215 227.87, 1 830 915.9 ([İsviçre koordinat sistemi](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
+|          | <Translate android="true" ids="navigate_point_format_maidenhead"/> | Örnek: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
 |  |  |  |
 | **<Translate android="true" ids="angular_measeurement"/>** (*Android*) / **<Translate ios="true" ids="angular_units"/>** (iOS)| Derece 180° | Tüm açısal değerler 0° ila 180° ve 0° ila -180° arasında okumalara sahiptir.  |
 |          | Derece 360° | Tüm açısal değerler 0° ila 360° arasında okumalara sahiptir.  |
@@ -260,7 +266,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,shared_string_other"/>*
 
-![Profiles General Settings Other Android](@site/static/img/personal/profiles/other_settings_android.png)
+![Profil genel ayarları Diğer Android](@site/static/img/personal/profiles/other_settings_android.png)
 
 </TabItem>
 
@@ -268,7 +274,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_others"/>*
 
-![Profiles General Settings Other iOS](@site/static/img/personal/profiles/profile_general_settings_other_ios.png)  
+![Profil genel ayarları Diğer iOS](@site/static/img/personal/profiles/profile_general_settings_other_ios.png)  
 
 </TabItem>
 
@@ -300,7 +306,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_overview_andr.png)
+![Navigasyon ayarları Android](@site/static/img/navigation/navigation_settings_overview_andr.png)
 
 </TabItem>
 
@@ -308,7 +314,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
-![Navigation Settings iOS](@site/static/img/navigation/navigation_settings_overview_2_ios.png)
+![Navigasyon ayarları iOS](@site/static/img/navigation/navigation_settings_overview_2_ios.png)
 
 </TabItem>
 
@@ -346,7 +352,7 @@ Navigasyon seçeneklerine ilişkin ayrıntılı bir genel bakış için, OsmAnd'
 - *<Translate android="true" ids="shared_string_menu,configure_profile,configure_map"/>*  
 - *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>* *→ Haritayı yapılandır*
 
-![Profiles Configure map Settings Android](@site/static/img/personal/profiles/profile_configure_map_1_andr.png)
+![Profil Haritayı yapılandır ayarları Android](@site/static/img/personal/profiles/profile_configure_map_1_andr.png)
 
 </TabItem>
 
@@ -354,7 +360,7 @@ Navigasyon seçeneklerine ilişkin ayrıntılı bir genel bakış için, OsmAnd'
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,configure_map"/>*  
 
-![Profiles Configure map Settings iOS](@site/static/img/personal/profiles/profile_configure_map_ios.png)
+![Profil Haritayı yapılandır ayarları iOS](@site/static/img/personal/profiles/profile_configure_map_ios.png)
 
 </TabItem>
 
@@ -384,7 +390,7 @@ Bu menü ile şunları yapabilirsiniz:
 - Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 - Şuraya git: *Menü → Ayarlar → Uygulama Profili → Ekranı yapılandır*
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_overview_1-1_andr.png)  ![Configure screen menu](@site/static/img/widgets/configure_screen_overview_3_andr.png)  
+![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_1-1_andr.png)  ![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_3_andr.png)  
 
 </TabItem>
 
@@ -392,7 +398,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_overview_ios_1.png)  ![Configure screen menu](@site/static/img/widgets/configure_screen_overview_ios_2.png)
+![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_ios_1.png)  ![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_ios_2.png)
 
 </TabItem>
 
@@ -409,7 +415,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,profile_appearance"/>*
 
-![Profiles Appearance](@site/static/img/personal/profiles/profile_appearance_1_andr.png)
+![Profil görünümü](@site/static/img/personal/profiles/profile_appearance_1_andr.png)
 
 </TabItem>
 
@@ -417,7 +423,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,profile_appearance"/>*  
 
-![Profiles Appearance](@site/static/img/personal/profiles/profile_appearance_1_ios_new.png)
+![Profil görünümü](@site/static/img/personal/profiles/profile_appearance_1_ios_new.png)
 
 </TabItem>
 
@@ -434,7 +440,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,profile_appearance"/>*
 
-![My location Appearance](@site/static/img/personal/profiles/location_appearance_andr.png)
+![Konumum görünümü](@site/static/img/personal/profiles/location_appearance_andr.png)
 
 **Konumum görünümü** ayarları, konumunuzun haritada hem sabitken (Dinlenme) hem de hareket halindeyken (Navigasyon) nasıl görüntülendiğini özelleştirmenize olanak tanır. Cihaz hızı **sıfırdan büyük** olduğunda hareket işletim sistemi tarafından algılanır.
 
@@ -444,7 +450,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,profile_appearance"/>*  
 
-![My location Appearance](@site/static/img/personal/profiles/location_appearance_2_ios_new.png)
+![Konumum görünümü](@site/static/img/personal/profiles/location_appearance_2_ios_new.png)
 
 **Konumum görünümü** ayarları, konumunuzun haritada hem sabitken (Dinlenme) hem de hareket halindeyken (Navigasyon) nasıl görüntülendiğini özelleştirmenize olanak tanır. Cihaz hızı **sıfırdan büyük** olduğunda hareket işletim sistemi tarafından algılanır.
 
@@ -499,14 +505,14 @@ Kullanılmayan [eklentilerin](../plugins/index.md#configure-plugin) tüm kontrol
 
 *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,ui_customization"/>*
 
-![Profile UI Customization Android](@site/static/img/personal/profiles/profile_ui_customization_android.png)  
+![Profil arayüz özelleştirme Android](@site/static/img/personal/profiles/profile_ui_customization_android.png)  
 
 Kullanıcı arayüzü özelleştirme özelliği ile [<Translate android="true" ids="shared_string_drawer"/>](../start-with/main-menu.md#customize-advanced-use-of-android), [<Translate android="true" ids="configure_map"/>](../map/configure-map-menu.md) ve [<Translate android="true" ids="context_menu_actions"/>](../map/map-context-menu.md) gibi eylemlerdeki öğe sayısını ayarlayabilirsiniz. Tüm olası öğelerden eklenen öğe sayısı hakkında bilgi, her özelliğin başlığının altında bulunabilir.
 
 
 ### Çekmece {#drawer}
 
-![Profile Drawer Android](@site/static/img/personal/profiles/profile_drawer_moving_android.png)  ![Profile Reset Android](@site/static/img/personal/profiles/profile_drawer_reset_item_android.png)  
+![Profil çekmece menüsü Android](@site/static/img/personal/profiles/profile_drawer_moving_android.png)  ![Profil sıfırlama Android](@site/static/img/personal/profiles/profile_drawer_reset_item_android.png)  
 
 - **Ana görünür öğeler** - *Kullanıcı Arayüzünü Özelleştir* bölümünde, [Çekmece'deki](../start-with/main-menu.md#customize-advanced-use-of-android) öğeleri tercihlerinize göre *yeniden sıralayabilir, gizleyebilir ve geri yükleyebilirsiniz*.
 
@@ -516,7 +522,7 @@ Kullanıcı arayüzü özelleştirme özelliği ile [<Translate android="true" i
 
 ### Haritayı Yapılandırma {#configuring-the-map}
 
-![Profile Configure map menu Android](@site/static/img/personal/profiles/profile_configure_map_visible_andr.png) ![Profile Configure map menu Android](@site/static/img/personal/profiles/profile_configure_map_show_andr.png)
+![Profil Haritayı yapılandır menüsü Android](@site/static/img/personal/profiles/profile_configure_map_visible_andr.png) ![Profil Haritayı yapılandır menüsü Android](@site/static/img/personal/profiles/profile_configure_map_show_andr.png)
 
 - **Harita menüsünü yapılandır** - *Kullanıcı Arayüzünü Özelleştir* bölümünde, [Haritayı yapılandır](../map/configure-map-menu.md) bölümündeki öğeleri *yeniden sıralayabilir veya gizleyebilirsiniz*, bu da sık kullanılan ayarlara hızlı erişim sağlar.
 
@@ -527,7 +533,7 @@ Kullanıcı arayüzü özelleştirme özelliği ile [<Translate android="true" i
 
 ### Bağlam Menüsü Eylemleri {#context-menu-actions}
 
-![Profile Context menu Android](@site/static/img/personal/profiles/profile_context_menu_visible_andr.png)  ![Profile Configure map menu Reset Android](@site/static/img/personal/profiles/profile_context_menu_hidden_2_andr.png)
+![Profil bağlam menüsü Android](@site/static/img/personal/profiles/profile_context_menu_visible_andr.png)  ![Profil Haritayı yapılandır menüsü sıfırlama Android](@site/static/img/personal/profiles/profile_context_menu_hidden_2_andr.png)
 
 - **Harita bağlam menüsü** - Kullanıcı Arayüzünü Özelleştir bölümünde, sık kullanılan özelliklere erişimi optimize etmek için [harita bağlam menüsündeki](../map/map-context-menu.md) öğeleri yeniden sıralayabilir veya gizleyebilirsiniz.
 
@@ -548,7 +554,7 @@ Eklentinin ayarlarına erişmek için önce ana menünün *Eklenti bölümünde*
 
 Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugin_settings"/>*  
 
-![Profile Settings Plugins Android](@site/static/img/personal/profiles/profile_plugins_1_andr.png)
+![Profil ayarları Eklentiler Android](@site/static/img/personal/profiles/profile_plugins_1_andr.png)
 
 </TabItem>
 
@@ -556,7 +562,7 @@ Eklentinin ayarlarına erişmek için önce ana menünün *Eklenti bölümünde*
 
 Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group"/>*
 
-![Profile Settings Plugins iOS](@site/static/img/personal/profiles/profile_plugins_1_ios.png)
+![Profil ayarları Eklentiler iOS](@site/static/img/personal/profiles/profile_plugins_1_ios.png)
 
 </TabItem>
 
@@ -581,7 +587,7 @@ Eklentiler uygulamanın ek özelliklerini açar ve [ücretli veya ücretsiz](../
 
   > ***OsmAnd geliştirme eklentisinin ayarlarını değiştirmek tüm profilleri etkiler.***
 
-- **Wikipedia** (Yalnızca iOS). Bu menü *[Wikipedia eklentisi ayarlarını](../plugins/wikipedia.md#wikipedia-settings)* açar. Makalelerin görüntüleneceği dili seçebilir ve Wikipedia'dan resim indirip indirmeyeceğinizi seçebilirsiniz. Seyahatinizde Wikipedia'ya sahip olmak, ziyaret ettiğiniz yerler hakkında bilgi sağlayarak deneyiminizi geliştirir. Çevrimdışı çalışır ve ilgi çekici noktalarla ilgili Wikipedia makalelerini doğrudan haritada görüntüler.
+- **Wikipedia**. Bu menü seçili profil için *[Wikipedia eklentisi ayarlarını](../plugins/wikipedia.md#wikipedia-settings)* açar. Makalelerin görüntüleneceği dili seçebilir, Wikipedia'dan resim indirip indirmeyeceğinizi seçebilir ve resim önbelleğini temizleyebilirsiniz. Seyahatinizde Wikipedia'ya sahip olmak, ziyaret ettiğiniz yerler hakkında bilgi sağlayarak deneyiminizi geliştirir. Çevrimdışı çalışır ve ilgi çekici noktalarla ilgili Wikipedia makalelerini doğrudan haritada görüntüler.
 
 - **Araç Metrikleri**. Bu menü *[Araç metrikleri eklentisi ayarlarını](../plugins/vehicle-metrics.md#scanner-settings)* açar. OBD-II tarayıcısını OsmAnd'a bağlamanıza olanak tanır.
 
@@ -595,13 +601,13 @@ Eklentiler uygulamanın ek özelliklerini açar ve [ücretli veya ücretsiz](../
 
 <TabItem value="android" label="Android">
 
-![Profiles Actions Settings Android](@site/static/img/personal/profiles/profile_actions_settings_android.png)  
+![Profil eylem ayarları Android](@site/static/img/personal/profiles/profile_actions_settings_android.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Profiles Actions Settings iOS](@site/static/img/personal/profiles/profile_actions_settings_ios.png)  
+![Profil eylem ayarları iOS](@site/static/img/personal/profiles/profile_actions_settings_ios.png)  
 
 </TabItem>
 

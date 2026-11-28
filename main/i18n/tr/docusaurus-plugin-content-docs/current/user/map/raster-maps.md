@@ -1,5 +1,5 @@
 ---
-source-hash: 043c3d053988abe0ba83e837d783f54de689b5001b7403f71bb4437218bfb9e4
+source-hash: 36e97b90c3769611facb2ea509fb7332fc9cfadf389290599e8b1eb4dd90b35a
 sidebar_position: 7
 title:  Raster Haritalar (Çevrimiçi / Çevrimdışı)
 ---
@@ -61,7 +61,7 @@ Ayrıca haritaların [ana kaynağını](#main) vektör haritalardan çevrimiçi 
 - **iOS**. *iOS* için bu özellik varsayılan olarak çalışır.
 - **Android**. *Android* için, OsmAnd'da raster haritaları kullanmak için [Çevrimiçi haritalar eklentisini](../plugins/online-map.md) etkinleştirmeniz gerekir. Şu adımları izleyin: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_online_maps"/> → &#8942; → <Translate android="true" ids="shared_string_enable"/>*
 
-**[Katman parametrelerini değiştirin](#layers)**. Raster harita katmanlarının görünürlüğünü ve karışımını iyileştirmek için, ekran kaydırıcısını kullanarak katman şeffaflığını ayarlayabilirsiniz. Ayrıca, poligonları gizleyerek vektör harita stilini değiştirebilir, böylece alt katmanlar daha görünür hale gelir. Bu, özellikle uydu görüntülerini görüntülerken kullanışlıdır.
+**[Katman parametrelerini değiştirin](#layers)**. Raster harita katmanlarını harmanlamak için, ekran kaydırıcısını kullanarak katman görünürlüğünü ayarlayabilirsiniz. Ayrıca, poligonları gizleyerek vektör harita stilini değiştirebilir, böylece alt katmanlar daha görünür hale gelir. Bu, özellikle uydu görüntülerini görüntülerken kullanışlıdır.
 
 
 ## Katmanlar {#layers}
@@ -84,7 +84,7 @@ Ayrıca haritaların [ana kaynağını](#main) vektör haritalardan çevrimiçi 
 
 OsmAnd'da raster haritalar, çevrimdışı kullanım için optimize edilmiş varsayılan vektör haritaların yanı sıra ek bir harita kaynağı olarak hizmet edebilir.  
 
-Temel haritanızı tamamlamak için bir veya iki çevrimiçi döşeme katmanı ekleme esnekliğine sahipsiniz. Bu, ekranınızda aynı anda üç harita katmanına kadar (artı Arazi) görüntülemenizi sağlar (artı Arazi). Bunları bir pasta gibi düşünün: [**Alt Katman**](#underlay) (alttaki raster taban), [**Ana**](#main) (vektör veya raster çekirdek), [**Üst Katman**](#overlay) (üstteki raster), tümünün üzerinde [**Arazi**](#terrain) gölgelendirmesiyle. Örneğin, uydu görüntüsünü Alt Katman olarak, OsmAnd'ın çevrimdışı vektör haritasını Ana katman olarak artan şeffaflıkla ve bisiklet yolu haritasını Üst Katman olarak kullanabilirsiniz.
+Temel haritanızı tamamlamak için bir veya iki çevrimiçi döşeme katmanı ekleme esnekliğine sahipsiniz. Bu, ekranınızda aynı anda üç harita katmanına kadar (artı Arazi) görüntülemenizi sağlar (artı Arazi). Bunları bir pasta gibi düşünün: [**Alt Katman**](#underlay) (alttaki raster taban), [**Ana**](#main) (vektör veya raster çekirdek), [**Üst Katman**](#overlay) (üstteki raster), tümünün üzerinde [**Arazi**](#terrain) gölgelendirmesiyle. Örneğin, uydu görüntüsünü Alt Katman olarak, OsmAnd'ın çevrimdışı vektör haritasını Ana katman olarak azaltılmış görünürlükle ve bisiklet yolu haritasını Üst Katman olarak kullanabilirsiniz.
 
 >[Vektör haritalar](./vector-maps.md), [Ana](#main) katmanında (**yalnızca** orada ve varsayılan olarak) kullanılabilir. Raster haritalar üç katmanda da kullanılabilir: Ana, Alt Katman ve Üst Katman.
 
@@ -92,7 +92,7 @@ Temel haritanızı tamamlamak için bir veya iki çevrimiçi döşeme katmanı e
 
 Bu katmanları daha hızlı değiştirmek istiyorsanız ([Ana harita kaynağı](#main), [Üst Katman](#overlay), [Alt Katman](#underlay) ve [Arazi](#terrain)), harita ekranına bir [Hızlı Eylem (Özel düğme)](../widgets/quick-action.md) ekleyebilir ve buna karşılık gelen harita eylemlerini atayabilirsiniz.
 
-Katmanlarınızla harmanlamak için temel haritanın şeffaflığını da ayarlayabilirsiniz. Gerekirse, hızlı ayarlamalar için ana ekranda bir şeffaflık kaydırıcısı etkinleştirebilirsiniz.
+Katmanlarınızla harmanlamak için temel haritanın görünürlüğünü de ayarlayabilirsiniz. Gerekirse, hızlı ayarlamalar için ana ekranda bir kaydırıcı etkinleştirebilirsiniz.
 
 ### Ana {#main}
 
@@ -126,7 +126,7 @@ Varsayılan olarak, ana harita [Çevrimdışı vektör haritalarına](./vector-m
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,layer_overlay"/>*  
 
-![Alt katman / üst katman yapılandırması Android](@site/static/img/plugins/online-maps/overlay-andr.png)  
+![Alt katman / üst katman yapılandırması Android](@site/static/img/plugins/online-maps/overlay-andr.webp)  
 
 </TabItem>
 
@@ -134,15 +134,15 @@ Varsayılan olarak, ana harita [Çevrimdışı vektör haritalarına](./vector-m
 
 Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,map_settings_over"/>*  
 
-![Alt katman / üst katman yapılandırması iOS](@site/static/img/plugins/online-maps/overlay-ios.png)  
+![Alt katman / üst katman yapılandırması iOS](@site/static/img/plugins/online-maps/overlay-ios.webp)  
 
 </TabItem>
 
 </Tabs>
 
 1. Üst katman haritasını *açın/kapatın*.
-2. *Katman üstü şeffaflığı* (*Android*)/ Katman üstü haritasının *Şeffaflığı* (*iOS*).
-3. *Şeffaflık kaydırıcısını göster* (*Android*) / *Haritada kaydırıcıyı göster* (*iOS*). Şeffaflık ayarlarına hızlı erişim.
+2. *<Translate android="true" ids="overlay_transparency"/>* (*Android*) / *<Translate ios="true" ids="visibility"/>* (*iOS*). %0'da Üst Katman haritası gizlenir; %100'de tamamen görünür.
+3. *<Translate android="true" ids="show_transparency_seekbar"/>* (*Android*) / *<Translate ios="true" ids="map_settings_show_slider_map"/>* (*iOS*). Görünürlük ayarına hızlı erişim.
 4. *Katman üstü harita kaynağı* (*Android*) / *Mevcut katmanlar* (*iOS*). Yüklemek veya güncellemek için bir döşeme haritası seçebilirsiniz.
 5. *Harita sembollerini göster* - metin, yol işaretleri ve diğerleri gibi.  
 6. *Çevrimiçi kaynak ekle* (*iOS*). [Yeni çevrimiçi kaynak ekleyin](#add-new-online-source).
@@ -156,7 +156,7 @@ Varsayılan olarak, ana harita [Çevrimdışı vektör haritalarına](./vector-m
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,layer_underlay"/>*  
 
-![Alt katman / üst katman yapılandırması Android](@site/static/img/plugins/online-maps/underlay-andr.png)
+![Alt katman / üst katman yapılandırması Android](@site/static/img/plugins/online-maps/underlay-andr.webp)
 
 </TabItem>
 
@@ -164,15 +164,15 @@ Varsayılan olarak, ana harita [Çevrimdışı vektör haritalarına](./vector-m
 
 Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,map_settings_under"/>*
 
-![Alt katman / üst katman yapılandırması iOS](@site/static/img/plugins/online-maps/underlay-ios.png)  
+![Alt katman / üst katman yapılandırması iOS](@site/static/img/plugins/online-maps/underlay-ios.webp)  
 
 </TabItem>
 
 </Tabs>
 
 1. Alt katman haritasını *açın/kapatın*.
-2. *Temel harita şeffaflığı*.
-3. *Şeffaflık kaydırıcısını göster* (*Android*) / *Haritada kaydırıcıyı göster* (*iOS*). Şeffaflık ayarlarına hızlı erişim.
+2. *<Translate android="true" ids="map_transparency"/>*. %100'de temel harita tamamen görünür; %0'da yalnızca Alt Katman haritası gösterilir.
+3. *<Translate android="true" ids="show_transparency_seekbar"/>* (*Android*) / *<Translate ios="true" ids="map_settings_show_slider_map"/>* (*iOS*). Görünürlük ayarına hızlı erişim.
 4. *Alt katman harita kaynağı* (*Android*) / *Mevcut katmanlar* (*iOS*). Yüklemek veya güncellemek için bir döşeme haritası seçebilirsiniz.
 5. *Poligonları göster/gizle*.
 6. *Çevrimiçi kaynak ekle* (*iOS*). [Yeni çevrimiçi kaynak ekleyin](#add-new-online-source).

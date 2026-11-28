@@ -1,5 +1,5 @@
 ---
-source-hash: 3a1b19203e3a6ba30e182f8b8c57f3ac468e000ae98042c571c03b94e20ce825
+source-hash: 15d49bb0a51bde6a96859143a096fc9ae43659fa8e1fada3dc9753b8a8f92c70
 sidebar_position: 20
 title:  Wikipedia
 ---
@@ -122,25 +122,6 @@ Arama düğmesine dokunduğunuzda, tüm metni ve/veya belirli bir kategoriyi [ar
 - **Android** sürümünde, ekranın sol üst köşesindeki *Arama simgesine* dokunarak ve/veya menüdeki *Arama seçeneğine* dokunarak [Arama'yı](../search/index.md) açabilirsiniz.
 - **iOS** sürümünde, [Arama'yı](../search/index.md) açmak için Arama simgesi ekranın sol üst köşesindedir.
 
-<!--
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-![Android'de Wikipedia araması](@site/static/img/map/map-wikipedia-search.png)
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![iOS'ta Wikipedia araması](@site/static/img/map/map-wikipedia-search_ios.png)
-
-</TabItem>
-
-</Tabs>
-
--->
-
 - Wikipedia [kategorisine](../search/search-poi.md#poi-search-by-categories) göre arama yapmak için şunu seçin: *<Translate android="true" ids="map_widget_search,search_categories,shared_string_wikipedia"/>*
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -202,7 +183,12 @@ Wikipedia makalesini açmak için:
 
 ## Wikipedia Ayarları {#wikipedia-settings}
 
-[Makaleleri](#wikipedia-article) okumak için tercih ettiğiniz [dil(-dil)](#set-preferred-language)i ayarlayabilir ve ayrıca her [profil](../personal/profiles.md) için [görsel indirme seçeneklerini](#download-images) yapılandırabilirsiniz.
+[Makaleleri](#wikipedia-article) okumak için tercih ettiğiniz [dil(-dil)](#set-preferred-language)i her [profil](../personal/profiles.md) için ayarlayabilir, [görsel indirme seçeneklerini](#download-images) yapılandırabilir ve [görsel önbelleğini](#image-cache) yönetebilirsiniz. iOS'ta görsel indirme seçenekleri her profil için ayarlanır. Android'de tüm profiller için geçerlidir.
+
+Tüm Wikipedia ayarları Wikipedia eklenti ayarlarında toplanmıştır:
+
+- **Android**. Şuraya gidin: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings"/>*. Ayarlarını değiştirmek istediğiniz profili seçmek için ekranın üstündeki profil düğmesini kullanın.
+- **iOS**. Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699;*
 
 ### Tercih Edilen Dili Ayarla {#set-preferred-language}
 
@@ -232,8 +218,9 @@ OsmAnd uygulamasının **Android** ve **iOS** sürümlerinde, *Haritayı Yapıla
 :::note
 **iOS** sürümünde, Wikipedia makaleleri için tercih edilen dili aşağıdaki yollarla da ayarlayabilirsiniz:  
 
-- *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps"/>*  
-- *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/>* → &#x2699
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,shared_string_languages"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699;*
 
 :::
 
@@ -281,12 +268,38 @@ OsmAnd uygulamasının **Android** ve **iOS** sürümlerinde, *Haritayı Yapıla
 
 </Tabs>
 
-Uygulamanın **iOS** sürümünde, görsel indirme seçeneklerine *Wikipedia eklenti ayarları* aracılığıyla da erişebilirsiniz:
+Görsel indirme seçeneklerine *Wikipedia eklenti ayarları* aracılığıyla da erişebilirsiniz:
 
-- *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps,wikivoyage_download_pics"/>*  
-- *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699 → <Translate ios="true" ids="wikivoyage_download_pics"/>*
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,download_images"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps,wikivoyage_download_pics"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699; → <Translate ios="true" ids="wikivoyage_download_pics"/>*
 
 ![Görselleri değiştirme](@site/static/img/plugins/wikipedia/images_menu_ios.png)
+
+### Görsel Önbelleği {#image-cache}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Android'de görsel önbelleği](@site/static/img/plugins/wikipedia/image_cache_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![iOS'ta görsel önbelleği](@site/static/img/plugins/wikipedia/image_cache_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Wikipedia eklenti ayarları, cihazınıza kaydedilen görsellerin boyutunu gösterir. Görsel önbelleği Seyahat rehberleriyle paylaşılır, bu nedenle önbelleği temizlemek Seyahat rehberlerinin kaydedilmiş görsellerini de siler.
+
+Kaydedilen görselleri silmek için şuraya gidin:
+
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,images_cache"/>* → *<Translate android="true" ids="shared_string_clear"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699; → <Translate ios="true" ids="wikivoyage_download_pics,remove_cache"/>*
 
 
 ## İlgili Makaleler {#related-articles}

@@ -1,5 +1,5 @@
 ---
-source-hash: 30ffc7f0d41543a8f54731ed3262469f812497db1848deacdc4b0eb554ec2b26
+source-hash: 19d6ff7c55c3913d09f5ad722d1053eb202a843057869e98633ff5ce9589d713
 sidebar_position: 6
 title: Koordinat Arama
 ---
@@ -43,7 +43,7 @@ OsmAnd, **Koordinat araması**nın bulunduğu *Arama aracı → [Adres arama sek
 
 </Tabs>
 
-Koordinatlar mevcut herhangi bir formatta girilebilir, ancak bulunan konum *Profili yapılandır → Genel ayarlar → Birimler ve formatlar* bölümünde belirtilen formatta görüntülenir.
+Koordinatlar mevcut herhangi bir formatta girilebilir, ancak bulunan konum, *Profili yapılandır → Genel ayarlar → Birimler ve formatlar* bölümünde belirtilen listedeki formatlarda, Birincil format ilk sırada olacak şekilde görüntülenir.
 
 - Koordinat aramasını kullanmak için, her bir ilgili alana ayrı ayrı yazabilir veya daha önce kopyalanmış koordinatları arama alanına yapıştırabilir veya içine girebilirsiniz. Uygulama, uygun bir konum seçmenizi ister.
 - Koordinat Araması, belirtilen format listedeki alanla değiştirildiğinde bir koordinat formatını diğerine otomatik olarak dönüştürür.
@@ -115,7 +115,7 @@ Arama için koordinatları girmenin birkaç yolu vardır. Her birini kullanmak i
 - *Giriş kuralları*. Koordinatlar bir MGRS bölgesinden, bir kareden ve doğu ve kuzey ofsetlerini gösteren iki rakamdan oluşur.
 - *En sık kullanılan*. MGRS formatı askeri navigasyon ve iletişimde yaygın olarak kullanılır ve açık hava meraklıları ve yürüyüşçüler için de faydalı olabilir.
 
-### İsviçre Izgarası (Yalnızca Android) {#swiss-grid}
+### İsviçre Izgarası {#swiss-grid}
 
 ![Koordinat Arama Android](@site/static/img/search/coordinates_search_Swiss_andr.png)  
 
@@ -128,7 +128,7 @@ Arama için koordinatları girmenin birkaç yolu vardır. Her birini kullanmak i
     - CH1903+, İsviçre'deki tektonik hareketlerdeki değişikliklerin neden olduğu koordinatlardaki kaymaları hesaba katmak için düzeltmeler içerir.
 - *En sık kullanılan*. İsviçre Izgarası (CH1903) ve İsviçre Izgarası (CH1903+) formatları İsviçre'de jeodezik ölçümler, kartografi, coğrafi bilgi sistemleri ve inşaat ve mühendislik için kullanılır. Bu formatlar, İsviçre'ye özgü yerel bir koordinat sistemi sağlar.
 
-### Maidenhead Konum Belirleyici Sistemi (Yalnızca Android) {#maidenhead-locator-system}
+### Maidenhead Konum Belirleyici Sistemi {#maidenhead-locator-system}
 
 ![Koordinat Arama Android](@site/static/img/search/coordinates_search_maidenhead.webp)
 
@@ -136,22 +136,41 @@ Arama için koordinatları girmenin birkaç yolu vardır. Her birini kullanmak i
 - *Giriş kuralları*. Koordinatlar, harf ve rakam çiftlerinden oluşur. Daha uzun konum belirleyiciler daha yüksek konumsal doğruluk sağlar.  
 - *En sık kullanılan*. Maidenhead Konum Belirleyici Sistemi, amatör radyo operatörleri tarafından istasyon konumu, radyo iletişimi ve yarışmalar için yaygın olarak kullanılır.
 
-Her profil için ayrı ayrı farklı bir koordinat formatı ayarlayabilirsiniz. Bunu yapmak için *Genel ayarlar → [Koordinat formatı](../personal/profiles.md#units--formats)* yolunu izleyin.
+Her profil için ayrı ayrı farklı bir koordinat formatı listesi ayarlayabilirsiniz. Bunu yapmak için *Genel ayarlar → [Koordinat formatı](../personal/profiles.md#units--formats)* yolunu izleyin.
 
 
-## Koordinat Formatını Özelleştir (Yalnızca Android) {#customize-coordinate-format}
+## Koordinat Formatını Özelleştir {#customize-coordinate-format}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Koordinat Arama Android](@site/static/img/search/customising_format.webp) ![Koordinat Arama Android](@site/static/img/search/searching_format.webp)
 
 Mevcut profil için mevcut koordinat formatları listesini özelleştirebilirsiniz.  
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,coordinates_format"/>*
 
-Bu ekranda şunları yapabilirsiniz:  
-- Birincil koordinat formatını ayarlamak, koordinat formatlarını yeniden sıralamak veya kaldırmak için *Düzenle* düğmesine dokunun.
-- Başka bir koordinat formatı eklemek için + öğesine dokunun.
-- Varsayılan koordinat formatları listesini geri yüklemek veya başka bir profilden koordinat formatlarını kopyalamak için ⋮ menüsünü açın.
+</TabItem>
 
-Koordinatlara göre arama yaparken, Son kullanılanlar listesinden bir koordinat formatı seçebilir veya tüm mevcut koordinat sistemlerine göz atmak için *Başka bir format seç* öğesine dokunabilirsiniz. Ayrıca koordinat sistemi adı veya EPSG koduyla arama yapabilirsiniz.
+<TabItem value="ios" label="iOS">
+
+![Koordinat Arama iOS](@site/static/img/search/customising_format_ios.webp) ![Koordinat Arama iOS](@site/static/img/search/searching_format_ios.webp)
+
+Mevcut profil için mevcut koordinat formatları listesini özelleştirebilirsiniz.  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,units_and_formats,coords_format"/>*
+
+</TabItem>
+
+</Tabs>
+
+Listedeki ilk format **Birincil** formattır. [Harita bağlam menüsünde](../map/map-context-menu.md) ilk sırada gösterilir ve [koordinat widget'larında](../widgets/info-widgets.md#coordinates-widget) varsayılan olarak kullanılır.
+
+Bu ekranda şunları yapabilirsiniz:  
+- Birincil koordinat formatını ayarlamak, koordinat formatlarını yeniden sıralamak veya kaldırmak için *Düzenle* düğmesine dokunun. Listede en az bir koordinat formatı kalmalıdır.
+- Başka bir koordinat formatı eklemek için + öğesine dokunun. *Format ekle* ekranında, 5.000'den fazla yerel ve ulusal EPSG kodundan oluşan bir veritabanında ülkeye, ada veya kimliğe göre arama yapın. Eklenen her format listenin sonunda görünür.
+- Varsayılan koordinat formatları listesini geri yüklemek veya başka bir profilden koordinat formatlarını kopyalamak için ⋮ menüsünü açın. 
+
+Koordinatlara göre arama yaparken, Son kullanılanlar listesinden bir koordinat formatı seçebilir veya tüm mevcut koordinat sistemlerine göz atmak için *Başka bir format seç* öğesine dokunabilirsiniz. Ayrıca koordinat sistemi adı veya EPSG koduyla arama yapabilirsiniz. *Son kullanılanlar* listesi, eklediğiniz son 5 formatı gösterir. EPSG formatları için koordinat alanları *Easting / X* ve *Northing / Y* alanlarıdır.
 
 
 <!--
