@@ -1,5 +1,5 @@
 ---
-source-hash: 12859aed31054d27571dc9a0910d7e62a38fcd714e1d7bfee71f8429a0d97b36
+source-hash: b4619639adb2d5e3d6b6f586ec94e6848cf1ff4a970a0e9fc0c20c0320aa4f1e
 sidebar_position: 2
 title:  Туристичні путівники
 ---
@@ -30,13 +30,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Travel guides view General](@site/static/img/guides/travel_guides_view_android.png)
+![Туристичні путівники, загальний вигляд](@site/static/img/guides/travel_guides_view_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Maps menu iOS](@site/static/img/personal/maps/travel_guides_overview_ios.png)
+![Меню мап iOS](@site/static/img/personal/maps/travel_guides_overview_ios.png)
 
 </TabItem>
 
@@ -67,7 +67,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_travel_guides"/>*
 
-![Travel guides download menu](@site/static/img/guides/travel_guides_download.png)
+![Меню завантаження туристичних путівників](@site/static/img/guides/travel_guides_download.png)
 
 </TabItem>
 
@@ -75,7 +75,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,travel_guides_beta"/>*
 
-![Maps menu iOS](@site/static/img/guides/travel_guides_download_1_ios.png)
+![Меню мап iOS](@site/static/img/guides/travel_guides_download_1_ios.png)
 
 </TabItem>
 
@@ -99,13 +99,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Travel guides main screen](@site/static/img/guides/travel_guides_main_screen_1.png) ![Travel guides main screen 2](@site/static/img/guides/travel_guides_main_screen_2.png)
+![Головний екран туристичних путівників](@site/static/img/guides/travel_guides_main_screen_1.png) ![Головний екран туристичних путівників 2](@site/static/img/guides/travel_guides_main_screen_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides main screen](@site/static/img/guides/travel_guides_main_screen_1_ios.webp) ![Travel guides main screen 2](@site/static/img/guides/travel_guides_main_screen_2_ios.webp)
+![Головний екран туристичних путівників](@site/static/img/guides/travel_guides_main_screen_1_ios.webp) ![Головний екран туристичних путівників 2](@site/static/img/guides/travel_guides_main_screen_2_ios.webp)
 
 </TabItem>
 
@@ -124,13 +124,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_search_android.png)
+![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_search_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_search_1_ios.webp)
+![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_search_1_ios.webp)
 
 </TabItem>
 
@@ -154,13 +154,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Travel guides options menu](@site/static/img/guides/travel_guides_options_android.png)
+![Меню опцій туристичних путівників](@site/static/img/guides/travel_guides_options_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_options_ios.png)
+![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_options_ios.png)
 
 </TabItem>
 
@@ -170,7 +170,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 У меню "Опції" ви можете вибрати, чи зберігати зображення в переглянутих статтях для використання в автономному режимі. Ви також можете очистити наявний кеш зображень або видалити історію пошуку (працює лише при пошуку в *туристичних путівниках*).
 
 - &nbsp;**<Translate android="true" ids="wikivoyage_download_pics"/>**. Зображення в статтях можна завантажувати для використання в автономному режимі.  
-- &nbsp;**<Translate android="true" ids="images_cache"/>**. Очищує кеш зображень для звільнення пам'яті.
+- &nbsp;**<Translate android="true" ids="images_cache"/>**. Очищує кеш зображень для звільнення пам'яті. Кеш спільний із плагіном Wikipedia, тож його очищення також видаляє збережені зображення статей Wikipedia.
 - &nbsp;**<Translate android="true" ids="delete_search_history"/>**. Очищує [історію пошуку](#search).
 
 ## Туристична стаття {#travel-article}
@@ -179,13 +179,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Travel guides article](@site/static/img/guides/travel_guides_article.png)
+![Туристична стаття](@site/static/img/guides/travel_guides_article.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_article_ios.png)
+![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_article_ios.png)
 
 </TabItem>
 
@@ -212,13 +212,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Travel guides contents menu](@site/static/img/guides/travel_guides_navigation_menu.png)
+![Меню змісту туристичних путівників](@site/static/img/guides/travel_guides_navigation_menu.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_navigation_menu_ios.png)
+![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_navigation_menu_ios.png)
 
 </TabItem>
 
@@ -234,13 +234,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Travel guides contents menu](@site/static/img/guides/travel_guides_contents_menu_android.png)
+![Меню змісту туристичних путівників](@site/static/img/guides/travel_guides_contents_menu_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_contents_menu_ios.png)
+![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_contents_menu_ios.png)
 
 </TabItem>
 
@@ -264,13 +264,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Travel guides points  menu](@site/static/img/guides/travel_guides_points_on_the_map_2.png) ![Travel guides points menu](@site/static/img/guides/travel_guides_articles_three_dots_point.png)  
+![Меню точок туристичних путівників](@site/static/img/guides/travel_guides_points_on_the_map_2.png) ![Меню точок туристичних путівників](@site/static/img/guides/travel_guides_articles_three_dots_point.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_points_on_the_map_1_ios.png) ![Travel guides search menu](@site/static/img/guides/travel_guides_points_on_the_map_2_ios.png)
+![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_points_on_the_map_1_ios.png) ![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_points_on_the_map_2_ios.png)
 
 </TabItem>
 
@@ -292,12 +292,12 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Альтернативний спосіб перегляду *туристичних путівників* — відобразити їх на мапі за допомогою меню *Налаштувати мапу*. Ця функція не стосується можливості, яку надає OsmAnd для використання Wikivoyage, вона стосується лише треків. Детальніше ви можете прочитати в нашому [блозі](https://osmand.net/blog/routes#generated-travel-routes).
 
-![Travel guides points menu](@site/static/img/guides/travel_guides_travel_routes_path.png) ![Travel guides points menu](@site/static/img/guides/travel_guides_travel_routes_view.png)
+![Меню точок туристичних путівників](@site/static/img/guides/travel_guides_travel_routes_path.png) ![Меню точок туристичних путівників](@site/static/img/guides/travel_guides_travel_routes_view.png)
 
 
 ### Туристичні маршрути та статті на мапі {#travel-routes-and-articles-on-the-map}
 
-![Travel guides points  menu](@site/static/img/guides/travel_guides_articles_routes_on_the_map.png) ![Travel guides points  menu](@site/static/img/guides/travel_guides_articles_routes_context_menu.png)  
+![Меню точок туристичних путівників](@site/static/img/guides/travel_guides_articles_routes_on_the_map.png) ![Меню точок туристичних путівників](@site/static/img/guides/travel_guides_articles_routes_context_menu.png)  
 
 Після того, як ви увімкнете відображення *туристичних маршрутів* у меню *Налаштувати мапу*, на мапі з'являться кола різних кольорів. Помаранчеві позначають треки маршрутів, статті про маршрути та деякі шляхові точки. Торкніться певного маршруту, статті або точки, а потім натисніть кнопку *Завантажити* (&#9047;), і ви зможете [керувати ними як треком](#manage-as-gpx-track).
 
@@ -314,7 +314,7 @@ https://osmand.net/blog/routes/#generated-travel-routes
 
 ## Керування як GPX-треком {#manage-as-gpx-track}
 
-![Travel guides points menu 2](@site/static/img/guides/travel_guides_points_on_the_map.png) ![Travel guides points menu 2](@site/static/img/guides/travel_guides_articles_my_places.png)  
+![Меню точок туристичних путівників 2](@site/static/img/guides/travel_guides_points_on_the_map.png) ![Меню точок туристичних путівників 2](@site/static/img/guides/travel_guides_articles_my_places.png)  
 
 Після додавання *туристичних путівників* на мапу, *туристичні статті* можна зберегти як GPX-трек і керувати ними через меню *[Мої місця](../personal/myplaces.md)* (*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_tracks,icon_group_travel"/>*). Їх можна відображати на мапі, ділитися ними, перейменовувати, переміщувати в іншу папку, експортувати або видаляти.  
 
@@ -334,13 +334,13 @@ https://osmand.net/blog/routes/#generated-travel-routes
 
 <TabItem value="android" label="Android">
 
-![Travel guides combine with Wikipedia 1](@site/static/img/guides/travel_guides_wikipedia_1.png) ![Travel guides combine with Wikipedia 2](@site/static/img/guides/travel_guides_wikipedia_2.png)
+![Туристичні путівники разом із Wikipedia 1](@site/static/img/guides/travel_guides_wikipedia_1.png) ![Туристичні путівники разом із Wikipedia 2](@site/static/img/guides/travel_guides_wikipedia_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Travel guides search menu](@site/static/img/guides/travel_guides_wikipedia_1_ios.png)  ![Travel guides search menu](@site/static/img/guides/travel_guides_wikipedia_2_ios.png)
+![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_wikipedia_1_ios.png)  ![Меню пошуку туристичних путівників](@site/static/img/guides/travel_guides_wikipedia_2_ios.png)
 
 </TabItem>
 
@@ -350,7 +350,7 @@ https://osmand.net/blog/routes/#generated-travel-routes
 
 У деяких випадках *[вкладка "Закладки"](#explore-and-bookmark)* OsmAnd запропонує вам завантажити [шар мапи з Вікіпедії](../plugins/wikipedia.md#download-wikipedia-packages) для перегляду пов'язаних статей в автономному режимі.
 
-![Travel guides download Wikipedia](@site/static/img/guides/travel_guides_wikipedia_download.png)
+![Завантаження Wikipedia для туристичних путівників](@site/static/img/guides/travel_guides_wikipedia_download.png)
 
 :::info ПРИМІТКА
 [Плагін "Вікіпедія"](../plugins/wikipedia.md) — це [платна функція](../purchases/index.md) застосунку OsmAnd.

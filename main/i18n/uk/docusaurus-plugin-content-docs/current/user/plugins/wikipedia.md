@@ -1,5 +1,5 @@
 ---
-source-hash: 3a1b19203e3a6ba30e182f8b8c57f3ac468e000ae98042c571c03b94e20ce825
+source-hash: 15d49bb0a51bde6a96859143a096fc9ae43659fa8e1fada3dc9753b8a8f92c70
 sidebar_position: 20
 title:  Вікіпедія
 ---
@@ -52,7 +52,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 Щоб завантажити дані Вікіпедії для регіону, перейдіть до [доступних для завантаження пакетів у *Головному меню*](../start-with/download-maps.md#downloading-maps), знайдіть потрібний регіон і відкрийте його. Дані Вікіпедії будуть серед інших пакетів.
 
-Ви можете відкрити дані Вікіпедії для завантаження за регіонами наступним чином:
+Ви можете відкрити дані Вікіпедії для завантаження за регіонами так:
 
 1. **Android**. Перейдіть до: *<Translate android="true" ids="shared_string_menu,maps_and_resources,regions"/>*
 2. **iOS**. Перейдіть до: *<Translate ios="true" ids="shared_string_menu,res_mapsres,res_worldwide"/>*
@@ -122,25 +122,6 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 - У версії **Android** ви можете відкрити [Пошук](../search/index.md), натиснувши *іконку Пошуку* у верхньому лівому куті екрана та/або натиснувши опцію *Пошук* у меню.
 - У версії **iOS** для відкриття [Пошуку](../search/index.md) іконка Пошуку знаходиться у верхньому лівому куті екрана.
 
-<!--
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-![Wikipedia search on Android](@site/static/img/map/map-wikipedia-search.png)
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![Wikipedia search on iOS](@site/static/img/map/map-wikipedia-search_ios.png)
-
-</TabItem>
-
-</Tabs>
-
--->
-
 - Щоб шукати за [категорією](../search/search-poi.md#poi-search-by-categories) Вікіпедії, виберіть: *<Translate android="true" ids="map_widget_search,search_categories,shared_string_wikipedia"/>*
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -202,7 +183,12 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 ## Налаштування Вікіпедії {#wikipedia-settings}
 
-Ви можете [встановити мову(и)](#set-preferred-language), якою ви бажаєте читати [статті](#wikipedia-article), а також налаштувати [параметри завантаження зображень](#download-images) для кожного [профілю](../personal/profiles.md).
+Ви можете [встановити мову(и)](#set-preferred-language), якою ви бажаєте читати [статті](#wikipedia-article), для кожного [профілю](../personal/profiles.md), налаштувати [параметри завантаження зображень](#download-images) та керувати [кешем зображень](#image-cache). В iOS параметри завантаження зображень задаються для кожного профілю. На Android вони діють для всіх профілів.
+
+Усі налаштування Вікіпедії зібрано в налаштуваннях плагіна Вікіпедія:
+
+- **Android**. Перейдіть до: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings"/>*. Скористайтеся кнопкою профілю у верхній частині екрана, щоб вибрати профіль, налаштування якого ви хочете змінити.
+- **iOS**. Перейдіть до: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699;*
 
 ### Встановлення бажаної мови {#set-preferred-language}
 
@@ -230,10 +216,11 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 </Tabs>
 
 :::note
-У версії для **iOS** ви також можете встановити бажану мову для статей Вікіпедії, використовуючи:  
+Ви також можете встановити бажану мову для статей Вікіпедії в налаштуваннях плагіна Вікіпедія:
 
-- *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps"/>*  
-- *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/>* → &#x2699
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,shared_string_languages"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699;*
 
 :::
 
@@ -281,12 +268,38 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 </Tabs>
 
-У версії застосунку для **iOS** ви також можете отримати доступ до параметрів завантаження зображень за допомогою *налаштувань модуля Вікіпедія*:
+Ви також можете отримати доступ до параметрів завантаження зображень у *налаштуваннях плагіна Вікіпедія*:
 
-- *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps,wikivoyage_download_pics"/>*  
-- *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699 → <Translate ios="true" ids="wikivoyage_download_pics"/>*
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,download_images"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps,wikivoyage_download_pics"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699; → <Translate ios="true" ids="wikivoyage_download_pics"/>*
 
 ![Перемикання зображень](@site/static/img/plugins/wikipedia/images_menu_ios.png)
+
+### Кеш зображень {#image-cache}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Кеш зображень на Android](@site/static/img/plugins/wikipedia/image_cache_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Кеш зображень на iOS](@site/static/img/plugins/wikipedia/image_cache_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Налаштування плагіна Вікіпедія показують розмір зображень, збережених на вашому пристрої. Кеш зображень спільний із Туристичними путівниками, тому його очищення також видаляє збережені зображення путівників.
+
+Щоб видалити збережені зображення, перейдіть до:
+
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,images_cache"/>* → *<Translate android="true" ids="shared_string_clear"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699; → <Translate ios="true" ids="wikivoyage_download_pics,remove_cache"/>*
 
 
 ## Пов'язані статті {#related-articles}

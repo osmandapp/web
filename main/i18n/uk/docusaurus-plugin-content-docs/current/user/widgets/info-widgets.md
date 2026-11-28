@@ -1,5 +1,5 @@
 ---
-source-hash: 28da3c8e50c83852f7ae6bc8230206e0c213ee65bd5af30e3431826db73d30bf
+source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
 sidebar_position: 3
 title:  Інформаційні віджети
 ---
@@ -255,7 +255,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 <TabItem value="android" label="Android">
 
 - **Аеродинамічна якість до цілі** показує точну аеродинамічну якість, необхідну для досягнення цільової точки.
-- **Висота цілі** показує висоту цільової точки. В якості цільової точки слід використовувати [Маркер на карті](../personal/markers.md).
+- **Висота цілі** показує висоту цільової точки. Як цільову точку слід використовувати [маркер на карті](../personal/markers.md).
 
 Щоб перемикатися між цими режимами, натисніть безпосередньо на віджет. 
 
@@ -270,7 +270,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 <TabItem value="ios" label="iOS">
 
 - **Аеродинамічна якість до цілі** показує точну аеродинамічну якість, необхідну для досягнення цільової точки.
-- **Висота цілі** показує висоту цільової точки. В якості цільової точки слід використовувати [Маркер на карті](../personal/markers.md).
+- **Висота цілі** показує висоту цільової точки. Як цільову точку слід використовувати [маркер на карті](../personal/markers.md).
 
 | | |
 |:------------|:------------|
@@ -346,7 +346,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-![Віджет координат Android](@site/static/img/widgets/coordinates_widget_ios_2.png)  
+![Віджет координат iOS](@site/static/img/widgets/coordinates_widget_ios_2.png)  
 
 </TabItem>
 
@@ -359,12 +359,17 @@ OsmAnd пропонує два типи віджетів координат:
 
 Віджети координат відображаються у верхній частині екрана. Іконки із зеленим фоном показують широту та довготу точки в центрі видимої частини карти, а іконки з синім фоном — координати вашого поточного місцезнаходження. Інформацію про підтримувані *Формати координат* можна знайти у статті *[Пошук за координатами](../search/search-coordinates.md#coordinate-format)*.
 
+Кожен віджет координат має власне налаштування *Формат*. За замовчуванням віджет показує координати в основному форматі зі [списку форматів координат](../search/search-coordinates.md#customize-coordinate-format) профілю. Щоб вибрати інший формат, довго натисніть віджет і виберіть *Налаштування* в [контекстному меню віджета](../widgets/configure-screen.md#widget-context-menu). Два віджети координат можуть показувати координати в різних форматах.
+
+Вибраний формат зберігається в налаштуваннях віджета: він копіюється разом з налаштуваннями профілю, а скидання налаштувань віджета повертає основний формат.
+
 | | |
 |:------------|:------------|
 | Увімкнути | **Android:** *<Translate android="true" ids="shared_string_menu,map_widget_config"/> → <Translate android="true" ids="top_widgets_panel"/>/<Translate android="true" ids="bottom_widgets_panel"/> → <Translate android="true" ids="coordinates_widget"/>* |
 |   | **iOS:** *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → <Translate ios="true" ids="top_widgets_panel"/>/<Translate ios="true" ids="bottom_widgets_panel"/> → <Translate ios="true" ids="coordinates"/>* |
 | При натисканні | Копіює координати в буфер обміну. |
-| Формат | *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/> (iOS) або <Translate android="true" ids="configure_profile"/> (Android) → <br/> <Translate ios="true" ids="general_settings_2,units_and_formats,coords_format"/>* |
+| Формат | **Android:** *[Контекстне меню віджета](../widgets/configure-screen.md#widget-context-menu) → <Translate android="true" ids="shared_string_settings,navigate_point_format"/>* |
+|   | **iOS:** *[Контекстне меню віджета](../widgets/configure-screen.md#widget-context-menu) → <Translate ios="true" ids="shared_string_settings,coords_format"/>* |
 
 
 ## Інформація GPS   {#gps-info}
@@ -841,8 +846,8 @@ OsmAnd пропонує два типи віджетів координат:
 ## Пов'язані статті {#related-articles}
 
 - [Налаштувати екран](./configure-screen.md)
-- [Кнопки на карті](./map-buttons.md)
-- [Навігаційні віджети](./nav-widgets.md)
+- [Кнопки на мапі](./map-buttons.md)
+- [Віджети навігації](./nav-widgets.md)
 - [Радіусна лінійка та Лінійка](./radius-ruler.md)
 - [Віджети маркерів](./markers.md)
 - [Швидка дія](./quick-action.md)

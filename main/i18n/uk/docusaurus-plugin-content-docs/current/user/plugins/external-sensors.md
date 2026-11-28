@@ -1,5 +1,5 @@
 ---
-source-hash: 69a15a23cc725f22e2dd8962fb91debccdaa86603e6f39ec18ec3c598315a9c5
+source-hash: 863d3df7ebcb8f1a0a362a1a56c188f42daa47139cbfa9d9825346e82b510df5
 sidebar_position: 6
 title:  Зовнішні датчики
 ---
@@ -87,7 +87,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - На **iOS** через апаратні обмеження підтримуються лише датчики **Bluetooth Low Energy (BLE)**. Датчики ANT+ недоступні.
 - На **Android** можуть підтримуватися як датчики BLE, так і ANT+, залежно від вашого пристрою. Для отримання додаткової інформації див. [посібник із сумісності з ANT+](https://www.thisisant.com/consumer/ant-101/ant-in-phones).
 - **Спливаюче сповіщення** з'являтиметься щоразу, коли датчик підключається або відключається.
-- **Датчики потужності велосипеда** доступні лише на Android через ANT+.
+- **Датчики потужності велосипеда** доступні лише на Android через ANT+ та BLE.
+- На **Android** датчик, що передає кілька типів даних (наприклад, пульсометр, який також вимірює швидкість бігу та каденс, або навушники з вимірюванням пульсу й температури), відображається в списку як один пристрій. OsmAnd зчитує з нього всі підтримувані типи даних.
 
 
 ## Налаштування датчика {#sensor-settings}
@@ -123,7 +124,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **Підключити / Відключити** – перемикання стану з'єднання.
 - **Перейменувати** – призначити датчику власну назву.
 - **Забути датчик** – видалити датчик зі списку (можна буде знову створити пару пізніше).
-- **Налаштування** – відкрити екран з детальною інформацією про датчик (тип датчика, значення, рівень заряду батареї, налаштування окружності колеса).
+- **Налаштування** – відкрити екран з детальною інформацією про датчик (тип датчика, значення, рівень заряду батареї, налаштування окружності колеса). На **Android** для датчика з кількома типами даних на екрані показано всі його значення.
 
 ***Примітки:***
 
@@ -139,7 +140,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,data_settings,external_sensor_widgets"/>*
 
-![Зовнішні датчики](@site/static/img/plugins/sensors/external_sensors_trip_recording_1.png)  ![Зовнішні датчики](@site/static/img/plugins/sensors/external_sensors_trip_recording_2.png)  
+![Зовнішні датчики](@site/static/img/plugins/sensors/external_sensors_trip_recording_1.webp)  ![Зовнішні датчики](@site/static/img/plugins/sensors/external_sensors_trip_recording_2.webp)  
 
 </TabItem>
 
@@ -147,7 +148,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,shared_string_external"/>*
 
-![Плагін "Зовнішні датчики"](@site/static/img/plugins/sensors/external_sensors_pair_sensors_5_ios.png)  ![Плагін "Зовнішні датчики"](@site/static/img/plugins/sensors/external_sensors_pair_sensors_6_ios.png)  
+![Плагін "Зовнішні датчики"](@site/static/img/plugins/sensors/external_sensors_pair_sensors_5_ios.webp)  ![Плагін "Зовнішні датчики"](@site/static/img/plugins/sensors/external_sensors_pair_sensors_6_ios.webp)  
 
 </TabItem>
 
@@ -157,7 +158,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 1. Переконайтеся, що плагін **"Зовнішні датчики"** увімкнено.
 2. Перейдіть до *<Translate android="true" ids="shared_string_menu,plugins_menu_group,record_plugin_name,shared_string_settings,data_settings,external_sensor_widgets"/>*.
-3. Виберіть типи датчиків, які ви хочете записувати (наприклад, каденс, частота серцевих скорочень, швидкість).
+3. Для кожного типу даних, які ви хочете записувати (наприклад, каденс, частота серцевих скорочень, швидкість), виберіть датчик, який використовуватиметься як джерело даних.
 4. Почніть запис вашої поїздки. OsmAnd збереже вибрані дані з датчиків у GPX-трек.
 
 ***Примітки:***
@@ -165,6 +166,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - Список доступних типів датчиків відображається, навіть якщо жоден датчик не підключено.
 - Якщо ще не створено пару з жодним датчиком, скористайтеся кнопкою [Створити пару з новим датчиком](#pair-new-sensor) у налаштуваннях плагіна.
 - Дані про рівень заряду батареї **не** записуються у файли GPX і недоступні для аналізу на мапі.
+- На **Android** один датчик із кількома типами даних можна вибрати джерелом для кожного з них.
+- Типове джерело для кожного типу даних — *Будь-який підключений*. OsmAnd записує дані з підключеного датчика цього типу. Щоб припинити запис типу даних, виберіть *Немає*.
+- На **Android** поруч із *Будь-який підключений* показано назву відповідного спареного датчика. Якщо ви забудете вибраний датчик, джерело повертається до *Будь-який підключений*.
 
 :::note Сумісність форматів
 OsmAnd використовує [запис треку](../plugins/trip-recording.md#recorded-gpx-file) для вбудовування даних з датчиків у файли GPX. Цей формат сумісний з багатьма спортивними та тренувальними застосунками (наприклад, Strava, Runkeeper).
@@ -235,7 +239,7 @@ OsmAnd використовує [запис треку](../plugins/trip-recordin
 
 1. **<Translate android="true" ids="map_widget_ant_heart_rate"/>** – відображає частоту серцевих скорочень у реальному часі з підключеного монітора.
 2. **<Translate android="true" ids="map_widget_ant_bicycle_power"/>** (*лише для Android*) – показує поточну потужність педалювання у ватах.
-3. **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>** – показує кількість обертів педалей за хвилину.
+3. **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>** – показує кількість обертів педалей за хвилину. Дані про каденс можуть надходити з датчика каденсу або з датчика потужності велосипеда, який передає каденс.
 4. **<Translate android="true" ids="map_widget_ant_bicycle_speed"/>** – поточна швидкість їзди на велосипеді.
 5. **<Translate android="true" ids="map_widget_ant_bicycle_dist"/>** – загальна відстань, виміряна датчиком.
 6. **<Translate android="true" ids="external_device_characteristic_temperature"/>** – поточна температура навколишнього середовища.
@@ -266,7 +270,7 @@ OsmAnd використовує [запис треку](../plugins/trip-recordin
 
 </Tabs>
 
-За замовчуванням віджет показує перший підключений датчик цього типу. Якщо ви хочете використовувати певний датчик, натисніть **Джерело даних** і виберіть його зі списку підключених датчиків.
+За замовчуванням віджет показує перший підключений датчик цього типу. Якщо ви хочете використовувати певний датчик, натисніть **Джерело даних** і виберіть його зі списку підключених датчиків. На **Android** датчик із кількома типами даних доступний як джерело в кожному відповідному віджеті, наприклад, *Частота серцевих скорочень*, *Швидкість велосипеда* та *Каденс велосипеда*.
 
 На **iOS** ви можете вибрати, яке значення відображати у віджеті:  
 

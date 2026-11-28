@@ -1,5 +1,5 @@
 ---
-source-hash: 2455ddb532c89fb83aa7353d256f542e27354d6009bb2c1842942dd55583b54b
+source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
 sidebar_position: 11
 title:  Розробка OsmAnd
 ---
@@ -25,7 +25,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Необхідні параметри налаштування {#required-setup-parameters}
 
-To activate special features for developers and testers:
+Щоб активувати спеціальні функції для розробників і тестувальників:
 
 1. [Увімкніть](../plugins/index.md#enable--disable) плагін розробки OsmAnd у розділі Плагіни *Головного меню*.
 2. Зробіть необхідні налаштування в [меню налаштувань](#plugin-settings) плагіна.  
@@ -34,7 +34,7 @@ To activate special features for developers and testers:
 
 ## Налаштування плагіна {#plugin-settings}
 
-:::info info  
+:::info Інформація  
 Налаштування плагіна розробки OsmAnd є глобальними та застосовуються до всіх профілів.  
 :::  
 
@@ -47,13 +47,13 @@ To activate special features for developers and testers:
 
 <TabItem value="android" label="Android">  
 
-![Development Settings Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Development Settings 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Налаштування розробки Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Налаштування розробки 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Development Settings iOS](@site/static/img/plugins/development/development_ios_3_new.png)
+![Налаштування розробки iOS](@site/static/img/plugins/development/development_ios_3_new.png)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ To activate special features for developers and testers:
 ### Усунення несправностей {#troubleshooting}
 
 - **Симулювати ваше місцезнаходження** (*Android* / *iOS*). [Симулювати](#gpx-track-simulation) місцезнаходження та рух за допомогою GPX-треку.
-- **Режим економії заряду батареї** (*Android* / *iOS*). Цей параметр зменшує [частоту оновлення екрана](#map-rendering-fps-widget) на 20 кадрів на секунду, щоб допомогти заощадити заряд батареї під час використання програм.
+- **Режим економії заряду батареї** (*Android* / *iOS*). Цей параметр зменшує [частоту оновлення екрана](#map-rendering-fps-widget) на 20 кадрів на секунду, щоб допомогти заощадити заряд батареї під час використання програм. Також вимикає плавну появу та зникнення піктограм і підписів на карті.
 - **Використовувати 3D-іконки місцезнаходження** (*iOS*). Дозволяє вибрати 3D-іконку для [іконки Моє місцезнаходження](../personal/profiles.md#my-location-appearance).
 - **Симулювати дані OBD** (*Android* / *iOS*). Дозволяє симулювати використання [сканера OBD](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Відображає продуктивність рендерингу та навігації.
@@ -85,7 +85,7 @@ To activate special features for developers and testers:
 
 - **Симулювати перший запуск програми** (*Android*). Встановлює прапорець, що вказує на перший запуск програми, залишаючи всі інші налаштування без змін.  
 - **Тестувати голосові підказки** (*Android*). Виберіть голос і протестуйте, відтворивши оголошення.
-- **<Translate ios="true" ids="show_touches"/>** (*iOS*). Highlights screen touches with visual indicators.
+- **<Translate ios="true" ids="show_touches"/>** (*iOS*). Підсвічує дотики до екрана візуальними індикаторами.
 - **Прозорий рядок стану** (*Android*). Мапа стає видимою під рядком стану.  
 - **Показувати банер безкоштовної версії** (*Android*). Відображати банер безкоштовної версії навіть у платній версії.  
 - **Показувати інформацію для налагодження** (*Android*). Відображати графічну інформацію про розміщення кожного тексту на мапі.
@@ -94,7 +94,7 @@ To activate special features for developers and testers:
 
 ### Внутрішні алгоритми {#internal-algorithms}
 
-:::caution Android only
+:::caution Лише Android
 :::
 
 - **Безпечний режим**. Запускає OsmAnd без нативної бібліотеки C++, використовуючи замість цього реалізації Java для рендерингу мапи та розрахунку маршрутів. Програма автоматично переходить у цей режим, якщо під час запуску сталася помилка нативної бібліотеки, що дозволяє запустити її та продовжити роботу. Рендеринг мапи та розрахунок маршрутів помітно сповільнюються, поки активний безпечний режим. 
@@ -103,7 +103,7 @@ To activate special features for developers and testers:
 
 ### Налаштування пам'яті {#memory-settings}
 
-:::caution Android only
+:::caution Лише Android
 :::  
 
 - Опція **Пам'ять, виділена для маршрутизації**, дозволяє визначити обсяг пам'яті, виділеної для розрахунку довгих маршрутів. Ви можете використовувати цю опцію, якщо в *Налаштуваннях навігації* вибрано [Стандартний маршрут A*](../navigation/guidance/navigation-settings.md#development-settings).
@@ -118,7 +118,7 @@ To activate special features for developers and testers:
 
 ### Інформація та статистика {#info-and-statistics}
 
-:::caution Android only
+:::caution Лише Android
 :::  
 
 - **Виділена пам'ять**. Відображає виділену системну пам'ять для програми OsmAnd.  
@@ -132,12 +132,12 @@ To activate special features for developers and testers:
 
 - **Скинути налаштування плагіна до стандартних**. Скидає всі налаштування плагіна до значень за замовчуванням.
 
-    ![Development Settings Android](@site/static/img/plugins/development/devplugin_stat_and.png)
+    ![Налаштування розробки Android](@site/static/img/plugins/development/devplugin_stat_and.png)
 
 
 ## Віджет FPS рендерингу мапи {#map-rendering-fps-widget}
 
-:::info  Important
+:::info  Важливо
 Віджети розробника OsmAnd можна додати на екран лише тоді, коли увімкнено плагін розробки OsmAnd.  
 :::
 
@@ -147,7 +147,7 @@ To activate special features for developers and testers:
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate android="true" ids="map_widget_left,developer_widgets,map_widget_rendering_fps"/>*
 
-![Development widget fps 1](@site/static/img/plugins/development/dev_widgets_fps_1.png) ![Development widget fps 2](@site/static/img/plugins/development/dev_widgets_fps_2.png)
+![Віджет розробки fps 1](@site/static/img/plugins/development/dev_widgets_fps_1.png) ![Віджет розробки fps 2](@site/static/img/plugins/development/dev_widgets_fps_2.png)
 
 </TabItem>
 
@@ -155,7 +155,7 @@ To activate special features for developers and testers:
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate ios="true" ids="map_widget_left,developer_widgets,map_widget_rendering_fps"/>*  
 
-![Development widget iOS 2](@site/static/img/plugins/development/dev_widgets_ios_fps_2.png)
+![Віджет розробки iOS 2](@site/static/img/plugins/development/dev_widgets_ios_fps_2.png)
 
 </TabItem>
 
@@ -166,7 +166,7 @@ To activate special features for developers and testers:
 
 ## Віджети положення камери {#camera-position-widgets}
 
-:::info  Important
+:::info  Важливо
 Віджети розробника OsmAnd можна додати на екран лише тоді, коли увімкнено плагін розробки OsmAnd.  
 :::
 
@@ -176,7 +176,7 @@ To activate special features for developers and testers:
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate android="true" ids="map_widget_left,developer_widgets"/>*  
 
-![Camera position Widgets 1](@site/static/img/plugins/development/dev_widgets_camera.png) ![Camera position Widgets 2](@site/static/img/plugins/development/dev_widgets_camera_2.png)
+![Віджети положення камери 1](@site/static/img/plugins/development/dev_widgets_camera.png) ![Віджети положення камери 2](@site/static/img/plugins/development/dev_widgets_camera_2.png)
 
 </TabItem>
 
@@ -184,7 +184,7 @@ To activate special features for developers and testers:
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate ios="true" ids="map_widget_left,developer_widgets"/>*
 
-![Camera position Widgets 1](@site/static/img/plugins/development/dev_widgets_camera_ios.png) ![Camera position Widgets 2](@site/static/img/plugins/development/dev_widgets_camera_2_ios.png)
+![Віджети положення камери 1](@site/static/img/plugins/development/dev_widgets_camera_ios.png) ![Віджети положення камери 2](@site/static/img/plugins/development/dev_widgets_camera_2_ios.png)
 
 </TabItem>
 
@@ -199,13 +199,13 @@ To activate special features for developers and testers:
 
 <TabItem value="android" label="Android">  
 
-![Camera tilt widget Android 1](@site/static/img/plugins/development/developer_widg_cam_tilt_1.png) ![Camera tilt widget Android 2](@site/static/img/plugins/development/developer_widg_cam_tilt_2.png)  
+![Віджет нахилу камери Android 1](@site/static/img/plugins/development/developer_widg_cam_tilt_1.png) ![Віджет нахилу камери Android 2](@site/static/img/plugins/development/developer_widg_cam_tilt_2.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Camera tilt widget ios 1](@site/static/img/plugins/development/developer_widg_cam_tilt_ios_1.png) ![Camera tilt widget ios 2](@site/static/img/plugins/development/developer_widg_cam_tilt_ios_2.png)  
+![Віджет нахилу камери iOS 1](@site/static/img/plugins/development/developer_widg_cam_tilt_ios_1.png) ![Віджет нахилу камери iOS 2](@site/static/img/plugins/development/developer_widg_cam_tilt_ios_2.png)  
 
 </TabItem>
 
@@ -225,13 +225,13 @@ To activate special features for developers and testers:
 
 <TabItem value="android" label="Android">  
 
-![Camera elevation widget Android 1](@site/static/img/plugins/development/developer_widg_cam_elevation_1.png) ![Camera elevation widget Android 2](@site/static/img/plugins/development/developer_widg_cam_elevation_2.png)  
+![Віджет висоти камери Android 1](@site/static/img/plugins/development/developer_widg_cam_elevation_1.png) ![Віджет висоти камери Android 2](@site/static/img/plugins/development/developer_widg_cam_elevation_2.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Camera elevation widget ios 1](@site/static/img/plugins/development/developer_widg_cam_elevation_ios_1.png) ![Camera elevation widget ios 2](@site/static/img/plugins/development/developer_widg_cam_elevation_ios_2.png)  
+![Віджет висоти камери iOS 1](@site/static/img/plugins/development/developer_widg_cam_elevation_ios_1.png) ![Віджет висоти камери iOS 2](@site/static/img/plugins/development/developer_widg_cam_elevation_ios_2.png)  
 
 </TabItem>
 
@@ -246,13 +246,13 @@ To activate special features for developers and testers:
 
 <TabItem value="android" label="Android">  
 
-![Zoom level widget Android 1](@site/static/img/plugins/development/developer_widget_zoom_2_andr.png) ![Zoom level widget Android 2](@site/static/img/plugins/development/developer_widg_zoom_2.png)  
+![Віджет рівня масштабування Android 1](@site/static/img/plugins/development/developer_widget_zoom_2_andr.png) ![Віджет рівня масштабування Android 2](@site/static/img/plugins/development/developer_widg_zoom_2.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Zoom level widget ios 1](@site/static/img/plugins/development/developer_widget_zoom_ios_1_ios.png) ![Zoom level widget ios 2](@site/static/img/plugins/development/developer_widget_zoom_ios_2_ios.png)  
+![Віджет рівня масштабування iOS 1](@site/static/img/plugins/development/developer_widget_zoom_ios_1_ios.png) ![Віджет рівня масштабування iOS 2](@site/static/img/plugins/development/developer_widget_zoom_ios_2_ios.png)  
 
 </TabItem>
 
@@ -276,13 +276,13 @@ To activate special features for developers and testers:
 
 <TabItem value="android" label="Android">  
 
-![Distance to target widget 1 Android](@site/static/img/plugins/development/developer_widg_distance_to_target_1.png) ![Distance to target widget 2 Android](@site/static/img/plugins/development/developer_widg_distance_to_target_2.png)  
+![Віджет відстані до цілі 1 Android](@site/static/img/plugins/development/developer_widg_distance_to_target_1.png) ![Віджет відстані до цілі 2 Android](@site/static/img/plugins/development/developer_widg_distance_to_target_2.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Distance to target widget 1 iOS](@site/static/img/plugins/development/developer_widg_distance_to_target_ios_1.png) ![Distance to target widget 2 iOS](@site/static/img/plugins/development/developer_widg_distance_to_target_ios_2.png)  
+![Віджет відстані до цілі 1 iOS](@site/static/img/plugins/development/developer_widg_distance_to_target_ios_1.png) ![Віджет відстані до цілі 2 iOS](@site/static/img/plugins/development/developer_widg_distance_to_target_ios_2.png)  
 </TabItem>
 
 </Tabs>  
@@ -292,7 +292,7 @@ To activate special features for developers and testers:
 
 ### Порівняння із супутниковими знімками {#comparison-with-a-satellite-imagery}
 
-![Comparison](@site/static/img/plugins/development/comparison.png)
+![Порівняння](@site/static/img/plugins/development/comparison.png)
 
 Порівняння мапи OsmAnd з поверхнею землі виявляє наступні закономірності:  
 
@@ -302,20 +302,20 @@ To activate special features for developers and testers:
 
 У таблиці нижче наведено інформацію про нахил камери, відстань до цілі та рівень масштабування, при якому спотворення мапи OsmAnd стають видимими. Якщо камера продовжуватиме віддалятися від цілі, спостережуване спотворення мапи OsmAnd збільшуватиметься.  
 
-|Incline (90) |Latitude |Max Zoom |Height, km |Distortion|  
+|Нахил (90) |Широта |Макс. масштаб |Висота, км |Спотворення|  
 |-----|-----|-----|-----|-----|
 |90|26|6|5500|5%|
 |90|50|6|2500|5%|
 |90|66|7|1300|5%|
-|**Incline (60)** |**Latitude** |**Max Zoom** |**Height, km** |**Distortion**|
+|**Нахил (60)** |**Широта** |**Макс. масштаб** |**Висота, км** |**Спотворення**|
 |65|26|8|1100|6.5%|
 |65|50|8|800|6.5%|
 |65|66|9|630|6.5%|
-|**Incline (45)** |**Latitude** |**Max Zoom** |**Height, km** |**Distortion**|
+|**Нахил (45)** |**Широта** |**Макс. масштаб** |**Висота, км** |**Спотворення**|
 |45|26|9|350|7.5%|
 |45|50|9|320|7.5%|
 |45|66|8|210|7.5%|
-|**Incline (20)** |**Latitude** |**Max Zoom** |**Height, km** |**Distortion**|
+|**Нахил (20)** |**Широта** |**Макс. масштаб** |**Висота, км** |**Спотворення**|
 |20| 26|12|30|10%|
 |20| 50|11|30|10%|
 |20| 66|11|30|10%|
@@ -339,13 +339,13 @@ OsmAnd надає можливість симулювати місцезнахо
 
 <TabItem value="android" label="Android">  
 
-![Development Settings Android](@site/static/img/plugins/development/simulate_position_andr_1.png) ![Development Settings Android](@site/static/img/plugins/development/simulate_position_andr_2.png)
+![Налаштування розробки Android](@site/static/img/plugins/development/simulate_position_andr_1.png) ![Налаштування розробки Android](@site/static/img/plugins/development/simulate_position_andr_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Development Settings iOS](@site/static/img/plugins/development/development_plugin_choose_track_1_ios.png) ![Development Settings iOS](@site/static/img/plugins/development/development_plugin_choose_track_ios.png)  
+![Налаштування розробки iOS](@site/static/img/plugins/development/development_plugin_choose_track_1_ios.png) ![Налаштування розробки iOS](@site/static/img/plugins/development/development_plugin_choose_track_ios.png)  
 
 </TabItem>
 

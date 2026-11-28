@@ -2,7 +2,7 @@
 source-hash: 67e24e2d76639e1ba3e1dbe3fc8cff417ee3ff06770c41d09f400cac219c9cdf
 sidebar_position: 10
 sidebar_label:  Пошук
-title: Пошук на веб-сайті
+title: Пошук на вебсайті
 ---
 
 import Tabs from '@theme/Tabs';

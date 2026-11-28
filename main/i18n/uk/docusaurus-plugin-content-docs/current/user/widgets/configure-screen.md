@@ -1,5 +1,5 @@
 ---
-source-hash: 26310b5387d94c669aae27cba7406330850ca09a7b6238073df255b366a97c99
+source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
 sidebar_position: 1
 title:  Налаштувати екран
 ---
@@ -27,7 +27,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - Організовувати віджети на панелях (верхній, нижній, лівій, правій, центральній).
 - Створювати кілька **сторінок** на бічних панелях, обирати розмір віджетів.
 - Обирати висоту рядка та вмикати/вимикати іконки віджетів.
-- На Android налаштовувати [вигляд панелі віджетів](#widget-panel-appearance).
+- Налаштовувати [вигляд панелі віджетів](#widget-panel-appearance).
 
 Усі віджети [залежать від профілю](../personal/profiles.md) — кожен профіль має власний макет, порядок, видимість і налаштування.
 
@@ -38,7 +38,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_overview.webp)  ![Configure screen menu](@site/static/img/widgets/configure_screen_overview_2.webp)  
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_overview.webp)  ![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_overview_2.webp)  
 
 </TabItem>
 
@@ -46,7 +46,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_overview_ios_1.png)  
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_overview_ios.webp)  
 
 </TabItem>
 
@@ -61,7 +61,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/>*  
 
-![Configure screen](@site/static/img/widgets/configure_screen_andr.png)
+![Налаштувати екран](@site/static/img/widgets/configure_screen_andr.png)
 
 </TabItem>
 
@@ -69,7 +69,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/>*  
 
-![Configure screen](@site/static/img/widgets/configure_screen_ios.png)
+![Налаштувати екран](@site/static/img/widgets/configure_screen_ios.png)
 
 </TabItem>
 
@@ -95,13 +95,13 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 <TabItem value="android" label="Android">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_panels_andr.png)
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_widgets_panels_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_panels_ios.png)
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_widgets_panels_ios.png)
 
 </TabItem>
 
@@ -230,13 +230,13 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 <TabItem value="android" label="Android">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_rows_1_andr.png)  ![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_rows_andr.png)
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_widgets_rows_1_andr.png)  ![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_widgets_rows_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_rows_1_ios.png)  ![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_rows_ios.png) 
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_widgets_rows_1_ios.png)  ![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_widgets_rows_ios.png) 
 
 </TabItem>
 
@@ -272,13 +272,13 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 <TabItem value="android" label="Android">  
 
-![Widget stroke Android](@site/static/img/widgets/simple_widgets_andr.png) 
+![Рядок віджетів Android](@site/static/img/widgets/simple_widgets_andr.png) 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Widget stroke IOS](@site/static/img/widgets/simple_widgets_ios.png) 
+![Рядок віджетів iOS](@site/static/img/widgets/simple_widgets_ios.png) 
 
 </TabItem>
 
@@ -293,7 +293,7 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate android="true" ids="map_widget_left"/> → Edit → Add page*  
 
-![Widget page](@site/static/img/widgets/widget_page_1_andr.png) ![Widget page](@site/static/img/widgets/widget_page_2_andr.png)
+![Сторінка віджетів](@site/static/img/widgets/widget_page_1_andr.png) ![Сторінка віджетів](@site/static/img/widgets/widget_page_2_andr.png)
 
 </TabItem>
 
@@ -301,7 +301,7 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_widget_right"/> / <Translate ios="true" ids="map_widget_left"/> → Edit → Add page*
 
-![Widget page](@site/static/img/widgets/widget_page_1_ios.png) ![Widget page](@site/static/img/widgets/widget_page_2_ios.png)  
+![Сторінка віджетів](@site/static/img/widgets/widget_page_1_ios.png) ![Сторінка віджетів](@site/static/img/widgets/widget_page_2_ios.png)  
 
 </TabItem>
 
@@ -318,7 +318,7 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 ## Налаштування віджетів {#widget-settings}
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_settings_1_andr.png)   ![Configure screen menu](@site/static/img/widgets/configure_screen_widgets_settings_2_andr.png)
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_widgets_settings_1_andr.png)   ![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_widgets_settings_2_andr.png)
 
 Ці налаштування застосовуються лише до вибраного віджета.
 
@@ -360,11 +360,27 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
     - Перемкніть у положення Вимкнено в полі *Показувати іконку*.
 
 
-## Вигляд панелі віджетів (лише Android) {#widget-panel-appearance}
+## Вигляд панелі віджетів {#widget-panel-appearance}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_appearance"/>*
 
-![Widget Panel Appearance](@site/static/img/widgets/widget_appearance.webp) ![Widget Panel Appearance](@site/static/img/widgets/widget_appearance_2.webp)
+![Вигляд панелі віджетів](@site/static/img/widgets/widget_appearance.webp) ![Вигляд панелі віджетів](@site/static/img/widgets/widget_appearance_2.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_appearance"/>*
+
+![Вигляд панелі віджетів](@site/static/img/widgets/widget_appearance_ios.webp) ![Вигляд панелі віджетів](@site/static/img/widgets/widget_appearance_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 Налаштування вигляду дозволяють налаштувати зовнішній вигляд усіх віджетів на вибраній панелі. Кожна панель (*Верхня*, *Нижня*, *Ліва*, *Права*) має власні налаштування вигляду.
 
@@ -374,13 +390,13 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 3. **Колір тексту**. Змінює колір основного тексту віджета. Доступні варіанти: *За замовчуванням*, *Автоматичний*, *Користувацький*. Якщо вибрано **Користувацький**, можна налаштувати окремі кольори для режимів **День** та **Ніч**. Попередній перегляд показує вибрані кольори до їх застосування.
 
-:::tip Покупка
-Користувацькі кольори віджетів — це [платна функція](../purchases/index.md).  
-:::
-
 4. **Колір вторинного тексту**. Змінює колір назв віджетів та одиниць вимірювання. Доступні варіанти: *За замовчуванням*, *Автоматичний*, *Користувацький*.
 
 5. **Колір фону**. Змінює колір фону віджетів на вибраній панелі. Доступні варіанти: *За замовчуванням*, *Прозорий*, *Користувацький*.
+
+:::tip Придбання
+Користувацький колір фону — це [платна функція](../purchases/index.md).  
+:::
 
 6. **Попередній перегляд**. Область попереднього перегляду показує, як виглядатимуть віджети з поточними налаштуваннями вигляду.
 
@@ -389,6 +405,11 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
     - Натисніть меню ⋮ у верхньому правому куті.
     - Виберіть *Копіювати з*.
     - Виберіть один із варіантів: *Інший профіль* або *Одна з інших панелей*.
+
+8. **Скинути до стандартних**. Повертає всі налаштування вигляду вибраної панелі до значень за замовчуванням.
+
+    - *Android*. Натисніть іконку скидання у верхньому правому куті.
+    - *iOS*. Натисніть *Скинути до стандартних* внизу екрана та підтвердьте дію.
 
 
 ## Налаштування панелей {#panels-customization}
@@ -399,13 +420,13 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 <TabItem value="android" label="Android">  
 
-![Widget context menu](@site/static/img/widgets/widget_context_menu_andr_new.png)
+![Контекстне меню віджета](@site/static/img/widgets/widget_context_menu_andr_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Widget context menu](@site/static/img/widgets/widget_context_menu_ios_new.png)
+![Контекстне меню віджета](@site/static/img/widgets/widget_context_menu_ios_new.png)
 
 </TabItem>
 
@@ -440,34 +461,34 @@ OsmAnd дозволяє організувати інтерфейс мапи з�
 
 ### Копії віджетів {#copies-of-widgets}
 
-*OsmAnd menu → Configure screen → Widgets → Panel*  
+*Меню → Налаштувати екран → Віджети → Панель*  
 
-![Widget dublicate](@site/static/img/widgets/widget_dublicate.png)  
+![Копія віджета](@site/static/img/widgets/widget_dublicate.png)  
 
 OsmAnd дозволяє додавати кілька екземплярів одного й того ж віджета на різні панелі або сторінки. Ця функція особливо корисна, коли вам потрібна послідовна інформація в різних переглядах або профілях.  
 
 ***Як дублювати віджети:***
 
-- **Додати віджет**. Перейдіть до: *OsmAnd menu → Configure screen → Widgets → Panel →* **Add** *widget*.
-- **Dubлювати за допомогою контекстного меню**. Натисніть на віджет і виберіть **Duplicate** зі списку дій.
+- **Додати віджет**. Перейдіть до: *Меню → Налаштувати екран → Віджети → Панель →* **Додати** *віджет*.
+- **Дублювати за допомогою контекстного меню**. Натисніть на віджет і виберіть **Дублювати** зі списку дій.
 - **Альтернативний метод**. Виберіть той самий віджет зі списку *Доступні віджети* та натисніть *Додати*.
 
 
 ### Перемістити або видалити {#move-or-delete}
 
-*OsmAnd menu → Configure screen → Widgets → Panel*  
+*Меню → Налаштувати екран → Віджети → Панель*  
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_remove_andr.png)
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_remove_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_remove_ios.png) 
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_remove_ios.png) 
 
 </TabItem>
 
@@ -477,7 +498,7 @@ OsmAnd дозволяє додавати кілька екземплярів о�
 
 ***Як перемістити віджет:***
 
-- Перейдіть до: *OsmAnd Menu → Configure Screen → Widgets → Panel → Edit button*.
+- Перейдіть до: *Меню → Налаштувати екран → Віджети → Панель → кнопка Редагувати*.
 - Довго натисніть **іконку праворуч** від віджета.
 - Перетягніть його на потрібну позицію у списку віджетів.
 
@@ -490,19 +511,41 @@ OsmAnd дозволяє додавати кілька екземплярів о�
 
 ## Макет екрана мапи {#map-screen-layout}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
 
-![Map Screen Layout](@site/static/img/widgets/map_screen_layout_1.png) ![Map Screen Layout](@site/static/img/widgets/map_screen_layout_2.png)
+<TabItem value="android" label="Android">  
+
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*
+
+![Макет екрана мапи](@site/static/img/widgets/map_screen_layout_1.png) ![Макет екрана мапи](@site/static/img/widgets/map_screen_layout_2.png)
 
 Налаштування **Макет екрана мапи** дозволяє контролювати, як панелі віджетів розташовані на екрані мапи. Воно допомагає запобігти накладанню віджетів і кнопок та покращити використання простору на екрані, особливо під час перемикання між портретною та альбомною орієнтаціями.
 
 Ви можете відкрити налаштування макету екрана мапи з меню Налаштувати екран, безпосередньо з дій на екрані або через меню з трьома крапками.
 
-### Одиночні та окремі макети {#single-and-separate-layouts}
+</TabItem>
 
-![Map Screen Layout](@site/static/img/widgets/screen_layout_single.png) ![Map Screen Layout](@site/static/img/widgets/screen_layout_separate.png)
+<TabItem value="ios" label="iOS"> 
+
+Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/>*
+
+![Макет екрана мапи](@site/static/img/widgets/map_screen_layout_ios.webp) ![Макет екрана мапи](@site/static/img/widgets/map_screen_layout_ios_2.webp) 
+
+Налаштування макету екрана мапи дозволяють контролювати, як панелі віджетів розташовані на екрані мапи в **<Translate ios="true" ids="map_orientation_portrait"/>** та **<Translate ios="true" ids="map_orientation_landscape"/>** орієнтаціях. Щоб вибрати, як орієнтації спільно використовують елементи екрана, натисніть **⋮** і виберіть **<Translate ios="true" ids="screen_elements"/>**.
+
+</TabItem>
+
+</Tabs>
+
+### Одиночні та окремі макети / Елементи екрана {#single-and-separate-layouts}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → ⋮ → <Translate android="true" ids="map_screen_layout"/>*
+
+![Макет екрана мапи](@site/static/img/widgets/screen_layout_single.png) ![Макет екрана мапи](@site/static/img/widgets/screen_layout_separate.png)
 
 OsmAnd підтримує два режими макету для екрана мапи:
 - **<Translate android="true" ids="single_layout"/>** – використовує той самий макет віджетів для всіх орієнтацій екрана. Ця опція вибрана за замовчуванням.
@@ -510,9 +553,35 @@ OsmAnd підтримує два режими макету для екрана �
 
 Коли ввімкнено окремі макети, зміни, внесені в одній орієнтації, не впливають на іншу. Це корисно, якщо ви хочете оптимізувати екран мапи по-різному для портретного та альбомного використання.
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → ⋮ → <Translate ios="true" ids="screen_elements"/>*
+
+![Макет екрана мапи](@site/static/img/widgets/screen_shared.webp) ![Макет екрана мапи](@site/static/img/widgets/screen_independent.webp)
+
+Налаштування **<Translate ios="true" ids="screen_elements"/>** визначає, чи використовують **<Translate ios="true" ids="map_orientation_portrait"/>** та **<Translate ios="true" ids="map_orientation_landscape"/>** орієнтації однакові елементи екрана, чи незалежні набори:
+
+- **<Translate ios="true" ids="screen_elements_shared"/>** – альбомна орієнтація використовує ті самі елементи екрана, що й портретна. Зміни в одній орієнтації застосовуються до обох. Ця опція вибрана за замовчуванням.
+- **<Translate ios="true" ids="screen_elements_independent"/>** – портретна та альбомна орієнтації мають незалежні набори елементів екрана. Зміни, внесені в одній орієнтації, не впливають на іншу.
+
+Натисніть **✓**, щоб застосувати вибрану опцію.
+
+Коли вибрано **<Translate ios="true" ids="screen_elements_independent"/>**, панелі віджетів і вигляд панелей віджетів налаштовуються окремо для кожної орієнтації.
+
+</TabItem>
+
+</Tabs>
+
+
 ### Вкладки портретної та альбомної орієнтацій {#portrait-and-landscape-tabs}
 
-![Map Screen Layout](@site/static/img/widgets/screen_layout_tabs.png)
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Макет екрана мапи](@site/static/img/widgets/screen_layout_tabs.png)
 
 Коли ввімкнено окремі макети, у Налаштувати екран стають доступними дві вкладки: **Портретна** та **Альбомна**. Кожна вкладка представляє незалежний макет для відповідної орієнтації екрана. Ви можете перемикатися між вкладками, натискаючи на них.
 
@@ -522,11 +591,43 @@ OsmAnd підтримує два режими макету для екрана �
 
 Копіюється лише список віджетів, і операція застосовується в межах того самого профілю.
 
-![Map Screen Layout](@site/static/img/widgets/screen_layout_portrait.png) ![Map Screen Layout](@site/static/img/widgets/screen_layout_landscape.png)
+![Макет екрана мапи](@site/static/img/widgets/screen_layout_portrait.png) ![Макет екрана мапи](@site/static/img/widgets/screen_layout_landscape.png)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Макет екрана мапи](@site/static/img/widgets/screen_layout_landscape.webp)
+
+Вкладки **<Translate ios="true" ids="map_orientation_portrait"/>** та **<Translate ios="true" ids="map_orientation_landscape"/>** завжди доступні вгорі меню **<Translate ios="true" ids="layer_map_appearance"/>**. Кожна вкладка показує налаштування для відповідної орієнтації екрана. Якщо для **<Translate ios="true" ids="screen_elements"/>** вибрано **<Translate ios="true" ids="screen_elements_independent"/>**, меню відкривається на вкладці поточної орієнтації пристрою. В іншому разі воно відкривається на портретній вкладці.
+
+Якщо для **<Translate ios="true" ids="screen_elements"/>** вибрано **<Translate ios="true" ids="screen_elements_shared"/>**, альбомна вкладка показує:
+
+- Картку **<Translate ios="true" ids="screen_elements"/>** – описує поточний режим. Натисніть **<Translate ios="true" ids="switch_to_independent"/>**, щоб відкрити налаштування елементів екрана.
+- **<Translate ios="true" ids="panels_layout"/>** та **<Translate ios="true" ids="shared_string_appearance"/>** – налаштування для альбомної орієнтації.
+
+Панелі віджетів, кнопки та інші налаштування конфігуруються на портретній вкладці й застосовуються до обох орієнтацій.
+
+Якщо для **<Translate ios="true" ids="screen_elements"/>** вибрано **<Translate ios="true" ids="screen_elements_independent"/>**, ви можете скопіювати список віджетів панелі з іншої орієнтації. Відкрийте панель віджетів, натисніть **⋮** і виберіть:
+
+- **<Translate ios="true" ids="copy_from_landscape_layout"/>** – доступно на портретній вкладці. Копіює список віджетів панелі з альбомного макету.
+- **<Translate ios="true" ids="copy_from_portrait_layout"/>** – доступно на альбомній вкладці. Копіює список віджетів панелі з портретного макету.
+
+Копіюється лише список віджетів, і операція застосовується в межах того самого профілю.
+
+</TabItem>
+
+</Tabs>
 
 ### Макет панелей {#panels-layout}
 
-![Map Screen Layout](@site/static/img/widgets/screen_layout_wide.png) ![Map Screen Layout](@site/static/img/widgets/screen_layout_compact.png)
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,map_widget_config,panels_layout"/>*
+
+![Макет екрана мапи](@site/static/img/widgets/screen_layout_wide.png) ![Макет екрана мапи](@site/static/img/widgets/screen_layout_compact.png)
 
 Налаштування **Макет панелей** контролює, як відображаються верхня та нижня панелі віджетів. 
 
@@ -537,6 +638,27 @@ OsmAnd підтримує два режими макету для екрана �
 - **<Translate android="true" ids="panels_layout_compact"/>** – верхня та нижня панелі вміщуються між бічними панелями та кнопками мапи.
 
 Макет панелей можна налаштувати незалежно для портретної та альбомної орієнтацій, дозволяючи кращу адаптацію до різних розмірів і орієнтацій екрана.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,panels_layout"/>*
+
+![Макет екрана мапи](@site/static/img/widgets/screen_layout_wide.webp) ![Макет екрана мапи](@site/static/img/widgets/screen_layout_compact.webp)
+
+Налаштування **<Translate ios="true" ids="panels_layout"/>** контролює, як відображаються верхня та нижня панелі віджетів. Ви можете вибрати між двома режимами:
+
+- **<Translate ios="true" ids="panels_layout_wide"/>** – верхня та нижня панелі займають повну ширину екрана. Ця опція вибрана за замовчуванням.
+- **<Translate ios="true" ids="panels_layout_compact"/>** – верхня та нижня панелі вміщуються між бічними панелями та кнопками мапи.
+
+Попередній перегляд показує вибраний режим для поточної орієнтації. Натисніть **✓**, щоб застосувати вибраний режим.
+
+Макет панелей налаштовується окремо на вкладках **<Translate ios="true" ids="map_orientation_portrait"/>** та **<Translate ios="true" ids="map_orientation_landscape"/>**, як для спільних (**<Translate ios="true" ids="screen_elements_shared"/>**), так і для незалежних (**<Translate ios="true" ids="screen_elements_independent"/>**) елементів екрана.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Кнопки {#buttons}
@@ -549,7 +671,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_buttons_andr.png)
+![Сторінка віджетів](@site/static/img/widgets/conf_screen_buttons_andr.png)
 
 </TabItem>
 
@@ -557,7 +679,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_buttons_2_ios.png)
+![Сторінка віджетів](@site/static/img/widgets/conf_screen_buttons_2_ios.png)
 
 </TabItem>
 
@@ -573,7 +695,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_buttons_3_andr_new.png)
+![Сторінка віджетів](@site/static/img/widgets/conf_screen_buttons_3_andr_new.png)
 
 </TabItem>
 
@@ -581,7 +703,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_buttons_3_ios.png)
+![Сторінка віджетів](@site/static/img/widgets/conf_screen_buttons_3_ios.png)
 
 </TabItem>
 
@@ -619,7 +741,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 <TabItem value="android" label="Android">  
 
-![Button Appearance](@site/static/img/widgets/button_appearance_settings_andr.png)
+![Зовнішній вигляд кнопки](@site/static/img/widgets/button_appearance_settings_andr.png)
 
 **Перейдіть до** (для користувацьких кнопок): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,quick_action_item"/>* → меню з трьома крапками → *<Translate android="true" ids="shared_string_appearance"/>*  
 **Перейдіть до** (для всіх кнопок за замовчуванням): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → меню з трьома крапками → *<Translate android="true" ids="shared_string_appearance"/>*  
@@ -629,7 +751,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 <TabItem value="ios" label="iOS">  
 
-![Button Appearance](@site/static/img/widgets/button_appearance_settings_ios.png)
+![Зовнішній вигляд кнопки](@site/static/img/widgets/button_appearance_settings_ios.png)
 
 **Перейдіть до** (для користувацьких кнопок): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,shared_string_quick_actions"/>* → меню з трьома крапками → *<Translate ios="true" ids="shared_string_appearance"/>*
 **Перейдіть до** (для конкретної кнопки за замовчуванням): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → виберіть кнопку → *<Translate ios="true" ids="shared_string_appearance"/>*
@@ -656,7 +778,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_other"/>*
 
-![Widget page](@site/static/img/widgets/conf_screen_other_andr.png)  
+![Сторінка віджетів](@site/static/img/widgets/conf_screen_other_andr.png)  
 
 </TabItem>
 
@@ -664,7 +786,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/>* *→ Other*
 
-![Widget page](@site/static/img/widgets/conf_screen_other_ios.png)
+![Сторінка віджетів](@site/static/img/widgets/conf_screen_other_ios.png)
 
 </TabItem>
 
@@ -681,19 +803,19 @@ OsmAnd підтримує два режими макету для екрана �
 
 <TabItem value="android" label="Android">  
 
-![Widget page](@site/static/img/widgets/conf_screen_display_position_andr.png)  
+![Сторінка віджетів](@site/static/img/widgets/conf_screen_display_position_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Widget page](@site/static/img/widgets/conf_screen_display_position_ios.png)
+![Сторінка віджетів](@site/static/img/widgets/conf_screen_display_position_ios.png)
 
 </TabItem>
 
 </Tabs>
 
-> *Location position on screen* is the name of this setting in the iOS version of OsmAnd.  
+> *Положення на екрані* — це назва цього налаштування в iOS-версії OsmAnd.  
 
 Дозволяє встановити розміщення курсора *[Моє місцезнаходження](../map/interact-with-map.md#my-position-and-zoom)* на мапі OsmAnd. Доступні три варіанти:  
 
@@ -707,13 +829,13 @@ OsmAnd підтримує два режими макету для екрана �
 
 <TabItem value="android" label="Android">
 
-![Distance by Tap Android](@site/static/img/widgets/distance_tap_android.png)
+![Відстань за дотиком Android](@site/static/img/widgets/distance_tap_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Distance by Tap IOS](@site/static/img/widgets/distance_tap_ios.png)
+![Відстань за дотиком iOS](@site/static/img/widgets/distance_tap_ios.png)
 
 </TabItem>
 
@@ -740,7 +862,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_actions"/>*  
 
-![Widget page](@site/static/img/widgets/widget_actions_andr.png)
+![Сторінка віджетів](@site/static/img/widgets/widget_actions_andr.png)
 
 </TabItem>
 
@@ -748,7 +870,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → Any panel*
 
-![Widget page](@site/static/img/widgets/widget_actions_ios.png)  
+![Сторінка віджетів](@site/static/img/widgets/widget_actions_ios.png)  
 
 </TabItem>
 
@@ -756,7 +878,7 @@ OsmAnd підтримує два режими макету для екрана �
 
 Доступ до додаткових дій на екрані Налаштувати екран:
 
-- *Android*. Розташовано на екрані Налаштувати екран внизу екрана в розділі *Дії*: *Menu → Configure screen → Actions*.
+- *Android*. Розташовано на екрані Налаштувати екран внизу екрана в розділі *Дії*: *Меню → Налаштувати екран → Дії*.
 - *Android / iOS*. Розташовано на екранах кожної Панелі в *меню з трьома крапками* у верхньому правому куті екрана.
 
 Доступні дії:
@@ -771,13 +893,13 @@ OsmAnd підтримує два режими макету для екрана �
 
 <TabItem value="android" label="Android">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_switch_2_andr.png)
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_switch_2_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Configure screen menu](@site/static/img/widgets/configure_screen_switch_ios.png)
+![Меню «Налаштувати екран»](@site/static/img/widgets/configure_screen_switch_ios.png)
 
 </TabItem>
 
@@ -791,9 +913,9 @@ OsmAnd підтримує два режими макету для екрана �
 
 ## Пов'язані статті {#related-articles}
 
-- [Map buttons](./map-buttons.md)
-- [Informational widgets](./info-widgets.md)
-- [Navigational widgets](./nav-widgets.md)
-- [Radius-ruler and Ruler](./radius-ruler.md)
-- [Marker widgets](./markers.md)
-- [Quick Action](./quick-action.md)
+- [Кнопки на мапі](./map-buttons.md)
+- [Інформаційні віджети](./info-widgets.md)
+- [Віджети навігації](./nav-widgets.md)
+- [Радіусна лінійка та Лінійка](./radius-ruler.md)
+- [Віджети маркерів](./markers.md)
+- [Швидка дія](./quick-action.md)

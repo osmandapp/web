@@ -1,5 +1,5 @@
 ---
-source-hash: 715cc1866e8798c8281f4c91efad6ff24fa2900fae1dcbd29b577e03c5511a04
+source-hash: 5749833ed8004e11c20c4de19dd862afbe945281e8dc7187719f962bcf51fca1
 sidebar_position: 9
 title:  Онлайн-карти
 ---
@@ -34,7 +34,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 Детальну інформацію про візуалізацію та налаштування растрових карт ви можете знайти в статті [Растрові карти](../map/raster-maps.md). Як використовувати:
 
 1. [Виберіть](../map/raster-maps.md#layers) растрову карту як шар *Основний*, *Підкладки* або *Накладки*.
-    - [Змініть](../map/raster-maps.md#overlay) параметри шару (прозорість).
+    - [Змініть](../map/raster-maps.md#overlay) параметри шару (видимість).
 
 2. [Підготуйте / скопіюйте](../map/raster-maps.md#preparecopy-maps) растрові карти на пристрій.
     - [Додайте нове онлайн-джерело растрової карти](../map/raster-maps.md#add-new-online-source)
@@ -51,7 +51,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,layer_overlay"/> / <Translate android="true" ids="layer_underlay"/>*
 
-![Налаштування підкладки / накладки Android](@site/static/img/plugins/online-maps/config-underlay-overlay-android.png)
+![Налаштування підкладки / накладки Android](@site/static/img/plugins/online-maps/config-underlay-overlay-android.webp)
 
 </TabItem>
 
@@ -59,7 +59,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder"/>*
 
-![Налаштування підкладки / накладки iOS](@site/static/img/plugins/online-maps/config-underlay-overlay-ios.png)
+![Налаштування підкладки / накладки iOS](@site/static/img/plugins/online-maps/config-underlay-overlay-ios.webp)
 
 </TabItem>
 

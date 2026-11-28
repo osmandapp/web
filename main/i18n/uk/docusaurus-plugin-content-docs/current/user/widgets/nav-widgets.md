@@ -1,5 +1,5 @@
 ---
-source-hash: 7e74d8e729a7775c93238e36743008fee12f77b91a8c85d8e584e27960d9c988
+source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
 sidebar_position: 4
 title:  Віджети навігації
 ---
@@ -192,6 +192,8 @@ Navigational widgets are mostly used with **active** or **passive** navigation w
 
 > ПРИМІТКА: Віджет видимий лише під час навігації.
 
+На телефонах Android в альбомній орієнтації віджет *<Translate android="true" ids="map_widget_route_information"/>* за замовчуванням прихований. Натомість *<Translate android="true" ids="map_widget_right"/>* показує віджети [<Translate android="true" ids="map_widget_distance_to_destination"/>](#distance-to-destination), [<Translate android="true" ids="map_widget_time_to_destination"/>](#time-to-destination), [<Translate android="true" ids="map_widget_distance_to_intermediate"/>](#distance-to-intermediate) та [<Translate android="true" ids="map_widget_time_to_intermediate"/>](#time-to-intermediate). Ви можете показати або приховати будь-який із цих віджетів у [<Translate android="true" ids="map_widget_config"/>](../widgets/configure-screen.md).
+
 | | |
 |:------------|:------------|
 | Увімкнути | **Android:** *<Translate android="true" ids="shared_string_menu,map_widget_config"/> → <Translate android="true" ids="top_widgets_panel"/>/<Translate android="true" ids="bottom_widgets_panel"/> → Додати віджет →<Translate android="true" ids="map_widget_route_information"/>* |
@@ -369,11 +371,11 @@ Navigational widgets are mostly used with **active** or **passive** navigation w
 
 Ця таблиця показує приблизний час до активації підказок та відповідну кольорову індикацію стрілок для виконання маневру. Для отримання додаткової інформації зверніться до [технічної документації](../../technical/algorithms/voice-prompt-triggering.md#trigger-table) або до статті [Голосові підказки](../navigation/guidance/voice-navigation.md).
 
-| Color     | ~ Trigger Time | Distance   | Prompt type     |
-| :-------- | :------------- | :--------- | :-------------- |
-| 🟢 Green  | 5 seconds      | Close by   | Turn now        |
-| 🟡 Yellow | 20 seconds     | Approaching| Turn in `x` m   |
-| ⚪ Grey   | > 100 seconds  | Distant    | Prepare to turn |
+| Колір        | ~ Час спрацювання | Відстань     | Тип підказки          |
+| :----------- | :---------------- | :----------- | :-------------------- |
+| 🟢 Зелений   | 5 секунд          | Дуже близько | Поверніть зараз       |
+| 🟡 Жовтий    | 20 секунд         | Наближення   | Поворот через `x` м   |
+| ⚪ Сірий     | > 100 секунд      | Далеко       | Приготуйтеся до повороту |
 
 Те саме значення кольору застосовується до віджета Смуги. Віджет Смуги показується відповідно до налаштувань часу наближення, а кольори смуг відповідають етапу голосової підказки.
 
@@ -414,16 +416,16 @@ Displays a widget by approach time settings. Lane's color is associated with [vo
 | | | |
 |:------------|:------------|:------------|
 | Назва | Опис | Іконка |
-| *<Translate android="true" ids="show_traffic_warnings"/>* | [Traffic calming](https://en.wikipedia.org/wiki/Traffic_calming) uses physical design and other measures to improve safety for motorists, pedestrians and cyclists. | ![Сповіщення: заспокоєння руху](@site/static/img/widgets/warnings_traffic_calming.png)  ![Сповіщення: заспокоєння руху (США)](@site/static/img/widgets/warnings_traffic_calming_us.png)|
-| *<Translate android="true" ids="show_pedestrian_warnings"/>* | [A pedestrian crossing](https://en.wikipedia.org/wiki/Pedestrian_crossing) (primarily British English) or crosswalk is a place designated for pedestrians to cross a road, street, or avenue. OsmAnd shows the alert of the uncontrolled pedestrian crossing.  | ![Сповіщення: заспокоєння руху](@site/static/img/widgets/warnings_pedestrian.png)  ![Сповіщення: заспокоєння руху (США)](@site/static/img/widgets/warnings_pedestrian_us.png) |
-| *<Translate android="true" ids="traffic_warning_speed_limit"/>* | In most countries, the [Road speed limits](https://en.wikipedia.org/wiki/Speed_limit) set the legal maximum, middle, or minimum speed at which road vehicles may travel on a given stretch of road. In OsmAnd, the alert is shown when you exceed the speed. You can set parameters of speed exceeding (0, 5, 10.. km/h). ![Сповіщення: перевищення швидкості](@site/static/img/widgets/ex_warning_speed.png)  | ![Сповіщення: обмеження швидкості](@site/static/img/widgets/warnings_limit.png) ![Сповіщення: обмеження швидкості (Канада)](@site/static/img/widgets/warnings_speed_limit_ca.png) ![Сповіщення: обмеження швидкості (США)](@site/static/img/widgets/warnings_speed_limit_us.png)|
-| *<Translate android="true" ids="show_tunnels"/>* | A tunnel is an underground passageway, passing under a mountain, river, or a congested urban area. In OsmAnd, the alert *Tunnels* have information about tunnel length. If you are in a tunnel, it shows the distance to the end of the tunnel.   ![Сповіщення: тунель (приклад)](@site/static/img/widgets/ex_warning_tunnel.png)  | ![Сповіщення: тунель](@site/static/img/widgets/warnings_tunnel.png)  ![Сповіщення: тунель (США)](@site/static/img/widgets/warnings_tunnel_us.png) |
-| *<Translate android="true" ids="show_cameras"/>* | [Traffic enforcement cameras](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) and [speed cameras](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera) record traffic offenses, including speeding, running red lights, and other types of illegal behavior. <br />**NOTE:** Speed camera alerts are prohibited or illegal in some countries. To completely [remove speed cameras](../personal/global-settings.md#legal) from OsmAnd, go to main *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  | ![Сповіщення: заспокоєння руху](@site/static/img/widgets/warnings_speed_camera.png)   |
-| *<Translate android="true" ids="traffic_warning_stop"/>* | [A stop sign](https://en.wikipedia.org/wiki/Stop_sign) is a traffic sign designed to notify drivers that they must come to a complete stop and make sure the intersection is safely clear of vehicles and pedestrians before continuing past the sign.  | ![Сповіщення: знак «Стоп»](@site/static/img/widgets/warnings_stop.png) |
-| *<Translate android="true" ids="show_railway_warnings"/>* |This warning means that there is a [railway crossing](https://en.wikipedia.org/wiki/Crossbuck) ahead. | ![Сповіщення: залізничний переїзд](@site/static/img/widgets/warnings_railways.png) ![Сповіщення: залізничний переїзд (Канада)](@site/static/img/widgets/warnings_railways_ca.png)  ![Сповіщення: залізничний переїзд (США)](@site/static/img/widgets/warnings_railways_us.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* |This warning indicates that border control is ahead.| ![Сповіщення: прикордонний контроль](@site/static/img/widgets/warnings_border_control.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* | [Hazard symbols or warning symbols](https://en.wikipedia.org/wiki/Hazard_symbol) are recognizable symbols designed to warn about hazardous materials, locations, or objects, including electric currents, poisons, and radioactivity. | ![Сповіщення: небезпека](@site/static/img/widgets/warnings_hazard.png)  ![Сповіщення: небезпека (США)](@site/static/img/widgets/warnings_hazard_us.png) |
-| *<Translate android="true" ids="traffic_warning_payment"/>* | This warning indicates that a toll booth for a toll road is ahead.   ![Сповіщення: пункт оплати проїзду](@site/static/img/widgets/ex_toll_booth.png) | ![Сповіщення: обмеження швидкості](@site/static/img/widgets/warnings_limit.png) |
+| *<Translate android="true" ids="show_traffic_warnings"/>* | [Заспокоєння руху](https://en.wikipedia.org/wiki/Traffic_calming) — це використання фізичних конструкцій та інших заходів для підвищення безпеки водіїв, пішоходів і велосипедистів. | ![Сповіщення: заспокоєння руху](@site/static/img/widgets/warnings_traffic_calming.png)  ![Сповіщення: заспокоєння руху (США)](@site/static/img/widgets/warnings_traffic_calming_us.png)|
+| *<Translate android="true" ids="show_pedestrian_warnings"/>* | [Пішохідний перехід](https://en.wikipedia.org/wiki/Pedestrian_crossing) — це місце, призначене для переходу пішоходами дороги, вулиці чи проспекту. OsmAnd показує сповіщення про нерегульований пішохідний перехід.  | ![Сповіщення: заспокоєння руху](@site/static/img/widgets/warnings_pedestrian.png)  ![Сповіщення: заспокоєння руху (США)](@site/static/img/widgets/warnings_pedestrian_us.png) |
+| *<Translate android="true" ids="traffic_warning_speed_limit"/>* | У більшості країн [обмеження швидкості на дорогах](https://en.wikipedia.org/wiki/Speed_limit) встановлюють законну максимальну, середню або мінімальну швидкість, з якою транспортні засоби можуть рухатися на певній ділянці дороги. В OsmAnd сповіщення показується, коли ви перевищуєте швидкість. Можна встановити параметри перевищення швидкості (0, 5, 10... км/год). ![Сповіщення: перевищення швидкості](@site/static/img/widgets/ex_warning_speed.png)  | ![Сповіщення: обмеження швидкості](@site/static/img/widgets/warnings_limit.png) ![Сповіщення: обмеження швидкості (Канада)](@site/static/img/widgets/warnings_speed_limit_ca.png) ![Сповіщення: обмеження швидкості (США)](@site/static/img/widgets/warnings_speed_limit_us.png)|
+| *<Translate android="true" ids="show_tunnels"/>* | Тунель — це підземний прохід, що пролягає під горою, річкою або перевантаженою міською територією. В OsmAnd сповіщення *Тунелі* містить інформацію про довжину тунелю. Якщо ви перебуваєте в тунелі, воно показує відстань до його кінця.   ![Сповіщення: тунель (приклад)](@site/static/img/widgets/ex_warning_tunnel.png)  | ![Сповіщення: тунель](@site/static/img/widgets/warnings_tunnel.png)  ![Сповіщення: тунель (США)](@site/static/img/widgets/warnings_tunnel_us.png) |
+| *<Translate android="true" ids="show_cameras"/>* | [Камери контролю дорожнього руху](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) та [камери контролю швидкості](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera) фіксують порушення правил дорожнього руху, зокрема перевищення швидкості, проїзд на червоне світло та інші види протиправної поведінки. <br />**ПРИМІТКА:** У деяких країнах сповіщення про камери контролю швидкості заборонені або незаконні. Щоб повністю [видалити камери контролю швидкості](../personal/global-settings.md#legal) з OsmAnd, перейдіть до головного *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  | ![Сповіщення: заспокоєння руху](@site/static/img/widgets/warnings_speed_camera.png)   |
+| *<Translate android="true" ids="traffic_warning_stop"/>* | [Знак «Стоп»](https://en.wikipedia.org/wiki/Stop_sign) — це дорожній знак, який повідомляє водіїв, що вони мають повністю зупинитися й переконатися, що перехрестя безпечне й вільне від транспортних засобів і пішоходів, перш ніж проїхати знак.  | ![Сповіщення: знак «Стоп»](@site/static/img/widgets/warnings_stop.png) |
+| *<Translate android="true" ids="show_railway_warnings"/>* | Це сповіщення означає, що попереду [залізничний переїзд](https://en.wikipedia.org/wiki/Crossbuck). | ![Сповіщення: залізничний переїзд](@site/static/img/widgets/warnings_railways.png) ![Сповіщення: залізничний переїзд (Канада)](@site/static/img/widgets/warnings_railways_ca.png)  ![Сповіщення: залізничний переїзд (США)](@site/static/img/widgets/warnings_railways_us.png)  |
+| *<Translate android="true" ids="traffic_warning_border_control"/>* | Це сповіщення вказує, що попереду прикордонний контроль. | ![Сповіщення: прикордонний контроль](@site/static/img/widgets/warnings_border_control.png)  |
+| *<Translate android="true" ids="traffic_warning_border_control"/>* | [Знаки небезпеки або попереджувальні знаки](https://en.wikipedia.org/wiki/Hazard_symbol) — це впізнавані символи, призначені для попередження про небезпечні матеріали, місця чи об'єкти, зокрема електричний струм, отрути та радіоактивність. | ![Сповіщення: небезпека](@site/static/img/widgets/warnings_hazard.png)  ![Сповіщення: небезпека (США)](@site/static/img/widgets/warnings_hazard_us.png) |
+| *<Translate android="true" ids="traffic_warning_payment"/>* | Це сповіщення вказує, що попереду пункт оплати проїзду платною дорогою.   ![Сповіщення: пункт оплати проїзду](@site/static/img/widgets/ex_toll_booth.png) | ![Сповіщення: обмеження швидкості](@site/static/img/widgets/warnings_limit.png) |
 
 
 ## Назва вулиці {#street-name}
@@ -494,10 +496,10 @@ Displays a widget by approach time settings. Lane's color is associated with [vo
 
 ## Пов'язані статті {#related-articles}
 
-- [Configure Screen](./configure-screen.md)
-- [Map buttons](./map-buttons.md)
-- [Informational widgets](./info-widgets.md)
-- [Navigational widgets](./nav-widgets.md)
-- [Radius-ruler and Ruler](./radius-ruler.md)
-- [Marker widgets](./markers.md)
-- [Quick Action](./quick-action.md)
+- [Налаштувати екран](./configure-screen.md)
+- [Кнопки на мапі](./map-buttons.md)
+- [Інформаційні віджети](./info-widgets.md)
+- [Віджети навігації](./nav-widgets.md)
+- [Радіусна лінійка та Лінійка](./radius-ruler.md)
+- [Віджети маркерів](./markers.md)
+- [Швидка дія](./quick-action.md)

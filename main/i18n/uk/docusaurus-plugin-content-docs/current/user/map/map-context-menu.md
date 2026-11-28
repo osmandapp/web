@@ -1,5 +1,5 @@
 ---
-source-hash: 78e245c1e063aac9bf1a68ebcf4b78f4b69ef4d4a502bff60caed4a8d533517b
+source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
 sidebar_position: 3
 title: Контекстне меню карти
 ---
@@ -27,13 +27,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">  
 
-![Context menu Android](@site/static/img/map/map_context_menu_short_tap_android.png)
+![Контекстне меню Android](@site/static/img/map/map_context_menu_short_tap_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Context menu iOS](@site/static/img/map/map_context_menu_short_tap_ios.png)
+![Контекстне меню iOS](@site/static/img/map/map_context_menu_short_tap_ios.png)
 
 </TabItem>
 
@@ -56,13 +56,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Context menu long_tap_Android](@site/static/img/map/map_context_menu_long_tap_android.png)
+![Контекстне меню, довгий дотик, Android](@site/static/img/map/map_context_menu_long_tap_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Context menu long_tap_iOS](@site/static/img/map/map_context_menu_long_tap_ios.png)
+![Контекстне меню, довгий дотик, iOS](@site/static/img/map/map_context_menu_long_tap_ios.png)
 
 </TabItem>
 
@@ -77,13 +77,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">  
 
-![Context track menu Android](@site/static/img/map/context_track_menu_Android.png) ![What's here Android](@site/static/img/map/whats_here_Android.png)
+![Контекстне меню треку Android](@site/static/img/map/context_track_menu_Android.png) ![Що тут Android](@site/static/img/map/whats_here_Android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Statistics screen track iOS](@site/static/img/personal/tracks/statistics_track_ios_new.png) ![What's here iOS](@site/static/img/map/whats_here_ios.png)
+![Екран статистики треку iOS](@site/static/img/personal/tracks/statistics_track_ios_new.png) ![Що тут iOS](@site/static/img/map/whats_here_ios.png)
 
 </TabItem>
 
@@ -94,7 +94,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### Маршрути, гірськолижні схили та стежки {#routes-and-trails}
 
-![Ski Slopes and MTB Trails](@site/static/img/map/ski_mtb.png)  ![Ski Slopes and MTB Trails](@site/static/img/map/ski_mtb_2.png)
+![Лижні траси та велотрейли](@site/static/img/map/ski_mtb.png)  ![Лижні траси та велотрейли](@site/static/img/map/ski_mtb_2.png)
 
 Ви можете торкатися елементів карти, таких як **гірськолижні схили**, **маршрути для гірських велосипедів (MTB)** та **стежки для дертбайків**, щоб відкрити їхнє контекстне меню з детальною інформацією. Перегляньте статтю [Маршрути](../map/routes/index.md#actions-with-routes) для отримання додаткової інформації.
 
@@ -114,13 +114,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">  
 
-![Context menu Android](@site/static/img/map/context_menu_2_android.png)
+![Контекстне меню Android](@site/static/img/map/context_menu_2_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Context menu iOS](@site/static/img/map/context_menu_2_ios.png)
+![Контекстне меню iOS](@site/static/img/map/context_menu_2_ios.png)
 
 </TabItem>
 
@@ -151,15 +151,18 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 Крім того, панель може містити [деталі OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_features), такі як:
 
 - [Вебсайт](https://wiki.openstreetmap.org/wiki/Key:website)
-- [Номер телефону](https://wiki.openstreetmap.org/wiki/Key:contact)
-- [Години роботи](https://wiki.openstreetmap.org/wiki/Key:opening_hours)
+- [Номер телефону](https://wiki.openstreetmap.org/wiki/Key:contact) — номери з [кодом країни](https://wiki.openstreetmap.org/wiki/Key:phone) розбиваються на групи цифр для зручності читання, наприклад, `+33 6 12 34 56 78`. Коли ви телефонуєте на номер або копіюєте його, OsmAnd використовує значення, збережене в [OpenStreetMap](https://www.openstreetmap.org/).
+- [Години роботи](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — відображаються мовою застосунку, зокрема дні тижня, місяці, державні та шкільні канікули. Дні, коли заклад не працює, позначаються як *зачинено*. Якщо в OpenStreetMap є дата, коли години роботи востаннє перевіряли ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), торкніться рядка, щоб розгорнути його. *<Translate android="true" ids="poi_check_date"/>* відображається під годинами у короткому форматі дати мови застосунку.
+- **<Translate android="true" ids="poi_xmas_opening_hours"/>** — години роботи різдвяного заходу, як-от різдвяного ярмарку, з періодом заходу в наступному рядку. Якщо години не вдається розпізнати повністю, вони показуються так, як збережені в OpenStreetMap. Ці години не впливають на статус «відчинено» чи «зачинено» закладу.
+- [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — дата, коли дані об’єкта востаннє перевіряли в OpenStreetMap.
 - [Плата](https://wiki.openstreetmap.org/wiki/Key:fee)
+- [<Translate android="true" ids="poi_zone"/>](https://wiki.openstreetmap.org/wiki/Key:zone) — зона паркування в системі паркування міста, наприклад, *M*. Показується для паркінгів.
 - [Доступність](https://wiki.openstreetmap.org/wiki/Key:wheelchair)
 - [Ширина](https://wiki.openstreetmap.org/wiki/Key:width) / [Висота](https://wiki.openstreetmap.org/wiki/Key:height) 
 
 Якщо поле контакту (наприклад, *Вебсайт*, *Номер телефону* або *Електронна пошта*) містить кілька значень, торкання його відображає список доступних записів. Виберіть потрібний запис, щоб виконати відповідну дію.
 
-Окрім перелічених вище полів, OsmAnd також може відображати додаткову описову інформацію, взяту з OpenStreetMap. Ці атрибути допомагають краще зрозуміти характеристики місця та можуть включати деталі, такі як висота, напрямок, рік будівництва, тип поверхні або покриття, рівень у приміщенні, варіанти оплати, доступність доставки чи на винос та багато інших. OsmAnd відображає ці атрибути з чіткими мітками та, де можливо, іконками, що полегшує читання та розпізнавання інформації. Точний набір атрибутів залежить від даних, доступних в OpenStreetMap для вибраного об’єкта.
+Окрім перелічених вище полів, OsmAnd також може відображати додаткову описову інформацію, взяту з OpenStreetMap. Ці атрибути допомагають краще зрозуміти характеристики місця та можуть включати деталі, такі як висота, напрямок, рік будівництва, тип поверхні або покриття, рівень у приміщенні, варіанти оплати, доступність доставки чи на винос та багато інших. OsmAnd відображає ці атрибути з чіткими мітками та, де можливо, іконками, що полегшує читання та розпізнавання інформації. Кожен атрибут показується як його назва із значенням під нею, наприклад, *Куріння* / *Заборонено* або *З собою* / *Так*. Якщо в атрибута кілька варіантів, вони перелічені в одному рядку через `•`, наприклад, *Орендовані човни* / *Каяки • Каное*. Точний набір атрибутів залежить від даних, доступних в OpenStreetMap для вибраного об’єкта.
 
 
 ### Опис статті {#article-description}
@@ -168,13 +171,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">  
 
-![Description list](@site/static/img/map/description_list_new_android.png) ![Description list](@site/static/img/map/description_list_dialog.png)
+![Список описів](@site/static/img/map/description_list_new_android.png) ![Список описів](@site/static/img/map/description_list_dialog.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Description list](@site/static/img/map/description_list_ios.webp) ![Description list](@site/static/img/map/description_list_dialog.webp)
+![Список описів](@site/static/img/map/description_list_ios.webp) ![Список описів](@site/static/img/map/description_list_dialog.webp)
 
 </TabItem>
 
@@ -191,13 +194,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">  
 
-![Alternative names Android 1](@site/static/img/map/alternative_names_andr_1.png) ![Alternative names Android](@site/static/img/map/alternative_names_andr.png)
+![Альтернативні назви Android 1](@site/static/img/map/alternative_names_andr_1.png) ![Альтернативні назви Android](@site/static/img/map/alternative_names_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Alternative names iOS](@site/static/img/map/alternative_names_1_ios_new.png) ![Alternative names iOS](@site/static/img/map/alternative_names_2_ios_new.png)
+![Альтернативні назви iOS](@site/static/img/map/alternative_names_1_ios_new.png) ![Альтернативні назви iOS](@site/static/img/map/alternative_names_2_ios_new.png)
 
 </TabItem>
 
@@ -221,13 +224,13 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="android" label="Android">  
 
-![Related Android](@site/static/img/map/related_android.png) 
+![Пов’язане Android](@site/static/img/map/related_android.png) 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Related iOS](@site/static/img/map/related_ios.png) 
+![Пов’язане iOS](@site/static/img/map/related_ios.png) 
 
 </TabItem>
 
@@ -244,13 +247,13 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="android" label="Android">  
 
-![Polygon Information Android](@site/static/img/map/polygon_information_andr.png)
+![Інформація про полігон Android](@site/static/img/map/polygon_information_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Polygon Information Android](@site/static/img/map/polygon_information_ios_new.png)
+![Інформація про полігон Android](@site/static/img/map/polygon_information_ios_new.png)
 
 </TabItem>
 
@@ -262,9 +265,9 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 |Формат координат| |
 |:------|:------|
-| <ul><li>DDD.DDDDD (Прості десяткові градуси)</li><li>DDD.DDDDD (N/S, E/W через кому)</li><li>DDD MM.MMM</li><li> DDD MM SS.S</li><li>[Стандарт UTM](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)</li><li>[Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code)</li><li>[MGRS](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)</li><li>[Швейцарська сітка CH1903 та CH1903+](https://en.wikipedia.org/wiki/Swiss_coordinate_system)</li><li>[Веб-посилання OsmAnd](https://osmand.net/map)</li><li>[Веб-посилання OpenStreetMap](../map/map-context-menu.md#openstreetmap-link)</li></ul> | ![Coordinates](@site/static/img/map/map_context_menu_Coordinates.png) |
+| <ul><li>DDD.DDDDD (Прості десяткові градуси)</li><li>DDD.DDDDD (N/S, E/W через кому)</li><li>DDD MM.MMM</li><li> DDD MM SS.S</li><li>[Стандарт UTM](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)</li><li>[Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code)</li><li>[MGRS](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)</li><li>[Швейцарська сітка CH1903 та CH1903+](https://en.wikipedia.org/wiki/Swiss_coordinate_system)</li><li>[Maidenhead](https://en.wikipedia.org/wiki/Maidenhead_Locator_System)</li><li>[Формати EPSG](../search/search-coordinates.md#customize-coordinate-format)</li><li>[Веб-посилання OsmAnd](https://osmand.net/map)</li><li>[Веб-посилання OpenStreetMap](../map/map-context-menu.md#openstreetmap-link)</li></ul> | ![Координати](@site/static/img/map/map_context_menu_Coordinates.png) |
 
-У контекстному меню ви можете знайти [географічні координати](../search/search-coordinates.md#coordinate-format) точки в різних форматах, а також посилання OsmAnd та [OpenStreetMap Links](../map/map-context-menu.md#openstreetmap-link), якими можна поділитися (остання опція доступна лише при увімкненому [плагіні редагування OpenStreetMap](../plugins/osm-editing.md)). Якщо ви розгорнете розділ координат і зробите довгий дотик на будь-якому рядку зі списку, його значення будуть автоматично скопійовані в буфер обміну (**Android**) або опція *Копіювати* стане доступною у спливаючому повідомленні (**iOS**).  
+У контекстному меню ви можете знайти [географічні координати](../search/search-coordinates.md#coordinate-format) точки у форматах зі [списку форматів координат](../search/search-coordinates.md#customize-coordinate-format) профілю, де першим іде основний формат, а також посилання OsmAnd та [OpenStreetMap Links](../map/map-context-menu.md#openstreetmap-link), якими можна поділитися (остання опція доступна лише при увімкненому [плагіні редагування OpenStreetMap](../plugins/osm-editing.md)). Якщо ви розгорнете розділ координат і зробите довгий дотик на будь-якому рядку зі списку, його значення будуть автоматично скопійовані в буфер обміну (**Android**) або опція *Копіювати* стане доступною у спливаючому повідомленні (**iOS**).  
 
 Веб-посилання OsmAnd може бути автоматично розпізнане OsmAnd (приклад: `https://osmand.net/map?pin=52.51628,13.37771#15/52.51628/13.37771`). Посилання OsmAnd та [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Browsing#Adding_a_Marker) відкриваються на відповідних сайтах з позначкою на місці інтересу.  
 
@@ -275,13 +278,13 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="android" label="Android">  
 
-![Nearby POI Android](@site/static/img/map/nearby_poi_android.png)
+![POI поблизу Android](@site/static/img/map/nearby_poi_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Nearby POI IOS](@site/static/img/map/nearby_poi_ios.png)
+![POI поблизу iOS](@site/static/img/map/nearby_poi_ios.png)
 
 </TabItem>
 
@@ -298,7 +301,7 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="android" label="Android">  
 
-![Nearby Places Android](@site/static/img/map/nearby_places_android.png)
+![Місця поблизу Android](@site/static/img/map/nearby_places_android.png)
 
 Цей розділ виділяє популярні місця, які допомагають вам відкривати цікаві напрямки та пам’ятки навколо вашого поточного місцезнаходження. Використовуйте *<Translate android="true" ids="shared_string_show_on_map"/>* та *<Translate android="true" ids="search_more"/>* для перегляду та пошуку всіх популярних місць. 
 
@@ -308,7 +311,7 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="ios" label="iOS">
 
-![Nearby Places IOS](@site/static/img/map/nearby_places_ios.png)
+![Місця поблизу iOS](@site/static/img/map/nearby_places_ios.png)
 
 Цей розділ виділяє популярні місця, які допомагають вам відкривати цікаві напрямки та пам’ятки навколо вашого поточного місцезнаходження. Використовуйте *<Translate android="true" ids="shared_string_show_on_map"/>* та *<Translate android="true" ids="search_more"/>* для перегляду та пошуку всіх популярних місць. 
 
@@ -326,13 +329,13 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="android" label="Android">  
 
-![Guides Android](@site/static/img/map/details_guides.png)
+![Гіди Android](@site/static/img/map/details_guides.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Guides iOS](@site/static/img/map/details_guides.webp)
+![Гіди iOS](@site/static/img/map/details_guides.webp)
 
 </TabItem>
 
@@ -351,13 +354,13 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="android" label="Android">  
 
-![Public transport Routes Android](@site/static/img/map/pt_routes_android.png)
+![Маршрути громадського транспорту Android](@site/static/img/map/pt_routes_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Public transport Routes iOS](@site/static/img/map/pt_routes_ios.png)
+![Маршрути громадського транспорту iOS](@site/static/img/map/pt_routes_ios.png)
 
 </TabItem>
 
@@ -368,7 +371,7 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 ### Улюблені / Шляхові точки з групи {#favorites--track-points-from-the-group}
 
-![Favorite list](@site/static/img/map/favorite_list_android.png) ![Favorite list full](@site/static/img/map/favorite_list_full_android.png)
+![Список улюблених](@site/static/img/map/favorite_list_android.png) ![Повний список улюблених](@site/static/img/map/favorite_list_full_android.png)
 
 Це список усіх точок в одній групі для Улюбленого або Шляхової точки. При дотику розгортається весь список точок однієї групи, при дотику до точки зі списку карта переміщується до вибраної точки.
 
@@ -377,7 +380,7 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 ### Посилання на OpenStreetMap {#openstreetmap-link}
 
-![OSM link](@site/static/img/map/context_menu_osm_link.png) ![OSM link](@site/static/img/map/context_menu_osm_link_1.png)
+![Посилання OSM](@site/static/img/map/context_menu_osm_link.png) ![Посилання OSM](@site/static/img/map/context_menu_osm_link_1.png)
 
 Посилання на OpenStreetMap надає пряме посилання на об’єкт OpenStreetMap, де ви можете знайти повну інформацію про нього:  
 [node](https://wiki.openstreetmap.org/wiki/Node) або [way](https://wiki.openstreetmap.org/wiki/Way).
@@ -389,21 +392,21 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="android" label="Android">  
 
-![Online Photos context menu Android](@site/static/img/map/images_nearby_1_andr.png)
-![Online Photos context menu Android](@site/static/img/map/gallery_menu_andr.png)
+![Контекстне меню онлайн-фотографій Android](@site/static/img/map/images_nearby_1_andr.png)
+![Контекстне меню онлайн-фотографій Android](@site/static/img/map/gallery_menu_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Online Photos context menu iOS](@site/static/img/map/online_photo_ios_new.png)
-![Online Photos context menu iOS](@site/static/img/map/gallery_menu_2_ios.png)
+![Контекстне меню онлайн-фотографій iOS](@site/static/img/map/online_photo_ios_new.png)
+![Контекстне меню онлайн-фотографій iOS](@site/static/img/map/gallery_menu_2_ios.png)
 
 </TabItem>
 
 </Tabs>
 
-Коли ви торкаєтеся популярного місця на карті, розділ **Онлайн-фотографії** в *контекстному меню POI* відображає попередній перегляд зображень, отриманих з [Wikipedia](https://www.wikipedia.org/) та [Wikimedia Commons](https://www.wikimedia.org/).
+Коли ви торкаєтеся популярного місця на карті, розділ **Онлайн-фотографії** в *контекстному меню POI* відображає попередній перегляд зображень, отриманих з [Wikipedia](https://www.wikipedia.org/) та [Wikimedia Commons](https://www.wikimedia.org/). Якщо до POI в OpenStreetMap прив’язано зображення [Mapillary](../plugins/mapillary.md) (тег `mapillary`), воно показується першим у розділі **Онлайн-фотографії**. Плагін Mapillary вмикати не потрібно.
 
 Дотик до фотографії відкриває перегляд **Галереї**, де ви можете:
 
@@ -422,13 +425,13 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 <TabItem value="android" label="Android">  
 
-![Street-Level Imagery Android](@site/static/img/map/street_level_imagery_andr.png)
+![Зображення на рівні вулиці Android](@site/static/img/map/street_level_imagery_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Street-Level Imagery iOS](@site/static/img/map/street_level_imagery_ios.png)
+![Зображення на рівні вулиці iOS](@site/static/img/map/street_level_imagery_ios.png)
 
 </TabItem>
 
@@ -450,7 +453,7 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <InfoAndroidOnly />
 
-![Image list](@site/static/img/map/image_list_android.png) ![Video list](@site/static/img/map/video_list_android.png)
+![Список зображень](@site/static/img/map/image_list_android.png) ![Список відео](@site/static/img/map/video_list_android.png)
 
 Інформація про [Аудіо/відео нотатки](../plugins/audio-video-notes.md), така як дата, координати, попередній перегляд та інше, доступна в меню **Деталі**. Ви можете відкрити нотатки у сторонньому програмному забезпеченні, торкнувшись кнопки **Відтворити / Показати** в контекстному меню нотатки.
 
@@ -461,13 +464,13 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Actions menu Android](@site/static/img/map/actions_menu_android.png) ![Actions additional menu Android](@site/static/img/map/actions_additional_menu_android.png)
+![Меню дій Android](@site/static/img/map/actions_menu_android.png) ![Додаткове меню дій Android](@site/static/img/map/actions_additional_menu_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Actions menu iOS](@site/static/img/map/actions_menu_ios.png)  ![Actions additional menu iOS](@site/static/img/map/actions_additional_menu_ios.png)
+![Меню дій iOS](@site/static/img/map/actions_menu_ios.png)  ![Додаткове меню дій iOS](@site/static/img/map/actions_additional_menu_ios.png)
 
 </TabItem>
 
@@ -482,13 +485,13 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Add Edit favorite action Android](@site/static/img/map/add_favorite_android.png)
+![Дія: додати або редагувати улюблене Android](@site/static/img/map/add_favorite_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Add Edit favorite action iOS](@site/static/img/map/add_favorite_ios.png)
+![Дія: додати або редагувати улюблене iOS](@site/static/img/map/add_favorite_ios.png)
 
 </TabItem>
 
@@ -509,12 +512,12 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Add Edit marker action Android](@site/static/img/map/add_marker_android.png) ![Pass marker action Android](@site/static/img/map/action_pass_marker_android.png)
+![Дія: додати або редагувати маркер Android](@site/static/img/map/add_marker_android.png) ![Дія: позначити маркер пройденим Android](@site/static/img/map/action_pass_marker_android.png)
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Add Edit marker action iOS](@site/static/img/map/add_marker_ios.png)  ![Restore marker action Android](@site/static/img/map/action_restore_marker_android.png)
+![Дія: додати або редагувати маркер iOS](@site/static/img/map/add_marker_ios.png)  ![Дія: відновити маркер Android](@site/static/img/map/action_restore_marker_android.png)
 
 </TabItem>
 
@@ -538,13 +541,13 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Share action Android](@site/static/img/map/action_share_2_andr_new.png) 
+![Дія: поділитися Android](@site/static/img/map/action_share_2_andr_new.png) 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Share action iOS](@site/static/img/map/action_share_1_ios_new.png)
+![Дія: поділитися iOS](@site/static/img/map/action_share_1_ios_new.png)
 
 </TabItem>
 
@@ -577,15 +580,15 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Directions Android](@site/static/img/map/action_directions_android.png)
+![Напрямки Android](@site/static/img/map/action_directions_android.png)
 
-![Multiple Directions Android](@site/static/img/map/action_multiple_directions_android.png)
+![Кілька напрямків Android](@site/static/img/map/action_multiple_directions_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Directions iOS](@site/static/img/map/action_directions_ios.png)
+![Напрямки iOS](@site/static/img/map/action_directions_ios.png)
 
 </TabItem>
 
@@ -608,13 +611,13 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Search action Android](@site/static/img/map/action_search_android.png)
+![Дія: пошук Android](@site/static/img/map/action_search_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Search action iOS](@site/static/img/map/action_search_ios.png)
+![Дія: пошук iOS](@site/static/img/map/action_search_ios.png)
 
 </TabItem>
 
@@ -631,13 +634,13 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Avoid road on the map Android](@site/static/img/map/action_avoid_android.png) ![Dismiss avoided road Android](@site/static/img/map/action_avoid_delete_android.png)
+![Уникання дороги на карті Android](@site/static/img/map/action_avoid_android.png) ![Скасування уникання дороги Android](@site/static/img/map/action_avoid_delete_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Avoid road on the map iOS](@site/static/img/map/avoid_route_ios_1.png) ![Dismiss avoided road iOS](@site/static/img/map/dismiss_avoid_ios_1.png)
+![Уникання дороги на карті iOS](@site/static/img/map/avoid_route_ios_1.png) ![Скасування уникання дороги iOS](@site/static/img/map/dismiss_avoid_ios_1.png)
 
 </TabItem>
 
@@ -657,17 +660,17 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Action Change position Android](@site/static/img/map/action_change_position_android.png)
+![Дія: змінити позицію Android](@site/static/img/map/action_change_position_android.png)
 
-![Action Change position UI Android](@site/static/img/map/action_change_position_ui_android.png)
+![Дія: зміна позиції, інтерфейс Android](@site/static/img/map/action_change_position_ui_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Action Change position iOS](@site/static/img/map/action_change_position_ios.png)
+![Дія: змінити позицію iOS](@site/static/img/map/action_change_position_ios.png)
 
-![Action Change position UI iOS](@site/static/img/map/action_change_position_ui_iOS.png)
+![Дія: зміна позиції, інтерфейс iOS](@site/static/img/map/action_change_position_ui_iOS.png)
 
 </TabItem>
 
@@ -678,7 +681,7 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 ### Планувати маршрут {#plan-a-route}
 
-![Action Plan a route Android](@site/static/img/map/action_plan_route_android.png)
+![Дія: спланувати маршрут Android](@site/static/img/map/action_plan_route_android.png)
 
 Ви можете розпочати планування маршруту з вибраної точки через контекстне меню об’єкта.
 
@@ -691,13 +694,13 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Action Download online map Android](@site/static/img/map/action_load_online_map_and.png)
+![Дія: завантажити онлайн-карту Android](@site/static/img/map/action_load_online_map_and.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Action Download online map iOS](@site/static/img/map/action_download_online_map_ios.png)
+![Дія: завантажити онлайн-карту iOS](@site/static/img/map/action_download_online_map_ios.png)
 
 </TabItem>
 
@@ -717,17 +720,17 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Action Download vector map Android](@site/static/img/map/action_download_vector_map_android.png)
+![Дія: завантажити векторну карту Android](@site/static/img/map/action_download_vector_map_android.png)
 
-![Select vector map worldwide on Android](@site/static/img/map/download_region_map_via_worldmap.png)
+![Вибір векторної карти світу на Android](@site/static/img/map/download_region_map_via_worldmap.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Action Download vector map iOS](@site/static/img/map/action_download_vector_map_ios.png)
+![Дія: завантажити векторну карту iOS](@site/static/img/map/action_download_vector_map_ios.png)
 
-![Select vector map on iOS](@site/static/img/map/download_map_ios.png)
+![Вибір векторної карти на iOS](@site/static/img/map/download_map_ios.png)
 
 </TabItem>
 
@@ -750,17 +753,17 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Action Parking Android](@site/static/img/map/action_parking_android.png)
+![Дія: паркування Android](@site/static/img/map/action_parking_android.png)
 
-![Action Delete Parking Android](@site/static/img/map/context_menu_limited_parking.png)
+![Дія: видалити паркування Android](@site/static/img/map/context_menu_limited_parking.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Action Parking iOS](@site/static/img/map/action_parking_ios.png)
+![Дія: паркування iOS](@site/static/img/map/action_parking_ios.png)
 
-![Action Delete Parking iOS](@site/static/img/map/context_menu_limited_parking_ios.png)
+![Дія: видалити паркування iOS](@site/static/img/map/context_menu_limited_parking_ios.png)
 
 </TabItem>
 
@@ -779,15 +782,15 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Select Track to add Waypoint Android](@site/static/img/map/tracks_tab_android.png) ![Add Track Waypoint Android](@site/static/img/map/add_waypoint_android.png)
+![Вибір треку для додавання шляхової точки Android](@site/static/img/map/tracks_tab_android.png) ![Додати шляхову точку треку Android](@site/static/img/map/add_waypoint_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Action Waypoint iOS](@site/static/img/map/action_waypoint_ios.png)
+![Дія: шляхова точка iOS](@site/static/img/map/action_waypoint_ios.png)
 
-![Select Track to add Waypoint iOS](@site/static/img/map/action_select_track_to_add_waypoint_ios.png)
+![Вибір треку для додавання шляхової точки iOS](@site/static/img/map/action_select_track_to_add_waypoint_ios.png)
 
 </TabItem>
 
@@ -813,13 +816,13 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Action POI Android](@site/static/img/map/action_poi_android.png)
+![Дія: POI Android](@site/static/img/map/action_poi_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Action POI iOS](@site/static/img/map/action_poi_ios.png)
+![Дія: POI iOS](@site/static/img/map/action_poi_ios.png)
 
 </TabItem>
 
@@ -841,17 +844,17 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 <TabItem value="android" label="Android">  
 
-![Action Note Android](@site/static/img/map/action_note_android.png)
+![Дія: нотатка Android](@site/static/img/map/action_note_android.png)
 
-![Action Add Note Android](@site/static/img/map/action_add_osm_note_ui_android.png)
+![Дія: додати нотатку Android](@site/static/img/map/action_add_osm_note_ui_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![Action Note iOS](@site/static/img/map/action_note_ios.png)
+![Дія: нотатка iOS](@site/static/img/map/action_note_ios.png)
 
-![Action Add Note iOS](@site/static/img/map/action_add_osm_note_ui_ios.png)
+![Дія: додати нотатку iOS](@site/static/img/map/action_add_osm_note_ui_ios.png)
 
 </TabItem>
 
@@ -866,7 +869,7 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 Щоб коментувати/закривати примітки OSM, увімкніть [**плагін "Редагування OSM"**](../plugins/osm-editing.md).
 :::
 
-![Comment OSM Note Android](@site/static/img/map/action_comment_note_android.png) ![Reopen OSM Note Android](@site/static/img/map/action_reopen_note_android.png)
+![Коментар до нотатки OSM Android](@site/static/img/map/action_comment_note_android.png) ![Повторне відкриття нотатки OSM Android](@site/static/img/map/action_reopen_note_android.png)
 
 Ви можете [коментувати](https://wiki.openstreetmap.org/wiki/Notes#Adding_notes), [вирішувати](https://wiki.openstreetmap.org/wiki/Notes#Resolving_notes) та повторно відкривати
 примітки OpenStreetMap через контекстне меню об’єкта.
@@ -878,7 +881,7 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 Щоб завантажити POI / примітку OSM, увімкніть [**плагін "Редагування OSM"**](../plugins/osm-editing.md).
 :::
 
-![Upload POI Android](@site/static/img/map/action_poi_upload_android.png) ![Upload OSM Note Android](@site/static/img/map/action_note_upload_android.png)
+![Надсилання POI Android](@site/static/img/map/action_poi_upload_android.png) ![Надсилання нотатки OSM Android](@site/static/img/map/action_note_upload_android.png)
 
 Якщо ви використовуєте *Офлайн-режим* для додавання / редагування POI або примітки OSM, вам потрібно буде завантажити зміни до OpenStreetMap. За замовчуванням *Офлайн-режим* увімкнено, щоб уникнути випадкових змін у публічній базі даних. Ви можете завантажити або видалити зміни через контекстное меню створеного об’єкта.
 
@@ -891,7 +894,7 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 Щоб записувати аудіо/відео нотатки, увімкніть [**плагін "Аудіо/відео нотатки"**](../plugins/audio-video-notes.md).
 :::
 
-![Action Audio-Video Android](@site/static/img/map/action_av_note_android.png)
+![Дія: аудіо/відео Android](@site/static/img/map/action_av_note_android.png)
 
 Записує або робить медіа-нотатку у вибраній точці на карті.
 
@@ -906,7 +909,7 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 
 *<Translate android="true" ids="shared_string_menu,configure_profile,ui_customization,context_menu_actions"/>*
 
-![Map context menu Customize](@site/static/img/map/map_context_menu_customize_1.png)  <!-- ![Map context menu Customize](@site/static/img/map/map_context_menu_customize_2.png) -->  ![Map context menu Customize](@site/static/img/map/map_context_menu_customize_3.png)
+![Налаштування контекстного меню карти](@site/static/img/map/map_context_menu_customize_1.png)  <!-- ![Map context menu Customize](@site/static/img/map/map_context_menu_customize_2.png) -->  ![Налаштування контекстного меню карти](@site/static/img/map/map_context_menu_customize_3.png)
 
 Ви можете змінити порядок або приховати елементи з меню *Дії* в *контекстному меню карти*. Загалом пропонується 16 дій.  
 

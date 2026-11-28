@@ -1,5 +1,5 @@
 ---
-source-hash: 419b1d3181228e789d47319998bd398df009d2ef58e3e1bfcd5ea61047213c4f
+source-hash: 1dedf30fcafbdd4bf9df2e543bf8db14623c9186c879536ea1c090f7aff4544b
 sidebar_position: 16
 title: Топографія
 ---
@@ -63,7 +63,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 
 <details>
-<summary>DEM (DSM) data</summary>
+<summary>Дані DEM (DSM)</summary>
    - <a href="https://www.eorc.jaxa.jp/ALOS/en/index_e.htm">ALOS DEM</a>. Оригінальні дані, використані для цього продукту, були надані JAXA AW3D.<br/>
 	- <a href="http://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM">MERIT DEM.</a><br/>
 	- <a href="https://doi.org/10.7910/DVN/OHHUKH">ArcticDEM</a>: Porter, Claire; Morin, Paul; Howat, Ian; Noh, Myoung-Jon; Bates, Brian; Peterman, Kenneth; Keesey, Scott; Schlenk, Matthew; Gardiner, Judith; Tomko, Karen; Willis, Michael; Kelleher, Cole; Cloutier, Michael; Husby, Eric; Foga, Steven; Nakamura, Hitomi; Platson, Melisa; Wethington, Michael, Jr.; Williamson, Cathleen; Bauer, Gregory; Enos, Jeremy; Arnold, Galen; Kramer, William; Becker, Peter; Doshi, Abhijit; D’Souza, Cristelle; Cummins, Pat; Laurier, Fabien; Bojesen, Mikkel, 2018, “ArcticDEM”, Harvard Dataverse, V1.<br/>
@@ -155,7 +155,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,download_srtm_maps"/>*
 
-![Меню контурних ліній Android](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_andr.png)
+![Меню контурних ліній Android](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_andr.webp)
 
 </TabItem>
 
@@ -163,7 +163,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/> → Лінії контуру*
 
-![Меню контурних ліній iOS](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_ios.png)
+![Меню контурних ліній iOS](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_ios.webp)
 
 </TabItem>
 
@@ -185,6 +185,14 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - *<Translate android="true" ids="rendering_attr_contourDensity_name"/>*. Виберіть щільність ліній контуру (Низька, Середня, Висока). Вища щільність може вплинути на швидкість завантаження.
 - *<Translate android="true" ids="maps_and_resources"/>*. Переглядайте та завантажуйте карти ліній контуру для поточного регіону та прилеглих територій.
 
+**Налаштування підписів**:
+
+- *<Translate android="true" ids="rendering_attr_contourLabelDirection_name"/>*. Виберіть, як орієнтовані числа висот на лініях контуру:
+    - *<Translate android="true" ids="rendering_value_upright_name"/>*. Числа повертаються разом із картою, тому завжди залишаються читабельними на екрані.
+    - *<Translate android="true" ids="rendering_value_uphill_name"/>*. Верх кожного числа спрямований у бік вищої місцевості, як на паперових топографічних картах. Числа зберігають цей напрямок, коли карта обертається, тому на екрані вони можуть бути догори дриґом.
+
+Короткі штрихи на лініях контуру вказують униз по схилу.
+
 
 ## Рельєф {#terrain}
 
@@ -198,7 +206,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,shared_string_terrain"/>*
 
-![Меню рельєфу Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_1_andr.png)  ![Меню рельєфу Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_4_andr.png)
+![Меню рельєфу Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_1_andr.webp)  ![Меню рельєфу Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_4_andr.webp)
 
 </TabItem>
 
@@ -212,13 +220,14 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>  
 
-Опція **Рельєф** вмикає та дозволяє налаштовувати три функції, такі як *Відтінення пагорбів*, *Ухил* та *Висота*. У iOS меню візуалізації також включає *Тіні рельєфу* — режим затінення рельєфу в реальному часі на основі 3D-рельєфу.  
+Опція **Рельєф** вмикає та дозволяє налаштовувати три функції, такі як *Відтінення пагорбів*, *Ухил* та *Висота*. У iOS меню візуалізації також містить [*Тіні рельєфу*](#terrain-shadows) — режим затінення рельєфу в реальному часі на основі 3D-рельєфу.  
 Особливості:  
 
-- Одночасно можна увімкнути лише одну опцію: "Відтінення пагорбів", "Ухил", "Висота" або "Тіні рельєфу".
+- Одночасно можна увімкнути лише одну опцію: "Відтінення пагорбів", "Ухил", "Висота" або "Тіні рельєфу" (остання доступна лише в iOS).
 - Якщо ви не бачите жодних змін після завантаження та увімкнення відповідної карти, рекомендується перезапустити застосунок.
+- На Android екран «Рельєф» також показує рядки [3D-рельєф](#3d-relief) та [3D-будівлі](#3d-buildings), які відкривають їхні налаштування. Ці рядки залишаються видимими, коли перемикач «Рельєф» вимкнено.
 
-Меню **Рельєф** включає вибір [колірної схеми](#default-color-scheme) (**візуалізація** на iOS) з можливістю її [зміни](#modify-color-scheme) (для [підписників Pro](../../user/purchases/index.md)), можливість змінювати прозорість шару на карті ([видимість](#visibility)) та вибирати [рівень масштабування](#zoom-levels) для його відображення, інформацію про розмір [кешованих даних](#cache-size) та список [карт](../../user/personal/maps-resources.md), необхідних для відображення шару.
+Меню **Рельєф** включає вибір [візуалізації](#default-color-scheme) з можливістю її [зміни](#modify-color-scheme) (для [підписників Pro](../../user/purchases/index.md)), можливість змінювати прозорість шару на карті ([видимість](#visibility)) та вибирати [рівень масштабування](#zoom-levels) для його відображення, інформацію про розмір [кешованих даних](#cache-size) та список [карт](../../user/personal/maps-resources.md), необхідних для відображення шару.
 
 
 ## Шари відтінення пагорбів, ухилу та висоти {#hillshade-slope-and-altitude-layers}
@@ -274,7 +283,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Зміна кольорової схеми](@site/static/img/plugins/contour-lines/modify_color_scheme_slope_andr_new.png)   ![Зміна кольорової схеми](@site/static/img/plugins/contour-lines/modify_color_scheme_2_2_andr_new.png)
+![Зміна кольорової схеми](@site/static/img/plugins/contour-lines/modify_color_scheme_slope_andr_new.webp)   ![Зміна кольорової схеми](@site/static/img/plugins/contour-lines/modify_color_scheme_2_2_andr_new.png)
 
 </TabItem>
 
@@ -309,7 +318,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | ------ | ------- |
 | ![Видимість ](../../../blog/2023-08-28-terrain/img/31.png) | ![Видимість ](../../../blog/2023-08-28-terrain/img/74.png) |
 
-Функція *Видимість* використовується для регулювання прозорості тіней для Відтінення пагорбів та кольорів, що використовуються для представлення кута в параметрі Ухил. Для Тіней рельєфу видимість контролює силу ефекту затінення рельєфу.
+Функція *Видимість* використовується для регулювання прозорості тіней для Відтінення пагорбів та кольорів, що використовуються для представлення кута в параметрі Ухил. Для [Тіней рельєфу](#terrain-shadows) в iOS видимість контролює силу ефекту затінення рельєфу.
 
 ### Рівні масштабування {#zoom-levels}
 
@@ -317,7 +326,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Функція *Рівні масштабування* дозволяє встановити мінімальне та максимальне значення рівнів масштабування карти, від 4 до 19, на яких відображатимуться шари карт Відтінення пагорбів або Ухил.
 
-Рівні масштабування недоступні для Тіней рельєфу, оскільки ця візуалізація рендериться динамічно і не залежить від діапазонів видимості растрового шару.
+Рівні масштабування недоступні для Тіней рельєфу в iOS, оскільки ця візуалізація рендериться динамічно і не залежить від діапазонів видимості растрового шару.
 
 ### Розмір кешу {#cache-size}
 
@@ -355,7 +364,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>* 
 
-![3D-будівлі](@site/static/img/map/3d_buildings_4_new.png) ![3D-будівлі](@site/static/img/map/3d_buildings_3_new.png)
+![3D-будівлі](@site/static/img/map/3d_buildings_4_new.webp) ![3D-будівлі](@site/static/img/map/3d_buildings_3_new.png)
 
 </TabItem>
 
@@ -384,7 +393,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 На Android ця опція доступна лише коли увімкнено плагін Топографія.  
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,plugin_settings,srtm_plugin_name"/>*
 
-Налаштування 3D-будівель поділяються на дві групи: **Зовнішній вигляд** та **Продуктивність**.
+Налаштування 3D-будівель поділяються на дві групи, **Зовнішній вигляд** та **Продуктивність**, після яких іде окреме налаштування [**Положення Сонця**](#sun-position) (*лише Android*).
 
 ### Зовнішній вигляд {#appearance}
 
@@ -422,7 +431,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### Продуктивність {#performance}
 
-**<Translate android="true" ids="performance"/>** керує тим, як рендеряться 3D-будівлі. Він включає два налаштування: Рівень деталізації та Відстань перегляду.
+**<Translate android="true" ids="performance"/>** керує тим, як рендеряться 3D-будівлі. Він включає три налаштування: Рівень деталізації, Відстань перегляду та Тіні.
 
 **<Translate android="true" ids="level_of_details"/>** визначає складність геометрії 3D-будівлі:
 - Низький (за замовчуванням) — простіша геометрія.
@@ -432,22 +441,31 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - Близько (за замовчуванням) — рендерить будівлі ближче до вас.
 - Далеко — рендерить будівлі з більшої відстані.
 
-Обидві опції продуктивності використовують двопозиційний перемикач безпосередньо на екрані налаштувань 3D-будівель.
+**<Translate android="true" ids="cast_shadows"/>** (*лише Android*) керує тінями від сонця на карті:
+- Вимкнено (за замовчуванням) — будівлі малюються без тіней.
+- Увімкнено — будівлі відкидають тіні на землю та на стіни сусідніх будівель у напрямку, заданому в [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position). Коли ввімкнено [3D-рельєф](#3d-relief), рельєф також відкидає тіні. Темність тіней будівель залежить від [видимості](#appearance) 3D-будівель.
+
+Усі три опції продуктивності використовують двопозиційний перемикач безпосередньо на екрані налаштувань 3D-будівель. Тіні задаються окремо для кожного профілю та доступні лише з рушієм візуалізації [Версія 2 (OpenGL)](#rendering-engine-android).
 
 **Примітка:** Використання *Високої деталізації* та *Далекої відстані перегляду* покращує візуальний вигляд, але може вплинути на продуктивність та збільшити використання батареї.
 
-<!--
-### Сонце {#sun}
+### Положення Сонця {#sun-position}
 
-![3D Buildings](@site/static/img/map/sun_setting.png)
+<InfoAndroidOnly />
 
-Налаштування **Сонце** керує напрямком освітлення, що використовується для рендерингу 3D-будівель. Воно впливає на те, як світло та тіні з'являються на будівлях у 3D-вигляді. Коли ви натискаєте Сонце, OsmAnd відкриває екран попереднього перегляду, де ви можете налаштувати освітлення за допомогою двох повзунків:
+![Сонце](@site/static/img/map/sun_setting.webp) ![Тіні від сонця](@site/static/img/map/sun_shadows.webp)
 
-- Азимут — керує горизонтальним напрямком джерела світла (напрямок компаса сонця).
-- Висота — керує висотою сонця над горизонтом.
+Налаштування **<Translate android="true" ids="map_widget_sun_position"/>** визначає напрямок світла для тіней будівель і для тіней рельєфу в 3D-рельєфі. Його можна відкрити з екрана 3D-будівель та з екрана 3D-рельєфу. У рядку показано поточний напрямок сонця, а після натискання відкривається панель попереднього перегляду з трьома режимами:
 
-Зміна цих параметрів змінює те, як тіні падають на будівлі, і може покращити візуальне сприйняття форм будівель у 3D-вигляді. Натисніть Застосувати, щоб підтвердити вибрані параметри освітлення.
--->
+- **<Translate android="true" ids="sun_light_live"/>** — використовує реальне положення сонця над центром карти в поточний момент. Азимут і висота показані для довідки.
+- **<Translate android="true" ids="shared_string_date"/>** — використовує реальне положення сонця над центром карти на вибрану вами дату й час. Час задається в часовому поясі вашого пристрою.
+- **<Translate android="true" ids="shared_string_manual"/>** — дозволяє задати напрямок світла двома повзунками:
+    - *<Translate android="true" ids="shared_string_azimuth"/>* — керує горизонтальним напрямком джерела світла (напрямок компаса сонця).
+    - *<Translate android="true" ids="altitude"/>* — керує висотою сонця над горизонтом.
+
+Зміни одразу з'являються на карті. Натисніть Застосувати, щоб підтвердити вибране положення сонця. Скидання до стандартного перемикає на ручний режим з азимутом 315° і висотою 45°.
+
+**Примітка:** Положення Сонця доступне лише з рушієм візуалізації [Версія 2 (OpenGL)](#rendering-engine-android).
 
 
 ## 3D-рельєф {#3d-relief}
@@ -462,7 +480,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d"/>*
 
-![3D-рельєф](@site/static/img/plugins/contour-lines/3drelief_switch_andr.png)
+![3D-рельєф](@site/static/img/map/configure_map_topography_andr_new.webp) ![3D-рельєф](@site/static/img/plugins/contour-lines/3drelief_screen_andr.webp)
 
 </TabItem>
 
@@ -477,6 +495,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 </Tabs>  
 
 Функція 3D-рельєф створює рельєфний рельєф і забезпечує тривимірне представлення ландшафту. 3D-рельєф працює офлайн і може використовуватися з [векторними картами OsmAnd](../map/vector-maps.md) або будь-якими [растровими картами](../map/raster-maps.md#layers) як [Джерело карти](../map/raster-maps.md#main) або як [Підкладка/Накладка](../map/raster-maps.md#overlay).
+
+На Android 3D-рельєф має власний екран налаштувань з головним перемикачем, [<Translate android="true" ids="vertical_exaggeration"/>](#vertical-exaggeration), [<Translate android="true" ids="terrain_shadows"/>](#terrain-shadows-android) та [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position). Пункт 3D-рельєф у меню «Налаштувати карту» показує, чи ввімкнено 3D-рельєф, і поточну інтенсивність тіней рельєфу. Також 3D-рельєф можна відкрити з екрана «Рельєф».
 
 ***Як відобразити 3D-рельєф на карті.***
 
@@ -532,6 +552,18 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 *Вертикальне перебільшення* — це спеціальний коефіцієнт для *3D-рельєфу*. Ви можете змінити масштаб (*Вертикальне перебільшення*) від x1 до x3. Ця функція дозволяє переглядати більш плавні контури рельєфу з підвищеною деталізацією.
 
+### Тіні рельєфу (Android) {#terrain-shadows-android}
+
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d,terrain_shadows"/>*
+
+![Тіні рельєфу Android](@site/static/img/plugins/contour-lines/terrain_shadows_andr.webp)
+
+**<Translate android="true" ids="terrain_shadows"/>** затінюють 3D-рельєф у реальному часі на основі геометрії рельєфу та [положення Сонця](#sun-position). Вони малюються щоразу, коли ввімкнено 3D-рельєф.
+
+Натисніть *Тіні рельєфу*, щоб відкрити панель попереднього перегляду, встановіть інтенсивність від 10% до 100% (за замовчуванням 40%) і натисніть Застосувати. Інтенсивність задається окремо для кожного профілю.
+
+**Примітка:** Поки в Рельєфі показано Відтінення пагорбів, тіні рельєфу вимкнені, бо Відтінення пагорбів уже затінює рельєф.
+
 
 ### Відтінення пагорбів та 3D-рельєф {#hillshade-and-3d-relief}
 
@@ -542,7 +574,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 **Відтінення пагорбів** — це тип карти, що відображає рельєф за допомогою тіней, створюючи візуальне представлення нахилу та форми земної поверхні.  
 **3D-рельєф** — це функція, яка додає тривимірні ефекти до карті.  
 
-Якщо ви **вимкнете** *Відтінення пагорбів* і **увімкнете** *3D-рельєф*, тіні рельєфу все одно будуть видимі, оскільки *Відтінення пагорбів* та *3D-рельєф* — це два різні способи візуалізації карти. *Відтінення пагорбів* створює тіні на основі рельєфу та додає їх до карти, тоді як *3D-рельєф* моделює 3D-елементи, щоб показати глибину та форму рельєфу, а тіні є частиною візуалізації. Ці функції можуть працювати паралельно, і вимкнення *Відтінення пагорбів* не впливає на відображення 3D-ефектів.  
+Якщо ви **вимкнете** *Відтінення пагорбів* і **увімкнете** *3D-рельєф*, тіні рельєфу все одно будуть видимі, оскільки *Відтінення пагорбів* та *3D-рельєф* — це два різні способи візуалізації карти. *Відтінення пагорбів* створює тіні на основі рельєфу та додає їх до карти, тоді як *3D-рельєф* моделює 3D-елементи, щоб показати глибину та форму рельєфу, а тіні є частиною візуалізації. Ці функції можуть працювати паралельно, і вимкнення *Відтінення пагорбів* не впливає на відображення 3D-ефектів. На Android ці тіні рельєфу — це [тіні рельєфу](#terrain-shadows-android), і вони вимкнені, поки в Рельєфі показано Відтінення пагорбів.  
 
 Коли **Відтінення пагорбів** **увімкнено**, зображення з тінями рельєфу виглядає детальнішим, темнішим і більш ступінчастим, ніж зображення *3D-рельєфу*. Пояснення полягає в тому, що *Відтінення пагорбів* підкреслює градієнти та контрасти рельєфу, створюючи чіткіше та детальніше зображення. Функція *3D-рельєф* надає карті більш плавний та згладжений вигляд, пом'якшуючи рельєф і потенційно зменшуючи видимість деяких дрібніших деталей.
 

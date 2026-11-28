@@ -1,5 +1,5 @@
 ---
-source-hash: 2adb13c68e6d1304b673a152f725cd4104801bab877937f4358a34e107b72449
+source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
 sidebar_position: 4
 title:  Налаштувати карту
 ---
@@ -27,7 +27,7 @@ import Translate from '@site/src/components/Translate.js';
 
 Розділ **Топографія**:  
 
-![Налаштувати карту android](@site/static/img/map/configure_map_topography_andr_new.png)  
+![Налаштувати карту android](@site/static/img/map/configure_map_topography_andr_new.webp)  
 
 Розділ **OpenStreetMap**:  
 
@@ -81,16 +81,16 @@ import Translate from '@site/src/components/Translate.js';
 - Налаштування меню "Налаштувати карту" залежать від вашого [профілю](../personal/profiles.md).
 - Зверніть увагу - меню "Налаштувати карту" **закривається**, коли ви торкаєтеся поля карти.
 
-## Map Layers {#map-layers}
+## Шари карти {#map-layers}
 
 - [Шар векторної карти](../map/vector-maps.md) - відображає всю інформацію векторної карти, включаючи OpenStreetMap, лінії контуру та морські дані.
-- [Джерела растрових карт](../map/raster-maps.md#layers) - дозволяє вибирати підкладку / основне джерело / накладення карти з рівнями прозорості.
+- [Джерела растрових карт](../map/raster-maps.md#layers) - дозволяє вибирати підкладку / основне джерело / накладення карти з рівнями видимості.
 - [Рельєф](../plugins/topography.md#hillshade-slope-and-altitude-layers) - відображає інформацію про схил / відтінення рельєфу, 3D-рельєф.
 - [3D-будівлі](../map/vector-maps.md#3d-buildings) - відображає об'ємні моделі будівель на карті.
 - [Межі завантажених карт](../map/vector-maps.md#show-borders) - відображає всі межі завантажених карт на основному шарі карти.
 - [Координатна сітка](../map/vector-maps.md#coordinates-grid) - керування видимістю координатної сітки на карті.
 
-## Map Data Layers {#map-data-layers}
+## Шари даних карти {#map-data-layers}
 
    - [Обране](../map/point-layers-on-map.md) - відображає точки з обраного.
    - [POI](../map/point-layers-on-map.md) - відображає точки інтересу вибраних категорій.
@@ -104,7 +104,7 @@ import Translate from '@site/src/components/Translate.js';
    - [Редагування OSM](../plugins/osm-editing.md#osm-editing-layer) - відображає редагування OpenStreetMap, нотатки та допоміжні шари, пов'язані з картографуванням.
    - [Шари інших плагінів](../plugins/index.md#configure-plugin) - багато плагінів додають свої шари з додатковою інформацією.
 
-## Map style parameters {#map-style-parameters}
+## Параметри стилю карти {#map-style-parameters}
 
 Налаштування стилю карти залежать від відображуваного основного стилю карти. Детальніше про це можна прочитати у статті [Стилі карти](../map/vector-maps).
 
@@ -119,7 +119,7 @@ import Translate from '@site/src/components/Translate.js';
    - [Маршрути](../map/vector-maps.md#routes) - дозволяє виділяти маршрути та їхні символи.  
 
 
-## UI Customization (Android) {#ui-customization-android}
+## Налаштування інтерфейсу (Android) {#ui-customization-android}
 
 Для кожного вибраного профілю в системі Android ви можете змінити порядок пунктів меню <Translate android="true" ids="configure_map"/>, приховати пункти, скинути налаштування за замовчуванням або скопіювати їх з іншого профілю. Це допоможе покращити вашу взаємодію з додатком OsmAnd.  
 

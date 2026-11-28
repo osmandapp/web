@@ -1,5 +1,5 @@
 ---
-source-hash: 18bdcf0d20caf5aabbea26b8ec6fcda7bc035763be0d7facfcec6e68cdb29d7d
+source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
 sidebar_position: 3
 title: Астрономія
 unlistead: true
@@ -16,9 +16,9 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
-## Overview {#overview}
+## Огляд {#overview}
 
-:::tip Purchase
+:::tip Придбання
 Плагін Астрономія є [платною функцією](../purchases/index.md).  
 :::
 
@@ -27,7 +27,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 Плагін працює повністю офлайн за допомогою вбудованих зоряних каталогів, що дозволяє досліджувати небо навіть без підключення до інтернету.
 
 
-## Required Setup Parameters {#required-setup-parameters}
+## Обов’язкові параметри налаштування {#required-setup-parameters}
   
 Наступні налаштування необхідні для відображення накладки Астрономії:
 
@@ -39,23 +39,23 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 На Android плагін працює з обома двигунами рендерингу карти, але найкраще функціонує в режимі OpenGL.
 
-## Star Map Screen {#star-map-screen}
+## Екран зоряної карти {#star-map-screen}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-**Go to:** *Enabled plugin → <Translate android="true" ids="shared_string_menu,star_map"/>* 
+**Перейдіть до:** *Увімкнений плагін → <Translate android="true" ids="shared_string_menu,star_map"/>* 
 
-![Star map screen](@site/static/img/plugins/starwatcher/view_new_1.png)
+![Екран зоряної карти](@site/static/img/plugins/starwatcher/view_new_1.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-**Go to:** *Enabled plugin → <Translate ios="true" ids="shared_string_menu,star_map"/>* 
+**Перейдіть до:** *Увімкнений плагін → <Translate ios="true" ids="shared_string_menu,star_map"/>* 
 
-![Star map screen](@site/static/img/plugins/starwatcher/view_ios.webp)
+![Екран зоряної карти](@site/static/img/plugins/starwatcher/view_ios.webp)
 
 </TabItem>
 
@@ -65,26 +65,29 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - [**Пошук**](#search) — відкриває екран Пошуку, де ви можете шукати небесні об’єкти та переглядати каталоги неба та категорії. 
 - **Час і дата** — дозволяє змінити дату та час для спостереження неба в різні моменти в минулому чи майбутньому. Це корисно для планування спостережень, відстеження руху об’єктів або вивчення того, як змінюється небо з часом. Якщо ви встановите власну дату/час, чіп відобразить повну дату та час, а поруч з’явиться кнопка скидання, щоб повернутися до поточного системного часу.
 - **<Translate android="true" ids="magnitude_filter"/>** — дозволяє обмежити, які зірки відображаються, на основі їхньої яскравості. Використовуйте повзунок, щоб встановити максимальне значення магнітуди. Нижчі значення показують лише найяскравіші зірки, тоді як вищі значення розкривають тьмяніші зірки та об’єкти глибокого неба. Це допомагає зменшити візуальний безлад або симулювати те, що видно неозброєним оком.
+- **<Translate android="true" ids="zoomIn"/> / <Translate android="true" ids="zoomOut"/>** — плавно змінюють масштаб Зоряної карти, один крок за натискання. Кнопки відображаються на планшетах Android і на Mac в одній колонці над кнопкою <Translate android="true" ids="magnitude_filter"/>.
 - [**<Translate android="true" ids="astro_configure_view"/>**](#configure-view) — відкриває налаштування відображення, які контролюють, як показуються об’єкти, траєкторії та референсні лінії на Зоряній карті.
 
-Екран рендерить повну півсферу неба над вашим розташуванням, узгоджену з напрямком компаса. Зоряну карту можна обертати вручну, перетягуючи екран. Ручне обертання Зоряної карти не впливає на орієнтацію карти Землі. Карта Землі завжди слідує [режиму орієнтації карти](../map/interact-with-map.md#map-orientation-modes), вибраному в ваших налаштуваннях. Натисніть на небесні об’єкти, щоб переглянути деталі, такі як магнітуда, час сходу/заходу або траєкторії.
+Екран рендерить повну півсферу неба над вашим розташуванням, узгоджену з напрямком компаса. Зоряну карту можна обертати вручну, перетягуючи екран. Після швидкого свайпу небо ще якийсь час рухається, а потім поступово сповільнюється. Ручне обертання Зоряної карти не впливає на орієнтацію карти Землі. Карта Землі завжди слідує [режиму орієнтації карти](../map/interact-with-map.md#map-orientation-modes), вибраному в ваших налаштуваннях. Натисніть на небесні об’єкти, щоб переглянути деталі, такі як магнітуда, час сходу/заходу або траєкторії.
+
+Зоряна карта зберігає останній вигляд. Коли ви відкриєте її знову, зокрема після перезапуску застосунку, вона покаже той самий напрямок і масштаб, що й під час закриття.
 
 Зоряну карту також можна узгоджувати з орієнтацією пристрою, коли увімкнено компасний режим. У цьому режимі небо обертається відповідно до акселерометра та датчиків компаса пристрою, дозволяючи досліджувати небо, фізично рухаючи телефоном.
 
 
-## Context Menu {#context-menu}
+## Контекстне меню {#context-menu}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Context Menu](@site/static/img/plugins/starwatcher/context_menu_view.png)
+![Контекстне меню](@site/static/img/plugins/starwatcher/context_menu_view.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Context Menu](@site/static/img/plugins/starwatcher/context_menu_view_ios.webp)
+![Контекстне меню](@site/static/img/plugins/starwatcher/context_menu_view_ios.webp)
 
 </TabItem>
 
@@ -96,19 +99,19 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Контекстне меню з’являється в нижній частині екрана та містить інформацію про об’єкт, швидкі дії та вкладки для дослідження видимості об’єкта та розкладу спостережень.
 
-### Object Information {#object-information}
+### Інформація про об’єкт {#object-information}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Object Information](@site/static/img/plugins/starwatcher/object_view_new.png) ![Object Information](@site/static/img/plugins/starwatcher/object_view_2.png)
+![Інформація про об’єкт](@site/static/img/plugins/starwatcher/object_view_new.png) ![Інформація про об’єкт](@site/static/img/plugins/starwatcher/object_view_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Object Information](@site/static/img/plugins/starwatcher/object_view_ios.webp) ![Object Information](@site/static/img/plugins/starwatcher/object_view_2_ios.webp)
+![Інформація про об’єкт](@site/static/img/plugins/starwatcher/object_view_ios.webp) ![Інформація про об’єкт](@site/static/img/plugins/starwatcher/object_view_2_ios.webp)
 
 </TabItem>
 
@@ -131,11 +134,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Під блоками швидкої інформації меню може також містити додаткову інформацію та ресурси про об’єкт:  
 - <Translate android="true" ids="astro_offline_knowledge_base_title"/> – Дозволяє завантажити розширену базу даних із статтями Вікіпедії та каталогами глибокого неба для офлайн-використання. Після завантаження детальну інформацію про небесні об’єкти можна переглядати безпосередньо в додатку без підключення до інтернету.
-- <Translate android="true" ids="read_on_wiki"/> – Відкриває статтю об’єкта у Вікіпедії.
+- <Translate android="true" ids="read_on_wiki"/> – Відкриває статтю об’єкта у Вікіпедії. Якщо стаття доступна іншими мовами, у ній з’являється кнопка мови з кодом поточної мови (наприклад, `En`). Натисніть її, щоб вибрати іншу мову зі списку.
 - <Translate android="true" ids="astro_designations"/> – Показує альтернативні назви та ідентифікатори каталогів для об’єкта (наприклад, HD, HIP, NGC). Цей роздід доступний для об’єктів, які мають записи в каталогах, таких як зірки та об’єкти глибокого неба. Якщо об’єкт не має загальної назви, одне з цих позначень використовується як основна назва.
 - <Translate android="true" ids="online_photos"/> – Відображає доступні фото, пов’язані з вибраним небесним об’єктом.
 
-### Actions {#actions}
+### Дії {#actions}
 
 Під інформацією про об’єкт Контекстне меню надає кілька дій для взаємодії з вибраним небесним об’єктом:
 - **<Translate android="true" ids="shared_string_save"/>** – Додає об’єкт до вашого списку Улюблених для швидкого доступу.
@@ -143,19 +146,19 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **<Translate android="true" ids="astro_direction"/>** – Показує напрямок до об’єкта на карті, допомагаючи орієнтуватися під час спостереження неба.
 - **<Translate android="true" ids="astro_path"/>** – Відображає добову траєкторію об’єкта по небу, дозволяючи побачити, як він рухається протягом дня.
 
-### Visibility Graph {#visibility-graph}
+### Графік видимості {#visibility-graph}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Visibility Graph](@site/static/img/plugins/starwatcher/visibility_new.png)
+![Графік видимості](@site/static/img/plugins/starwatcher/visibility_new.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Visibility Graph](@site/static/img/plugins/starwatcher/visibility_ios.webp)
+![Графік видимості](@site/static/img/plugins/starwatcher/visibility_ios_new.webp)
 
 </TabItem>
 
@@ -168,7 +171,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - Горизонтальна вісь представляє час від 12:00 до 12:00 наступного дня.
 - Вертикальна вісь представляє висоту від −30° до +90°.
 
-Кольорова крива показує висоту об’єкта протягом дня.
+Кольорова крива показує висоту об’єкта протягом дня. Стрілка вгору на графіку позначає схід об’єкта, а стрілка вниз — його захід.
 
 Фон графіка представляє стан неба та змінюється залежно від позиції Сонця. Це допомагає визначити, коли можливі спостереження.
 
@@ -190,21 +193,21 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **<Translate android="true" ids="astro_culmination"/>** – коли об’єкт досягає своєї найвищої висоти.
 - **<Translate android="true" ids="astro_set"/>** – коли об’єкт заходить під горизонт. Якщо об’єкт ніколи не сходить або не заходить, відповідні значення приховуються.
 
-Графік відкривається з індикатором, позиціонованим на поточний системний час. Розташування, використане для обчислень, показано під графіком у вигляді назви міста.
+Графік відкривається з індикатором, позиціонованим на поточний системний час. Розташування, використане для обчислень, показано під графіком у вигляді назви міста. В iOS після назви міста вказано часовий пояс показаних часів, наприклад, `Canberra · Kyiv time (UTC+2)`. Усі часи на вкладці «Видимість» показано в часовому поясі вашого пристрою. Якщо протягом показаного дня змінюється літній/зимовий час, відображаються обидва зсуви UTC, наприклад, `UTC+3 → UTC+2`.
 
-### Observation Schedule {#observation-schedule}
+### Розклад спостережень {#observation-schedule}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Observation Schedule](@site/static/img/plugins/starwatcher/schedule_new.png)
+![Розклад спостережень](@site/static/img/plugins/starwatcher/schedule_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Observation Schedule](@site/static/img/plugins/starwatcher/schedule_ios.webp)
+![Розклад спостережень](@site/static/img/plugins/starwatcher/schedule_ios_new.webp)
 
 </TabItem>
 
@@ -220,6 +223,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 Міні-графік показує, коли об’єкт видимий протягом дня та як змінюється його висота. Кольорова секція смуги представляє період, коли об’єкт над горизонтом. Міні-графік представляє діапазон часу від 00:00 до 23:59 для вибраного дня.
 
 Ви можете перемикатися між тижнями за допомогою стрілкових кнопок у заголовку Розкладу. Кнопка календаря дозволяє повернутися до поточного тижня.
+
+В iOS у примітці під розкладом вказано часовий пояс показаних часів, наприклад, `Kyiv time (UTC+3)`. Усі часи на вкладці «Розклад» показано в часовому поясі вашого пристрою. Якщо протягом показаного тижня змінюється літній/зимовий час, відображаються обидва зсуви UTC.
 
 <!--
 ## Celestial Object Info {#celestial-object-info}
@@ -242,23 +247,23 @@ Tap any **star, planet, constellation, or Sun/Moon** on the **Star map screen** 
 This feature helps identify objects in real sky, plan observations, and learn astronomy facts directly from OsmAnd.
 -->
 
-## AR Star Finding (Camera Mode) {#ar-star-finding}
+## Пошук зірок за допомогою AR (режим камери) {#ar-star-finding}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![AR View](@site/static/img/plugins/starwatcher/ar_view_android.webp)
+![AR-вигляд](@site/static/img/plugins/starwatcher/ar_view_android.webp)
 
-**Go to:** *Enabled plugin → <Translate android="true" ids="shared_string_menu,star_map"/> → AR mode* 
+**Перейдіть до:** *Увімкнений плагін → <Translate android="true" ids="shared_string_menu,star_map"/> → режим AR* 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![AR View](@site/static/img/plugins/starwatcher/ar_view_ios.webp)
+![AR-вигляд](@site/static/img/plugins/starwatcher/ar_view_ios.webp)
 
-**Go to:** *Enabled plugin → <Translate ios="true" ids="shared_string_menu,star_map"/> → AR mode*
+**Перейдіть до:** *Увімкнений плагін → <Translate ios="true" ids="shared_string_menu,star_map"/> → режим AR*
 
 </TabItem>
 
@@ -266,7 +271,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 Шар **Астрономії** працює з **камерою пристрою**, щоб увімкнути **доповнену реальність (AR) для спостереження зірок**. Спрямуйте камеру телефону на реальне нічне небо та побачте зірки, планети, сузір’я, накладені на Сонце/Місяць у реальному часі.
 
-**How AR Star Finding works:**
+**Як працює пошук зірок за допомогою AR:**
 - **Живий вид камери** показує реальне небо з прозорими астрономічними накладками, узгодженими з горизонтом/компасом.
 - **Рухайте камеру**, щоб сканувати небо — об’єкти виділяються, коли з’являються у вашому полі зору.
 - **Натисніть на виділені об’єкти**, щоб побачити азимут, висоту, магнітуду, час сходу/заходу та посилання на Вікіпедію.
@@ -274,25 +279,25 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 Режим AR використовує датчики пристрою (гіроскоп, акселерометр і компас), щоб узгоджувати небесні об’єкти з реальним небом.
 
-**Perfect for:**
-- Identifying faint stars/planets invisible to naked eye.
-- Locating constellations by moving phone across sky.
-- Real-time sky navigation during hikes or camping.
+**Ідеально підходить для:**
+- Визначення тьмяних зірок і планет, невидимих неозброєним оком.
+- Пошук сузір’їв, коли ви водите телефоном по небу.
+- Орієнтування по небу в реальному часі під час походів чи кемпінгу.
 
 
-## Configure View {#configure-view}
+## Налаштувати вигляд {#configure-view}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Configure View](@site/static/img/plugins/starwatcher/half_state_new.png) ![Configure View](@site/static/img/plugins/starwatcher/full_state.png)
+![Налаштування вигляду](@site/static/img/plugins/starwatcher/half_state_new.png) ![Налаштування вигляду](@site/static/img/plugins/starwatcher/full_state.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Configure View](@site/static/img/plugins/starwatcher/half_state_ios.webp) ![Configure View](@site/static/img/plugins/starwatcher/full_state_ios.webp)
+![Налаштування вигляду](@site/static/img/plugins/starwatcher/half_state_ios.webp) ![Налаштування вигляду](@site/static/img/plugins/starwatcher/full_state_ios.webp)
 
 </TabItem>
 
@@ -302,19 +307,19 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 Щоб відкрити Налаштувати вигляд, натисніть кнопку Налаштувати вигляд у правому нижньому куті екрана Зоряної карти. Кнопка представлена іконкою стилю шару (накладені форми), що вказує на налаштування відображення та шарів. Налаштувати вигляд відкривається в *Стан половинному*, показуючи основні опції відображення. Проведіть панеллю вгору, щоб розширити її до *Повного стану* та отримати доступ до всіх доступних налаштувань. Щоб закрити Налаштувати вигляд, проведіть панеллю вниз один раз, щоб повернутися до Стану половинному, проведіть вниз ще раз, щоб повністю закрити її, або натисніть у будь-якому місці карти поза панеллю. Також ви можете натиснути кнопку Закрити (X) у правому верхньому куті панелі.
 
-### Modes and Actions {#modes-and-actions}
+### Режими та дії {#modes-and-actions}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Configure View](@site/static/img/plugins/starwatcher/view_with_map_new.png) ![Configure View](@site/static/img/plugins/starwatcher/red_filter_new.png)
+![Налаштування вигляду](@site/static/img/plugins/starwatcher/view_with_map_new.png) ![Налаштування вигляду](@site/static/img/plugins/starwatcher/red_filter_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Configure View](@site/static/img/plugins/starwatcher/view_with_map_ios.webp) ![Configure View](@site/static/img/plugins/starwatcher/red_filter_ios.webp)
+![Налаштування вигляду](@site/static/img/plugins/starwatcher/view_with_map_ios.webp) ![Налаштування вигляду](@site/static/img/plugins/starwatcher/red_filter_ios.webp)
 
 </TabItem>
 
@@ -326,19 +331,19 @@ This feature helps identify objects in real sky, plan observations, and learn as
 - **<Translate android="true" ids="shared_string_map"/>**. Увімкнює додатковий вид карти Землі, відображений під Зоряною картою, що допомагає пов’язати небесні об’єкти з вашим географічним розташуванням.
 - **<Translate android="true" ids="red_filter"/>**. Застосовує червоний кольоровий фільтр до всього екрана, щоб зменшити світлове забруднення та зберегти нічний зір під час спостережень у темному небі.
 
-### Visible Objects {#visible-objects}
+### Видимі об’єкти {#visible-objects}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Configure View](@site/static/img/plugins/starwatcher/solar_system.png) ![Configure View](@site/static/img/plugins/starwatcher/constellations.png)
+![Налаштування вигляду](@site/static/img/plugins/starwatcher/solar_system.png) ![Налаштування вигляду](@site/static/img/plugins/starwatcher/constellations.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Configure View](@site/static/img/plugins/starwatcher/solar_system_ios.webp) ![Configure View](@site/static/img/plugins/starwatcher/constellations_ios.webp)
+![Налаштування вигляду](@site/static/img/plugins/starwatcher/solar_system_ios.webp) ![Налаштування вигляду](@site/static/img/plugins/starwatcher/constellations_ios.webp)
 
 </TabItem>
 
@@ -346,7 +351,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 Цей розділ дозволяє вибрати, які типи небесних об’єктів відображаються на Зоряній карті.
 
-| Object | Description |
+| Об’єкт | Опис |
 |-------|-------------|
 | <Translate android="true" ids="astro_solar_system"/> | Відображає Сонце, Місяць і видимі планети. |
 | <Translate android="true" ids="astro_constellations"/> | Показує лінії сузір’їв та візерунки, утворені зірками. |
@@ -355,21 +360,21 @@ This feature helps identify objects in real sky, plan observations, and learn as
 | <Translate android="true" ids="astro_star_clusters"/> | Відображає зоряні скупчення як окремі небесні об’єкти. |
 | <Translate android="true" ids="astro_deep_sky"/> | Увімкнює/вимикає об’єкти глибокого неба, такі як галактики, скупчення галактик і чорні діри. |
 
-### Personal Display Options {#personal-display-options}
+### Особисті параметри відображення {#personal-display-options}
 
 **Особисті опції відображення** контролюють додаткові візуальні засоби, пов’язані з фокусом користувача та спостереженнями.
 
-| Option | Description |
+| Параметр | Опис |
 |-------|-------------|
 | <Translate android="true" ids="astro_direction"/> | Показує індикатор напрямку, щоб допомогти орієнтуватися у вашому вигляді. |
 | <Translate android="true" ids="astro_daily_path"/> | Відображає добовий шлях вибраних небесних об’єктів по небу. |
 | <Translate android="true" ids="shared_string_favorites"/> | Виділяє або відображає об’єкти, позначені як улюблені. |
 
-### Rendering Aids {#rendering-aids}
+### Засоби рендерингу {#rendering-aids}
 
 **Засоби рендерингу** додають референсні лінії та сітки, щоб допомогти орієнтуватися на Зоряній карті.
 
-| Aid | Description |
+| Засіб | Опис |
 |-------|-------------|
 | <Translate android="true" ids="azimuthal_grid"/> | Додає сітку на основі азимута для горизонтальної орієнтації неба. |
 | <Translate android="true" ids="meridian_line"/> | Відображає меридіанну лінію, що перетинає небо з півночі на південь. |
@@ -399,50 +404,50 @@ All astronomical data appears as map overlays, visible at zoom scales 5-15. Laye
 
 -->
 
-## Search {#search}
+## Пошук {#search}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Search](@site/static/img/plugins/starwatcher/explore_screen.webp)
+![Пошук](@site/static/img/plugins/starwatcher/explore_screen.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Search](@site/static/img/plugins/starwatcher/explore_screen_ios.webp)
+![Пошук](@site/static/img/plugins/starwatcher/explore_screen_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-Функція **Пошуку** (**Explore** на iOS) у плагіні Астрономія дозволяє знаходити небесні об’єкти, досліджувати категорії неба та отримувати дані спостережень. Щоб відкрити Пошук, натисніть кнопку Пошуку на Зоряній карті. Це відкриває екран Пошуку, який надає кілька секцій для відкриття та організації небесних об’єктів. Екран Пошуку включає такі секції:
+Функція **Пошуку** (**Огляд** в iOS) у плагіні Астрономія дозволяє знаходити небесні об’єкти, досліджувати категорії неба та отримувати дані спостережень. Щоб відкрити Пошук, натисніть кнопку Пошуку на Зоряній карті. Це відкриває екран Пошуку, який надає кілька секцій для відкриття та організації небесних об’єктів. Екран Пошуку включає такі секції:
 
-**1. Watch now**
+**1. Дивитися зараз**
 
-Секція Watch now виділяє небесні об’єкти, які видимі саме зараз або цієї ночі. Ця секція діє як інструмент рекомендацій, показуючи об’єкти, які найкраще підходять для спостереження на основі вашого поточного розташування та часу.
+Секція «Дивитися зараз» виділяє небесні об’єкти, які видимі саме зараз або цієї ночі. Ця секція діє як інструмент рекомендацій, показуючи об’єкти, які найкраще підходять для спостереження на основі вашого поточного розташування та часу.
 
-**2. Solar and Lunar eclipses** (*Android only*)
+**2. Сонячні та місячні затемнення** (*лише Android*)
 
-Інструменти [Solar eclipse](#solar-eclipse) та [Lunar eclipse](#lunar-eclipse) дозволяють досліджувати затемнення по всьому світу, переглядати їхній перебіг у часі та перевіряти видимість затемнень на карті.
+Інструменти [Сонячні затемнення](#solar-eclipse) та [Місячні затемнення](#lunar-eclipse) дозволяють досліджувати затемнення по всьому світу, переглядати їхній перебіг у часі та перевіряти видимість затемнень на карті.
 
-**3. Categories**
+**3. Категорії**
 
-Секція Categories дозволяє переглядати об’єкти за типом: Сонячна система, Сузір’я, Зірки, Туманності, Зоряні скупчення та Глибоке небо. Кожна категорія відкриває список об’єктів з ключовою інформацією: назва об’єкта, тип або сузір’я, магнітуда (яскравість) та час сходу чи заходу (якщо застосовується).
+Секція «Категорії» дозволяє переглядати об’єкти за типом: Сонячна система, Сузір’я, Зірки, Туманності, Зоряні скупчення та Глибоке небо. Кожна категорія відкриває список об’єктів з ключовою інформацією: назва об’єкта, тип або сузір’я, магнітуда (яскравість) та час сходу чи заходу (якщо застосовується).
 
-### Solar Eclipse (Android only) {#solar-eclipse}
+### Сонячне затемнення (лише Android) {#solar-eclipse}
 
-![Solar Eclipse](@site/static/img/plugins/starwatcher/solar_eclipse_andr.webp) ![Solar Eclipse](@site/static/img/plugins/starwatcher/solar_eclipse_path_andr.webp)
+![Сонячне затемнення](@site/static/img/plugins/starwatcher/solar_eclipse_andr.webp) ![Сонячне затемнення](@site/static/img/plugins/starwatcher/solar_eclipse_path_andr.webp)
 
-**Solar Eclipse Explorer** дозволяє досліджувати минулі та майбутні сонячні затемнення по всьому світу. Він поєднує Зоряну карту з інтерактивною шкалою часу та візуалізацією на карті, щоб показати, як затемнення розвивається в різних місцях.
+**Провідник сонячних затемнень** дозволяє досліджувати минулі та майбутні сонячні затемнення по всьому світу. Він поєднує Зоряну карту з інтерактивною шкалою часу та візуалізацією на карті, щоб показати, як затемнення розвивається в різних місцях.
 
-Solar Eclipse Explorer включає такі функції:
+Провідник сонячних затемнень включає такі функції:
 
-- **Eclipse navigation**. Використовуйте кнопки Previous і Next, щоб перемикатися між доступними сонячними затемненнями.
-- **Timeline**. Шкала часу показує початок, максимум і кінець затемнення. Переміщуйте повзунок, щоб переглянути затемнення в будь-який момент під час події. Уся інформація про затемнення автоматично оновлюється для вибраного часу.
-- **Eclipse information**. Інформаційна панель відображає: тип затемнення, поточну дату та час, затемнення затемнення, висоту Сонця та координати центру карти. Відображена інформація розраховується для поточного центру карти.
-- **Eclipse path**. Натисніть Fit eclipse path, щоб центрувати карту на шляху затемнення. Натисніть *Show map* або *Hide map*, щоб показати або приховати шлях затемнення на карті. Шлях затемнення показує, де затемнення видно і як тінь Місяця рухається по поверхні Землі.
+- **Навігація за затемненнями**. Використовуйте кнопки «Попереднє» і «Наступне», щоб перемикатися між доступними сонячними затемненнями.
+- **Шкала часу**. Шкала часу показує початок, максимум і кінець затемнення. Переміщуйте повзунок, щоб переглянути затемнення в будь-який момент під час події. Уся інформація про затемнення автоматично оновлюється для вибраного часу.
+- **Інформація про затемнення**. Інформаційна панель відображає: тип затемнення, поточну дату та час, ступінь затемнення, висоту Сонця та координати центру карти. Відображена інформація розраховується для поточного центру карти.
+- **Шлях затемнення**. Натисніть «Показати шлях затемнення», щоб центрувати карту на шляху затемнення. Натисніть *Показати карту* або *Сховати карту*, щоб показати або приховати шлях затемнення на карті. Шлях затемнення показує, де затемнення видно і як тінь Місяця рухається по поверхні Землі.
 
 :::warning
 
@@ -450,19 +455,19 @@ Solar Eclipse Explorer включає такі функції:
 
 :::
 
-### Lunar Eclipse (Android only) {#lunar-eclipse}
+### Місячне затемнення (лише Android) {#lunar-eclipse}
 
-![Lunar Eclipse](@site/static/img/plugins/starwatcher/lunar_eclipse_andr.webp) ![Lunar Eclipse](@site/static/img/plugins/starwatcher/lunar_eclipse_path_andr.webp)
+![Місячне затемнення](@site/static/img/plugins/starwatcher/lunar_eclipse_andr.webp) ![Місячне затемнення](@site/static/img/plugins/starwatcher/lunar_eclipse_path_andr.webp)
 
-**Lunar Eclipse Explorer** дозволяє досліджувати місячні затемнення по всьому світу та спостерігати, як Місяць проходить крізь тінь Землі.
+**Провідник місячних затемнень** дозволяє досліджувати місячні затемнення по всьому світу та спостерігати, як Місяць проходить крізь тінь Землі.
 
-Lunar Eclipse Explorer включає таку функцію:
+Провідник місячних затемнень включає таку функцію:
 
-- **Eclipse navigation**. Використовуйте кнопки Previous і Next, щоб перемикатися між доступними місячними затемненнями.
-- **Eclipse types**. Дослідник підтримує: Півтіньові затемнення, Часткові затемнення та Повні затемнення
-- **Timeline**. Шкала часу показує початок, максимум і кінець затемнення. Маркери на шкалі часу вказують на різні стадії затемнення. Переміщуйте повзунок, щоб спостерігати затемнення в будь-який момент під час події.
-- **Eclipse information**. Інформаційна панель відображає: фазу затемнення, затемнення затемнення, висоту Місяця та координати центру карти. Відображена інформація розраховується для поточного центру карти.
-- **Visibility map**. Натисніть *Fit visibility*, щоб центрувати карту на зоні видимості затемнення. Натисніть *Show map* або *Hide map*, щоб показати або приховати шар видимості. Шар видимості виділяє регіони, де Місяць перебуває над горизонтом під час затемнення.
+- **Навігація за затемненнями**. Використовуйте кнопки «Попереднє» і «Наступне», щоб перемикатися між доступними місячними затемненнями.
+- **Типи затемнень**. Дослідник підтримує: Півтіньові затемнення, Часткові затемнення та Повні затемнення
+- **Шкала часу**. Шкала часу показує початок, максимум і кінець затемнення. Маркери на шкалі часу вказують на різні стадії затемнення. Переміщуйте повзунок, щоб спостерігати затемнення в будь-який момент під час події.
+- **Інформація про затемнення**. Інформаційна панель відображає: фазу затемнення, ступінь затемнення, висоту Місяця та координати центру карти. Відображена інформація розраховується для поточного центру карти.
+- **Карта видимості**. Натисніть *Показати зону видимості*, щоб центрувати карту на зоні видимості затемнення. Натисніть *Показати карту* або *Сховати карту*, щоб показати або приховати шар видимості. Шар видимості виділяє регіони, де Місяць перебуває над горизонтом під час затемнення.
 
 :::warning
 
@@ -470,19 +475,19 @@ Lunar Eclipse Explorer включає таку функцію:
 
 :::
 
-### Sorting and Filters {#sorting-and-filters}
+### Сортування та фільтри {#sorting-and-filters}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Sorting](@site/static/img/plugins/starwatcher/sorting.png) ![Filters](@site/static/img/plugins/starwatcher/filters.png)
+![Сортування](@site/static/img/plugins/starwatcher/sorting.png) ![Фільтри](@site/static/img/plugins/starwatcher/filters.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Sorting](@site/static/img/plugins/starwatcher/sorting_ios.webp) ![Filters](@site/static/img/plugins/starwatcher/filters_ios.webp)
+![Сортування](@site/static/img/plugins/starwatcher/sorting_ios.webp) ![Фільтри](@site/static/img/plugins/starwatcher/filters_ios.webp)
 
 </TabItem>
 
@@ -499,36 +504,36 @@ Lunar Eclipse Explorer включає таку функцію:
 
 Фільтри допомагають звузити видимі об’єкти.
 
-**Visibility**  
+**Видимість**  
 - <Translate android="true" ids="astro_filter_show_all"/> — відображає всі об’єкти
 - <Translate android="true" ids="astro_filter_visible_now"/> — об’єкти, які зараз над горизонтом
 - <Translate android="true" ids="astro_filter_visible_tonight"/> — об’єкти, видимі між заходом і сходом сонця
 
-**Additional filters**  
+**Додаткові фільтри**  
 - <Translate android="true" ids="astro_filter_naked_eye"/> — показує лише об’єкти з магнітудою ≤ 6
 
-**Categories**  
-Ви можете фільтрувати результати за типом об’єкта. Вибір конкретних категорій автоматично вимикає опцію All.
+**Категорії**  
+Ви можете фільтрувати результати за типом об’єкта. Вибір конкретних категорій автоматично вимикає опцію «Усі».
 
-### My Data {#my-data}
+### Мої дані {#my-data}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![My Data](@site/static/img/plugins/starwatcher/my_data_new.png)
+![Мої дані](@site/static/img/plugins/starwatcher/my_data_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![My Data](@site/static/img/plugins/starwatcher/my_data_ios.webp)
+![Мої дані](@site/static/img/plugins/starwatcher/my_data_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-Секція My Data містить об’єкти, з якими взаємодіяв користувач. Ця секція включає три списки:
+Секція «Мої дані» містить об’єкти, з якими взаємодіяв користувач. Ця секція включає три списки:
 
 - <Translate android="true" ids="shared_string_favorites"/> — об’єкти, збережені з контекстного меню.
 - <Translate android="true" ids="astro_daily_path"/> — об’єкти, для яких увімкнено шлях добового руху.
@@ -536,29 +541,29 @@ Lunar Eclipse Explorer включає таку функцію:
 
 Вибір елемента відкриває контекстне меню об’єкта.
 
-### Catalogs {#catalogs}
+### Каталоги {#catalogs}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Catalogs](@site/static/img/plugins/starwatcher/catalogs_new.png)
+![Каталоги](@site/static/img/plugins/starwatcher/catalogs_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Catalogs](@site/static/img/plugins/starwatcher/catalogs_ios.webp)
+![Каталоги](@site/static/img/plugins/starwatcher/catalogs_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-Секція Catalogs надає доступ до астрономічних каталогів, доступних у плагіні Астрономія.
+Секція «Каталоги» надає доступ до астрономічних каталогів, доступних у плагіні Астрономія.
 
 Каталоги містять великі колекції небесних об’єктів, таких як зірки, галактики, туманності та зоряні скупчення. Відкриття каталогу відображає список об’єктів, включених до цього каталогу.
 
-## Related Articles {#related-articles}
+## Пов’язані статті {#related-articles}
 
 - [Взаємодія з картою](../../user/map/interact-with-map.md)
 - [Глобальні налаштування](../../user/personal/global-settings.md)
