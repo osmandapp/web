@@ -1,5 +1,5 @@
 ---
-source-hash: 28da3c8e50c83852f7ae6bc8230206e0c213ee65bd5af30e3431826db73d30bf
+source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
 sidebar_position: 3
 title:  Widgets Informativos
 ---
@@ -203,7 +203,7 @@ Após a redefinição, a velocidade média é recalculada a partir dos novos dad
 
 <TabItem value="android" label="Android">
 
-|Widgets| Widgets on the screen|
+|Widgets| Widgets na tela|
 |:--------|:---------|
 |![Razão de planeio](@site/static/img/widgets/glide_ratio_3.png)|![Razão de planeio](@site/static/img/widgets/glide_ratio_2.webp)|
 
@@ -211,7 +211,7 @@ Após a redefinição, a velocidade média é recalculada a partir dos novos dad
 
 <TabItem value="ios" label="iOS">
 
-|Widgets| Widgets on the screen|
+|Widgets| Widgets na tela|
 |:--------|:---------|
 |![Razão de planeio](@site/static/img/widgets/glide_ratio_1_widget_ios.png)|![Razão de planeio](@site/static/img/widgets/glide_ratio_widget_ios.png)|
 
@@ -346,7 +346,7 @@ O widget **Nível da Bateria** exibe a porcentagem da bateria do seu dispositivo
 
 <TabItem value="ios" label="iOS">
 
-![Widget de coordenadas Android](@site/static/img/widgets/coordinates_widget_ios_2.png)  
+![Widget de coordenadas iOS](@site/static/img/widgets/coordinates_widget_ios_2.png)  
 
 </TabItem>
 
@@ -359,12 +359,17 @@ OsmAnd oferece dois tipos de widgets de coordenadas:
 
 Os widgets de coordenadas são exibidos na parte superior da tela. Ícones com fundo verde mostram a latitude e longitude do ponto no centro da parte visível do mapa, e aqueles com fundo azul mostram as coordenadas da sua localização atual. Informações sobre os *formatos de coordenadas* suportados podem ser encontradas no artigo *[Coordenadas de pesquisa](../search/search-coordinates.md#coordinate-format)*.
 
+Cada widget de coordenadas tem sua própria configuração de *Formato*. Por padrão, o widget mostra as coordenadas no formato Primário da [lista de formatos de coordenadas](../search/search-coordinates.md#customize-coordinate-format) do perfil. Para escolher outro formato, toque e segure o widget e selecione *Configurações* no [menu de contexto do widget](../widgets/configure-screen.md#widget-context-menu). Dois widgets de coordenadas podem mostrar as coordenadas em formatos diferentes.
+
+O formato selecionado é salvo nas configurações do widget: ele é copiado junto com as configurações do perfil, e redefinir as configurações do widget o devolve ao formato Primário.
+
 | | |
 |:------------|:------------|
 | Ativar | **Android:** *<Translate android="true" ids="shared_string_menu,map_widget_config"/> → <Translate android="true" ids="top_widgets_panel"/>/<Translate android="true" ids="bottom_widgets_panel"/> → <Translate android="true" ids="coordinates_widget"/>* |
 |   | **iOS:** *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → <Translate ios="true" ids="top_widgets_panel"/>/<Translate ios="true" ids="bottom_widgets_panel"/> → <Translate ios="true" ids="coordinates"/>* |
 | Ao tocar | Copia as coordenadas para a área de transferência. |
-| Formato | *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/> (iOS) ou <Translate android="true" ids="configure_profile"/> (Android) → <br/> <Translate ios="true" ids="general_settings_2,units_and_formats,coords_format"/>* |
+| Formato | **Android:** *[Menu de contexto do widget](../widgets/configure-screen.md#widget-context-menu) → <Translate android="true" ids="shared_string_settings,navigate_point_format"/>* |
+|   | **iOS:** *[Menu de contexto do widget](../widgets/configure-screen.md#widget-context-menu) → <Translate ios="true" ids="shared_string_settings,coords_format"/>* |
 
 
 ## Informações do GPS {#gps-info}

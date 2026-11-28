@@ -1,5 +1,5 @@
 ---
-source-hash: 10cbeafd902c636e09520ab4df9f764d8c01529060c7ee38d4e0bf4ae741b6a2
+source-hash: 83c6b3cc35441b3510683f9cda657be179761027b2c6e5d5aac6777b74251f2f
 sidebar_position: 1
 title: Pesquisar Tudo
 ---
@@ -190,8 +190,13 @@ Com a Pesquisa Espacial, você pode:
 - Pesquisar um POI em um lugar específico. Insira uma categoria e o nome de um lugar em uma única consulta, por exemplo, Hotel Berlim. O nome do lugar é usado como área de pesquisa, e a categoria é pesquisada dentro dela.
 - Pesquisar lugares que correspondam a duas condições. Insira duas categorias ou uma categoria e uma propriedade, por exemplo, Combustível Diesel ou Café Vegano, para encontrar lugares que correspondam a ambas. Uma consulta como Combustível McDonald's encontra postos de combustível localizados perto de um McDonald's. A ordem das palavras importa. A primeira palavra define o que você procura, e a segunda define perto do que deve estar. Por exemplo, McDonald’s Combustível encontra restaurantes McDonald’s localizados perto de postos de combustível.
 - Pesquisar ao redor de um lugar encontrado. Insira uma categoria e o nome de um lugar, por exemplo, *Hotel Berlim*, e depois toque em *Hotel perto de Berlim* no topo dos resultados da pesquisa. O nome desse lugar é adicionado ao chip [Pesquisar nas proximidades](#search-around).
-- Usar diferentes formatos de nomes de ruas e nomes de categorias traduzidos em suas consultas.
+- Usar diferentes formatos de nomes de ruas e nomes de categorias traduzidos em suas consultas. As categorias são encontradas pelos seus nomes no idioma do aplicativo, em inglês, no [idioma do mapa](../map/vector-maps.md#map-language) e no idioma principal da região onde você pesquisa. Por exemplo, com o aplicativo em ucraniano, `schule` em Leipzig encontra a categoria Escola.
+- Encontrar uma categoria por outras palavras que as pessoas costumam usar para ela. Por exemplo, `RV park` encontra Área de camping para caravanas.
 - Obter resultados mais rápidos ao pesquisar por categorias de POI populares, como farmácia, estacionamento ou restaurante.
+
+Enquanto você digita uma palavra, os resultados da pesquisa mostram categorias de POI correspondentes como linhas e lugares com nomes correspondentes. Os lugares de uma categoria aparecem nos resultados depois que você digita uma palavra do nome da categoria por completo. Por exemplo, `ca` mostra linhas de categorias e nomes correspondentes, e `cafe` lista cafés.
+
+**Nota:** Se uma palavra curta corresponder a um número muito grande de objetos nos seus mapas baixados, ela será correspondida apenas como palavra inteira. Digite mais letras para ver resultados que começam com ela.
 
 ### Pesquisar nas proximidades {#search-around}
 

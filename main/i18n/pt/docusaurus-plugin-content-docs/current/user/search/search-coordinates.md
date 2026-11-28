@@ -1,5 +1,5 @@
 ---
-source-hash: 30ffc7f0d41543a8f54731ed3262469f812497db1848deacdc4b0eb554ec2b26
+source-hash: 19d6ff7c55c3913d09f5ad722d1053eb202a843057869e98633ff5ce9589d713
 sidebar_position: 6
 title: Pesquisar Coordenadas
 ---
@@ -20,7 +20,7 @@ A **pesquisa de coordenadas do OsmAnd** permite encontrar um local específico p
 
 O OsmAnd oferece várias maneiras de acessar a *ferramenta de pesquisa → [aba de pesquisa de endereços](../search/search-address.md)*, onde a **pesquisa de coordenadas** está localizada.
 
-- O [botão de pesquisa](../widgets/map-buttons.md#search) na tela da aplicação do mapa.
+- O [botão de pesquisa](../widgets/map-buttons.md#search) na tela do aplicativo do mapa.
 - Vá para o *Menu* principal do Android *→ Pesquisar → aba Endereço → Pesquisar Coordenadas*.
 - Ao se preparar para iniciar um percurso, toque em *Navegação → Definir destino → Campo de pesquisa → aba Endereço → Pesquisar Coordenadas*.  
 
@@ -43,9 +43,9 @@ O OsmAnd oferece várias maneiras de acessar a *ferramenta de pesquisa → [aba 
 
 </Tabs>
 
-As coordenadas podem ser inseridas em qualquer formato disponível, mas o local encontrado é exibido no formato especificado em *Configurar perfil → Configurações gerais → Unidades e formatos*.
+As coordenadas podem ser inseridas em qualquer formato disponível, mas o local encontrado é exibido nos formatos da lista especificada em *Configurar perfil → Configurações gerais → Unidades e formatos*, com o formato primário em primeiro lugar.
 
-- Para usar a pesquisa de coordenadas, você pode digitá-las em cada campo correspondente individualmente, ou colar coordenadas previamente copiadas no campo de pesquisa ou inseri-las nele. A aplicação solicita que selecione um local adequado.
+- Para usar a pesquisa de coordenadas, você pode digitá-las em cada campo correspondente individualmente, ou colar coordenadas previamente copiadas no campo de pesquisa ou inseri-las nele. O aplicativo solicita que selecione um local adequado.
 - A pesquisa de coordenadas converte automaticamente um formato de coordenada para outro quando o formato especificado é alterado no campo com a sua lista.
 - Toque no local sugerido e o [menu de contexto do mapa](../map/map-context-menu.md#select-any-point-long-tap) abre.
 - Mais informações podem ser encontradas aqui [Coordenadas geográficas](https://en.wikipedia.org/wiki/Geographic_coordinate_system).
@@ -60,7 +60,7 @@ As coordenadas podem ser inseridas em qualquer formato disponível, mas o local 
 
 ## Formato de Coordenadas {#coordinate-format}
 
-Existem várias maneiras de inserir coordenadas para a pesquisa. Para usar cada uma delas, é muito importante seguir as regras de entrada, caso contrário, a aplicação não conseguirá encontrar o local.
+Existem várias maneiras de inserir coordenadas para a pesquisa. Para usar cada uma delas, é muito importante seguir as regras de entrada, caso contrário, o aplicativo não conseguirá encontrar o local.
 
 ### Coordenadas Decimais {#decimal-coordinates}
 
@@ -115,7 +115,7 @@ Existem várias maneiras de inserir coordenadas para a pesquisa. Para usar cada 
 - *Regras de entrada*. As coordenadas consistem em uma zona MGRS, um quadrado e mais dois dígitos indicando os deslocamentos leste e norte.
 - *Mais comum*. O formato MGRS é amplamente utilizado em navegação e comunicações militares, e também pode ser útil para entusiastas de atividades ao ar livre e caminhantes.
 
-### Swiss Grid (somente Android) {#swiss-grid}
+### Swiss Grid {#swiss-grid}
 
 ![Pesquisar Coordenadas Android](@site/static/img/search/coordinates_search_Swiss_andr.png)  
 
@@ -128,7 +128,7 @@ Existem várias maneiras de inserir coordenadas para a pesquisa. Para usar cada 
     - CH1903+ inclui correções para contabilizar deslocamentos nas coordenadas causados por mudanças nos movimentos tectônicos na Suíça.
 - *Mais comum*. O Swiss Grid (CH1903) e o Swiss Grid (CH1903+) são usados na Suíça para medições geodésicas, cartografia, sistemas de informações geográficas e construção e engenharia. Esses formatos fornecem um sistema de coordenadas local específico para a Suíça.
 
-### Sistema de Localizador Maidenhead (somente Android) {#maidenhead-locator-system}
+### Sistema de Localizador Maidenhead {#maidenhead-locator-system}
 
 ![Pesquisar Coordenadas Android](@site/static/img/search/coordinates_search_maidenhead.webp)
 
@@ -136,22 +136,41 @@ Existem várias maneiras de inserir coordenadas para a pesquisa. Para usar cada 
 - *Regras de entrada*. As coordenadas consistem em pares alternados de letras e dígitos. Localizadores mais longos fornecem maior precisão posicional.  
 - *Mais comum*. O Sistema de Localizador Maidenhead é amplamente utilizado por operadores de rádio amador para localização de estações, comunicação por rádio e concursos.
 
-Para cada perfil separadamente, você pode definir um formato de coordenada diferente. Para fazer isso, vá para *Configurações gerais → [Formato de coordenadas](../personal/profiles.md#units--formats)*.
+Para cada perfil separadamente, você pode definir uma lista diferente de formatos de coordenadas. Para fazer isso, vá para *Configurações gerais → [Formato de coordenadas](../personal/profiles.md#units--formats)*.
 
 
-## Personalizar formato de coordenadas (somente Android) {#customize-coordinate-format}
+## Personalizar formato de coordenadas {#customize-coordinate-format}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Pesquisar Coordenadas Android](@site/static/img/search/customising_format.webp) ![Pesquisar Coordenadas Android](@site/static/img/search/searching_format.webp)
 
 Você pode personalizar a lista de formatos de coordenadas disponíveis para o perfil atual.  
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,coordinates_format"/>*
 
-Nesta tela você pode:  
-- Tocar no botão *Editar* para definir o formato de coordenadas primário, reordenar ou remover formatos de coordenadas.
-- Tocar em + para adicionar outro formato de coordenadas.
-- Abrir o menu ⋮ para restaurar a lista padrão de formatos de coordenadas ou copiar formatos de coordenadas de outro perfil.
+</TabItem>
 
-Ao pesquisar por coordenadas, você pode selecionar um formato de coordenadas na lista Recentes ou tocar em *Selecionar outro formato* para navegar por todos os sistemas de coordenadas disponíveis. Você também pode pesquisar pelo nome do sistema de coordenadas ou pelo código EPSG.
+<TabItem value="ios" label="iOS">
+
+![Pesquisar Coordenadas iOS](@site/static/img/search/customising_format_ios.webp) ![Pesquisar Coordenadas iOS](@site/static/img/search/searching_format_ios.webp)
+
+Você pode personalizar a lista de formatos de coordenadas disponíveis para o perfil atual.  
+Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,units_and_formats,coords_format"/>*
+
+</TabItem>
+
+</Tabs>
+
+O primeiro formato da lista é o formato **Primário**. Ele é exibido primeiro no [menu de contexto do mapa](../map/map-context-menu.md) e é usado por padrão nos [widgets de coordenadas](../widgets/info-widgets.md#coordinates-widget).
+
+Nesta tela você pode:  
+- Tocar no botão *Editar* para definir o formato de coordenadas primário, reordenar ou remover formatos de coordenadas. Pelo menos um formato de coordenadas deve permanecer na lista.
+- Tocar em + para adicionar outro formato de coordenadas. Na tela *Adicionar formato*, pesquise em um banco de dados com mais de 5.000 códigos EPSG locais e nacionais por país, nome ou ID. Cada formato adicionado aparece no final da lista.
+- Abrir o menu ⋮ para restaurar a lista padrão de formatos de coordenadas ou copiar formatos de coordenadas de outro perfil. 
+
+Ao pesquisar por coordenadas, você pode selecionar um formato de coordenadas na lista Recentes ou tocar em *Selecionar outro formato* para navegar por todos os sistemas de coordenadas disponíveis. Você também pode pesquisar pelo nome do sistema de coordenadas ou pelo código EPSG. A lista *Recentes* mostra os últimos 5 formatos que você adicionou. Para formatos EPSG, os campos de coordenadas são *Easting / X* e *Northing / Y*.
 
 
 <!--

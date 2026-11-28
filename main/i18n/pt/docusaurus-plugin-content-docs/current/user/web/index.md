@@ -16,7 +16,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 ### [Introdução](./web-overview.md) {#introduction}
 
-Nesta seção, você encontrará uma descrição do nosso [Web Planner](https://osmand.net/map).
+Nesta seção, você encontrará uma descrição do nosso [Planejador Web](https://osmand.net/map).
 
 ### [Conta](./web-cloud.md) {#account}
 

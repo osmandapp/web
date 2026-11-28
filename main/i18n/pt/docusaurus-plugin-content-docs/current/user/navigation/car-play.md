@@ -1,5 +1,5 @@
 ---
-source-hash: 9f605668d58af560cd42ef64d15f56577a03661cd8b6c24cb599d9fe82542af1
+source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -17,10 +17,6 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 
 ## Visão Geral {#overview}
-
-:::tip Compra
-O *CarPlay* é um [recurso pago](../purchases/index.md).  
-:::
 
 Dirigir um veículo e usar o telefone ou tablet ao mesmo tempo é geralmente proibido por lei por razões de segurança. O [***CarPlay***](https://www.apple.com/ios/carplay/) é um software que oferece uma versão adaptada e otimizada do aplicativo OsmAnd para uso seguro durante a condução, tornando mais fácil e seguro acessar as funções de navegação do aplicativo.
 
@@ -61,7 +57,6 @@ O *CarPlay* exibe a interface do OsmAnd adaptada à tela do sistema multimídia 
     - Um perfil conveniente para usar o *CarPlay* pode ser *Dirigir*, e o tipo de roteamento pode ser [Roteamento de Carro](../navigation/routing/car-based-routing.md).
     - O OsmAnd possui um item separado [Perfil do CarPlay](#carplay-profile) para acesso rápido à lista de perfis disponíveis para conexão ao *CarPlay*.
 - Para que o OsmAnd funcione, [conecte seu dispositivo iOS](#overview) ao sistema multimídia do veículo. Para saber mais sobre como conectar e configurar seu dispositivo, você pode visitar o site do [**CarPlay**](https://support.apple.com/en-us/HT205634).
-- Você precisa ter uma das [versões pagas ou de assinatura do OsmAnd](../purchases/ios#free-and-paid-features). Verifique aqui *Menu → Configurações → Compras*.
 - Uma vez conectado, você pode definir um destino e iniciar a navegação do OsmAnd no *CarPlay*.  
 
 :::note
@@ -72,8 +67,6 @@ Você pode precisar de uma conexão com a Internet para usar o OsmAnd no *CarPla
 ### Iniciar Navegação {#start-navigation}
 
 ![Tela do CarPlay](@site/static/img/navigation/auto-car/car-play-start(1).png)  
-
-Para usar a versão iOS do aplicativo OsmAnd no *CarPlay*, você precisa adquirir uma [versão paga do aplicativo ou assinar](../purchases/ios#free-and-paid-features).  
 
 1. Para criar uma rota, você precisa escolher o [ponto final da rota](#select-a-route-endpoint) na *tela do CarPlay* ou no [aplicativo OsmAnd](../navigation/setup/route-navigation.md).
 2. Você pode usar [comandos de voz](#voice-prompts) para ouvir as direções ou mensagens sobre problemas na estrada.  
@@ -324,15 +317,15 @@ Você também pode ativar ou desativar o Anúncio de mensagens diretamente no *C
 
 ![Modo do Mapa](@site/static/img/navigation/auto-car/map_mode_carplay.webp) ![Modo do Mapa](@site/static/img/navigation/auto-car/map_mode_carplay_2.webp)
 
-O OsmAnd permite configurar a aparência do mapa para o CarPlay independentemente do modo do mapa no seu telefone. Para abrir esta configuração, toque no botão *Configurações* na barra de navegação do CarPlay e selecione *Modo do mapa*. O modo atual é mostrado como o texto de detalhe da linha.
+O OsmAnd permite configurar a aparência do mapa para o CarPlay independentemente do modo do mapa no seu telefone. Para abrir esta configuração, toque no botão *Configurações* (ícone de engrenagem ao lado do botão de panorâmica) na barra de navegação do CarPlay e selecione *Modo do mapa*. O botão está disponível ao navegar pelo mapa, na pré-visualização da viagem e durante a navegação. O modo selecionado é mostrado ao lado do item *Modo do mapa*.
 
 Você pode escolher um dos seguintes modos de aparência:
-- **Aparência do veículo** — A aparência do mapa segue o estilo de exibição do próprio veículo, com base na configuração de Aparência do CarPlay no seu iPhone (*Automático* ou *Sempre Escuro*) e na hora do dia. Quando *Sempre Mostrar Mapas Escuros* está ativado nessa configuração, o mapa permanece sempre no Modo Escuro, independentemente do status dos faróis do veículo ou da hora do dia.
+- **Aparência do veículo** — A aparência do mapa segue o estilo de exibição do próprio veículo, com base na configuração de Aparência do CarPlay no seu iPhone (*Automático* ou *Sempre Escuro*) e na hora do dia. Quando *Sempre Mostrar Mapas Escuros* está ativado nessa configuração, o mapa permanece sempre no Modo Escuro, independentemente do status dos faróis do veículo ou da hora do dia. Este modo é usado por padrão.
 - **Dia** — O mapa sempre usa o tema claro no CarPlay, independentemente das configurações de aparência do veículo.
 - **Noite** — O mapa sempre usa o tema escuro no CarPlay, independentemente das configurações de aparência do veículo.
 - **Nascer do sol/pôr do sol** — O mapa alterna automaticamente entre temas claro e escuro com base nos horários calculados de nascer e pôr do sol para sua localização atual.
 
-**Observação:** A configuração do Modo do mapa no CarPlay afeta apenas a aparência do mapa no CarPlay. Ela não altera o modo do mapa na tela do seu telefone.
+**Observação:** A configuração do Modo do mapa no CarPlay afeta apenas a aparência do mapa no CarPlay. Ela não altera o modo do mapa na tela do seu telefone. O modo do mapa no seu telefone também não altera o mapa do CarPlay. Todos os elementos do mapa na tela do CarPlay, incluindo ícones de POI, a linha da rota e o marcador de posição, seguem o Modo do mapa do CarPlay. A configuração é comum a todos os perfis e é mantida após reconectar o CarPlay ou reiniciar o aplicativo.
 
 ### Orientação do Mapa {#map-orientation}
 

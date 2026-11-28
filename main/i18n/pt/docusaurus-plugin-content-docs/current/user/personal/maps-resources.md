@@ -1,5 +1,5 @@
 ---
-source-hash: f17497492330ccbdb83e2cb6e939d79cf38266954f5756f1c8b58bc5e4beec12
+source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
 sidebar_position: 2
 title: Mapas e Recursos
 ---
@@ -179,7 +179,7 @@ Leia mais no artigo [**Pacote personalizado**](../plugins/custom).
 
 </Tabs>
 
-Para países que consistem em **múltiplos mapas de região**, você pode usar o carregamento em massa de múltiplos mapas. Mapas disponíveis para este tipo de download são exibidos com ícones de seta de download duplo e um rótulo com o número de regiões dentro (por exemplo, Linhas de Contorno / Todas as Regiões: 10). Você pode escolher quantos mapas baixar. O carregamento em massa suporta vários tipos de mapa, incluindo Padrão, Linhas de contorno, Wikipedia e Terreno.
+Para países que consistem em **múltiplos mapas de região**, você pode usar o carregamento em massa de múltiplos mapas. Mapas disponíveis para este tipo de download são exibidos com ícones de seta de download duplo e um rótulo com o número de regiões dentro (por exemplo, Linhas de Contorno / Todas as Regiões: 10). Você pode escolher quantos mapas baixar. O carregamento em massa suporta vários tipos de mapa, incluindo Padrão, Linhas de contorno, Wikipedia e Terreno. Se uma região estiver inteiramente dentro de outra região do mesmo país, como uma capital dentro da região que a cerca, o mapa dela não é incluído no download em massa nem na contagem de regiões, porque o mapa da região maior já contém os seus dados. Você pode baixar esse mapa separadamente na página do país.
 
 Quando um item de país agrupado é aberto, uma folha inferior é exibida com a lista completa de mapas para esse país, permitindo que mapas individuais sejam selecionados ou todos eles sejam baixados de uma vez.
 

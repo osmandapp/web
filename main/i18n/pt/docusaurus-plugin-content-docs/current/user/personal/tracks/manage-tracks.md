@@ -1,5 +1,5 @@
 ---
-source-hash: 21a646047bc3c8d5503776f8551f9275bc2e25b9c61f75a0006ab1cd26152e14
+source-hash: 0a04e7c5b81da2f4a24b1d70406494efb02bf28fb32a1d087fb5772ae29bca04
 sidebar_position: 2
 title: Gerenciar Trilhas
 ---
@@ -74,6 +74,10 @@ Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_my_pl
 
 ![Meus Lugares com trilhas no Android](@site/static/img/personal/tracks/view_all_tracks_andr.png)
 
+Todas as trilhas já gravadas, criadas ou importadas são exibidas automaticamente na pasta [Meus Lugares](../../personal/myplaces.md) na aba *Trilhas*. Elas são organizadas por pasta ou exibidas em uma lista abaixo delas.
+
+Cada trilha na lista exibe o nome da pasta pai na segunda linha, separado por `|` (por exemplo, `Hiking | Tracks`), facilitando a identificação de onde uma trilha está armazenada. Isso se aplica em [Pesquisar](#search), [Pastas inteligentes](../../personal/tracks/smart-folder.md) e [Configurar mapa → Trilhas](../../map/tracks/index.md#configure-map).
+
 </TabItem>
 
 <TabItem value="ios" label="iOS">
@@ -82,13 +86,15 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places
 
 ![Meus Lugares com trilhas no iOS](@site/static/img/personal/tracks/my_places_tracks_menu_1_ios.webp)
 
-</TabItem>
-
-</Tabs>
-
 Todas as trilhas já gravadas, criadas ou importadas são exibidas automaticamente na pasta [Meus Lugares](../../personal/myplaces.md) na aba *Trilhas*. Elas são organizadas por pasta ou exibidas em uma lista abaixo delas.
 
 Cada trilha na lista exibe o nome da pasta pai na segunda linha, separado por `|` (por exemplo, `Hiking | Tracks`), facilitando a identificação de onde uma trilha está armazenada. Isso se aplica em [Pesquisar](#search), [Pastas inteligentes](../../personal/tracks/smart-folder.md) e [Configurar mapa → Trilhas](../../map/tracks/index.md#configure-map).
+
+**Nota:** Enquanto o OsmAnd calcula as estatísticas das trilhas, por exemplo depois que muitas trilhas são adicionadas de uma vez, a linha *<Translate ios="true" ids="tracks_stats_are_being_calculated"/>* com um anel de progresso é exibida no topo da lista. Todas as trilhas são listadas imediatamente, e suas estatísticas aparecem conforme o cálculo avança. Você pode abrir, renomear, mover, compartilhar ou excluir qualquer trilha durante o cálculo. A linha desaparece quando todas as estatísticas são calculadas.
+
+</TabItem>
+
+</Tabs>
 
 
 ### Menu de Trilhas {#track-menu}
@@ -217,13 +223,13 @@ Depois de fazer sua escolha, as seguintes etapas são fornecidas:
 
 <TabItem value="android" label="Android">
 
-![Função de classificação de trilhas em Meus Lugares Android](@site/static/img/personal/tracks/my_places_tracks_sort_by_andr.png)  
+![Função de classificação de trilhas em Meus Lugares Android](@site/static/img/personal/tracks/my_places_tracks_sort_by_andr.webp)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Função de classificação de trilhas em Meus Lugares iOS](@site/static/img/personal/tracks/my_places_tracks_sort_by_2_ios.webp)
+![Função de classificação de trilhas em Meus Lugares iOS](@site/static/img/personal/tracks/my_places_tracks_sort_by_3_ios.webp)
 
 </TabItem>
 
@@ -233,7 +239,8 @@ O OsmAnd oferece uma maneira fácil de classificar suas trilhas, ajudando você 
 
 ***Opções de classificação:***
 
-- **Mais próximo** — Mostra as trilhas mais próximas da sua localização atual.
+- **Mais próximo da localização atual** — Mostra as trilhas mais próximas da sua localização atual.
+- **Mais próximo do centro do mapa** — Mostra as trilhas mais próximas do centro atual do mapa. Cada trilha exibe a distância e uma seta de direção laranja apontando a partir do centro do mapa.
 - **Última modificação** — Exibe as trilhas classificadas pela data de modificação mais recente.
 - **Nome: A - Z** — Organiza as trilhas em ordem alfabética de A a Z.
 - **Nome: Z - A** — Organiza as trilhas em ordem alfabética de Z a A.
@@ -311,7 +318,7 @@ O menu da pasta de trilhas permite visualizar, renomear, exportar e gerenciar pa
 
 Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_tracks"/> aba*
 
-![Meus Lugares com trilhas no Android](@site/static/img/personal/tracks/dashboard_andr.png)
+![Meus Lugares com trilhas no Android](@site/static/img/personal/tracks/dashboard_andr.webp)
 
 </TabItem>
 
@@ -325,14 +332,14 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places
 
 </Tabs>
 
-Na parte inferior da lista na aba *Trilhas*, e abaixo da lista de trilhas **em cada uma de suas pastas**, há uma seção de informações que permite visualizar as estatísticas gerais de resumo das trilhas na pasta selecionada. Todos os valores são exibidos nas [unidades](../../personal/profiles.md#units--formats) que você selecionou.
+Na parte inferior da lista na aba *Trilhas*, e abaixo da lista de trilhas em uma pasta, há uma seção de informações que permite visualizar as estatísticas gerais de resumo das trilhas na pasta selecionada. No Android, a seção é exibida apenas quando a pasta ou suas subpastas contêm pelo menos uma trilha. Todos os valores são exibidos nas [unidades](../../personal/profiles.md#units--formats) que você selecionou.
 
 - *Número de **Trilhas** na pasta* — Exibe o número de trilhas contidas na pasta selecionada.
 - *Soma total de* **Distâncias** — O comprimento total de todas as trilhas na pasta selecionada, medido nas unidades que você selecionou, é exibido.
 - *Soma de* **Subidas** — Os dados indicam a elevação vertical total em todas as trilhas na pasta selecionada.
 - *Soma de* **Descidas** — Este parâmetro é a soma das descidas verticais em todas as trilhas na pasta selecionada.
 - *Soma de* **Duração** *tempo* — Isso exibe o tempo total levado para completar todas as trilhas na pasta selecionada.
-- *Tamanho total dos arquivos baixados em MB* — O tamanho total dos arquivos baixados em megabytes mostra quanto espaço todas as trilhas na pasta selecionada ocupam em seu dispositivo.
+- *Total* **Tamanho** — O tamanho total de todos os arquivos de trilha na pasta selecionada, que mostra quanto espaço eles ocupam em seu dispositivo.
 
 
 ### Ações da Pasta {#folder-actions}

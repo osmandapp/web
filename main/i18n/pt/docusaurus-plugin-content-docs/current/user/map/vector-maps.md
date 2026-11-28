@@ -1,5 +1,5 @@
 ---
-source-hash: 29aee15aa7d6e1296c66724ac7bbabc3ae16f2dfc66408b0df93bdc937bf4164
+source-hash: 178d141932f7b8720f2c8c3d8aecc4e60ae376a12c49b662bf86080720fb83d6
 sidebar_position: 5
 title:  Mapas Vetoriais
 ---
@@ -25,7 +25,7 @@ Os mapas vetoriais representam dados espaciais, como estradas, edifícios, ponto
 
 Como os dados vetoriais não são armazenados como imagens fixas, a sua aparência, incluindo cor, largura da linha, transparência ou padrão, pode ser facilmente modificada. Esta abordagem permite uma renderização eficiente, baixo consumo de memória e escalabilidade suave em qualquer nível de zoom sem perda de qualidade.
 
-:::info note
+:::info Nota
 Polígonos muito pequenos podem ser simplificados ou distorcidos durante a geração de dados de mapa. Objetos com uma área inferior a aproximadamente um metro quadrado podem não ser exibidos. Para uma visualização correta, características pequenas devem ser mapeadas como nós únicos em vez de polígonos.
 :::
 
@@ -75,7 +75,7 @@ O mapa pode ser exibido em um tema claro ou escuro com base no modo selecionado 
 
 - **<Translate android="true" ids="daynight_mode_sensor"/>** (*Apenas Android*). Utiliza o sensor de luz do dispositivo para alternar automaticamente entre temas claros e escuros de acordo com os níveis de luz ambiente.
 
-- **<Translate android="true" ids="daynight_mode_app_theme"/>**. A exibição do mapa adapta-se ao tema geral da aplicação, mostrando o modo diurno no tema claro e o modo noturno no tema escuro. 
+- **<Translate android="true" ids="daynight_mode_app_theme"/>**. A exibição do mapa adapta-se ao tema geral do aplicativo, mostrando o modo diurno no tema claro e o modo noturno no tema escuro. 
 
 ### Estilo de Estrada {#road-style}
 
@@ -285,7 +285,7 @@ Ir para: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget
 
 ### Idioma do Mapa {#map-language}
 
-A opção **Idioma do mapa** configura a ortografia dos nomes no mapa OsmAnd para os níveis de zoom 7-20, inclusive. Para os níveis de zoom 2-6, os nomes são exibidos no idioma definido para o OsmAnd no menu de configurações do sistema (consulte a seção *[Como alterar o idioma da aplicação](../start-with/first-steps.md#how-to-change-app-language)*).  
+A opção **Idioma do mapa** configura a ortografia dos nomes no mapa OsmAnd para os níveis de zoom 7-20, inclusive. Para os níveis de zoom 2-6, os nomes são exibidos no idioma definido para o OsmAnd no menu de configurações do sistema (consulte a seção *[Como alterar o idioma do aplicativo](../start-with/first-steps.md#how-to-change-app-language)*).  
 
 Se os nomes no mapa não forem traduzidos para o idioma pretendido pela comunidade OSM, você pode usar [nomes transliterados](https://en.wikipedia.org/wiki/Transliteration): *<Translate android="true" ids="use_latin_name_if_missing"/>* (Android) ou *<Translate ios="true" ids="translit_names"/>* (iOS) alternador.  
 
@@ -409,7 +409,7 @@ A funcionalidade Relevo 3D produz um relevo elevado e fornece uma representaçã
 
 Ir para: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_and.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_and.png)
+![Largura das curvas de profundidade náuticas](@site/static/img/map/nautical_depth_width_and.png)  ![Cor das curvas de profundidade náuticas](@site/static/img/map/nautical_depth_color_and.png)
 
 </TabItem>
 
@@ -417,7 +417,7 @@ Ir para: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_p
 
 Ir para: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_ios.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_ios.png)
+![Largura das curvas de profundidade náuticas](@site/static/img/map/nautical_depth_width_ios.png)  ![Cor das curvas de profundidade náuticas](@site/static/img/map/nautical_depth_color_ios.png)
 
 </TabItem>
 
@@ -462,7 +462,7 @@ A **Vista do Globo** permite exibir o mapa como uma Terra esférica em vez de um
 
 Ir para: *<Translate android="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
-![show-borders-andr](@site/static/img/map/show-borders-andr.png)  
+![Mostrar limites dos mapas - Android](@site/static/img/map/show-borders-andr.png)  
 
 </TabItem>
 
@@ -470,25 +470,25 @@ Ir para: *<Translate android="true" ids="shared_string_menu,configure_map,show_b
 
 Ir para: *<Translate ios="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
-![show-borders-ios](@site/static/img/map/show-borders-ios.png)
+![Mostrar limites dos mapas - iOS](@site/static/img/map/show-borders-ios.png)
 
 </TabItem>
 
 </Tabs>
 
-Esta funcionalidade permite alternar a visibilidade dos limites para mapas previamente transferidos da lista de mapas disponíveis. O seu principal objetivo é ajudar a desorganizar o mapa principal, ocultando os contornos dos mapas transferidos, o que é especialmente útil se você tiver muitos mapas instalados.  
+Esta funcionalidade permite alternar a visibilidade dos limites para mapas previamente baixados da lista de mapas disponíveis. O seu principal objetivo é ajudar a desorganizar o mapa principal, ocultando os contornos dos mapas baixados, o que é especialmente útil se você tiver muitos mapas instalados.  
 
 Por padrão, os limites do mapa aparecerão quando você ampliar para o nível 7 e desaparecerão no nível de zoom 3 e abaixo.
 
-:::tip Cor Mostrar limites dos mapas transferidos
-Quando a funcionalidade *Mostrar limites dos mapas transferidos* está ativada, os mapas transferidos são coloridos em **Verde** nas versões Android e iOS do OsmAnd.  
+:::tip Cor de Mostrar limites dos mapas baixados
+Quando a funcionalidade *Mostrar limites dos mapas baixados* está ativada, os mapas baixados são coloridos em **Verde** nas versões Android e iOS do OsmAnd.  
 
 No Android, os mapas arquivados são mostrados em **Laranja**. No iOS, os mapas que podem ser atualizados também são marcados em **Laranja**.
 :::
 
 ### Grade de Coordenadas {#coordinates-grid}
 
-:::tip Purchase
+:::tip Compra
 A Personalização de Cor da Grade de Coordenadas é uma [funcionalidade paga](../purchases/index.md).  
 :::
 
@@ -498,12 +498,22 @@ Ir para: *Menu → Configurar Mapa → Mostrar → Grade de Coordenadas*
 
 <TabItem value="android" label="Android">  
 
-![Menu da grade de coordenadas](@site/static/img/map/coordinates_grid_settings_andr.png) ![Menu da grade de coordenadas](@site/static/img/map/coordinates_grid_format_andr.webp)
+![Menu da grade de coordenadas](@site/static/img/map/coordinates_grid_settings_andr.webp) ![Menu da grade de coordenadas](@site/static/img/map/coordinates_grid_format_andr.webp)
 
-A **Grade de Coordenadas** sobrepõe uma grade de referência no mapa, permitindo visualizar linhas de latitude e longitude com base em diferentes sistemas de coordenadas. Esta funcionalidade é útil para referência de localização precisa e navegação geoespacial. 
+</TabItem>
+
+<TabItem value="ios" label="iOS">  
+
+![Menu da grade de coordenadas](@site/static/img/map/coordinates_grid_settings_ios.webp) ![Menu da grade de coordenadas](@site/static/img/map/coordinates_grid_format_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+A **Grade de Coordenadas** sobrepõe uma grade de referência no mapa, permitindo visualizar linhas de latitude e longitude ou linhas de grade métricas, dependendo do sistema de coordenadas selecionado. Esta funcionalidade é útil para referência de localização precisa e navegação geoespacial. 
 
 Você pode configurar as seguintes opções:
-- **Níveis de zoom:** defina os níveis de zoom mínimo e máximo (2 - 22) nos quais a grade é visível.
+- **Níveis de zoom:** defina os níveis de zoom mínimo e máximo (0 - 22) nos quais a grade é visível.
 - **Posição das etiquetas:** escolha entre *Arestas* (padrão) ou *Centro* para as etiquetas da grade.
 - **Cor da grade:** disponível separadamente para o modo Dia/Noite. 
 - **Formato de coordenadas:** selecione entre vários formatos disponíveis (ver lista abaixo).
@@ -513,7 +523,7 @@ Você pode configurar as seguintes opções:
 - **WGS84** (EPSG:4326) -  **DD°MM′SS″** (Graus, Minutos, Segundos)
 - **WGS84** (EPSG:4326) - **DD.DDDDD°** (Graus Decimais - formato padrão WGS84)
 - **WGS84** (EPSG:4326) - **DD°MM.MMM′** (Graus, Minutos Decimais)
-- **UTM** (EPSG:6387, Universal Transverse Mercator - sistema de grade baseado em zonas). O nível de zoom mínimo é 9, apenas uma zona UTM é exibida de cada vez, pois as zonas são separadas por meridianos a cada 6°
+- **UTM** (EPSG:6387, Universal Transverse Mercator - sistema de grade baseado em zonas). O nível de zoom mínimo é 9, apenas uma zona UTM é exibida de cada vez, pois as zonas são separadas por meridianos a cada 6°.
 - **OLC** (Open Location Code, também conhecido como Plus Code)
 - **MGRS** (Military Grid Reference System)
 - **Sistema de coordenadas suíço** - Swiss Grid (CH1903) e Swiss Grid (CH1903+)
@@ -521,39 +531,11 @@ Você pode configurar as seguintes opções:
 
 A seção **Recente** mostra os sistemas de coordenadas utilizados recentemente. Para adicionar outro sistema de coordenadas suportado, toque em *Selecionar outro formato*. Você pode pesquisar pelo nome do sistema de coordenadas ou pelo código EPSG e, em seguida, tocar em *+* para adicioná-lo à lista.
 
-Por padrão, a aplicação utiliza o formato de coordenadas selecionado em [Configurações gerais](../personal/profiles.md#units--formats), mas você pode alterá-lo diretamente neste menu.
+**Nota:** A lista inclui apenas sistemas de coordenadas que a grade consegue exibir com precisão: sistemas medidos em metros, com uma única transformação de datum para WGS 84 válida em toda a área do sistema. Sistemas medidos em pés ou outras unidades não métricas, e sistemas que exigem várias transformações regionais, não estão disponíveis para a grade.
+
+Por padrão, a grade utiliza o formato DDD.DDDDD. O formato selecionado neste menu se aplica somente à grade de coordenadas.
 
 [Ação rápida](../widgets/quick-action.md#overview): Você também pode adicionar um atalho rápido *Mostrar/Ocultar Grade de Coordenadas* ao grupo [Configurar Mapa](../widgets/quick-action.md#configure-map) para acesso rápido.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">  
-
-![show-borders-ios](@site/static/img/map/coordinates_grid_settings_ios.png)
-
-A **Grade de Coordenadas** sobrepõe uma grade de referência no mapa, permitindo visualizar linhas de latitude e longitude com base em diferentes sistemas de coordenadas. Esta funcionalidade é útil para referência de localização precisa e navegação geoespacial. 
-
-Você pode configurar as seguintes opções:
-- **Níveis de zoom:** defina os níveis de zoom mínimo e máximo (2 - 22) nos quais a grade é visível.
-- **Posição das etiquetas:** escolha entre *Arestas* (padrão) ou *Centro* para as etiquetas da grade.
-- **Cor da grade:** disponível separadamente para o modo Dia/Noite. 
-- **Formato de coordenadas:** selecione entre vários formatos disponíveis (ver lista abaixo).
-
-***Formatos de coordenadas disponíveis:***
-
-- **WGS84** (EPSG:4326) -  **DD°MM′SS″** (Graus, Minutos, Segundos)
-- **WGS84** (EPSG:4326) - **DD.DDDDD°** (Graus Decimais - formato padrão WGS84)
-- **WGS84** (EPSG:4326) - **DD°MM.MMM′** (Graus, Minutos Decimais)
-- **UTM** (EPSG:6387, Universal Transverse Mercator - sistema de grade baseado em zonas). O nível de zoom mínimo é 9, apenas uma zona UTM é exibida de cada vez, pois as zonas são separadas por meridianos a cada 6°
-- **MGRS** (Military Grid Reference System)
-
-Por padrão, a aplicação utiliza o formato de coordenadas selecionado em [Configurações gerais](../personal/profiles.md#units--formats), mas você pode alterá-lo diretamente neste menu.
-
-[Ação rápida](../widgets/quick-action.md#overview): Você também pode adicionar um atalho rápido *Mostrar/Ocultar Grade de Coordenadas* ao grupo [Configurar Mapa](../widgets/quick-action.md#configure-map) para acesso rápido.
-
-</TabItem>
-
-</Tabs>
 
 
 ## Rotas {#routes}

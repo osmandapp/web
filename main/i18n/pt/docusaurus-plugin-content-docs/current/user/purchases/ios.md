@@ -1,5 +1,5 @@
 ---
-source-hash: 128c6a3c0461bcc75584d56b095a0ae9e2c8bab17befa8ebaf8ed344af899b90
+source-hash: fd62270946384571ddb0174dfd6f8910f5b39a06592a0da455d7339a651cd91e
 sidebar_position: 2
 title: Compras iOS
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Instalar OsmAnd (iOS) {#install-osmand-ios}
 
-Você pode baixar a aplicação através deste link - [OsmAnd Maps na Apple App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257).
+Você pode baixar o aplicativo através deste link - [OsmAnd Maps na Apple App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257).
 
 
 <!--
@@ -37,7 +37,7 @@ Você pode baixar a aplicação através deste link - [OsmAnd Maps na Apple App 
 | Plano | Descrição | Disponibilidade | Notas |
 |------------|------------|------------|------------|
 | **OsmAnd Start** | Um **plano gratuito** que dá acesso ao [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) para *Favoritos*, *Configurações* e *edição/notas OSM*. | Disponível para todos os usuários da versão gratuita do OsmAnd. | Limitado a funcionalidades básicas da nuvem e **5MB** de armazenamento. |
-| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Uma **compra na aplicação** ou **assinatura** que desbloqueia funcionalidades avançadas para a aplicação gratuita OsmAnd. | Disponível na [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Pode ser adicionado ao [Compartilhamento Familiar da Apple](https://support.apple.com/en-us/HT201088). |
+| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Uma **compra no aplicativo** ou **assinatura** que desbloqueia funcionalidades avançadas para o aplicativo gratuito OsmAnd. | Disponível na [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Pode ser adicionado ao [Compartilhamento Familiar da Apple](https://support.apple.com/en-us/HT201088). |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | Um **plano de assinatura** que desbloqueia funcionalidades adicionais avançadas e [funcionalidades pro](#pro-features). | Disponível na [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Fornece acesso total às funcionalidades do OsmAnd Cloud. |
 
 ### Notas Importantes {#important-notes}
@@ -64,7 +64,7 @@ Na lista, há informações sobre os preços do produto OsmAnd para as regiões 
 :::
 
 
-|    | OsmAnd Gratuito   | [Maps+](#install-osmand-ios) Na Aplicação | [Maps+](#install-osmand-ios) Assinatura | [OsmAnd Pro](#install-osmand-ios) |
+|    | OsmAnd Gratuito   | [Maps+](#install-osmand-ios) No Aplicativo | [Maps+](#install-osmand-ios) Assinatura | [OsmAnd Pro](#install-osmand-ios) |
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
 | **Tipo de Compra** | **Gratuito** | **Compra Única** (Vitalícia) | **Assinatura** (12 Meses) | **Assinatura** (1 Mês / 12 Meses) |
@@ -88,7 +88,7 @@ Na lista, há informações sobre os preços do produto OsmAnd para as regiões 
 
 ### Funcionalidades Gratuitas e Pagas {#free-and-paid-features}
 
-|  | OsmAnd Gratuito | [OsmAnd Maps+](#install-osmand-ios)<br/>(na&#8209;aplicação & assinatura) | [OsmAnd Pro](#install-osmand-ios) |
+|  | OsmAnd Gratuito | [OsmAnd Maps+](#install-osmand-ios)<br/>(no&#8209;aplicativo & assinatura) | [OsmAnd Pro](#install-osmand-ios) |
 | :------ | :------------- | :------------------ | :------------------ |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg)  |  ![Pro](@site/static/img/svg/pro_icon.svg) |
 |  |  |  |  |
@@ -98,7 +98,6 @@ Na lista, há informações sobre os preços do produto OsmAnd para as regiões 
 | [Transferências de mapas](../start-with/download-maps.md) |  <details><summary>**5 transferências de mapas** <br /> (a atualização do mapa conta como transferência):</summary> <br /> - A transferência ou atualização do mapa significa apenas a transferência-atualização de um mapa de país (região).<br /> - O **mapa de visão geral do mundo**, a **correção de altitude do mundo**, as **fontes do mapa** e os **avisos de voz** não são contados como 5 possibilidades de transferência.</details> | ✔ | ✔ |
 | [Atualizações mensais de mapas](../personal/maps-resources.md#updates-menu) |  <details><summary>**Uma vez por mês** <br /> (com 2 dias de atraso):</summary> * limitado a 5 transferências (a atualização do mapa conta como transferência) </details> |  ✔ | ✔ |
 | [Atualizações horárias de mapas](../personal/maps-resources.md#live-updates)<br/>Atualizações em tempo real (1 hora de atraso) - [**](#-map-updates) | **-** | **-**| ✔ |
-| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [Relevo 3D](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Dados de topografia](../plugins/topography.md#overview)<br/>(Curvas de nível e Terreno) | **-** | ✔ | ✔ |
 | [Grelha de Coordenadas — Personalização de Cor](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -110,7 +109,9 @@ Na lista, há informações sobre os preços do produto OsmAnd para as regiões 
 | [Plugin de Astronomia](../plugins/astronomy.md) — [Planejamento de Observação](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Plugin de Astronomia](../plugins/astronomy.md) — [Modo AR Interativo](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Plugin de Astronomia](../plugins/astronomy.md) — [Mapa do Céu Offline](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
+| [Cor de fundo personalizada dos widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Navegação offline e online](../navigation/index.md)<br/>com direções passo a passo | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Pesquisa instantânea offline](../search/index.md) | ✔ | ✔ | ✔ |
 | [Gravação de viagem](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Exportar trilhos GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |
@@ -123,7 +124,7 @@ Na lista, há informações sobre os preços do produto OsmAnd para as regiões 
 | [Pontos favoritos](../map/point-layers-on-map.md)<br/>marcadores e pontos de passagem | ✔ | ✔ | ✔ |
 | [Pontos de áudio/imagem/vídeo](../plugins/audio-video-notes.md) | ✔ | ✔ | ✔ |
 | [OsmAnd Online GPS Tracker](../plugins/osmand-tracker.md) | ✔ | ✔ | ✔ |
-| [Exportar/importar perfil da aplicação](../personal/profiles.md#actions) | ✔ | ✔ | ✔ |
+| [Exportar/importar perfil do aplicativo](../personal/profiles.md#actions) | ✔ | ✔ | ✔ |
 
 #### ** Atualizações de mapas {#-map-updates}
 
@@ -142,7 +143,7 @@ Atualmente, a assinatura Pro tem as seguintes funcionalidades:
 | [Widgets de Altitude - Elevação: Centro do Mapa](../widgets/info-widgets.md#elevation-map-center) | Permite saber a elevação do centro do mapa atual acima do nível do mar.  |
 | [Ao Vivo](../personal/maps-resources.md#live-updates) | As atualizações dos mapas OsmAnd a cada 15 minutos após a melhoria do [OpenStreetMap](https://www.openstreetmap.org/). |
 | [Plugin Meteorológico](../plugins/weather.md) | Previsão horária de 24h para 7 dias no mapa. |
-| [Plugin de Métricas do Veículo (OBD-II)](../plugins/vehicle-metrics.md) | Permite conectar um scanner OBD-II para exibir dados detalhados do veículo na aplicação OsmAnd e armazenar as informações em registros de trilhos. As informações de velocidade do veículo e velocidade do motor estão disponíveis para o OsmAnd gratuito.  |
+| [Plugin de Métricas do Veículo (OBD-II)](../plugins/vehicle-metrics.md) | Permite conectar um scanner OBD-II para exibir dados detalhados do veículo no aplicativo OsmAnd e armazenar as informações em registros de trilhos. As informações de velocidade do veículo e velocidade do motor estão disponíveis para o OsmAnd gratuito.  |
 | [Personalizar linha de rota](../navigation/guidance/map-during-navigation.md#route-line-appearance) | Alterar a cor e a largura da linha de rota durante a navegação. |
 | [Modificar Esquema de Cores](../../user/plugins/topography.md#modify-color-scheme) | Permite personalizar a aparência do mapa selecionando ou importando paletas de cores. Você pode editar esquemas incorporados ou usar os seus próprios arquivos de paleta para personalizar as cores do mapa e da rota. |
 | [Criar paletas personalizadas](../../user/map/tracks/appearance.md#color-palette-editor) | Permite criar e editar paletas de gradiente para colorir trilhos usando valores Relativos ou Fixos. Você pode definir passos de cor, atribuir valores e personalizar como os dados (como velocidade ou altitude) são exibidos ao longo do trilho. |
@@ -167,7 +168,7 @@ or
 
 ### Compra do Maps+ {#maps-purchase}
 
-![Maps+](@site/static/img/svg/osmand_maps_plus.svg) Plano de assinatura / na aplicação *Maps+*. Aqui você pode escolher [assinatura anual](#prices) ou [pagamento único](#prices):
+![Maps+](@site/static/img/svg/osmand_maps_plus.svg) Plano de assinatura / no aplicativo *Maps+*. Aqui você pode escolher [assinatura anual](#prices) ou [pagamento único](#prices):
 
 *<Translate ios="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Tocar na lista de funcionalidades do Maps+ → Continuar com Maps+*
 
@@ -185,7 +186,7 @@ O usuário pode controlar todas as compras e assinaturas a partir da [conta Appl
 
 Use o mesmo ID Apple para restaurar as suas compras.
 
-- Faça login na mesma conta da Apple App Store que usou para comprar as compras na aplicação (assinaturas) do OsmAnd Maps.
+- Faça login na mesma conta da Apple App Store que usou para comprar as compras no aplicativo (assinaturas) do OsmAnd Maps.
 - Instale o [OsmAnd Maps na Apple App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257).
 - Abra o OsmAnd Maps com uma conexão ativa à Internet.
 - Para restaurar as compras, siga estes passos: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,purchases,restore_purchases"/>* e no topo da tela deverá aparecer que o Maps+(Pro, Live) está ativado.

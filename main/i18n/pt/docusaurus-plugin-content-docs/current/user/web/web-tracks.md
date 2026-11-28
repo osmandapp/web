@@ -129,5 +129,5 @@ Os seguintes recursos estão disponíveis após escolher uma trilha do Cloud:
 ## Artigos Relacionados {#related-articles}
 
 - [Gerenciar Trilhas](../personal/tracks/manage-tracks.md)
-- [Analisador de Trilhas](../web/web-tracks-analyzer.md)
+- [Analisador de trilhas](../web/web-tracks-analyzer.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)

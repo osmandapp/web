@@ -1,5 +1,5 @@
 ---
-source-hash: 4f5964f36ea6b0dd1490891fdde35c556566e85e11c870554eef0d3b298f2317
+source-hash: f8670339cfccb0d19b9c0a4cfd6784df8ae5a2d73ff489f654522447fd5c3ae1
 sidebar_position: 3
 title: Compras na Web
 ---

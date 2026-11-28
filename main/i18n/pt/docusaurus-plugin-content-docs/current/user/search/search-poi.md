@@ -1,5 +1,5 @@
 ---
-source-hash: 97f2c33a4074c4cc756ff122bf583a92e9a6275e2f47dd97dda9ca19c19cf16f
+source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
 sidebar_position: 4
 title: Pesquisar POI
 ---
@@ -152,9 +152,9 @@ Este local pode aparecer ao pesquisar por:
 
 A ferramenta **Pesquisar por Categorias** permite a você encontrar rapidamente objetos, locais e rotas classificadas em diferentes categorias. 
 
-As categorias de POI no OsmAnd se baseiam em etiquetas do OpenStreetMap. Alguns locais podem aparecer numa categoria mais geral se um tipo mais específico não estiver disponível nos dados do mapa (por exemplo, uma igreja pode aparecer sob `Place of worship`).
+As categorias de POI no OsmAnd se baseiam em etiquetas do OpenStreetMap. Alguns locais podem aparecer numa categoria mais geral se um tipo mais específico não estiver disponível nos dados do mapa (por exemplo, uma igreja pode aparecer sob `Place of worship`). Escritórios de um tipo que o OsmAnd não reconhece aparecem sob `Company`.
 
-Cada categoria tem um conjunto único de características, e esta ferramenta tem filtros que permitem a você refinar os resultados da pesquisa selecionando diferentes valores para características adicionais.
+Cada categoria tem um conjunto único de características, e esta ferramenta tem filtros que permitem a você refinar os resultados da pesquisa selecionando diferentes valores para características adicionais. Você também pode encontrar lugares por uma característica: digite o nome dela na barra de pesquisa, por exemplo, `Smoking`, e selecione a categoria sugerida para ver os lugares onde essa característica está disponível.
 
 Como funciona:
 
@@ -183,13 +183,13 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 
 <TabItem value="android" label="Android">
 
-![Pesquisar POI Android](@site/static/img/search/search_poi_filter_andr.png)
+![Pesquisar POI Android](@site/static/img/search/search_poi_filter_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Pesquisar POI iOS](@site/static/img/search/search_poi_filter_ios.png)
+![Pesquisar POI iOS](@site/static/img/search/search_poi_filter_ios.webp)
 
 </TabItem>
 
@@ -202,6 +202,11 @@ Com a função **Filtro**, você pode selecionar as características necessária
 - No filtro, selecione o tipo de características.
 
 ![Pesquisar POI Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
+
+As características são exibidas no filtro de duas maneiras:
+
+- *Característica com um valor* — um interruptor, por exemplo, *Bicicleta*. Ative-o para mostrar apenas os lugares que têm essa característica.
+- *Característica com vários valores* — um grupo com o nome da característica como cabeçalho. Expanda-o e selecione os valores de que você precisa, por exemplo, *Acesso para caravanas* → *Designado*, *Sim*.
 
 Um filtro pode consistir em um número considerável de itens, cuja presença depende da categoria selecionada. Cada categoria tem um número de filtros específicos para ela, organizados em pastas por tipo. Existem um total de *21 categorias padrão*. Elas estão listadas aqui:
 
@@ -379,10 +384,9 @@ Para criar filtros personalizados para encontrar locais no mapa, selecione categ
 
 1. **<Translate android="true" ids="amenity_type_administrative"/>**. Inclui 25 tipos: *Loteamentos, Atol, Bairro, Cidade, Bloco de cidade, País, Tribunal, Alfândega, Escritório diplomático, Quinta, Governo, Aldeia, Ilha, Ilhéu, Habitação isolada, Localidade, Bairro, Polícia, Prisão, Quarteirão, Área residencial, Subúrbio, Vila, Câmara Municipal, Aldeia*.  
 
-2. **Natal**. Inclui 5 tipos de filtros:  
-    *Evento de Natal, Mercado de Natal, Pirâmida de Natal, Loja de Natal, Árvore de Natal*.
+2. **Natal**. Inclui 5 tipos de filtros: *Evento de Natal, Mercado de Natal, Pirâmida de Natal, Loja de Natal, Árvore de Natal*.
 
-3. **<Translate android="true" ids="amenity_type_education"/>**. Inclui 16 tipos: *Loteamentos, Atol, Bairro, Cidade, Bloco de cidade, País, Tribunal, Alfândega, Escritório diplomático, Quinta, Governo, Aldeia, Ilha, Ilhéu, Habitação isolada, Localidade, Bairro, Polícia, Prisão, Quarteirão, Área residencial, Subúrbio, Vila, Câmara Municipal, Aldeia*.  
+3. **<Translate android="true" ids="amenity_type_education"/>**. Inclui 18 tipos: *Treinamento de animais, Creche, Faculdade, Escola de dança, Dojo, Local de treinamento de motoristas, Autoescola, Instituição de ensino, Jardim de infância, Escola de idiomas, Biblioteca, Parada de biblioteca móvel, Escola de música, Escola, Moradia estudantil, Instalação de treinamento, Escola de reforço, Universidade*.  
 
 4. **<Translate android="true" ids="amenity_type_emergency"/>**. Inclui 26 tipos de filtros.  
 

@@ -74,7 +74,7 @@ O perfil padrão *Navegar no mapa* não tem configurações de navegação.
 A navegação é uma parte importante de uma viagem, e escolher *o tipo certo* de navegação pode tornar a sua viagem muito mais fácil. O tipo de navegação que escolher pode depender de como você viaja e se tem uma conexão com a internet.  
 
 - **Navegação online**
-Utiliza principalmente um sistema de rotas especial ou um website que permite à aplicação OsmAnd traçar uma rota com base em informações atuais e outros fatores. Você pode ler sobre como escolher a melhor rota online no artigo [Rotas online](../routing/online-routing.md). Este tipo de navegação está disponível apenas para a *versão Android* da aplicação.  
+Utiliza principalmente um sistema de rotas especial ou um website que permite ao aplicativo OsmAnd traçar uma rota com base em informações atuais e outros fatores. Você pode ler sobre como escolher a melhor rota online no artigo [Rotas online](../routing/online-routing.md). Este tipo de navegação está disponível apenas para a *versão Android* do aplicativo.  
 
 - **Navegação offline**
 Não requer acesso à internet e oferece uma seleção mais ampla de [tipos de navegação](../routing/osmand-routing.md#routing-types) que podem ser usados para calcular uma rota. Entre eles estão *bicicleta, barco, carro, a pé, esqui* e *linha reta*. Atualmente, existem 13 tipos básicos de rotas, bem como um tipo de rota externa [BRouter](../routing/brouter.md) que oferece oportunidades adicionais de rotas.  
@@ -100,7 +100,7 @@ O tipo de navegação determina quais as regras usadas para calcular rotas. Se v
 
 </Tabs>  
 
-**<Translate android="true" ids="route_parameters"/>** são configurações que determinam como a aplicação irá calcular uma rota para chegar a um destino, considerando fatores como o tipo de transporte, prioridades de rota, condições da rota, complexidade da rota e preferências do usuário.  
+**<Translate android="true" ids="route_parameters"/>** são configurações que determinam como o aplicativo irá calcular uma rota para chegar a um destino, considerando fatores como o tipo de transporte, prioridades de rota, condições da rota, complexidade da rota e preferências do usuário.  
 
 Para cada [perfil](../../personal/global-settings.md#default-profile), exceto para *Navegar no Mapa*, o OsmAnd seleciona por padrão o [tipo de navegação](#navigation-type) ideal e os [parâmetros de rota](../routing/osmand-routing.md#routing-types) relevantes. No entanto, você pode escolher qualquer tipo que deseje e alterar os parâmetros dependendo das suas preferências e das condições externas da próxima viagem.  
 
@@ -142,7 +142,7 @@ O parâmetro **Recálculo de Rota** altera automaticamente a rota calculada quan
 
 <TabItem value="android" label="Android">
 
-Vá para: *Menu → Configurações → perfil da aplicação → Configurações de navegação → Parâmetros da rota → Desenvolvimento*
+Vá para: *Menu → Configurações → perfil do aplicativo → Configurações de navegação → Parâmetros da rota → Desenvolvimento*
 
 ![Configurações de Navegação Android](@site/static/img/navigation/navigation_settings_development_1_andr.png)
 
@@ -150,7 +150,7 @@ Vá para: *Menu → Configurações → perfil da aplicação → Configuraçõe
 
 <TabItem value="ios" label="iOS">
 
-Vá para: *Menu → Configurações → perfil da aplicação → Configurações de navegação → Parâmetros da rota → Desenvolvimento*
+Vá para: *Menu → Configurações → perfil do aplicativo → Configurações de navegação → Parâmetros da rota → Desenvolvimento*
 
 ![Configurações de Navegação iOS](@site/static/img/navigation/navigation_settings_development_1_ios.png)
 
@@ -244,11 +244,11 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,
 A configuração de navegação **Alerta na tela** ativa o [**Widget de Alertas**](../../widgets/nav-widgets.md#alert-widget). *Detalhes:*
 
 - Ao se aproximar de um dos obstáculos suportados na estrada, as notificações aparecem no canto inferior esquerdo do mapa.
-- Se você configurar as [*instruções de voz e texto*](../../navigation/guidance/voice-navigation.md) disponíveis na aplicação OsmAnd, terá uma viagem mais confortável e segura.
+- Se você configurar as [*instruções de voz e texto*](../../navigation/guidance/voice-navigation.md) disponíveis no aplicativo OsmAnd, terá uma viagem mais confortável e segura.
 - A aparência e o tempo das instruções dependem das suas configurações de velocidade. Você pode encontrá-las [no artigo](../../../technical/algorithms/voice-prompt-triggering.md).  
 - O comportamento dos *Alertas na Tela* também é afetado pela configuração [Mostrar pontos ao longo da rota](../../navigation/guidance/map-during-navigation.md#show-points-along-the-route).
 
-Você pode ***selecionar quais alertas*** deseja ver na tela da aplicação durante a navegação:
+Você pode ***selecionar quais alertas*** deseja ver na tela do aplicativo durante a navegação:
 
 - **Limite de velocidade** ([informação da Wiki OSM](https://wiki.openstreetmap.org/wiki/Speed_limits)). Na configuração de alertas na tela, o *Limite de velocidade* é exibido apenas na tela com *Avisos de trânsito* ativados. Se quiser ver os limites de velocidade durante a navegação sem outros avisos, utilize o [widget](../../widgets/nav-widgets.md#speed-limit).
 - **Avisos de trânsito** ([informação da Wiki OSM](https://wiki.openstreetmap.org/wiki/Key:hazard#Traffic_hazards)). Informações adicionais podem ser encontradas no artigo [Tela do mapa durante a navegação](https://osmand.net/docs/user/navigation/guidance/map-during-navigation/#traffic-warnings).
@@ -332,7 +332,7 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,
 
 </Tabs>  
 
-Para garantir que o OsmAnd calcula a rota mais otimizada, é crucial configurar os parâmetros do seu veículo — incluindo a sua velocidade, dimensões, peso e tipo de combustível — o que permite à aplicação estimar com precisão o tempo de viagem, evitar restrições rodoviárias e monitorar o consumo de combustível, conforme explicado no nosso guia completo sobre [Parâmetros do Veículo](./vehicle-parameters.md).
+Para garantir que o OsmAnd calcula a rota mais otimizada, é crucial configurar os parâmetros do seu veículo — incluindo a sua velocidade, dimensões, peso e tipo de combustível — o que permite ao aplicativo estimar com precisão o tempo de viagem, evitar restrições rodoviárias e monitorar o consumo de combustível, conforme explicado no nosso guia completo sobre [Parâmetros do Veículo](./vehicle-parameters.md).
 
 
 ## Orientação Detalhada da Trilha {#detailed-track-guidance}

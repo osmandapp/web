@@ -1,5 +1,5 @@
 ---
-source-hash: 0ff7364a256b1982c1f9ac7f66d9ab349e65572382849506fac7f1774a3047d0
+source-hash: ff258064d779b26129f3ed54a6c4982b439d96449a0d7c6d702aefdfb1ea57ae
 sidebar_position: 8
 title: Locais Populares
 ---
@@ -175,7 +175,7 @@ Tocar em um POI no mapa abre o [menu de contexto do POI](./map-context-menu.md),
 
 </Tabs>
 
-Esta é uma seção dentro do [menu de contexto do POI](./map-context-menu.md) que exibe uma prévia da foto do Local Popular (Wikipedia) selecionado. Você pode rolar horizontalmente para navegar pelas fotos disponíveis ou tocar em qualquer imagem para abri-la no [modo de tela cheia](#gallery).
+Esta é uma seção dentro do [menu de contexto do POI](./map-context-menu.md) que exibe uma prévia da foto do Local Popular (Wikipedia) selecionado e fotos vinculadas ao POI no OpenStreetMap. Uma foto da tag [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) do POI é mostrada primeiro, mesmo quando o [plugin Mapillary](../plugins/mapillary.md) está desativado. No Android, as fotos da tag [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) vêm em seguida, então a ordem é Mapillary, Panoramax, Wikimedia. Você pode rolar horizontalmente para navegar pelas fotos disponíveis ou tocar em qualquer imagem para abri-la no [modo de tela cheia](#gallery).
 
 As imagens visualizadas online são armazenadas em cache automaticamente para acesso offline. As fotos em cache exibem um pequeno selo offline no canto. A grade de visualização se adapta ao tamanho da tela no iPadOS e macOS, garantindo um layout confortável de imagens em telas maiores. O OsmAnd também evita acionar solicitações de rede repetidas quando a seção Fotos Online é fechada e cancela solicitações anteriores ao alternar rapidamente entre diferentes POIs.
 
@@ -209,12 +209,12 @@ Você também pode realizar as seguintes ações em cada foto:
   Compartilhe a imagem selecionada usando qualquer aplicativo compatível instalado em seu dispositivo (por exemplo, mensagens, e-mail ou mídia social). O conteúdo compartilhado inclui a imagem e seu link de origem (se disponível).
 
 - **Detalhes**  
-  Abra uma visualização detalhada mostrando metadados sobre a imagem, incluindo: *Descrição (texto completo)*, *Nome*, *Data de adição*, *Autor*, *Licença*, *Fonte* e *Link direto*.
+  Abra uma visualização detalhada mostrando metadados sobre a imagem, incluindo: *Descrição (texto completo)*, *Nome*, *Data de adição*, *Autor*, *Licença*, *Fonte* e *Link direto*. No Android, as fotos do Mapillary mostram *Autor*, *Adicionada* (a data da captura), *Fonte*, *Licença* e um *Link* para a página da foto no [Mapillary](https://www.mapillary.com/).
 
   **Nota:** O idioma da descrição depende do idioma de exibição do aplicativo. Se a descrição no idioma selecionado não estiver disponível, o OsmAnd exibe a versão em inglês ou a primeira tradução disponível.
 
 - **Abrir no navegador**  
-  Inicie a página de origem da imagem (geralmente no [Wikimedia Commons](https://commons.wikimedia.org/)) em seu navegador padrão. Isso permite que você visualize a imagem completa, informações de licenciamento e conteúdo relacionado.
+  Inicie a página de origem da imagem (geralmente no [Wikimedia Commons](https://commons.wikimedia.org/), ou a página do visualizador de fotos para fotos do Mapillary) em seu navegador padrão. Isso permite que você visualize a imagem completa, informações de licenciamento e conteúdo relacionado.
 
 - **Baixar**  
   Salve a imagem no armazenamento do seu dispositivo. A imagem baixada pode ser encontrada na pasta de Downloads padrão do seu dispositivo e acessada offline.

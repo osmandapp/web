@@ -1,5 +1,5 @@
 ---
-source-hash: 0c391d35a3129ebecc88e3b06164672e3d2eb1e956124269d90ae604b5ee4b32
+source-hash: 2a64e0aeff55cd96db9ba2213903853f49b98bb5accbd0b25bd10e61fe1c29aa
 sidebar_position: 1
 title:  Planejar uma Rota
 ---
@@ -17,21 +17,27 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Visão Geral {#overview}
 
-A ferramenta **Planejar uma rota** (*Menu → Planejar uma rota*) é um recurso poderoso do aplicativo OsmAnd que permite [criar novas rotas](#create-new-route) como trilhas GPX, [editar e adicionar novos segmentos](#segments) a trilhas já salvas, [medir distâncias](#distance-measurement) no mapa e [anexar segmentos de trilha](#attach-track-to-roads) à estrada mais próxima disponível usando diferentes perfis de navegação. O recurso foi projetado para funcionar no *modo offline*.
-
-Uma rota consiste em um conjunto de segmentos entre pontos especificados. Os segmentos podem ser linhas retas ou rotas adaptadas ao perfil selecionado. A rota pode ser salva como GPX para posterior importação, edição e [navegação](../navigation/setup/gpx-navigation.md).
-
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
 ![Planejar uma rota android](@site/static/img/plan-route/plan_route_overview_andr.png)
 
+A ferramenta **Planejar uma rota** (*Menu → Planejar uma rota*) é um recurso poderoso do aplicativo OsmAnd que permite [criar novas rotas](#create-new-route) como trilhas GPX, [editar e adicionar novos segmentos](#segments) a trilhas já salvas, [medir distâncias](#distance-measurement) no mapa e [anexar segmentos de trilha](#attach-track-to-roads) à estrada mais próxima disponível usando diferentes perfis de navegação. O recurso foi projetado para funcionar no *modo offline*.
+
+Uma rota consiste em um conjunto de segmentos entre pontos especificados. Os segmentos podem ser linhas retas ou rotas adaptadas ao perfil selecionado. A rota pode ser salva como GPX para posterior importação, edição e [navegação](../navigation/setup/gpx-navigation.md).
+
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
 ![Planejar uma rota ios](@site/static/img/plan-route/plan_route_overview_ios.webp)
+
+A ferramenta **Planejar uma rota** (*Menu → Planejar uma rota*) é um recurso poderoso do aplicativo OsmAnd que permite [criar novas rotas](#create-new-route) como trilhas GPX, [editar e adicionar novos segmentos](#segments) a trilhas já salvas, [medir distâncias](#distance-measurement) no mapa e [anexar segmentos de trilha](#attach-track-to-roads) à estrada mais próxima disponível usando diferentes perfis de navegação. O recurso foi projetado para funcionar no *modo offline*.
+
+Uma rota consiste em um conjunto de segmentos entre pontos especificados. Os segmentos podem ser linhas retas ou rotas adaptadas ao perfil selecionado. A rota pode ser salva como GPX para posterior importação, edição e [navegação](../navigation/setup/gpx-navigation.md).
+
+**Nota:** No iPad e no Mac, e no iPhone na orientação paisagem, o painel *Planejar uma rota* abre no lado esquerdo da tela, em altura total, e os botões *+ POI*, *Desfazer*, *Refazer* e *Route +* ficam no mapa. No iPhone na orientação retrato e em janelas estreitas do iPad, como Split View ou Slide Over, o painel abre na parte inferior da tela.
 
 </TabItem>
 
@@ -207,7 +213,7 @@ Você também pode adicionar um ponto diretamente do mapa tocando em um POI ou F
 
 ![Planejar uma rota ios](@site/static/img/plan-route/plan_route_points_list_ios.webp)
 
-Para medir uma distância ou planejar uma viagem, adicione pontos na localização do *Ponteiro* um por um e toque no botão *Route +*. Ao acessar a **lista de pontos** abaixo, você pode reordenar pontos, excluir ou acessar um [menu de contexto de ponto](#point-context-menu) específico.
+Para medir uma distância ou planejar uma viagem, adicione pontos na localização do *Ponteiro* um por um e toque no botão *Route +*. Ao acessar a **lista de pontos** no painel *Planejar uma rota*, você pode reordenar pontos, excluir ou acessar um [menu de contexto de ponto](#point-context-menu) específico. Um ponto só pode ser arrastado dentro da sua [seção](#multimodal-routes), ou seja, entre os pontos alcançados com o mesmo tipo de rota.
 
 </TabItem>
 
@@ -308,11 +314,11 @@ Na aba Rota, cada segmento é exibido com seu tipo de rota e distância. Quando 
 Você pode gerenciar um segmento usando seu menu de três pontos:
 - **Alterar tipo de rota** — disponível para um segmento com um único tipo de rota. Abre Rota entre pontos, onde você pode selecionar um tipo de rota diferente.
 - **Definir tipo de rota único** — disponível quando um segmento contém várias seções com tipos de rota diferentes. Abre Rota entre pontos, onde você pode aplicar um tipo de rota ao segmento. Todo o segmento é recalculado usando o tipo de roteamento selecionado.
-- **Ordenar** — reordena os pontos de rota manualmente ou usa Ordenar porta a porta para reordená-los minimizando a distância total de viagem.
+- **Ordenar** — reordena os pontos de rota manualmente ou usa Ordenar porta a porta para reordená-los minimizando a distância total de viagem. Em um segmento com várias seções, os pontos são ordenados dentro de cada seção.
 - **Salvar como…** — salva o segmento como um arquivo separado.
 - **Excluir segmento** — exclui o segmento.
 
-Para criar um novo segmento desconectado, toque em *Iniciar novo segmento* na parte inferior da aba Rota. Para continuar o segmento atual com um tipo de roteamento diferente, toque em *Continuar com um tipo diferente* abaixo do último segmento e, em seguida, selecione um tipo de roteamento para a próxima seção.
+Para criar um novo segmento desconectado, toque em *Iniciar novo segmento* na parte inferior da aba Rota. Para continuar o segmento atual com um tipo de roteamento diferente, toque em *Continuar com um tipo diferente* abaixo do último segmento e, em seguida, selecione um tipo de roteamento para a próxima seção. O tipo selecionado é exibido nesta linha como *Next: …*, e a nova seção começa com o próximo ponto que você adicionar.
 
 Um segmento pode ser dividido em [seções](#multimodal-routes) quando tipos de rota diferentes são usados para diferentes partes do segmento. Cada seção exibe seu tipo de rota e distância.
 

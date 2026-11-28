@@ -1,5 +1,5 @@
 ---
-source-hash: 4cb2ed2e64ad67932de85f92c1b0ee0610ca8ce9b931abadf70fab7f4c01d2b9
+source-hash: d675bf78b7d5f02b9e16ef27beaba0dfa88409214edd570ed49a75ad00bd2d71
 sidebar_position: 19
 title: Tempo
 ---
@@ -139,7 +139,7 @@ Vá para: *Plugin ativado → <Translate ios="true" ids="shared_string_menu,conf
 
 Para exibir camadas meteorológicas na tela do mapa do OsmAnd, você precisa usar o *menu Configurar Mapa*. Vá para o menu, encontre o item *Tempo* na lista (disponível apenas quando o plugin está ativado) e toque nele.  
 
-Neste menu, você pode alterar a **visibilidade** e as [configurações](#weather-settings) para cada camada, selecionar o tipo de linhas de contorno e baixar a [previsão do tempo offline de 7 dias](#offline-forecast) (*disponível apenas para Android aqui*).
+Neste menu, você pode alterar a **visibilidade** e as [configurações](#weather-settings) para cada camada, selecionar o tipo de linhas de contorno e baixar a [previsão do tempo offline de 7 dias](#offline-forecast) (*disponível apenas para Android aqui*). Com 0% de visibilidade, a camada fica oculta; com 100%, fica totalmente visível.
 
 
 ### Configurações de Tempo {#weather-settings}
@@ -168,7 +168,7 @@ Neste menu, você pode alterar a **visibilidade** e as [configurações](#weathe
 É importante decidir em quais unidades de medida é conveniente para você ver os [dados meteorológicos](#weather-layers) no mapa e na seção [Widgets de Tempo](#weather-widgets) da tela. Você pode escolher as unidades de medida apropriadas para cada parâmetro. Você também pode usar os valores padrão — no iOS para todos os parâmetros, no Android somente para temperatura. A unidade de temperatura é selecionada em: *Menu → Perfil → Configurações gerais → Unidades e formatos → Temperatura*. Na versão iOS do aplicativo OsmAnd, você também pode ativar a opção de previsão offline para evitar o uso de dados móveis durante a viagem.  
 
 :::note
-Na versão iOS do OsmAnd, você pode alterar as unidades de medida e o nível de transparência no menu que se abre após um toque longo no ícone da camada de mapa desejada.  
+Na versão iOS do OsmAnd, você pode alterar as unidades de medida e o nível de visibilidade no menu que se abre após um toque longo no ícone da camada de mapa desejada.  
 :::
 
 ### Camadas de Tempo {#weather-layers}

@@ -1,5 +1,5 @@
 ---
-source-hash: c07d2e93086e78f1bbd8bfeef486d35d111d3a7a1584a0d958e67bda2131fdaa
+source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
 sidebar_position: 3
 title:  Configurações Globais
 ---
@@ -208,7 +208,7 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,
 
 </Tabs>
 
-A configuração **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) ou **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) permite que você escolha se deseja fornecer dados anônimos sobre *Mapas Baixados* e *Telas Visitadas* (*Android*).  
+A configuração **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) ou **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) permite que você escolha se deseja fornecer dados anônimos sobre *Mapas Baixados* e *Telas Visitadas* (*Android*). No iOS, essa configuração também controla se o aplicativo envia informações sobre a campanha do Apple Ads que levou à instalação do aplicativo.  
 
 :::note
 Dados sobre sua localização ou os locais que você visualiza no mapa não são coletados.
@@ -226,7 +226,8 @@ Um **UUID** (*Identificador Único de Usuário*) é gerado para cada instalaçã
 
 - Um UUID aleatório é usado para baixar mapas offline dos servidores OsmAnd para controlar o uso racional dos recursos do servidor, prever o uso de tráfego e fornecer relatórios mensais gerais sobre downloads de mapas.
 - O UUID muda a cada 3 meses.  
-- A partir da versão 4.3 do OsmAnd, você pode desativar a coleta de dados do usuário ao usar o aplicativo OsmAnd. Então o UUID não será enviado com nenhuma solicitação de download.  
+- A partir da versão 4.3 do OsmAnd, você pode desativar a coleta de dados do usuário ao usar o aplicativo OsmAnd. Então o UUID não será enviado com nenhuma solicitação de download.
+- Para instalações do Google Play, o aplicativo também envia a campanha publicitária que levou à instalação (origem, meio e nome da campanha, e se a instalação veio de um clique em anúncio) junto com as solicitações de verificação de atualizações e de compra. Quando o envio do UUID está desativado, essas informações não são lidas nem enviadas.
 - Você pode ler mais informações nos [Termos de Uso (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier).
 
 

@@ -16,14 +16,14 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 ## Explorar o OsmAnd {#explore-osmand}
 
-O OsmAnd é uma aplicação poderosa com uma vasta base de usuários e, para além da sua documentação oficial, existem inúmeros recursos criados pela comunidade.  
+O OsmAnd é um aplicativo poderoso com uma vasta base de usuários e, além da sua documentação oficial, existem inúmeros recursos criados pela comunidade.  
 
 Este artigo reúne links para manuais de usuário personalizados, grupos de redes sociais, plugins, estilos de mapa e muito mais. Explore estes recursos para expandir o seu conhecimento, personalizar a sua experiência OsmAnd e conectar-se com outros usuários.
 
 
 ## Grupos de Redes Sociais {#social-media-groups}
 
-Para se conectar com outros usuários do OsmAnd, fazer perguntas e compartilhar a sua experiência, junte-se a um dos muitos grupos de redes sociais dedicados à aplicação. Estes grupos são comunidades vibrantes onde os usuários podem trocar dicas, discutir funcionalidades e procurar aconselhamento.
+Para se conectar com outros usuários do OsmAnd, fazer perguntas e compartilhar a sua experiência, junte-se a um dos muitos grupos de redes sociais dedicados ao aplicativo. Estes grupos são comunidades vibrantes onde os usuários podem trocar dicas, discutir funcionalidades e procurar aconselhamento.
 
 | Plataforma | Nome do Grupo | Descrição | Link |
 | :-- | :-- | :-- | :-- |
@@ -63,7 +63,7 @@ A lista abaixo fornece conversores para vários tipos de dados suportados pelo O
 
 A documentação oficial do OsmAnd é completa, mas a comunidade também produziu uma série de manuais personalizados para ajudar os usuários com funcionalidades e casos de uso específicos.  
 
-Estes manuais, disponíveis em vários idiomas, muitas vezes fornecem informações únicas, dicas e truques que podem não estar cobertos nos guias oficiais. Estes recursos são adições convenientes ao [Guia do Usuário do OsmAnd](https://osmand.net/docs/user/), oferecendo mais informações sobre as funcionalidades da aplicação.
+Estes manuais, disponíveis em vários idiomas, muitas vezes fornecem informações únicas, dicas e truques que podem não estar cobertos nos guias oficiais. Estes recursos são adições convenientes ao [Guia do Usuário do OsmAnd](https://osmand.net/docs/user/), oferecendo mais informações sobre as funcionalidades do aplicativo.
 
 | Idioma | Descrição | Link |
 | :-- | :-- | :-- |

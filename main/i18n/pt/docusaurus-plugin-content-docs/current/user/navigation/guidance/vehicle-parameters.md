@@ -1,5 +1,5 @@
 ---
-source-hash: 6ab59e8a8e177b3e1c1a06bbd48f1c4d1199ad73025623d89aee58bf02fe8195
+source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
 sidebar_position: 4
 title: Parâmetros do veículo
 ---
@@ -24,7 +24,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
-![Configurações de Navegação Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_1_andr.png)
+![Configurações de Navegação Android](@site/static/img/navigation/vehicle-parameters_andr.webp)
 
 </TabItem>
 
@@ -40,7 +40,7 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,
 
 Para um cálculo de rota ideal no OsmAnd, você deve considerar os seguintes parâmetros do veículo:
 
-1. Defina a [*Velocidade Padrão* ou *Velocidades da Estrada*](#road-speeds), como a [velocidade mínima e máxima](#road-speeds) do veículo. Isso ajudará o aplicativo a determinar o tempo necessário para completar a rota e permitirá que ele escolha a melhor rota, considerando os limites de velocidade em diferentes segmentos da estrada.
+1. Defina a [*Velocidade padrão*](#default-speed) e a [*Faixa de velocidade*](#speed-range) — a velocidade mínima e máxima do veículo. Isso ajudará o aplicativo a determinar o tempo necessário para completar a rota e permitirá que ele escolha a melhor rota, considerando os limites de velocidade em diferentes segmentos da estrada.
 2. Especifique o [*tipo*](#fuel-used-by-motor) de combustível usado pelo motor. Isso permitirá que o aplicativo estime as emissões de CO2.
 3. Insira a [*capacidade do seu tanque*](#fuel-tank-capacity) para rastrear com precisão o seu nível de combustível e consumo.
 4. Defina os [*parâmetros de tamanho e peso*](#size-parameters) do seu veículo, o que pode ajudar o aplicativo a calcular a rota ideal e evitar obstáculos na estrada devido a restrições.
@@ -179,7 +179,18 @@ A configuração **Capacidade do tanque de combustível** está disponível apen
 
 <TabItem value="android" label="Android">
 
-![Configurações de Navegação](@site/static/img/navigation/navigation_settings_speeds_andr.png)
+Vá para: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,vehicle_parameters,travel_speed"/>*
+
+![Velocidade de deslocamento Android](@site/static/img/navigation/navigation_settings_travel_speed_andr.webp)
+
+A tela *Velocidade de deslocamento* contém as configurações *Velocidade padrão*, *Faixa de velocidade* e *Horário estimado de chegada* do perfil. As alterações são salvas imediatamente. O botão *Redefinir para o padrão* na barra superior restaura os valores padrão de todas as configurações da tela.
+
+A **Velocidade padrão** é a velocidade de movimento padrão para este modo de transporte ([Limites de velocidade padrão](https://wiki.openstreetmap.org/wiki/Default_speed_limits)). Para os perfis *Caminhada*, *Equitação* e *Ciclismo*, em pequenos incrementos equivalentes a 0,1 km/h (mph) ([Unidades e formatos](https://osmand.net/docs/user/personal/profiles#units--formats)), e para os outros perfis, em incrementos equivalentes a 1 km/h (1 mph). É usado:
+- Para estimar o [tempo da rota](../../widgets/nav-widgets.md#time-to-intermediate) quando a velocidade não pode ser determinada a partir das estradas, como [Navegação GPX](../setup/gpx-navigation.md), [Rotas de Esqui](../routing/ski-routing.md), [Rotas de Barco](../routing/boat-navigation.md), [Pedestre](../routing/pedestrian-routing.md) e outros perfis semelhantes.
+- Para determinar quando os [anúncios de voz](../guidance/voice-navigation.md) são ativados.
+- Para determinar o ETA para marcadores de mapa por navegação em linha reta se a velocidade média ainda não foi calculada.
+
+A *Velocidade padrão* só pode ser definida dentro da [*Faixa de velocidade*](#speed-range): quando você reduz a faixa, a *Velocidade padrão* se move junto com ela.
 
 </TabItem>
 
@@ -187,34 +198,39 @@ A configuração **Capacidade do tanque de combustível** está disponível apen
 
 ![Configurações de Navegação](@site/static/img/navigation/navigation_settings_speeds_ios.png)
 
-</TabItem>
-
-</Tabs>  
-
 A **Velocidade padrão** é a velocidade de movimento padrão para este modo de transporte ([Limites de velocidade padrão](https://wiki.openstreetmap.org/wiki/Default_speed_limits)). Para os perfis *Caminhada*, *Equitação* e *Ciclismo*, em pequenos incrementos equivalentes a 0,1 km/h (mph) ([Unidades e formatos](https://osmand.net/docs/user/personal/profiles#units--formats)), e para os outros perfis, em incrementos equivalentes a 1 km/h (1 mph). É usado:
 - Para estimar o [tempo da rota](../../widgets/nav-widgets.md#time-to-intermediate) quando a velocidade não pode ser determinada a partir das estradas, como [Navegação GPX](../setup/gpx-navigation.md), [Rotas de Esqui](../routing/ski-routing.md), [Rotas de Barco](../routing/boat-navigation.md), [Pedestre](../routing/pedestrian-routing.md) e outros perfis semelhantes.
 - Para determinar quando os [anúncios de voz](../guidance/voice-navigation.md) são ativados.
 - Para determinar o ETA para marcadores de mapa por navegação em linha reta se a velocidade média ainda não foi calculada.
 
+</TabItem>
+
+</Tabs>
 
 
- É usado para calcular o tempo de chegada e determinar a rota ideal com base na velocidade de movimento que o aplicativo considera típica. Por exemplo, carro, transporte público, pedestre ou a velocidade que você definiu manualmente.
+### Faixa de Velocidade {#speed-range}
 
+<InfoAndroidOnly />
 
-### Velocidades da Estrada {#road-speeds}
-
-
-![Configurações de Navegação](@site/static/img/navigation/navigation_settings_speeds-r_andr.png)
-
-Para alguns tipos de navegação, a velocidade mínima e máxima permitida pode ser definida. Se for definida, o motor de roteamento assume que o veículo ou modo de transporte não se moverá mais rápido que o limite e não se moverá mais lento que a velocidade mínima. 
+Para alguns tipos de navegação, a velocidade mínima e máxima permitida pode ser definida. Ambos os valores são definidos com um único controle deslizante com duas alças. Se forem definidos, o motor de roteamento assume que o veículo ou modo de transporte não se moverá mais rápido que a velocidade máxima e não se moverá mais lento que a velocidade mínima. A *Faixa de velocidade* é usada tanto para o cálculo da rota quanto para o horário de chegada.
 Por exemplo, permite criar uma rota **eficiente em termos de combustível** onde o consumo de combustível é ideal na **velocidade máxima** definida e o motor encontrará uma rota mais curta, evitando estradas mais longas, mas mais rápidas.
 
-- **Velocidade mínima**  
-    A configuração define a velocidade mínima de condução para todos os tipos de estrada na rota. Aumenta a prioridade para estradas com uma velocidade recomendada inferior à velocidade mínima.  
-- **Velocidade máxima**  
-    A configuração define a velocidade máxima de condução e diminui a prioridade para estradas com uma velocidade possível superior à máxima.
+- **Velocidade mínima** — define a velocidade mínima de condução para todos os tipos de estrada na rota. Aumenta a prioridade para estradas com uma velocidade recomendada inferior à velocidade mínima.
+- **Velocidade máxima** — define a velocidade máxima de condução e diminui a prioridade para estradas com uma velocidade possível superior à máxima.
+
+A *Faixa de velocidade* não está disponível para perfis com roteamento em linha reta, por exemplo, *Aeronave*.
 
 
+### Horário Estimado de Chegada {#estimated-arrival-time}
+
+<InfoAndroidOnly />
+
+As configurações de *Horário estimado de chegada* definem como o OsmAnd calcula o horário de chegada durante a navegação.
+
+- **Adaptar à minha velocidade** — desativado por padrão. Quando a configuração está desativada, o horário de chegada vem da velocidade esperada em cada estrada da rota. Quando está ativada, o OsmAnd divide a distância restante pela sua velocidade média durante o *Intervalo* selecionado. Apenas o movimento durante a navegação é contado, as paradas são ignoradas. Logo após o início da navegação, o horário de chegada combina a estimativa da rota com a sua velocidade média até que você esteja se movendo durante todo o *Intervalo*.
+- **Intervalo** — o período durante o qual sua velocidade média é medida, de 15 segundos a 60 minutos. O valor padrão é 15 minutos. A configuração fica disponível quando *Adaptar à minha velocidade* está ativada.
+
+O horário de chegada adaptado é mostrado nos widgets [*Tempo até o destino*](../../widgets/nav-widgets.md#time-to-destination) e [*Tempo até o intermediário*](../../widgets/nav-widgets.md#time-to-intermediate), na notificação de navegação e no [Android Auto](../auto-car.md). O tempo até a próxima curva e os avisos de voz não são afetados.
 
 
 ## Artigos Relacionados {#related-articles}

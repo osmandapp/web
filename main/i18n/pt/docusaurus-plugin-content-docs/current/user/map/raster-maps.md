@@ -1,5 +1,5 @@
 ---
-source-hash: 043c3d053988abe0ba83e837d783f54de689b5001b7403f71bb4437218bfb9e4
+source-hash: 36e97b90c3769611facb2ea509fb7332fc9cfadf389290599e8b1eb4dd90b35a
 sidebar_position: 7
 title: Mapas Raster (Online / Offline)
 ---
@@ -61,7 +61,7 @@ Você também pode alterar [a fonte principal](#main) dos mapas de mapas vetoria
 - **iOS**. Para *iOS*, este recurso funciona por padrão.
 - **Android**. Para *Android*, para usar mapas raster no OsmAnd, você precisa ativar o [plugin de mapas online](../plugins/online-map.md). Siga estes passos: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_online_maps"/> → &#8942; → <Translate android="true" ids="shared_string_enable"/>*
 
-**[Alterar parâmetros da camada](#layers)**. Para melhorar a visibilidade e a mistura das camadas do mapa raster, você pode ajustar a transparência da camada usando o controle deslizante da tela. Além disso, você pode modificar o estilo do mapa vetorial ocultando polígonos, tornando as camadas de base mais visíveis. Isso é especialmente útil ao visualizar imagens de satélite.
+**[Alterar parâmetros da camada](#layers)**. Para misturar as camadas do mapa raster, você pode ajustar a visibilidade da camada usando o controle deslizante da tela. Além disso, você pode modificar o estilo do mapa vetorial ocultando polígonos, tornando as camadas de base mais visíveis. Isso é especialmente útil ao visualizar imagens de satélite.
 
 
 ## Camadas {#layers}
@@ -84,7 +84,7 @@ Você também pode alterar [a fonte principal](#main) dos mapas de mapas vetoria
 
 No OsmAnd, os mapas raster podem servir como uma fonte de mapa adicional ao lado dos mapas vetoriais padrão, que são otimizados para uso offline.  
 
-Você tem a flexibilidade de adicionar uma ou duas camadas de blocos online para complementar seu mapa base. Isso permite que você visualize até três camadas de mapa simultaneamente em sua tela (mais Terreno). Pense nelas como um bolo: [**Base**](#underlay) (base raster abaixo), [**Principal**](#main) (vetorial ou raster central), [**Sobreposição**](#overlay) (raster acima), com [**Terreno**](#terrain) sombreando tudo. Por exemplo, você pode usar imagens de satélite como Base, o mapa vetorial offline do OsmAnd como camada Principal com transparência aumentada e um mapa de ciclovias como Sobreposição no topo.
+Você tem a flexibilidade de adicionar uma ou duas camadas de blocos online para complementar seu mapa base. Isso permite que você visualize até três camadas de mapa simultaneamente em sua tela (mais Terreno). Pense nelas como um bolo: [**Base**](#underlay) (base raster abaixo), [**Principal**](#main) (vetorial ou raster central), [**Sobreposição**](#overlay) (raster acima), com [**Terreno**](#terrain) sombreando tudo. Por exemplo, você pode usar imagens de satélite como Base, o mapa vetorial offline do OsmAnd como camada Principal com visibilidade reduzida e um mapa de ciclovias como Sobreposição no topo.
 
 >[Mapas vetoriais](./vector-maps.md) estão disponíveis **apenas** na camada [Principal](#main) (e são o padrão lá). Mapas raster podem ser usados em todas as três camadas: Principal, Base e Sobreposição.
 
@@ -92,7 +92,7 @@ Você tem a flexibilidade de adicionar uma ou duas camadas de blocos online para
 
 Se você quiser alternar essas camadas mais rapidamente ([fonte do mapa principal](#main), [Sobreposição](#overlay), [Base](#underlay) e [Terreno](#terrain)), você pode adicionar uma [Ação Rápida (botão personalizado)](../widgets/quick-action.md) à tela do mapa e atribuir as ações de mapa correspondentes a ela.
 
-Você também pode ajustar a transparência do mapa base para misturá-lo com suas camadas. Se necessário, você pode ativar um controle deslizante de transparência na tela principal para ajustes rápidos.
+Você também pode ajustar a visibilidade do mapa base para misturá-lo com suas camadas. Se necessário, você pode ativar um controle deslizante na tela principal para ajustes rápidos.
 
 ### Principal {#main}
 
@@ -126,7 +126,7 @@ Por padrão, o mapa principal está definido para [Mapas vetoriais offline](./ve
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,layer_overlay"/>*  
 
-![Configurar base / sobreposição Android](@site/static/img/plugins/online-maps/overlay-andr.png)  
+![Configurar base / sobreposição Android](@site/static/img/plugins/online-maps/overlay-andr.webp)  
 
 </TabItem>
 
@@ -134,15 +134,15 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,layer
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,map_settings_over"/>*  
 
-![Configurar base / sobreposição iOS](@site/static/img/plugins/online-maps/overlay-ios.png)  
+![Configurar base / sobreposição iOS](@site/static/img/plugins/online-maps/overlay-ios.webp)  
 
 </TabItem>
 
 </Tabs>
 
 1. *Ligar/desligar* a camada de mapa de Sobreposição.
-2. *Transparência da sobreposição* (*Android*)/ *Transparência* do mapa de Sobreposição (*iOS*).
-3. *Mostrar controle deslizante de transparência* (*Android*) / *Mostrar controle deslizante no mapa* (*iOS*). Acesso rápido à configuração de transparência.
+2. *<Translate android="true" ids="overlay_transparency"/>* (*Android*) / *<Translate ios="true" ids="visibility"/>* (*iOS*). Em 0%, o mapa de Sobreposição fica oculto; em 100%, fica totalmente visível.
+3. *<Translate android="true" ids="show_transparency_seekbar"/>* (*Android*) / *<Translate ios="true" ids="map_settings_show_slider_map"/>* (*iOS*). Acesso rápido à configuração de visibilidade.
 4. *Fonte do mapa de sobreposição* (*Android*) / *Camadas disponíveis* (*iOS*). Selecione um mapa de blocos online da lista para adicioná-lo diretamente como sua camada de Sobreposição.
 5. *Mostrar símbolos do mapa* - como texto, sinais de trânsito e outros.  
 6. *Adicionar fonte online* (*iOS*). [Adicionar nova fonte online](#add-new-online-source).
@@ -156,7 +156,7 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,map_setti
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,layer_underlay"/>*  
 
-![Configurar base / sobreposição Android](@site/static/img/plugins/online-maps/underlay-andr.png)
+![Configurar base / sobreposição Android](@site/static/img/plugins/online-maps/underlay-andr.webp)
 
 </TabItem>
 
@@ -164,15 +164,15 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,layer
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,map_settings_under"/>*
 
-![Configurar base / sobreposição iOS](@site/static/img/plugins/online-maps/underlay-ios.png)  
+![Configurar base / sobreposição iOS](@site/static/img/plugins/online-maps/underlay-ios.webp)  
 
 </TabItem>
 
 </Tabs>
 
 1. *Ligar/desligar* o mapa de Base.
-2. *Transparência do mapa base*.
-3. *Mostrar controle deslizante de transparência* (*Android*) / *Mostrar controle deslizante no mapa* (*iOS*). Acesso rápido à configuração de transparência.
+2. *<Translate android="true" ids="map_transparency"/>*. Em 100%, o mapa base fica totalmente visível; em 0%, apenas o mapa de Base é exibido.
+3. *<Translate android="true" ids="show_transparency_seekbar"/>* (*Android*) / *<Translate ios="true" ids="map_settings_show_slider_map"/>* (*iOS*). Acesso rápido à configuração de visibilidade.
 4. *Fonte do mapa de base* (*Android*) / *Camadas disponíveis* (*iOS*). Selecione um mapa de blocos online da lista para adicioná-lo diretamente como sua camada de Base.
 5. *Mostrar/Ocultar polígonos*.
 6. *Adicionar fonte online* (*iOS*). [Adicionar nova fonte online](#add-new-online-source).

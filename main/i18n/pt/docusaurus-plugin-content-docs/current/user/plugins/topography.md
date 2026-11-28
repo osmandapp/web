@@ -1,5 +1,5 @@
 ---
-source-hash: 419b1d3181228e789d47319998bd398df009d2ef58e3e1bfcd5ea61047213c4f
+source-hash: 1dedf30fcafbdd4bf9df2e543bf8db14623c9186c879536ea1c090f7aff4544b
 sidebar_position: 16
 title: Topografia
 ---
@@ -155,7 +155,7 @@ Curvas de nível é um [recurso pago](../purchases/index.md).
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,download_srtm_maps"/>*
 
-![Menu de curvas de nível Android](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_andr.png)
+![Menu de curvas de nível Android](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_andr.webp)
 
 </TabItem>
 
@@ -163,7 +163,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/> → Curvas de Nível*
 
-![Menu de curvas de nível iOS](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_ios.png)
+![Menu de curvas de nível iOS](@site/static/img/plugins/contour-lines/topography_plugin_contour_lines_1_ios.webp)
 
 </TabItem>
 
@@ -185,6 +185,14 @@ Ao usar o [motor de renderização de mapas](../personal/global-settings.md#map-
 - *<Translate android="true" ids="rendering_attr_contourDensity_name"/>*. Seleciona a densidade das curvas de nível (Baixa, Média, Alta). Densidades mais altas podem afetar a velocidade de carregamento.
 - *<Translate android="true" ids="maps_and_resources"/>*. Visualize e baixe mapas de curvas de nível para a região atual e áreas próximas.
 
+**Configurações de rótulos**:
+
+- *<Translate android="true" ids="rendering_attr_contourLabelDirection_name"/>*. Escolha como os números de elevação nas curvas de nível são orientados:
+    - *<Translate android="true" ids="rendering_value_upright_name"/>*. Os números giram com o mapa para que permaneçam legíveis na tela.
+    - *<Translate android="true" ids="rendering_value_uphill_name"/>*. A parte superior de cada número aponta para o terreno mais alto, como nos mapas topográficos em papel. Os números mantêm essa direção quando o mapa gira, então podem aparecer de cabeça para baixo na tela.
+
+Os pequenos traços nas curvas de nível apontam para baixo.
+
 
 ## Terreno {#terrain}
 
@@ -198,7 +206,7 @@ Terreno é um [recurso pago](../purchases/index.md).
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,shared_string_terrain"/>*
 
-![Menu de terreno Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_1_andr.png)  ![Menu de terreno Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_4_andr.png)
+![Menu de terreno Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_1_andr.webp)  ![Menu de terreno Android](@site/static/img/plugins/contour-lines/topography_plugin_terrain_menu_4_andr.webp)
 
 </TabItem>
 
@@ -212,13 +220,14 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plug
 
 </Tabs>  
 
-A opção **Terreno** ativa e permite personalizar três recursos, como *Hillshade*, *Declive* e *Altitude*. No iOS, o menu Visualização também inclui *Sombras do Terreno*, um modo de sombreamento de terreno em tempo real baseado no Relevo 3D.  
+A opção **Terreno** ativa e permite personalizar três recursos, como *Hillshade*, *Declive* e *Altitude*. No iOS, o menu Visualização também inclui [*Sombras do Terreno*](#terrain-shadows), um modo de sombreamento de terreno em tempo real baseado no Relevo 3D.  
 Recursos específicos:  
 
-- Apenas uma opção pode ser ativada ao mesmo tempo, seja Hillshade, Declive, Altitude ou Sombras do Terreno.
+- Apenas uma opção pode ser ativada ao mesmo tempo, seja Hillshade, Declive, Altitude ou Sombras do Terreno (esta última está disponível apenas no iOS).
+- No Android, a tela Terreno também mostra as linhas [Relevo 3D](#3d-relief) e [Edifícios 3D](#3d-buildings), que abrem suas configurações. Essas linhas permanecem visíveis quando o botão Terreno está desativado.
 - Se você não vir nenhuma alteração após baixar e ativar o mapa correspondente, é recomendável reiniciar o aplicativo.
 
-O menu **Terreno** inclui a seleção de [esquema de cores](#default-color-scheme) (**visualização** no iOS) com a opção de [modificá-lo](#modify-color-scheme) (para [assinantes Pro](../../user/purchases/index.md)), a capacidade de alterar a transparência da camada no mapa ([visibilidade](#visibility)) e selecionar o [nível de zoom](#zoom-levels) para sua exibição, informações sobre o tamanho dos [dados em cache](#cache-size) e uma lista de [mapas](../../user/personal/maps-resources.md) necessários para exibir a camada.
+O menu **Terreno** inclui a seleção de [visualização](#default-color-scheme) com a opção de [modificá-lo](#modify-color-scheme) (para [assinantes Pro](../../user/purchases/index.md)), a capacidade de alterar a transparência da camada no mapa ([visibilidade](#visibility)) e selecionar o [nível de zoom](#zoom-levels) para sua exibição, informações sobre o tamanho dos [dados em cache](#cache-size) e uma lista de [mapas](../../user/personal/maps-resources.md) necessários para exibir a camada.
 
 
 ## Camadas de Hillshade, Declive e Altitude {#hillshade-slope-and-altitude-layers}
@@ -274,7 +283,7 @@ Sombras do Terreno requer Relevo 3D e o ativa automaticamente quando selecionado
 
 <TabItem value="android" label="Android">
 
-![Modificar esquema de cores](@site/static/img/plugins/contour-lines/modify_color_scheme_slope_andr_new.png)   ![Modificar esquema de cores](@site/static/img/plugins/contour-lines/modify_color_scheme_2_2_andr_new.png)
+![Modificar esquema de cores](@site/static/img/plugins/contour-lines/modify_color_scheme_slope_andr_new.webp)   ![Modificar esquema de cores](@site/static/img/plugins/contour-lines/modify_color_scheme_2_2_andr_new.png)
 
 </TabItem>
 
@@ -309,7 +318,7 @@ Para personalização avançada de paleta usando arquivos de paleta, consulte o 
 | ------ | ------- |
 | ![Visibilidade](../../../blog/2023-08-28-terrain/img/31.png) | ![Visibilidade](../../../blog/2023-08-28-terrain/img/74.png) |
 
-A função *Visibilidade* é usada para ajustar a transparência das sombras para Hillshade e as cores usadas para representar o ângulo no parâmetro Declive. Para Sombras do Terreno, Visibilidade controla a intensidade do efeito de sombreamento do terreno.
+A função *Visibilidade* é usada para ajustar a transparência das sombras para Hillshade e as cores usadas para representar o ângulo no parâmetro Declive. Para [Sombras do Terreno](#terrain-shadows) no iOS, Visibilidade controla a intensidade do efeito de sombreamento do terreno.
 
 ### Níveis de Zoom {#zoom-levels}
 
@@ -317,7 +326,7 @@ A função *Visibilidade* é usada para ajustar a transparência das sombras par
 
 A função *Níveis de Escala* permite definir os valores mínimo e máximo dos níveis de zoom do mapa, variando de 4 a 19, nos quais as camadas do mapa Hillshade ou Declive serão exibidas.
 
-Os Níveis de Zoom não estão disponíveis para Sombras do Terreno porque esta visualização é renderizada dinamicamente e não depende de intervalos de visibilidade de camadas raster.
+Os Níveis de Zoom não estão disponíveis para Sombras do Terreno no iOS porque esta visualização é renderizada dinamicamente e não depende de intervalos de visibilidade de camadas raster.
 
 ### Tamanho do Cache {#cache-size}
 
@@ -357,7 +366,7 @@ As principais configurações para *Mostrar ou Ocultar tipos de mapa* estão na 
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>* 
 
-![Edifícios 3D](@site/static/img/map/3d_buildings_4_new.png) ![Edifícios 3D](@site/static/img/map/3d_buildings_3_new.png)
+![Edifícios 3D](@site/static/img/map/3d_buildings_4_new.webp) ![Edifícios 3D](@site/static/img/map/3d_buildings_3_new.png)
 
 </TabItem>
 
@@ -386,7 +395,7 @@ Use o alternador principal para ativar ou desativar a renderização 3D de edif�
 No Android, esta opção está disponível apenas quando o plugin Topografia está ativado.  
 Vá para: *<Translate android="true" ids="shared_string_menu,plugin_settings,srtm_plugin_name"/>*
 
-As configurações de edifícios 3D são divididas em dois grupos: **Aparência** e **Desempenho**.
+As configurações de edifícios 3D são divididas em dois grupos, **Aparência** e **Desempenho**, seguidos por uma configuração separada de [**Posição do sol**](#sun-position) (*somente Android*).
 
 ### Aparência {#appearance}
 
@@ -424,7 +433,7 @@ Nas telas de visualização (Cor / Visibilidade), você pode usar Redefinir para
 
 ### Desempenho {#performance}
 
-Os controles de **<Translate android="true" ids="performance"/>** determinam como os edifícios 3D são renderizados. Inclui duas configurações: Nível de detalhe e Distância de visualização.
+Os controles de **<Translate android="true" ids="performance"/>** determinam como os edifícios 3D são renderizados. Inclui três configurações: Nível de detalhe, Distância de visualização e Sombras.
 
 **<Translate android="true" ids="level_of_details"/>** determina a complexidade da geometria do edifício 3D:
 - Baixo (padrão) — geometria mais simples.
@@ -434,23 +443,32 @@ Os controles de **<Translate android="true" ids="performance"/>** determinam com
 - Próximo (padrão) — renderiza edifícios mais próximos de você.
 - Longe — renderiza edifícios de uma distância maior.
 
-Ambas as opções de desempenho usam um alternador de duas posições diretamente na tela de configurações de edifícios 3D.
+**<Translate android="true" ids="cast_shadows"/>** (*somente Android*) controla as sombras do sol no mapa:
+- Desativado (padrão) — os edifícios são desenhados sem sombras.
+- Ativado — os edifícios projetam sombras no chão e nas paredes dos edifícios vizinhos na direção definida em [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position). Quando o [Relevo 3D](#3d-relief) está ativado, o terreno também projeta sombras. A intensidade das sombras dos edifícios depende da [Visibilidade](#appearance) dos edifícios 3D.
+
+As três opções de desempenho usam um alternador de duas posições diretamente na tela de configurações de edifícios 3D. As sombras são definidas separadamente para cada perfil e estão disponíveis apenas com o motor de renderização [Versão 2 (OpenGL)](#rendering-engine-android).
 
 **Nota:** Usar *Alto detalhe* e *Distância de visualização longe* melhora a aparência visual, mas pode impactar o desempenho e aumentar o uso da bateria.
 
 
-<!--
-### Sun {#sun}
+### Posição do Sol {#sun-position}
 
-![3D Buildings](@site/static/img/map/sun_setting.png)
+<InfoAndroidOnly />
 
-The **Sun** setting controls the lighting direction used for rendering 3D buildings. It affects how light and shadows appear on buildings in the 3D view. When you tap Sun, OsmAnd opens a preview screen where you can adjust the lighting using two sliders:
+![Sol](@site/static/img/map/sun_setting.webp) ![Sombras do sol](@site/static/img/map/sun_shadows.webp)
 
-- Azimuth — controls the horizontal direction of the light source (the compass direction of the sun).
-- Altitude — controls the height of the sun above the horizon.
+A configuração **<Translate android="true" ids="map_widget_sun_position"/>** define a direção da luz para as sombras dos edifícios e para as Sombras do Terreno do Relevo 3D. Você pode abri-la na tela de edifícios 3D e na tela de Relevo 3D. A linha mostra a direção atual do sol e, ao tocar nela, abre-se um painel de pré-visualização com três modos:
 
-Changing these parameters modifies how shadows fall on buildings and can improve the visual perception of building shapes in 3D view. Tap Apply to confirm the selected lighting parameters.
--->
+- **<Translate android="true" ids="sun_light_live"/>** — usa a posição real do sol sobre o centro do mapa no horário atual. Azimute e Altitude são exibidos como referência.
+- **<Translate android="true" ids="shared_string_date"/>** — usa a posição real do sol sobre o centro do mapa na data e hora que você selecionar. O horário é definido no fuso horário do seu dispositivo.
+- **<Translate android="true" ids="shared_string_manual"/>** — permite definir a direção da luz com dois controles deslizantes:
+    - *<Translate android="true" ids="shared_string_azimuth"/>* — controla a direção horizontal da fonte de luz (a direção da bússola do sol).
+    - *<Translate android="true" ids="altitude"/>* — controla a altura do sol acima do horizonte.
+
+As alterações aparecem no mapa imediatamente. Toque em Aplicar para confirmar a posição do sol selecionada. Redefinir para o padrão muda para o modo Manual com azimute de 315° e altitude de 45°.
+
+**Nota:** A posição do sol está disponível apenas com o motor de renderização [Versão 2 (OpenGL)](#rendering-engine-android).
 
 
 ## Relevo 3D {#3d-relief}
@@ -465,7 +483,7 @@ Relevo 3D é um recurso pago do [**OsmAnd Pro**](../purchases/index.md) <ProFeat
 
 Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d"/>*
 
-![Relevo 3D](@site/static/img/plugins/contour-lines/3drelief_switch_andr.png)
+![Relevo 3D](@site/static/img/map/configure_map_topography_andr_new.webp) ![Relevo 3D](@site/static/img/plugins/contour-lines/3drelief_screen_andr.webp)
 
 </TabItem>
 
@@ -480,6 +498,8 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plug
 </Tabs>  
 
 O recurso Relevo 3D produz um relevo elevado e fornece uma representação tridimensional da paisagem. O Relevo 3D funciona offline e pode ser usado com [mapas vetoriais OsmAnd](../map/vector-maps.md) ou quaisquer [mapas raster](../map/raster-maps.md#layers) como [Fonte do Mapa](../map/raster-maps.md#main) ou como [Camada de Sobreposição/Subjacência](../map/raster-maps.md#overlay).
+
+No Android, o Relevo 3D tem sua própria tela de configurações com o botão principal, [<Translate android="true" ids="vertical_exaggeration"/>](#vertical-exaggeration), [<Translate android="true" ids="terrain_shadows"/>](#terrain-shadows-android) e [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position). O item Relevo 3D no menu Configurar mapa mostra se o Relevo 3D está ativado e a intensidade atual das Sombras do Terreno. Você também pode abrir o Relevo 3D a partir da tela Terreno.
 
 ***Como exibir o Relevo 3D no mapa.***
 
@@ -536,6 +556,18 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plug
 *Exagero vertical* é um coeficiente especial para *relevo 3D*. Você pode alterar a escala (*Exagero vertical*) de x1 para x3. Este recurso permite visualizar contornos de terreno mais suaves com detalhes aumentados.
 
 
+### Sombras do Terreno (Android) {#terrain-shadows-android}
+
+Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d,terrain_shadows"/>*
+
+![Sombras do terreno Android](@site/static/img/plugins/contour-lines/terrain_shadows_andr.webp)
+
+**<Translate android="true" ids="terrain_shadows"/>** sombreiam o relevo 3D em tempo real, com base na geometria do terreno e na [Posição do sol](#sun-position). Elas são desenhadas sempre que o Relevo 3D está ativado.
+
+Toque em *Sombras do terreno* para abrir um painel de pré-visualização, defina a intensidade de 10% a 100% (40% por padrão) e toque em Aplicar. A intensidade é definida separadamente para cada perfil.
+
+**Nota:** Enquanto Terreno mostra Hillshade, as Sombras do terreno ficam desativadas, porque Hillshade já sombreia o relevo.
+
 ### Hillshade e Relevo 3D {#hillshade-and-3d-relief}
 
 | Hillshade | Relevo 3D |
@@ -545,7 +577,7 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plug
 **Hillshade** é um tipo de mapa que exibe o terreno usando sombras, criando uma representação visual da inclinação e forma da superfície da terra.  
 **Relevo 3D** é um recurso que adiciona efeitos tridimensionais ao mapa.  
 
-Se você **desativar** *Hillshade* e **ativar** *Relevo 3D*, as sombras do relevo ainda serão visíveis porque *Hillshade* e *Relevo 3D* são duas maneiras diferentes de visualizar um mapa. *Hillshade* cria sombras com base no terreno e as adiciona ao mapa, enquanto *Relevo 3D* modela elementos 3D para mostrar a profundidade e a forma do terreno, e as sombras fazem parte da visualização. Esses recursos podem funcionar em paralelo, e desativar *Hillshade* não afeta como os efeitos 3D são exibidos.  
+Se você **desativar** *Hillshade* e **ativar** *Relevo 3D*, as sombras do relevo ainda serão visíveis porque *Hillshade* e *Relevo 3D* são duas maneiras diferentes de visualizar um mapa. *Hillshade* cria sombras com base no terreno e as adiciona ao mapa, enquanto *Relevo 3D* modela elementos 3D para mostrar a profundidade e a forma do terreno, e as sombras fazem parte da visualização. Esses recursos podem funcionar em paralelo, e desativar *Hillshade* não afeta como os efeitos 3D são exibidos. No Android, essas sombras do relevo são as [Sombras do Terreno](#terrain-shadows-android) e ficam desativadas enquanto Terreno mostra Hillshade.
 
 Quando **Hillshade** está **ativado**, uma imagem com sombras de relevo aparece mais detalhada, escura e escalonada do que uma imagem de *Relevo 3D*. A explicação é que *Hillshade* enfatiza os gradientes e contrastes do terreno, criando uma imagem mais nítida e detalhada. O recurso *Relevo 3D* confere ao mapa uma aparência mais fluida e suavizada, suavizando o terreno e potencialmente reduzindo a visibilidade de alguns detalhes mais finos.
 

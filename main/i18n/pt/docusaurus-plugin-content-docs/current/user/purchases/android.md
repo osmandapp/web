@@ -1,5 +1,5 @@
 ---
-source-hash: 9204ec2b2a947567e89e1f0eea7048ded8e2787b64954b67c1a97dc1602466ca
+source-hash: ac4b1ef2a793eeac796124826048717fd7b712c23f6ffb664ab0c28b45623390
 sidebar_position: 1
 title: Compras Android
 ---
@@ -17,24 +17,24 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 ## Instalar OsmAnd (Android) {#install-osmand-android}
 
-Para dispositivos Android, você pode baixar as versões **Gratuita** e **Paga** da aplicação nos seguintes mercados:
+Para dispositivos Android, você pode baixar as versões **Gratuita** e **Paga** do aplicativo nos seguintes mercados:
 
 - [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023)
 - [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545)
 - A Amazon já não está disponível. Informações detalhadas podem ser encontradas [aqui](https://osmand.net/docs/user/troubleshooting/purchases_payments#amazon-store-is-closing---what-to-do).
 
-**Versões da aplicação OsmAnd:**
+**Versões do aplicativo OsmAnd:**
 
-|  Aplicação  | Google Play | Huawei AppGallery | Gratuita / Paga |
+|  Aplicativo  | Google Play | Huawei AppGallery | Gratuita / Paga |
 | :------------- | :------------- | :------------- | :------------- |
 | ![Maps+](@site/static/img/svg/osmand_maps.svg) OsmAnd  | ✔ &nbsp;&nbsp;[Instalar](https://play.google.com/store/apps/details?id=net.osmand) | ✔ &nbsp;&nbsp;[Instalar](https://appgallery.huawei.com/#/app/C101486545) | Gratuita |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) OsmAnd+  | ✔  &nbsp;&nbsp;[Instalar](https://play.google.com/store/apps/details?id=net.osmand.plus) | **-** | Paga |
 
 **Tipos de compras:**
 
-| Compra  | Google Play  | Huawei AppGallery | Aplicação |
+| Compra  | Google Play  | Huawei AppGallery | Aplicativo |
 | :------------- | :------------- | :------------- | :------------- |
-| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) Maps+ na aplicação | ✔ | ✔ | OsmAnd |
+| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) Maps+ no aplicativo | ✔ | ✔ | OsmAnd |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) Assinatura Maps+ | ✔ | ✔ | OsmAnd |
 | ![Pro](@site/static/img/svg/pro_icon.svg) Assinatura OsmAnd Pro | ✔ | ✔ | OsmAnd / OsmAnd+ |
 
@@ -57,13 +57,13 @@ Para dispositivos Android, você pode baixar as versões **Gratuita** e **Paga**
 | Plano | Descrição | Disponibilidade | Notas |
 |------------|------------|------------|------------|
 | **OsmAnd Start** | Um **plano gratuito** que dá acesso ao [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) para *Favoritos*, *Configurações* e *edição/notas OSM*. | Disponível para todos os usuários da versão gratuita do OsmAnd. | Limitado a funcionalidades básicas da nuvem e **5MB** de armazenamento. |
-| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **OsmAnd+** | Uma **aplicação paga separada** que inclui funcionalidades avançadas. | Disponível no [Google Play](https://play.google.com/store/apps/details?id=net.osmand.plus). | Pode ser adicionada à [Biblioteca da Família do Google Play](https://support.google.com/googleplay/answer/7007852?hl=en). |
-| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Uma **compra na aplicação** ou **assinatura** para a aplicação gratuita OsmAnd, desbloqueando as mesmas funcionalidades que o OsmAnd+. | Disponível no [Google Play](https://play.google.com/store/apps/details?id=net.osmand) e na [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Idêntico em funcionalidades e preço ao OsmAnd+. |
+| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **OsmAnd+** | Um **aplicativo pago separado** que inclui funcionalidades avançadas. | Disponível no [Google Play](https://play.google.com/store/apps/details?id=net.osmand.plus). | Pode ser adicionado à [Biblioteca da Família do Google Play](https://support.google.com/googleplay/answer/7007852?hl=en). |
+| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Uma **compra no aplicativo** ou **assinatura** para o aplicativo gratuito OsmAnd, desbloqueando as mesmas funcionalidades que o OsmAnd+. | Disponível no [Google Play](https://play.google.com/store/apps/details?id=net.osmand) e na [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Idêntico em funcionalidades e preço ao OsmAnd+. |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | Um **plano de assinatura** que desbloqueia funcionalidades avançadas adicionais e [funcionalidades Pro](#pro-features). | Disponível no [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) e na [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Oferece acesso total às funcionalidades do OsmAnd Cloud. |
 
 ### Notas Importantes {#important-notes}
 
-1. **OsmAnd+** e **Maps+** oferecem as mesmas funcionalidades. A única diferença é que o OsmAnd+ é uma **aplicação paga separada**, enquanto o Maps+ é uma **assinatura ou compra na aplicação**.
+1. **OsmAnd+** e **Maps+** oferecem as mesmas funcionalidades. A única diferença é que o OsmAnd+ é um **aplicativo pago separado**, enquanto o Maps+ é uma **assinatura ou compra no aplicativo**.
 
 2. O **Android Auto** só é suportado para o OsmAnd baixado do **Google Play**. **Não está disponível** para o Maps+ baixado da *Huawei AppGallery*.
 
@@ -87,7 +87,7 @@ Na lista, há informações sobre os preços do produto OsmAnd para as regiões 
 :::
 
 
-|    | OsmAnd Gratuito   | [OsmAnd+](#install-osmand-android) /<br/> [Maps+](#install-osmand-android) na Aplicação | [Maps+](#install-osmand-android) Assinatura | [OsmAnd Pro](#install-osmand-android) |
+|    | OsmAnd Gratuito   | [OsmAnd+](#install-osmand-android) /<br/> [Maps+](#install-osmand-android) no Aplicativo | [Maps+](#install-osmand-android) Assinatura | [OsmAnd Pro](#install-osmand-android) |
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
 | **Tipo de Compra** | **Gratuito** | **Compra Única** (Vitalícia) | **Assinatura** (12 Meses) | **Assinatura** (1 Mês / 12 Meses) |
@@ -111,11 +111,11 @@ Na lista, há informações sobre os preços do produto OsmAnd para as regiões 
 
 ### Funcionalidades Gratuitas e Pagas {#free-and-paid-features}
 
-A aplicação OsmAnd oferece uma vasta gama de funcionalidades e ferramentas, muitas delas disponíveis sem custos.  
+O aplicativo OsmAnd oferece uma vasta gama de funcionalidades e ferramentas, muitas delas disponíveis sem custos.  
 
 A tabela abaixo detalha as funcionalidades incluídas nos pacotes gratuito e pago do OsmAnd, juntamente com os seus respetivos preços.
 
-|  | OsmAnd Gratuito | [OsmAnd+](#install-osmand-android) <br/> [Maps+](#install-osmand-android) (na&#8209;aplicação e assinatura) | [OsmAnd Pro](#install-osmand-android) |
+|  | OsmAnd Gratuito | [OsmAnd+](#install-osmand-android) <br/> [Maps+](#install-osmand-android) (no&#8209;aplicativo e assinatura) | [OsmAnd Pro](#install-osmand-android) |
 | :------ | :------------- | :------------------ | :------------------ |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg)  |  ![Pro](@site/static/img/svg/pro_icon.svg) |
 |  |  |  |  |
@@ -126,7 +126,6 @@ A tabela abaixo detalha as funcionalidades incluídas nos pacotes gratuito e pag
 | [Downloads ilimitados de mapas](../start-with/download-maps.md) | <details><summary>**7 downloads de mapas**</summary>  - Download ou atualização de mapa significa apenas download-atualização de um mapa de país (região). <br/> - **Mapa de visão geral do mundo**, **Correção de altitude mundial**, **Fontes de mapa** e **Instruções de voz** não são contados como 7 possibilidades de download. </details> | ✔ | ✔ |
 | [Atualizações mensais de mapas](../personal/maps-resources.md#updates-menu)<br/>Uma vez por mês (com 2 dias de atraso) | <details><summary>**7 downloads de mapas**</summary> A atualização de mapa conta como download.</details> | ✔ | ✔ |
 | [Atualizações horárias de mapas](../personal/maps-resources.md#live-updates)<br/>Atualizações em tempo real (1 hora de atraso) - [**](#-map-updates) | **-** | **-** | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | **-** | ✔ | ✔ |
 | [Suporte a sensores externos](../plugins/external-sensors.md) | **-** | ✔ | ✔ |
 | [Dados topográficos](../plugins/topography.md#overview)<br/>(Curvas de nível e Terreno) | **-** | ✔ | ✔ |
 | [Grelha de Coordenadas — Personalização de Cor](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -139,8 +138,9 @@ A tabela abaixo detalha as funcionalidades incluídas nos pacotes gratuito e pag
 | [Plugin de Astronomia](../plugins/astronomy.md) — [Modo AR Interativo](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Plugin de Astronomia](../plugins/astronomy.md) — [Mapa do Céu Offline](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Plugin de Astronomia](../plugins/astronomy.md) — [Explorador de Eclipses](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
-| [Cores personalizadas de widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
+| [Cor de fundo personalizada dos widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Navegação offline e online](../navigation/index.md)<br/>com instruções passo a passo | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
 | [Pesquisa instantânea offline](../search/index.md) | ✔ | ✔ | ✔ |
 | [Gravação de viagem](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Exportar trilhos GPX](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -153,7 +153,7 @@ A tabela abaixo detalha as funcionalidades incluídas nos pacotes gratuito e pag
 | [Pontos favoritos](../map/point-layers-on-map.md)<br/>marcadores e pontos de passagem | ✔ | ✔ | ✔ |
 | [Pontos de áudio/imagem/vídeo](../plugins/audio-video-notes.md) | ✔ | ✔ | ✔ |
 | [OsmAnd Online GPS Tracker](../plugins/osmand-tracker.md) | ✔ | ✔ | ✔ |
-| [Exportar / Importar perfil da aplicação](../personal/profiles.md#actions) | ✔ | ✔ | ✔ |
+| [Exportar / Importar perfil do aplicativo](../personal/profiles.md#actions) | ✔ | ✔ | ✔ |
 
 #### ** Atualizações de mapas {#-map-updates}
 
@@ -161,7 +161,7 @@ A tabela abaixo detalha as funcionalidades incluídas nos pacotes gratuito e pag
 
 #### *** Android Auto {#-android-auto}
 
-A funcionalidade [Android Auto](https://www.android.com/auto/) funciona apenas para aplicações OsmAnd do [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
+A funcionalidade [Android Auto](https://www.android.com/auto/) funciona apenas para aplicativos OsmAnd do [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
 
 
 ### Funcionalidades Pro {#pro-features}
@@ -176,7 +176,7 @@ A assinatura **Pro** atualmente tem as seguintes funcionalidades:
 | [Relevo 3D](../plugins/topography.md#3d-relief) | Permite ter e observar um modelo em escala da sua vizinhança ou de um continente inteiro. |
 | [Atualizações em Tempo Real](../personal/maps-resources.md#live-updates) | Os mapas OsmAnd são atualizados a cada 15 minutos após melhorias no [OpenStreetMap](https://www.openstreetmap.org/). |
 | [Plugin Meteorológico](../plugins/weather.md) | Previsão horária de 24h para 7 dias no mapa. |
-| [Plugin de Métricas do Veículo (OBD-II)](../plugins/vehicle-metrics.md) | Permite conectar um scanner OBD-II para exibir dados detalhados do veículo na aplicação OsmAnd e armazenar as informações em registros de trilhos. A velocidade do veículo e as rotações do motor estão disponíveis para o OsmAnd gratuito.  |
+| [Plugin de Métricas do Veículo (OBD-II)](../plugins/vehicle-metrics.md) | Permite conectar um scanner OBD-II para exibir dados detalhados do veículo no aplicativo OsmAnd e armazenar as informações em registros de trilhos. A velocidade do veículo e as rotações do motor estão disponíveis para o OsmAnd gratuito.  |
 | [Personalizar linha de rota](../navigation/guidance/map-during-navigation.md#route-line-appearance) | Alterar a cor e a largura da linha de rota durante a navegação. |
 | [Widget de Elevação](../widgets/nav-widgets.md#elevation-widget) | Mostra a sua localização no gráfico de Elevação da rota de navegação com informações adicionais.  |
 | [Widgets de Altitude - Elevação: Centro do Mapa](../widgets/info-widgets.md#elevation-map-center) | Permite descobrir a elevação do centro do mapa atual acima do nível do mar.  |
@@ -204,7 +204,7 @@ or
 
 ### Compra do Maps+ {#maps-purchase}
 
-![Maps+](@site/static/img/svg/osmand_maps_plus.svg)  Plano de assinatura / na aplicação *Maps+*. Aqui você pode escolher a assinatura anual ou o pagamento único:
+![Maps+](@site/static/img/svg/osmand_maps_plus.svg)  Plano de assinatura / no aplicativo *Maps+*. Aqui você pode escolher a assinatura anual ou o pagamento único:
 
 *<Translate android="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Tocar na lista de funcionalidades do Maps+ → Continuar com Maps+*
 
@@ -225,22 +225,22 @@ Para restaurar a compra, verifique qual plano OsmAnd comprou.
 - **Google Play**: você pode verificar no [histórico de pedidos do Google Play](https://support.google.com/googleplay/answer/2850369).
 - **Huawei App Gallery**: você pode verificar no [histórico de pedidos da Huawei App Gallery](https://consumer.huawei.com/en/support/content/en-us00694318/ ).
 
-### Instalar Aplicação {#install-application}
+### Instalar Aplicativo {#install-application}
 
-- Atualize a aplicação da Loja (Google Play, Huawei AppGallery).
+- Atualize o aplicativo da Loja (Google Play, Huawei AppGallery).
 - Faça login com **a mesma conta** na Loja (Google Play, Huawei AppGallery) com a qual fez a compra do OsmAnd.
-- Instale uma aplicação através do link abaixo.
+- Instale um aplicativo através do link abaixo.
 
-|  Aplicação  | Google Play  | Huawei AppGallery |
+|  Aplicativo  | Google Play  | Huawei AppGallery |
 | :------------- | :------------- | :------------- |
 | OsmAnd  | ✔  &nbsp;&nbsp;[Instalar](https://play.google.com/store/apps/details?id=net.osmand) | ✔  &nbsp;&nbsp;[Instalar](https://appgallery.huawei.com/#/app/C101486545) |
 | OsmAnd+  | ✔  &nbsp;&nbsp;[Instalar](https://play.google.com/store/apps/details?id=net.osmand.plus) | **-** |
 
-### Restaurar Assinatura / Na Aplicação {#restore-subscription--in-app}
+### Restaurar Assinatura / No Aplicativo {#restore-subscription--in-app}
 
-**Para restaurar a sua *compra na aplicação* ou *assinatura* ([Maps+, Pro, Atualizações em tempo real](#difference-between-purchases-android)).**
+**Para restaurar a sua *compra no aplicativo* ou *assinatura* ([Maps+, Pro, Atualizações em tempo real](#difference-between-purchases-android)).**
 
-- *Atualize a aplicação da Loja* (Google Play, Huawei AppGallery).
+- *Atualize o aplicativo da Loja* (Google Play, Huawei AppGallery).
 - *Faça login* com **a mesma conta** na Loja (Google Play, Huawei AppGallery) com a qual fez a compra do OsmAnd.
 - *Abra o OsmAnd* com uma conexão ativa à Internet.
 - *Para abrir Restaurar compras*, siga estes passos: *<Translate android="true" ids="shared_string_menu,shared_string_settings,purchases,restore_purchases"/>* e no topo da tela deverá aparecer que o Maps+(Pro) está ativado.

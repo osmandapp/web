@@ -19,11 +19,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Visão Geral {#overview}
 
-Carregar mapas para a aplicação OsmAnd é um passo fundamental para garantir o bom funcionamento e a utilização da navegação offline. Sem mapas offline, a aplicação não consegue funcionar plenamente. O download de mapas dá a você acesso a mapas de diferentes regiões, permitindo que você navegue sem conexão com a Internet.
+Carregar mapas para o aplicativo OsmAnd é um passo fundamental para garantir o bom funcionamento e a utilização da navegação offline. Sem mapas offline, o aplicativo não consegue funcionar plenamente. O download de mapas dá a você acesso a mapas de diferentes regiões, permitindo que você navegue sem conexão com a Internet.
 
 Você tem duas formas *principais* de baixar mapas: **1)** começar a partir da [tela de configuração inicial](#initial-setup-screen) ou [ver a lista de regiões no *Menu Principal*](#maps-and-resources), ou **2)** [selecionar a região necessária diretamente no mapa](#select-on-the-map). Isso dá a você a flexibilidade de selecionar as regiões que deseja e garante que os mapas se adequarão aos seus planos.
 
-Embora o OsmAnd suporte tanto [Vetorial](../map/vector-maps.md) como [Raster](../map/raster-maps.md), é recomendado começar a trabalhar com mapas vetoriais offline. Este tipo de mapa (leia mais sobre [tipos de Mapa OsmAnd](../personal/maps-resources.md#map-types) aqui) garante o funcionamento confiável de todas as funções chave da aplicação, incluindo [Pesquisa](../search/index.md), [Navegação](../navigation/index.md) e [Menu de Contexto](../map/map-context-menu.md). Isso é especialmente importante se as suas viagens incluírem deslocamentos para locais remotos ou locais com acesso limitado à internet.
+Embora o OsmAnd suporte tanto [Vetorial](../map/vector-maps.md) como [Raster](../map/raster-maps.md), é recomendado começar a trabalhar com mapas vetoriais offline. Este tipo de mapa (leia mais sobre [tipos de Mapa OsmAnd](../personal/maps-resources.md#map-types) aqui) garante o funcionamento confiável de todas as funções chave do aplicativo, incluindo [Pesquisa](../search/index.md), [Navegação](../navigation/index.md) e [Menu de Contexto](../map/map-context-menu.md). Isso é especialmente importante se as suas viagens incluírem deslocamentos para locais remotos ou locais com acesso limitado à internet.
 
 
 ## Tela de Configuração Inicial {#initial-setup-screen}
@@ -44,7 +44,7 @@ Embora o OsmAnd suporte tanto [Vetorial](../map/vector-maps.md) como [Raster](..
 
 </Tabs>
 
-Ao iniciar a aplicação pela primeira vez, pede-se que você baixe um mapa adaptado à sua localização atual, determinada pela sua conexão com a Internet. Este passo é opcional, permitindo que você ignore o download e prosseguir diretamente para a interface de mapas locais da sua região.
+Ao iniciar o aplicativo pela primeira vez, pede-se que você baixe um mapa adaptado à sua localização atual, determinada pela sua conexão com a Internet. Este passo é opcional, permitindo que você ignore o download e prosseguir diretamente para a interface de mapas locais da sua região.
 
 Se você estiver utilizando uma VPN, o OsmAnd pode sugerir um mapa com base na localização virtual da VPN. Nesses casos, você pode selecionar manualmente um mapa que se alinhe melhor com a sua região geográfica real.
 
@@ -74,7 +74,7 @@ Se você estiver utilizando uma VPN, o OsmAnd pode sugerir um mapa com base na l
 
 **Outro menu:**
 
-- *Restaurar do OsmAnd Cloud.* Abre a tela principal do [OsmAnd Cloud](../personal/osmand-cloud.md) ou a tela de login. Isso é útil se você reinstalou a aplicação ou quer restaurar a experiência de usuário anterior sem voltar a selecionar regiões e configurações.
+- *Restaurar do OsmAnd Cloud.* Abre a tela principal do [OsmAnd Cloud](../personal/osmand-cloud.md) ou a tela de login. Isso é útil se você reinstalou o aplicativo ou quer restaurar a experiência de usuário anterior sem voltar a selecionar regiões e configurações.
 - *Restaurar de arquivo.* Abre o gerenciador de arquivos do dispositivo para selecionar e importar um arquivo `.osf`.
 
 

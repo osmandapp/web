@@ -1,5 +1,5 @@
 ---
-source-hash: 3a1b19203e3a6ba30e182f8b8c57f3ac468e000ae98042c571c03b94e20ce825
+source-hash: 15d49bb0a51bde6a96859143a096fc9ae43659fa8e1fada3dc9753b8a8f92c70
 sidebar_position: 20
 title:  Wikipedia
 ---
@@ -122,25 +122,6 @@ Ao tocar no botão Pesquisar, um painel adicional aparece permitindo que você [
 - Na versão **Android**, você pode abrir a [Pesquisa](../search/index.md) tocando no *ícone de Pesquisa* no canto superior esquerdo da tela e/ou tocando na *opção Pesquisar* no menu.
 - Na versão **iOS**, para abrir a [Pesquisa](../search/index.md), o ícone de Pesquisa está no canto superior esquerdo da tela.
 
-<!--
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-![Pesquisa da Wikipedia no Android](@site/static/img/map/map-wikipedia-search.png)
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![Pesquisa da Wikipedia no iOS](@site/static/img/map/map-wikipedia-search_ios.png)
-
-</TabItem>
-
-</Tabs>
-
--->
-
 - Para pesquisar pela [categoria](../search/search-poi.md#poi-search-by-categories) da Wikipedia, selecione: *<Translate android="true" ids="map_widget_search,search_categories,shared_string_wikipedia"/>*
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -202,7 +183,12 @@ Para abrir o artigo da Wikipedia:
 
 ## Configurações da Wikipedia {#wikipedia-settings}
 
-Você pode [definir o(s) idioma(s)](#set-preferred-language) em que prefere ler [artigos](#wikipedia-article) e também configurar [opções de download de imagens](#download-images) para cada [perfil](../personal/profiles.md).
+Você pode [definir o(s) idioma(s)](#set-preferred-language) em que prefere ler [artigos](#wikipedia-article) para cada [perfil](../personal/profiles.md), configurar as [opções de download de imagens](#download-images) e gerenciar o [cache de imagens](#image-cache). No iOS, as opções de download de imagens são definidas para cada perfil. No Android, elas se aplicam a todos os perfis.
+
+Todas as configurações da Wikipedia estão reunidas nas configurações do plugin da Wikipedia:
+
+- **Android**. Vá para: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings"/>*. Use o botão de perfil na parte superior da tela para selecionar o perfil cujas configurações você deseja alterar.
+- **iOS**. Vá para: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699;*
 
 ### Definir idioma preferido {#set-preferred-language}
 
@@ -230,10 +216,11 @@ Nas versões **Android** e **iOS** do aplicativo OsmAnd, você pode definir seu 
 </Tabs>
 
 :::note
-Na versão **iOS**, você também pode definir o idioma preferido para artigos da Wikipedia usando:  
+Você também pode definir o idioma preferido para artigos da Wikipedia nas configurações do plugin da Wikipedia:
 
-- *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps"/>*  
-- *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/>* → &#x2699
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,shared_string_languages"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699;*
 
 :::
 
@@ -281,12 +268,38 @@ Você pode escolher se deseja baixar imagens da Wikipedia para o seu dispositivo
 
 </Tabs>
 
-Na versão **iOS** do aplicativo, você também pode acessar as opções de download de imagens usando as *configurações do plugin da Wikipedia*:
+Você também pode acessar as opções de download de imagens nas *configurações do plugin da Wikipedia*:
 
-- *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps,wikivoyage_download_pics"/>*  
-- *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699 → <Translate ios="true" ids="wikivoyage_download_pics"/>*
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,download_images"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group,download_wikipedia_maps,wikivoyage_download_pics"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699; → <Translate ios="true" ids="wikivoyage_download_pics"/>*
 
 ![Alternando imagens](@site/static/img/plugins/wikipedia/images_menu_ios.png)
+
+### Cache de imagens {#image-cache}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Cache de imagens no Android](@site/static/img/plugins/wikipedia/image_cache_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Cache de imagens no iOS](@site/static/img/plugins/wikipedia/image_cache_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+As configurações do plugin da Wikipedia mostram o tamanho das imagens salvas no seu dispositivo. O cache de imagens é compartilhado com os Guias de viagem, portanto, limpá-lo também exclui as imagens salvas dos guias de viagem.
+
+Para excluir as imagens salvas, vá para:
+
+- **Android**. *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_wikipedia,shared_string_settings,images_cache"/>* → *<Translate android="true" ids="shared_string_clear"/>*
+- **iOS**. *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,download_wikipedia_maps"/> → &#x2699; → <Translate ios="true" ids="wikivoyage_download_pics,remove_cache"/>*
 
 
 ## Artigos relacionados {#related-articles}
