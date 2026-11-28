@@ -1,5 +1,5 @@
 ---
-source-hash: 128c6a3c0461bcc75584d56b095a0ae9e2c8bab17befa8ebaf8ed344af899b90
+source-hash: fd62270946384571ddb0174dfd6f8910f5b39a06592a0da455d7339a651cd91e
 sidebar_position: 2
 title:  Покупки в iOS
 ---
@@ -98,7 +98,6 @@ import Translate from '@site/src/components/Translate.js';
 | [Завантаження мап](../start-with/download-maps.md) |  <details><summary>**5 завантажень мап** <br /> (оновлення мапи рахується як завантаження):</summary> <br /> - Завантаження або оновлення мапи означає лише завантаження-оновлення мапи країни (регіону).<br /> - **Оглядова мапа світу**, **Світова корекція висот**, **Шрифти мапи** та **Голосові підказки** не враховуються в 5 можливостей для завантаження.</details> | ✔ | ✔ |
 | [Щомісячні оновлення мап](../personal/maps-resources.md#updates-menu) |  <details><summary>**Раз на місяць** <br /> (із затримкою у 2 дні):</summary> * обмежено 5 завантаженнями (оновлення мапи рахується як завантаження) </details> |  ✔ | ✔ |
 | [Щогодинні оновлення мап](../personal/maps-resources.md#live-updates)<br/>Live-оновлення (затримка 1 година) - [**](#-map-updates) | **-** | **-**| ✔ |
-| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [3D-рельєф](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Топографічні дані](../plugins/topography.md#overview)<br/>(Ізолінії та Рельєф) | **-** | ✔ | ✔ |
 | [Координатна сітка — Налаштування кольору](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -110,7 +109,9 @@ import Translate from '@site/src/components/Translate.js';
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Планування спостережень](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Інтерактивний режим AR](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Офлайн-мапа неба](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
+| [Користувацький колір фону віджетів](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Офлайн та онлайн навігація](../navigation/index.md)<br/>з покроковими вказівками | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Офлайн миттєвий пошук](../search/index.md) | ✔ | ✔ | ✔ |
 | [Запис поїздки](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Експорт треків GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

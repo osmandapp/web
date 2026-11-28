@@ -1,7 +1,7 @@
 ---
 source-hash: 29bdd243541ba71672a98f665c28b4b283eea00e13f6b91be2c4dfc1d4a6bfd3
 sidebar_position: 7
-title:  Quick Action (Custom buttons)
+title:  Швидка дія (користувацькі кнопки)
 ---
 
 import Tabs from '@theme/Tabs';
@@ -128,7 +128,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - Перейдіть до *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>*.
 - Натисніть *Редагувати* (значок олівця), а потім *Утримання та перетягування* на значку з трьома вертикальними лініями, щоб змінити порядок дій.
 
-:::info note
+:::info Примітка
 Деякі дії, такі як *Джерело мапи*, *Стиль мапи*, *Накладання*, *Підкладка*, *Колірна схема рельєфу* та *Додати профіль*, можна призначити як цикл. Кожне натискання кнопки циклічно перемикає вибрані шари. Можна показати проміжне діалогове вікно для ручного вибору зі списку або приховати його для перемикання в визначеному порядку.
 :::
 
@@ -268,7 +268,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | Перемістити <br/> [**Мапу вгору**](../map/interact-with-map.md) | При натисканні екран мапи переміщується вгору. |
 | Перемістити <br/> [**Мапу вліво**](../map/interact-with-map.md) | Коли ви натискаєте кнопку, екран мапи переміщується вліво. |
 | Перемістити <br/> [**Мапу вправо**](../map/interact-with-map.md) | За допомогою кнопки швидкого доступу ви можете перемістити мапу вправо. |
-| Перемістити <br/> [**До мого місця розташування**](../map/interact-with-map.md#my-location-and-zoom) | Переміщує мапу до позиції *Моє місцезнаходження*. |
+| Перемістити <br/> [**До мого місця розташування**](../map/interact-with-map.md#my-position-and-zoom) | Переміщує мапу до позиції *Моє місцезнаходження*. |
 
 
 ### Мої місця {#my-places}
@@ -330,7 +330,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-*<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/> → Device → Add*
+*<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/> → Пристрій → Додати*
 
 ![Зовнішні пристрої](@site/static/img/map/external_custom_2_ios.png)
 

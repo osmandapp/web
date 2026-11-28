@@ -1,5 +1,5 @@
 ---
-source-hash: 99f4f132ee5c0b6fd48949f2e16d91c53267fa3ebef0498549f074e425034b5d
+source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
 sidebar_position: 4
 ---
 
@@ -15,7 +15,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';  
 
 
-# Android 5.4 {#android-54}
+# Android 5.5 {#android-55}
 
 
 
@@ -33,46 +33,36 @@ OsmAnd щоденно випускає декілька готових до ви
 
 ## Що нового {#whats-new}
 
-- Покращено **[Favorites](https://osmand.net/docs/user/personal/favorites)** з підтримкою медіавкладень (фото, аудіо та відео) та покращеною інтеграцією аудіо-/відеозаметок.
-- Покращено **[navigation widgets](https://osmand.net/docs/user/widgets/nav-widgets)** з гнучкішим розміром та адаптацією макета для різних щільностей і орієнтацій екрана.
-- Додано легенду карти до **[Configure Map](https://osmand.net/docs/user/map/configure-map-menu)** для кращого розуміння типів маршрутів та елементів карти.
-- Покращено фільтрування маршрутів та візуальний контроль у **[Configure Map](https://osmand.net/docs/user/map/configure-map-menu)**, включаючи класифікації та пріоритети маршрутів.
-- Покращено аналіз треків з новими типами графіків та детальнішими даними, такими як покриття, тип дороги та крутизна.
-- Покращено керування треками з попереднім переглядом та кращою організацією у **[My Places](https://osmand.net/docs/user/personal/myplaces)**.
-- Автоматичне резервне копіювання та надійніша синхронізація даних користувача в **[OsmAnd Cloud](https://osmand.net/docs/user/personal/osmand-cloud)**, включаючи **[Smart Folders](https://osmand.net/docs/user/personal/tracks/smart-folder)**.
-- Початкові покращення морської навігації з удосконаленнями AIS та додатковими параметрами і віджетами навігації.
-- Покращено роботу **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** завдяки вдосконаленому пошуку та елементам керування навігацією.
-- Додано можливість взаємодії з картою на **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)**, зокрема вибір точок безпосередньо.
-- Перероблено **[Elevation widget](https://osmand.net/docs/user/widgets/nav-widgets#elevation-widget)** з детальнішою інформацією про висоту маршруту.
+- **[Просторовий пошук](https://osmand.net/blog/offline-search-video)** увімкнено за замовчуванням, із точнішим ранжуванням, синонімами та пропозиціями виправлень для слів із помилками.
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** безплатний для всіх користувачів і отримав [пропозиції на основі нещодавніх пунктів призначення](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), автоматичний режим [Вільна поїздка](https://osmand.net/docs/user/navigation/auto-car#destination-points) під час водіння та підтримку [Google Assistant і Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- **[Безплатна версія](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** містить усі мапи одного регіону.
+- Новий **плагін Panoramax** із зображеннями на рівні вулиці як шаром мапи, з фільтрами за автором, датою та типом.
+- Реалістичні **[сонячні тіні](https://osmand.net/docs/user/plugins/topography#sun-position)** від 3D-будівель і рельєфу та регульовані **[тіні рельєфу](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** для 3D-рельєфу.
+- Медіатека в розділі **[Мої місця](https://osmand.net/docs/user/personal/myplaces)**, яка збирає ваші фото, відео та аудіонотатки в одному місці.
+- Пунктирні та штрихові лінії у **[зовнішньому вигляді треку](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**, також доступні як зовнішній вигляд папки за замовчуванням.
+- Нові налаштування швидкості подорожі з діапазоном швидкості для розрахунку маршруту та часом прибуття на основі вашої фактичної швидкості в **[параметрах транспортного засобу](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
+- Нова **[швидка дія](https://osmand.net/docs/user/widgets/quick-action#my-places)** для показу або приховування одного чи кількох треків одним дотиком.
+- Підписи **[ізоліній](https://osmand.net/docs/user/plugins/topography#contour-lines)** можуть бути повернуті догори схилу, як на паперових топографічних мапах.
+- Підтримка BLE-вимірювачів потужності у плагіні **[Зовнішні датчики](https://osmand.net/docs/user/plugins/external-sensors#pair-new-sensor)**.
 
 <!--
-- New experimental **[Astronomy plugin](https://osmand.net/docs/user/plugins/astronomy)** with an astronomical overlay showing the paths of the Sun, planets and stars.
-- Improved **[OsmAnd Cloud](https://osmand.net/docs/user/personal/osmand-cloud)** section with clearer backup, version history and automatic backup settings.
-- Updated **[Configure map](https://osmand.net/docs/user/map/configure-map-menu)** options with a clearer legend and improved filters for hiking, cycling and MTB routes.
-- New and redesigned elevation and navigation widgets with elevation profiles, uphill/downhill metrics and average grade.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** improvements with extended widget support and better OBD II integration.
-- More flexible **[widget and map button layout](https://osmand.net/docs/user/widgets/configure-screen#map-screen-layout)**, especially in landscape mode.
-- Enhanced Favorites management in **[My Places](https://osmand.net/docs/user/personal/myplaces)**.
-- Smarter track organization with Smart Folders and clearer summary statistics.
-- Advanced route and track analysis.
-- Improved accessibility features, including more flexible audio and haptic navigation feedback.
-- Initial groundwork for smartwatch integration for navigation and trip recording data.
+- Navigation settings included in route links.
+- The trip recording "Notification" option is renamed to "Start from notification" to make clear it only adds a start button.
 -->
 
 
 ## Виправлення помилок {#bug-fixes}
 
-- Виправлено [проблему](https://github.com/osmandapp/OsmAnd/issues/16507), через яку властивості улюбленого місця (колір, значок, форма) не оновлювалися при зміні групи.
-- Виправлено [неправильні напрямки з’їзду](https://github.com/osmandapp/OsmAnd/issues/23104) на кільцевих перехрестях в Android Auto.
-- Виправлено неточні [значення підйому та спуску](https://github.com/osmandapp/OsmAnd/issues/20624) у віджетах висоти.
-- Запобігано [повторній появі прихованих улюблених місць](https://github.com/osmandapp/OsmAnd/issues/24689) на карті при додаванні точок треку до папки.
-- Виправлено [невідповідності між графіками](https://github.com/osmandapp/OsmAnd/issues/24712) на екрані «Подробиці».
-- Виправлено [проблему](https://github.com/osmandapp/OsmAnd/issues/24791), через яку відкріплені папки «Улюблені» знову з’являлися закріпленими після перезапуску застосунку.
+- Виправлено [проблему](https://github.com/osmandapp/OsmAnd/issues/24228), через яку очищення кошика OsmAnd Cloud відновлювало видалені дані.
+- Виправлено [оголошення про перерахунок маршруту](https://github.com/osmandapp/OsmAnd/issues/25544), що не відповідали фактичному відхиленню від маршруту.
+- Виправлено [компас, що вказував у протилежний бік (на 180°)](https://github.com/osmandapp/OsmAnd/issues/26147) в перевернутій портретній орієнтації.
+- Відновлено [зупинки з нульовою швидкістю](https://github.com/osmandapp/OsmAnd/issues/26351) на графіках швидкості.
+- Усунено зникнення [кнопки «Старт»](https://github.com/osmandapp/OsmAnd/issues/26305) під час запису поїздки за великого розміру шрифту або дисплея.
+- Запобігнено ситуації, коли [зовнішній вигляд треку](https://github.com/osmandapp/OsmAnd/issues/25686) залишався незастосованим після синхронізації з Cloud.
+- Повернено [символи OSMC](https://github.com/osmandapp/OsmAnd/issues/26148) у списку «Що тут», який відкривається, коли торкнутися накладених щитків маршрутів.
+- Оновлено [час сонячних затемнень](https://github.com/osmandapp/OsmAnd/issues/25830): тепер показується місцевий час замість світового.
 
 <!--
-- Improved stability of **[OsmAnd Cloud](https://osmand.net/docs/user/personal/osmand-cloud)** sync and backup, reducing conflicts and ensuring widgets and settings restore correctly across devices.
-- Fixed incorrect uphill/downhill values in elevation widgets and improved accuracy of ascent/descent calculations in route analysis.
-- Improved **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** navigation behaviour, including correct exit directions at roundabouts and proper placement of on-screen tools such as the radius ruler.
-- Fixed several issues related to **[Accessibility](https://osmand.net/docs/user/plugins/accessibility)** mode, including navigation announcements and interaction with certain map tools.
-- General interface and performance fixes across map rendering, widget display and configuration screens.
+- Fixed the parking position marker not showing when Favorites are hidden.
+- Fixed imported Favorites going to the wrong folder.
 -->

@@ -1,5 +1,5 @@
 ---
-source-hash: 6ab59e8a8e177b3e1c1a06bbd48f1c4d1199ad73025623d89aee58bf02fe8195
+source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
 sidebar_position: 4
 title:  Параметри транспортного засобу
 ---
@@ -24,7 +24,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_1_andr.png)
+![Налаштування навігації Android](@site/static/img/navigation/vehicle-parameters_andr.webp)
 
 </TabItem>
 
@@ -32,7 +32,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_ios.png)
+![Налаштування навігації iOS](@site/static/img/navigation/navigation_settings_vehicle-parameters_ios.png)
 
 </TabItem>
 
@@ -40,12 +40,12 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Для оптимального розрахунку маршруту в OsmAnd слід враховувати наступні параметри транспортного засобу:
 
-1. Встановіть [*Стандартну швидкість* або *Швидкості на дорогах*](#road-speeds), як [мінімальну та максимальну швидкість](#road-speeds) транспортного засобу. Це допоможе додатку визначити час, необхідний для проходження маршруту, і дозволить вибрати найкращий маршрут, враховуючи обмеження швидкості на різних ділянках доріг.
+1. Встановіть [*Стандартну швидкість*](#default-speed) і [*Діапазон швидкості*](#speed-range) — мінімальну та максимальну швидкість транспортного засобу. Це допоможе додатку визначити час, необхідний для проходження маршруту, і дозволить вибрати найкращий маршрут, враховуючи обмеження швидкості на різних ділянках доріг.
 2. Вкажіть [*тип*](#fuel-used-by-motor) пального, що використовується двигуном. Це дозволить додатку оцінити викиди CO2.
 3. Введіть [*об'єм вашого бака*](#fuel-tank-capacity), щоб точно відстежувати рівень та споживання пального.
 4. Визначте [*параметри розміру та ваги*](#size-parameters) вашого транспортного засобу, що допоможе додатку розрахувати оптимальний маршрут та уникнути перешкод на дорозі через обмеження.
 
-Правильне налаштування параметрів у додатку OsmAnd допоможе вам уникнути проблем під час навігації по маршруту, вибрати найбільш відповідний маршрут згідно з типом транспортного засобу та дорожніми обмеженнями, а також розрахувати час вашої поїздки.
+Правильне налаштування параметрів у додатку OsmAnd допоможе вам уникнути проблем під час навігації по маршруту, вибрати найбільш відповідний маршрут відповідно до типу транспортного засобу та дорожніми обмеженнями, а також розрахувати час вашої поїздки.
 
 
 ## Параметри розміру {#size-parameters}
@@ -56,7 +56,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_sizes2_andr.png)
+![Розміри Android](@site/static/img/navigation/navigation_settings_sizes2_andr.png)
 
 </TabItem>
 
@@ -64,7 +64,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_sizes2_ios.png)
+![Розміри iOS](@site/static/img/navigation/navigation_settings_sizes2_ios.png)
 
 </TabItem>
 
@@ -82,33 +82,33 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 **1.** [**Обмеження <Translate android="true" ids="routing_attr_weight_name"/>**](https://wiki.openstreetmap.org/wiki/Key:maxweight) - <Translate android="true" ids="weight_limit_description"/> Параметр "Вага" доступний лише для таких типів навігації, як [*Автомобіль, Вантажівка* та *Мотоцикл*](../../navigation/routing/car-based-routing.md).  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_weight_andr.png)
+![Обмеження ваги Android](@site/static/img/navigation/navigation_settings_weight_andr.png)
 
 **2.**  [**Обмеження <Translate android="true" ids="routing_attr_height_name"/>**](https://wiki.openstreetmap.org/wiki/Key:maxheight) - <Translate android="true" ids="height_limit_description"/> Параметр "Висота" доступний лише для таких типів навігації, як *[Автомобіль, Вантажівка, Мотоцикл](../../navigation/routing/car-based-routing.md)* та *[Човен](../../navigation/routing/boat-navigation.md)*.  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_height_andr.png)
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_height_boat_andr.png)  
+![Обмеження висоти Android](@site/static/img/navigation/navigation_settings_height_andr.png)
+![Обмеження висоти Android](@site/static/img/navigation/navigation_settings_height_boat_andr.png)  
 
 **3.** [**Обмеження <Translate android="true" ids="routing_attr_length_name"/>**](https://wiki.openstreetmap.org/wiki/Key:maxlength) - <Translate android="true" ids="lenght_limit_description"/> Параметр "Довжина" доступний лише для таких типів навігації, як [*Автомобіль, Вантажівка* та *Мотоцикл*](../../navigation/routing/car-based-routing.md).  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_length_andr.png)
+![Обмеження довжини Android](@site/static/img/navigation/navigation_settings_length_andr.png)
 
 **4.** [**Обмеження <Translate android="true" ids="routing_attr_width_name"/>**](https://wiki.openstreetmap.org/wiki/Key:maxwidth) - <Translate android="true" ids="width_limit_description"/> Параметр "Ширина" доступний лише для таких типів навігації, як *[Автомобіль, Вантажівка, Мотоцикл](../../navigation/routing/car-based-routing.md)* та *[Човен](../../navigation/routing/boat-navigation.md)*.  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_width_andr.png)
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_width_boat_andr.png)
+![Обмеження ширини Android](@site/static/img/navigation/navigation_settings_width_andr.png)
+![Обмеження ширини Android](@site/static/img/navigation/navigation_settings_width_boat_andr.png)
 
 На Android цей параметр також доступний для *[профілів для велосипедів](../../navigation/routing/bicycle-based-routing.md)*, щоб допомогти уникнути вузьких велосипедних доріжок.
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_width_bicycle.png)
+![Обмеження ширини для велосипеда Android](@site/static/img/navigation/navigation_settings_width_bicycle.png)
 
 **5.** [**Обмеження максимального навантаження на вісь**](https://wiki.openstreetmap.org/wiki/Key:maxaxleload) - Вкажіть максимальне навантаження на вісь вашого транспортного засобу, щоб уникнути доріг та мостів з обмеженнями ваги на вісь. Цей параметр доступний лише для таких типів навігації, як [*Вантажівка*](../../navigation/routing/car-based-routing.md).  
 
-![Navigation Settings Android](@site/static/img/navigation/max_axle_load.png)
+![Максимальне навантаження на вісь Android](@site/static/img/navigation/max_axle_load.png)
 
 **6.** [**Максимальна вага при повному завантаженні**](https://wiki.openstreetmap.org/wiki/Key:maxweightrating) - Вкажіть максимальну загальну вагу вашого транспортного засобу при повному завантаженні, щоб уникнути доріг та мостів з обмеженнями загальної ваги. Цей параметр доступний лише для таких типів навігації, як [*Вантажівка*](../../navigation/routing/car-based-routing.md).  
 
-![Navigation Settings Android](@site/static/img/navigation/max_weight_at_full_load.png)
+![Максимальна вага при повному завантаженні Android](@site/static/img/navigation/max_weight_at_full_load.png)
 
 Обмеження параметрів транспортного засобу можуть бути важливими для навігації та безпеки дорожнього руху. Деякі з цих обмежень можуть включати:  
 
@@ -126,13 +126,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Navigation route Android](@site/static/img/navigation/route/navigation_settings_fuel_motor_andr_new.png)
+![Тип пального Android](@site/static/img/navigation/route/navigation_settings_fuel_motor_andr_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation route iOS](@site/static/img/navigation/route/navigation_settings_fuel_motor_ios_new.png)
+![Тип пального iOS](@site/static/img/navigation/route/navigation_settings_fuel_motor_ios_new.png)
 
 </TabItem>
 
@@ -152,13 +152,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_tank_andr.png)
+![Об'єм бака Android](@site/static/img/navigation/navigation_settings_tank_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_tank_ios.png)
+![Об'єм бака iOS](@site/static/img/navigation/navigation_settings_tank_ios.png)
 
 </TabItem>
 
@@ -179,42 +179,58 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Navigation Settings](@site/static/img/navigation/navigation_settings_speeds_andr.png)
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,vehicle_parameters,travel_speed"/>*
 
-</TabItem>
+![Швидкість руху Android](@site/static/img/navigation/navigation_settings_travel_speed_andr.webp)
 
-<TabItem value="ios" label="iOS">
-
-![Navigation Settings](@site/static/img/navigation/navigation_settings_speeds_ios.png)
-
-</TabItem>
-
-</Tabs>  
+Екран *Швидкість руху* містить налаштування профілю *Стандартна швидкість*, *Діапазон швидкості* та *Орієнтовний час прибуття*. Зміни зберігаються одразу. Кнопка *Скинути до типових* на верхній панелі відновлює типові значення всіх налаштувань на екрані.
 
 **Стандартна швидкість** — це швидкість руху за замовчуванням для цього виду транспорту ([Стандартні обмеження швидкості](https://wiki.openstreetmap.org/wiki/Default_speed_limits)). Для профілів *Пішки*, *Верхова їзда* та *Велосипед* — з невеликим кроком, еквівалентним 0.1 км/год (миль/год) ([Одиниці вимірювання та формати](https://osmand.net/docs/user/personal/profiles#units--formats)), а для інших профілів — з кроком, еквівалентним 1 км/год (1 миля/год). Вона використовується:
 - Для оцінки [часу маршруту](../../widgets/nav-widgets.md#time-to-intermediate), коли швидкість не може бути визначена з доріг, як-от у [навігації по GPX треку](../setup/gpx-navigation.md), на [лижних маршрутах](../routing/ski-routing.md), [маршрутах для човнів](../routing/boat-navigation.md), [пішохідних](../routing/pedestrian-routing.md) та інших подібних профілях.
 - Для визначення моменту активації [голосових підказок](../guidance/voice-navigation.md).
 - Для визначення орієнтовного часу прибуття (ETA) до маркерів на карті при навігації по прямій, якщо середня швидкість ще не розрахована.
 
+*Стандартну швидкість* можна встановити лише в межах [*Діапазону швидкості*](#speed-range): якщо звузити діапазон, *Стандартна швидкість* зміщується разом із ним.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Налаштування навігації](@site/static/img/navigation/navigation_settings_speeds_ios.png)
+
+**Стандартна швидкість** — це швидкість руху за замовчуванням для цього виду транспорту ([Стандартні обмеження швидкості](https://wiki.openstreetmap.org/wiki/Default_speed_limits)). Для профілів *Пішки*, *Верхова їзда* та *Велосипед* — з невеликим кроком, еквівалентним 0.1 км/год (миль/год) ([Одиниці вимірювання та формати](https://osmand.net/docs/user/personal/profiles#units--formats)), а для інших профілів — з кроком, еквівалентним 1 км/год (1 миля/год). Вона використовується:
+- Для оцінки [часу маршруту](../../widgets/nav-widgets.md#time-to-intermediate), коли швидкість не може бути визначена з доріг, як-от у [навігації по GPX треку](../setup/gpx-navigation.md), на [лижних маршрутах](../routing/ski-routing.md), [маршрутах для човнів](../routing/boat-navigation.md), [пішохідних](../routing/pedestrian-routing.md) та інших подібних профілях.
+- Для визначення моменту активації [голосових підказок](../guidance/voice-navigation.md).
+- Для визначення орієнтовного часу прибуття (ETA) до маркерів на карті при навігації по прямій, якщо середня швидкість ще не розрахована.
+
+</TabItem>
+
+</Tabs>
 
 
- Вона використовується для розрахунку часу прибуття та визначення оптимального маршруту на основі швидкості руху, яку додаток вважає типовою. Наприклад, для автомобіля, громадського транспорту, пішохода або швидкості, яку ви встановили вручну.
+### Діапазон швидкості {#speed-range}
 
+<InfoAndroidOnly />
 
-### Швидкості на дорогах {#road-speeds}
-
-
-![Navigation Settings](@site/static/img/navigation/navigation_settings_speeds-r_andr.png)
-
-Для деяких типів навігації мінімальну та максимальну допустиму швидкість можна встановити. Якщо її встановлено, то рушій маршрутизації припускає, що транспортний засіб не буде рухатися швидше за обмеження і не буде рухатися повільніше за мінімальну швидкість. 
+Для деяких типів навігації можна встановити мінімальну та максимальну допустиму швидкість. Обидва значення встановлюються одним повзунком із двома маркерами. Якщо їх встановлено, рушій маршрутизації припускає, що транспортний засіб або вид транспорту не рухатиметься швидше за максимальну швидкість і не рухатиметься повільніше за мінімальну. *Діапазон швидкості* використовується і для розрахунку маршруту, і для часу прибуття.
 Наприклад, це дозволяє створити **паливно-ефективний** маршрут, де споживання пального є оптимальним при встановленій **максимальній швидкості**, і рушій знайде коротший маршрут, уникаючи довших, але швидших доріг.
 
-- **Мінімальна швидкість**  
-    Це налаштування встановлює мінімальну швидкість руху для всіх типів доріг на маршруті. Воно підвищує пріоритет для доріг з рекомендованою швидкістю, нижчою за мінімальну.  
-- **Максимальна швидкість**  
-    Це налаштування встановлює максимальну швидкість руху і знижує пріоритет для доріг з можливою швидкістю, вищою за максимальну.
+- **Мінімальна швидкість** — встановлює мінімальну швидкість руху для всіх типів доріг на маршруті. Вона підвищує пріоритет для доріг з рекомендованою швидкістю, нижчою за мінімальну.
+- **Максимальна швидкість** — встановлює максимальну швидкість руху і знижує пріоритет для доріг з можливою швидкістю, вищою за максимальну.
+
+*Діапазон швидкості* недоступний для профілів із маршрутизацією по прямій, наприклад, *Літак*.
 
 
+### Орієнтовний час прибуття {#estimated-arrival-time}
+
+<InfoAndroidOnly />
+
+Налаштування *Орієнтовний час прибуття* визначають, як OsmAnd розраховує час прибуття під час навігації.
+
+- **Адаптуватися до моєї швидкості** — за замовчуванням вимкнено. Коли налаштування вимкнено, час прибуття береться з очікуваної швидкості на кожній дорозі маршруту. Коли ввімкнено, OsmAnd ділить залишкову відстань на вашу середню швидкість за вибраний *Інтервал*. Враховується лише рух під час навігації, зупинки пропускаються. Одразу після початку навігації час прибуття поєднує оцінку маршруту з вашою середньою швидкістю, доки ви не рухатиметеся протягом усього *Інтервалу*.
+- **Інтервал** — період, за який вимірюється ваша середня швидкість, від 15 секунд до 60 хвилин. Значення за замовчуванням — 15 хвилин. Налаштування доступне, коли ввімкнено *Адаптуватися до моєї швидкості*.
+
+Адаптований час прибуття показується у віджетах [*Час до пункту призначення*](../../widgets/nav-widgets.md#time-to-destination) і [*Час до проміжної точки*](../../widgets/nav-widgets.md#time-to-intermediate), у сповіщенні навігації та в [Android Auto](../auto-car.md). Час до наступного повороту та голосові підказки це не змінює.
 
 
 ## Пов'язані статті {#related-articles}

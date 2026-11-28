@@ -1,5 +1,5 @@
 ---
-source-hash: 229c58068a74b06d3fc63b8f92df8a4ca008fa25b9819b9b8d8243b8790942ed
+source-hash: 767578704635d01030c776c1a29804d758e70785b56523fd818befdf7a58df10
 sidebar_position: 5
 ---
 
@@ -13,14 +13,14 @@ import Translate from '@site/src/components/Translate.js';
 import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.mdx';
 import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
-# iOS 5.4 {#ios-54}
+# iOS 5.5 {#ios-55}
 
 ## Приєднатися до бета-тестування {#join-beta}
 
 Бета-збірки iOS (TestFlight) зазвичай надаються щотижня (після демонстрації Team Sprint). Вони не містять описів і можуть мати безперервне версіонування. Вважається, що вони стабільні та готові до використання.  
 
 <div>
-  <a class="button button--active" href="https://testflight.apple.com/join/7poGNCKy">Join TestFlight</a>
+  <a class="button button--active" href="https://testflight.apple.com/join/7poGNCKy">Приєднатися до TestFlight</a>
 </div>
 
 <br/>
@@ -28,40 +28,29 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 ## Що нового {#whats-new}
 
-- Пошук оновлено з новою вкладкою **[Дослідити](https://osmand.net/docs/user/map/popular_places#explore-in-search)**, що містить популярні місця поблизу.
-- Новий експериментальний **[Плагін «Астрономія»](https://osmand.net/docs/user/plugins/astronomy)** з астрономічним накладенням, що показує шляхи Сонця, планет і зірок.
-- Додано **[редактор палітри](https://osmand.net/docs/user/map/tracks/appearance#color-palette-editor)** для створення та налаштування колірних схем для маршрутів і рельєфу.
-- Розумніша організація треків за допомогою **[Розумних папок](https://osmand.net/docs/user/personal/tracks/smart-folder)** і чіткішої зведеної статистики.
-- Гнучкіше **[розташування віджетів і кнопок карти](https://osmand.net/docs/user/widgets/configure-screen#map-screen-layout)**, особливо в альбомному режимі.
-- Покращено **[Планування маршруту](https://osmand.net/docs/user/plan-route/create-route)** з графіком висоти, офлайн-розрахунком висоти та параметрами маршруту.
-- Додано сегменти підйому, спуску та рівнин до **[аналізу треку](https://osmand.net/docs/user/map/tracks/track-context-menu#analyze-by-intervals)**.
-
-<!--
-- Режим останнього підйому / останнього спуску для **[Віджети запису поїздки](https://osmand.net/docs/user/plugins/trip-recording#widgets)** з перемиканням між загальним і останнім набором/спуском.
-- Оновлений **[Віджет відстані](https://osmand.net/docs/user/plugins/trip-recording#distance-start-stop)** з режимами для загальної відстані, останньої відстані підйому/спуску.
-- **[Віджет максимальної швидкості](https://osmand.net/docs/user/plugins/trip-recording#max-speed--average-slope)**, що показує максимальну швидкість для всієї поїздки або для найновішої ділянки підйому/спуску.
-- **[Віджет середнього нахилу](https://osmand.net/docs/user/plugins/trip-recording#max-speed--average-slope)**, що показує середній нахил останнього набору або спуску.
-- Швидка дія *Показати трек на карті* додано до групи віджетів запису поїздки.
-- Покращення у виборі маршруту та інтеграції графіка висоти в оновленій схемі рендерингу.
-- Віджет графіка висоти для навігації, що відображає компактний профіль уздовж маршрутів або GPX-треків.
-- Шар **[Популярні місця](https://osmand.net/docs/user/map/popular_places/)** оновлено з вибором джерела POI та необов'язковими попередніми переглядами зображень на карті.
-- Новий розділ «Дослідити» у пошуку з «Popular places nearby» та покращеними станами офлайн/відсутності даних.
-- Покращені результати пошуку POI з послідовним відображенням міста, вдосконаленим макетом та необов'язковими ескізами.
-- Налаштування зовнішнього вигляду за замовчуванням для папок треків, що дозволяють новим трекам успадковувати єдиний стиль папки.
--->
-
+- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** безплатний для всіх користувачів і отримав нові [налаштування](https://osmand.net/docs/user/navigation/car-play#settings) орієнтації мапи та частоти кадрів, а також кнопку «Дім», доступну одним дотиком із меню навігації.
+- **[Безплатна версія](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** містить усі мапи одного регіону.
+- Нові **[формати координат](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, зокрема системи EPSG, локатор Maidenhead і Swiss Grid, з основним форматом і списком бажаних.
+- Окремі **[макети віджетів](https://osmand.net/docs/user/widgets/configure-screen#single-and-separate-layouts)** для портретної та альбомної орієнтації, а також **[широкі або компактні](https://osmand.net/docs/user/widgets/configure-screen#panels-layout)** верхня й нижня панелі.
+- Настроюваний **[зовнішній вигляд панелі віджетів](https://osmand.net/docs/user/widgets/configure-screen#widget-panel-appearance)**: розмір віджетів, значки, кольори тексту та фону.
+- Нове налаштування **[Не вимикати екран](https://osmand.net/docs/user/personal/profiles#appearance)** для кожного профілю: дотримуватися системного тайм-ауту, не вимикати екран лише під час навігації або завжди залишати його ввімкненим.
+- Підписи **[ізоліній](https://osmand.net/docs/user/plugins/topography#contour-lines)** можуть бути повернуті догори схилу, як на паперових топографічних мапах.
+- Повні налаштування зовнішнього вигляду, коли ви **[змінюєте кілька Обраних](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** одночасно.
+- **[Проміжні пункти призначення](https://osmand.net/docs/user/navigation/setup/route-details#turn-by-turn-information)** показуються в деталях маршруту з номером, назвою, а також відстанню й часом від початку.
 
 ## Виправлення помилок {#bug-fixes}
 
-- Виправлено, що [Розумні папки](https://github.com/osmandapp/OsmAnd-iOS/issues/5358) не синхронізуються з OsmAnd Cloud і не з’являються в експорті налаштувань.
-- Оновлено [контекстне меню Вікіпедії](https://github.com/osmandapp/OsmAnd-Issues/issues/3215) з новим дизайном і додано онлайн-фото.
-- Виправлено відсутність [назв POI](https://github.com/osmandapp/OsmAnd-iOS/issues/5253) у меню «Що тут».
-- Виправлено відкриття [Туристичних путівників](https://github.com/osmandapp/OsmAnd-Issues/issues/3212) з результатів пошуку для безпосереднього показу статті.
-- Виправлено розташування розділу [Онлайн-фото](https://github.com/osmandapp/OsmAnd-iOS/issues/5336) у контекстному меню регіону.
+- Виправлено [проблему](https://github.com/osmandapp/OsmAnd-iOS/issues/5696), через яку очищення кошика OsmAnd Cloud відновлювало видалені мапи та Обране.
+- Виправлено [падіння висоти до 0](https://github.com/osmandapp/OsmAnd-iOS/issues/5526) у треках, записаних у фоновому режимі.
+- Усунено [конфлікти синхронізації OsmAnd Cloud](https://github.com/osmandapp/OsmAnd-iOS/issues/5463) після оновлення мап на кількох пристроях.
+- Запобігнено появі [Обраного з прихованих папок](https://github.com/osmandapp/OsmAnd-iOS/issues/5558) у результатах пошуку.
+- Виправлено [закриття Планування маршруту](https://github.com/osmandapp/OsmAnd-iOS/issues/5947) під час дотику до треку на мапі.
+- Виправлено [час пішої подорожі](https://github.com/osmandapp/OsmAnd-iOS/issues/5787), що показувався для автомобільних маршрутів після «Прив'язати до доріг».
+- Виправлено [шляхові точки, додані до треку запису](https://github.com/osmandapp/OsmAnd-iOS/issues/5893), які не реагували на дотики.
+- Усунено [блимання значка шляхової точки](https://github.com/osmandapp/OsmAnd-iOS/issues/2764) під час запису треку.
 
 <!--
-- Швидше відкриття контекстних меню при натисканні на POI, Обране, треки та будівлі.
-- Правильна обробка POI на основі відносин для мультиполігонів.
-- Виправлено появу «null» замість назви міста в результатах пошуку POI та покращено послідовність фону в нічному режимі.
-- Відновлено натискувану поведінку для маршрутів фітнесу, бігу та каное з щитами.
+- Fixed map updates for mappers with Devanagari and Eastern Arabic numerals.
+- Fixed the map zooming out when you add a Quick Action while moving.
+- Fixed KML import creating an empty track.
 -->

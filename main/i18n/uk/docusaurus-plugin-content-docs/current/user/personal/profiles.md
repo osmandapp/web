@@ -1,5 +1,5 @@
 ---
-source-hash: fa323937a6f8b9e71f3965a64b9e36b00b79538a81a6cd1b22920fdc762da5cf
+source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
 sidebar_position: 4
 title:  Профілі (Налаштування)
 ---
@@ -33,7 +33,7 @@ OsmAnd пропонує різноманітні стандартні профі
 
 <TabItem value="android" label="Android">
 
-- *<Translate android="true" ids="shared_string_menu,configure_profile"/>* (Browse map or any other profile)
+- *<Translate android="true" ids="shared_string_menu,configure_profile"/>* (профіль «Перегляд мапи» або будь-який інший профіль)
 - *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*  
 
 ![Налаштування профілів Android](@site/static/img/personal/profiles/profile_settings_overview_2_andr.png)
@@ -123,7 +123,7 @@ OsmAnd дозволяє вам [створювати резервні копії
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_appearance"/>*
 
-![Загальні налаштування профілів, зовнішній вигляд, iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.png)
+![Загальні налаштування профілів, зовнішній вигляд, iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.webp)
 
 </TabItem>
 
@@ -148,6 +148,12 @@ OsmAnd дозволяє вам [створювати резервні копії
   - *<Translate android="true" ids="map_orientation_default"/>*  
 
 - **[<Translate android="true" ids="screen_control"/>](../navigation/guidance/voice-navigation.md#screen-control)** (*лише Android*). Відкриває меню керування екраном, де ви можете вибрати опції для екрана пристрою під час навігації для економії заряду батареї пристрою.  
+
+- **Keep screen on** (*лише iOS*). Визначає, коли екран пристрою залишається ввімкненим, поки OsmAnd відкрито.
+  - *<Translate ios="true" ids="shared_string_system_default"/>*. Екран вимикається відповідно до часу автоблокування, встановленого в налаштуваннях вашого пристрою.
+  - *Під час навігації*. Екран залишається ввімкненим, поки навігація активна, і вимикається відповідно до часу автоблокування, коли навігацію призупинено або зупинено. Ця опція недоступна для профілю *<Translate ios="true" ids="rendering_value_browse_map_name"/>*.
+  - *<Translate ios="true" ids="shared_string_always"/>*. Екран залишається ввімкненим увесь час, поки OsmAnd відкрито.
+  - За замовчуванням профіль *<Translate ios="true" ids="rendering_value_browse_map_name"/>* використовує *<Translate ios="true" ids="shared_string_system_default"/>*, а інші профілі — *Під час навігації*.
 
 
 ### Одиниці та формати {#units--formats}
@@ -225,9 +231,9 @@ OsmAnd дозволяє вам [створювати резервні копії
 |          | <Translate android="true" ids="navigate_point_format_utm"/> | 34N 5552876 423678 (Зона Північ Схід) . [<Translate android="true" ids="utm_format_descr"/>](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system) |
 |          | <Translate android="true" ids="navigate_point_format_mgrs"/> | Приклад: 34U DA 23678 52873 . [<Translate android="true" ids="mgrs_format_descr"/>](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)  |
 |          | <Translate android="true" ids="navigate_point_format_olc"/> | Приклад:  9F2X4WFJ+7W ([Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code) представляє область 9м x 14м)  |
-|          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> (лише версія для Android) | Приклад: 2 215 227.87, 830 915.9 ([Швейцарська система координат](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
-|          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> (лише версія для Android) | Приклад: 4 215 227.87, 1 830 915.9 ([Швейцарська система координат](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
-|          | <Translate android="true" ids="navigate_point_format_maidenhead"/> (лише версія для Android) | Приклад: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
+|          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> | Приклад: 2 215 227.87, 830 915.9 ([Швейцарська система координат](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
+|          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> | Приклад: 4 215 227.87, 1 830 915.9 ([Швейцарська система координат](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
+|          | <Translate android="true" ids="navigate_point_format_maidenhead"/> | Приклад: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
 |  |  |  |
 | **<Translate android="true" ids="angular_measeurement"/>** (*Android*) / **<Translate ios="true" ids="angular_units"/>** (iOS)| Градуси 180° | Усі кутові значення мають показання від 0° до 180° та від 0° до -180°.  |
 |          | Градуси 360° | Усі кутові значення мають показання від 0° до 360°.  |
@@ -581,7 +587,7 @@ OsmAnd дозволяє вам [створювати резервні копії
 
   > ***Зміна налаштувань плагіна розробки OsmAnd впливає на всі профілі.***
 
-- **Wikipedia** (лише iOS). Це меню відкриває *[налаштування плагіна Wikipedia](../plugins/wikipedia.md#wikipedia-settings)*. Ви можете вибрати мову, якою будуть відображатися статті, та вибрати, чи завантажувати зображення з Wikipedia. Наявність Wikipedia під час вашої поїздки покращує ваш досвід, надаючи інформацію про місця, які ви відвідуєте. Вона працює в автономному режимі та відображає відповідні статті Wikipedia безпосередньо на мапі, пов'язані з точками інтересу.
+- **Wikipedia**. Це меню відкриває *[налаштування плагіна Wikipedia](../plugins/wikipedia.md#wikipedia-settings)* для вибраного профілю. Ви можете вибрати мову, якою будуть відображатися статті, вибрати, чи завантажувати зображення з Wikipedia, і очистити кеш зображень. Наявність Wikipedia під час вашої поїздки покращує ваш досвід, надаючи інформацію про місця, які ви відвідуєте. Вона працює в автономному режимі та відображає відповідні статті Wikipedia безпосередньо на мапі, пов'язані з точками інтересу.
 
 - **Показники автомобіля**. Це меню відкриває *[налаштування плагіна "Показники автомобіля"](../plugins/vehicle-metrics.md#scanner-settings)*. Воно дозволяє підключати сканер OBD-II до OsmAnd.
 
