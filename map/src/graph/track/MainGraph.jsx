@@ -488,12 +488,6 @@ export default function MainGraph({ profile, slopes, attrGraphData, visible, set
         GraphManager.hideGraphMarker(ctx, (point) => setSelectedPoint(point));
     }
 
-    function clearClickPoint() {
-        if (ctx.selectedGpxFile?.clickLatLng) {
-            ctx.setSelectedGpxFile((o) => ({ ...o, clickLatLng: null }));
-        }
-    }
-
     return (
         <>
             <Box id="se-main-graph" sx={{ p: 0, height: 180 }}>
@@ -512,7 +506,7 @@ export default function MainGraph({ profile, slopes, attrGraphData, visible, set
                             }
                         })
                     }
-                    onMouseEnter={clearClickPoint}
+                    onMouseEnter={() => GraphManager.clearClickPoint(ctx)}
                     onMouseLeave={() => hideSelectedPoint()}
                 />
             </Box>
