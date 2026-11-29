@@ -4,6 +4,7 @@ import React, { useCallback, useContext, useEffect, useMemo, useRef, useState } 
 import isEmpty from 'lodash-es/isEmpty';
 import isEqual from 'lodash-es/isEqual';
 import minBy from 'lodash-es/minBy';
+import partition from 'lodash-es/partition';
 import GraphManager, { cap, DISTANCE, ELEVATION, ELEVATION_SRTM, SLOPE, SPEED } from '../GraphManager';
 import { checkNextSegment, STEEPNESS, UNDEFINED_DATA } from './roadAttributes';
 import { hasValue, sampleSeries } from '../model/sampling';
@@ -132,21 +133,16 @@ export default function MainGraph({ profile, slopes, attrGraphData, visible, set
     }, [profile, slopes]);
 
     useEffect(() => {
-        if (!ctx.selectedGpxFile?.clickLatLng) {
-            return;
-        }
         const chart = chartRef.current;
-        const { lat, lng } = ctx.selectedGpxFile.clickLatLng;
-        const { distance } = minBy(trackCoordinates, (p) => Math.hypot(p.lat - lat, p.lng - lng));
-        hoverAtDistance(chart, distance);
-        setSelectedPoint({ dist: distance });
-
-        return () => {
-            if (!chart.canvas.matches(':hover')) {
-                chart.canvas.dispatchEvent(new MouseEvent('mouseout'));
-                setSelectedPoint(null);
-            }
-        };
+        if (ctx.selectedGpxFile?.clickLatLng) {
+            const { lat, lng } = ctx.selectedGpxFile.clickLatLng;
+            const { distance } = minBy(trackCoordinates, (p) => Math.hypot(p.lat - lat, p.lng - lng));
+            hoverAtDistance(chart, distance);
+            setSelectedPoint({ dist: distance });
+        } else if (!chart.canvas.matches(':hover')) {
+            chart.canvas.dispatchEvent(new MouseEvent('mouseout'));
+            setSelectedPoint(null);
+        }
     }, [ctx.selectedGpxFile?.clickLatLng, trackCoordinates]);
 
     function showRange() {
@@ -587,16 +583,20 @@ function extremes(series) {
 
 function hoverAtDistance(chart, distance) {
     const pixel = chart.scales.x.getPixelForValue(distance);
-    const elements = chart
-        .getSortedVisibleDatasetMetas()
-        .filter((meta) => meta.label !== SLOPE)
-        .flatMap((meta) => meta.data)
-        .filter((element) => !element.skip);
+    const [slopeMetas, lineMetas] = partition(chart.getSortedVisibleDatasetMetas(), (meta) => meta.label === SLOPE);
+    const element = closestElement(lineMetas, pixel) ?? closestElement(slopeMetas, pixel);
+    if (!element) {
+        return;
+    }
     const rect = chart.canvas.getBoundingClientRect();
     chart.canvas.dispatchEvent(
-        new MouseEvent('mousemove', {
-            clientX: rect.left + (minBy(elements, (element) => Math.abs(element.x - pixel))?.x ?? pixel),
-            clientY: rect.top + (chart.chartArea.top + chart.chartArea.bottom) / 2,
-        })
+        new MouseEvent('mousemove', { clientX: rect.left + element.x, clientY: rect.top + element.y })
+    );
+}
+
+function closestElement(metas, pixel) {
+    return minBy(
+        metas.flatMap((meta) => meta.data).filter((element) => !element.skip),
+        (element) => Math.abs(element.x - pixel)
     );
 }
