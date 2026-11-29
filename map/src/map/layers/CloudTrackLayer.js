@@ -21,8 +21,9 @@ import { SHARE_FILE_TYPE } from '../../menu/share/shareConstants';
 import { addLayerToMap, applyZoomToFit } from '../util/MapManager';
 import { TRACKS_KEY, useRecentDataSaver } from '../../util/hooks/menu/useRecentDataSaver';
 import { useNavigate } from 'react-router-dom';
+import GeometryUtil from 'leaflet-geometryutil';
 
-function clickHandler({ ctx, file, navigate, recentSaver, e }) {
+function clickHandler({ ctx, file, navigate, recentSaver, map, e }) {
     const wptClick = isWptClick(e);
     if (!wptClick && ctx.createTrack?.enable) {
         return;
@@ -30,9 +31,11 @@ function clickHandler({ ctx, file, navigate, recentSaver, e }) {
     if (!wptClick && passClickToNavigation(e)) {
         return;
     }
+    const clickLatLng = wptClick ? null : (GeometryUtil.closest(map, e.propagatedFrom, e.latlng) ?? e.latlng);
     if (file.name === ctx.selectedGpxFile?.name) {
         if (!wptClick) {
             ctx.setSelectedWpt(null);
+            ctx.setSelectedGpxFile((o) => ({ ...o, clickLatLng }));
         }
         return;
     }
@@ -41,7 +44,7 @@ function clickHandler({ ctx, file, navigate, recentSaver, e }) {
     file.analysis = TracksManager.prepareAnalysis(file.analysis);
     file.mapObj = true;
     recentSaver(TRACKS_KEY, file);
-    ctx.setSelectedGpxFile({ ...file, cloudRedrawWpts: true });
+    ctx.setSelectedGpxFile({ ...file, cloudRedrawWpts: true, clickLatLng });
     ctx.setCurrentObjectType(OBJECT_TYPE_CLOUD_TRACK);
     navigate(
         {
@@ -60,7 +63,7 @@ export function addTrackToMap({ ctx, mtx, file, map, fit = false, recentSaver, n
     if (!layer) {
         return null;
     }
-    layer.on('click', (e) => clickHandler({ ctx, file, recentSaver, navigate, e }));
+    layer.on('click', (e) => clickHandler({ ctx, file, recentSaver, navigate, map, e }));
 
     if (fit || file.zoomToTrack) {
         panToTrack({ map, layer, mtx });
@@ -214,7 +217,7 @@ const CloudTrackLayer = () => {
                 if (file.wpts.length >= WPT_SIMPLIFY_THRESHOLD) {
                     simplifyTrackLayer({ layerGroup: file.gpx, file, map, ctx });
                     file.gpx.off('click');
-                    file.gpx.on('click', (e) => clickHandler({ ctx, file, navigate, recentSaver, e }));
+                    file.gpx.on('click', (e) => clickHandler({ ctx, file, navigate, recentSaver, map, e }));
                     addLayerToMap(map, file.gpx, 'add-cloud-track-to-map-zoom-move');
                     simplified = true;
                 }
@@ -253,7 +256,7 @@ const CloudTrackLayer = () => {
         getRenderedTracks(ctx).forEach((file) => {
             if (map.hasLayer(file.gpx)) {
                 file.gpx.off('click');
-                file.gpx.on('click', (e) => clickHandler({ ctx, file, navigate, recentSaver, e }));
+                file.gpx.on('click', (e) => clickHandler({ ctx, file, navigate, recentSaver, map, e }));
             }
         });
     }, [ctx.selectedGpxFile?.name, ctx.infoBlockWidth, ctx.createTrack?.enable]);
