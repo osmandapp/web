@@ -3,6 +3,7 @@ import { Box, Slider, SliderThumb } from '@mui/material';
 import React, { useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import isEmpty from 'lodash-es/isEmpty';
 import isEqual from 'lodash-es/isEqual';
+import minBy from 'lodash-es/minBy';
 import GraphManager, { cap, DISTANCE, ELEVATION, ELEVATION_SRTM, SLOPE, SPEED } from '../GraphManager';
 import { checkNextSegment, STEEPNESS, UNDEFINED_DATA } from './roadAttributes';
 import { hasValue, sampleSeries } from '../model/sampling';
@@ -129,6 +130,24 @@ export default function MainGraph({ profile, slopes, attrGraphData, visible, set
             window.seGraphData = null;
         };
     }, [profile, slopes]);
+
+    useEffect(() => {
+        if (!ctx.selectedGpxFile?.clickLatLng) {
+            return;
+        }
+        const chart = chartRef.current;
+        const { lat, lng } = ctx.selectedGpxFile.clickLatLng;
+        const { distance } = minBy(trackCoordinates, (p) => Math.hypot(p.lat - lat, p.lng - lng));
+        hoverAtDistance(chart, distance);
+        setSelectedPoint({ dist: distance });
+
+        return () => {
+            if (!chart.canvas.matches(':hover')) {
+                chart.canvas.dispatchEvent(new MouseEvent('mouseout'));
+                setSelectedPoint(null);
+            }
+        };
+    }, [ctx.selectedGpxFile?.clickLatLng, trackCoordinates]);
 
     function showRange() {
         const defaultPos =
@@ -472,6 +491,13 @@ export default function MainGraph({ profile, slopes, attrGraphData, visible, set
     function hideSelectedPoint() {
         GraphManager.hideGraphMarker(ctx, (point) => setSelectedPoint(point));
     }
+
+    function clearClickPoint() {
+        if (ctx.selectedGpxFile?.clickLatLng) {
+            ctx.setSelectedGpxFile((o) => ({ ...o, clickLatLng: null }));
+        }
+    }
+
     return (
         <>
             <Box id="se-main-graph" sx={{ p: 0, height: 180 }}>
@@ -484,15 +510,13 @@ export default function MainGraph({ profile, slopes, attrGraphData, visible, set
                     onMouseMove={(e) =>
                         GraphManager.handleGraphMouseMove(e, chartRef, ctx, trackCoordinates, (point) => {
                             if (point) {
-                                setSelectedPoint({
-                                    ind: point.index,
-                                    dist: point.distance,
-                                });
+                                setSelectedPoint({ dist: point.distance });
                             } else {
                                 setSelectedPoint(null);
                             }
                         })
                     }
+                    onMouseEnter={clearClickPoint}
                     onMouseLeave={() => hideSelectedPoint()}
                 />
             </Box>
@@ -559,4 +583,20 @@ function extremes(series) {
         min: valued.reduce((a, b) => (b.y < a.y ? b : a)),
         max: valued.reduce((a, b) => (b.y > a.y ? b : a)),
     };
+}
+
+function hoverAtDistance(chart, distance) {
+    const pixel = chart.scales.x.getPixelForValue(distance);
+    const elements = chart
+        .getSortedVisibleDatasetMetas()
+        .filter((meta) => meta.label !== SLOPE)
+        .flatMap((meta) => meta.data)
+        .filter((element) => !element.skip);
+    const rect = chart.canvas.getBoundingClientRect();
+    chart.canvas.dispatchEvent(
+        new MouseEvent('mousemove', {
+            clientX: rect.left + (minBy(elements, (element) => Math.abs(element.x - pixel))?.x ?? pixel),
+            clientY: rect.top + (chart.chartArea.top + chart.chartArea.bottom) / 2,
+        })
+    );
 }

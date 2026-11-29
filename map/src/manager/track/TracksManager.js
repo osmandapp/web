@@ -225,7 +225,7 @@ async function getTrackData(file) {
 // called from GeneralInfo and PanelButtons
 function handleEditCloudTrack(ctx) {
     return new Promise((resolve) => {
-        const track = { ...ctx.selectedGpxFile };
+        const track = { ...ctx.selectedGpxFile, clickLatLng: null };
         const name = prepareName(track.name, true);
         const localTrackNotFound = !ctx.localTracks.find((t) => t?.name === name);
 

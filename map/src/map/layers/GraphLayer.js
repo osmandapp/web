@@ -5,6 +5,7 @@ import { useMap } from 'react-leaflet';
 import TracksManager from '../../manager/track/TracksManager';
 import isEmpty from 'lodash-es/isEmpty';
 import { checkShowPoints } from '../util/TrackLayerProvider';
+import MarkerOptions from '../markers/MarkerOptions';
 
 export default function GraphLayer() {
     const ctx = useContext(AppContext);
@@ -44,6 +45,18 @@ export default function GraphLayer() {
             removeTrackRangeLine();
         }
     }, [ctx.trackRange]);
+
+    useEffect(() => {
+        if (!ctx.selectedGpxFile?.clickLatLng) {
+            return;
+        }
+        const marker = L.marker(ctx.selectedGpxFile.clickLatLng, {
+            icon: MarkerOptions.options.pointerGraph,
+            interactive: false,
+        }).addTo(map);
+
+        return () => marker.remove();
+    }, [ctx.selectedGpxFile?.clickLatLng]);
 
     useEffect(() => {
         if (ctx.selectedGpxFile.layers) {

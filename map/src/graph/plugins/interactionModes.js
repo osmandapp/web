@@ -1,5 +1,6 @@
 import { Interaction } from 'chart.js';
 import { getRelativePosition } from 'chart.js/helpers';
+import { SLOPE } from '../GraphManager';
 
 export const CUSTOM_MODE = 'myCustomMode';
 
@@ -10,7 +11,7 @@ Interaction.modes[CUSTOM_MODE] = function (chart, e, options, useFinalPosition) 
         //filter slope points and duplicates
         if (
             element.inXRange(position.x, useFinalPosition) &&
-            datasetIndex !== 2 &&
+            chart.data.datasets[datasetIndex].label !== SLOPE &&
             !items.some((i) => i.datasetIndex === datasetIndex)
         ) {
             items.push({ element, datasetIndex, index });
