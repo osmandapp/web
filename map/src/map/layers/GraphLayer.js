@@ -6,6 +6,7 @@ import TracksManager from '../../manager/track/TracksManager';
 import isEmpty from 'lodash-es/isEmpty';
 import { checkShowPoints } from '../util/TrackLayerProvider';
 import MarkerOptions from '../markers/MarkerOptions';
+import GraphManager from '../../graph/GraphManager';
 
 export default function GraphLayer() {
     const ctx = useContext(AppContext);
@@ -54,8 +55,13 @@ export default function GraphLayer() {
             icon: MarkerOptions.options.pointerGraph,
             interactive: false,
         }).addTo(map);
+        const clearClickPoint = () => GraphManager.clearClickPoint(ctx);
+        map.on('preclick', clearClickPoint);
 
-        return () => marker.remove();
+        return () => {
+            marker.remove();
+            map.off('preclick', clearClickPoint);
+        };
     }, [ctx.selectedGpxFile?.clickLatLng]);
 
     useEffect(() => {

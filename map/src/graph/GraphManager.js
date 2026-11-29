@@ -123,8 +123,15 @@ function hideGraphMarker(ctx, onPointSelect = null) {
     }
 }
 
+function clearClickPoint(ctx) {
+    if (ctx.selectedGpxFile?.clickLatLng) {
+        ctx.setSelectedGpxFile((o) => ({ ...o, clickLatLng: null }));
+    }
+}
+
 const GraphManager = {
     handleGraphMouseMove: handleGraphMouseMove,
     hideGraphMarker: hideGraphMarker,
+    clearClickPoint: clearClickPoint,
 };
 export default GraphManager;
