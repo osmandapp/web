@@ -1,6 +1,6 @@
 ---
-sidebar_position: 4
-title:  Audio / Video Notes
+sidebar_position: 7
+title:  Media
 ---
 
 import Tabs from '@theme/Tabs';
@@ -17,11 +17,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Overview {#overview}
 
-Your audio and video recordings can be useful in the future, such as memories of where you've been. They are available in the [My Places](../personal/myplaces.md) menu and are visible when the Audio/Video Notes plugin is enabled.
+Your audio and video recordings can be useful in the future, such as memories of where you've been. They are available in the [My Places](../personal/myplaces.md) menu and are visible when the Media plugin is enabled.
 
-The Audio/Video Notes plugin extends OsmAnd's functionality by allowing you to create their own notes in various formats, such as photos, video, or audio, and associate them with their geographic location or current location. You can make recordings only when the plugin is on, using the [Audio/Video Notes widget](../widgets/info-widgets.md#audiovideo-notes-widget) and/or the [map context menu](../map/map-context-menu.md#-audiovideo-note). The received data is automatically saved in [My Places](../personal/myplaces.md), from where it can be conveniently managed and shared.  
+The Media plugin extends OsmAnd's functionality by allowing you to create their own notes in various formats, such as photos, video, or audio, and associate them with their geographic location or current location. You can make recordings only when the plugin is on, using the [Audio/Video Notes widget](../widgets/info-widgets.md#audiovideo-notes-widget) and/or the [map context menu](../map/map-context-menu.md#-audiovideo-note). The received data is automatically saved in the [Media tab](../personal/myplaces.md#media) of My Places, from where it can be conveniently managed and shared.  
 
-All created audio and video notes compose the Record layer. When enabled on the map, it changes the view of the recorded data and there are more settings to manage the recordings. In the Record layer, audio and video notes are placed as POIs on the map, thus creating a user narrative visible only to the device owner.
+All created audio and video notes compose the Media layer. When enabled on the map, it changes the view of the recorded data and there are more settings to manage the recordings. In the Media layer, audio and video notes are placed as POIs on the map, thus creating a user narrative visible only to the device owner.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -36,9 +36,9 @@ All created audio and video notes compose the Record layer. When enabled on the 
 
 ## Required Setup Parameters {#required-setup-parameters}
 
-The audio/video notes are provided with the Audio/video notes plugin, and require the following setup:
+The audio/video notes are provided with the Media plugin, and require the following setup:
 
-1. Enable the [Audio/video notes plugin](../plugins/index.md#enable--disable) in the Plugins section of the *Main Menu*.  
+1. Enable the [Media plugin](../plugins/index.md#enable--disable) in the Plugins section of the *Main Menu*. 
 2. Add a [widget](../widgets/info-widgets.md#audiovideo-notes-widget) to the map screen for the most convenient use.
 3. Customize the [recording settings](#plugin-settings) for each profile, if necessary.  
 
@@ -49,7 +49,7 @@ The audio/video notes are provided with the Audio/video notes plugin, and requir
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,plugins_menu_group,audionotes_plugin_name,shared_string_settings"/>*  
+*<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_media,shared_string_settings"/>* 
 
 ![Audio video plugin settings Photo Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.png)
 
@@ -72,9 +72,9 @@ For each profile, you can configure the *audio and video recording options*.
 | **<Translate android="true" ids="multimedia_rec_split_title"/>** | If enabled, old video recordings will be automatically re-written and replaced with new video recordings if the storage size reaches the size limit.  |
 | **<Translate android="true" ids="rec_split_clip_length"/>** | This determines the upper time limit for recorded video clips. There are options with a range from 1 minute to 30 minutes.|
 | **<Translate android="true" ids="rec_split_storage_size"/>** | This establishes the size of the storage intended for recorded video. There are options with the range from 1024 MB to 62 GB. A specific range of options, and the default option, is determined with the parameters of a specific device. A system message will remind you of the storage size reaching the established limit. |
-| **<Translate android="true" ids="notes"/>** | This option re-directs you to the [Audio/video notes in My Places](../personal/myplaces.md) - central storage of all Audio/video notes ever made in the app. |
-| **<Translate android="true" ids="reset_plugin_to_default"/>** | You can establish the default values for all of the A/V notes settings.  |
-| **<Translate android="true" ids="copy_from_other_profile"/>** | Opens a dialog to select a profile to copy the Audio/video note recording configuration from, and establish it for the current profile. |
+| **<Translate android="true" ids="shared_string_media"/>** | Opens the [Media tab](../personal/myplaces.md#media) in My Places, the central storage of all photos, videos, and audio notes in the app. |
+| **<Translate android="true" ids="reset_plugin_to_default"/>** | You can establish the default values for all of the Media plugin settings.  |
+| **<Translate android="true" ids="copy_from_other_profile"/>** | Opens a dialog to select a profile to copy the Media plugin settings from, and establish them for the current profile. |
 
 
 ## Create a Single Note {#create-a-single-note}
@@ -147,7 +147,7 @@ For *audio and video notes*, the audio or video recorder is displayed respective
 It is possible to stop the recording with a tap of the <Translate android="true" ids="map_widget_av_notes"/> widget, regardless of whether the Context menu or the widget started the recording. For *a photo note*, the camera functionality shows up, and you can take a photo, view the result, accept and save it, or take a new photo.
 
 :::info note
-Automatically, all photo, audio, and video records are saved to: <Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/> tab. Each note is also saved as a favorite in the **media** folder. See [A/V Notes as Favorites](#av-notes-as-favorites).
+Automatically, all photo, audio, and video records are saved to: <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/> tab. Each note is also saved as a favorite in the **media** folder. See [Notes as Favorites](#notes-as-favorites).
 :::
 
 
@@ -170,15 +170,15 @@ You can manage your information, thoughts, ideas, etc. tied to a geographical pl
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Audio video plugin My places menu](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu.png)
+![Audio video plugin My places menu](@site/static/img/personal/my_places_media_android.webp)
 
 </TabItem>
 
 </Tabs>
 
-[My Places](../personal/myplaces.md) is a central repository for all your notes. It allows you to view all your notes in a sorted list, display a specific note on a map, and manage your entire list of notes.
+[My Places](../personal/myplaces.md) is a central repository for all your notes. The Media tab allows you to view all your notes in a sorted list or grid, display a specific note on a map, and manage your entire list of notes. For a full description of the tab, see [My Places](../personal/myplaces.md#media).
 
 
 ### Show on the Map {#show-on-the-map}
@@ -193,7 +193,7 @@ You can manage your information, thoughts, ideas, etc. tied to a geographical pl
 
 </Tabs>
 
-To show a specific note on the map, use the list of notes in My Places, find the needed one, and tap it. As a result, the map shows up, highlights the location of the note, and opens the Context menu. It is possible to work with the note by selecting the options in the context menu.
+To show a specific note on the map, find it in the Media tab of My Places, tap **⋮** next to it, and select **<Translate android="true" ids="shared_string_show_on_map"/>**. As a result, the map shows up, highlights the location of the note, and opens the Context menu. It is possible to work with the note by selecting the options in the context menu.
 
 
 ### Play {#play}
@@ -209,10 +209,10 @@ To show a specific note on the map, use the list of notes in My Places, find the
 
 </Tabs>
 
-To play a note, use the respective option in the [Context menu](../map/map-context-menu#overview) opened for the note:
+To play a note, use one of the following options:
 
-- on the map;
-- in My Places.
+- the **<Translate android="true" ids="recording_context_menu_play"/>** option in the [Context menu](../map/map-context-menu#overview) of the note on the map;
+- tap the note in the Media tab of My Places. It opens in a full-screen viewer and starts playing.
 
 The [Details](../map/map-context-menu#details) section provides more data about the notes, such as latitude and longitude, the date and time of the note, and photos.
 
@@ -229,14 +229,15 @@ The [Details](../map/map-context-menu#details) section provides more data about 
 
 </Tabs>
 
-To manage a note in My Places, tap the vertical triple points of the note in the list, and the available options show up, as follows:
+To manage a note in the Media tab of My Places, tap **⋮** next to the note in the list, and the available options show up, as follows:
 
-- **<Translate android="true" ids="recording_context_menu_play"/>** / **<Translate android="true" ids="watch"/>**. Open and view the selected video or play the audio note.
+- **<Translate android="true" ids="shared_string_view"/>**. Opens the note in a full-screen viewer. Audio starts playing.
 - **<Translate android="true" ids="shared_string_share"/>**. Easily share the selected note with others via various platforms.
 - **<Translate android="true" ids="shared_string_show_on_map"/>**. Shows the exact location and Context menu of the note on the map.
-- **<Translate android="true" ids="shared_string_rename"/>**. Change the name of the note for easier identification.
-- **<Translate android="true" ids="shared_string_delete"/>**. Removes notes permanently from the application.
+- **<Translate android="true" ids="shared_string_rename"/>**. Change the name of the note for easier identification. The new name is added before the generated part of the file name, so the note keeps its date, time, and location.
+- **<Translate android="true" ids="shared_string_delete"/>**. Removes notes permanently from the device.
 
+For all options of the menu, see [My Places](../personal/myplaces.md#media).
 
 ## Recording Widget {#recording-widget}
 
@@ -297,27 +298,7 @@ When a recording is stopped via an external input device, the Context menu is no
 
 </Tabs>
 
-The options on the bottom bar can be used to manage the list of notes in [My Places](../personal/myplaces.md#audiovideo-notes) menu.
-
-
-### Share with GPX Waypoints {#share-with-gpx-waypoints}
-
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
-
-![Share](@site/static/img/plugins/audio-video-notes/my_places_a-v_share_gpx.png)
-
-</TabItem>
-
-</Tabs>
-
-You could share all Notes including [GPX](../plugins/audio-video-notes.md#waypoints-created-from-notes) that has selected notes as waypoints on [My Places](../personal/myplaces.md#audiovideo-notes) screen by clicking on bottom menu button share. A checkbox will appear next to each note to select specific notes. There are two checkboxes above the notes: *A/V notes by date* to select all notes and the *Locations* checkbox. The *Locations* checkbox allows you to add a separate GPX file with coordinates and data.  
-
-Each note contains the time it was created, the amount of data, and if it is a record, the time of recording, and location data, you can add GPX data.  
-Supported file formats: audio - **3gp**, video - **mp4**, photo -**jpg**.
+To manage several notes at once in the Media tab of [My Places](../personal/myplaces.md#media), long tap a note to enter selection mode. Select the notes or tap **<Translate android="true" ids="shared_string_select_all"/>**, then tap **⋮** and choose **<Translate android="true" ids="shared_string_share"/>** or **<Translate android="true" ids="shared_string_delete"/>**.
 
 
 ### Show All on the Map {#show-all-on-the-map}
@@ -326,7 +307,7 @@ Supported file formats: audio - **3gp**, video - **mp4**, photo -**jpg**.
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+*<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![Show notes on the map](@site/static/img/plugins/audio-video-notes/recording_layer.png)
 
@@ -336,14 +317,14 @@ Supported file formats: audio - **3gp**, video - **mp4**, photo -**jpg**.
 
 Displayed on the map notes can tell your story, where you spotted signs, what door you needed to open, where the exit is, the optimal path, and more. You can show notes [one at a time](#show-on-the-map) or all at once.
 
-Use the [Recording](../map/point-layers-on-map#-audio--video-points-android) map layer to show or hide all notes. If you turn it on in the [Configure map](../map/configure-map-menu) menu, the Recording layer shows all notes on the map.
+Use the [Media](../map/point-layers-on-map#-audio--video-points-android) map layer to show or hide all notes. If you turn it on in the [Configure map](../map/configure-map-menu) menu, the Media layer shows all notes on the map.
 
 ![No notes on the map](@site/static/img/plugins/audio-video-notes/no_notes_on_map.png) ![Notes are on the map](@site/static/img/plugins/audio-video-notes/notes_on_map.png)
 
 
-## A/V Notes as Favorites {#av-notes-as-favorites}
+## Notes as Favorites {#notes-as-favorites}
 
-Audio, video, and photo notes are linked to Favorites. Each note has a matching favorite point in the **media** folder in *My Places → Favorites*, placed at the note's location and named after the note type and creation time, for example *Photo Oct 1, 2026 09:45*. The note file is attached to this favorite and appears in its [Media card](../personal/favorites.md#media). The note itself also remains available in the *A/V notes* tab.
+Audio, video, and photo notes are linked to Favorites. Each note has a matching favorite point in the **media** folder in *My Places → Favorites*, placed at the note's location and named after the note type and creation time, for example *Photo Oct 1, 2026 09:45*. The note file is attached to this favorite and appears in its [Media card](../personal/favorites.md#media). The note itself also remains available in the [Media](../personal/myplaces.md#media) tab.
 
 - When OsmAnd is updated to version 5.4 from an earlier version, a favorite is created automatically for each existing note.
 - New notes recorded with the widget or the map context menu are added to the **media** folder automatically.
@@ -403,18 +384,18 @@ You can specify names for each waypoint created manually.
 
 - A waypoint is available for viewing as a waypoint on the map and in the list of [waypoints of a specific track](../map/tracks/track-context-menu.md#points--waypoints). Deleting the waypoint does not delete the respective audio/video/photo note.
 
-- An audio, video, or photo note is available for viewing on the map and in the list of A/V notes in [My Places](../plugins/audio-video-notes#view-in-my-places). Deleting the audio, video, or photo note does not delete the respective waypoint.
+- An audio, video, or photo note is available for viewing on the map and in the [Media tab](../personal/myplaces.md#media) in My Places. Deleting the audio, video, or photo note does not delete the respective waypoint.
 
 - On the map, a waypoint and an audio, video, or photo note may or may not be visible on the map. It is determined by what layer is currently toggled on for the profile.
 
-- When neither Tracks nor Recording layer is toggled on, both waypoints and notes can be shown by tapping them in My Places. In this case, the map shows the locations of the tapped note, or respectively, the locations of all waypoints of the tapped track.
+- When neither Tracks nor Media layer is toggled on, both waypoints and notes can be shown by tapping them in My Places. In this case, the map shows the locations of the tapped note, or respectively, the locations of all waypoints of the tapped track.
 
 | Visible | Layer toggled on |
 | --- | --- |
 | Only waypoints | Tracks layer |
-| Waypoints and notes | Tracks and Recording layer |
-| Only notes | Recording layer |
-| None | Neither Tracks, not Recording layer. |
+| Waypoints and notes | Tracks and Media layer |
+| Only notes | Media layer |
+| None | Neither Tracks, not Media layer. |
 
 
 ### GPX File with Waypoints {#gpx-file-with-waypoints}
@@ -428,7 +409,7 @@ If viewing the GPX file of the track added with a waypoint from an audio/video/p
 
 ### File Name Details {#file-name-details}
 
-The <Translate android="true" ids="audionotes_plugin_name"/> plugin names audio, video, and photo files using the pattern `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, for example `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. The `location` part contains the latitude and longitude of the note, encoded according to the [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink) specification.
+The <Translate android="true" ids="shared_string_media"/> plugin names audio, video, and photo files using the pattern `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, for example `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. The `location` part contains the latitude and longitude of the note, encoded according to the [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink) specification.
 
 
 ### Export to JOSM {#export-to-josm}
