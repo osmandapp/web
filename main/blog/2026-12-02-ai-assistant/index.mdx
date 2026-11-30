@@ -213,6 +213,7 @@ We checked this from a computer: the assistant moved the map, ran an offline sea
 
 ## Known Limits of the Test Build
 
+- For now, the app is available only for Android.
 - The app is a test build and is distributed only as an APK file.
 - It needs an OsmAnd version with the permission request for connected apps. For now, use a fresh nightly build.
 - The on-phone models need a real phone GPU and do not start on an emulator.
@@ -220,8 +221,6 @@ We checked this from a computer: the assistant moved the map, ran an offline sea
 - Smaller models make more mistakes in multi-step requests, and a model can say that a request is done when the command failed. Check the result on the map. In the chat, each command is marked with ✓ or ✗; tap it to see the details.
 - Loading a model takes a lot of memory. In our test on a phone with 8 GB of memory, Android closed OsmAnd in the background while the model was loading, and the first request failed. If this happens, open OsmAnd again and repeat the request.
 - Over Wi-Fi, the computer and the phone must be on the same network.
-
-{/* TODO: confirm with the developers whether an iOS version is planned; nothing is said about iOS here */}
 
 If something doesn't work, or you have an idea for a request the assistant should understand, write to us on [GitHub](https://github.com/osmandapp/OsmAnd/issues) or through the [Support page](https://osmand.net/help-online/support/).
 
