@@ -1,0 +1,224 @@
+---
+slug: ai-assistant
+title: "OsmAnd AI Assistant: How to Try the Test Build"
+authors: eugene
+tags: [marketing, android]
+unlisted: true
+---
+
+import LinksTelegram from '@site/src/components/_linksTelegram.mdx';
+import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
+
+OsmAnd AI Assistant is a new, separate Android app that lets you control OsmAnd with plain requests such as "Find the nearest pharmacy" or "Switch to the bicycle profile". It works in two ways. A language model can run on the phone itself, so you chat with OsmAnd offline. Or the app can connect OsmAnd to an AI assistant on your computer, such as Claude Code, Codex, Cursor or VS Code.
+
+This is an early test build. It is not in the app stores, and details can change from one build to the next. This article explains how to install it, give it access to OsmAnd, and use both modes.
+
+{/* screenshot: main screen of OsmAnd AI Assistant with the two tabs, "On this phone" and "Computer" */}
+
+{/*truncate*/}
+
+## What You Need
+
+- An Android phone with Android 8.0 or newer.
+- OsmAnd, OsmAnd+ or OsmAnd~ (the [nightly build](https://osmand.net/docs/versions/nightly_versions)). The assistant needs an OsmAnd version that can ask you for permission for connected apps, so for now a fresh nightly build is the safe choice.
+- For the on-phone chat: free storage for the model (from about 1 GB to 2.3 GB) and a phone with a real GPU. The model does not start on an emulator.
+- For the computer mode: a computer on the same Wi-Fi network as the phone, or a USB cable.
+
+## Install the App
+
+1. Download the APK on your phone: [OsmAnd-AIConnector.apk](https://download.osmand.net/latest-night-build/OsmAnd-AIConnector.apk).
+2. Open the downloaded file. If Android asks, allow your browser or file manager to install apps from this source.
+3. Open the app. The file is called `OsmAnd-AIConnector.apk`, but on the phone the app is named **OsmAnd AI Assistant**.
+4. On the first start, Android asks to allow notifications. The app uses a notification to show that the connector is running in the background.
+
+{/* screenshot: Android notification permission request on the first start */}
+
+## Allow Access in OsmAnd
+
+The assistant can do nothing in OsmAnd until you allow it. You decide which parts of OsmAnd it can use.
+
+1. At the top of the screen, the app shows the OsmAnd version it works with. If you have several OsmAnd versions installed, tap it and pick one. **Check** tests the connection, and **Open** opens OsmAnd.
+2. Tap **Allow access**. OsmAnd opens the dialog *Allow OsmAnd AI Assistant to use OsmAnd?*
+3. Turn on the groups you want to share and tap **Allow**. To cancel, tap **Don't allow**.
+
+{/* screenshot: OsmAnd dialog "Allow OsmAnd AI Assistant to use OsmAnd?" with the list of groups */}
+
+**Map** and **Search** are on by default. All other groups are off until you turn them on yourself.
+
+| Group | What it is for |
+|:------|:---------------|
+| **Map** | Moving the map and changing the view: zoom, rotation, 3D tilt. |
+| **Search** | Offline search for places (POIs) and addresses. |
+| **My Position** | Access to your current location. |
+| **Navigation** | Building a route, starting and stopping navigation. |
+| **Favorites** | Adding a favorite. |
+| **Tracks: view** | Listing tracks, showing and hiding them on the map, reading their statistics and points. |
+| **Tracks: edit** | Changing your tracks. |
+| **Trip recording** | Starting and stopping trip recording and checking its status. |
+| **Screenshots** | Taking a screenshot of the OsmAnd map. |
+| **Settings** | Reading and changing OsmAnd settings, switching profiles. |
+
+{/* TODO: check the description of each group with the developers; the group names are from the dialog, the descriptions are matched to the list of assistant actions and are not confirmed one by one (especially My Position and Tracks: edit) */}
+
+After you tap **Allow**, the app lists the allowed groups under the OsmAnd name. You can change your choice later in OsmAnd, in the [Plugins](https://osmand.net/docs/user/plugins/) section.
+
+{/* TODO: add the exact menu path in OsmAnd where the access for OsmAnd AI Assistant is changed (the dialog only says "You can change this later in Plugins.") */}
+
+## Mode 1: On This Phone
+
+In the **On this phone** tab, you chat with OsmAnd inside the app. The answers come from a language model that runs on the phone. After the model is downloaded, it needs no internet connection, and nothing leaves the phone. Bigger models answer better, but they are slower and need more memory.
+
+### Choose a Model
+
+1. Tap **Choose a model**.
+2. Pick a model and tap **Download**.
+3. When the download is finished, tap **Use**.
+
+The models offered in the test build:
+
+| Model | Download | Notes |
+|:------|:---------|:------|
+| **Gemma 4 E2B** (recommended) | 2.3 GB | Runs on the phone's GPU. The best one in our tests: 18 of 20 commands and 6 of 7 multi-step requests were done right. It finds map style settings and can look at the OsmAnd screen. |
+| **Qwen3 1.7B** | 0.98 GB | Runs on the phone's GPU. A smaller download, but in multi-step requests it often stops halfway or guesses settings. |
+| **Gemini Nano** | Nothing to download | Google's model built into the phone (Android AICore). Available only on supported phones, such as Pixel 9 and newer. |
+
+When the model is ready, the header shows its name and status, for example *Qwen3 1.7B — Ready · runs on this phone, offline*.
+
+{/* screenshot: model list with Gemma 4 E2B, Qwen3 1.7B and Gemini Nano */}
+
+### Chat with OsmAnd
+
+Type a request in the **Ask OsmAnd…** field. You can ask to change the map, find a place, start navigation or look at your tracks. The app suggests a few requests to start with:
+
+- Turn on night mode
+- Find the nearest pharmacy
+- Switch to the bicycle profile
+- Show my tracks longer than 20 km
+- Is trip recording on?
+
+The assistant can only do what the allowed groups cover. For example, "Is trip recording on?" needs the **Trip recording** group, and "Show my tracks longer than 20 km" needs **Tracks: view**.
+
+The **Chats** panel keeps your saved chats. Tap **New session** to start a new one.
+
+{/* screenshot: chat on the phone with a request and the result in OsmAnd */}
+
+## Mode 2: Computer
+
+The **Computer** tab lets an AI assistant on your computer use OsmAnd on this phone: show places, plan routes, start navigation. It works with assistants that support the MCP protocol, such as Claude Code, Codex, Cursor and VS Code. Changes appear on the phone screen at once.
+
+### Turn On the Connector
+
+Turn on the **Connector** switch. The app shows the address it listens on, for example `Listening on <phone address>:8765`.
+
+Choose how the connector runs:
+
+- **In background** — works with the phone locked. A notification is shown while the connector is on.
+- **Screen on** — no notification. The connector stops when you leave this screen.
+
+You can also turn on **Keep the screen on while the assistant works**. The screen then stays on for 10 minutes after the assistant's last request, so the phone does not lock under it.
+
+{/* screenshot: "Computer" tab with the Connector switch on and the run mode options */}
+
+### Step 1: How the Computer Connects
+
+**Wi-Fi.** The computer and the phone must be on the same Wi-Fi network. With the option **Find the phone automatically**, the connection keeps working when the router gives the phone a new address. This option needs Python 3 on the computer. The app shows a one-time command that downloads a small bridge script from the phone. Run it on the computer:
+
+```bash
+mkdir -p ~/.osmand && curl -o ~/.osmand/osmand_mcp_bridge.py http://<phone address>:8765/osmand_mcp_bridge.py
+```
+
+Copy the command from the app: it already contains the address of your phone.
+
+**USB (adb).** Connect the phone with a cable and turn on USB debugging. Then run this command once per connection:
+
+```bash
+adb forward tcp:8765 tcp:8765
+```
+
+### Step 2: Add OsmAnd to Your AI Assistant
+
+The app has a tab for each assistant: **Claude Code**, **Codex**, **Cursor** and **VS Code**. Each tab shows a ready command or configuration with your access key and a **Copy** button, so you don't need to type anything by hand.
+
+**Claude Code** over Wi-Fi:
+
+```bash
+claude mcp add osmand -- python3 ~/.osmand/osmand_mcp_bridge.py --token <your key>
+```
+
+**Claude Code** over USB:
+
+```bash
+claude mcp add --transport http osmand http://127.0.0.1:8765/mcp --header "Authorization: Bearer <your key>"
+```
+
+Then start a new Claude Code session.
+
+For the other assistants, copy the snippet from the app and paste it into the right file:
+
+- **Codex** — `~/.codex/config.toml`, then restart Codex.
+- **Cursor** — `~/.cursor/mcp.json` (*Cursor › Settings › MCP*).
+- **VS Code** — `.vscode/mcp.json` in your project (GitHub Copilot agent mode).
+
+{/* screenshot: Step 2 with the assistant tabs and the Copy button (access key hidden) */}
+
+### Step 3: Try It
+
+Start a new chat in your assistant and ask, for example:
+
+> Show Amsterdam Centraal in OsmAnd and build a cycling route to the Rijksmuseum.
+
+Through the connector, an assistant can:
+
+- Read the OsmAnd status and profiles, and switch the profile.
+- Read and change OsmAnd settings.
+- Move the map and point the camera: zoom, rotation, 3D tilt.
+- Take a screenshot of the map.
+- Search offline for POIs and addresses.
+- Build a route, start and stop navigation.
+- Add a favorite.
+- List tracks with their statistics, show and hide them, and read track points.
+- Read and rearrange map widgets.
+- Start and stop trip recording, and read its status.
+- Run quick actions.
+- Read OsmAnd logs.
+- Record a "flyover" video of the map.
+
+We checked this from a computer: the assistant moved the map, ran an offline search, built a walking route (1.09 km, 18 min) and switched night mode.
+
+{/* screenshot: computer with the assistant chat next to the phone showing the built route */}
+
+## Privacy and Safety
+
+- **On-phone model.** In the **On this phone** mode, the model runs on your phone. After the download, it works offline, and nothing leaves the phone.
+- **Computer mode.** Here the assistant runs on your computer, and what it reads from OsmAnd goes to that assistant. Allow only the groups you are ready to share with it.
+- **Access groups.** What the assistant can and cannot do depends on the groups you allowed in OsmAnd. Only **Map** and **Search** are on by default.
+- **Access key.** The connection from the computer is protected by an access key, which is part of the commands and snippets the app shows. Treat it like a password, and don't post it in screenshots or bug reports.
+- **Resetting the key.** To replace the key, open the menu (⋮) and tap **Reset access key**. Assistants with the old key lose access, so copy the settings again for each of them.
+- **Turning it off.** When you don't need the computer mode, turn the **Connector** switch off.
+
+## Known Limits of the Test Build
+
+- The app is a test build and is distributed only as an APK file.
+- It needs an OsmAnd version with the permission request for connected apps. For now, use a fresh nightly build.
+- The on-phone models need a real phone GPU and do not start on an emulator.
+- Gemini Nano is available only on supported phones.
+- Smaller models make more mistakes in multi-step requests. Check the result on the map.
+- Over Wi-Fi, the computer and the phone must be on the same network.
+
+{/* TODO: confirm with the developers whether an iOS version is planned; nothing is said about iOS here */}
+
+If something doesn't work, or you have an idea for a request the assistant should understand, write to us on [GitHub](https://github.com/osmandapp/OsmAnd/issues) or through the [Support page](https://osmand.net/help-online/support/).
+
+{/* TODO: confirm that GitHub issues in osmandapp/OsmAnd is the right place for feedback on this app */}
+
+## Another Way: OsmAnd Cloud
+
+There is also a way to connect an assistant without this app. Assistants such as Claude can work with your OsmAnd Cloud data: favorites, tracks and settings. It needs OsmAnd Pro and is described in [Connected Apps — AI Assistants](https://osmand.net/docs/user/web/web-cloud#ai-assistants).
+
+______________________________________________
+
+**We appreciate your interest in us and thank you for taking the time to read this article. Join us on social media to keep up to date with the latest news and share your experiences. Your opinion is important to us.**
+
+- **Follow**: <LinksSocial/>
+
+- **Join**: <LinksTelegram/>
