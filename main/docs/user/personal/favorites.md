@@ -170,7 +170,7 @@ The Media section allows you to attach photos, videos, audio recordings, and ima
 
 After media is attached, it appears in the Media card in the favorite context menu. If no media is attached, the card shows *No media* and an *Add* button. The same Media card is also available for [Waypoints](../map/tracks/track-context-menu.md#points--waypoints).
 
-Audio, video, and photo notes created with the [Audio/Video Notes plugin](../plugins/audio-video-notes.md) are also saved as favorites with attached media.
+Audio, video, and photo notes created with the [Media plugin](../plugins/audio-video-notes.md) are also saved as favorites with attached media. All media attached to favorites is also available in the [Media tab](../personal/myplaces.md#media) of My Places.
 
 The Media card displays previews of attached items. The displayed items follow the selected sorting order. Tap *Show all* to open the complete gallery. The gallery displays all media attached to the selected favorite.
 

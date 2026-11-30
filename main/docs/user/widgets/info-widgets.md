@@ -708,12 +708,12 @@ This is a Mapillary plugin widget that provides quick access to the Mapillary ap
 <InfoAndroidOnly />
 
 :::note
-To add Audio/Video Notes widgets to the map screen, enable the OsmAnd [Audio/Video Notes plugin](../plugins/audio-video-notes.md).
+To add Audio/Video Notes widgets to the map screen, enable the OsmAnd [Media plugin](../plugins/audio-video-notes.md).
 :::
 
 ![Audio-video notes widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-These are Audio/video notes plugin widgets that provide quick access to start/stop taking audio, video, or photo notes.  
+These are Media plugin widgets that provide quick access to start/stop taking audio, video, or photo notes.  
 
 You can configure which action is selected by default:
 

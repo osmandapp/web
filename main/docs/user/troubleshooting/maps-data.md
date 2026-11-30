@@ -210,7 +210,7 @@ You can leave notes and mark locations on the map in various forms, each serving
 
 - *[Waypoints](../map/tracks/index.md#types-of-tracks)*. Waypoints are placed along routes you create, helping you mark specific stops or locations along your journey. You can add descriptions to these points as well. To add a waypoint, make a *long tap on the map → Directions → add as intermediate waypoint*.
 
-- *[Audio/Video Notes](../plugins/audio-video-notes.md)*. These notes allow you to attach audio, video, or photo files to specific locations on the map. To enable, activate the Audio/Video Notes plugin in *OsmAnd menu → Plugins*. To add one, make a *long tap → Actions → choose the required file to attach*.
+- *[Audio/Video Notes](../plugins/audio-video-notes.md)*. These notes allow you to attach audio, video, or photo files to specific locations on the map. To enable, activate the Media plugin in *OsmAnd menu → Plugins*. To add one, make a *long tap → Actions → Take an audio note, Take a video note, or Take a photo*.
 
 - *[OSM Notes](../plugins/osm-editing.md#create--modify-osm-note)*. These are reports you can create to highlight errors or missing information on OpenStreetMap. Enable the OSM editing plugin in the *OsmAnd menu → Plugins*. To add an OSM Note, make a *long tap → Actions → Add OSM note*.
 

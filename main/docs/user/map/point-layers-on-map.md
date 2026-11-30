@@ -14,7 +14,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Overview {#overview}
 
-The map can display points such as [Favorites](#favorites), [Points of Interest](#points-of-interest-pois), [Markers](#markers), [Wikipedia](#-wikipedia), [Search results](#search-results-poi), [Audio and Video notes](#-audio--video-points-android), and [OSM editing](#-osm-edit-points).
+The map can display points such as [Favorites](#favorites), [Points of Interest](#points-of-interest-pois), [Markers](#markers), [Wikipedia](#-wikipedia), [Search results](#search-results-poi), [Media notes](#-media-points-android), and [OSM editing](#-osm-edit-points).
 
 
 ## Favorites {#favorites}
@@ -248,13 +248,13 @@ OsmAnd has special points of interest marked with a “W” logo and linked to W
 [Read more](../plugins/wikipedia.md) how to download and use the Wikipedia feature in OsmAnd.
 
 
-## * Audio / Video Points (Android) {#-audio--video-points-android}
+## * Media Points (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Go to: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Go to: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![AV POI](@site/static/img/map/av_poi.png)
 
@@ -262,9 +262,9 @@ Go to: *<Translate android="true" ids="shared_string_menu,configure_map,layer_re
 
 </Tabs>
 
-Audio / Video notes are points with audio, photo, and video data on the map created by users.  
+Media points are audio, video, and photo notes created by users and shown on the map.  
 
-Requires [Audio / Video note plugin](../plugins/audio-video-notes.md).
+Requires [Media plugin](../plugins/audio-video-notes.md).
 
 
 ## * OSM Edit Points {#-osm-edit-points}
@@ -331,7 +331,7 @@ Waypoints, POIs, Favorite points, and Audio/video notes all refer to the concept
 
 [Favorite points](#favorites) are places users find particularly important or interesting and save to their list of favorite places. Places can include any location you may want to find and return to later.
 
-[Audio/video notes](#-audio--video-points-android). In GPX format, you can save audio and video recordings as waypoints. This allows you to associate media files to specific locations on the map or route.  
+[Media notes](#-media-points-android). In GPX format, you can save audio and video recordings as waypoints. This allows you to associate media files to specific locations on the map or route.  
 
 All of these point types can be saved in GPX format to provide you with location information and help with navigation and route planning. They serve different purposes, but the general idea is to store and transmit geographic information so you can use it in their navigation tasks.
 
