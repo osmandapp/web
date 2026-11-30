@@ -1,5 +1,5 @@
 ---
-source-hash: fd62270946384571ddb0174dfd6f8910f5b39a06592a0da455d7339a651cd91e
+source-hash: 36038585c23bb2f3013d8163abd46b60138b3a6da9250431b659a3e72f6f0695
 sidebar_position: 2
 title: مشتريات iOS
 ---
@@ -57,9 +57,11 @@ import Translate from '@site/src/components/Translate.js';
 
 
 
-:::danger 💥 الجمعة السوداء
+<!--
 
-*أسرع! هذا العرض متاح فقط حتى* **30 نوفمبر (23:59 UTC)**.
+:::danger 🍂 تخفيضات الخريف
+
+*أسرع! هذا العرض متاح فقط حتى* **4 أكتوبر (23:59 UTC)**.
 
 *بالنسبة للاشتراكات، يسري السعر المخفض على السنة الأولى.*
 
@@ -70,10 +72,10 @@ import Translate from '@site/src/components/Translate.js';
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
 | **نوع الشراء** | **مجاني** | **شراء لمرة واحدة** (مدى الحياة) | **اشتراك** (12 شهرًا) | **اشتراك** (شهر واحد / 12 شهرًا) |
-| **السعر (يورو)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
-| **السعر (دولار أمريكي)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
+| **السعر (يورو)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** |
+| **السعر (دولار أمريكي)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** |
 
-<!--
+-->
 
 
 |    | OsmAnd مجاني   | [Maps+](#install-osmand-ios) داخل التطبيق | [Maps+](#install-osmand-ios) اشتراك | [OsmAnd Pro](#install-osmand-ios) |
@@ -82,8 +84,6 @@ import Translate from '@site/src/components/Translate.js';
 | **نوع الشراء** | **مجاني** | **شراء لمرة واحدة** (مدى الحياة) | **اشتراك** (12 شهرًا) | **اشتراك** (شهر واحد / 12 شهرًا) |
 | **السعر (يورو)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 |
 | **السعر (دولار أمريكي)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 |
-
--->
 
 
 
@@ -100,6 +100,7 @@ import Translate from '@site/src/components/Translate.js';
 | [تنزيلات الخرائط](../start-with/download-maps.md) |  <details><summary>**٥ تنزيلات للخرائط** <br /> (يُحتسب تحديث الخريطة كتنزيل):</summary> <br /> - يُقصد بتنزيل الخريطة أو تحديثها فقط تنزيل-تحديث خريطة بلد (منطقة).<br /> - **خريطة العالم العامة**، **تصحيح الارتفاع العالمي**، **خطوط الخرائط** و**التوجيهات الصوتية** لا تُحتسب ضمن إمكانيات التنزيل الخمس.</details> | ✔ | ✔ |
 | [تحديثات الخرائط الشهرية](../personal/maps-resources.md#updates-menu) |  <details><summary>**مرة واحدة شهريًا** <br /> (مع تأخير يومين):</summary> * تقتصر على ٥ تنزيلات (يُحتسب تحديث الخريطة كتنزيل) </details> |  ✔ | ✔ |
 | [تحديثات الخرائط كل ساعة](../personal/maps-resources.md#live-updates)<br/>تحديثات حية (تأخير ساعة واحدة) - [**](#-map-updates) | **-** | **-**| ✔ |
+| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [تضاريس ثلاثية الأبعاد](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [بيانات التضاريس](../plugins/topography.md#overview)<br/>(خطوط الكنتور والتضاريس) | **-** | ✔ | ✔ |
 | [تخصيص ألوان شبكة الإحداثيات](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -111,9 +112,7 @@ import Translate from '@site/src/components/Translate.js';
 | [ملحق علم الفلك](../plugins/astronomy.md) — [تخطيط المراقبة](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [ملحق علم الفلك](../plugins/astronomy.md) — [وضع الواقع المعزز التفاعلي](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [ملحق علم الفلك](../plugins/astronomy.md) — [خريطة السماء دون اتصال](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
-| [لون خلفية الودجت المخصص](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [الملاحة عبر الإنترنت وغير متصل](../navigation/index.md)<br/>مع توجيهات منعطف بمنعطف | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [بحث فوري دون اتصال](../search/index.md) | ✔ | ✔ | ✔ |
 | [تسجيل الرحلة](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [تصدير مسارات GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

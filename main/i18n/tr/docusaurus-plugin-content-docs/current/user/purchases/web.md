@@ -1,5 +1,5 @@
 ---
-source-hash: f8670339cfccb0d19b9c0a4cfd6784df8ae5a2d73ff489f654522447fd5c3ae1
+source-hash: 4f5964f36ea6b0dd1490891fdde35c556566e85e11c870554eef0d3b298f2317
 sidebar_position: 3
 title:  Web Satın Almaları
 ---
@@ -39,9 +39,11 @@ Aşağıda OsmAnd ürünlerinin ABD ve AB'deki fiyatları bulunmaktadır. Diğer
 
 
 
-:::danger 💥 Kara Cuma
+<!--
 
-*Acele edin! Bu teklif yalnızca* **30 Kasım (23:59 UTC)** *tarihine kadar geçerlidir.*
+:::danger 🍂 Sonbahar İndirimi
+
+*Acele edin! Bu teklif yalnızca* **4 Ekim (23:59 UTC)** *tarihine kadar geçerlidir.*
 
 :::
 
@@ -50,15 +52,15 @@ Aşağıda OsmAnd ürünlerinin ABD ve AB'deki fiyatları bulunmaktadır. Diğer
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Satın Alma Türü** | **Ücretsiz** | **Tek Seferlik Satın Alma** (Ömür Boyu) | **Abonelik** (12 Ay) | **Abonelik** (1 Ay / 12 Ay) |**Tek Seferlik Satın Alma** (15 Yıl Pro / Maps+ Ömür Boyu) |
-| **Fiyat (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** | <s>€450</s> **€299.00** |
-| **Fiyat (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** | <s>$450</s> **$299.00** |
+| **Fiyat (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** | <s>€450</s> **€299.00** |
+| **Fiyat (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** | <s>$450</s> **$299.00** |
 
 :::note 
 Aboneliği [web sitemiz](https://osmand.net/pricing) üzerinden indirimli fiyatla satın aldığınızda 2 yıllık indirimli bir plan elde edersiniz.  
 Üçüncü yıldan itibaren tam fiyat uygulanır.
 :::
 
-<!--
+-->
 
 
 |    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
@@ -67,8 +69,6 @@ Aboneliği [web sitemiz](https://osmand.net/pricing) üzerinden indirimli fiyatl
 | **Purchase Type** | **Free** | **One-Time Purchase** (Lifetime) | **Subscription** (12 Months) | **Subscription** (1 Month / 12 Months) |**One-Time Purchase** (15 Years Pro / Maps+ Lifetime) |
 | **Price (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 | €450.00  |
 | **Price (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 | $450.00  |
-
--->
 
 
 

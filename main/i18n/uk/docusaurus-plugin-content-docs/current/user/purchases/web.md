@@ -1,7 +1,7 @@
 ---
-source-hash: f8670339cfccb0d19b9c0a4cfd6784df8ae5a2d73ff489f654522447fd5c3ae1
+source-hash: 4f5964f36ea6b0dd1490891fdde35c556566e85e11c870554eef0d3b298f2317
 sidebar_position: 3
-title:  Вебпокупки
+title:  Веб-покупки
 ---
 
 import Tabs from '@theme/Tabs';
@@ -39,36 +39,36 @@ import Translate from '@site/src/components/Translate.js';
 
 
 
-:::danger 💥 Чорна п'ятниця
+<!--
 
-*Поспішайте! Ця пропозиція діє лише до* **30 листопада (23:59 UTC)**.
+:::danger 🍂 Осінній розпродаж
+
+*Поспішайте! Ця пропозиція діє лише до* **4 жовтня (23:59 UTC)**.
 
 :::
 
 
-|    | OsmAnd Free   | **Maps+** Одноразова покупка | **Maps+** Підписка | **OsmAnd Pro** |**OsmAnd XV** |
+|    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Тип покупки** | **Безплатно** | **Одноразова покупка** (Довічно) | **Підписка** (12 місяців) | **Підписка** (1 місяць / 12 місяців) |**Одноразова покупка** (15 років Pro / Довічно Maps+) |
-| **Ціна (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** | <s>€450</s> **€299.00** |
-| **Ціна (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** | <s>$450</s> **$299.00** |
+| **Ціна (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** | <s>€450</s> **€299.00** |
+| **Ціна (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** | <s>$450</s> **$299.00** |
 
 :::note 
 Оформивши підписку зі знижкою на нашому [сайті](https://osmand.net/pricing), ви отримуєте знижений тариф на 2 роки.  
 З третього року діє повна ціна.
 :::
 
-<!--
+-->
 
 
-|    | OsmAnd Free   | **Maps+** Одноразова покупка | **Maps+** Підписка | **OsmAnd Pro** |**OsmAnd XV** |
+|    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Тип покупки** | **Безплатно** | **Одноразова покупка** (Довічно) | **Підписка** (12 місяців) | **Підписка** (1 місяць / 12 місяців) |**Одноразова покупка** (15 років Pro / Довічно Maps+) |
 | **Ціна (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 | €450.00  |
 | **Ціна (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 | $450.00  |
-
--->
 
 
 

@@ -1,5 +1,5 @@
 ---
-source-hash: f8670339cfccb0d19b9c0a4cfd6784df8ae5a2d73ff489f654522447fd5c3ae1
+source-hash: 7dd018034f91c3c379a76d03258772b0e506136d147238424b5ac05df4862680
 sidebar_position: 3
 title:  Webaankopen
 ---
@@ -39,9 +39,11 @@ Hieronder staan de prijzen voor OsmAnd-producten in de VS en de EU. Prijzen in a
 
 
 
-:::danger 💥 Black Friday
+<!--
 
-*Schiet op! Deze aanbieding is alleen beschikbaar tot* **30 november (23:59 UTC)**.
+:::danger 🍂 Herfstuitverkoop
+
+*Schiet op! Deze aanbieding is alleen beschikbaar tot* **4 oktober (23:59 UTC)**.
 
 :::
 
@@ -50,15 +52,15 @@ Hieronder staan de prijzen voor OsmAnd-producten in de VS en de EU. Prijzen in a
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Aankooptype** | **Gratis** | **Eenmalige aankoop** (Levenslang) | **Abonnement** (12 maanden) | **Abonnement** (1 maand / 12 maanden) |**Eenmalige aankoop** (15 jaar Pro / Maps+ Levenslang) |
-| **Prijs (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** | <s>€450</s> **€299.00** |
-| **Prijs (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** | <s>$450</s> **$299.00** |
+| **Prijs (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** | <s>€450</s> **€299.00** |
+| **Prijs (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** | <s>$450</s> **$299.00** |
 
 :::note 
-Als u een abonnement met korting afsluit via onze [website](https://osmand.net/pricing), krijgt u een tarief met korting voor 2 jaar.  
+Als je een abonnement met korting afsluit via onze [website](https://osmand.net/pricing), krijg je een tarief met korting voor 2 jaar.  
 Vanaf het derde jaar geldt de volledige prijs.
 :::
 
-<!--
+-->
 
 
 |    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
@@ -67,8 +69,6 @@ Vanaf het derde jaar geldt de volledige prijs.
 | **Aankooptype** | **Gratis** | **Eenmalige aankoop** (Levenslang) | **Abonnement** (12 maanden) | **Abonnement** (1 maand / 12 maanden) |**Eenmalige aankoop** (15 jaar Pro / Maps+ Levenslang) |
 | **Prijs (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 | €450.00  |
 | **Prijs (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 | $450.00  |
-
--->
 
 
 

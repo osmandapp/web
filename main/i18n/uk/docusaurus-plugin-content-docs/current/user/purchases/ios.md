@@ -1,5 +1,5 @@
 ---
-source-hash: fd62270946384571ddb0174dfd6f8910f5b39a06592a0da455d7339a651cd91e
+source-hash: 128c6a3c0461bcc75584d56b095a0ae9e2c8bab17befa8ebaf8ed344af899b90
 sidebar_position: 2
 title:  Покупки в iOS
 ---
@@ -55,9 +55,11 @@ import Translate from '@site/src/components/Translate.js';
 
 
 
-:::danger 💥 Чорна п'ятниця
+<!--
 
-*Поспішайте! Ця пропозиція діє лише до* **30 листопада (23:59 UTC)**.
+:::danger 🍂 Осінній розпродаж
+
+*Поспішайте! Ця пропозиція діє лише до* **4 жовтня (23:59 UTC)**.
 
 *Для підписок знижена ціна діє протягом першого року.*
 
@@ -68,10 +70,10 @@ import Translate from '@site/src/components/Translate.js';
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
 | **Тип покупки** | **Безплатно** | **Одноразова покупка** (Довічна) | **Підписка** (12 місяців) | **Підписка** (1 місяць / 12 місяців) |
-| **Ціна (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
-| **Ціна (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
+| **Ціна (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** |
+| **Ціна (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** |
 
-<!--
+-->
 
 
 |    | OsmAnd Free   | [Maps+](#install-osmand-ios) Внутрішня покупка | [Maps+](#install-osmand-ios) Підписка | [OsmAnd Pro](#install-osmand-ios) |
@@ -80,8 +82,6 @@ import Translate from '@site/src/components/Translate.js';
 | **Тип покупки** | **Безплатно** | **Одноразова покупка** (Довічна) | **Підписка** (12 місяців) | **Підписка** (1 місяць / 12 місяців) |
 | **Ціна (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 |
 | **Ціна (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 |
-
--->
 
 
 
@@ -98,6 +98,7 @@ import Translate from '@site/src/components/Translate.js';
 | [Завантаження мап](../start-with/download-maps.md) |  <details><summary>**5 завантажень мап** <br /> (оновлення мапи рахується як завантаження):</summary> <br /> - Завантаження або оновлення мапи означає лише завантаження-оновлення мапи країни (регіону).<br /> - **Оглядова мапа світу**, **Світова корекція висот**, **Шрифти мапи** та **Голосові підказки** не враховуються в 5 можливостей для завантаження.</details> | ✔ | ✔ |
 | [Щомісячні оновлення мап](../personal/maps-resources.md#updates-menu) |  <details><summary>**Раз на місяць** <br /> (із затримкою у 2 дні):</summary> * обмежено 5 завантаженнями (оновлення мапи рахується як завантаження) </details> |  ✔ | ✔ |
 | [Щогодинні оновлення мап](../personal/maps-resources.md#live-updates)<br/>Live-оновлення (затримка 1 година) - [**](#-map-updates) | **-** | **-**| ✔ |
+| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [3D-рельєф](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Топографічні дані](../plugins/topography.md#overview)<br/>(Ізолінії та Рельєф) | **-** | ✔ | ✔ |
 | [Координатна сітка — Налаштування кольору](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -109,9 +110,7 @@ import Translate from '@site/src/components/Translate.js';
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Планування спостережень](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Інтерактивний режим AR](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Офлайн-мапа неба](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
-| [Користувацький колір фону віджетів](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Офлайн та онлайн навігація](../navigation/index.md)<br/>з покроковими вказівками | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Офлайн миттєвий пошук](../search/index.md) | ✔ | ✔ | ✔ |
 | [Запис поїздки](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Експорт треків GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

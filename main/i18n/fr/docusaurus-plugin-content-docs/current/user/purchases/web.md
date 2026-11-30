@@ -1,5 +1,5 @@
 ---
-source-hash: f8670339cfccb0d19b9c0a4cfd6784df8ae5a2d73ff489f654522447fd5c3ae1
+source-hash: 7dd018034f91c3c379a76d03258772b0e506136d147238424b5ac05df4862680
 sidebar_position: 3
 title:  Achats sur le Web
 ---
@@ -39,9 +39,11 @@ Vous trouverez ci-dessous les prix des produits OsmAnd aux États-Unis et dans l
 
 
 
-:::danger 💥 Black Friday
+<!--
 
-*Dépêchez-vous ! Cette offre n'est valable que jusqu'au* **30 novembre (23:59 UTC)**.
+:::danger 🍂 Soldes d'automne
+
+*Dépêchez-vous ! Cette offre n'est valable que jusqu'au* **4 octobre (23:59 UTC)**.
 
 :::
 
@@ -50,8 +52,8 @@ Vous trouverez ci-dessous les prix des produits OsmAnd aux États-Unis et dans l
 | :------------- | :------------- | :----------------------- | :------------------- | :-------------------  |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Type d'achat** | **Gratuit** | **Achat unique** (À vie) | **Abonnement** (12 mois) | **Abonnement** (1 mois / 12 mois) |**Achat unique** (15 ans Pro / Maps+ à vie) |
-| **Prix (EUR)** | €0| <s>€69,99</s> **€34.99**| <s>€14.99</s> **€7.49**| €5.99 / <s>€39.99</s> **€19.99**|<s>€450</s> **€299.00**|
-| **Prix (USD)** | $0| <s>$69,99</s> **$34.99**| <s>$14.99</s> **$7.49**| $5.99 / <s>$39.99</s> **$19.99**|<s>$450</s> **$299.00**|
+| **Prix (EUR)** | €0| <s>€69,99</s> **€34.99**| <s>€14.99</s> **€7.49**| €2.99 / <s>€39.99</s> **€19.99**|<s>€450</s> **€299.00**|
+| **Prix (USD)** | $0| <s>$69,99</s> **$34.99**| <s>$14.99</s> **$7.49**| $2.99 / <s>$39.99</s> **$19.99**|<s>$450</s> **$299.00**|
 
 
 :::note 
@@ -59,7 +61,7 @@ En souscrivant un abonnement à prix réduit sur notre [site web](https://osmand
 À partir de la troisième année, le prix normal s'applique.
 :::
 
-<!--
+-->
 
 
 |    | OsmAnd Gratuit   | **Maps+** Achat unique | **Maps+** Abonnement | **OsmAnd Pro** |**OsmAnd XV** |
@@ -68,8 +70,6 @@ En souscrivant un abonnement à prix réduit sur notre [site web](https://osmand
 | **Type d'achat** | **Gratuit** | **Achat unique** (À vie) | **Abonnement** (12 mois) | **Abonnement** (1 mois / 12 mois) |**Achat unique** (15 ans Pro / Maps+ à vie) |
 | **Prix (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 | €450.00  |
 | **Prix (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 | $450.00  |
-
--->
 
 
 

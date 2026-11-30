@@ -1,5 +1,5 @@
 ---
-source-hash: fd62270946384571ddb0174dfd6f8910f5b39a06592a0da455d7339a651cd91e
+source-hash: 128c6a3c0461bcc75584d56b095a0ae9e2c8bab17befa8ebaf8ed344af899b90
 sidebar_position: 2
 title:  iOS Satın Almaları
 ---
@@ -55,9 +55,11 @@ Listede, ABD ve Avrupa bölgesi için OsmAnd ürün fiyatları hakkında bilgile
 
 
 
-:::danger 💥 Kara Cuma
+<!--
 
-*Acele edin! Bu teklif yalnızca* **30 Kasım (23:59 UTC)** *tarihine kadar geçerlidir.*
+:::danger 🍂 Sonbahar İndirimi
+
+*Acele edin! Bu teklif yalnızca* **4 Ekim (23:59 UTC)** *tarihine kadar geçerlidir.*
 
 *Aboneliklerde indirimli fiyat ilk yıl için geçerlidir.*
 
@@ -68,10 +70,10 @@ Listede, ABD ve Avrupa bölgesi için OsmAnd ürün fiyatları hakkında bilgile
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
 | **Satın Alma Türü** | **Ücretsiz** | **Tek Seferlik Satın Alma** (Ömür Boyu) | **Abonelik** (12 Ay) | **Abonelik** (1 Ay / 12 Ay) |
-| **Fiyat (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
-| **Fiyat (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
+| **Fiyat (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** |
+| **Fiyat (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** |
 
-<!--
+-->
 
 
 |    | OsmAnd Ücretsiz   | [Maps+](#install-osmand-ios) Uygulama İçi | [Maps+](#install-osmand-ios) Abonelik | [OsmAnd Pro](#install-osmand-ios) |
@@ -80,8 +82,6 @@ Listede, ABD ve Avrupa bölgesi için OsmAnd ürün fiyatları hakkında bilgile
 | **Satın Alma Türü** | **Ücretsiz** | **Tek Seferlik Satın Alma** (Ömür Boyu) | **Abonelik** (12 Ay) | **Abonelik** (1 Ay / 12 Ay) |
 | **Fiyat (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 |
 | **Fiyat (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 |
-
--->
 
 
 
@@ -98,6 +98,7 @@ Listede, ABD ve Avrupa bölgesi için OsmAnd ürün fiyatları hakkında bilgile
 | [Harita indirmeleri](../start-with/download-maps.md) |  <details><summary>**5 harita indirme** <br /> (harita güncellemesi indirme olarak sayılır):</summary> <br /> - Harita indirme veya güncelleme, yalnızca bir ülke (bölge) haritasının indirilmesi-güncellenmesi anlamına gelir.<br /> - **Dünya genel haritası**, **Dünya yükseklik düzeltmesi**, **Harita yazı tipleri** ve **Sesli komutlar** 5 indirme imkanı olarak sayılmaz.</details> | ✔ | ✔ |
 | [Aylık harita güncellemeleri](../personal/maps-resources.md#updates-menu) |  <details><summary>**Ayda bir kez** <br /> (2 gün gecikmeyle):</summary> * 5 indirme ile sınırlıdır (harita güncellemesi indirme olarak sayılır) </details> |  ✔ | ✔ |
 | [Saatlik harita güncellemeleri](../personal/maps-resources.md#live-updates)<br/>Canlı güncellemeler (1 saat gecikme) - [**](#-map-updates) | **-** | **-**| ✔ |
+| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [3D Rölyef](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Topografya verileri](../plugins/topography.md#overview)<br/>(Kontur çizgileri ve Arazi) | **-** | ✔ | ✔ |
 | [Koordinat Izgara — Renk Özelleştirme](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -109,9 +110,7 @@ Listede, ABD ve Avrupa bölgesi için OsmAnd ürün fiyatları hakkında bilgile
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Gözlem Planlaması](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Etkileşimli AR Modu](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Çevrimdışı Gökyüzü Haritası](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
-| [Özel widget arka plan rengi](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Çevrimdışı ve çevrimiçi navigasyon](../navigation/index.md)<br/>adım adım yol tarifleriyle | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Çevrimdışı anında arama](../search/index.md) | ✔ | ✔ | ✔ |
 | [Gezi kaydı](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX izlerini dışa aktar](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

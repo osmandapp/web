@@ -1,5 +1,5 @@
 ---
-source-hash: fd62270946384571ddb0174dfd6f8910f5b39a06592a0da455d7339a651cd91e
+source-hash: 36038585c23bb2f3013d8163abd46b60138b3a6da9250431b659a3e72f6f0695
 sidebar_position: 2
 title:  Achats iOS
 ---
@@ -55,9 +55,11 @@ La liste ci-dessous contient des informations sur les prix des produits OsmAnd p
 
 
 
-:::danger 💥 Black Friday
+<!--
 
-*Dépêchez-vous ! Cette offre n'est valable que jusqu'au* **30 novembre (23:59 UTC)**.
+:::danger 🍂 Soldes d'automne
+
+*Dépêchez-vous ! Cette offre n'est valable que jusqu'au* **4 octobre (23:59 UTC)**.
 
 *Pour les abonnements, le prix réduit s'applique la première année.*
 
@@ -68,10 +70,10 @@ La liste ci-dessous contient des informations sur les prix des produits OsmAnd p
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
 | **Type d'achat** | **Gratuit** | **Achat unique** (À vie) | **Abonnement** (12 mois) | **Abonnement** (1 mois / 12 mois) |
-| **Prix (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
-| **Prix (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
+| **Prix (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** |
+| **Prix (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** |
 
-<!--
+-->
 
 
 |    | OsmAnd Gratuit   | [Maps+](#install-osmand-ios) Achat intégré | [Maps+](#install-osmand-ios) Abonnement | [OsmAnd Pro](#install-osmand-ios) |
@@ -80,8 +82,6 @@ La liste ci-dessous contient des informations sur les prix des produits OsmAnd p
 | **Type d'achat** | **Gratuit** | **Achat unique** (À vie) | **Abonnement** (12 mois) | **Abonnement** (1 mois / 12 mois) |
 | **Prix (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 |
 | **Prix (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 |
-
--->
 
 
 
@@ -98,6 +98,7 @@ La liste ci-dessous contient des informations sur les prix des produits OsmAnd p
 | [Téléchargements de cartes](../start-with/download-maps.md) |  <details><summary>**5 téléchargements de cartes** <br /> (la mise à jour d'une carte compte comme un téléchargement) :</summary> <br /> - Le téléchargement ou la mise à jour d'une carte signifie uniquement le téléchargement-mise à jour de la carte d'un pays (région).<br /> - La **carte générale du monde**, la **correction d'altitude mondiale**, les **polices de carte** et les **invites vocales** ne sont pas comptabilisés dans les 5 possibilités de téléchargement.</details> | ✔ | ✔ |
 | [Mises à jour mensuelles des cartes](../personal/maps-resources.md#updates-menu) |  <details><summary>**Une fois par mois** <br /> (avec 2 jours de retard) :</summary> * limité à 5 téléchargements (la mise à jour d'une carte compte comme un téléchargement) </details> |  ✔ | ✔ |
 | [Mises à jour horaires des cartes](../personal/maps-resources.md#live-updates)<br/>Mises à jour en direct (délai d'1 heure) - [**](#-map-updates) | **-** | **-**| ✔ |
+| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [Relief 3D](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Données topographiques](../plugins/topography.md#overview)<br/>(Courbes de niveau et Terrain) | **-** | ✔ | ✔ |
 | [Grille de coordonnées — Personnalisation de la couleur](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -109,9 +110,7 @@ La liste ci-dessous contient des informations sur les prix des produits OsmAnd p
 | [Plugin Astronomie](../plugins/astronomy.md) — [Planification d'observation](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Plugin Astronomie](../plugins/astronomy.md) — [Mode AR interactif](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Plugin Astronomie](../plugins/astronomy.md) — [Carte du ciel hors ligne](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
-| [Couleur d'arrière-plan des widgets personnalisée](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Navigation hors ligne et en ligne](../navigation/index.md)<br/>avec instructions détaillées | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Recherche instantanée hors ligne](../search/index.md) | ✔ | ✔ | ✔ |
 | [Enregistrement de trajet](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Exporter des traces GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

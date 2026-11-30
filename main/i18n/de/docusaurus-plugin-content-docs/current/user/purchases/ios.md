@@ -1,5 +1,5 @@
 ---
-source-hash: fd62270946384571ddb0174dfd6f8910f5b39a06592a0da455d7339a651cd91e
+source-hash: 36038585c23bb2f3013d8163abd46b60138b3a6da9250431b659a3e72f6f0695
 sidebar_position: 2
 title:  iOS-Käufe
 ---
@@ -55,9 +55,11 @@ In der Liste finden Sie Informationen zu den Preisen des OsmAnd-Produkts für di
 
 
 
-:::danger 💥 Black Friday
+<!--
 
-*Beeilen Sie sich! Dieses Angebot gilt nur bis* **30. November (23:59 UTC)**.
+:::danger 🍂 Herbst-Sale
+
+*Beeilen Sie sich! Dieses Angebot gilt nur bis* **4. Oktober (23:59 UTC)**.
 
 *Bei Abonnements gilt der ermäßigte Preis für das erste Jahr.*
 
@@ -68,10 +70,10 @@ In der Liste finden Sie Informationen zu den Preisen des OsmAnd-Produkts für di
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
 | **Kaufart** | **Kostenlos** | **Einmalkauf** (Lebenslang) | **Abonnement** (12 Monate) | **Abonnement** (1 Monat / 12 Monate) |
-| **Preis (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
-| **Preis (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
+| **Preis (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** |
+| **Preis (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** |
 
-<!--
+-->
 
 
 |    | OsmAnd Kostenlos   | [Maps+](#install-osmand-ios) In-App | [Maps+](#install-osmand-ios) Abonnement | [OsmAnd Pro](#install-osmand-ios) |
@@ -80,8 +82,6 @@ In der Liste finden Sie Informationen zu den Preisen des OsmAnd-Produkts für di
 | **Kaufart** | **Kostenlos** | **Einmalkauf** (Lebenslang) | **Abonnement** (12 Monate) | **Abonnement** (1 Monat / 12 Monate) |
 | **Preis (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 |
 | **Preis (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 |
-
--->
 
 
 
@@ -98,6 +98,7 @@ In der Liste finden Sie Informationen zu den Preisen des OsmAnd-Produkts für di
 | [Karten-Downloads](../start-with/download-maps.md) |  <details><summary>**5 Karten-Downloads** <br /> (Kartenaktualisierung zählt als Download):</summary> <br /> - Karten-Download oder -Update bedeutet nur das Herunterladen/Aktualisieren einer Länder- (Regionen-) Karte.<br /> - **Weltübersichtskarte**, **Welt-Höhenkorrektur**, **Kartenschriftarten** und **Sprachansagen** werden nicht als 5 Download-Möglichkeiten gezählt.</details> | ✔ | ✔ |
 | [Monatliche Kartenupdates](../personal/maps-resources.md#updates-menu) |  <details><summary>**Einmal im Monat** <br /> (mit 2 Tagen Verzögerung):</summary> * beschränkt auf 5 Downloads (Kartenaktualisierung zählt als Download) </details> |  ✔ | ✔ |
 | [Stündliche Kartenupdates](../personal/maps-resources.md#live-updates)<br/>Live-Updates (1 Stunde Verzögerung) - [**](#-map-updates) | **-** | **-**| ✔ |
+| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [3D-Relief](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Topografiedaten](../plugins/topography.md#overview)<br/>(Höhenlinien und Gelände) | **-** | ✔ | ✔ |
 | [Koordinatenraster – Farbanpassung](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -109,9 +110,7 @@ In der Liste finden Sie Informationen zu den Preisen des OsmAnd-Produkts für di
 | [Astronomie-Plugin](../plugins/astronomy.md) — [Beobachtungsplanung](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Astronomie-Plugin](../plugins/astronomy.md) — [Interaktiver AR-Modus](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Astronomie-Plugin](../plugins/astronomy.md) — [Offline-Himmelskarte](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
-| [Benutzerdefinierte Widget-Hintergrundfarbe](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Offline- und Online-Navigation](../navigation/index.md)<br/>mit Abbiegehinweisen | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Offline-Sofortsuche](../search/index.md) | ✔ | ✔ | ✔ |
 | [Routenaufzeichnung](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX-Tracks exportieren](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |
@@ -123,7 +122,7 @@ In der Liste finden Sie Informationen zu den Preisen des OsmAnd-Produkts für di
 | [SQLitedb/mbtiles Kartenunterstützung](../map/raster-maps.md#manage-map-data) | ✔ | ✔ | ✔ |
 | [Favoritenpunkte](../map/point-layers-on-map.md)<br/>Lesezeichen und Wegpunkte | ✔ | ✔ | ✔ |
 | [Audio-/Bild-/Videopunkte](../plugins/audio-video-notes.md) | ✔ | ✔ | ✔ |
-| [OsmAnd Online GPS-Tracker](../plugins/osmand-tracker.md) | ✔ | ✔ | ✔ |
+| [OsmAnd Online GPS Tracker](../plugins/osmand-tracker.md) | ✔ | ✔ | ✔ |
 | [App-Profil exportieren/importieren](../personal/profiles.md#actions) | ✔ | ✔ | ✔ |
 
 #### ** Kartenupdates {#-map-updates}
@@ -164,7 +163,7 @@ or
 
 *<Translate ios="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Weiter mit OsmAnd Pro*
 
-![Pro-Plan](@site/static/img/purchases/pro_new.png)
+![Pro Plan](@site/static/img/purchases/pro_new.png)
 
 ### Maps+ Kauf {#maps-purchase}
 
@@ -172,7 +171,7 @@ or
 
 *<Translate ios="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Tippen Sie auf die Liste der Maps+-Funktionen → Weiter mit Maps+*
 
-![Maps+-Plan](@site/static/img/purchases/maps_new.png)
+![Maps+ Plan](@site/static/img/purchases/maps_new.png)
 
 
 ## Alte Abonnements (vor 4.0) {#legacy-subscriptions-prior-40}
@@ -191,7 +190,7 @@ Verwenden Sie dieselbe Apple-ID, um Ihre Käufe wiederherzustellen.
 - Öffnen Sie OsmAnd Maps mit einer aktiven Internetverbindung.
 - Um Käufe wiederherzustellen, folgen Sie diesen Schritten: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,purchases,restore_purchases"/>* und oben auf dem Bildschirm sollte erscheinen, dass Maps+(Pro, Live) aktiviert ist.
 
-![Pro-Plan](@site/static/img/purchases/maps_purchases_ios.png)
+![Pro Plan](@site/static/img/purchases/maps_purchases_ios.png)
 
 **Wenn keine der Methoden funktioniert hat:**
 
