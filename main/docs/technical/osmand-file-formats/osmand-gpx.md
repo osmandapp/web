@@ -52,6 +52,7 @@ This section describes how OsmAnd displays tracks on the map and the customizati
 |:----------------------------------------|:---------|
 | `<color>`                                 | - Defines the color of the track line on the map.  <br/>  - *String:* HEX color code `#RRGGBB` or `#AARRGGBB` |
 | `<width>`                                 | - Specifies the width of the track line. <br/>  - *String:* `“thin”`, `“medium"`, `“bold”` (defined by the `“currentTrackWidth”` attribute), or integer (1-24) |
+| `<line_style>`                            | - Defines the style of the track line (Android only). <br/> - *String:* `"solid"` (default), `"dashed"`, `"dotted"` |
 | `<show_arrows>`                           | - Enables or disables direction arrows along the track. <br/> - *Bool:* `"true"` / `"false"` |
 | `<show_start_finish>`                     | - Shows or hides markers for the start and end of the track. <br/> - *Bool:* `"true"` / `"false"` |
 | `<split_type>`                            | - Specifies the type of segmentation for the track. <br/> - *String:* `"no_split"`, `"distance"`, `"time"` |

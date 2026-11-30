@@ -38,7 +38,7 @@ OsmAnd releases several Ready-To-Use builds daily, allowing you to track new fea
 - New **Panoramax plugin** with street-level imagery as a map layer, filtered by contributor, date, and type.
 - Realistic **[sun shadows](https://osmand.net/docs/user/plugins/topography#sun-position)** cast by 3D buildings and terrain, and adjustable **[Terrain shadows](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** for 3D Relief.
 - Media library in **[My Places](https://osmand.net/docs/user/personal/myplaces)** that gathers your photos, videos, and audio notes in one place.
-- Dashed and dotted lines in **[track appearance](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**, also available as a folder's default appearance.
+- Dashed and dotted lines in **[track appearance](https://osmand.net/docs/user/map/tracks/appearance#line-style)**, also available as a folder's default appearance.
 - New Travel speed settings with a speed range for route calculation and an arrival time based on your actual speed in **[vehicle parameters](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
 - New **[Quick action](https://osmand.net/docs/user/widgets/quick-action#my-places)** to show or hide one or several tracks with a single tap.
 - **[Contour line](https://osmand.net/docs/user/plugins/topography#contour-lines)** labels can face uphill, as on paper topographic maps.

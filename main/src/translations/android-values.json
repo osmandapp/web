@@ -11154,7 +11154,11 @@
   "terrain_shadows": "Terrain shadows",
   "travel_speed": "Travel speed",
   "poi_check_date": "Check date",
-  "poi_zone": "Zone"
+  "poi_zone": "Zone",
+  "gpx_line_style": "Line style",
+  "gpx_line_style_solid": "Solid",
+  "gpx_line_style_dashed": "Dashed",
+  "gpx_line_style_dotted": "Dotted"
 
 
 
