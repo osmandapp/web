@@ -46,7 +46,6 @@ import {
 } from '../util/creator/LocalTrackLayerHelper';
 import { hideMarkersUnderPin } from '../util/MarkerSelectionService';
 import { passClickToNavigation } from '../../manager/NavigationManager';
-import { stopClickAtTrack } from './TravelLayer';
 import { assignPointIds, assignWptIds, findPointIndex } from '../../manager/track/TrackOperations';
 
 const EDITOR_PICKS_POINT_CLASS = 'track-editor-picks-point';
@@ -384,7 +383,7 @@ export default function LocalClientTrackLayer() {
                     return;
                 }
                 if (!ctx.createTrack?.enable) {
-                    stopClickAtTrack(map, e);
+                    L.DomEvent.stopPropagation(e);
                     ctx.setCreateTrack({
                         enable: true, // start-editor
                         edit: true,

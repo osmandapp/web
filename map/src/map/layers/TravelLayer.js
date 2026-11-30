@@ -124,12 +124,6 @@ export function isTravelSearchOn(map) {
     return L.DomUtil.hasClass(map.getContainer(), SEARCH_CURSOR_CLASS);
 }
 
-export function stopClickAtTrack(map, e) {
-    if (!isTravelSearchOn(map)) {
-        L.DomEvent.stopPropagation(e);
-    }
-}
-
 export default function TravelLayer() {
     const ctx = useContext(AppContext);
     const ttx = useContext(TravelContext);
