@@ -13,7 +13,7 @@ OsmAnd AI Assistant is a new, separate Android app that lets you control OsmAnd 
 
 This is an early test build. It is not in the app stores, and details can change from one build to the next. This article explains how to install it, give it access to OsmAnd, and use both modes.
 
-{/* screenshot: main screen of OsmAnd AI Assistant with the two tabs, "On this phone" and "Computer" */}
+![OsmAnd AI Assistant main screen](./img/main_screen.webp)
 
 {/*truncate*/}
 
@@ -41,7 +41,9 @@ The assistant can do nothing in OsmAnd until you allow it. You decide which part
 2. Tap **Allow access**. OsmAnd opens the dialog *Allow OsmAnd AI Assistant to use OsmAnd?*
 3. Turn on the groups you want to share and tap **Allow**. To cancel, tap **Don't allow**.
 
-{/* screenshot: OsmAnd dialog "Allow OsmAnd AI Assistant to use OsmAnd?" with the list of groups */}
+|| |
+|:--------|:---------|
+|![Choosing the OsmAnd app](./img/osmand_picker.webp)| ![Allow access dialog in OsmAnd](./img/allow_access.webp) |
 
 **Map** and **Search** are on by default. All other groups are off until you turn them on yourself.
 
@@ -84,7 +86,7 @@ The models offered in the test build:
 
 When the model is ready, the header shows its name and status, for example *Qwen3 1.7B — Ready · runs on this phone, offline*.
 
-{/* screenshot: model list with Gemma 4 E2B, Qwen3 1.7B and Gemini Nano */}
+![Model list](./img/model_list.webp)
 
 ### Chat with OsmAnd
 
@@ -117,7 +119,7 @@ Choose how the connector runs:
 
 You can also turn on **Keep the screen on while the assistant works**. The screen then stays on for 10 minutes after the assistant's last request, so the phone does not lock under it.
 
-{/* screenshot: "Computer" tab with the Connector switch on and the run mode options */}
+![Computer tab with the connector on](./img/computer_connector.webp)
 
 ### Step 1: How the Computer Connects
 
@@ -159,7 +161,7 @@ For the other assistants, copy the snippet from the app and paste it into the ri
 - **Cursor** — `~/.cursor/mcp.json` (*Cursor › Settings › MCP*).
 - **VS Code** — `.vscode/mcp.json` in your project (GitHub Copilot agent mode).
 
-{/* screenshot: Step 2 with the assistant tabs and the Copy button (access key hidden) */}
+![Adding OsmAnd to an AI assistant](./img/computer_setup.webp)
 
 ### Step 3: Try It
 
