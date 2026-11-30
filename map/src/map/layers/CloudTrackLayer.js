@@ -1,5 +1,5 @@
 import { useCallback, useContext, useEffect, useState } from 'react';
-import AppContext, { isCloudTrack, OBJECT_TYPE_CLOUD_TRACK } from '../../context/AppContext';
+import AppContext, { isCloudTrack, isShareTrack, OBJECT_TYPE_CLOUD_TRACK } from '../../context/AppContext';
 import MapContext from '../../context/MapContext';
 import { useMap } from 'react-leaflet';
 import TrackLayerProvider, { isWptClick, redrawWptsOnLayer, WPT_SIMPLIFY_THRESHOLD } from '../util/TrackLayerProvider';
@@ -38,6 +38,9 @@ function clickHandler({ ctx, file, navigate, recentSaver, map, e }) {
         if (!wptClick) {
             ctx.setSelectedWpt(null);
             ctx.setSelectedGpxFile((o) => ({ ...o, clickLatLng }));
+            if (!isShareTrack(ctx)) {
+                showTrackMenu({ ctx, file, navigate });
+            }
         }
         return;
     }
@@ -47,15 +50,7 @@ function clickHandler({ ctx, file, navigate, recentSaver, map, e }) {
     file.mapObj = true;
     recentSaver(TRACKS_KEY, file);
     ctx.setSelectedGpxFile({ ...file, cloudRedrawWpts: true, clickLatLng });
-    ctx.setCurrentObjectType(OBJECT_TYPE_CLOUD_TRACK);
-    navigate(
-        {
-            pathname: MAIN_URL_WITH_SLASH + TRACKS_URL + INFO_MENU_URL + encodeURIComponent(encodeString(file.name)),
-            hash: window.location.hash,
-        },
-        { replace: true }
-    );
-    ctx.setInfoBlockWidth(MENU_INFO_OPEN_SIZE + 'px');
+    showTrackMenu({ ctx, file, navigate });
     ctx.setUpdateInfoBlock(true);
 }
 
@@ -378,6 +373,18 @@ const CloudTrackLayer = () => {
 
 function isTrackRenderedOnMap(file) {
     return !!(file?.url && file.gpx);
+}
+
+function showTrackMenu({ ctx, file, navigate }) {
+    ctx.setCurrentObjectType(OBJECT_TYPE_CLOUD_TRACK);
+    navigate(
+        {
+            pathname: MAIN_URL_WITH_SLASH + TRACKS_URL + INFO_MENU_URL + encodeURIComponent(encodeString(file.name)),
+            hash: window.location.hash,
+        },
+        { replace: true }
+    );
+    ctx.setInfoBlockWidth(MENU_INFO_OPEN_SIZE + 'px');
 }
 
 function getRenderedTracks(ctx) {
