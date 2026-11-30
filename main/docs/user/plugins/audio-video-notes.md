@@ -51,7 +51,7 @@ The audio/video notes are provided with the Media plugin, and require the follow
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_media,shared_string_settings"/>* 
 
-![Audio video plugin settings Photo Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.png)
+![Audio video plugin settings Photo Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.webp)
 
 </TabItem>
 
@@ -202,8 +202,7 @@ To show a specific note on the map, find it in the Media tab of My Places, tap *
 
 <TabItem value="android" label="Android">
 
-![Audio video plugin Context menu](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png)  
-![Audio video plugin My places menu actions](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Audio video plugin Context menu](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png) ![Audio video plugin My places menu actions](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
@@ -223,7 +222,7 @@ The [Details](../map/map-context-menu#details) section provides more data about 
 
 <TabItem value="android" label="Android">
 
-![Audio video plugin My places menu actions](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Audio video plugin My places menu actions](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
@@ -245,7 +244,7 @@ For all options of the menu, see [My Places](../personal/myplaces.md#media).
 
 <TabItem value="android" label="Android">
 
-![The widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![The widget](@site/static/img/plugins/audio-video-notes/widget.png) 
+![The widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![The widget](@site/static/img/plugins/audio-video-notes/widget.webp) 
 
 </TabItem>
 
@@ -292,7 +291,7 @@ When a recording is stopped via an external input device, the Context menu is no
 
 <TabItem value="android" label="Android">
 
-![Audio video plugin My places menu Three actions](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.png)
+![Audio video plugin My places menu Three actions](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.webp)
 
 </TabItem>
 
@@ -309,7 +308,7 @@ To manage several notes at once in the Media tab of [My Places](../personal/mypl
 
 *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
-![Show notes on the map](@site/static/img/plugins/audio-video-notes/recording_layer.png)
+![Show notes on the map](@site/static/img/plugins/audio-video-notes/media_layer.webp)
 
 </TabItem>
 
@@ -319,7 +318,7 @@ Displayed on the map notes can tell your story, where you spotted signs, what do
 
 Use the [Media](../map/point-layers-on-map#-audio--video-points-android) map layer to show or hide all notes. If you turn it on in the [Configure map](../map/configure-map-menu) menu, the Media layer shows all notes on the map.
 
-![No notes on the map](@site/static/img/plugins/audio-video-notes/no_notes_on_map.png) ![Notes are on the map](@site/static/img/plugins/audio-video-notes/notes_on_map.png)
+![No notes on the map](@site/static/img/plugins/audio-video-notes/no_notes_on_map.webp) ![Notes are on the map](@site/static/img/plugins/audio-video-notes/notes_on_map.webp)
 
 
 ## Notes as Favorites {#notes-as-favorites}
