@@ -62,9 +62,7 @@ The assistant can do nothing in OsmAnd until you allow it. You decide which part
 
 {/* TODO: check the description of each group with the developers; the group names are from the dialog, the descriptions are matched to the list of assistant actions and are not confirmed one by one (especially My Position and Tracks: edit) */}
 
-After you tap **Allow**, the app lists the allowed groups under the OsmAnd name. You can change your choice later in OsmAnd, in the [Plugins](https://osmand.net/docs/user/plugins/) section.
-
-{/* TODO: add the exact menu path in OsmAnd where the access for OsmAnd AI Assistant is changed (the dialog only says "You can change this later in Plugins.") */}
+After you tap **Allow**, the app lists the allowed groups under the OsmAnd name. You can change your choice later in OsmAnd: *Menu › [Plugins](https://osmand.net/docs/user/plugins/) › OsmAnd AI Connector*. Each OsmAnd app on the phone keeps its own permissions.
 
 ## Mode 1: On This Phone
 
@@ -102,9 +100,9 @@ The assistant can only do what the allowed groups cover. For example, "Is trip r
 
 The **Chats** panel keeps your saved chats. Tap **New session** to start a new one.
 
-![Chat with the model ready and example requests](./img/chat_ready.webp)
-
-{/* TODO: add a screenshot of a chat with a request and its result in OsmAnd */}
+|| |
+|:--------|:---------|
+|![Chat with the model ready and example requests](./img/chat_ready.webp)| ![Chat with a request and the answer](./img/chat_result.webp) |
 
 ## Mode 2: Computer
 
@@ -219,7 +217,8 @@ We checked this from a computer: the assistant moved the map, ran an offline sea
 - It needs an OsmAnd version with the permission request for connected apps. For now, use a fresh nightly build.
 - The on-phone models need a real phone GPU and do not start on an emulator.
 - Gemini Nano is available only on supported phones.
-- Smaller models make more mistakes in multi-step requests. Check the result on the map.
+- Smaller models make more mistakes in multi-step requests, and a model can say that a request is done when the command failed. Check the result on the map. In the chat, each command is marked with ✓ or ✗; tap it to see the details.
+- Loading a model takes a lot of memory. In our test on a phone with 8 GB of memory, Android closed OsmAnd in the background while the model was loading, and the first request failed. If this happens, open OsmAnd again and repeat the request.
 - Over Wi-Fi, the computer and the phone must be on the same network.
 
 {/* TODO: confirm with the developers whether an iOS version is planned; nothing is said about iOS here */}
