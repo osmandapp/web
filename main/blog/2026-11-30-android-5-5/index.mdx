@@ -3,7 +3,6 @@ slug: osmand-android-5-5-released
 title: OsmAnd 5.5 (Android)
 authors: eugene
 tags: [release, android]
-unlisted: true
 ---
 
 import Tabs from '@theme/Tabs';
@@ -20,20 +19,22 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 OsmAnd 5.5 for Android is now available on Google Play. Update the app to explore the new features and improvements.
 
-This release is built around search: the new Spatial Search is now on by default and finds what you mean, even when you type it your own way. Android Auto becomes free for everyone and learns to suggest your next trip right on the car dashboard, and the free version now includes all maps of one region. Cities also gain depth with realistic shadows from 3D buildings and terrain, Panoramax brings street-level imagery to the map, and the new Media library keeps all your photos, videos, and audio notes in one place.
+The free version now includes all maps of one region, and Android Auto becomes free for everyone and learns to suggest your next trip right on the car dashboard. Search is rebuilt too: the new Spatial Search is now on by default and finds what you mean, even when you type it your own way. Cities also gain depth with realistic shadows from 3D buildings and terrain, Panoramax brings street-level imagery to the map, and the new Media library keeps all your photos, videos, and audio notes in one place.
 
 [🔄 **Update Now!**](https://play.google.com/store/apps/dev?id=8483587772816822023)
 
 Thanks to all our users for their feedback and suggestions. Your input is invaluable in helping us improve OsmAnd and make it the best navigation app for Android.
+
+![OsmAnd 5.5 for Android](./img/5-5-preview.webp)
 
 {/*truncate*/}
 
 
 ## What's new
 
-- [Spatial Search on by default](#spatial-search-is-on-by-default): search around a place, better ranking, synonyms, and suggested corrections
-- [Android Auto updates](#android-auto-updates): free for everyone, previous route and recent destinations on the dashboard, automatic Free ride, Google Assistant and Gemini
 - [Free version](#free-version-maps-of-one-region): all maps of one region
+- [Android Auto updates](#android-auto-updates): **free for everyone**, previous route and recent destinations on the dashboard, automatic Free ride, Google Assistant and Gemini, roundabout exits on the car display, and its own map mode
+- [Spatial Search on by default](#spatial-search-is-on-by-default): search around a place, better ranking, synonyms, and suggested corrections
 - [Sun shadows for 3D buildings and terrain](#sun-shadows-for-3d-buildings-and-terrain)
 - [Panoramax plugin](#panoramax-plugin): street-level imagery on the map
 - [Media library](#media-library): all photos, videos, and audio notes in one place
@@ -41,11 +42,52 @@ Thanks to all our users for their feedback and suggestions. Your input is invalu
 - [Travel speed settings](#travel-speed-settings) for routing and arrival time
 - [Quick action to show or hide tracks](#quick-action-to-show-or-hide-tracks)
 - [Contour line labels face uphill](#contour-line-labels-face-uphill)
+- [Intermediate destinations in route details](#intermediate-destinations-in-route-details)
 - [Support for BLE power meters](#support-for-ble-power-meters)
 - [Other updates and improvements](#other-updates-and-improvements)
 - [Bug fixes](#bug-fixes).
 
 
+
+
+## Free version: maps of one region
+
+The [**free version**](https://osmand.net/docs/user/purchases/android#free-and-paid-features) of OsmAnd includes all maps of one region instead of a limited number of downloads. A region is a country, or a state in the USA, Canada, Russia, Brazil, India, China, and Australia. The first map you download sets your free region, and other maps of the same region download without limits. Updates of the maps you already have are always free.
+
+To download a map from another region, you can replace your free region: the maps of the previous region are deleted, while the world map and plugin maps such as contour lines and Wikipedia stay. When a replacement isn't available, OsmAnd asks for your email or offers **Maps+** with maps of all regions. If you already use the free version, your free region is set by your current location or by the region with the most map data, and everything you have downloaded stays.
+
+|| |
+|:--------|:---------|
+|![Free version](./img/free_version.webp)| ![Free version](./img/free_version_2.webp) |
+
+
+## Android Auto updates
+
+[**Android Auto**](https://osmand.net/docs/user/navigation/auto-car) is now **free for everyone** who installed OsmAnd from Google Play, with no purchase or subscription needed. It also gets a few changes that save you taps on the road.
+
+|| |
+|:--------|:---------|
+|![Android Auto dashboard cards](@site/static/img/navigation/auto-car/android_auto_dashboard_suggestions.webp)| ![Android Auto route preview countdown](@site/static/img/navigation/auto-car/android_auto_card_countdown.webp) |
+
+### Destination cards on the dashboard
+
+OsmAnd now shows up to five [cards](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions) on the Android Auto dashboard. The first one brings back your previous route with all its stops, and the rest are your recent destinations, newest first. Tap a card, and OsmAnd opens the route preview while the Start button counts down from 10 — navigation begins by itself, or right away if you tap Start. The cards are hidden during navigation.
+
+### Automatic Free ride
+
+When no route is set and the car has been moving for a short while, OsmAnd switches to [**Free ride**](https://osmand.net/docs/user/navigation/auto-car#destination-points) by itself. This is handy when you stop often and Android Auto reconnects every time you turn the engine back on.
+
+### Google Assistant and Gemini
+
+During navigation, you can control OsmAnd [by voice](https://osmand.net/docs/user/navigation/auto-car#voice-control): mute or unmute voice prompts, end navigation, or avoid tolls.
+
+### Roundabout exits on the car display
+
+At a roundabout, the [next turn](https://osmand.net/docs/user/navigation/auto-car#next-turn) shows which exit to take not only on the main Android Auto screen, but also on the instrument cluster and the head-up display, if your car has them.
+
+### Map mode controlled by the car
+
+OsmAnd in Android Auto has its own [Map mode](https://osmand.net/docs/user/navigation/auto-car#map-mode), separate from the phone app. Choose **Automatic** to switch between day and night with your car, or **Day** or **Night** to keep the map as it is.
 
 
 ## Spatial Search is on by default
@@ -65,29 +107,6 @@ Want to know why offline search is so hard and how we solved it? Watch the video
 
 ![Spatial Search](../2026-10-26-offline-search-video/img/fuel.webp)
 
-## Android Auto updates
-
-[**Android Auto**](https://osmand.net/docs/user/navigation/auto-car) is free for everyone who installed OsmAnd from Google Play, with no purchase or subscription needed. It also gets a few changes that save you taps on the road.
-
-### Destination cards on the dashboard
-
-OsmAnd now shows up to five [cards](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions) on the Android Auto dashboard. The first one brings back your previous route with all its stops, and the rest are your recent destinations, newest first. Tap a card, and OsmAnd opens the route preview while the Start button counts down from 10 — navigation begins by itself, or right away if you tap Start. The cards are hidden during navigation.
-
-### Automatic Free ride
-
-When no route is set and the car has been moving for a short while, OsmAnd switches to [**Free ride**](https://osmand.net/docs/user/navigation/auto-car#destination-points) by itself. This is handy when you stop often and Android Auto reconnects every time you turn the engine back on.
-
-### Google Assistant and Gemini
-
-During navigation, you can control OsmAnd [by voice](https://osmand.net/docs/user/navigation/auto-car#voice-control): mute or unmute voice prompts, end navigation, or avoid tolls.
-
-
-## Free version: maps of one region
-
-The [**free version**](https://osmand.net/docs/user/purchases/android#free-and-paid-features) of OsmAnd includes all maps of one region instead of a limited number of downloads. A region is a country, or a state in the USA, Canada, Russia, Brazil, India, China, and Australia. The first map you download sets your free region, and other maps of the same region download without limits. Updates of the maps you already have are always free.
-
-To download a map from another region, you can replace your free region: the maps of the previous region are deleted, while the world map and plugin maps such as contour lines and Wikipedia stay. When a replacement isn't available, OsmAnd asks for your email or offers **Maps+** with maps of all regions. If you already use the free version, your free region is set by your current location or by the region with the most map data, and everything you have downloaded stays.
-
 
 ## Sun shadows for 3D buildings and terrain
 
@@ -106,6 +125,8 @@ The new **Panoramax** plugin shows street-level imagery from Panoramax, a federa
 
 You can filter imagery by **contributor**, **date**, or **type**, and show or hide the layer with a dedicated Quick action. Panoramax photos are available online only.
 
+![Panoramax](./img/panoramax.webp)
+
 
 ## Media library
 
@@ -116,12 +137,18 @@ Browse files in a grid, group them, and sort them, including by file size. Each 
 - **Detach** removes a file from a Favorite, while the file stays on your device and in the Media library.
 - **Delete** removes the file from your device and from every Favorite it is attached to.
 
+|| |
+|:--------|:---------|
+|![Media library](./img/media_library.webp)| ![Media library](./img/media_library_2.webp) |
+
 
 ## Dashed and dotted track lines
 
 Tracks get a new **Line style** option in [**track appearance**](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings): **Solid**, **Dashed**, or **Dotted**. Different line styles make it easier to tell planned routes, recorded trips, and alternatives apart at a glance.
 
 Dashed and dotted styles work with a solid track color. The line style is also part of a folder's default appearance, so new tracks in that folder get it automatically.
+
+![Dashed and dotted track lines](./img/track_line_styles.webp)
 
 
 ## Travel speed settings
@@ -144,9 +171,14 @@ A new [**Quick action**](https://osmand.net/docs/user/widgets/quick-action#my-pl
 
 [**Contour lines**](https://osmand.net/docs/user/plugins/topography#contour-lines) get a new **Label direction** setting. Choose **Upright** to keep the numbers easy to read, or **Uphill** to read the terrain like a paper topographic map: the top of each height number faces higher ground, and the short ticks on the lines point downhill.
 
-|| |
-|:--------|:---------|
-|![Contour Labels Upright](./img/contour_labels_upright.webp)| ![Contour Labels Uphill](./img/contour_labels_uphill.webp) |
+![Contour Labels Uphill](./img/contour_labels_uphill.webp)
+
+
+## Intermediate destinations in route details
+
+[**Route details**](https://osmand.net/docs/user/navigation/setup/route-details#instructions) now list all intermediate destinations of your route. Each one appears in the turn-by-turn list at its place along the route, with its number, name, and the distance and time from the start. The final destination is marked with its own icon. Tap an intermediate destination in the list to open it on the map.
+
+![Intermediate destinations in route details](@site/static/img/navigation/route/navigation_turn_andr.webp)
 
 
 ## Support for BLE power meters
@@ -158,19 +190,31 @@ The [**External sensors**](https://osmand.net/docs/user/plugins/external-sensors
 
 - **[3D Relief](https://osmand.net/docs/user/plugins/topography#3d-relief)** has its own item in Configure map and its own settings screen. If the relief looks too dark, lower the intensity of [Terrain shadows](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android) there.
 
-- **Navigation settings in route links.** A shared route link now includes the navigation settings.  
+- **[Navigation settings in route links.](https://osmand.net/docs/user/navigation/setup/route-details#share--save-actions)** A shared route link now includes the navigation settings.  
 
 - **[Start from notification.](https://osmand.net/docs/user/plugins/trip-recording#notifications)** The trip recording "Notification" option is renamed to make clear what it does: it shows a notification with a button to start recording. While recording, a notification is always shown.  
 
-- **Average vertical speed.** The Average glide ratio widget can show average vertical speed.  
+- **[Average vertical speed.](https://osmand.net/docs/user/widgets/info-widgets#average-glide-ratio)** The Average glide ratio widget can show average vertical speed.  
 
-- **Permissions for connected apps.** Apps that use the OsmAnd API ask for access by group, such as map, search, navigation, or tracks. You can change these permissions later in Plugins.  
+- **Permissions for connected apps.** Apps that use the OsmAnd API ask for access by group, such as map, search, navigation, or tracks. You can change these permissions later in [Plugins](https://osmand.net/docs/user/plugins/).  
 
-- **Battery saving mode** in General settings limits the map to 20 frames per second to reduce battery drain and device heating.  
+- **Battery saving mode** in [General settings](https://osmand.net/docs/user/personal/profiles#general-settings) limits the map to 20 frames per second to reduce battery drain and device heating.  
 
-- **[Opening hours](https://osmand.net/docs/user/map/map-context-menu#object-info)** show public holidays and school holidays in your language. 
+- **[Opening hours](https://osmand.net/docs/user/map/map-context-menu#object-info)** show public holidays and school holidays in your language, and the date the hours were last checked, when OpenStreetMap has it. 
 
 - **[OsmAnd Cloud](https://osmand.net/docs/user/personal/osmand-cloud)** warns about files with names too long for your device, so you can rename them in OsmAnd Cloud.  
+
+- **[Search history](https://osmand.net/docs/user/search/search-history#sort-and-filter).** The full History screen lets you find items by name, sort them, and filter them by type and category.  
+
+- **[Original icon for Favorites.](https://osmand.net/docs/user/personal/favorites#favorite-icons)** When you add a place to Favorites, the icon list starts with **Original**, so you can always return to the place's own icon.  
+
+- **[Arrival prompt.](https://osmand.net/docs/user/navigation/setup/route-navigation#start--stop-navigation)** A new destination from another app, a geo link, or search replaces the "You have arrived" prompt, so the new route isn't lost.  
+
+- **[Phone numbers](https://osmand.net/docs/user/map/map-context-menu#object-info)** in place details are split into groups of digits, for example, +33 6 12 34 56 78.  
+
+- **[Fullscreen mode](https://osmand.net/docs/user/personal/profiles#other)** can also hide the status bar and the navigation bar.  
+
+- **[Map style](https://osmand.net/docs/user/map-legend/osmand#via-ferrata).** Via ferrata is shown from zoom 12 together with paths, access paths to climbing crags stand out with [Climbing routes](https://osmand.net/docs/user/map/routes/types-of-routes#climbing-routes) on, hitchhiking stops get their own icon and can be found in search, and pedestrian profiles draw shared foot and cycle paths as footpaths.  
 
 
 ## Bug fixes 
