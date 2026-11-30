@@ -35,7 +35,7 @@ To access a plugin's functionality, it must first be [enabled](#enable--disable)
 
 Go to: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Enable*
 
-![Enable plugins Android](@site/static/img/settings/plugins_enable_android.png) ![Plugin example Android](@site/static/img/settings/plugin_example_android.png)
+![Enable plugins Android](@site/static/img/settings/plugins_enable_android.webp) ![Plugin example Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -77,7 +77,7 @@ OsmAnd Plugins may augment these Feature groups: **Layers**, **Widgets**, **Cont
 | [Weather](../plugins/weather.md) | [Map layer](../plugins/weather.md#display-weather-on-the-map), [Widget](../plugins/weather#weather-widgets), [Screen](../plugins/weather.md#weather-forecast-screen) |
 | [Nautical map view](#nautical-map-view) | [Map style](../plugins/nautical-charts.md#nautical-map-style), [Profile](../plugins/nautical-charts.md#nautical-profile)  |
 | [Ski map view](#ski-map-view) | [Map style](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Profile](../plugins/ski-maps.md#skiing-profile) |
-|[Audio/video notes](#audiovideo-notes) 🤖  | [Map layer](../plugins/audio-video-notes.md#show-all-on-the-map), [Context menu](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
+|[Media](#media) 🤖  | [Map layer](../plugins/audio-video-notes.md#show-all-on-the-map), [Context menu](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
 |[Parking position](#parking-position) | [Context menu](../plugins/parking.md#set-a-spot), [Widget](../plugins/parking.md#parking-widget) |
 |[OpenStreetMap editing](#openstreetmap-editing)| [Map layer](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Map layer](../plugins/mapillary.md#map-layer), [Context menu](../plugins/mapillary.md#map-context-menu) , [Widget](../plugins/mapillary.md#mapillary-widget)|
@@ -105,7 +105,7 @@ Most plugins provide specific profile or global settings, which can be accessed 
 
 <TabItem value="android" label="Android">
 
-![Settings plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Settings plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Settings plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Settings plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -125,7 +125,7 @@ The following plugins provide their own settings:
 |:------------|:-------|
 | [Trip recording](#trip-recording) | Сonfigure the trip recording [operation modes](../plugins/trip-recording.md#required-setup-parameters) |
 | [Weather](#weather) | Configure measurement units for displaying weather events |
-|[Audio/video notes](#audiovideo-notes) 🤖  | Select [video format, how long to store, etc.](../plugins/audio-video-notes.md#plugin-settings) |
+|[Media](#media) 🤖  | Select [video format, how long to store, etc.](../plugins/audio-video-notes.md#plugin-settings) |
 |[OpenStreetMap editing](#openstreetmap-editing)| Specify user [login](../plugins/osm-editing.md#settings)  |
 |  [External Sensors](#external-sensors) 🤖  | Connect to external device [Settings](../plugins/external-sensors.md#required-setup-parameters) |
 |  [Accessibility](#accessibility) 🤖  | [Settings](../plugins/accessibility.md#plugin-settings) allow you to use Accessibility [Android features](https://www.android.com/accessibility/) inside OsmAnd. |
@@ -169,9 +169,9 @@ Nautical map view provides detailed graphical representation of oceans, seas, co
 
 Ski Map View shows winter colors and pistes downhill or cross-country, as well as cable cars, chairlifts, facilities and services nearby, which is useful for navigating destinations such as recreation areas, ski resorts and terrain parks.
 
-### [Audio/Video Notes](./audio-video-notes.md) {#audiovideo-notes}
+### [Media](./audio-video-notes.md) {#media}
 
-Create audio/video notes for future reference, e.g. to remember a event, scene, or interaction. Created audio/video notes are available from *My places* as well as on the map as an individual layer of user-made stories and thoughts tied to a geolocation. For Android only.  
+Create audio, video, and photo notes for future reference, e.g. to remember an event, scene, or interaction. Created notes are available from the [Media tab](../personal/myplaces.md#media) in *My Places* as well as on the map as an individual layer of user-made stories and thoughts tied to a geolocation. For Android only.  
 
 ### [Parking Position](./parking.md) {#parking-position}
 

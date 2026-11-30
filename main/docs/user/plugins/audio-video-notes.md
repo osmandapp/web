@@ -316,7 +316,7 @@ To manage several notes at once in the Media tab of [My Places](../personal/mypl
 
 Displayed on the map notes can tell your story, where you spotted signs, what door you needed to open, where the exit is, the optimal path, and more. You can show notes [one at a time](#show-on-the-map) or all at once.
 
-Use the [Media](../map/point-layers-on-map#-audio--video-points-android) map layer to show or hide all notes. If you turn it on in the [Configure map](../map/configure-map-menu) menu, the Media layer shows all notes on the map.
+Use the [Media](../map/point-layers-on-map#-media-points-android) map layer to show or hide all notes. If you turn it on in the [Configure map](../map/configure-map-menu) menu, the Media layer shows all notes on the map.
 
 ![No notes on the map](@site/static/img/plugins/audio-video-notes/no_notes_on_map.webp) ![Notes are on the map](@site/static/img/plugins/audio-video-notes/notes_on_map.webp)
 
@@ -335,8 +335,7 @@ Audio, video, and photo notes are linked to Favorites. Each note has a matching 
 
 <TabItem value="android" label="Android">
 
-![Notes and waypoints on the map](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png)  
-![Waypoints on the track](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
+![Notes and waypoints on the map](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png) ![Waypoints on the track](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
 
 </TabItem>
 

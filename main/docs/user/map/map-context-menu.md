@@ -888,16 +888,16 @@ In case you use *Offline mode* to add / edit POI or OSM Note, you will need to u
 <InfoAndroidOnly />
 
 :::note
-To record audio/video notes, enable the OsmAnd [**Audio/Video Notes plugin**](../plugins/audio-video-notes.md).
+To record audio/video notes, enable the OsmAnd [**Media plugin**](../plugins/audio-video-notes.md).
 :::
 
 ![Action Audio-Video Android](@site/static/img/map/action_av_note_android.png)
 
 Records or takes a media note at a selected point on the map.
 
-- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - makes a [audio note](../map/point-layers-on-map.md#-audio--video-points-android) on selected point (creates new point on the overlay with audio icon).
-- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - makes a [video note](../map/point-layers-on-map.md#-audio--video-points-android) on selected point (creates new point on the overlay with video icon).
-- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - makes a [photo point](../map/point-layers-on-map.md#-audio--video-points-android) on the map.
+- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - makes a [audio note](../map/point-layers-on-map.md#-media-points-android) on selected point (creates new point on the overlay with audio icon).
+- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - makes a [video note](../map/point-layers-on-map.md#-media-points-android) on selected point (creates new point on the overlay with video icon).
+- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - makes a [photo point](../map/point-layers-on-map.md#-media-points-android) on the map.
 
 
 ## Customize {#customize}
