@@ -140,6 +140,8 @@
     "purchase_type_one_time_purchase": "One-time purchase",
     "purchase_current_plan": "Current plan.",
     "purchase_already_active": "You already have this plan.",
+    "purchase_identical_subscription_title": "You already have this subscription",
+    "purchase_identical_subscription_desc": "Your {{name}} subscription in {{store}} may renew automatically. Cancel it there to avoid paying twice.",
     "purchase_manage_purchases": "Purchases",
     "purchase_period_month": "month",
     "purchase_period_year": "year",

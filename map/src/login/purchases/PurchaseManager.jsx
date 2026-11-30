@@ -12,6 +12,8 @@ import { statusMap } from './PurchaseStatus';
 
 export const PURCHASE_STATE_ACTIVE = 'active';
 export const PURCHASE_STATE_EXPIRED = 'expired';
+export const PURCHASE_PLATFORM_FASTSPRING = 'fastspring';
+export const PURCHASE_RENEWING_STATES = [PURCHASE_STATE_ACTIVE, 'in_grace_period', 'on_hold', 'paused'];
 
 const storeMap = {
     'Google Play': {
@@ -54,6 +56,12 @@ export function getStatus(state, t = null) {
 
 export function isPurchaseValid(purchase) {
     return purchase.valid !== 'false';
+}
+
+export function isIdenticalPurchase(purchase, name, type) {
+    const isValid = purchase.valid === true || purchase.valid === 'true';
+
+    return isValid && purchase.name === name && purchase.type === type;
 }
 
 export default function PurchaseManager({ store }) {
