@@ -17,7 +17,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Overview {#overview}
 
-The **Track Appearance** feature allows users to customize how tracks are displayed on the map. This includes adjusting color, width, direction indicators, and other visual elements. Customizing track appearance helps differentiate multiple tracks, highlight specific routes, and improve map readability.
+The **Track Appearance** feature allows users to customize how tracks are displayed on the map. This includes adjusting color, width, line style (Android only), direction indicators, and other visual elements. Customizing track appearance helps differentiate multiple tracks, highlight specific routes, and improve map readability.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -137,6 +137,25 @@ Adjust track width to improve visibility on the map.
 - **Profile-based width**: Can be set via *Navigation settings → [Customize Route Line](../../navigation/guidance/navigation-settings.md#customize-route-line)*.
 
 
+### Line Style {#line-style}
+
+<InfoAndroidOnly />
+
+![Track Appearance Line style Android](@site/static/img/map/line_style_map.webp) ![Track Appearance Line style Android](@site/static/img/map/line_style_andr.webp)  
+
+Line style defines how the track line is drawn on the map.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — a continuous line. Used by default.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — a line made of dashes.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — a line made of dots.
+
+The length of dashes and dots adjusts to the selected track width. The selected line style is saved in the GPX file, so the track keeps it after sharing or importing.
+
+*<Translate android="true" ids="gpx_line_style"/>* is also available when you [change the appearance of multiple tracks](#change-appearance-for-multiple-tracks) and in the folder's *<Translate android="true" ids="default_appearance"/>*.
+
+**Note:** *<Translate android="true" ids="gpx_line_style_dashed"/>* and *<Translate android="true" ids="gpx_line_style_dotted"/>* are available only for a track with a solid color and without [3D Track](#3d-track) visualization. When the track is colored by data (for example, Speed, Altitude, or Slope) or 3D Track is enabled, the track is drawn as a solid line. After you switch back to a solid color or turn off 3D Track, the selected line style is applied again. While *<Translate android="true" ids="gpx_line_style_dashed"/>* or *<Translate android="true" ids="gpx_line_style_dotted"/>* is applied, only solid colors are available in the *Color* list.
+
+
 ### Split Interval {#split-interval}
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -251,7 +270,7 @@ The 3D track feature is highly beneficial for activities like paragliding, where
 
 <TabItem value="android" label="Android">
 
-![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
@@ -285,6 +304,9 @@ Bulk appearance customization options:
 - **Color** – Apply manual or data-based [coloring](#color).
 
 - **Width** – Adjust the [track line width](#width) using presets or manually.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – Set the track [line style](#line-style) (Android only).  
+    States: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Split interval** – [Set interval](#split-interval) for distance / time markers.  
     States: *Unchanged*, &nbsp;*Original*, &nbsp;*Select*: *Time* or *Distance*.
