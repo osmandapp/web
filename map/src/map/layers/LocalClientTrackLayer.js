@@ -383,6 +383,7 @@ export default function LocalClientTrackLayer() {
                     return;
                 }
                 if (!ctx.createTrack?.enable) {
+                    L.DomEvent.stopPropagation(e);
                     ctx.setCreateTrack({
                         enable: true, // start-editor
                         edit: true,

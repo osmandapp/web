@@ -22,6 +22,7 @@ import { addLayerToMap, applyZoomToFit } from '../util/MapManager';
 import { TRACKS_KEY, useRecentDataSaver } from '../../util/hooks/menu/useRecentDataSaver';
 import { useNavigate } from 'react-router-dom';
 import GeometryUtil from 'leaflet-geometryutil';
+import L from 'leaflet';
 
 function clickHandler({ ctx, file, navigate, recentSaver, map, e }) {
     const wptClick = isWptClick(e);
@@ -31,6 +32,7 @@ function clickHandler({ ctx, file, navigate, recentSaver, map, e }) {
     if (!wptClick && passClickToNavigation(e)) {
         return;
     }
+    L.DomEvent.stopPropagation(e);
     const clickLatLng = wptClick ? null : (GeometryUtil.closest(map, e.propagatedFrom, e.latlng) ?? e.latlng);
     if (file.name === ctx.selectedGpxFile?.name) {
         if (!wptClick) {
