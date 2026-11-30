@@ -115,11 +115,9 @@ When you are signed in, the OsmAnd Cloud section appears in Menu → Settings an
 
 ![Web Cloud](@site/static/img/web/web_changes.png) ![Web Cloud](@site/static/img/web/web_trash.png)
 
-### Connected Apps {#connected-apps}
+### Connected Apps — Garmin Connect {#connected-apps}
 
-The **Connected Apps** section allows you to link external services to your OsmAnd account: [Garmin Connect™](https://connect.garmin.com/app/) for automatic synchronization of Garmin activities, and AI assistants that work with your OsmAnd Cloud data. To open it, go to: *OsmAnd Web Map → Account → Connected apps*.
-
-**Garmin Connect**
+The **Connected Apps** section allows you to link external services to your OsmAnd account. [Garmin Connect™](https://connect.garmin.com/app/) integration provides automatic synchronization of Garmin activities. To open it, go to: *OsmAnd Web Map → Account → Connected apps*.
 
 Garmin Connect integration is available only for [OsmAnd Pro](https://osmand.net/docs/user/purchases/) users. If you do not have an active Pro subscription, selecting the Garmin Connect item opens the Pricing page.
 
@@ -133,13 +131,16 @@ Activities are grouped into categories such as Cycling, Walking & Running, Water
 
 To disconnect your Garmin Connect™ account, go to *Settings → Disconnect* and confirm the action. Previously imported tracks remain in the Garmin Connect folder, but new activities will no longer be synchronized.
 
-**AI assistants**
+![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+
+
+### Connected Apps — AI Assistants {#ai-assistants}
 
 AI assistants, such as Claude, can work with your OsmAnd Cloud data on request. For example, an assistant can find a favorite, analyze a recorded track, build a route between points, or save a new track to OsmAnd Cloud. The assistant never receives your OsmAnd password.
 
 AI assistants are available only for [OsmAnd Pro](https://osmand.net/docs/user/purchases/) users. If you do not have an active Pro subscription, the **AI assistants** item shows the Pro button.
 
-Access is off by default. To allow it, turn on the **AI assistants** switch in Connected apps.
+Access is off by default. To allow it, go to *OsmAnd Web Map → Account → Connected apps* and turn on the **AI assistants** switch.
 
 To connect an assistant:
 
@@ -162,7 +163,7 @@ Tracks and other files saved by an assistant appear in OsmAnd Cloud and are sync
 
 Connected assistants are listed under the **AI assistants** switch, each with a summary of its permissions. Select an assistant to open the **Permissions** dialog, where you can change View and Edit for each group and select **Save**. Changes apply to the assistant's next request. To remove an assistant's access, select **Disconnect**. Turning off the **AI assistants** switch disconnects all assistants.
 
-![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+![AI assistants permissions](@site/static/img/web/ai_assistants_permissions.webp)
 
 
 ## Troubleshooting {#troubleshooting}
