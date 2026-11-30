@@ -2,6 +2,9 @@ import { getAccountInfo } from '../../manager/LoginManager';
 import { LOGIN_URL, MAIN_URL_WITH_SLASH, PURCHASES_URL } from '../../manager/GlobalManager';
 import { apiGet, apiPost } from '../../util/HttpApi';
 import i18n from 'i18next';
+import { confirm } from '../../dialogs/GlobalConfirmationDialog';
+import { findPurchase } from '../../shop/products/ProductManager';
+import { isIdenticalPurchase, PURCHASE_RENEWING_STATES } from '../purchases/PurchaseManager';
 
 export function priceKey(productId, type) {
     return `${productId}/${type}`;
@@ -37,7 +40,7 @@ let checkoutSessionPending = false;
 let pricingCountry;
 let pricingLanguage;
 
-export const createFastSpringPurchase = async ({ testMode, productId, type, ltx, ctx, navigate }) => {
+const openFastSpringCheckout = async ({ testMode, productId, type, ltx, ctx, navigate }) => {
     if (checkoutSessionPending) {
         return;
     }
@@ -91,6 +94,24 @@ export const createFastSpringPurchase = async ({ testMode, productId, type, ltx,
     };
 
     document.head.appendChild(script);
+};
+
+function findIdenticalSubscription(ltx, type, name) {
+    const subscriptions = ltx.accountInfo?.subscriptions && JSON.parse(ltx.accountInfo.subscriptions);
+    const identical = subscriptions?.filter((s) => isIdenticalPurchase(s, name, type));
+
+    return identical?.find((s) => PURCHASE_RENEWING_STATES.includes(s.state)) ?? identical?.[0];
+}
+
+export const createFastSpringPurchase = ({ testMode, productId, type, ltx, ctx, navigate }) => {
+    const identical = findIdenticalSubscription(ltx, type, findPurchase(type, productId)?.name);
+    confirm({
+        ctx,
+        skip: !identical,
+        title: i18n.t('web:purchase_identical_subscription_title'),
+        text: i18n.t('web:purchase_identical_subscription_desc', { name: identical?.name, store: identical?.store }),
+        callback: () => openFastSpringCheckout({ testMode, productId, type, ltx, ctx, navigate }),
+    });
 };
 
 function fetchPrices(productsList, testMode, onPriceMap) {

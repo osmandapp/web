@@ -14,8 +14,14 @@ import {
     PURCHASE_TYPE_ONE_TIME,
 } from './products/ProductManager';
 import EmptyLoginDialog from '../login/dialogs/EmptyLoginDialog';
+import { GlobalConfirmationDialog } from '../dialogs/GlobalConfirmationDialog';
 import { priceKey, updatePrices } from '../login/fs/FastSpringHelper';
 import { getAccountInfo } from '../manager/LoginManager';
+import {
+    isIdenticalPurchase,
+    PURCHASE_PLATFORM_FASTSPRING,
+    PURCHASE_RENEWING_STATES,
+} from '../login/purchases/PurchaseManager';
 import LoginContext from '../context/LoginContext';
 import StickyBarPricingPage from './StickyBarPricingPage';
 import StickyBarPaywall from './StickyBarPaywall';
@@ -124,8 +130,14 @@ export default function PricingPage() {
                         item.display = info.display;
                         item.show = !allPurchases.find((p) => {
                             p.type = p.type ?? PURCHASE_TYPE_ONE_TIME;
-                            const isValid = p.valid === true || p.valid === 'true';
-                            return isValid && p.name === item.name && p.type === type;
+                            const isRenewingOnWeb =
+                                p.platform === PURCHASE_PLATFORM_FASTSPRING &&
+                                PURCHASE_RENEWING_STATES.includes(p.state);
+
+                            return (
+                                isIdenticalPurchase(p, item.name, type) &&
+                                (type === PURCHASE_TYPE_ONE_TIME || isRenewingOnWeb)
+                            );
                         });
                     }
                 });
@@ -204,6 +216,7 @@ export default function PricingPage() {
                 </Box>
             </Box>
             <EmptyLoginDialog />
+            <GlobalConfirmationDialog />
         </Box>
     );
 }

@@ -491,7 +491,7 @@
     opacity: 0 !important;
     pointer-events: none !important;
     transition: opacity 250ms ease !important;
-    z-index: 1301 !important;
+    z-index: 1299 !important;
 }
 
 .stickyBarVisible {
