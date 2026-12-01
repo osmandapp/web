@@ -317,7 +317,7 @@ On Android, use the ***Three-dot menu*** next to each folder to manage groups of
 - **<Translate android="true" ids="shared_string_move"/>** — Move the selected folder, including all favorite points and nested subfolders, to another folder. The current folder and its subfolders cannot be selected as the destination.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Remove from map markers** — Add all favorite points from the folder to the *Map markers list* or remove them as needed for easy reference.
 - **<Translate android="true" ids="add_to_a_track"/>** — Add all favorite points from the selected folder to a track. This opens the track selection screen where you can choose or create a track.
-- **Add to navigation** (*iOS only*) — Add all favorite points from the selected folder to navigation.
+- **<Translate android="true" ids="add_to_navigation"/>** — Add all favorite points from the selected folder, including subfolders, to navigation.
 - **<Translate android="true" ids="shared_string_delete"/>** — Permanently delete the selected favorites folder and all the points within it.
 
 ### Change Group Appearance {#change-group-appearance}
