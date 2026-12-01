@@ -34,7 +34,7 @@ iOS beta builds (TestFlight) are usually provided weekly (after a Team Sprint de
 - Customizable **[widget panel appearance](https://osmand.net/docs/user/widgets/configure-screen#widget-panel-appearance)** with widget size, icons, and text and background colors.
 - New **[Keep screen on](https://osmand.net/docs/user/personal/profiles#appearance)** setting for each profile: follow the system timeout, keep the screen on during navigation only, or keep it always on.
 - **[Contour line](https://osmand.net/docs/user/plugins/topography#contour-lines)** labels can face uphill, as on paper topographic maps.
-- Full appearance settings when you **[change several Favorites](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** at once.
+- Full appearance settings when you **[change several Favorites](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** at once and in the **[Add Favorite and Add Waypoint](https://osmand.net/docs/user/widgets/quick-action#my-places)** quick actions.
 - **[Intermediate destinations](https://osmand.net/docs/user/navigation/setup/route-details#turn-by-turn-information)** appear in route details with their number, name, and the distance and time from the start.
 
 ## Bug fixes {#bug-fixes}
