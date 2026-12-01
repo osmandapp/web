@@ -273,7 +273,7 @@ The available actions for selected favorite points are as follows:
 
 - **Share** — Export selected points as a Favorites.gpx file.
 - **Move** — Move selected favorite points to another folder.
-- **Change appearance** — Change the appearance of selected favorite points.
+- **Change appearance** — Change the color, icon, and shape of selected favorite points. Select *<Translate ios="true" ids="shared_string_unchanged"/>* to keep the individual style of each point.
 - **Add to map markers** — Add selected points to the Map markers list.
 - **Add to track** — Add selected points to a track.
 - **Add to navigation** — Add selected points to navigation.
@@ -351,8 +351,10 @@ The **Change Group Appearance** option allows you to set a default style for all
 If the favorites in a folder already have different icons, colors, or shapes, the *Original state* is displayed. This means each favorite keeps its current style unless you select a new one. When saving, you will also be prompted to choose how the changes should be applied:
 
 - **Apply only to new points** — Existing favorites remain unchanged; new favorites will inherit the default appearance.
-- **Apply to existing points** — Update only the favorites already in the folder.
+- **<Translate android="true" ids="apply_to_existing"/>** (*Android only*) — Update only the favorites already in the folder.
 - **Apply to all points** — Apply the new style to both existing and future favorites.
+
+On iOS, to update only the favorites already in the folder, tap *<Translate ios="true" ids="apply_to_existing"/>* at the bottom of the *<Translate ios="true" ids="default_appearance"/>* screen. The changes are applied immediately.
 
 This flexibility allows you to standardize the appearance of a folder or keep unique customizations while still setting defaults for new points.
 
