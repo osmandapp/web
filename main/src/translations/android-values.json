@@ -11166,7 +11166,9 @@
   "gpx_line_style": "Line style",
   "gpx_line_style_solid": "Solid",
   "gpx_line_style_dashed": "Dashed",
-  "gpx_line_style_dotted": "Dotted"
+  "gpx_line_style_dotted": "Dotted",
+  "quick_action_all_tracks": "All tracks",
+  "select_tracks": "Select tracks"
 
 
 
