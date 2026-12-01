@@ -85,11 +85,26 @@ When you create or import a route in Plan route, a vertical track panel opens. T
 
 Click the profile control to open the **Change profile** dialog. Select the required profile (for example, Car, Bicycle, or Pedestrian), then choose how to apply it: *Next segments* applies the profile only to new parts added from this point forward, while *All segments* recalculates the entire route using the selected profile.
 
-From the track panel, you can also **Delete** the track from your local list.
+From the track panel, you can also **Delete** the track from your local list. Use **Undo** to cancel the last change to the track, such as adding points, clearing points or waypoints, trimming, or splitting, and **Redo** to repeat it. The Overview panel shows the values of the previous step. After *Undo* or *Redo*, use *Elevation (Satellite) → recalculate* again to update the satellite elevation data.
 
 In the [Overview panel](#overview-panel), you can **Save to Cloud** to keep the route for later use and **Download** it as a GPX file.
 
 ![OsmAnd Web Manage Track](@site/static/img/web/manage_track_2_new.png) ![OsmAnd Web Manage Track](@site/static/img/web/change_profile.png)
+
+
+### Edit Track Points {#edit-track-points}
+
+To edit a single point, right-click it on the map. The menu shows only the actions available for this point:
+
+- **Delete point** — removes the point from the track.
+- **Trim before / Trim after** — removes all points before or after the selected point.
+- **Split before / Split after** — splits the track into separate parts at the selected point. The connection between the parts is removed.
+- **Join before / Join after** — connects the split parts again. Available at the ends of the split parts.
+- **Profile before / Profile after** — opens the *Change profile* dialog for the segments before or after the point. *Previous segment* or *Next segment* changes only the nearest segment, while *All previous segments* or *All next segments* changes every segment on that side of the point.
+
+When you add a point with a routing profile to an imported recorded track, the *Add segment with routing* dialog appears. After you confirm, the recorded points become one segment, and its geometry cannot be edited. *Split* and *Profile before / Profile after* are not available for this segment.
+
+![OsmAnd Web Edit Track Points](@site/static/img/web/edit_track_points.webp)
 
 
 ## Track Details Panels {#track-details-panels}
