@@ -59,6 +59,8 @@ The *Address* tab contains buttons for different ways of searching by address. E
 - [**Postcode search**](#postcode-search) — Always available. Switches the search field to postcode input. The list stays empty until you type at least one character, then matching results appear.
 - [**Coordinates search**](#coordinates-search) — Always available. Opens the coordinates input screen.
 
+On Android, the *Address* tab shows only address results: cities, towns, villages, streets, buildings, and postcodes. POIs and Wikipedia articles do not appear in its lists.
+
 The **Nearest cities** list is displayed below the buttons and shows up to 15 cities and towns around the search location, your position or the map center. Each item shows the name, its type, *City* or *Town*, and the distance and direction from the search location. On Android, the region is also shown.
 
 ## Full Text Search {#full-text-search}
