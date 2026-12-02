@@ -19,7 +19,7 @@ This is an early test build. It is not in the app stores, and details can change
 ## What You Need
 
 - An Android phone with Android 8.0 or newer.
-- OsmAnd, OsmAnd+ or OsmAnd~ (the [nightly build](https://osmand.net/docs/versions/nightly_versions)). The assistant needs an OsmAnd version that can ask you for permission for connected apps, so for now a fresh nightly build is the safe choice.
+- OsmAnd or OsmAnd+ 5.5 or newer from Google Play, or OsmAnd~ (the [nightly build](https://osmand.net/docs/versions/nightly_versions)). The assistant needs an OsmAnd version that can ask you for permission for connected apps.
 - For the on-phone chat: free storage for the model (from about 1 GB to 2.3 GB) and a phone with a real GPU. The model does not start on an emulator.
 - For the computer mode: a computer on the same Wi-Fi network as the phone, or a USB cable.
 
@@ -56,12 +56,12 @@ The assistant can do nothing in OsmAnd until you allow it. You decide which part
 | **Tracks: view** | Listing tracks, showing and hiding them on the map, reading their statistics and points. |
 | **Tracks: edit** | Importing, showing and deleting tracks. |
 | **Trip recording** | Starting and stopping trip recording and checking its status. |
-| **Notes** | Photo, audio and video notes. |
+| **Notes** (nightly build only) | Photo, audio and video notes. |
 | **Screenshots** | Taking a screenshot of the OsmAnd map. |
 | **Settings** | Reading and changing OsmAnd settings, switching profiles. |
-| **System** | Files, logs, fake location. |
+| **System** (nightly build only) | Files, logs, fake location. |
 
-The **System** group lets the app copy files into OsmAnd, replace your location, read logs and change the app look. Turn it on only for apps you fully trust.
+OsmAnd 5.5 shows ten groups; Notes and System are in the nightly build for now. The **System** group lets the app copy files into OsmAnd, replace your location, read logs and change the app look. Turn it on only for apps you fully trust.
 
 {/* TODO: check the description of each group with the developers; the group names are from the dialog, the descriptions are matched to the list of assistant actions and are not confirmed one by one (especially My Position and Tracks: edit) */}
 
@@ -218,7 +218,7 @@ We checked this from a computer: the assistant moved the map, ran an offline sea
 
 - For now, the app is available only for Android.
 - The app is a test build and is distributed only as an APK file.
-- It needs an OsmAnd version with the permission request for connected apps. For now, use a fresh nightly build.
+- It needs OsmAnd 5.5 or newer. Older versions have no permission request for connected apps.
 - The on-phone models need a real phone GPU and do not start on an emulator.
 - Gemini Nano is available only on supported phones.
 - Smaller models make more mistakes in multi-step requests, and a model can say that a request is done when the command failed. Check the result on the map. In the chat, each command is marked with ✓ or ✗; tap it to see the details.
