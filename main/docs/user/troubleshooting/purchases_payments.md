@@ -105,7 +105,7 @@ To restore the [Topography plugin](https://play.google.com/store/apps/details?id
 
 ## How to identify if OsmAnd Unlimited is active {#how-to-identify-if-osmand-unlimited-is-active}
 
-Navigate to *Menu → Download maps* and tap the map counter (the field labeled *Free version. X downloads left*). If OsmAnd Unlimited is active, the display will show the remaining device storage instead of the number of free downloads.
+Navigate to *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*. In the free version, the **<Translate android="true" ids="free_version_title"/>** banner shows your free region. If the banner is not displayed, unlimited map downloads are active.
 
 
 ## Can I get the full version of OsmAnd as a separate app for iOS? {#can-i-get-the-full-version-of-osmand-as-a-separate-app-for-ios}
@@ -113,14 +113,24 @@ Navigate to *Menu → Download maps* and tap the map counter (the field labeled 
 For iOS, there is only one version of OsmAnd available. To access the full version, you need to unlock additional functions through in-app purchases.
 
 
-## What do 5 or 7 free downloads mean? {#what-do-5-or-7-free-downloads-mean}
+## What maps are included in the free version? {#what-maps-are-included-in-the-free-version}
 
-You are allowed 5 free downloads on iOS or 7 on Android. Each download, whether it's a map, an update (map updates count as downloads), voice packs, or other items, reduces the available count. Please note, that removing items from your downloads does not restore the free download count.
+The free version of OsmAnd includes all maps of one region. A region is a country, or a state in the USA, Canada, Russia, Brazil, India, China, and Australia.
+
+- The first map you download sets your free region. Other maps of this region download without limits.
+- Updates of maps already on your device are free.
+- The world overview map and plugin maps, such as contour lines and Wikipedia, do not count toward the free region.
+- If you used the free version before OsmAnd 5.5, your free region is set by your current location or by the region with the most downloaded map data. All maps you downloaded earlier stay on your device and keep updating.
 
 
-## How can I get additional map downloads in OsmAnd Free? {#how-can-i-get-additional-map-downloads-in-osmand-free}
+## How can I download maps of another region in the free version? {#how-can-i-download-maps-of-another-region-in-the-free-version}
 
-If you have used all 5 (iOS) or 7 (Android) free downloads, you can receive 3 extra downloads by *subscribing to the mailing list*. A banner with the subscription option will appear once all free downloads have been used.
+When you download a map outside your free region, OsmAnd offers two options:
+
+- **<Translate android="true" ids="free_region_delete_and_download"/>** — the region of the new map becomes your free region. Maps of the previous region are deleted, while the world overview map and plugin maps stay on your device.
+- **<Translate android="true" ids="get_unlimited_downloads"/>** — opens the purchase of [Maps+ or OsmAnd Pro](../purchases/index.md) with maps of all regions.
+
+The number of free region replacements is limited. When a replacement is not available, OsmAnd asks for your email to replace your free region once more, or offers Maps+.
 
 
 ## Verification Code for OsmAnd Cloud Not Received {#verification-code-for-osmand-cloud-not-received}

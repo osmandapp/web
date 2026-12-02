@@ -11168,7 +11168,9 @@
   "gpx_line_style_dashed": "Dashed",
   "gpx_line_style_dotted": "Dotted",
   "quick_action_all_tracks": "All tracks",
-  "select_tracks": "Select tracks"
+  "select_tracks": "Select tracks",
+  "free_region_delete_and_download": "Delete and download",
+  "get_unlimited_downloads": "Get unlimited downloads"
 
 
 
