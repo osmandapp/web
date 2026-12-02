@@ -1639,7 +1639,7 @@ export async function openTrackOnMap({
             }
         } else {
             if (setError) {
-                setError('Empty track is not supported!');
+                setError(i18n.t('web:empty_track_not_supported'));
             }
         }
     }
