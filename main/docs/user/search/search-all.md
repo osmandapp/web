@@ -197,8 +197,11 @@ With Spatial Search, you can:
 - See address results in two lines. The first line shows the house number and street, and the second line shows the city. Tap a street in the results to see a list of its buildings.
 - Find areas, such as administrative boundaries. They appear in the results with the *<Translate android="true" ids="city_type_boundary"/>* type.
 - See Wikipedia articles and addresses with the same name as separate results.
+- Find places by a property that several POI types share, such as a medical speciality. For example, the `Paediatrics` row lists the types that have this speciality (*Hospital, Doctors…*). Tap it to see all places with this speciality, including doctors, clinics, and hospitals.
 
 While you are typing a word, the search results show matching POI categories as rows and places with matching names. Places of a category appear in the results after you type a word of the category name in full. For example, `ca` shows category rows and matching names, and `cafe` lists cafés.
+
+If the place you are looking for is far from the search location, tap *<Translate android="true" ids="show_more"/>* until all results are shown, then tap *<Translate android="true" ids="increase_search_radius"/>* below the list. You can increase the radius twice, up to 700 km. After that, the button is no longer shown.
 
 **Note:** If a short word matches a very large number of objects in your downloaded maps, it is matched only as a whole word. Type more letters to see results that start with it.
 
