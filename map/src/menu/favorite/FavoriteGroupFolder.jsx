@@ -78,10 +78,13 @@ export default function FavoriteGroupFolder({ folder, smartf = null, onClose = n
 
     const groupItems = useMemo(() => {
         const items = [];
+        if (!isSharedWithMeBaseFolder) {
+            return items;
+        }
         let groups = null;
         if (sortGroups && sortGroups.length > 0) {
             groups = sortGroups;
-        } else if (isSharedWithMeBaseFolder && smartf.files?.length > 0) {
+        } else if (smartf.files?.length > 0) {
             groups = byTime(smartf.files, true, true);
         }
         if (groups) {

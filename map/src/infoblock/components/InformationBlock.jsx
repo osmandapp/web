@@ -11,7 +11,6 @@ import AppContext, {
     OBJECT_TYPE_STOP,
     OBJECT_TYPE_TRAVEL,
     TRAVEL_ROUTE_ID_PARAM,
-    FAVORITES_URL_PARAM_FOLDER,
 } from '../../context/AppContext';
 import TravelContext from '../../context/TravelContext';
 import React, { useState, useContext, useEffect, useCallback } from 'react';
@@ -39,7 +38,8 @@ import ShareFileMenu from '../../menu/share/ShareFileMenu';
 import ShareFile from '../../menu/share/ShareFile';
 import WptEditPanel from './favorite/WptEditPanel';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { createUrlParams, encodeString } from '../../util/Utils';
+import { encodeString } from '../../util/Utils';
+import { getSharedFavOwner } from '../../manager/FavoritesManager';
 import LoginContext from '../../context/LoginContext';
 import MapContext from '../../context/MapContext';
 import { useUpdateQueryParam } from '../../util/hooks/menu/useUpdateQueryParam';
@@ -220,11 +220,12 @@ export default function InformationBlock({
             const favGroup = ctx.selectedGpxFile.nameGroup;
             const fullName =
                 encodeURIComponent(encodeString(favGroup)) + '/' + encodeURIComponent(encodeString(favName));
-            const folder = ctx.selectedGpxFile.openedFolder;
+            const owner = getSharedFavOwner(ctx.selectedGpxFile.file);
             navigate(
                 {
-                    pathname: MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName,
-                    search: folder ? createUrlParams({ [FAVORITES_URL_PARAM_FOLDER]: folder }) : undefined,
+                    pathname:
+                        MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName + (owner ? '/' + owner : ''),
+                    search: ctx.selectedGpxFile.openedFolder,
                     hash: globalThis.location.hash,
                 },
                 { replace: true }

@@ -105,6 +105,9 @@ import {
     getFavMenuListByLayers,
     openFavoriteObj,
     addFavoriteToMap,
+    findFavGroup,
+    getOpenedFavFolderSearch,
+    getSharedFavOwner,
     resetFavoritesMenu,
 } from '../manager/FavoritesManager';
 import useMenuDots from '../util/hooks/menu/useMenuDots';
@@ -176,7 +179,7 @@ export default function MainMenu({
 
     const [searchParams] = useSearchParams();
 
-    const { filename, favgroup, favname } = useParams();
+    const { filename, favgroup, favname, favowner } = useParams();
 
     const isAccountOpen = location.pathname.startsWith(MAIN_URL_WITH_SLASH + LOGIN_URL) && ltx.openLoginMenu;
     const openObjectByUrl = location.pathname.includes(INFO_MENU_URL) && isEmpty(ctx.selectedGpxFile);
@@ -293,7 +296,7 @@ export default function MainMenu({
                         }).then();
                     }
                 } else if (favgroup && favname && ctx.favorites?.groups) {
-                    const group = ctx.favorites.groups.find((g) => g.name === decodeString(favgroup));
+                    const group = findFavGroup(ctx.favorites.groups, decodeString(favgroup), favowner);
                     if (!group) return;
 
                     const mapObj = ctx.favorites.mapObjs[group.id];
@@ -314,7 +317,8 @@ export default function MainMenu({
                     ctx.setInfoBlockWidth(MENU_INFO_OPEN_SIZE + 'px');
                     if (
                         ctx.selectedFavoriteObj?.name === marker.name &&
-                        ctx.selectedFavoriteObj?.nameGroup === group.name
+                        ctx.selectedFavoriteObj?.nameGroup === group.name &&
+                        getSharedFavOwner(ctx.selectedFavoriteObj?.file) === getSharedFavOwner(group.file)
                     ) {
                         openFavoriteObj({ ctx, favoriteObj: ctx.selectedFavoriteObj });
                         return;
@@ -325,7 +329,7 @@ export default function MainMenu({
                         ctx,
                         sharedFile: location.pathname.includes(SHARE_MENU_URL),
                         mapObj: true,
-                        openedFolder: searchParams.get(FAVORITES_URL_PARAM_FOLDER) ?? undefined,
+                        openedFolder: getOpenedFavFolderSearch(searchParams),
                     });
                 }
             }

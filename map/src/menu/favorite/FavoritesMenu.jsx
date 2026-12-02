@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useMemo, useState } from 'react';
 import AppContext, { FAVORITES_URL_PARAM_FOLDER, OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
 import FavoriteGroup from './FavoriteGroup';
-import { DEFAULT_FAV_GROUP_NAME, HIDDEN_TRUE } from '../../manager/FavoritesManager';
+import { DEFAULT_FAV_GROUP_NAME, findOpenedFavGroup, HIDDEN_TRUE } from '../../manager/FavoritesManager';
 import Empty from '../errors/Empty';
 import { Box } from '@mui/material';
 import OverlayLinearProgress from '../../frame/components/progress/OverlayLinearProgress';
@@ -117,10 +117,10 @@ export default function FavoritesMenu() {
     }, [location.pathname, location.search]);
 
     const folderName = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
-    const openGroup = useMemo(() => {
-        if (!folderName || !ctx.favorites?.groups) return null;
-        return ctx.favorites.groups.find((g) => g.name === folderName) ?? null;
-    }, [folderName, ctx.favorites?.groups]);
+    const openGroup = useMemo(
+        () => findOpenedFavGroup(ctx.favorites?.groups, searchParams),
+        [searchParams, ctx.favorites?.groups]
+    );
 
     // Until the URL is updated after returning, we show progress instead of flickering the list
     useEffect(() => {

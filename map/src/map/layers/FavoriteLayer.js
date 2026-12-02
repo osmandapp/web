@@ -1,5 +1,5 @@
 import { useCallback, useContext, useEffect, useRef, useState, useMemo } from 'react';
-import AppContext, { FAVORITES_URL_PARAM_FOLDER } from '../../context/AppContext';
+import AppContext from '../../context/AppContext';
 import { useSearchParams } from 'react-router-dom';
 import '../../assets/css/gpx.css';
 import { useMap } from 'react-leaflet';
@@ -7,7 +7,9 @@ import TrackLayerProvider from '../util/TrackLayerProvider';
 import FavoritesManager, {
     FAVORITE_FILE_TYPE,
     HIDDEN_TRUE,
+    findOpenedFavGroup,
     findSelectedWpt,
+    getOpenedFavFolderSearch,
     openFavoriteObj,
 } from '../../manager/FavoritesManager';
 import { isFavoriteFromSearch } from '../../manager/SearchManager';
@@ -206,22 +208,20 @@ const FavoriteLayer = () => {
         }
     }, [ctx.addFavorite?.previewAppearance]);
 
-    const openGroupId = useMemo(() => {
-        const folderName = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
-        if (!folderName || !ctx.favorites?.groups) return null;
-        const group = ctx.favorites.groups.find((g) => g.name === folderName);
-        return group?.id || null;
-    }, [searchParams, ctx.favorites?.groups]);
+    const openGroupId = useMemo(
+        () => findOpenedFavGroup(ctx.favorites?.groups, searchParams)?.id || null,
+        [searchParams, ctx.favorites?.groups]
+    );
 
     const selectedGpxFileRef = useRef(ctx.selectedGpxFile);
-    const folderNameRef = useRef(searchParams.get(FAVORITES_URL_PARAM_FOLDER));
+    const openedFolderRef = useRef(getOpenedFavFolderSearch(searchParams));
 
     useEffect(() => {
         selectedGpxFileRef.current = ctx.selectedGpxFile;
     }, [ctx.selectedGpxFile]);
 
     useEffect(() => {
-        folderNameRef.current = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
+        openedFolderRef.current = getOpenedFavFolderSearch(searchParams);
     }, [searchParams]);
 
     useEffect(() => {
@@ -472,7 +472,7 @@ const FavoriteLayer = () => {
             ctx.selectedGpxFile.key = `${ctx.selectedGpxFile.id}:${ctx.selectedGpxFile.name}`;
 
             ctx.selectedGpxFile.mapObj = true;
-            ctx.selectedGpxFile.openedFolder = folderNameRef.current ?? undefined;
+            ctx.selectedGpxFile.openedFolder = openedFolderRef.current;
 
             ctx.setSelectedFavoriteObj(null);
 
