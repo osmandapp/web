@@ -26,7 +26,7 @@ import { TRACKS_KEY } from '../../util/hooks/menu/useRecentDataSaver';
 import { compressFileToBlob, compressJSONToBlob } from '../../util/GzipCompression';
 import { findInfoFile } from './TrackAppearanceManager';
 import i18n from '../../i18n';
-import { PROFILE_GAP, withGap } from './TrackOperations';
+import { isWaitingForRouter, PROFILE_GAP, withGap } from './TrackOperations';
 
 export const GPX_FILE_TYPE = 'GPX';
 export const GPX_FILE_EXT = '.gpx';
@@ -472,6 +472,9 @@ export function addDistanceToPoints(points) {
                         }
                     }
                 }
+            } else if (isWaitingForRouter(points, ind)) {
+                const prevPoint = points[ind - 1];
+                point.dist = Utils.getDistance(point.lat, point.lng, prevPoint.lat, prevPoint.lng);
             }
 
             distanceTotal += point.dist;
