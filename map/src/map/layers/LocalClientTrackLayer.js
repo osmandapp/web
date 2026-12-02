@@ -518,6 +518,7 @@ export default function LocalClientTrackLayer() {
         if (addRoutingToTrack) {
             ctxTrack.addNewPoint = addNewPoint;
             ctxTrack.points = addRoutedSegment({ points: ctxTrack.points, newPoint: addNewPoint, geoRouter });
+            TracksManager.addDistance(ctxTrack);
 
             ctx.setSelectedGpxFile({ ...ctxTrack });
             TracksManager.updateState(ctx);
@@ -543,11 +544,14 @@ export default function LocalClientTrackLayer() {
                 setOpenAddRoutingToTrackDialog(true);
                 setAddNewPoint(newPoint);
             } else if (added) {
-                if (added === ADDED_POINT.FIRST) {
-                    ctxTrack.layers = updateTrackLayers(createFirstLayers(setRegisteredLayers));
-                } else if (added === ADDED_POINT.LINE) {
+                if (added === ADDED_POINT.LINE) {
                     // saveChanges does useful job, but setSelectedGpxFile() is double-called (later, by parent)
                     saveChanges(null, null, null, ctxTrack);
+                } else {
+                    if (added === ADDED_POINT.FIRST) {
+                        ctxTrack.layers = updateTrackLayers(createFirstLayers(setRegisteredLayers));
+                    }
+                    TracksManager.addDistance(ctxTrack);
                 }
                 ctx.setSelectedGpxFile({ ...ctxTrack });
                 TracksManager.updateState(ctx);
