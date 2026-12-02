@@ -483,6 +483,7 @@
     "open_error_msg": "{{name}} is saved but could not be opened",
     "open_track_error_msg": "Unable to open {{name}}",
     "empty_track_not_supported": "Empty track is not supported!",
+    "something_went_wrong": "Something went wrong!",
     "delete_error_title": "Delete error",
     "delete_error_msg": "Unable to delete {{name}}",
     "create_folder_error_title": "Folder error",

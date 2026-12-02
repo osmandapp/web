@@ -1604,7 +1604,7 @@ export async function openTrackOnMap({
         }
         if (!track) {
             if (setError) {
-                setError('Something went wrong!');
+                setError(i18n.t('web:something_went_wrong'));
             } else {
                 ctx.setTrackErrorMsg({
                     title: i18n.t('web:open_error_title'),
