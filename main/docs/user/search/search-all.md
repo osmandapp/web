@@ -181,9 +181,11 @@ OsmAnd has integrated [**TIGER data**](../../technical/algorithms/trace-address-
 
 ![Spatial Search](@site/static/img/search/spatial_search.webp)
 
-Spatial Search is an experimental search engine that takes into account where objects are located relative to each other, not only how their names match your query. It helps OsmAnd correctly interpret queries that combine several parts, such as a place name and a POI category.
+Spatial Search is a search engine that takes into account where objects are located relative to each other, not only how their names match your query. It helps OsmAnd correctly interpret queries that combine several parts, such as a place name and a POI category.
 
-Spatial Search is disabled by default. To enable it, go to the [OsmAnd Development plugin](../plugins/development.md#internal-algorithms) settings and turn on *Use spatial text search*. When enabled, Spatial Search replaces the standard search engine for POI and address queries.
+Spatial Search is enabled by default and is used for POI and address queries. To use the standard search engine instead, go to the [OsmAnd Development plugin](../plugins/development.md#internal-algorithms) settings and turn off *<Translate android="true" ids="use_spatial_search"/>*.
+
+**Note:** Spatial Search works with maps of the July 2026 edition or newer. If a map of an older edition is downloaded within 100 km of the search location, the standard search engine is used, and a row at the top of the search results offers to update your maps. Tap it to open *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*. After the update, Spatial Search is used from your next query.
 
 With Spatial Search, you can:
 - Search for a POI in a specific place. Enter a category and a place name in one query, for example, Hotel Berlin. The place name is used as the search area, and the category is searched within it.
@@ -192,6 +194,9 @@ With Spatial Search, you can:
 - Use different formats of street names and translated category names in your queries. Categories are found by their names in the app language, in English, in the [map language](../map/vector-maps.md#map-language), and in the main language of the region where you search. For example, with the app in Ukrainian, `schule` in Leipzig finds the School category.
 - Find a category by other words people commonly use for it. For example, `RV park` finds Caravan site.
 - Get faster results when searching by popular POI categories, such as pharmacy, parking, or restaurant.
+- See address results in two lines. The first line shows the house number and street, and the second line shows the city. Tap a street in the results to see a list of its buildings.
+- Find areas, such as administrative boundaries. They appear in the results with the *<Translate android="true" ids="city_type_boundary"/>* type.
+- See Wikipedia articles and addresses with the same name as separate results.
 
 While you are typing a word, the search results show matching POI categories as rows and places with matching names. Places of a category appear in the results after you type a word of the category name in full. For example, `ca` shows category rows and matching names, and `cafe` lists cafés.
 
@@ -206,7 +211,7 @@ While you are typing a word, the search results show matching POI categories as 
 When the map center is more than 50 m from your location and the map does not follow your position, the search runs around the map center, and the search field shows *Search N km away*. When the map center is more than 70 km from your location, a chip with the search area appears next to the sorting chip. The chip shows the selected option. Tap it and choose one of the following in the *Search around* menu:
 - **Map center** — Searches around the current center of the map. This option is selected by default.
 - **My location** — Searches around your current location.
-- **Place name** — Searches around a place you found with [Spatial Search](#spatial-search). For example, enter *Hotel Berlin*, then tap *Hotel near Berlin* at the top of the search results. *Berlin* appears on the chip, and hotels around Berlin are shown. This option is available only when Spatial Search is enabled. 
+- **Place name** — Searches around a place you found with [Spatial Search](#spatial-search). For example, enter *Hotel Berlin*, then tap *Hotel near Berlin* at the top of the search results. *Berlin* appears on the chip, and hotels around Berlin are shown. This option is not available when the standard search engine is used. 
 
 ### Search on the Map {#search-on-the-map}
 
