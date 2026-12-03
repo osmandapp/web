@@ -10,6 +10,7 @@ import actionDeleteFavGroup from '../../actions/favorites/actionDeleteFavGroup.m
 import actionSelectDefaultFavColor, {
     DEFAULT_FAV_COLOR_PART,
 } from '../../actions/favorites/actionSelectDefaultFavColor.mjs';
+import actionSelectLastUsedFavIcon from '../../actions/favorites/actionSelectLastUsedFavIcon.mjs';
 
 const PREVIEW_DEFAULT_ICON = 'special_star';
 const PREVIEW_DEFAULT_SHAPE = 'circle';
@@ -68,12 +69,7 @@ export default async function test() {
         // pick a color (palette panel; empty palette → add via color picker)
         await actionSelectDefaultFavColor();
         // open icon selection panel, pick first icon, go back
-        await clickBy(By.id('se-fav-icon-row'));
-        await waitBy(By.id('se-back-icon-selection-panel'));
-        await waitBy(By.id(`se-fav-icon-last-used-${PREVIEW_DEFAULT_ICON}`));
-        await clickBy(By.id(`se-fav-icon-last-used-${PREVIEW_DEFAULT_ICON}`));
-        await clickBy(By.id('se-back-icon-selection-panel'));
-        await waitByRemoved(By.id('se-back-icon-selection-panel'));
+        await actionSelectLastUsedFavIcon(PREVIEW_DEFAULT_ICON);
         await clickBy(By.id('se-favorite-shape-1'));
         const idPreviewComplete = favPreviewMarkerId(
             PREVIEW_SELECTED_SHAPE,

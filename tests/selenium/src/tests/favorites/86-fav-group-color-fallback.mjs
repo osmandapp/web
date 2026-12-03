@@ -1,6 +1,6 @@
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import actionLogIn from '../../actions/login/actionLogIn.mjs';
-import { clickBy, waitBy, waitByRemoved } from '../../lib.mjs';
+import { clickBy, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
 import { By } from 'selenium-webdriver';
 import { deleteTrack, getFiles, cleanupCloud } from '../../util.mjs';
 import actionFinish from '../../actions/actionFinish.mjs';
@@ -15,6 +15,7 @@ import actionChooseFavFolder from '../../actions/favorites/actionChooseFavFolder
 import actionSelectDefaultFavColor, {
     DEFAULT_FAV_COLOR_PART,
 } from '../../actions/favorites/actionSelectDefaultFavColor.mjs';
+import actionSelectLastUsedFavIcon from '../../actions/favorites/actionSelectLastUsedFavIcon.mjs';
 
 const GROUP_NAME = 'ozoo';
 const GROUP_COLOR = '00FF00';
@@ -25,6 +26,10 @@ const SHOPS_NAME = 'shops';
 const SHOPS_COLOR = 'B300FF';
 const SHOPS_ICON = 'shop_department_store';
 const SHOPS_BG = 'circle';
+
+const HAND_ICON = 'special_star';
+const HAND_SHAPE = 'octagon';
+const SAVED_FAV_NAME = 'New point';
 
 const POINTS = [
     { name: 'Ведмежий притулок Домажир', bg: 'square', icon: 'special_star' },
@@ -93,12 +98,41 @@ export default async function test() {
         await waitBy(favPreviewMarkerAnyCase(SHOPS_BG, SHOPS_ICON, SHOPS_COLOR));
         await closeAddPanel();
 
-        // a color picked by hand stays on a folder change
+        // color, shape and icon picked by hand stay on a folder change
         await openAddFavorite();
         await actionSelectDefaultFavColor();
+        await clickBy(By.id('se-favorite-shape-1'));
         await actionChooseFavFolder(GROUP_NAME);
-        await waitBy(favPreviewMarkerAnyCase(GROUP_BG, GROUP_ICON, DEFAULT_FAV_COLOR_PART));
+        await waitBy(favPreviewMarkerAnyCase(HAND_SHAPE, GROUP_ICON, DEFAULT_FAV_COLOR_PART));
+        await actionSelectLastUsedFavIcon(HAND_ICON);
+        await actionChooseFavFolder(SHOPS_NAME);
+        await waitBy(favPreviewMarkerAnyCase(HAND_SHAPE, HAND_ICON, DEFAULT_FAV_COLOR_PART));
         await closeAddPanel();
+
+        // a saved favorite opened again has the appearance of its folder
+        await openAddFavorite();
+        await sendKeysBy(By.id('se-fav-name-input'), SAVED_FAV_NAME);
+        await actionChooseFavFolder(GROUP_NAME);
+        await clickBy(By.id('se-add-fav-btn'));
+        await waitByRemoved(By.id('se-add-fav-dialog'));
+        await waitBy(By.id(`se-fav-item-info-${SAVED_FAV_NAME}`));
+        await clickBy(By.id('se-close-wpt-details'));
+        await waitByRemoved(By.id(`se-fav-item-info-${SAVED_FAV_NAME}`));
+        if (!(await waitBy(By.id(`se-opened-fav-group-${GROUP_NAME}`), { optional: true, idle: true }))) {
+            await clickBy(By.id(`se-menu-fav-${GROUP_NAME}`));
+            await waitBy(By.id(`se-opened-fav-group-${GROUP_NAME}`));
+        }
+        await clickBy(By.id(`se-fav-item-name-${SAVED_FAV_NAME}`));
+        await waitBy(By.id(`se-fav-item-info-${SAVED_FAV_NAME}`));
+        await clickBy(By.id('se-edit-fav-item'));
+        await waitBy(By.id('se-edit-fav-dialog'));
+        await waitBy(favPreviewMarkerAnyCase(GROUP_BG, GROUP_ICON, GROUP_COLOR));
+        await clickBy(By.id('se-back-edit-wpt-panel'));
+        await waitByRemoved(By.id('se-edit-fav-dialog'));
+        await clickBy(By.id('se-back-wpt-details'));
+        await waitByRemoved(By.id(`se-fav-item-info-${SAVED_FAV_NAME}`));
+        await clickBy(By.id('se-back-folder-button-favorites'));
+        await waitBy(By.id(`se-menu-fav-${GROUP_NAME}`));
 
         // cleanup
         await actionDeleteFavGroup(GROUP_NAME);
