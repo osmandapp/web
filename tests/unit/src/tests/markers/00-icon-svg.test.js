@@ -10,7 +10,7 @@ import MarkerOptions, {
     MAP_ICON_TYPE,
     POI_ICON_TYPE,
 } from '@map/map/markers/MarkerOptions';
-import { resolveWptAppearance } from '@map/manager/FavoritesManager';
+import { resolveGroupAppearance, resolveWptAppearance } from '@map/manager/FavoritesManager';
 
 const { DEFAULT_WPT_COLOR, DEFAULT_WPT_ICON } = MarkerOptions;
 
@@ -111,6 +111,30 @@ describe('the file of an icon', () => {
     test('a poi type without an icon has no key', () => {
         expect(resolvePoiIconKey('amenity_bank')).toBe('amenity_bank');
         expect(resolvePoiIconKey('not_existing')).toBeNull();
+    });
+
+    test('a raw poi type name of the old folder dialog gets the icon of its tag', () => {
+        expect(resolvePoiIconKey('confectionery')).toBe('shop_confectionery');
+    });
+});
+
+describe('resolveGroupAppearance', () => {
+    test('a group gives its own values, the missing ones are the defaults', () => {
+        expect(resolveGroupAppearance({ color: '#00ff00', iconName: 'star', backgroundType: 'octagon' })).toEqual({
+            color: '#00ff00',
+            icon: 'star',
+            background: 'octagon',
+        });
+        expect(resolveGroupAppearance({ color: '#00ff00' })).toEqual({
+            color: '#00ff00',
+            icon: DEFAULT_WPT_ICON,
+            background: BACKGROUND_WPT_SHAPE_CIRCLE,
+        });
+        expect(resolveGroupAppearance(undefined)).toEqual({
+            color: DEFAULT_WPT_COLOR,
+            icon: DEFAULT_WPT_ICON,
+            background: BACKGROUND_WPT_SHAPE_CIRCLE,
+        });
     });
 });
 

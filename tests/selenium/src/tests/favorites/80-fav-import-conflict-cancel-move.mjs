@@ -9,6 +9,7 @@ import { getFiles, cleanupCloud } from '../../util.mjs';
 import actionOpenFavorites from '../../actions/favorites/actionOpenFavorites.mjs';
 import actionDeleteFavGroup from '../../actions/favorites/actionDeleteFavGroup.mjs';
 import actionsUploadFavorites from '../../actions/favorites/actionsUploadFavorites.mjs';
+import actionChooseFavFolder from '../../actions/favorites/actionChooseFavFolder.mjs';
 
 export default async function test() {
     await actionOpenMap();
@@ -69,11 +70,7 @@ export default async function test() {
         await clickBy(By.id('se-edit-fav-item'));
         await waitBy(By.id('se-edit-fav-dialog'));
         // select food group via folder selection panel
-        await clickBy(By.id('se-fav-group-selector'));
-        await waitBy(By.id('se-back-folder-selection-panel'));
-        await clickBy(By.id(`se-fav-group-item-${foodGroupName}`));
-        await clickBy(By.id('se-back-folder-selection-panel'));
-        await waitByRemoved(By.id('se-back-folder-selection-panel'));
+        await actionChooseFavFolder(foodGroupName);
         await clickBy(By.id('se-edit-fav-item-submit'));
         await waitByRemoved(By.id('se-edit-fav-dialog'));
 
@@ -170,11 +167,7 @@ export default async function test() {
         await waitBy(By.id(`se-fav-item-info-${wptName}`));
         await clickBy(By.id('se-edit-fav-item'));
         await waitBy(By.id('se-edit-fav-dialog'));
-        await clickBy(By.id('se-fav-group-selector'));
-        await waitBy(By.id('se-back-folder-selection-panel'));
-        await clickBy(By.id(`se-fav-group-item-${foodGroupName}`));
-        await clickBy(By.id('se-back-folder-selection-panel'));
-        await waitByRemoved(By.id('se-back-folder-selection-panel'));
+        await actionChooseFavFolder(foodGroupName);
         await clickBy(By.id('se-edit-fav-item-submit'));
         await waitByRemoved(By.id('se-edit-fav-dialog'));
         await matchTextBy(By.id('se-wpt-group'), foodGroupName);

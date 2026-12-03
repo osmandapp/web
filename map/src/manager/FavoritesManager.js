@@ -517,6 +517,14 @@ export function prepareIcon(value) {
     return isNoValue(value) ? MarkerOptions.DEFAULT_WPT_ICON : value;
 }
 
+export function resolveGroupAppearance(group) {
+    return {
+        color: group?.color ?? MarkerOptions.DEFAULT_WPT_COLOR,
+        background: group?.backgroundType ?? group?.background ?? MarkerOptions.BACKGROUND_WPT_SHAPE_CIRCLE,
+        icon: group?.iconName ?? group?.icon ?? MarkerOptions.DEFAULT_WPT_ICON,
+    };
+}
+
 /**
  * Resolves wpt color, icon and background with a consistent priority:
  *   1. wpt's own value (from ext)
@@ -525,13 +533,12 @@ export function prepareIcon(value) {
  */
 export function resolveWptAppearance(wpt, pointsGroups) {
     const category = wpt?.category ?? '';
-    const group = pointsGroups?.[category];
+    const groupAppearance = resolveGroupAppearance(pointsGroups?.[category]);
+
     return {
-        color: isNoValue(wpt?.color) ? (group?.color ?? MarkerOptions.DEFAULT_WPT_COLOR) : wpt.color,
-        background: isNoValue(wpt?.background)
-            ? (group?.backgroundType ?? group?.background ?? MarkerOptions.BACKGROUND_WPT_SHAPE_CIRCLE)
-            : wpt.background,
-        icon: isNoValue(wpt?.icon) ? (group?.iconName ?? group?.icon ?? MarkerOptions.DEFAULT_WPT_ICON) : wpt.icon,
+        color: isNoValue(wpt?.color) ? groupAppearance.color : wpt.color,
+        background: isNoValue(wpt?.background) ? groupAppearance.background : wpt.background,
+        icon: isNoValue(wpt?.icon) ? groupAppearance.icon : wpt.icon,
     };
 }
 
