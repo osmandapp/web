@@ -3,7 +3,7 @@ import React, { Fragment, useContext, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import AppContext, { isTrack } from '../../../context/AppContext';
 import { Add, Delete } from '@mui/icons-material';
-import MarkerOptions from '../../../map/markers/MarkerOptions';
+import MarkerOptions, { resolvePoiIconKey } from '../../../map/markers/MarkerOptions';
 import FavoriteName from './structure/FavoriteName';
 import FavoriteAddress from './structure/FavoriteAddress';
 import FavoriteDescription from './structure/FavoriteDescription';
@@ -19,6 +19,7 @@ import FavoritesManager, {
     findSelectedWpt,
     getFavPointsGroupKey,
     openFavoriteObj,
+    resolveGroupAppearance,
     updateFavoriteGroups,
 } from '../../../manager/FavoritesManager';
 import FavoriteHelper from './FavoriteHelper';
@@ -96,16 +97,14 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     const [addAddress, setAddAddress] = useState(isEditMode || isPoi || (isAddMode && !isAddTrackWpt));
     const [activePanel, setActivePanel] = useState(null); // null | 'description' | 'icon' | 'color' | short description tag
     const [favoriteGroup, setFavoriteGroup] = useState(null);
-    // search icons (house, location) have no mx_*.svg for a favorite marker
     const [favoriteIcon, setFavoriteIcon] = useState(
-        editWpt?.icon ??
-            getIconNameForPoiType({ iconName: poi?.options?.[FINAL_POI_ICON_NAME], useDefault: false }) ??
-            MarkerOptions.DEFAULT_WPT_ICON
+        editWpt?.icon ?? getPoiIcon(poi) ?? MarkerOptions.DEFAULT_WPT_ICON
     );
     const [favoriteColor, setFavoriteColor] = useState(editWpt?.color ?? MarkerOptions.DEFAULT_WPT_COLOR);
     const [favoriteShape, setFavoriteShape] = useState(
         editWpt?.background ?? MarkerOptions.BACKGROUND_WPT_SHAPE_CIRCLE
     );
+    const [manualAppearance, setManualAppearance] = useState({ icon: false, color: false, shape: false });
     const [errorName, setErrorName] = useState(false);
     const [submitted, setSubmitted] = useState(false);
     const [process, setProcess] = useState(false);
@@ -154,10 +153,11 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             const categoryName = isEditMode
                 ? (editWpt?.category ?? FavoritesManager.DEFAULT_GROUP_NAME)
                 : ctx.wptRecents.groups[0];
-            if (categoryName) {
-                const group = ctx.favorites.groups?.find((g) => g.name === categoryName);
-                if (group) setFavoriteGroup(group);
-            }
+            const group = categoryName ? ctx.favorites.groups?.find((g) => g.name === categoryName) : null;
+            if (group) setFavoriteGroup(group);
+            if (isAddMode) applyGroupAppearance(group);
+        } else if (isAddTrackWpt) {
+            applyGroupAppearance(null);
         }
         // Remove the preview marker when this panel instance unmounts.
         const myOpenKey = ctx.addFavorite?.openKey;
@@ -521,14 +521,15 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         ctx.setInfoBlockWidth(MENU_INFO_OPEN_SIZE + 'px');
     }
 
+    function getFavoriteGroupOrDefault(group) {
+        return group ?? ctx.favorites.groups?.find((g) => g.name === FavoritesManager.DEFAULT_GROUP_NAME);
+    }
+
     function groupHasSameWpt() {
         if (isEditMode || isTrackWpt) {
             return false;
         }
-        const selectedGroup =
-            favoriteGroup === null
-                ? ctx.favorites.groups?.find((g) => g.name === FavoritesManager.DEFAULT_GROUP_NAME)
-                : favoriteGroup;
+        const selectedGroup = getFavoriteGroupOrDefault(favoriteGroup);
         if (!selectedGroup) return false;
         const groupName = getFavPointsGroupKey(selectedGroup);
         const points = selectedGroup.pointsGroups?.[groupName]?.points || [];
@@ -554,6 +555,39 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     function handleClose() {
         guardAction(closePanel);
+    }
+
+    function selectFavoriteGroup(group) {
+        setFavoriteGroup(group);
+        if (isAddMode) applyGroupAppearance(group);
+    }
+
+    function applyGroupAppearance(group) {
+        const appearance = getGroupAppearance(group);
+        if (!manualAppearance.icon) {
+            const groupIcon = resolvePoiIconKey(appearance.icon) ?? MarkerOptions.DEFAULT_WPT_ICON;
+            setFavoriteIcon(groupIcon === MarkerOptions.DEFAULT_WPT_ICON ? (getPoiIcon(poi) ?? groupIcon) : groupIcon);
+        }
+        if (!manualAppearance.color) setFavoriteColor(appearance.color);
+        if (!manualAppearance.shape) setFavoriteShape(appearance.background);
+    }
+
+    function getGroupAppearance(group) {
+        if (isTrackWpt) {
+            return resolveGroupAppearance(
+                group ?? ctx.selectedGpxFile?.pointsGroups?.[DEFAULT_GROUP_NAME_POINTS_GROUPS]
+            );
+        }
+        const selectedGroup = getFavoriteGroupOrDefault(group);
+
+        return resolveGroupAppearance(selectedGroup?.pointsGroups?.[getFavPointsGroupKey(selectedGroup)]);
+    }
+
+    function withManualChange(key, setValue) {
+        return (value) => {
+            setValue(value);
+            setManualAppearance((prev) => ({ ...prev, [key]: true }));
+        };
     }
 
     const activeShortDescriptionKey = activePanel && isShortDescriptionTag(activePanel) ? activePanel : null;
@@ -620,7 +654,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             {activePanel === 'icon' && (
                 <IconSelectionPanel
                     selectedIcon={favoriteIcon}
-                    setSelectedIcon={setFavoriteIcon}
+                    setSelectedIcon={withManualChange('icon', setFavoriteIcon)}
                     selectedGpxFile={ctx.selectedGpxFile}
                     add={!isEditMode}
                     onClose={closeActivePanel}
@@ -629,7 +663,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             {activePanel === 'color' && (
                 <ColorSelectionPanel
                     selectedColor={favoriteColor}
-                    setSelectedColor={setFavoriteColor}
+                    setSelectedColor={withManualChange('color', setFavoriteColor)}
                     favoriteShape={favoriteShape}
                     onClose={closeActivePanel}
                 />
@@ -704,7 +738,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                     <ThickDivider />
                     <FavoriteGroup
                         favoriteGroup={favoriteGroup}
-                        setFavoriteGroup={setFavoriteGroup}
+                        setFavoriteGroup={selectFavoriteGroup}
                         defaultGroup={defaultGroup}
                         isTrackWpt={isTrackWpt}
                     />
@@ -738,7 +772,10 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                         }
                     />
                     <DividerWithMargin margin={'16px'} />
-                    <FavoriteShape favoriteShape={favoriteShape} setFavoriteShape={setFavoriteShape} />
+                    <FavoriteShape
+                        favoriteShape={favoriteShape}
+                        setFavoriteShape={withManualChange('shape', setFavoriteShape)}
+                    />
                     {isEditMode && !isEditTrackWpt && (
                         <>
                             <ThickDivider mt={0} mb={0} />
@@ -772,4 +809,9 @@ function replaceShortDescriptions(extensions, shortDescriptions) {
     const otherTags = Object.entries(extensions ?? {}).filter(([key]) => !isShortDescriptionTag(key));
 
     return { ...Object.fromEntries(otherTags), ...shortDescriptions };
+}
+
+// search icons (house, location) have no mx_*.svg for a favorite marker
+function getPoiIcon(poi) {
+    return getIconNameForPoiType({ iconName: poi?.options?.[FINAL_POI_ICON_NAME], useDefault: false });
 }
