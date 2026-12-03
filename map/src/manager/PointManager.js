@@ -4,8 +4,7 @@ import { requestAnalysisNow } from '../context/TracksRoutingCache';
 import isEmpty from 'lodash-es/isEmpty';
 import i18n from '../i18n';
 
-const MAX_ROUTED_PLAIN_SEGMENTS = 20;
-const MAX_ROUTED_PLAIN_POINTS = MAX_ROUTED_PLAIN_SEGMENTS + 1;
+const MAX_ROUTED_PLAIN_POINTS = 20;
 
 function deleteWpt(ind, ctx) {
     if (ind === -1) return;
@@ -118,13 +117,11 @@ function routePlainSegments(track, ctx, geoProfile) {
     if (plain.length === 0) {
         return;
     }
-    if (plain.length > MAX_ROUTED_PLAIN_SEGMENTS) {
+    const plainPoints = TrackOperations.countSegmentPoints(plain);
+    if (plainPoints > MAX_ROUTED_PLAIN_POINTS) {
         ctx.setTrackErrorMsg({
             title: i18n.t('web:route_too_many_points_title'),
-            msg: i18n.t('web:route_too_many_points_msg', {
-                points: TrackOperations.countSegmentPoints(plain),
-                count: MAX_ROUTED_PLAIN_POINTS,
-            }),
+            msg: i18n.t('web:route_too_many_points_msg', { points: plainPoints, count: MAX_ROUTED_PLAIN_POINTS }),
         });
 
         return;
