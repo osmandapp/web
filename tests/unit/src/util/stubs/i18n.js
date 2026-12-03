@@ -2,7 +2,7 @@
 const i18n = {
     language: 'en',
     changeLanguage: jest.fn(),
-    t: (key, fallback) => fallback ?? key,
+    t: (key, fallback) => (typeof fallback === 'string' ? fallback : key),
     exists: () => true,
 };
 

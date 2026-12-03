@@ -506,6 +506,7 @@
     "waiting_for_route_calculation_description": "It can take some time to calculate a long route.",
     "router_error_title": "Router error",
     "router_error_message": "Please try again or apply fewer route parameters.",
+    "route_too_many_points": "Too many points to calculate the route. The limit is {{count}}.",
     "alt_route_label": "Route {{n}}",
     "alt_route_longer": "{{value}} {{unit}} longer",
     "alt_route_shorter": "{{value}} {{unit}} shorter",

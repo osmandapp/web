@@ -2,6 +2,10 @@ import TracksManager, { publishEditedTrack } from './track/TracksManager';
 import * as TrackOperations from './track/TrackOperations';
 import { requestAnalysisNow } from '../context/TracksRoutingCache';
 import isEmpty from 'lodash-es/isEmpty';
+import i18n from '../i18n';
+
+const MAX_ROUTED_PLAIN_SEGMENTS = 20;
+const MAX_ROUTED_PLAIN_POINTS = MAX_ROUTED_PLAIN_SEGMENTS + 1;
 
 function deleteWpt(ind, ctx) {
     if (ind === -1) return;
@@ -89,15 +93,41 @@ function changeSegmentProfile(track, index, geoProfile) {
     changeSegmentsProfile(track, index, index + 1, geoProfile);
 }
 
-function changeSegmentsProfile(track, from, to, geoProfile) {
-    const points = track.points;
-    const changed = [];
+function findSegmentStarts(points, from, to, isWanted) {
+    const starts = [];
     for (let i = from; i < to; i++) {
-        if (!TrackOperations.isProtectedSegment({ startPoint: points[i], endPoint: points[i + 1] })) {
-            changed.push(i);
+        if (isWanted({ startPoint: points[i], endPoint: points[i + 1] })) {
+            starts.push(i);
         }
     }
-    track.points = TrackOperations.setSegmentsProfile(points, changed, geoProfile);
+
+    return starts;
+}
+
+function changeSegmentsProfile(track, from, to, geoProfile) {
+    const isChangeable = (segment) => !TrackOperations.isProtectedSegment(segment);
+    const changed = findSegmentStarts(track.points, from, to, isChangeable);
+    track.points = TrackOperations.setSegmentsProfile(track.points, changed, geoProfile);
+}
+
+function routePlainSegments(track, ctx, geoProfile) {
+    if (geoProfile.profile === TracksManager.PROFILE_LINE) {
+        return;
+    }
+    const plain = findSegmentStarts(track.points, 0, track.points.length - 1, TrackOperations.isPlainGpxSegment);
+    if (plain.length === 0) {
+        return;
+    }
+    if (plain.length > MAX_ROUTED_PLAIN_SEGMENTS) {
+        ctx.setNotification({
+            text: i18n.t('web:route_too_many_points', { count: MAX_ROUTED_PLAIN_POINTS }),
+            severity: 'warning',
+        });
+
+        return;
+    }
+    track.points = TrackOperations.setPlainSegmentsProfile(track.points, plain, geoProfile);
+    track.hasGeo = true;
 }
 
 function changeProfile({ ctx, geoProfile, changeOne, changeAll }) {
@@ -123,6 +153,7 @@ function changeTrackProfile({ track, ctx, geoProfile, changeOne, changeAll }) {
             // whole track - all segments
             if (track.points?.length > 1) {
                 changeSegmentsProfile(track, 0, track.points.length - 1, geoProfile);
+                routePlainSegments(track, ctx, geoProfile);
                 updateLastPointProfile(track, geoProfile);
                 return true;
             } else {
@@ -164,6 +195,8 @@ function getPointMenuItems(points, index) {
     const isGap = (i) => points[i]?.profile === TracksManager.PROFILE_GAP;
     const isRecorded = (end) =>
         end > 0 && TrackOperations.isRecordedSegment({ startPoint: points[end - 1], endPoint: points[end] });
+    const isPlain = (end) =>
+        end > 0 && TrackOperations.isPlainGpxSegment({ startPoint: points[end - 1], endPoint: points[end] });
     const last = points.length - 1;
 
     return {
@@ -177,7 +210,7 @@ function getPointMenuItems(points, index) {
             !isEmpty(points[index].geometry) &&
             !isRecorded(index),
         joinBefore: isGap(index - 1),
-        profileBefore: index > 0 && !isGap(index - 1) && !isRecorded(index),
+        profileBefore: index > 0 && !isGap(index - 1) && !isRecorded(index) && !isPlain(index),
         trimAfter: index < last && !isGap(index) && !isGap(index - 1),
         splitAfter:
             index >= 1 &&
@@ -188,7 +221,7 @@ function getPointMenuItems(points, index) {
             !isEmpty(points[index].geometry) &&
             !isRecorded(index + 1),
         joinAfter: isGap(index),
-        profileAfter: index < last && !isGap(index) && !isRecorded(index + 1),
+        profileAfter: index < last && !isGap(index) && !isRecorded(index + 1) && !isPlain(index + 1),
     };
 }
 

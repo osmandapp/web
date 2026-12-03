@@ -58,6 +58,10 @@ export function isRecordedSegment({ startPoint, endPoint }) {
     return startPoint.profile === PROFILE_LINE && endPoint.geometry?.length > 2;
 }
 
+export function isPlainGpxSegment({ startPoint, endPoint }) {
+    return !endPoint.geometry && !startPoint.profile;
+}
+
 export function isProtectedSegment({ startPoint, endPoint }) {
     if (!startPoint || !endPoint) {
         console.error('isProtectedSegment got empty point');
@@ -65,7 +69,7 @@ export function isProtectedSegment({ startPoint, endPoint }) {
     }
 
     // gpx (just loaded)
-    if (!endPoint.geometry && !startPoint.profile) {
+    if (isPlainGpxSegment({ startPoint, endPoint })) {
         // console.debug('protect-gpx-plain');
         return true;
     }
@@ -254,6 +258,17 @@ export function setSegmentsProfile(points, starts, geoProfile) {
     const result = setProfiles(points, starts, geoProfile);
     starts.forEach((start) => {
         result[start + 1] = { ...result[start + 1], geometry: [] };
+    });
+
+    return result;
+}
+
+export function setPlainSegmentsProfile(points, starts, geoProfile) {
+    const result = setSegmentsProfile(points, starts, geoProfile);
+    starts.forEach((start) => {
+        if (start === 0 || isGap(points[start - 1])) {
+            result[start] = { ...result[start], geometry: [] };
+        }
     });
 
     return result;

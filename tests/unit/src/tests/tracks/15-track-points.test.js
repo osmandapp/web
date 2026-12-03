@@ -594,6 +594,7 @@ describe('changeProfile', () => {
         return ctx;
     };
     const profiles = (ctx) => ctx.selectedGpxFile.points.map((point) => point.profile);
+    const hasGeometry = (ctx) => ctx.selectedGpxFile.points.some((point) => point.geometry);
     const waitingWithProfile = (ctx) =>
         waitingSegments(ctx).map(({ start, end, geoProfile }) => [start.lat, end.lat, geoProfile.profile]);
 
@@ -737,6 +738,53 @@ describe('changeProfile', () => {
             [50, 50.01, PROFILE_BICYCLE],
             [50.01, 50.02, PROFILE_BICYCLE],
         ]);
+    });
+
+    test('a plain track of up to 20 segments becomes a route of the new profile, a longer one is left plain with a notice', async () => {
+        const imported = createPlainPoints(21);
+        const segments = imported.slice(1).map((end, i) => [imported[i].lat, end.lat, PROFILE_BICYCLE]);
+        const routed = createProfileCtx(imported, CHANGE_PROFILE_ALL);
+
+        await PointManager.changeProfile({ ctx: routed, geoProfile: BICYCLE, changeAll: true });
+
+        expect(profiles(routed)).toEqual(Array(21).fill(PROFILE_BICYCLE));
+        expect(routed.selectedGpxFile.points[0].geometry).toEqual([]);
+        expect(waitingWithProfile(routed)).toEqual(segments);
+        expect(routed.selectedGpxFile.hasGeo).toBe(true);
+        expect(routed.notification).toBeUndefined();
+
+        const tooLong = createProfileCtx(createPlainPoints(22), CHANGE_PROFILE_ALL);
+
+        await PointManager.changeProfile({ ctx: tooLong, geoProfile: BICYCLE, changeAll: true });
+
+        expect(waitingPairs(tooLong)).toEqual([]);
+        expect(hasGeometry(tooLong)).toBe(false);
+        expect(tooLong.notification).toEqual({ text: 'web:route_too_many_points', severity: 'warning' });
+    });
+
+    test('each part of a plain track with a gap starts its own route, the gap is not routed', async () => {
+        const ctx = createProfileCtx(createPlainGapPoints(5, 1), CHANGE_PROFILE_ALL);
+
+        await PointManager.changeProfile({ ctx, geoProfile: BICYCLE, changeAll: true });
+
+        expect(profiles(ctx)).toEqual([PROFILE_BICYCLE, GAP, PROFILE_BICYCLE, PROFILE_BICYCLE, PROFILE_BICYCLE]);
+        expect(ctx.selectedGpxFile.points.map((point) => point.geometry)).toEqual([[], [], [], [], []]);
+        expect(waitingWithProfile(ctx)).toEqual([
+            [50, 50.01, PROFILE_BICYCLE],
+            [50.02, 50.03, PROFILE_BICYCLE],
+            [50.03, 50.04, PROFILE_BICYCLE],
+        ]);
+    });
+
+    test('the Line profile leaves a plain track plain, nothing is routed', async () => {
+        const ctx = createProfileCtx(createPlainPoints(4), CHANGE_PROFILE_ALL);
+
+        await PointManager.changeProfile({ ctx, geoProfile: { profile: PROFILE_LINE }, changeAll: true });
+
+        expect(waitingPairs(ctx)).toEqual([]);
+        expect(hasGeometry(ctx)).toBe(false);
+        expect(ctx.selectedGpxFile.hasGeo).not.toBe(true);
+        expect(ctx.notification).toBeUndefined();
     });
 });
 
@@ -1021,6 +1069,16 @@ describe('the menu of a point', () => {
 
         expect(PointManager.getPointMenuItems(points, 1)).toMatchObject({ splitAfter: false, profileAfter: false });
         expect(PointManager.getPointMenuItems(points, 2)).toMatchObject({ splitBefore: false, profileBefore: false });
+    });
+
+    test('a plain track offers only trim, not profile', () => {
+        const points = createPlainPoints(3);
+
+        expect([0, 1, 2].map((index) => offered(points, index))).toEqual([
+            ['trimAfter'],
+            ['trimBefore', 'trimAfter'],
+            ['trimBefore'],
+        ]);
     });
 });
 

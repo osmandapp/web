@@ -64,6 +64,7 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
         setSelectedGpxFile: setter('selectedGpxFile'),
         setLocalTracks: setter('localTracks'),
         setTrackErrorMsg: jest.fn(),
+        setNotification: setter('notification'),
     };
 
     return ctx;
