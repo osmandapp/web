@@ -6,7 +6,7 @@ import {
     FAVORITE_FILE_TYPE,
     addShareFavoriteToMap,
     getFavoriteId,
-    getOpenedFavFolderSearch,
+    getOpenedFavFolderUrlParams,
     addFavoriteToMap,
 } from '../../manager/FavoritesManager';
 import { useSearchParams } from 'react-router-dom';
@@ -149,8 +149,8 @@ export default function FavoriteItem({
                                 } else if (share) {
                                     addShareFavoriteToMap(marker, ctx);
                                 } else {
-                                    const openedFolderSearch = getOpenedFavFolderSearch(searchParams);
-                                    addFavoriteToMap({ group, marker, ctx, sharedFile, openedFolderSearch });
+                                    const openedFolderUrlParams = getOpenedFavFolderUrlParams(searchParams);
+                                    addFavoriteToMap({ group, marker, ctx, sharedFile, openedFolderUrlParams });
                                 }
                             }}
                         >

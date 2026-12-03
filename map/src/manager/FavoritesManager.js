@@ -392,8 +392,11 @@ export function getSharedFavOwner(file) {
 
 export function findFavGroup(groups, name, owner = null) {
     const group = groups?.find((g) => g.name === name && getSharedFavOwner(g.file) === owner);
+    if (group || owner) {
+        return group;
+    }
 
-    return group ?? (owner ? undefined : groups?.find((g) => g.name === name));
+    return groups?.find((g) => g.name === name);
 }
 
 export function findOpenedFavGroup(groups, searchParams) {
@@ -404,17 +407,17 @@ export function findOpenedFavGroup(groups, searchParams) {
     );
 }
 
-export function getFavFolderSearch(name, owner) {
+export function createFavFolderUrlParams(name, owner) {
     return createUrlParams({
         [FAVORITES_URL_PARAM_FOLDER]: name,
         ...(owner && { [FAVORITES_URL_PARAM_OWNER]: owner }),
     });
 }
 
-export function getOpenedFavFolderSearch(searchParams) {
+export function getOpenedFavFolderUrlParams(searchParams) {
     const name = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
 
-    return name ? getFavFolderSearch(name, searchParams.get(FAVORITES_URL_PARAM_OWNER)) : undefined;
+    return name ? createFavFolderUrlParams(name, searchParams.get(FAVORITES_URL_PARAM_OWNER)) : undefined;
 }
 
 export async function saveFavoriteGroup(data, groupName, ctx) {
@@ -882,7 +885,7 @@ export function getSelectedFavoriteObj({
     ctx,
     sharedFile = false,
     mapObj = false,
-    openedFolderSearch = undefined,
+    openedFolderUrlParams = undefined,
 }) {
     const favObj = {};
     if (marker?.layer) {
@@ -913,7 +916,7 @@ export function getSelectedFavoriteObj({
     favObj.prevState = ctx.selectedGpxFile;
     favObj.favItem = true;
     favObj.mapObj = mapObj;
-    favObj.openedFolderSearch = openedFolderSearch;
+    favObj.openedFolderUrlParams = openedFolderUrlParams;
 
     return favObj;
 }
@@ -924,9 +927,9 @@ export function addFavoriteToMap({
     ctx,
     sharedFile = false,
     mapObj = false,
-    openedFolderSearch = undefined,
+    openedFolderUrlParams = undefined,
 }) {
-    const favoriteObj = getSelectedFavoriteObj({ group, marker, ctx, sharedFile, mapObj, openedFolderSearch });
+    const favoriteObj = getSelectedFavoriteObj({ group, marker, ctx, sharedFile, mapObj, openedFolderUrlParams });
     openFavoriteObj({ ctx, favoriteObj });
 }
 

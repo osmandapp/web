@@ -3,7 +3,7 @@ import React, { useContext, useEffect, useRef, useState } from 'react';
 import AppContext, { OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
 import FavoritesManager, {
     FAVORITE_FILE_TYPE,
-    getFavFolderSearch,
+    createFavFolderUrlParams,
     getFavPointsGroupKey,
     getSharedFavOwner,
     getSize,
@@ -69,7 +69,7 @@ export default function FavoriteGroup({ index, group, smartf = null, showDivider
                         navigate(
                             {
                                 pathname: MAIN_URL_WITH_SLASH + FAVORITES_URL,
-                                search: getFavFolderSearch(group.name, getSharedFavOwner(group.file)),
+                                search: createFavFolderUrlParams(group.name, getSharedFavOwner(group.file)),
                                 hash: liveHash(),
                             },
                             { preventScrollReset: true }

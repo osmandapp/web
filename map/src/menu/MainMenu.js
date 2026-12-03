@@ -106,7 +106,7 @@ import {
     openFavoriteObj,
     addFavoriteToMap,
     findFavGroup,
-    getOpenedFavFolderSearch,
+    getOpenedFavFolderUrlParams,
     getSharedFavOwner,
     resetFavoritesMenu,
 } from '../manager/FavoritesManager';
@@ -329,7 +329,7 @@ export default function MainMenu({
                         ctx,
                         sharedFile: location.pathname.includes(SHARE_MENU_URL),
                         mapObj: true,
-                        openedFolderSearch: getOpenedFavFolderSearch(searchParams),
+                        openedFolderUrlParams: getOpenedFavFolderUrlParams(searchParams),
                     });
                 }
             }

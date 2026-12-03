@@ -9,7 +9,7 @@ import FavoritesManager, {
     HIDDEN_TRUE,
     findOpenedFavGroup,
     findSelectedWpt,
-    getOpenedFavFolderSearch,
+    getOpenedFavFolderUrlParams,
     openFavoriteObj,
 } from '../../manager/FavoritesManager';
 import { isFavoriteFromSearch } from '../../manager/SearchManager';
@@ -214,14 +214,14 @@ const FavoriteLayer = () => {
     );
 
     const selectedGpxFileRef = useRef(ctx.selectedGpxFile);
-    const openedFolderSearchRef = useRef(getOpenedFavFolderSearch(searchParams));
+    const openedFolderUrlParamsRef = useRef(getOpenedFavFolderUrlParams(searchParams));
 
     useEffect(() => {
         selectedGpxFileRef.current = ctx.selectedGpxFile;
     }, [ctx.selectedGpxFile]);
 
     useEffect(() => {
-        openedFolderSearchRef.current = getOpenedFavFolderSearch(searchParams);
+        openedFolderUrlParamsRef.current = getOpenedFavFolderUrlParams(searchParams);
     }, [searchParams]);
 
     useEffect(() => {
@@ -472,7 +472,7 @@ const FavoriteLayer = () => {
             ctx.selectedGpxFile.key = `${ctx.selectedGpxFile.id}:${ctx.selectedGpxFile.name}`;
 
             ctx.selectedGpxFile.mapObj = true;
-            ctx.selectedGpxFile.openedFolderSearch = openedFolderSearchRef.current;
+            ctx.selectedGpxFile.openedFolderUrlParams = openedFolderUrlParamsRef.current;
 
             ctx.setSelectedFavoriteObj(null);
 

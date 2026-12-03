@@ -224,8 +224,8 @@ export default function InformationBlock({
             navigate(
                 {
                     pathname:
-                        MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName + (owner ? '/' + owner : ''),
-                    search: ctx.selectedGpxFile.openedFolderSearch,
+                        MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName + (owner ? `/${owner}` : ''),
+                    search: ctx.selectedGpxFile.openedFolderUrlParams,
                     hash: globalThis.location.hash,
                 },
                 { replace: true }
