@@ -1,8 +1,8 @@
-// i18n itself pulls the whole translation setup: tests only need the key and the fallback.
+// i18n itself pulls the whole translation setup: tests only need the key.
 const i18n = {
     language: 'en',
     changeLanguage: jest.fn(),
-    t: (key, fallback) => fallback ?? key,
+    t: (key) => key,
     exists: () => true,
 };
 
