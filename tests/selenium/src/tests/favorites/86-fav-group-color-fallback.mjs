@@ -9,11 +9,22 @@ import actionDeleteFavGroup from '../../actions/favorites/actionDeleteFavGroup.m
 import actionsUploadFavorites from '../../actions/favorites/actionsUploadFavorites.mjs';
 import actionUploadGpx from '../../actions/actionUploadGpx.mjs';
 import actionLocalToCloud from '../../actions/tracks/actionLocalToCloud.mjs';
+import actionOpenLocalTrack from '../../actions/tracks/actionOpenLocalTrack.mjs';
+import actionOpenContextMenu from '../../actions/map/actionOpenContextMenu.mjs';
+import actionChooseFavFolder from '../../actions/favorites/actionChooseFavFolder.mjs';
+import actionSelectDefaultFavColor, {
+    DEFAULT_FAV_COLOR_PART,
+} from '../../actions/favorites/actionSelectDefaultFavColor.mjs';
 
 const GROUP_NAME = 'ozoo';
 const GROUP_COLOR = '00FF00';
 const GROUP_ICON = 'amenity_fire_station';
 const GROUP_BG = 'square';
+
+const SHOPS_NAME = 'shops';
+const SHOPS_COLOR = 'B300FF';
+const SHOPS_ICON = 'shop_department_store';
+const SHOPS_BG = 'circle';
 
 const POINTS = [
     { name: 'Ведмежий притулок Домажир', bg: 'square', icon: 'special_star' },
@@ -40,6 +51,12 @@ export default async function test() {
 
         await waitBy(By.id(`se-fav-group-icon-${GROUP_NAME}-rgb(0 255 0)`)); // hexToRgba('#00FF00') → rgb(0 255 0)
 
+        // upload shops group
+        const { path: shopsPath } = favorites.find((t) => t.name === `favorites-${SHOPS_NAME}`);
+        await clickBy(By.id('se-import-fav-group'));
+        await actionsUploadFavorites({ files: shopsPath });
+        await waitBy(By.id(`se-menu-fav-${SHOPS_NAME}`));
+
         // open group folder
         await clickBy(By.id(`se-menu-fav-${GROUP_NAME}`));
         await waitByRemoved(By.id(`se-menu-fav-${GROUP_NAME}`));
@@ -65,17 +82,34 @@ export default async function test() {
             await waitByRemoved(By.id(`se-fav-item-info-${point.name}`));
         }
 
-        // cleanup
         await clickBy(By.id('se-back-folder-button-favorites'));
         await waitBy(By.id(`se-menu-fav-${GROUP_NAME}`));
+
+        // a new favorite takes the appearance of the chosen folder
+        await openAddFavorite();
+        await actionChooseFavFolder(GROUP_NAME);
+        await waitBy(favPreviewMarkerAnyCase(GROUP_BG, GROUP_ICON, GROUP_COLOR));
+        await actionChooseFavFolder(SHOPS_NAME);
+        await waitBy(favPreviewMarkerAnyCase(SHOPS_BG, SHOPS_ICON, SHOPS_COLOR));
+        await closeAddPanel();
+
+        // a color picked by hand stays on a folder change
+        await openAddFavorite();
+        await actionSelectDefaultFavColor();
+        await actionChooseFavFolder(GROUP_NAME);
+        await waitBy(favPreviewMarkerAnyCase(GROUP_BG, GROUP_ICON, DEFAULT_FAV_COLOR_PART));
+        await closeAddPanel();
+
+        // cleanup
         await actionDeleteFavGroup(GROUP_NAME);
+        await actionDeleteFavGroup(SHOPS_NAME);
         await waitBy(By.id('se-empty-page'));
 
         // --- Track WPT group color fallback ---
         // groupA: #ff0000 (red), groupB: #00ff00 (green) — all points have no own color
         const TRACK_GROUPS = [
             { group: 'groupA', point: 'VELO-6', hex: 'FF0000' },
-            { group: 'groupB', point: 'VELO-3', hex: '00FF00' },
+            { group: 'groupB', point: 'VELO-3', hex: '00FF00', icon: 'special_marker', bg: 'square' },
         ];
 
         await clickBy(By.id('se-show-menu-tracks'));
@@ -111,13 +145,43 @@ export default async function test() {
         await clickBy(By.id('se-button-back'));
         await deleteTrack(trackName);
 
+        // a new track waypoint takes the appearance of the chosen group
+        const {
+            group: wptGroup,
+            hex: wptGroupColor,
+            icon: wptGroupIcon,
+            bg: wptGroupBg,
+        } = TRACK_GROUPS.find(({ group }) => group === 'groupB');
+        await actionOpenLocalTrack(trackName);
+        await actionOpenContextMenu();
+        await clickBy(By.id('se-add-wpt-action'));
+        await waitBy(By.id('se-add-fav-dialog'));
+        await actionChooseFavFolder(wptGroup);
+        await waitBy(favPreviewMarkerAnyCase(wptGroupBg, wptGroupIcon, wptGroupColor));
+        await closeAddPanel();
+
         await actionFinish();
     } finally {
-        await cleanupCloud({ tracks: [trackName], favorites: [GROUP_NAME] });
+        await cleanupCloud({ tracks: [trackName], favorites: [GROUP_NAME, SHOPS_NAME] });
     }
 }
 
 function favPreviewMarkerId(background, icon, color) {
     const c = String(color ?? '').replace(/^#/, '');
     return `se-add-fav-map-preview--${background}--${icon}--${c}`;
+}
+
+function favPreviewMarkerAnyCase(background, icon, color) {
+    return By.css(`[id="${favPreviewMarkerId(background, icon, color)}" i]`);
+}
+
+async function openAddFavorite() {
+    await actionOpenContextMenu();
+    await clickBy(By.id('se-add-favorite-action'));
+    await waitBy(By.id('se-add-fav-dialog'));
+}
+
+async function closeAddPanel() {
+    await clickBy(By.id('se-close-add-wpt-panel'));
+    await waitByRemoved(By.id('se-add-fav-dialog'));
 }
