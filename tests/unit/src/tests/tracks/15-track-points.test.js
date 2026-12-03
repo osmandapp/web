@@ -746,20 +746,20 @@ describe('changeProfile', () => {
         ]);
     });
 
-    test('a plain track of up to 20 segments becomes a route of the new profile, a longer one is left plain with a notice', async () => {
-        const imported = createPlainPoints(21);
+    test('a plain track of up to 20 points becomes a route of the new profile, a longer one is left plain with a notice', async () => {
+        const imported = createPlainPoints(20);
         const segments = imported.slice(1).map((end, i) => [imported[i].lat, end.lat, PROFILE_BICYCLE]);
         const routed = createProfileCtx(imported, CHANGE_PROFILE_ALL);
 
         await PointManager.changeProfile({ ctx: routed, geoProfile: BICYCLE, changeAll: true });
 
-        expect(profiles(routed)).toEqual(Array(21).fill(PROFILE_BICYCLE));
+        expect(profiles(routed)).toEqual(Array(20).fill(PROFILE_BICYCLE));
         expect(routed.selectedGpxFile.points[0].geometry).toEqual([]);
         expect(waitingWithProfile(routed)).toEqual(segments);
         expect(routed.selectedGpxFile.hasGeo).toBe(true);
         expect(routed.trackErrorMsg).toBeUndefined();
 
-        const tooLong = createProfileCtx(createPlainPoints(22), CHANGE_PROFILE_ALL);
+        const tooLong = createProfileCtx(createPlainPoints(21), CHANGE_PROFILE_ALL);
 
         await PointManager.changeProfile({ ctx: tooLong, geoProfile: BICYCLE, changeAll: true });
 
