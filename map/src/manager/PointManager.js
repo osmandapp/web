@@ -93,10 +93,10 @@ function changeSegmentProfile(track, index, geoProfile) {
     changeSegmentsProfile(track, index, index + 1, geoProfile);
 }
 
-function findSegmentStarts(points, from, to, isWanted) {
+function findSegmentStarts(points, from, to, predicate) {
     const starts = [];
     for (let i = from; i < to; i++) {
-        if (isWanted({ startPoint: points[i], endPoint: points[i + 1] })) {
+        if (predicate({ startPoint: points[i], endPoint: points[i + 1] })) {
             starts.push(i);
         }
     }
@@ -119,9 +119,12 @@ function routePlainSegments(track, ctx, geoProfile) {
         return;
     }
     if (plain.length > MAX_ROUTED_PLAIN_SEGMENTS) {
-        ctx.setNotification({
-            text: i18n.t('web:route_too_many_points', { count: MAX_ROUTED_PLAIN_POINTS }),
-            severity: 'warning',
+        ctx.setTrackErrorMsg({
+            title: i18n.t('web:route_too_many_points_title'),
+            msg: i18n.t('web:route_too_many_points_msg', {
+                points: TrackOperations.countSegmentPoints(plain),
+                count: MAX_ROUTED_PLAIN_POINTS,
+            }),
         });
 
         return;

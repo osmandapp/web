@@ -7,7 +7,13 @@ import TracksManager, { addDistanceToPoints, PROFILE_LINE, withEditedPoints } fr
 import { fromHistoryState, toHistoryState } from '@map/manager/track/TrackHistory';
 import { getWaitingSegments } from '@map/context/TracksRoutingCache';
 import TrackLayerProvider from '@map/map/util/TrackLayerProvider';
-import { assignPointIds, isProtectedSegment, isWaitingForRouter, setProfile } from '@map/manager/track/TrackOperations';
+import {
+    assignPointIds,
+    countSegmentPoints,
+    isProtectedSegment,
+    isWaitingForRouter,
+    setProfile,
+} from '@map/manager/track/TrackOperations';
 import EditablePolyline from '@map/map/util/creator/EditablePolyline';
 import { redrawPointMarkers, redrawTrackPoints, updateLayers } from '@map/map/util/creator/LocalTrackLayerHelper';
 import MarkerOptions from '@map/map/markers/MarkerOptions';
@@ -751,7 +757,7 @@ describe('changeProfile', () => {
         expect(routed.selectedGpxFile.points[0].geometry).toEqual([]);
         expect(waitingWithProfile(routed)).toEqual(segments);
         expect(routed.selectedGpxFile.hasGeo).toBe(true);
-        expect(routed.notification).toBeUndefined();
+        expect(routed.trackErrorMsg).toBeUndefined();
 
         const tooLong = createProfileCtx(createPlainPoints(22), CHANGE_PROFILE_ALL);
 
@@ -759,7 +765,14 @@ describe('changeProfile', () => {
 
         expect(waitingPairs(tooLong)).toEqual([]);
         expect(hasGeometry(tooLong)).toBe(false);
-        expect(tooLong.notification).toEqual({ text: 'web:route_too_many_points', severity: 'warning' });
+        expect(tooLong.trackErrorMsg).toEqual({
+            title: 'web:route_too_many_points_title',
+            msg: 'web:route_too_many_points_msg',
+        });
+    });
+
+    test('the limit dialog counts each point of plain segments once, on both sides of a gap too', () => {
+        expect(countSegmentPoints([0, 1, 3, 4])).toBe(6);
     });
 
     test('each part of a plain track with a gap starts its own route, the gap is not routed', async () => {
@@ -784,7 +797,7 @@ describe('changeProfile', () => {
         expect(waitingPairs(ctx)).toEqual([]);
         expect(hasGeometry(ctx)).toBe(false);
         expect(ctx.selectedGpxFile.hasGeo).not.toBe(true);
-        expect(ctx.notification).toBeUndefined();
+        expect(ctx.trackErrorMsg).toBeUndefined();
     });
 });
 

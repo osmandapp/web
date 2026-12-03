@@ -274,6 +274,10 @@ export function setPlainSegmentsProfile(points, starts, geoProfile) {
     return result;
 }
 
+export function countSegmentPoints(starts) {
+    return new Set(starts.flatMap((start) => [start, start + 1])).size;
+}
+
 export function withAnsweredElevation(points, answered) {
     return mapOrSame(points, (point, index) =>
         point === answered[index] ? point : withElevation(point, answered[index])
