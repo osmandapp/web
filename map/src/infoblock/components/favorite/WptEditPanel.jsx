@@ -153,7 +153,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             const categoryName = isEditMode
                 ? (editWpt?.category ?? FavoritesManager.DEFAULT_GROUP_NAME)
                 : ctx.wptRecents.groups[0];
-            const group = categoryName ? ctx.favorites.groups?.find((g) => g.name === categoryName) : null;
+            const group = categoryName ? findFavoriteGroup(categoryName) : null;
             if (group) setFavoriteGroup(group);
             if (isAddMode) applyGroupAppearance(group);
         } else if (isAddTrackWpt) {
@@ -240,8 +240,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     // Add new regular favorite (or from POI)
     async function saveNewFavorite() {
-        const gName = favoriteGroup === null ? FavoritesManager.DEFAULT_GROUP_NAME : favoriteGroup.name;
-        let selectedGroup = ctx.favorites.groups?.find((g) => g.name === gName);
+        let selectedGroup = findFavoriteGroup(favoriteGroup?.name);
         if (!selectedGroup) {
             selectedGroup = {
                 name: FavoritesManager.DEFAULT_GROUP_NAME,
@@ -521,15 +520,15 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         ctx.setInfoBlockWidth(MENU_INFO_OPEN_SIZE + 'px');
     }
 
-    function getFavoriteGroupOrDefault(group) {
-        return group ?? ctx.favorites.groups?.find((g) => g.name === FavoritesManager.DEFAULT_GROUP_NAME);
+    function findFavoriteGroup(name = FavoritesManager.DEFAULT_GROUP_NAME) {
+        return ctx.favorites.groups?.find((g) => g.name === name);
     }
 
     function groupHasSameWpt() {
         if (isEditMode || isTrackWpt) {
             return false;
         }
-        const selectedGroup = getFavoriteGroupOrDefault(favoriteGroup);
+        const selectedGroup = favoriteGroup ?? findFavoriteGroup();
         if (!selectedGroup) return false;
         const groupName = getFavPointsGroupKey(selectedGroup);
         const points = selectedGroup.pointsGroups?.[groupName]?.points || [];
@@ -578,12 +577,12 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                 group ?? ctx.selectedGpxFile?.pointsGroups?.[DEFAULT_GROUP_NAME_POINTS_GROUPS]
             );
         }
-        const selectedGroup = getFavoriteGroupOrDefault(group);
+        const selectedGroup = group ?? findFavoriteGroup();
 
         return resolveGroupAppearance(selectedGroup?.pointsGroups?.[getFavPointsGroupKey(selectedGroup)]);
     }
 
-    function withManualChange(key, setValue) {
+    function setByUser(key, setValue) {
         return (value) => {
             setValue(value);
             setManualAppearance((prev) => ({ ...prev, [key]: true }));
@@ -654,7 +653,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             {activePanel === 'icon' && (
                 <IconSelectionPanel
                     selectedIcon={favoriteIcon}
-                    setSelectedIcon={withManualChange('icon', setFavoriteIcon)}
+                    setSelectedIcon={setByUser('icon', setFavoriteIcon)}
                     selectedGpxFile={ctx.selectedGpxFile}
                     add={!isEditMode}
                     onClose={closeActivePanel}
@@ -663,7 +662,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             {activePanel === 'color' && (
                 <ColorSelectionPanel
                     selectedColor={favoriteColor}
-                    setSelectedColor={withManualChange('color', setFavoriteColor)}
+                    setSelectedColor={setByUser('color', setFavoriteColor)}
                     favoriteShape={favoriteShape}
                     onClose={closeActivePanel}
                 />
@@ -774,7 +773,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                     <DividerWithMargin margin={'16px'} />
                     <FavoriteShape
                         favoriteShape={favoriteShape}
-                        setFavoriteShape={withManualChange('shape', setFavoriteShape)}
+                        setFavoriteShape={setByUser('shape', setFavoriteShape)}
                     />
                     {isEditMode && !isEditTrackWpt && (
                         <>
