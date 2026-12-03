@@ -214,14 +214,14 @@ const FavoriteLayer = () => {
     );
 
     const selectedGpxFileRef = useRef(ctx.selectedGpxFile);
-    const openedFolderRef = useRef(getOpenedFavFolderSearch(searchParams));
+    const openedFolderSearchRef = useRef(getOpenedFavFolderSearch(searchParams));
 
     useEffect(() => {
         selectedGpxFileRef.current = ctx.selectedGpxFile;
     }, [ctx.selectedGpxFile]);
 
     useEffect(() => {
-        openedFolderRef.current = getOpenedFavFolderSearch(searchParams);
+        openedFolderSearchRef.current = getOpenedFavFolderSearch(searchParams);
     }, [searchParams]);
 
     useEffect(() => {
@@ -472,7 +472,7 @@ const FavoriteLayer = () => {
             ctx.selectedGpxFile.key = `${ctx.selectedGpxFile.id}:${ctx.selectedGpxFile.name}`;
 
             ctx.selectedGpxFile.mapObj = true;
-            ctx.selectedGpxFile.openedFolder = openedFolderRef.current;
+            ctx.selectedGpxFile.openedFolderSearch = openedFolderSearchRef.current;
 
             ctx.setSelectedFavoriteObj(null);
 

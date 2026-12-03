@@ -225,7 +225,7 @@ export default function InformationBlock({
                 {
                     pathname:
                         MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName + (owner ? '/' + owner : ''),
-                    search: ctx.selectedGpxFile.openedFolder,
+                    search: ctx.selectedGpxFile.openedFolderSearch,
                     hash: globalThis.location.hash,
                 },
                 { replace: true }

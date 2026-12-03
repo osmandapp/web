@@ -223,7 +223,8 @@ describe('an own and a shared group of one name', () => {
         expect(groups.map((group) => open(groups, link(group)))).toEqual(groups);
         expect(open([...groups].reverse(), link(ownGroup))).toBe(ownGroup);
         // links of own groups stay as they were, a link to a shared group made before has no owner
-        expect(link(ownGroup)).not.toContain('owner');
+        expect(link(ownGroup)).toBe('?folder=food');
+        expect(link(sharedGroup)).toBe('?folder=food&owner=2');
         expect(open([sharedGroup], link(ownGroup))).toBe(sharedGroup);
         // a group that is no longer shared is not replaced by the own one
         expect(open([ownGroup], link(sharedGroup))).toBeUndefined();

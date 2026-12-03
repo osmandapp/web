@@ -149,8 +149,8 @@ export default function FavoriteItem({
                                 } else if (share) {
                                     addShareFavoriteToMap(marker, ctx);
                                 } else {
-                                    const openedFolder = getOpenedFavFolderSearch(searchParams);
-                                    addFavoriteToMap({ group, marker, ctx, sharedFile, openedFolder });
+                                    const openedFolderSearch = getOpenedFavFolderSearch(searchParams);
+                                    addFavoriteToMap({ group, marker, ctx, sharedFile, openedFolderSearch });
                                 }
                             }}
                         >

@@ -329,7 +329,7 @@ export default function MainMenu({
                         ctx,
                         sharedFile: location.pathname.includes(SHARE_MENU_URL),
                         mapObj: true,
-                        openedFolder: getOpenedFavFolderSearch(searchParams),
+                        openedFolderSearch: getOpenedFavFolderSearch(searchParams),
                     });
                 }
             }

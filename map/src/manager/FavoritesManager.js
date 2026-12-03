@@ -882,7 +882,7 @@ export function getSelectedFavoriteObj({
     ctx,
     sharedFile = false,
     mapObj = false,
-    openedFolder = undefined,
+    openedFolderSearch = undefined,
 }) {
     const favObj = {};
     if (marker?.layer) {
@@ -913,13 +913,20 @@ export function getSelectedFavoriteObj({
     favObj.prevState = ctx.selectedGpxFile;
     favObj.favItem = true;
     favObj.mapObj = mapObj;
-    favObj.openedFolder = openedFolder;
+    favObj.openedFolderSearch = openedFolderSearch;
 
     return favObj;
 }
 
-export function addFavoriteToMap({ group, marker, ctx, sharedFile = false, mapObj = false, openedFolder = undefined }) {
-    const favoriteObj = getSelectedFavoriteObj({ group, marker, ctx, sharedFile, mapObj, openedFolder });
+export function addFavoriteToMap({
+    group,
+    marker,
+    ctx,
+    sharedFile = false,
+    mapObj = false,
+    openedFolderSearch = undefined,
+}) {
+    const favoriteObj = getSelectedFavoriteObj({ group, marker, ctx, sharedFile, mapObj, openedFolderSearch });
     openFavoriteObj({ ctx, favoriteObj });
 }
 
