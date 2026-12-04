@@ -12,6 +12,7 @@ import actionSelectDefaultFavColor, {
 import actionSelectLastUsedFavIcon from '../../actions/favorites/actionSelectLastUsedFavIcon.mjs';
 import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
 import actionCloseAddWptPanel from '../../actions/favorites/actionCloseAddWptPanel.mjs';
+import actionCreateFavFolder from '../../actions/favorites/actionCreateFavFolder.mjs';
 
 const PREVIEW_DEFAULT_ICON = 'special_star';
 const PREVIEW_DEFAULT_SHAPE = 'circle';
@@ -53,15 +54,7 @@ export default async function test() {
         await clickBy(By.id('se-back-description-panel'));
         await waitByRemoved(By.id('se-back-description-panel'));
         // create new favorite group via folder selection panel
-        await clickBy(By.id('se-fav-group-selector'));
-        await waitBy(By.id('se-back-folder-selection-panel'));
-        await clickBy(By.id('se-add-folder-btn'));
-        await waitBy(By.id('se-add-fav-folder-dialog'));
-        await sendKeysBy(By.id('se-add-fav-folder-name-input'), favoriteGroupName);
-        await clickBy(By.id('se-add-fav-folder-save-btn'));
-        await waitByRemoved(By.id('se-add-fav-folder-dialog'));
-        await clickBy(By.id('se-back-folder-selection-panel'));
-        await waitByRemoved(By.id('se-back-folder-selection-panel'));
+        await actionCreateFavFolder(favoriteGroupName);
         // pick a color (palette panel; empty palette → add via color picker)
         await actionSelectDefaultFavColor();
         // open icon selection panel, pick first icon, go back

@@ -79,10 +79,13 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     const useSelected = !isEmpty(ctx.selectedGpxFile);
 
+    const openedAddress = editWpt?.address ?? ctx.addFavorite?.address;
+    const formAddress = getFormAddress(openedAddress);
+
     const [favoriteName, setFavoriteName] = useState(editWpt?.name ?? '');
     const [initialName, setInitialName] = useState(editWpt?.name ?? '');
-    const [favoriteAddress, setFavoriteAddress] = useState(editWpt?.address ?? ctx.addFavorite?.address ?? '');
-    const [initialAddress, setInitialAddress] = useState(editWpt?.address ?? ctx.addFavorite?.address ?? '');
+    const [favoriteAddress, setFavoriteAddress] = useState(formAddress);
+    const [initialAddress, setInitialAddress] = useState(formAddress);
     const [favoriteDescription, setFavoriteDescription] = useState(editWpt?.desc ?? '');
     const [initialDescription] = useState(editWpt?.desc ?? '');
     const [initialShortDescriptions] = useState(() =>
@@ -119,7 +122,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     const hasEditChanges =
         favoriteName !== (editWpt?.name ?? '') ||
         favoriteDescription !== (editWpt?.desc ?? '') ||
-        favoriteAddress !== (editWpt?.address ?? '') ||
+        favoriteAddress !== formAddress ||
         (favoriteGroup !== null && favoriteGroup.id !== editWpt?.groupId) ||
         favoriteIcon !== (editWpt?.icon ?? MarkerOptions.DEFAULT_WPT_ICON) ||
         favoriteColor !== (editWpt?.color ?? MarkerOptions.DEFAULT_WPT_COLOR) ||
@@ -390,7 +393,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         if (ind !== -1) {
             ctx.selectedGpxFile.wpts = updateWpt(ctx.selectedGpxFile.wpts, ind, {
                 name: favoriteName,
-                address: favoriteAddress === '' || favoriteAddress === ADDRESS_NOT_FOUND ? null : favoriteAddress,
+                address: favoriteAddress === '' ? null : favoriteAddress,
                 desc: favoriteDescription === '' ? null : favoriteDescription,
                 color: favoriteColor,
                 background: favoriteShape,
@@ -714,6 +717,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                                 setFavoriteAddress={setFavoriteAddress}
                                 onAutoFill={setInitialAddress}
                                 latLon={isAddMode ? latLon : null}
+                                searchOnOpen={openedAddress !== ADDRESS_NOT_FOUND}
                             />
                         )}
                     </Box>
@@ -808,6 +812,10 @@ function replaceShortDescriptions(extensions, shortDescriptions) {
     const otherTags = Object.entries(extensions ?? {}).filter(([key]) => !isShortDescriptionTag(key));
 
     return { ...Object.fromEntries(otherTags), ...shortDescriptions };
+}
+
+function getFormAddress(address) {
+    return address === ADDRESS_NOT_FOUND ? '' : (address ?? '');
 }
 
 // search icons (house, location) have no mx_*.svg for a favorite marker
