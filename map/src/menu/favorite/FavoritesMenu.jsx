@@ -1,13 +1,19 @@
 import React, { useContext, useEffect, useMemo, useState } from 'react';
 import AppContext, { FAVORITES_URL_PARAM_FOLDER, OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
 import FavoriteGroup from './FavoriteGroup';
-import { DEFAULT_FAV_GROUP_NAME, HIDDEN_TRUE } from '../../manager/FavoritesManager';
+import {
+    DEFAULT_FAV_GROUP_NAME,
+    FAVORITES_URL_PARAM_OWNER,
+    findOpenedFavGroup,
+    HIDDEN_TRUE,
+} from '../../manager/FavoritesManager';
 import Empty from '../errors/Empty';
 import { Box } from '@mui/material';
 import OverlayLinearProgress from '../../frame/components/progress/OverlayLinearProgress';
 import GroupHeader from '../actions/GroupHeader';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
 import { useElementHeight } from '../../util/hooks/useElementHeight';
+import { useUpdateQueryParam } from '../../util/hooks/menu/useUpdateQueryParam';
 import VirtualizedList from '../../frame/components/VirtualizedList';
 import gStyles from '../gstylesmenu.module.css';
 import isEmpty from 'lodash-es/isEmpty';
@@ -29,16 +35,20 @@ export default function FavoritesMenu() {
     const { t } = useTranslation();
     const location = useLocation();
     const [searchParams] = useSearchParams();
+    const { updateQueryParam } = useUpdateQueryParam();
 
     const [, height] = useWindowSize();
     const [listContainerRef, listHeight] = useElementHeight();
     const [sortGroups, setSortGroups] = useState([]);
 
-    const [openSharedFolder, setOpenSharedFolder] = useState(null);
+    const [openSharedFolder, setOpenSharedFolder] = useState(false);
 
     const [showListReady, setShowListReady] = useState(false);
 
-    const sharedFiles = ctx.favorites?.groups?.filter((g) => g.sharedWithMe);
+    const sharedFolder = useMemo(
+        () => ({ files: ctx.favorites?.groups?.filter((g) => g.sharedWithMe), type: SHARE_TYPE }),
+        [ctx.favorites?.groups]
+    );
 
     const { pinnedGroups, unpinnedGroups } = useMemo(() => {
         let groups = null;
@@ -117,10 +127,27 @@ export default function FavoritesMenu() {
     }, [location.pathname, location.search]);
 
     const folderName = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
-    const openGroup = useMemo(() => {
-        if (!folderName || !ctx.favorites?.groups) return null;
-        return ctx.favorites.groups.find((g) => g.name === folderName) ?? null;
-    }, [folderName, ctx.favorites?.groups]);
+    const openGroup = useMemo(
+        () => findOpenedFavGroup(ctx.favorites?.groups, searchParams),
+        [searchParams, ctx.favorites?.groups]
+    );
+    const isGroupMissing = !!folderName && !openGroup && !!ctx.favorites?.groups && !ctx.processingGroups;
+
+    useEffect(() => {
+        if (isGroupMissing) {
+            updateQueryParam({
+                key: FAVORITES_URL_PARAM_FOLDER,
+                value: null,
+                removeKeys: [FAVORITES_URL_PARAM_OWNER],
+            });
+        }
+    }, [isGroupMissing, location]);
+
+    useEffect(() => {
+        if (isEmpty(sharedFolder.files)) {
+            setOpenSharedFolder(false);
+        }
+    }, [sharedFolder]);
 
     // Until the URL is updated after returning, we show progress instead of flickering the list
     useEffect(() => {
@@ -155,16 +182,11 @@ export default function FavoritesMenu() {
                 </Box>
             );
         }
-        return (
-            <FavoriteGroupFolder
-                folder={openGroup}
-                smartf={openGroup.sharedWithMe ? { files: sharedFiles, type: SHARE_TYPE } : null}
-            />
-        );
+        return <FavoriteGroupFolder folder={openGroup} smartf={openGroup.sharedWithMe ? sharedFolder : null} />;
     }
 
-    if (openSharedFolder) {
-        return <FavoriteGroupFolder smartf={openSharedFolder} onClose={() => setOpenSharedFolder(null)} />;
+    if (openSharedFolder && !isEmpty(sharedFolder.files)) {
+        return <FavoriteGroupFolder smartf={sharedFolder} onClose={() => setOpenSharedFolder(false)} />;
     }
 
     if (!showListReady) {
@@ -198,8 +220,12 @@ export default function FavoritesMenu() {
                     />
                 )}
                 {ctx.favLoading && <OverlayLinearProgress />}
-                {!isEmpty(sharedFiles) && (
-                    <SharedFolder subtype={'favorite'} files={sharedFiles} onOpenFolder={setOpenSharedFolder} />
+                {!isEmpty(sharedFolder.files) && (
+                    <SharedFolder
+                        subtype={'favorite'}
+                        files={sharedFolder.files}
+                        onOpenFolder={() => setOpenSharedFolder(true)}
+                    />
                 )}
                 {ctx.gpxLoading || ctx.processingGroups ? (
                     <Loading />

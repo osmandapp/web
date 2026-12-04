@@ -1,11 +1,12 @@
 import { ListItemIcon, ListItemText, MenuItem, Typography, Skeleton } from '@mui/material';
 import React, { useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { useInView } from 'react-intersection-observer';
-import AppContext, { FAVORITES_URL_PARAM_FOLDER } from '../../context/AppContext';
+import AppContext from '../../context/AppContext';
 import {
     FAVORITE_FILE_TYPE,
     addShareFavoriteToMap,
     getFavoriteId,
+    getOpenedFavFolderUrlParams,
     addFavoriteToMap,
 } from '../../manager/FavoritesManager';
 import { useSearchParams } from 'react-router-dom';
@@ -148,8 +149,8 @@ export default function FavoriteItem({
                                 } else if (share) {
                                     addShareFavoriteToMap(marker, ctx);
                                 } else {
-                                    const openedFolder = searchParams.get(FAVORITES_URL_PARAM_FOLDER) ?? undefined;
-                                    addFavoriteToMap({ group, marker, ctx, sharedFile, openedFolder });
+                                    const openedFolderUrlParams = getOpenedFavFolderUrlParams(searchParams);
+                                    addFavoriteToMap({ group, marker, ctx, sharedFile, openedFolderUrlParams });
                                 }
                             }}
                         >

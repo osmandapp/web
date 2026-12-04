@@ -2,6 +2,7 @@ import { deleteTrack, deleteTrackFolder, deleteTracksFromMap } from '@map/manage
 import { apiGet, apiPost } from '@map/util/HttpApi';
 import { findRequest } from '../../util/requests';
 import { createTrackGroups, findGroupByName } from '@map/manager/track/TracksManager';
+import FavoritesManager, { FAVORITE_FILE_TYPE } from '@map/manager/FavoritesManager';
 import { createCtx, LOGGED_IN } from '../../util/fixtures/tracks';
 
 function cloudCtx() {
@@ -66,6 +67,38 @@ describe('deleteTrack', () => {
         await deleteTrack({ file: null, ctx, ltx: LOGGED_IN });
 
         expect(apiPost).not.toHaveBeenCalled();
+    });
+});
+
+describe('deleteTrack: a favorites group shared with me', () => {
+    const favFile = (file) => ({ name: 'favorites-food.gpx', type: FAVORITE_FILE_TYPE, ...file });
+    const ownGroup = FavoritesManager.createGroup(favFile({ userid: 1 }));
+    const sharedGroup = FavoritesManager.createGroup(favFile({ userid: 2, sharedWithMe: true }));
+
+    async function remove({ ok }) {
+        apiPost.mockResolvedValue({ ok });
+        const ctx = createCtx();
+        ctx.favorites = {
+            groups: [ownGroup, sharedGroup],
+            mapObjs: { [ownGroup.id]: { name: 'own' }, [sharedGroup.id]: { name: 'shared' } },
+        };
+        await deleteTrack({ file: sharedGroup.file, ctx, ltx: LOGGED_IN, shared: true, type: FAVORITE_FILE_TYPE });
+
+        return ctx;
+    }
+
+    test('it leaves the menu and the map, the own group of the same file name and the shared tracks stay', async () => {
+        const { favorites, setShareWithMeFiles } = await remove({ ok: true });
+
+        expect(favorites).toEqual({ groups: [ownGroup], mapObjs: { [ownGroup.id]: { name: 'own' } } });
+        expect(setShareWithMeFiles).not.toHaveBeenCalled();
+    });
+
+    test('it stays when the server did not remove it', async () => {
+        const { favorites, setTrackErrorMsg } = await remove({ ok: false });
+
+        expect(favorites.groups).toEqual([ownGroup, sharedGroup]);
+        expect(setTrackErrorMsg).toHaveBeenCalled();
     });
 });
 

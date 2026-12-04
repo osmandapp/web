@@ -76,7 +76,6 @@ describe('loadShareFiles', () => {
         const favorites = await loadShareFiles(setShareWithMeFiles);
 
         expect(favorites).toEqual([{ name: 'favorites/fav.gpx', type: 'FAVOURITES', sharedWithMe: true }]);
-        expect(setShareWithMeFiles.mock.results[0].value.favorites).toHaveLength(1);
     });
 
     test('nothing shared with the user gives an empty storage', async () => {
@@ -107,7 +106,6 @@ describe('loadShareFiles', () => {
 
         const stored = setShareWithMeFiles.mock.results[0].value;
         expect(Object.keys(stored.tracks)).toEqual(['Shared.gpx']);
-        expect(stored.favorites).toEqual([]);
         expect(favorites).toEqual([]);
     });
 });

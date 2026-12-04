@@ -9,7 +9,7 @@ import styles from '../trackfavmenu.module.css';
 import TracksManager, { DEFAULT_GROUP_NAME } from '../../manager/track/TracksManager';
 import AddFolderDialog from '../../dialogs/tracks/AddFolderDialog';
 import { byTime, getSelectedSort } from './SortActions';
-import { DEFAULT_FAV_GROUP_NAME } from '../../manager/FavoritesManager';
+import { DEFAULT_FAV_GROUP_NAME, FAVORITES_URL_PARAM_OWNER } from '../../manager/FavoritesManager';
 import FavoriteGroupUploader from '../../frame/util/FavoriteGroupUploader';
 import IconButtonWithPermissions from '../../frame/components/IconButtonWithPermissions';
 import { useTranslation } from 'react-i18next';
@@ -59,21 +59,26 @@ export default function GroupHeader({
         }
     }, [favoriteGroup, ctx.favorites]);
 
+    function closeFavFolder() {
+        if (onClose) {
+            onClose();
+            return;
+        }
+        updateQueryParam({
+            key: FAVORITES_URL_PARAM_FOLDER,
+            value: null,
+            removeKeys: [FAVORITES_URL_PARAM_OWNER],
+            expectedLocation: MAIN_URL_WITH_SLASH + FAVORITES_URL,
+            replace: false,
+        });
+    }
+
     function prevTrackMenu() {
         if (type === TRACKS_TYPE) {
             ctx.openGroups.pop();
             ctx.setOpenGroups([...ctx.openGroups]);
         } else if (type === FAVORITES_TYPE) {
-            if (onClose) {
-                onClose();
-            } else {
-                updateQueryParam({
-                    key: FAVORITES_URL_PARAM_FOLDER,
-                    value: null,
-                    expectedLocation: MAIN_URL_WITH_SLASH + FAVORITES_URL,
-                    replace: false,
-                });
-            }
+            closeFavFolder();
         }
         restoreMapView();
         clearSelectionFocus();
@@ -115,16 +120,7 @@ export default function GroupHeader({
         if (type === TRACKS_TYPE) {
             ctx.setOpenGroups([]);
         } else if (type === FAVORITES_TYPE) {
-            if (onClose) {
-                onClose();
-            } else {
-                updateQueryParam({
-                    key: FAVORITES_URL_PARAM_FOLDER,
-                    value: null,
-                    expectedLocation: MAIN_URL_WITH_SLASH + FAVORITES_URL,
-                    replace: false,
-                });
-            }
+            closeFavFolder();
         }
         closeHeader({ ctx });
         restoreMapView();

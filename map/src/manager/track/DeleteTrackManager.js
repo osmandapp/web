@@ -36,8 +36,10 @@ async function deleteSharedWithMeFile(name, type, ctx) {
             title: 'Delete error',
             msg: 'We could not delete the file. Please try again later.',
         });
+    } else if (type === FAVORITE_FILE_TYPE) {
+        deleteSharedFavGroup(name, ctx);
     } else {
-        deleteTracksFromLastGroup(name, ctx, type === FAVORITE_FILE_TYPE);
+        deleteTracksFromLastGroup(name, ctx);
         await loadShareFiles(ctx.setShareWithMeFiles);
     }
 }
@@ -306,21 +308,21 @@ function deleteTracksFromGroups(trackName, ctx) {
     ctx.setTracksGroups([...ctx.tracksGroups]);
 }
 
-function deleteTracksFromLastGroup(trackName, ctx, isFavorite = false) {
+function deleteSharedFavGroup(fileName, ctx) {
+    ctx.setFavorites((prev) => {
+        const group = prev.groups?.find((g) => g.sharedWithMe && g.file.name === fileName);
+        if (!group) return prev;
+
+        const mapObjs = { ...prev.mapObjs };
+        delete mapObjs[group.id];
+
+        return { ...prev, groups: prev.groups.filter((g) => g !== group), mapObjs };
+    });
+}
+
+function deleteTracksFromLastGroup(trackName, ctx) {
     if (ctx.openGroups.length > 0) {
         const lastGroup = ctx.openGroups[ctx.openGroups.length - 1];
-        if (isFavorite) {
-            const fileIndexInGroupFiles = lastGroup.files.findIndex((file) => file.file.name === trackName);
-            if (fileIndexInGroupFiles !== -1) {
-                lastGroup.files.splice(fileIndexInGroupFiles, 1);
-                ctx.setOpenGroups((prev) => {
-                    const updatedOpenGroups = [...prev];
-                    updatedOpenGroups[updatedOpenGroups.length - 1] = lastGroup;
-                    return updatedOpenGroups;
-                });
-                return;
-            }
-        }
         if (lastGroup.groupFiles) {
             const fileIndexInGroupFiles = lastGroup.groupFiles.findIndex((file) => file.name === trackName);
             if (fileIndexInGroupFiles !== -1) {
