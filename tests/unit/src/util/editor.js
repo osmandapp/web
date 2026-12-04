@@ -23,7 +23,7 @@ export const map = {
 
 /** Drag event of the marker of `point`: the marker holds the id of its point. */
 export const createDragEvent = (point) => ({
-    target: { _latlng: L.latLng(point.lat, point.lng), options: { pointId: point.id } },
+    target: L.marker([point.lat, point.lng], { pointId: point.id }),
 });
 
 /** ctx of the editor with the track drawn on its layers, as the editor holds it after opening. */
