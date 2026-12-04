@@ -170,7 +170,11 @@ export default function AddFolderDialog({ dialogOpen, setDialogOpen, parentGroup
                     </Box>
                 </DialogContent>
                 <DialogActions className={styles.dialogActions}>
-                    <Button className={styles.appearanceBtn} onClick={() => setAdvancedOpen(true)}>
+                    <Button
+                        id="se-add-fav-folder-advanced-btn"
+                        className={styles.appearanceBtn}
+                        onClick={() => setAdvancedOpen(true)}
+                    >
                         {t('web:shared_string_advanced')}
                     </Button>
                     <Box className={styles.dialogActionsRight}>

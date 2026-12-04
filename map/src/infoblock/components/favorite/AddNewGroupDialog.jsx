@@ -11,15 +11,12 @@ import FavoriteIcon from './structure/FavoriteIcon';
 import FavoriteColor from './structure/FavoriteColor';
 import FavoriteShape from './structure/FavoriteShape';
 import { saveFavoriteGroup } from '../../../manager/FavoritesManager';
-import poiCategories from '../../../resources/poiStyles/poi-categories.json';
 
 export default function AddNewGroupDialog({ dialogOpen, setDialogOpen, setFavoriteGroup }) {
     const ctx = useContext(AppContext);
 
     const [groupName, setGroupName] = useState('');
     const [groupIcon, setGroupIcon] = useState(MarkerOptions.DEFAULT_WPT_ICON);
-    const favoriteIconCategories = poiCategories;
-    const currentIconCategories = 'special';
     const [groupColor, setGroupColor] = useState(MarkerOptions.DEFAULT_WPT_COLOR);
     const [groupShape, setGroupShape] = useState(MarkerOptions.BACKGROUND_WPT_SHAPE_CIRCLE);
     const [errorName, setErrorName] = useState(false);
@@ -143,8 +140,6 @@ export default function AddNewGroupDialog({ dialogOpen, setDialogOpen, setFavori
                 <FavoriteIcon
                     favoriteIcon={groupIcon}
                     setFavoriteIcon={setGroupIcon}
-                    currentIconCategories={currentIconCategories}
-                    favoriteIconCategories={favoriteIconCategories}
                     selectedGpxFile={ctx.selectedGpxFile}
                     add={true}
                     defaultIcon={MarkerOptions.DEFAULT_WPT_ICON}

@@ -925,3 +925,26 @@ export async function expectSelectedPinAtFavorite(name) {
 export function formatLatLon(coords, digits = 5) {
     return `${coords.lat.toFixed(digits)}, ${coords.lon.toFixed(digits)}`;
 }
+
+/** The saved favorites file of a group: its icon and the name and address of each point. */
+export async function getSavedFavorites(groupName) {
+    return await driver.executeAsyncScript(
+        `
+        const fileName = arguments[0];
+        const done = arguments[arguments.length - 1];
+        const findTag = (parent, name) => [...parent.getElementsByTagName('*')].find((el) => el.localName === name);
+        fetch('/mapapi/download-file?type=FAVOURITES&name=' + encodeURIComponent(fileName))
+            .then((response) => (response.ok ? response.text() : Promise.reject(new Error('HTTP ' + response.status))))
+            .then((text) => {
+                const doc = new DOMParser().parseFromString(text, 'text/xml');
+                const points = [...doc.getElementsByTagName('wpt')].map((wpt) => ({
+                    name: findTag(wpt, 'name')?.textContent,
+                    address: findTag(wpt, 'address')?.textContent ?? null,
+                }));
+                done({ icon: findTag(doc, 'group')?.getAttribute('icon'), points });
+            })
+            .catch((error) => done({ error: error.message }));
+    `,
+        `favorites-${groupName}.gpx`
+    );
+}

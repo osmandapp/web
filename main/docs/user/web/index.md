@@ -52,3 +52,7 @@ This section provides information on planning routes or creating navigation usin
 ### [Search](./web-search.md) {#search}
 
 This section explains how to find points of interest (POIs) from different categories on the map, perform a classic search, and display category icons on the map.
+
+### [Travel](./web-travel.md) {#travel}
+
+This section explains how to explore the heatmap of public GPS traces from OpenStreetMap, find the tracks that pass through any point on the map, and report mistakes in them.

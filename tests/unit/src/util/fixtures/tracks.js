@@ -63,7 +63,7 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
         setOpenGroups: jest.fn(),
         setSelectedGpxFile: setter('selectedGpxFile'),
         setLocalTracks: setter('localTracks'),
-        setTrackErrorMsg: jest.fn(),
+        setTrackErrorMsg: setter('trackErrorMsg'),
     };
 
     return ctx;

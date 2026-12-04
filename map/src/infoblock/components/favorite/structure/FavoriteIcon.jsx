@@ -1,18 +1,17 @@
 import React, { useContext, useState } from 'react';
-import { ICONS_PREFIX, POI_ICONS_FOLDER } from '../../../../map/markers/MarkerOptions';
+import { ICONS_PREFIX, POI_ICONS_FOLDER, resolvedPoiCategories } from '../../../../map/markers/MarkerOptions';
 import { AppBar, Box, ListItem, ListItemButton, ListItemText, Tab, Typography } from '@mui/material';
 import { History } from '@mui/icons-material';
 import Paper from '@mui/material/Paper';
 import { TabContext, TabList, TabPanel } from '@mui/lab';
 import FavoritesManager from '../../../../manager/FavoritesManager';
+import { formattingPoiType } from '../../../../manager/PoiManager';
 import isEmpty from 'lodash-es/isEmpty';
 import AppContext from '../../../../context/AppContext';
 
 export default function FavoriteIcon({
     favoriteIcon,
     setFavoriteIcon,
-    currentIconCategories,
-    favoriteIconCategories,
     selectedGpxFile,
     add,
     defaultIcon,
@@ -86,19 +85,25 @@ export default function FavoriteIcon({
         );
     };
 
-    favoriteIconCategories &&
-        Object.entries(favoriteIconCategories.categories).forEach((category) => {
-            tabs[category[0]] = <ListIcons key={category[0]} icons={category[1].icons} />;
-        });
+    Object.entries(resolvedPoiCategories).forEach((category) => {
+        tabs[category[0]] = <ListIcons key={category[0]} icons={category[1]} />;
+    });
 
     tabs[FavoritesManager.DEFAULT_TAB_ICONS] = getTabUsedIcons();
 
     list =
         tabs &&
         list.concat(
-            Object.keys(tabs).map((item, index) => {
-                if (item !== currentIconCategories && item !== FavoritesManager.DEFAULT_TAB_ICONS) {
-                    return <Tab id={`se-tab-${index}`} value={tabs[item].key + ''} label={item} key={'tab:' + item} />;
+            Object.keys(tabs).map((item) => {
+                if (item !== FavoritesManager.DEFAULT_TAB_ICONS) {
+                    return (
+                        <Tab
+                            testid={`se-fav-icon-tab-${item}`}
+                            value={tabs[item].key + ''}
+                            label={formattingPoiType(item)}
+                            key={'tab:' + item}
+                        />
+                    );
                 }
                 return null;
             })
@@ -106,16 +111,6 @@ export default function FavoriteIcon({
 
     list = list.filter((t) => t !== null);
 
-    list.length > 0 &&
-        currentIconCategories &&
-        tabs[currentIconCategories] &&
-        list.unshift(
-            <Tab
-                value={tabs[currentIconCategories].key + ''}
-                label={currentIconCategories}
-                key={'tab:' + currentIconCategories}
-            />
-        );
     list.length > 0 &&
         tabs[FavoritesManager.DEFAULT_TAB_ICONS] &&
         list.unshift(
