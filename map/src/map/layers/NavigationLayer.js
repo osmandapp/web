@@ -140,7 +140,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
                 event.preventDefault();
             }
 
-            const point = wpt ? navigationObject.fromWpt(wpt, wpt.type) : L.latLng(coords.lat, coords.lng).wrap();
+            const point = wpt ? navigationObject.fromWpt(wpt, wpt.type) : coords.wrap();
 
             // remove focus from all inputs
             globalThis.dispatchEvent(new Event('nav-blur'));

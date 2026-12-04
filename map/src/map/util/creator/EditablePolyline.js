@@ -139,7 +139,7 @@ export default class EditablePolyline {
 
         setLoading(true);
         const track = { ...current };
-        const { lat, lng } = L.latLng(e.target._latlng).wrap();
+        const { lat, lng } = e.target.getLatLng().wrap();
         const { index, geometryIndex } = this.dragPoint;
 
         track.points = insertOnLine(track.points, index, { lat, lng }, geometryIndex);

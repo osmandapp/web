@@ -268,8 +268,9 @@ export default function MvtLayer({ config }) {
             if (features.length === 0) {
                 return;
             }
+            const clickLatlng = event.latlng.wrap();
             // all objects under the click, the menu shows them one by one
-            const objects = features.map((feature) => createMvtObject(feature, map.wrapLatLng(event.latlng)));
+            const objects = features.map((feature) => createMvtObject(feature, clickLatlng));
             const obj = { ...objects[0], mvtPreviews: objects };
             ctx.setCurrentObjectType(OBJECT_TYPE_POI);
             ctx.setInfoBlockWidth(MENU_INFO_OPEN_SIZE + 'px');
