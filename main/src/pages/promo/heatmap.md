@@ -122,7 +122,23 @@ _________________
 - Use the *Grey map* with the *Hot* or *Blue* palette for the classic heatmap look.
 - On a busy street hundreds of tracks may pass through the circle — zoom in, choose a smaller radius or narrow the activities and dates.
 - The **Reset to default** button at the top of the panel brings back Foot + cycling and the last 10 years.
-- Want your own rides on the heatmap? Upload them to OpenStreetMap as public GPS traces — [here is how to do it from OsmAnd](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+## Add your own tracks
+
+The heatmap is built only from the public GPS traces of [OpenStreetMap](https://www.openstreetmap.org/traces). Tracks recorded in OsmAnd are not added to it automatically: if you want your rides and hikes on the heatmap, upload them to OpenStreetMap. For this you need a free [OpenStreetMap account](https://www.openstreetmap.org/user/new).
+
+**From OsmAnd** (Android and iOS):
+
+1. Turn on the **OpenStreetMap editing** plugin: *Menu → Plugins*. See [how to enable a plugin](https://osmand.net/docs/user/plugins/#enable--disable).
+2. In the plugin settings, tap **Login to OpenStreetMap** and sign in with your OSM account. See [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
+3. Open a recorded track in *Menu → My Places → Tracks* and choose **Upload to OpenStreetMap**: on Android it is in the *Options* tab of the track menu, on iOS in the *Actions* tab. To upload several tracks at once, select them in the track list and use the same command.
+4. Add a description and tags if you like, and set the visibility to **Identifiable**, so the trace is public. OsmAnd adds the activity of the profile you recorded with as a tag — this is how the heatmap knows which activity the track belongs to.
+
+All settings are explained in [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+**From the OpenStreetMap website:** sign in on [openstreetmap.org](https://www.openstreetmap.org/), open [Upload a trace](https://www.openstreetmap.org/traces/new), choose your GPX file, add a description and tags that name the activity (for example *hiking* or *mtb*), set the visibility to **Identifiable** and press **Upload**.
+
+A new trace appears in the [OSM GPS traces](https://www.openstreetmap.org/traces) within about an hour, and on the heatmap after its next data update.
 
 ## Tell us what you think
 

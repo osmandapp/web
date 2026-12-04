@@ -122,7 +122,23 @@ _________________
 - Para el aspecto clásico de mapa de calor usa *Grey map* con la paleta *Hot* o *Blue*.
 - En una calle concurrida pueden pasar cientos de trazas por el círculo: acerca el zoom, elige un radio menor o acota las actividades y las fechas.
 - El botón **Reset to default**, en la parte superior del panel, restablece Foot + cycling y los últimos 10 años.
-- ¿Quieres que tus propias rutas aparezcan en el mapa de calor? Súbelas a OpenStreetMap como trazas GPS públicas: [así se hace desde OsmAnd](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+## Añade tus propias trazas
+
+El mapa de calor se construye únicamente a partir de las trazas GPS públicas de [OpenStreetMap](https://www.openstreetmap.org/traces). Las trazas grabadas en OsmAnd no se añaden automáticamente: si quieres que tus rutas en bici y a pie aparezcan en el mapa de calor, súbelas a OpenStreetMap. Para ello necesitas una [cuenta de OpenStreetMap](https://www.openstreetmap.org/user/new) gratuita.
+
+**Desde OsmAnd** (Android e iOS):
+
+1. Activa el complemento **OpenStreetMap editing**: *Menu → Plugins*. Mira [cómo activar un complemento](https://osmand.net/docs/user/plugins/#enable--disable).
+2. En los ajustes del complemento, pulsa **Login to OpenStreetMap** e inicia sesión con tu cuenta de OSM. Mira [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
+3. Abre una traza grabada en *Menu → My Places → Tracks* y elige **Upload to OpenStreetMap**: en Android está en la pestaña *Options* del menú de la traza, en iOS en la pestaña *Actions*. Para subir varias trazas a la vez, selecciónalas en la lista de trazas y usa el mismo comando.
+4. Añade una descripción y etiquetas si quieres, y pon la visibilidad en **Identifiable** para que la traza sea pública. OsmAnd añade como etiqueta la actividad del perfil con el que grabaste: así el mapa de calor sabe a qué actividad pertenece la traza.
+
+Todos los ajustes se explican en [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+**Desde la web de OpenStreetMap:** inicia sesión en [openstreetmap.org](https://www.openstreetmap.org/), abre [Upload a trace](https://www.openstreetmap.org/traces/new), elige tu archivo GPX, añade una descripción y etiquetas que indiquen la actividad (por ejemplo *hiking* o *mtb*), pon la visibilidad en **Identifiable** y pulsa **Upload**.
+
+Una traza nueva aparece en las [trazas GPS de OSM](https://www.openstreetmap.org/traces) en aproximadamente una hora, y en el mapa de calor tras la siguiente actualización de datos.
 
 ## Cuéntanos qué opinas
 

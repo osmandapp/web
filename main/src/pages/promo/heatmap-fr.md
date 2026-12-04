@@ -122,7 +122,23 @@ _________________
 - Pour le look classique de carte de chaleur, utilisez la *Grey map* avec la palette *Hot* ou *Blue*.
 - Dans une rue très fréquentée, des centaines de traces peuvent traverser le cercle — zoomez, choisissez un rayon plus petit ou restreignez les activités et les dates.
 - Le bouton **Reset to default** en haut du panneau rétablit Foot + cycling et les 10 dernières années.
-- Vous voulez voir vos propres sorties sur la carte de chaleur ? Envoyez-les sur OpenStreetMap en tant que traces GPS publiques — [voici comment le faire depuis OsmAnd](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+## Ajoutez vos propres traces
+
+La carte de chaleur est construite uniquement à partir des traces GPS publiques d'[OpenStreetMap](https://www.openstreetmap.org/traces). Les traces enregistrées dans OsmAnd n'y sont pas ajoutées automatiquement : si vous voulez voir vos sorties à vélo et vos randonnées sur la carte de chaleur, envoyez-les sur OpenStreetMap. Il vous faut pour cela un [compte OpenStreetMap](https://www.openstreetmap.org/user/new) gratuit.
+
+**Depuis OsmAnd** (Android et iOS) :
+
+1. Activez le plugin **OpenStreetMap editing** : *Menu → Plugins*. Voir [comment activer un plugin](https://osmand.net/docs/user/plugins/#enable--disable).
+2. Dans les paramètres du plugin, appuyez sur **Login to OpenStreetMap** et connectez-vous avec votre compte OSM. Voir [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
+3. Ouvrez une trace enregistrée dans *Menu → My Places → Tracks* et choisissez **Upload to OpenStreetMap** : sur Android, la commande se trouve dans l'onglet *Options* du menu de la trace, sur iOS dans l'onglet *Actions*. Pour envoyer plusieurs traces à la fois, sélectionnez-les dans la liste des traces et utilisez la même commande.
+4. Ajoutez si vous le souhaitez une description et des tags, et réglez la visibilité sur **Identifiable** pour que la trace soit publique. OsmAnd ajoute en tag l'activité du profil avec lequel vous avez enregistré — c'est ainsi que la carte de chaleur sait à quelle activité appartient la trace.
+
+Tous les paramètres sont expliqués dans [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+**Depuis le site OpenStreetMap :** connectez-vous sur [openstreetmap.org](https://www.openstreetmap.org/), ouvrez [Upload a trace](https://www.openstreetmap.org/traces/new), choisissez votre fichier GPX, ajoutez une description et des tags qui indiquent l'activité (par exemple *hiking* ou *mtb*), réglez la visibilité sur **Identifiable** et appuyez sur **Upload**.
+
+Une nouvelle trace apparaît dans les [traces GPS d'OSM](https://www.openstreetmap.org/traces) en une heure environ, et sur la carte de chaleur après la prochaine mise à jour des données.
 
 ## Donnez-nous votre avis
 

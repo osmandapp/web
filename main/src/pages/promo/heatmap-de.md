@@ -122,7 +122,23 @@ _________________
 - Für den klassischen Heatmap-Look nutzen Sie die *Grey map* mit der Palette *Hot* oder *Blue*.
 - Auf einer stark befahrenen Straße können Hunderte Tracks durch den Kreis verlaufen — zoomen Sie hinein, wählen Sie einen kleineren Radius oder schränken Sie Aktivitäten und Zeitraum ein.
 - Die Schaltfläche **Reset to default** oben im Panel stellt Foot + cycling und die letzten 10 Jahre wieder her.
-- Möchten Sie Ihre eigenen Touren auf der Heatmap sehen? Laden Sie sie als öffentliche GPS-Tracks zu OpenStreetMap hoch — [so geht das aus OsmAnd](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+## Eigene Tracks hinzufügen
+
+Die Heatmap basiert ausschließlich auf den öffentlichen GPS-Tracks von [OpenStreetMap](https://www.openstreetmap.org/traces). In OsmAnd aufgezeichnete Tracks landen nicht automatisch darin: Wenn Sie Ihre Touren und Wanderungen auf der Heatmap sehen möchten, laden Sie sie zu OpenStreetMap hoch. Dafür brauchen Sie ein kostenloses [OpenStreetMap-Konto](https://www.openstreetmap.org/user/new).
+
+**Aus OsmAnd** (Android und iOS):
+
+1. Aktivieren Sie das Plugin **OpenStreetMap editing**: *Menu → Plugins*. Siehe [wie man ein Plugin aktiviert](https://osmand.net/docs/user/plugins/#enable--disable).
+2. Tippen Sie in den Plugin-Einstellungen auf **Login to OpenStreetMap** und melden Sie sich mit Ihrem OSM-Konto an. Siehe [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
+3. Öffnen Sie einen aufgezeichneten Track unter *Menu → My Places → Tracks* und wählen Sie **Upload to OpenStreetMap**: Unter Android finden Sie den Befehl im Tab *Options* des Track-Menüs, unter iOS im Tab *Actions*. Um mehrere Tracks auf einmal hochzuladen, markieren Sie sie in der Trackliste und verwenden Sie denselben Befehl.
+4. Fügen Sie bei Bedarf eine Beschreibung und Tags hinzu und stellen Sie die Sichtbarkeit auf **Identifiable**, damit der Track öffentlich ist. OsmAnd fügt die Aktivität des Profils, mit dem Sie aufgezeichnet haben, als Tag hinzu — so weiß die Heatmap, zu welcher Aktivität der Track gehört.
+
+Alle Einstellungen werden unter [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track) erklärt.
+
+**Über die OpenStreetMap-Website:** Melden Sie sich auf [openstreetmap.org](https://www.openstreetmap.org/) an, öffnen Sie [Upload a trace](https://www.openstreetmap.org/traces/new), wählen Sie Ihre GPX-Datei, fügen Sie eine Beschreibung und Tags mit der Aktivität hinzu (zum Beispiel *hiking* oder *mtb*), stellen Sie die Sichtbarkeit auf **Identifiable** und klicken Sie auf **Upload**.
+
+Ein neuer Track erscheint innerhalb von etwa einer Stunde in den [OSM-GPS-Tracks](https://www.openstreetmap.org/traces) und nach der nächsten Datenaktualisierung auf der Heatmap.
 
 ## Sagen Sie uns Ihre Meinung
 

@@ -122,7 +122,23 @@ _________________
 - Для классического вида тепловой карты используйте *Grey map* с палитрой *Hot* или *Blue*.
 - На оживлённой улице через круг могут проходить сотни треков — приблизьте карту, выберите меньший радиус или сузьте активности и даты.
 - Кнопка **Reset to default** вверху панели возвращает Foot + cycling и последние 10 лет.
-- Хотите, чтобы ваши поездки появились на тепловой карте? Загрузите их в OpenStreetMap как публичные GPS-треки — [вот как это сделать из OsmAnd](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+## Добавьте свои треки
+
+Тепловая карта строится только из публичных GPS-треков [OpenStreetMap](https://www.openstreetmap.org/traces). Треки, записанные в OsmAnd, не попадают в неё автоматически: если хотите видеть свои поездки и походы на тепловой карте, загрузите их в OpenStreetMap. Для этого нужен бесплатный [аккаунт OpenStreetMap](https://www.openstreetmap.org/user/new).
+
+**Из OsmAnd** (Android и iOS):
+
+1. Включите плагин **OpenStreetMap editing**: *Menu → Plugins*. См. [как включить плагин](https://osmand.net/docs/user/plugins/#enable--disable).
+2. В настройках плагина нажмите **Login to OpenStreetMap** и войдите под своим аккаунтом OSM. См. [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
+3. Откройте записанный трек в *Menu → My Places → Tracks* и выберите **Upload to OpenStreetMap**: на Android команда находится на вкладке *Options* меню трека, на iOS — на вкладке *Actions*. Чтобы загрузить несколько треков сразу, выделите их в списке треков и используйте ту же команду.
+4. При желании добавьте описание и теги и выберите видимость **Identifiable**, чтобы трек был публичным. OsmAnd добавляет тегом активность профиля, в котором вы записывали трек, — так тепловая карта узнаёт, к какой активности он относится.
+
+Все настройки описаны в разделе [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+**Через сайт OpenStreetMap:** войдите на [openstreetmap.org](https://www.openstreetmap.org/), откройте [Upload a trace](https://www.openstreetmap.org/traces/new), выберите GPX-файл, добавьте описание и теги с названием активности (например, *hiking* или *mtb*), выберите видимость **Identifiable** и нажмите **Upload**.
+
+Новый трек появляется в [GPS-треках OSM](https://www.openstreetmap.org/traces) примерно через час, а на тепловой карте — после следующего обновления данных.
 
 ## Расскажите, что вы думаете
 
