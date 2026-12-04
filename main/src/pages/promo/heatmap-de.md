@@ -9,11 +9,11 @@ import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
 
 # OsmAnd Heatmap: Millionen echter GPS-Tracks entdecken
 
-**OsmAnd Heatmap** zeigt, wo sich Menschen tatsächlich bewegen — zu Fuß, mit dem Rad, mit dem Auto und mehr. Sie basiert auf den **öffentlichen GPS-Tracks von OpenStreetMap**: Jeder Track, den OSM-Mitwirkende hochgeladen haben, wird pro Kartenzelle nach Aktivität und Upload-Monat gezählt und als Heatmap gezeichnet. Je heller die Linie, desto mehr Tracks führen durch diese Stelle.
+**OsmAnd Heatmap** zeigt, wo sich Menschen tatsächlich bewegen — zu Fuß, mit dem Rad, mit dem Auto und mehr. Sie basiert auf den **[öffentlichen GPS-Tracks von OpenStreetMap](https://www.openstreetmap.org/traces)**: Jeder Track, den OSM-Mitwirkende hochgeladen haben, wird pro Kartenzelle nach Aktivität und Upload-Monat gezählt und als Heatmap gezeichnet. Je heller die Linie, desto mehr Tracks führen durch diese Stelle.
 
 Sie basiert vollständig auf offenen Daten — und zeigt Ihnen jeden einzelnen Track hinter dem Bild.
 
-Die Heatmap ist Teil von **OsmAnd Web**: Öffnen Sie [osmand.net/map/travel](https://osmand.net/map/travel/) oder wählen Sie **Menu → Travel** auf [osmand.net/map](https://osmand.net/map/). Sie ist kostenlos und funktioniert ohne Konto.
+Die Heatmap ist Teil von **[OsmAnd Web](https://osmand.net/docs/user/web/)**: Öffnen Sie [osmand.net/map/travel](https://osmand.net/map/travel/) oder wählen Sie **Menu → [Travel](https://osmand.net/docs/user/web/)** auf [osmand.net/map](https://osmand.net/map/). Sie ist kostenlos und funktioniert ohne Konto.
 
 Am Ende dieses Artikels finden Sie eine kurze Umfrage. Ihr Feedback bestimmt, wie es weitergeht.
 
@@ -57,9 +57,28 @@ Die Paletten-Schaltfläche oben im Panel öffnet das Aussehen der Heatmap.
 
 Die Einstellungen für das Aussehen bleiben in Ihrem Browser gespeichert.
 
+#### Farbpaletten
+
+Dieselben Straßen von Krakau in allen vier Paletten: *Turbo* und *Vivid* auf der normalen Karte (oben), *Hot* und *Blue* mit eingeschalteter **Grey map** (unten).
+
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-turbo.webp').default} alt="Palette Turbo"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-vivid.webp').default} alt="Palette Vivid"/></td>
+  </tr>
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-hot.webp').default} alt="Palette Hot auf der grauen Karte"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-blue.webp').default} alt="Palette Blue auf der grauen Karte"/></td>
+  </tr>
+</table>
+
 ### Tracks unter dem Klick
 
 Die Heatmap ist nicht nur ein Bild — Sie kommen an die Tracks dahinter. **Klicken Sie irgendwo auf die Karte**: Ein Suchkreis erscheint, und das Panel listet die Tracks, die durch ihn verlaufen, mit Name, Länge, Durchschnittsgeschwindigkeit, Aktivität und Upload-Datum. Der Radius richtet sich nach der Zoomstufe; ziehen Sie den Kreis, um ihn zu verschieben, oder entfernen Sie den Punkt mit **✕**. Die Sortier-Schaltfläche ordnet die Liste, zum Beispiel nach Datum.
+
+**Den Kreis direkt auf der Karte vergrößern.** Ziehen Sie den kleinen Griff an seinem Rand: Ein Tooltip zeigt den neuen Radius, von 10 m bis 50 km. Sobald Sie loslassen, wird die Liste mit allen Tracks aktualisiert, die den Kreis berühren — egal ob sie ganz oder nur teilweise darin liegen. So wählen Sie genau den Bereich, dessen Tracks Sie sehen möchten.
+
+![Suchkreis vergrößern](@site/static/img/promo/heatmap/search-radius.gif)
 
 Sobald ein Punkt gewählt ist, öffnet die Zahnrad-Schaltfläche die **Filters**:
 
@@ -132,9 +151,13 @@ Die Heatmap basiert ausschließlich auf den öffentlichen GPS-Tracks von [OpenSt
 1. Aktivieren Sie das Plugin **OpenStreetMap editing**: *Menu → Plugins*. Siehe [wie man ein Plugin aktiviert](https://osmand.net/docs/user/plugins/#enable--disable).
 2. Tippen Sie in den Plugin-Einstellungen auf **Login to OpenStreetMap** und melden Sie sich mit Ihrem OSM-Konto an. Siehe [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
 3. Öffnen Sie einen aufgezeichneten Track unter *Menu → My Places → Tracks* und wählen Sie **Upload to OpenStreetMap**: Unter Android finden Sie den Befehl im Tab *Options* des Track-Menüs, unter iOS im Tab *Actions*. Um mehrere Tracks auf einmal hochzuladen, markieren Sie sie in der Trackliste und verwenden Sie denselben Befehl.
-4. Fügen Sie bei Bedarf eine Beschreibung und Tags hinzu und stellen Sie die Sichtbarkeit auf **Identifiable**, damit der Track öffentlich ist. OsmAnd fügt die Aktivität des Profils, mit dem Sie aufgezeichnet haben, als Tag hinzu — so weiß die Heatmap, zu welcher Aktivität der Track gehört.
+4. Fügen Sie bei Bedarf eine Beschreibung und Tags hinzu und stellen Sie die Sichtbarkeit auf **Identifiable**, damit der Track öffentlich ist.
 
 Alle Einstellungen werden unter [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track) erklärt.
+
+:::tip Warum über OsmAnd hochladen
+Sie müssen die Aktivität nicht von Hand eintragen. OsmAnd setzt sie automatisch nach dem Profil, mit dem Sie aufgezeichnet haben — Radfahren, Wandern, Autofahren usw. — und sendet sie als Tag an OpenStreetMap. Die Heatmap verwendet dieselbe Aktivitätsliste wie OsmAnd, sodass Ihr Track in der richtigen Gruppe landet. Stimmt die Aktivität nicht, lässt sie sich vor dem Hochladen leicht ändern: im Track-Menü ([Track activity type](https://osmand.net/docs/user/map/tracks/track-context-menu#track-activity-type)) oder für viele Tracks auf einmal unter *My Places → Tracks* ([Auswahlmodus](https://osmand.net/docs/user/personal/tracks/manage-tracks#selection-mode)). Auf der Website tragen Sie die Aktivitäts-Tags selbst ein.
+:::
 
 **Über die OpenStreetMap-Website:** Melden Sie sich auf [openstreetmap.org](https://www.openstreetmap.org/) an, öffnen Sie [Upload a trace](https://www.openstreetmap.org/traces/new), wählen Sie Ihre GPX-Datei, fügen Sie eine Beschreibung und Tags mit der Aktivität hinzu (zum Beispiel *hiking* oder *mtb*), stellen Sie die Sichtbarkeit auf **Identifiable** und klicken Sie auf **Upload**.
 

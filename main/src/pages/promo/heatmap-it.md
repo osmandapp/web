@@ -9,11 +9,11 @@ import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
 
 # OsmAnd Heatmap: esplora milioni di tracce GPS reali
 
-**OsmAnd Heatmap** mostra dove le persone si muovono davvero — a piedi, in bici, in auto e non solo. È costruita sulle **tracce GPS pubbliche di OpenStreetMap**: ogni traccia caricata dai contributori OSM viene contata per cella della mappa, per attività e per mese di caricamento, e disegnata come heatmap. Più la linea è luminosa, più tracce passano da quel punto.
+**OsmAnd Heatmap** mostra dove le persone si muovono davvero — a piedi, in bici, in auto e non solo. È costruita sulle **[tracce GPS pubbliche di OpenStreetMap](https://www.openstreetmap.org/traces)**: ogni traccia caricata dai contributori OSM viene contata per cella della mappa, per attività e per mese di caricamento, e disegnata come heatmap. Più la linea è luminosa, più tracce passano da quel punto.
 
 È costruita interamente su dati aperti — e ti permette di vedere ogni singola traccia dietro l'immagine.
 
-La heatmap fa parte di **OsmAnd Web**: apri [osmand.net/map/travel](https://osmand.net/map/travel/) oppure scegli **Menu → Travel** su [osmand.net/map](https://osmand.net/map/). È gratuita e funziona senza account.
+La heatmap fa parte di **[OsmAnd Web](https://osmand.net/docs/user/web/)**: apri [osmand.net/map/travel](https://osmand.net/map/travel/) oppure scegli **Menu → [Travel](https://osmand.net/docs/user/web/)** su [osmand.net/map](https://osmand.net/map/). È gratuita e funziona senza account.
 
 Alla fine di questo articolo trovi un breve sondaggio. Il tuo feedback decide cosa verrà dopo.
 
@@ -57,9 +57,28 @@ Il pulsante con la tavolozza in cima al pannello apre l'aspetto della heatmap (*
 
 Le impostazioni di aspetto restano salvate nel browser.
 
+#### Palette di colori
+
+Le stesse strade di Cracovia in tutte e quattro le palette: *Turbo* e *Vivid* sulla mappa normale (in alto), *Hot* e *Blue* con **Grey map** attivata (in basso).
+
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-turbo.webp').default} alt="Palette Turbo"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-vivid.webp').default} alt="Palette Vivid"/></td>
+  </tr>
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-hot.webp').default} alt="Palette Hot sulla mappa grigia"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-blue.webp').default} alt="Palette Blue sulla mappa grigia"/></td>
+  </tr>
+</table>
+
 ### Tracce sotto il clic
 
 La heatmap non è solo un'immagine — puoi arrivare alle tracce che ci stanno dietro. **Clicca in qualsiasi punto della mappa**: compare un cerchio di ricerca, e il pannello elenca le tracce che lo attraversano, con nome, lunghezza, velocità media, attività e data di caricamento. Il raggio segue il livello di zoom; trascina il cerchio per spostarlo, oppure rimuovi il punto con **✕**. Il pulsante di ordinamento ordina l'elenco, ad esempio per data.
+
+**Ridimensiona il cerchio direttamente sulla mappa.** Trascina la piccola maniglia sul suo bordo: un'etichetta mostra il nuovo raggio, da 10 m fino a 50 km. Quando la rilasci, l'elenco si aggiorna con tutte le tracce che attraversano il cerchio, che vi stiano dentro del tutto o solo in parte. Così scegli esattamente la zona di cui vuoi vedere le tracce.
+
+![Ridimensionare il cerchio di ricerca](@site/static/img/promo/heatmap/search-radius.gif)
 
 Una volta scelto un punto, il pulsante con l'ingranaggio apre **Filters**:
 
@@ -132,9 +151,13 @@ La heatmap è costruita soltanto sulle tracce GPS pubbliche di [OpenStreetMap](h
 1. Attiva il plugin **OpenStreetMap editing**: *Menu → Plugins*. Vedi [come attivare un plugin](https://osmand.net/docs/user/plugins/#enable--disable).
 2. Nelle impostazioni del plugin tocca **Login to OpenStreetMap** e accedi con il tuo account OSM. Vedi [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
 3. Apri una traccia registrata in *Menu → My Places → Tracks* e scegli **Upload to OpenStreetMap**: su Android si trova nella scheda *Options* del menu della traccia, su iOS nella scheda *Actions*. Per caricare più tracce insieme, selezionale nell'elenco delle tracce e usa lo stesso comando.
-4. Aggiungi se vuoi una descrizione e dei tag, e imposta la visibilità su **Identifiable**, così la traccia è pubblica. OsmAnd aggiunge come tag l'attività del profilo con cui hai registrato — è così che la heatmap sa a quale attività appartiene la traccia.
+4. Aggiungi se vuoi una descrizione e dei tag, e imposta la visibilità su **Identifiable**, così la traccia è pubblica.
 
 Tutte le impostazioni sono spiegate in [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+:::tip Perché caricare da OsmAnd
+Non devi indicare l'attività a mano. OsmAnd la imposta automaticamente in base al profilo con cui hai registrato — bici, escursionismo, auto e così via — e la invia a OpenStreetMap come tag. La heatmap usa lo stesso elenco di attività di OsmAnd, quindi la tua traccia finisce nel gruppo giusto. Se l'attività è sbagliata, è facile cambiarla prima del caricamento: nel menu della traccia ([Track activity type](https://osmand.net/docs/user/map/tracks/track-context-menu#track-activity-type)) o per molte tracce insieme in *My Places → Tracks* ([modalità selezione](https://osmand.net/docs/user/personal/tracks/manage-tracks#selection-mode)). Sul sito web i tag dell'attività li scrivi tu.
+:::
 
 **Dal sito di OpenStreetMap:** accedi su [openstreetmap.org](https://www.openstreetmap.org/), apri [Upload a trace](https://www.openstreetmap.org/traces/new), scegli il tuo file GPX, aggiungi una descrizione e dei tag che indicano l'attività (per esempio *hiking* o *mtb*), imposta la visibilità su **Identifiable** e premi **Upload**.
 

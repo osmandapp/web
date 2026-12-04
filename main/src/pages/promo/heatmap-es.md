@@ -9,11 +9,11 @@ import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
 
 # OsmAnd Heatmap: explora millones de trazas GPS reales
 
-**OsmAnd Heatmap** muestra por dónde se mueve la gente realmente: a pie, en bici, en coche y más. Se construye a partir de las **trazas GPS públicas de OpenStreetMap**: cada traza subida por los contribuidores de OSM se cuenta por celda del mapa, por actividad y por mes de subida, y se dibuja como un mapa de calor. Cuanto más brillante es la línea, más trazas pasan por ese punto.
+**OsmAnd Heatmap** muestra por dónde se mueve la gente realmente: a pie, en bici, en coche y más. Se construye a partir de las **[trazas GPS públicas de OpenStreetMap](https://www.openstreetmap.org/traces)**: cada traza subida por los contribuidores de OSM se cuenta por celda del mapa, por actividad y por mes de subida, y se dibuja como un mapa de calor. Cuanto más brillante es la línea, más trazas pasan por ese punto.
 
 Está construido íntegramente sobre datos abiertos, y te permite ver cada traza que hay detrás de la imagen.
 
-El mapa de calor forma parte de **OsmAnd Web**: abre [osmand.net/map/travel](https://osmand.net/map/travel/) o elige **Menu → Travel** en [osmand.net/map](https://osmand.net/map/). Es gratuito y funciona sin cuenta.
+El mapa de calor forma parte de **[OsmAnd Web](https://osmand.net/docs/user/web/)**: abre [osmand.net/map/travel](https://osmand.net/map/travel/) o elige **Menu → [Travel](https://osmand.net/docs/user/web/)** en [osmand.net/map](https://osmand.net/map/). Es gratuito y funciona sin cuenta.
 
 Al final de este artículo encontrarás una breve encuesta. Tu opinión define lo que viene después.
 
@@ -57,9 +57,28 @@ El botón de la paleta, en la parte superior del panel, abre la apariencia del m
 
 Los ajustes de apariencia se recuerdan en tu navegador.
 
+#### Paletas de colores
+
+Las mismas calles de Cracovia en las cuatro paletas: *Turbo* y *Vivid* sobre el mapa normal (arriba), *Hot* y *Blue* con **Grey map** activado (abajo).
+
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-turbo.webp').default} alt="Paleta Turbo"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-vivid.webp').default} alt="Paleta Vivid"/></td>
+  </tr>
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-hot.webp').default} alt="Paleta Hot sobre el mapa gris"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-blue.webp').default} alt="Paleta Blue sobre el mapa gris"/></td>
+  </tr>
+</table>
+
 ### Trazas bajo el clic
 
 El mapa de calor no es solo una imagen: puedes llegar a las trazas que hay detrás. **Haz clic en cualquier punto del mapa**: aparece un círculo de búsqueda y el panel lista las trazas que pasan por él, con su nombre, longitud, velocidad media, actividad y fecha de subida. El radio se ajusta al nivel de zoom; arrastra el círculo para moverlo o quita el punto con **✕**. El botón de ordenación ordena la lista, por ejemplo por fecha.
+
+**Cambia el tamaño del círculo directamente en el mapa.** Arrastra el pequeño tirador de su borde: una etiqueta muestra el nuevo radio, de 10 m a 50 km. Al soltarlo, la lista se actualiza con todas las trazas que cruzan el círculo, tanto si quedan dentro por completo como solo en parte. Así eliges exactamente la zona cuyas trazas quieres ver.
+
+![Cambiar el tamaño del círculo de búsqueda](@site/static/img/promo/heatmap/search-radius.gif)
 
 Una vez elegido un punto, el botón del engranaje abre **Filters**:
 
@@ -132,9 +151,13 @@ El mapa de calor se construye únicamente a partir de las trazas GPS públicas d
 1. Activa el complemento **OpenStreetMap editing**: *Menu → Plugins*. Mira [cómo activar un complemento](https://osmand.net/docs/user/plugins/#enable--disable).
 2. En los ajustes del complemento, pulsa **Login to OpenStreetMap** e inicia sesión con tu cuenta de OSM. Mira [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
 3. Abre una traza grabada en *Menu → My Places → Tracks* y elige **Upload to OpenStreetMap**: en Android está en la pestaña *Options* del menú de la traza, en iOS en la pestaña *Actions*. Para subir varias trazas a la vez, selecciónalas en la lista de trazas y usa el mismo comando.
-4. Añade una descripción y etiquetas si quieres, y pon la visibilidad en **Identifiable** para que la traza sea pública. OsmAnd añade como etiqueta la actividad del perfil con el que grabaste: así el mapa de calor sabe a qué actividad pertenece la traza.
+4. Añade una descripción y etiquetas si quieres, y pon la visibilidad en **Identifiable** para que la traza sea pública.
 
 Todos los ajustes se explican en [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+:::tip Por qué subirlas desde OsmAnd
+No tienes que etiquetar la actividad a mano. OsmAnd la asigna automáticamente según el perfil con el que grabaste —ciclismo, senderismo, coche, etc.— y la envía a OpenStreetMap como etiqueta. El mapa de calor usa la misma lista de actividades que OsmAnd, así que tu traza cae en el grupo correcto. Si la actividad no es la correcta, es fácil cambiarla antes de subirla: en el menú de la traza ([Track activity type](https://osmand.net/docs/user/map/tracks/track-context-menu#track-activity-type)) o para muchas trazas a la vez en *My Places → Tracks* ([modo de selección](https://osmand.net/docs/user/personal/tracks/manage-tracks#selection-mode)). En el sitio web tienes que escribir tú las etiquetas de actividad.
+:::
 
 **Desde la web de OpenStreetMap:** inicia sesión en [openstreetmap.org](https://www.openstreetmap.org/), abre [Upload a trace](https://www.openstreetmap.org/traces/new), elige tu archivo GPX, añade una descripción y etiquetas que indiquen la actividad (por ejemplo *hiking* o *mtb*), pon la visibilidad en **Identifiable** y pulsa **Upload**.
 

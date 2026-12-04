@@ -9,11 +9,11 @@ import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
 
 # OsmAnd Heatmap : explorez des millions de traces GPS réelles
 
-**OsmAnd Heatmap** montre où les gens se déplacent réellement — à pied, à vélo, en voiture et plus encore. Elle est construite à partir des **traces GPS publiques d'OpenStreetMap** : chaque trace envoyée par les contributeurs OSM est comptée par cellule de carte, par activité et par mois d'envoi, puis dessinée sous forme de carte de chaleur. Plus la ligne est lumineuse, plus il y a de traces qui passent par cet endroit.
+**OsmAnd Heatmap** montre où les gens se déplacent réellement — à pied, à vélo, en voiture et plus encore. Elle est construite à partir des **[traces GPS publiques d'OpenStreetMap](https://www.openstreetmap.org/traces)** : chaque trace envoyée par les contributeurs OSM est comptée par cellule de carte, par activité et par mois d'envoi, puis dessinée sous forme de carte de chaleur. Plus la ligne est lumineuse, plus il y a de traces qui passent par cet endroit.
 
 Elle repose entièrement sur des données ouvertes — et elle vous permet de voir chaque trace derrière l'image.
 
-La carte de chaleur fait partie d'**OsmAnd Web** : ouvrez [osmand.net/map/travel](https://osmand.net/map/travel/) ou choisissez **Menu → Travel** sur [osmand.net/map](https://osmand.net/map/). Elle est gratuite et fonctionne sans compte.
+La carte de chaleur fait partie d'**[OsmAnd Web](https://osmand.net/docs/user/web/)** : ouvrez [osmand.net/map/travel](https://osmand.net/map/travel/) ou choisissez **Menu → [Travel](https://osmand.net/docs/user/web/)** sur [osmand.net/map](https://osmand.net/map/). Elle est gratuite et fonctionne sans compte.
 
 À la fin de cet article, vous trouverez un court sondage. Vos retours façonnent la suite.
 
@@ -57,9 +57,28 @@ Le bouton palette en haut du panneau ouvre l'apparence de la carte de chaleur.
 
 Les réglages d'apparence sont mémorisés dans votre navigateur.
 
+#### Palettes de couleurs
+
+Les mêmes rues de Cracovie dans les quatre palettes : *Turbo* et *Vivid* sur la carte habituelle (en haut), *Hot* et *Blue* avec **Grey map** activé (en bas).
+
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-turbo.webp').default} alt="Palette Turbo"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-vivid.webp').default} alt="Palette Vivid"/></td>
+  </tr>
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-hot.webp').default} alt="Palette Hot sur la carte grise"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/palette-blue.webp').default} alt="Palette Blue sur la carte grise"/></td>
+  </tr>
+</table>
+
 ### Traces sous un clic
 
 La carte de chaleur n'est pas qu'une image — vous pouvez accéder aux traces qui la composent. **Cliquez n'importe où sur la carte** : un cercle de recherche apparaît, et le panneau liste les traces qui le traversent, avec leur nom, leur longueur, leur vitesse moyenne, leur activité et leur date d'envoi. Le rayon suit le niveau de zoom ; faites glisser le cercle pour le déplacer, ou supprimez le point avec **✕**. Le bouton de tri ordonne la liste, par exemple par date.
+
+**Redimensionnez le cercle directement sur la carte.** Faites glisser la petite poignée sur son bord : une info-bulle affiche le nouveau rayon, de 10 m à 50 km. Dès que vous relâchez, la liste est mise à jour avec toutes les traces qui croisent le cercle, qu'elles s'y trouvent entièrement ou seulement en partie. Vous choisissez ainsi exactement la zone dont vous voulez voir les traces.
+
+![Redimensionner le cercle de recherche](@site/static/img/promo/heatmap/search-radius.gif)
 
 Une fois un point choisi, le bouton en forme d'engrenage ouvre **Filters** :
 
@@ -132,9 +151,13 @@ La carte de chaleur est construite uniquement à partir des traces GPS publiques
 1. Activez le plugin **OpenStreetMap editing** : *Menu → Plugins*. Voir [comment activer un plugin](https://osmand.net/docs/user/plugins/#enable--disable).
 2. Dans les paramètres du plugin, appuyez sur **Login to OpenStreetMap** et connectez-vous avec votre compte OSM. Voir [Authorization](https://osmand.net/docs/user/plugins/osm-editing#authorization).
 3. Ouvrez une trace enregistrée dans *Menu → My Places → Tracks* et choisissez **Upload to OpenStreetMap** : sur Android, la commande se trouve dans l'onglet *Options* du menu de la trace, sur iOS dans l'onglet *Actions*. Pour envoyer plusieurs traces à la fois, sélectionnez-les dans la liste des traces et utilisez la même commande.
-4. Ajoutez si vous le souhaitez une description et des tags, et réglez la visibilité sur **Identifiable** pour que la trace soit publique. OsmAnd ajoute en tag l'activité du profil avec lequel vous avez enregistré — c'est ainsi que la carte de chaleur sait à quelle activité appartient la trace.
+4. Ajoutez si vous le souhaitez une description et des tags, et réglez la visibilité sur **Identifiable** pour que la trace soit publique.
 
 Tous les paramètres sont expliqués dans [Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track).
+
+:::tip Pourquoi envoyer depuis OsmAnd
+Vous n'avez pas à indiquer l'activité à la main. OsmAnd la définit automatiquement selon le profil avec lequel vous avez enregistré — vélo, randonnée, voiture, etc. — et l'envoie à OpenStreetMap sous forme de tag. La carte de chaleur utilise la même liste d'activités qu'OsmAnd : votre trace arrive donc dans le bon groupe. Si l'activité est incorrecte, il est facile de la modifier avant l'envoi : dans le menu de la trace ([Track activity type](https://osmand.net/docs/user/map/tracks/track-context-menu#track-activity-type)) ou pour plusieurs traces à la fois dans *My Places → Tracks* ([mode sélection](https://osmand.net/docs/user/personal/tracks/manage-tracks#selection-mode)). Sur le site web, vous saisissez vous-même les tags d'activité.
+:::
 
 **Depuis le site OpenStreetMap :** connectez-vous sur [openstreetmap.org](https://www.openstreetmap.org/), ouvrez [Upload a trace](https://www.openstreetmap.org/traces/new), choisissez votre fichier GPX, ajoutez une description et des tags qui indiquent l'activité (par exemple *hiking* ou *mtb*), réglez la visibilité sur **Identifiable** et appuyez sur **Upload**.
 
