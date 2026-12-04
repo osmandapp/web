@@ -154,7 +154,7 @@ export default function TrackAnalyzerLayer() {
 
     const handleMarkerDragEnd = (e, setPoint) => {
         const { lat, lng } = e.target.getLatLng();
-        setPoint(new LatLng(lat, lng));
+        setPoint(new LatLng(lat, lng).wrap());
     };
 
     const onEachFeature = (feature, layer) => {

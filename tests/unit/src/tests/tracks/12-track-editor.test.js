@@ -37,6 +37,19 @@ function geometry(...coords) {
     return coords.map(([lat, lng]) => ({ lat, lng }));
 }
 
+test.each([
+    [-449.6484375, -89.6484375],
+    [449.6484375, 89.6484375],
+    [-899.296875, -179.296875],
+    [899.296875, 179.296875],
+])('a map click at longitude %s creates a point at %s', (lng, expected) => {
+    const latlng = { lat: 50, lng };
+    const point = createNewPoint({ e: { latlng }, geoProfile: { profile: PROFILE_CAR } });
+
+    expect(point).toMatchObject({ lat: 50, lng: expected });
+    expect(latlng.lng).toBe(lng);
+});
+
 describe('what the editor may change', () => {
     test('a point is routed when it has a profile and a geometry', () => {
         const point = { profile: 'car', geometry: geometry([50, 30], [50.1, 30.1]) };

@@ -4,6 +4,7 @@ import { createFirstLayers } from './LocalTrackLayerHelper';
 import cloneDeep from 'lodash-es/cloneDeep';
 import isEmpty from 'lodash-es/isEmpty';
 import { createPointId, PROFILE_GAP } from '../../../manager/track/TrackOperations';
+import L from 'leaflet';
 
 export const ADDED_POINT = {
     FIRST: 'first',
@@ -41,10 +42,12 @@ export function initNewSelectedTrack({ ctx, map, geoRouter, setRegisteredLayers 
 }
 
 export function createNewPoint({ ctx, e, geoProfile }) {
+    const { lat, lng } = L.latLng(e ? e.latlng : ctx.createTrack.latlng).wrap();
+
     return {
         id: createPointId(),
-        lat: e ? e.latlng.lat : ctx.createTrack.latlng.lat,
-        lng: e ? e.latlng.lng : ctx.createTrack.latlng.lng,
+        lat,
+        lng,
         ele: TracksManager.NAN_MARKER,
         profile: geoProfile.profile,
         geoProfile: geoProfile,

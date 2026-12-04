@@ -70,8 +70,7 @@ export default class EditableMarker {
 
     dragEndPoint(e, current) {
         const track = { ...current };
-        const lat = e.target._latlng.lat;
-        const lng = e.target._latlng.lng;
+        const { lat, lng } = L.latLng(e.target._latlng).wrap();
 
         if (this.dragPoint) {
             track.points = movePoint(track.points, this.dragPoint.indPoint, { lat, lng });
