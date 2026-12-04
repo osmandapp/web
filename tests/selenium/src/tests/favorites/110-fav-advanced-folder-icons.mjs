@@ -1,6 +1,6 @@
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import actionLogIn from '../../actions/login/actionLogIn.mjs';
-import { assert, clickBy, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
+import { assert, clickBy, getSavedFavorites, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
 import { By } from 'selenium-webdriver';
 import { driver } from '../../options.mjs';
 import { cleanupCloud } from '../../util.mjs';
@@ -38,7 +38,7 @@ export default async function test() {
         await clickBy(By.id('se-add-new-fav-group-btn'));
         await waitByRemoved(DIALOG);
 
-        const saved = await getSavedGroupIcon(GROUP_NAME);
+        const saved = await getSavedFavorites(GROUP_NAME);
         await assert(
             saved.icon === CONFECTIONERY_ICON,
             `the folder icon is ${CONFECTIONERY_ICON}, got ${saved.error ?? saved.icon}`
@@ -62,22 +62,4 @@ async function countBrokenIcons() {
             done(results.reduce((sum, broken) => sum + broken, 0))
         );
     `);
-}
-
-async function getSavedGroupIcon(name) {
-    return await driver.executeAsyncScript(
-        `
-        const fileName = arguments[0];
-        const done = arguments[arguments.length - 1];
-        fetch('/mapapi/download-file?type=FAVOURITES&name=' + encodeURIComponent(fileName))
-            .then((response) => (response.ok ? response.text() : Promise.reject(new Error('HTTP ' + response.status))))
-            .then((text) => {
-                const doc = new DOMParser().parseFromString(text, 'text/xml');
-                const group = [...doc.getElementsByTagName('*')].find((el) => el.localName === 'group');
-                done({ icon: group?.getAttribute('icon') });
-            })
-            .catch((error) => done({ error: error.message }));
-    `,
-        `favorites-${name}.gpx`
-    );
 }
