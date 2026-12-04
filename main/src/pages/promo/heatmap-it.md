@@ -103,9 +103,14 @@ La mappa ora mostra la rete di sentieri che i biker usano davvero:
 
 **6. Lascia un feedback.** Scorri la scheda fino a **Noticed a mistake?**.
 
-![Noticed a mistake?](@site/static/img/promo/heatmap/review.webp)
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/review.webp').default} alt="Noticed a mistake?"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/review-verdicts.webp').default} alt="What's wrong?"/></td>
+  </tr>
+</table>
 
-Accedi con il tuo **account OsmAnd** (quello che usi per OsmAnd Cloud) su [osmand.net/map/account](https://osmand.net/map/account/), poi scegli cosa non va — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* o *Not a real track* —, indica facoltativamente l'**Actual activity** e un commento, e invialo.
+Accedi con il tuo **account OsmAnd** (quello che usi per OsmAnd Cloud) su [osmand.net/map/account](https://osmand.net/map/account/), poi scegli in **What's wrong?** — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* o *Not a real track* —, indica facoltativamente l'**Actual activity** e un commento, e premi **Add**.
 
 Il tuo feedback viene salvato e mostrato sotto la traccia per tutti. Ci aiuta a migliorare la classificazione delle attività e a ripulire i dati.
 

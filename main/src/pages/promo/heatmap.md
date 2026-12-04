@@ -103,9 +103,14 @@ The map now shows the network of trails that mountain bikers really use:
 
 **6. Leave feedback.** Scroll the card down to **Noticed a mistake?**.
 
-![Noticed a mistake?](@site/static/img/promo/heatmap/review.webp)
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/review.webp').default} alt="Noticed a mistake?"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/review-verdicts.webp').default} alt="What's wrong?"/></td>
+  </tr>
+</table>
 
-Sign in with your **OsmAnd account** (the one you use for OsmAnd Cloud) on [osmand.net/map/account](https://osmand.net/map/account/), then choose what's wrong — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* or *Not a real track* — optionally pick the **Actual activity** and add a comment, and send it.
+Sign in with your **OsmAnd account** (the one you use for OsmAnd Cloud) on [osmand.net/map/account](https://osmand.net/map/account/), then choose in **What's wrong?** — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* or *Not a real track* — optionally pick the **Actual activity** and add a comment, and press **Add**.
 
 Your feedback is saved and shown under the track for everyone. It helps us improve the activity classification and clean the data.
 

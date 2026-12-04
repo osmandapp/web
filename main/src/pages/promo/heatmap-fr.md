@@ -103,9 +103,14 @@ La carte montre maintenant le réseau de sentiers que les vététistes utilisent
 
 **6. Laissez un retour.** Faites défiler la fiche jusqu'à **Noticed a mistake?**.
 
-![Noticed a mistake?](@site/static/img/promo/heatmap/review.webp)
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/review.webp').default} alt="Noticed a mistake?"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/review-verdicts.webp').default} alt="What's wrong?"/></td>
+  </tr>
+</table>
 
-Connectez-vous avec votre **compte OsmAnd** (celui que vous utilisez pour OsmAnd Cloud) sur [osmand.net/map/account](https://osmand.net/map/account/), puis choisissez ce qui ne va pas — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* ou *Not a real track* —, indiquez éventuellement l'**Actual activity** et ajoutez un commentaire, puis envoyez-le.
+Connectez-vous avec votre **compte OsmAnd** (celui que vous utilisez pour OsmAnd Cloud) sur [osmand.net/map/account](https://osmand.net/map/account/), puis choisissez dans **What's wrong?** — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* ou *Not a real track* —, indiquez éventuellement l'**Actual activity** et ajoutez un commentaire, puis appuyez sur **Add**.
 
 Votre retour est enregistré et affiché sous la trace pour tout le monde. Il nous aide à améliorer la classification des activités et à nettoyer les données.
 

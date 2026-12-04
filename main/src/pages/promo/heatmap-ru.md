@@ -103,9 +103,14 @@ _________________
 
 **6. Оставьте отзыв.** Прокрутите карточку вниз до **Noticed a mistake?**.
 
-![Noticed a mistake?](@site/static/img/promo/heatmap/review.webp)
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/review.webp').default} alt="Noticed a mistake?"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/review-verdicts.webp').default} alt="What's wrong?"/></td>
+  </tr>
+</table>
 
-Войдите под своим **аккаунтом OsmAnd** (тем же, что используете для OsmAnd Cloud) на [osmand.net/map/account](https://osmand.net/map/account/), затем выберите, что не так, — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* или *Not a real track*, — при желании укажите **Actual activity** и добавьте комментарий, и отправьте.
+Войдите под своим **аккаунтом OsmAnd** (тем же, что используете для OsmAnd Cloud) на [osmand.net/map/account](https://osmand.net/map/account/), затем выберите в **What's wrong?**, что не так, — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* или *Not a real track*, — при желании укажите **Actual activity** и добавьте комментарий, и нажмите **Add**.
 
 Ваш отзыв сохраняется и показывается под треком для всех. Он помогает нам улучшать классификацию активностей и чистить данные.
 

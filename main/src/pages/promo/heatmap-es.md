@@ -103,9 +103,14 @@ El mapa muestra ahora la red de senderos que los ciclistas de montaña usan de v
 
 **6. Deja una valoración.** Desplázate por la ficha hasta **Noticed a mistake?**.
 
-![Noticed a mistake?](@site/static/img/promo/heatmap/review.webp)
+<table class="blogimage">
+  <tr>
+    <td><img src={require('@site/static/img/promo/heatmap/review.webp').default} alt="Noticed a mistake?"/></td>
+    <td><img src={require('@site/static/img/promo/heatmap/review-verdicts.webp').default} alt="What's wrong?"/></td>
+  </tr>
+</table>
 
-Inicia sesión con tu **cuenta de OsmAnd** (la que usas para OsmAnd Cloud) en [osmand.net/map/account](https://osmand.net/map/account/), elige qué está mal — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* o *Not a real track* —, indica opcionalmente la **Actual activity** y añade un comentario, y envíalo.
+Inicia sesión con tu **cuenta de OsmAnd** (la que usas para OsmAnd Cloud) en [osmand.net/map/account](https://osmand.net/map/account/), elige en **What's wrong?** — *Track is correct*, *Wrong activity*, *Poor GPS recording*, *Line is off the real route*, *Drawn or planned, not recorded* o *Not a real track* —, indica opcionalmente la **Actual activity** y añade un comentario, y pulsa **Add**.
 
 Tu valoración se guarda y se muestra bajo la traza para todos. Nos ayuda a mejorar la clasificación de actividades y a limpiar los datos.
 
