@@ -1,7 +1,6 @@
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import actionLogIn from '../../actions/login/actionLogIn.mjs';
 import actionFinish from '../../actions/actionFinish.mjs';
-import actionOpenContextMenu from '../../actions/map/actionOpenContextMenu.mjs';
 import { clickBy, expectSelectedPinAtFavorite, matchTextBy, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
 import { By } from 'selenium-webdriver';
 import actionOpenFavorites from '../../actions/favorites/actionOpenFavorites.mjs';
@@ -11,6 +10,8 @@ import actionSelectDefaultFavColor, {
     DEFAULT_FAV_COLOR_PART,
 } from '../../actions/favorites/actionSelectDefaultFavColor.mjs';
 import actionSelectLastUsedFavIcon from '../../actions/favorites/actionSelectLastUsedFavIcon.mjs';
+import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
+import actionCloseAddWptPanel from '../../actions/favorites/actionCloseAddWptPanel.mjs';
 
 const PREVIEW_DEFAULT_ICON = 'special_star';
 const PREVIEW_DEFAULT_SHAPE = 'circle';
@@ -37,17 +38,12 @@ export default async function test() {
         await actionOpenFavorites();
 
         // add favorite — cancel once: preview must disappear
-        await actionOpenContextMenu();
-        await clickBy(By.id('se-add-favorite-action'));
-        await waitBy(By.id('se-add-fav-dialog'));
+        await actionOpenAddFavorite();
         await waitBy(By.id(idPreviewCircleDefault));
-        await clickBy(By.id('se-close-add-wpt-panel'));
-        await waitByRemoved(By.id('se-add-fav-dialog'));
+        await actionCloseAddWptPanel();
         await waitByRemoved(By.id(idPreviewCircleDefault));
         // add favorite
-        await actionOpenContextMenu();
-        await clickBy(By.id('se-add-favorite-action'));
-        await waitBy(By.id('se-add-fav-dialog'));
+        await actionOpenAddFavorite();
         await sendKeysBy(By.id('se-fav-name-input'), favoriteName);
         await sendKeysBy(By.id('se-edit-fav-dialog-address'), favoriteAddress);
         // open description panel, type, save and return

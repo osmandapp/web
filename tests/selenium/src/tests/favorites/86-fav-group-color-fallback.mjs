@@ -16,6 +16,8 @@ import actionSelectDefaultFavColor, {
     DEFAULT_FAV_COLOR_PART,
 } from '../../actions/favorites/actionSelectDefaultFavColor.mjs';
 import actionSelectLastUsedFavIcon from '../../actions/favorites/actionSelectLastUsedFavIcon.mjs';
+import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
+import actionCloseAddWptPanel from '../../actions/favorites/actionCloseAddWptPanel.mjs';
 
 const GROUP_NAME = 'ozoo';
 const GROUP_COLOR = '00FF00';
@@ -91,15 +93,15 @@ export default async function test() {
         await waitBy(By.id(`se-menu-fav-${GROUP_NAME}`));
 
         // a new favorite takes the appearance of the chosen folder
-        await openAddFavorite();
+        await actionOpenAddFavorite();
         await actionChooseFavFolder(GROUP_NAME);
         await waitBy(favPreviewMarkerAnyCase(GROUP_BG, GROUP_ICON, GROUP_COLOR));
         await actionChooseFavFolder(SHOPS_NAME);
         await waitBy(favPreviewMarkerAnyCase(SHOPS_BG, SHOPS_ICON, SHOPS_COLOR));
-        await closeAddPanel();
+        await actionCloseAddWptPanel();
 
         // color, shape and icon picked by hand stay on a folder change
-        await openAddFavorite();
+        await actionOpenAddFavorite();
         await actionSelectDefaultFavColor();
         await clickBy(By.id('se-favorite-shape-1'));
         await actionChooseFavFolder(GROUP_NAME);
@@ -107,10 +109,10 @@ export default async function test() {
         await actionSelectLastUsedFavIcon(HAND_ICON);
         await actionChooseFavFolder(SHOPS_NAME);
         await waitBy(favPreviewMarkerAnyCase(HAND_SHAPE, HAND_ICON, DEFAULT_FAV_COLOR_PART));
-        await closeAddPanel();
+        await actionCloseAddWptPanel();
 
         // a saved favorite opened again has the appearance of its folder
-        await openAddFavorite();
+        await actionOpenAddFavorite();
         await sendKeysBy(By.id('se-fav-name-input'), SAVED_FAV_NAME);
         await actionChooseFavFolder(GROUP_NAME);
         await clickBy(By.id('se-add-fav-btn'));
@@ -192,7 +194,7 @@ export default async function test() {
         await waitBy(By.id('se-add-fav-dialog'));
         await actionChooseFavFolder(wptGroup);
         await waitBy(favPreviewMarkerAnyCase(wptGroupBg, wptGroupIcon, wptGroupColor));
-        await closeAddPanel();
+        await actionCloseAddWptPanel();
 
         await actionFinish();
     } finally {
@@ -207,15 +209,4 @@ function favPreviewMarkerId(background, icon, color) {
 
 function favPreviewMarkerAnyCase(background, icon, color) {
     return By.css(`[id="${favPreviewMarkerId(background, icon, color)}" i]`);
-}
-
-async function openAddFavorite() {
-    await actionOpenContextMenu();
-    await clickBy(By.id('se-add-favorite-action'));
-    await waitBy(By.id('se-add-fav-dialog'));
-}
-
-async function closeAddPanel() {
-    await clickBy(By.id('se-close-add-wpt-panel'));
-    await waitByRemoved(By.id('se-add-fav-dialog'));
 }
