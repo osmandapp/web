@@ -122,6 +122,8 @@ The free version of OsmAnd includes all maps of one region. A region is a countr
 - The world overview map and plugin maps, such as contour lines and Wikipedia, do not count toward the free region.
 - If you used the free version before OsmAnd 5.5, your free region is set by your current location or by the region with the most downloaded map data. All maps you downloaded earlier stay on your device and keep updating.
 
+**Note:** In OsmAnd versions earlier than 5.5, the free version includes 5 map downloads on iOS and 7 on Android. Each map update counts as a download in the same way as downloading a new map, so updating maps already on your device also reduces the number of free downloads.
+
 
 ## How can I download maps of another region in the free version? {#how-can-i-download-maps-of-another-region-in-the-free-version}
 
