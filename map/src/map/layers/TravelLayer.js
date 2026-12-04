@@ -409,7 +409,8 @@ export default function TravelLayer() {
     }, [ttx.searchTravelRoutes?.point, ttx.openTravel]);
 
     function setSearchPoint(latlng, radius = ttx.travelSearchRadius || searchRadiusM(map, latlng)) {
-        const point = { lat: latlng.lat, lng: latlng.lng, radius };
+        const { lat, lng } = latlng.wrap();
+        const point = { lat, lng, radius };
         ttx.setSearchTravelRoutes((prev) => (prev && !prev.clear ? { ...prev, point, res: undefined } : prev));
     }
 

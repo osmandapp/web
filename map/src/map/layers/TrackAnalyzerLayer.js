@@ -2,7 +2,6 @@ import React, { useContext, useEffect, useRef, useState } from 'react';
 import AppContext, { OBJECT_TRACK_ANALYZER } from '../../context/AppContext';
 import { Marker, GeoJSON, useMap } from 'react-leaflet';
 import MarkerOptions from '../markers/MarkerOptions';
-import { LatLng } from 'leaflet';
 import { LINE_STRING, getDistance } from '../../util/Utils';
 import isEmpty from 'lodash-es/isEmpty';
 import { TYPE_ANALYZER } from '../../graph/mapGraph/GlobalGraph';
@@ -153,8 +152,7 @@ export default function TrackAnalyzerLayer() {
     }
 
     const handleMarkerDragEnd = (e, setPoint) => {
-        const { lat, lng } = e.target.getLatLng();
-        setPoint(new LatLng(lat, lng));
+        setPoint(e.target.getLatLng().wrap());
     };
 
     const onEachFeature = (feature, layer) => {
