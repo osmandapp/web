@@ -1,0 +1,90 @@
+---
+slug: travel-heatmap
+title: Walking in Old Footsteps with OsmAnd Travel
+authors: 
+ - tina 
+tags: [marketing,map,web]
+unlisted: true
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+import AndroidStore from '@site/src/components/buttons/AndroidStore.mdx';
+import AppleStore from '@site/src/components/buttons/AppleStore.mdx';
+import LinksTelegram from '@site/src/components/_linksTelegram.mdx';
+import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
+import Translate from '@site/src/components/Translate.js';
+import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.mdx';
+import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
+
+Ten years ago, you spent a long weekend in Prague. On the last morning, a friend took you away from the crowds on Charles Bridge to Divoká Šárka: a rocky valley at the end of a tram line, a stream at the bottom, a path that seemed to go nowhere in particular. You remember the cliffs, the cold water, and that you never found out where the path actually went.
+
+Now you're back. The tram still runs, but you're not sure the path does. Maybe it's overgrown. Maybe there's a new trail on the other side of the valley that everyone takes now.
+
+Someone has walked here since then. Quite a lot of people, in fact, and some of them saved their walks. Travel on OsmAnd Web puts all those public tracks on one map, so you can see where people really go, how that has changed over the years, and follow any of them yourself.
+
+![Prague Hillside](./img/prague_hillside.webp)
+
+{/*truncate*/}
+
+Photo by [Valentine Dexheimer](https://unsplash.com/@dexheimer) on [Unsplash](https://unsplash.com/photos/wooden-fence-on-autumn-hillside-2F_b1JGitbg)
+
+## Where People Really Walk
+
+The night before, in the hotel, you open [Travel](https://osmand.net/map/travel/) on osmand.net/map and zoom in on Prague. The whole city is drawn over with lines. Every one of them is somebody's GPS track, uploaded to OpenStreetMap at some point over the last twenty years, and where many of them overlap the colour turns orange and red. The bridges glow. So does the Old Town, of course.
+
+![Prague Heatmap](./img/travel_prague_heatmap.webp)
+
+Šárka is harder to see at first, because there's a lot of traffic around it. Leave only walking in the Activity filter and the picture gets cleaner: a dense green patch north-west of the centre, with paths running along the valley and up the slopes. Nobody asks you to sign in.
+
+![Divoká Šárka Heatmap](./img/travel_divoka_sarka.webp)
+
+Some of those lines were walked once, by one person who got lost or took a shortcut through someone's garden. In the heatmap [Appearance](https://osmand.net/docs/user/web/web-travel#appearance), raise Min tracks per cell to 3, and only the places where at least three people have walked stay on the map. The valley path is still there. Most of the stray lines are gone.
+
+## Rewinding the Years
+
+Your trip was in 2016, so you set the date filter to 2010–2016. It counts by the month a track was uploaded, which is close enough.
+
+Back then most people did what your friend did. They walked along the bottom of the valley, and that path is the brightest line in Šárka for those years. The panel counts 58 walks in this part of the map. Switch to 2020–2026 and the number goes up to 85, but the valley path fades a little. Meanwhile, south of the main road, the Hvězda game reserve has filled up with a knot of new paths that hardly existed on the earlier map. More people walk here now. They just go somewhere else.
+
+|| |
+|:--------|:---------|
+|![Divoká Šárka 2010–2016](./img/travel_sarka_2010_2016.webp)| ![Divoká Šárka 2020–2026](./img/travel_sarka_2020_2026.webp) |
+
+## Every Line Is Someone's Walk
+
+You click on the valley path, roughly where you think the stream was. A small circle appears on the map, and six tracks pass through it.
+
+![Tracks in Divoká Šárka](./img/travel_sarka_search.webp)
+
+One of them is a 14 km park race, which is more than you have in mind for a free afternoon. The [Filters](https://osmand.net/docs/user/web/web-travel#filters) next to the list let you set the distance, so you drag the upper limit down to 6 km and the race drops out.
+
+One of the walks that are left is called "Procházka divokou šárkou". Someone walked it on an April evening in 2023, starting just before seven and finishing an hour later, 5.1 km with almost 300 m of climbing. Open it and the route lies on the map in full, together with the elevation graph, so it's easy to see where the steep part is. Most likely that's the bit you remember.
+
+![Procházka divokou šárkou](./img/travel_sarka_track.webp)
+
+You download the GPX file. Tomorrow you'll load it into OsmAnd on your phone and [follow the track](https://osmand.net/docs/user/navigation/setup/gpx-navigation) from the tram stop.
+
+## Leave a Trace for Later
+
+Your own walk from 2016 isn't on the map. You recorded it, probably, but never uploaded it anywhere, and Travel only shows [public GPS traces from OpenStreetMap](https://www.openstreetmap.org/traces).
+
+This time it can be different. The [OpenStreetMap Editing](https://osmand.net/docs/user/plugins/osm-editing) plugin lets you upload a track straight from OsmAnd ([Upload GPS track](https://osmand.net/docs/user/plugins/osm-editing#upload-gps-track)), and the app adds the activity from the profile you recorded with, so your walk is filed with the other walks. In ten years there will be one more line through the valley.
+
+And if you see a "walk" there at 90 km/h, open it and say so under [Noticed a mistake?](https://osmand.net/docs/user/web/web-travel#report-a-mistake).
+
+How the heatmap, filters and track cards work is described in the [Travel](https://osmand.net/docs/user/web/web-travel) article in the documentation.
+
+
+______________________________________________
+
+
+
+
+**We appreciate your interest in us and thank you for taking the time to read this article. Join us on social media to keep up to date with the latest news and share your experiences. Your opinion is important to us.**
+
+- **Follow**: <LinksSocial/>
+
+- **Join**: <LinksTelegram/>
+
+- **Get**: &nbsp;<AndroidStore/> <AppleStore/>
