@@ -19,11 +19,11 @@ import { getFiles, cleanupCloud } from '../../util.mjs';
 import actionCheckDisabled from '../../actions/actionCheckDisabled.mjs';
 import actionFinish from '../../actions/actionFinish.mjs';
 import actionIdleWait from '../../actions/actionIdleWait.mjs';
-import actionOpenContextMenu from '../../actions/map/actionOpenContextMenu.mjs';
 import actionOpenFavorites from '../../actions/favorites/actionOpenFavorites.mjs';
 import actionDeleteFavGroup from '../../actions/favorites/actionDeleteFavGroup.mjs';
 import actionsUploadFavorites from '../../actions/favorites/actionsUploadFavorites.mjs';
 import setView from '../../actions/setView.mjs';
+import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
 
 export default async function test() {
     await actionOpenMap();
@@ -133,9 +133,7 @@ export default async function test() {
         await waitBy(By.id('se-sort-button-time-favorites'));
 
         // a new favorite with a name the group already has is not saved
-        await actionOpenContextMenu();
-        await clickBy(By.id('se-add-favorite-action'));
-        await waitBy(By.id('se-add-fav-dialog'));
+        await actionOpenAddFavorite();
         await sendKeysBy(By.id('se-fav-name-input'), sameNameWpt);
         await actionChooseFavFolder(shortFavGroupName);
         await waitBy(By.xpath("//*[text()='This name already exists.']"));

@@ -1,7 +1,6 @@
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import actionLogIn from '../../actions/login/actionLogIn.mjs';
 import actionFinish from '../../actions/actionFinish.mjs';
-import actionOpenContextMenu from '../../actions/map/actionOpenContextMenu.mjs';
 import { assert, clickBy, enclose, matchTextBy, matchValueBy, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
 import { By } from 'selenium-webdriver';
 import { driver } from '../../options.mjs';
@@ -10,6 +9,7 @@ import actionOpenFavorites from '../../actions/favorites/actionOpenFavorites.mjs
 import actionDeleteFavGroup from '../../actions/favorites/actionDeleteFavGroup.mjs';
 import actionsUploadFavorites from '../../actions/favorites/actionsUploadFavorites.mjs';
 import actionChooseFavFolder from '../../actions/favorites/actionChooseFavFolder.mjs';
+import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
 
 export default async function test() {
     await actionOpenMap();
@@ -48,9 +48,7 @@ export default async function test() {
         await actionDeleteFavGroup(conflictGroupName);
 
         // --- Test 2: Close add panel without saving ---
-        await actionOpenContextMenu();
-        await clickBy(By.id('se-add-favorite-action'));
-        await waitBy(By.id('se-add-fav-dialog'));
+        await actionOpenAddFavorite();
         await sendKeysBy(By.id('se-fav-name-input'), 'ShouldNotExist');
         await clickBy(By.id('se-close-add-wpt-panel'));
         await waitBy(By.id('se-exit-dialog-exit'));

@@ -1,13 +1,13 @@
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import actionLogIn from '../../actions/login/actionLogIn.mjs';
 import actionFinish from '../../actions/actionFinish.mjs';
-import actionOpenContextMenu from '../../actions/map/actionOpenContextMenu.mjs';
 import actionAddOneTrack from '../../actions/tracks/actionAddOneTrack.mjs';
 import actionOpenFavorites from '../../actions/favorites/actionOpenFavorites.mjs';
 import actionDeleteAllFavorites from '../../actions/favorites/actionDeleteAllFavorites.mjs';
 import { clickBy, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
 import { By } from 'selenium-webdriver';
 import { deleteTrack, cleanupCloud } from '../../util.mjs';
+import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
 
 export default async function test() {
     await actionOpenMap();
@@ -26,9 +26,7 @@ export default async function test() {
         await waitBy(By.className('leaflet-interactive'));
         await waitBy(By.id('se-button-back'));
 
-        await actionOpenContextMenu();
-        await clickBy(By.id('se-add-favorite-action'));
-        await waitBy(By.id('se-add-fav-dialog'));
+        await actionOpenAddFavorite();
         await sendKeysBy(By.id('se-fav-name-input'), favoriteName);
         await clickBy(By.id('se-add-fav-btn'));
         await waitByRemoved(By.id('se-add-fav-dialog'));
