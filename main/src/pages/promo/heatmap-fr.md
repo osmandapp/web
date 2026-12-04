@@ -57,9 +57,7 @@ Le bouton palette en haut du panneau ouvre l'apparence de la carte de chaleur.
 
 Les réglages d'apparence sont mémorisés dans votre navigateur.
 
-#### Palettes de couleurs
-
-Les mêmes rues de Cracovie dans les quatre palettes : *Turbo* et *Vivid* sur la carte habituelle (en haut), *Hot* et *Blue* avec **Grey map** activé (en bas).
+<a id="color-palettes"></a>**Palettes de couleurs.** Les mêmes rues de Cracovie dans les quatre palettes : *Turbo* et *Vivid* sur la carte habituelle (en haut), *Hot* et *Blue* avec **Grey map** activé (en bas).
 
 <table class="blogimage">
   <tr>

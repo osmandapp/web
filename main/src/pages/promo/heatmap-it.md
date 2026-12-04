@@ -57,9 +57,7 @@ Il pulsante con la tavolozza in cima al pannello apre l'aspetto della heatmap (*
 
 Le impostazioni di aspetto restano salvate nel browser.
 
-#### Palette di colori
-
-Le stesse strade di Cracovia in tutte e quattro le palette: *Turbo* e *Vivid* sulla mappa normale (in alto), *Hot* e *Blue* con **Grey map** attivata (in basso).
+<a id="color-palettes"></a>**Palette di colori.** Le stesse strade di Cracovia in tutte e quattro le palette: *Turbo* e *Vivid* sulla mappa normale (in alto), *Hot* e *Blue* con **Grey map** attivata (in basso).
 
 <table class="blogimage">
   <tr>

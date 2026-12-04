@@ -57,9 +57,7 @@ The palette button at the top of the panel opens the heatmap appearance.
 
 Appearance settings are remembered in your browser.
 
-#### Color palettes
-
-The same streets of Kraków in all four palettes: *Turbo* and *Vivid* on the usual map (top), *Hot* and *Blue* with **Grey map** turned on (bottom).
+<a id="color-palettes"></a>**Color palettes.** The same streets of Kraków in all four palettes: *Turbo* and *Vivid* on the usual map (top), *Hot* and *Blue* with **Grey map** turned on (bottom).
 
 <table class="blogimage">
   <tr>

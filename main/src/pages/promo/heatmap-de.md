@@ -57,9 +57,7 @@ Die Paletten-Schaltfläche oben im Panel öffnet das Aussehen der Heatmap.
 
 Die Einstellungen für das Aussehen bleiben in Ihrem Browser gespeichert.
 
-#### Farbpaletten
-
-Dieselben Straßen von Krakau in allen vier Paletten: *Turbo* und *Vivid* auf der normalen Karte (oben), *Hot* und *Blue* mit eingeschalteter **Grey map** (unten).
+<a id="color-palettes"></a>**Farbpaletten.** Dieselben Straßen von Krakau in allen vier Paletten: *Turbo* und *Vivid* auf der normalen Karte (oben), *Hot* und *Blue* mit eingeschalteter **Grey map** (unten).
 
 <table class="blogimage">
   <tr>

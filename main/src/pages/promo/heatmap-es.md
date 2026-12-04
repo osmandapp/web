@@ -57,9 +57,7 @@ El botón de la paleta, en la parte superior del panel, abre la apariencia del m
 
 Los ajustes de apariencia se recuerdan en tu navegador.
 
-#### Paletas de colores
-
-Las mismas calles de Cracovia en las cuatro paletas: *Turbo* y *Vivid* sobre el mapa normal (arriba), *Hot* y *Blue* con **Grey map** activado (abajo).
+<a id="color-palettes"></a>**Paletas de colores.** Las mismas calles de Cracovia en las cuatro paletas: *Turbo* y *Vivid* sobre el mapa normal (arriba), *Hot* y *Blue* con **Grey map** activado (abajo).
 
 <table class="blogimage">
   <tr>
