@@ -491,6 +491,11 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
                 if ((prev?.id === newWpt.id || prev?.pending) && prev?.address) {
                     base.address = prev.address;
                 }
+                // the photos of an MVT preview were asked without its tags
+                if (prev?.id === newWpt.id && !prev?.pending && prev?.photos) {
+                    base.photos = prev.photos;
+                }
+
                 return base;
             });
             setIsAddressAdded(false);
@@ -617,7 +622,9 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
     }, [wpt?.id, wpt?.pending, isAddressAdded]);
 
     useEffect(() => {
-        if (!wpt || !objWithPhotos(wpt) || isPhotosAdded) return;
+        if (!wpt || wpt.photos || !objWithPhotos(wpt) || isPhotosAdded) {
+            return;
+        }
 
         setIsPhotosAdded(true);
         getPhotos(wpt).then((photosData) => {
@@ -626,7 +633,7 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
                 return { ...prev, photos: photosData || [] };
             });
         });
-    }, [wpt?.id]);
+    }, [wpt?.id, isPhotosAdded]);
 
     function getWptType(wpt) {
         return {
