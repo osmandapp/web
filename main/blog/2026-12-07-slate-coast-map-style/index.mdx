@@ -1,0 +1,78 @@
+---
+slug: slate-coast-style
+title: "Slate Coast: a Map Style That Is Calm by Day and Neon by Night"
+authors: eugene
+tags: [marketing,map,android,ios]
+---
+
+import AndroidStore from '@site/src/components/buttons/AndroidStore.mdx';
+import AppleStore from '@site/src/components/buttons/AppleStore.mdx';
+import LinksTelegram from '@site/src/components/_linksTelegram.mdx';
+import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
+
+The map in OsmAnd does not have to look the way it does out of the box. A map style is a small text file, and anyone can make one. To show how far a few colors can go, we made a style of our own and called it **Slate coast**. It looks like the map from an open-world game: quiet and grey in the daytime, neon at night.
+
+You can download it for free and import it in a few taps.
+
+![The same view of San Francisco in the Slate coast style: day on the left, night on the right](./img/slate_coast_day_night.webp)
+
+{/*truncate*/}
+
+## What It Looks Like
+
+- **Day.** Grey city blocks, light streets, sand-colored motorways, teal water and flat sandy beaches.
+- **Night.** A neon palette: dark violet ground, pink motorways and purple streets.
+
+The style only changes colors. POI icons, routes, labels and everything else come from the default OsmAnd style, so the map stays familiar.
+
+## It Works with What OsmAnd Already Does
+
+Slate coast is built on top of the default style, so the usual map features keep working with it.
+
+**3D relief and hillshade.** The hills north of the Golden Gate, by day and by night. [3D Relief](https://osmand.net/docs/user/plugins/topography#3d-relief) is part of OsmAnd Pro.
+
+![Marin Headlands with 3D relief in the Slate coast style, day and night](./img/slate_coast_3d_relief.webp)
+
+**3D buildings.** Downtown San Francisco. At night the buildings turn grey, so you can see their shape, and the neon streets show between them.
+
+![Downtown San Francisco with 3D buildings in the Slate coast style, day and night](./img/slate_coast_3d_buildings.webp)
+
+**Navigation.** The route line is drawn in pink in both modes and is easy to find among the streets.
+
+![Car navigation on Kearny Street in the Slate coast style, day and night](./img/slate_coast_navigation.webp)
+
+Nautical depths and all the [Configure map](https://osmand.net/docs/user/map/configure-map-menu) options work as well.
+
+## How to Install
+
+1. Download the file: [slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=blog&utm_medium=website&utm_campaign=slate_coast_style).
+2. Open it with OsmAnd. In the import list, tick **Resources** (on iOS: **Select all**) and tap **Continue**.
+3. Choose the style:
+   - **Android**: *Menu → Configure map → Map rendering → Map style → Slate coast*.
+   - **iOS**: *Menu → Configure map → Map type → slate-coast*. It is in the *Styles for offline maps* list, under its file name.
+4. For the neon look, set [Map mode](https://osmand.net/docs/user/map/vector-maps#map-mode) to **Night**.
+
+The file is 3 KB. To go back, choose any other style in the same menu, for example *OsmAnd*.
+
+If something looks wrong in your area, send us a screenshot and we will fix it.
+
+![Kraków at night in the Slate coast style on an Android phone](./img/slate_coast_phone_krakow.webp)
+
+## Make Your Own
+
+Slate coast is under 600 lines: a list of colors for day and night and two small rules for beaches and sea depths. Everything else is inherited from the default style. If you want a map in your own colors, start with these pages:
+
+- [Map Styles](https://osmand.net/docs/user/map/map-styles) describes the styles that come with OsmAnd.
+- [OsmAnd Rendering Style](https://osmand.net/docs/technical/osmand-file-formats/osmand-rendering-style) explains the file format.
+- [Import](https://osmand.net/docs/user/personal/import-export#import) shows how to add a style file to the app.
+
+______________________________________________
+
+
+**We appreciate your interest in us and thank you for taking the time to read this article. Join us on social media to keep up to date with the latest news and share your experiences. Your opinion is important to us.**
+
+- **Follow**: <LinksSocial/>
+
+- **Join**: <LinksTelegram/>
+
+- **Get**: &nbsp;<AndroidStore/> <AppleStore/>
