@@ -1,7 +1,7 @@
 import { IconButton, Tooltip } from '@mui/material';
 import CloudGpxUploader from '../../frame/util/CloudGpxUploader';
 import React, { useContext, useEffect, useState } from 'react';
-import AppContext, { FAVORITES_URL_PARAM_FOLDER } from '../../context/AppContext';
+import AppContext, { FAVORITES_URL_PARAM_FOLDER, FAVORITES_URL_PARAM_OWNER } from '../../context/AppContext';
 import { ReactComponent as ImportIcon } from '../../assets/icons/ic_action_folder_import_outlined.svg';
 import { ReactComponent as AddFolderIcon } from '../../assets/icons/ic_action_folder_add_outlined.svg';
 import { ReactComponent as AddTrackIcon } from '../../assets/icons/ic_action_track_add.svg';
@@ -9,7 +9,7 @@ import styles from '../trackfavmenu.module.css';
 import TracksManager, { DEFAULT_GROUP_NAME } from '../../manager/track/TracksManager';
 import AddFolderDialog from '../../dialogs/tracks/AddFolderDialog';
 import { byTime, getSelectedSort } from './SortActions';
-import { DEFAULT_FAV_GROUP_NAME, FAVORITES_URL_PARAM_OWNER } from '../../manager/FavoritesManager';
+import { DEFAULT_FAV_GROUP_NAME } from '../../manager/FavoritesManager';
 import FavoriteGroupUploader from '../../frame/util/FavoriteGroupUploader';
 import IconButtonWithPermissions from '../../frame/components/IconButtonWithPermissions';
 import { useTranslation } from 'react-i18next';

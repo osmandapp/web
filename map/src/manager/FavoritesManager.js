@@ -14,13 +14,17 @@ import { apiPost } from '../util/HttpApi';
 import i18n from '../i18n';
 import TracksManager from './track/TracksManager';
 import { getServerErrorMessage, refreshGlobalFiles } from './track/SaveTrackManager';
-import { OBJECT_SEARCH, OBJECT_TYPE_FAVORITE, FAVORITES_URL_PARAM_FOLDER } from '../context/AppContext';
+import {
+    OBJECT_SEARCH,
+    OBJECT_TYPE_FAVORITE,
+    FAVORITES_URL_PARAM_FOLDER,
+    FAVORITES_URL_PARAM_OWNER,
+} from '../context/AppContext';
 import FavoriteHelper from '../infoblock/components/favorite/FavoriteHelper';
 import { getUniqFileId, MAIN_URL_WITH_SLASH, FAVORITES_URL } from './GlobalManager';
 import { getFavoriteFromDB, saveFavoriteToDB } from '../context/FavoriteStorage';
 
 export const FAVORITE_FILE_TYPE = 'FAVOURITES';
-export const FAVORITES_URL_PARAM_OWNER = 'owner';
 export const DEFAULT_FAV_GROUP_NAME = 'favorites';
 export const DEFAULT_FAV_FILE_NAME = 'favorites.gpx';
 export const PERSONAL_FAV_GROUP_NAME = 'personal';

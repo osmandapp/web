@@ -1,12 +1,11 @@
 import React, { useContext, useEffect, useMemo, useState } from 'react';
-import AppContext, { FAVORITES_URL_PARAM_FOLDER, OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
-import FavoriteGroup from './FavoriteGroup';
-import {
-    DEFAULT_FAV_GROUP_NAME,
+import AppContext, {
+    FAVORITES_URL_PARAM_FOLDER,
     FAVORITES_URL_PARAM_OWNER,
-    findOpenedFavGroup,
-    HIDDEN_TRUE,
-} from '../../manager/FavoritesManager';
+    OBJECT_TYPE_FAVORITE,
+} from '../../context/AppContext';
+import FavoriteGroup from './FavoriteGroup';
+import { DEFAULT_FAV_GROUP_NAME, findOpenedFavGroup, HIDDEN_TRUE } from '../../manager/FavoritesManager';
 import Empty from '../errors/Empty';
 import { Box } from '@mui/material';
 import OverlayLinearProgress from '../../frame/components/progress/OverlayLinearProgress';

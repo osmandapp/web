@@ -41,6 +41,7 @@ export const OBJECT_TYPE_POI = 'poi';
 export const OBJECT_TYPE_STOP = 'stop';
 
 export const FAVORITES_URL_PARAM_FOLDER = 'folder';
+export const FAVORITES_URL_PARAM_OWNER = 'owner';
 export const TRAVEL_ROUTE_ID_PARAM = 'id';
 
 export const OBJECT_CONFIGURE_MAP = 'configure_map';

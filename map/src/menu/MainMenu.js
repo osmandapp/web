@@ -107,7 +107,6 @@ import {
     addFavoriteToMap,
     findFavGroup,
     getOpenedFavFolderUrlParams,
-    getSharedFavOwner,
     resetFavoritesMenu,
 } from '../manager/FavoritesManager';
 import useMenuDots from '../util/hooks/menu/useMenuDots';
@@ -316,9 +315,8 @@ export default function MainMenu({
 
                     ctx.setInfoBlockWidth(MENU_INFO_OPEN_SIZE + 'px');
                     if (
-                        ctx.selectedFavoriteObj?.name === marker.name &&
-                        ctx.selectedFavoriteObj?.nameGroup === group.name &&
-                        getSharedFavOwner(ctx.selectedFavoriteObj?.file) === getSharedFavOwner(group.file)
+                        ctx.selectedFavoriteObj?.groupId === group.id &&
+                        ctx.selectedFavoriteObj?.name === marker.name
                     ) {
                         openFavoriteObj({ ctx, favoriteObj: ctx.selectedFavoriteObj });
                         return;
