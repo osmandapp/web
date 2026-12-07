@@ -16,7 +16,7 @@ import FavoritesManager, {
     getFavPointsGroupKey,
     getOpenedFavFolderUrlParams,
     getSelectedFavoriteObj,
-    getSharedFavOwner,
+    getSharedFavKey,
     getSize,
     isDefaultFavGroup,
     normalizeFavoritePointsGroupName,
@@ -179,8 +179,14 @@ describe('the default group next to a group named favorites on load', () => {
 
 describe('an own and a shared group of one name', () => {
     const ownGroup = FavoritesManager.createGroup(favFile('food'));
-    const sharedGroup = FavoritesManager.createGroup({ ...favFile('food'), userid: 2, sharedWithMe: true });
-    const otherSharedGroup = FavoritesManager.createGroup({ ...favFile('food'), userid: 3, sharedWithMe: true });
+    const sharedFile = (userid) => ({
+        ...favFile('food'),
+        userid,
+        sharedWithMe: true,
+        details: { shareKey: `key-${userid}` },
+    });
+    const sharedGroup = FavoritesManager.createGroup(sharedFile(2));
+    const otherSharedGroup = FavoritesManager.createGroup(sharedFile(3));
 
     const ownData = { name: 'food', pointsGroups: { food: { color: '#10c0f0', points: [{}, {}] } }, wpts: [] };
     const sharedData = { name: 'food', pointsGroups: { food: { color: '#ff5020', points: [{}] } }, wpts: [] };
@@ -217,15 +223,17 @@ describe('an own and a shared group of one name', () => {
     });
 
     test('the folder link opens the group it was made for', () => {
-        const link = (group) => createFavFolderUrlParams(group.name, getSharedFavOwner(group.file));
+        const link = (group) => createFavFolderUrlParams(group.name, getSharedFavKey(group.file));
         const open = (groups, url) => findOpenedFavGroup(groups, new URLSearchParams(url));
         const groups = [ownGroup, sharedGroup, otherSharedGroup];
 
         expect(groups.map((group) => open(groups, link(group)))).toEqual(groups);
         expect(open([...groups].reverse(), link(ownGroup))).toBe(ownGroup);
-        // links of own groups stay as they were, a link to a shared group made before has no owner
+        // links of own groups stay as they were, a link to a shared group made before has no key
         expect(link(ownGroup)).toBe('?folder=food');
-        expect(link(sharedGroup)).toBe('?folder=food&owner=2');
+        expect(link(sharedGroup)).toBe('?folder=food&share=key-2');
+        // the owner's user id is never shown, even when the server sends no key
+        expect(getSharedFavKey({ ...favFile('food'), userid: 2, sharedWithMe: true })).toBeNull();
         expect(getOpenedFavFolderUrlParams(new URLSearchParams(link(sharedGroup)))).toBe(link(sharedGroup));
         expect(open([sharedGroup], link(ownGroup))).toBe(sharedGroup);
         // a group that is no longer shared is not replaced by the own one

@@ -5,7 +5,7 @@ import FavoritesManager, {
     FAVORITE_FILE_TYPE,
     createFavFolderUrlParams,
     getFavPointsGroupKey,
-    getSharedFavOwner,
+    getSharedFavKey,
     getSize,
 } from '../../manager/FavoritesManager';
 import styles from '../trackfavmenu.module.css';
@@ -69,7 +69,7 @@ export default function FavoriteGroup({ index, group, smartf = null, showDivider
                         navigate(
                             {
                                 pathname: MAIN_URL_WITH_SLASH + FAVORITES_URL,
-                                search: createFavFolderUrlParams(group.name, getSharedFavOwner(group.file)),
+                                search: createFavFolderUrlParams(group.name, getSharedFavKey(group.file)),
                                 hash: liveHash(),
                             },
                             { preventScrollReset: true }

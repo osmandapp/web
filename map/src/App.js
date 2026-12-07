@@ -176,7 +176,7 @@ const App = () => {
                                         element: <FavoritesMenu />,
                                         children: [
                                             {
-                                                path: INFO_MENU_URL + ':favgroup/:favname/:favowner?',
+                                                path: INFO_MENU_URL + ':favgroup/:favname/:favshare?',
                                                 element: <InformationBlock />,
                                             },
                                             {

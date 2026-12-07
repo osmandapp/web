@@ -18,7 +18,7 @@ import {
     OBJECT_SEARCH,
     OBJECT_TYPE_FAVORITE,
     FAVORITES_URL_PARAM_FOLDER,
-    FAVORITES_URL_PARAM_OWNER,
+    FAVORITES_URL_PARAM_SHARE,
 } from '../context/AppContext';
 import FavoriteHelper from '../infoblock/components/favorite/FavoriteHelper';
 import { getUniqFileId, MAIN_URL_WITH_SLASH, FAVORITES_URL } from './GlobalManager';
@@ -390,13 +390,13 @@ export function findFavGroupByFileName(groups, fileName) {
     return groups?.find((g) => g.file.folder === folder);
 }
 
-export function getSharedFavOwner(file) {
-    return file?.sharedWithMe ? String(file.userid) : null;
+export function getSharedFavKey(file) {
+    return file?.sharedWithMe ? (file.details?.shareKey ?? null) : null;
 }
 
-export function findFavGroup(groups, name, owner = null) {
-    const group = groups?.find((g) => g.name === name && getSharedFavOwner(g.file) === owner);
-    if (group || owner) {
+export function findFavGroup(groups, name, shareKey = null) {
+    const group = groups?.find((g) => g.name === name && getSharedFavKey(g.file) === shareKey);
+    if (group || shareKey) {
         return group;
     }
 
@@ -407,21 +407,21 @@ export function findOpenedFavGroup(groups, searchParams) {
     return findFavGroup(
         groups,
         searchParams.get(FAVORITES_URL_PARAM_FOLDER),
-        searchParams.get(FAVORITES_URL_PARAM_OWNER)
+        searchParams.get(FAVORITES_URL_PARAM_SHARE)
     );
 }
 
-export function createFavFolderUrlParams(name, owner) {
+export function createFavFolderUrlParams(name, shareKey) {
     return createUrlParams({
         [FAVORITES_URL_PARAM_FOLDER]: name,
-        ...(owner && { [FAVORITES_URL_PARAM_OWNER]: owner }),
+        ...(shareKey && { [FAVORITES_URL_PARAM_SHARE]: shareKey }),
     });
 }
 
 export function getOpenedFavFolderUrlParams(searchParams) {
     const name = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
 
-    return name ? createFavFolderUrlParams(name, searchParams.get(FAVORITES_URL_PARAM_OWNER)) : undefined;
+    return name ? createFavFolderUrlParams(name, searchParams.get(FAVORITES_URL_PARAM_SHARE)) : undefined;
 }
 
 export async function saveFavoriteGroup(data, groupName, ctx) {
@@ -989,7 +989,7 @@ export function resetFavoritesMenu(ctx) {
     ctx.setPageParams((prev) => {
         const params = new URLSearchParams(prev[OBJECT_TYPE_FAVORITE]);
         params.delete(FAVORITES_URL_PARAM_FOLDER);
-        params.delete(FAVORITES_URL_PARAM_OWNER);
+        params.delete(FAVORITES_URL_PARAM_SHARE);
 
         return { ...prev, [OBJECT_TYPE_FAVORITE]: params.size ? `?${params}` : '' };
     });

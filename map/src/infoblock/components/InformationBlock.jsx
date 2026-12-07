@@ -39,7 +39,7 @@ import ShareFile from '../../menu/share/ShareFile';
 import WptEditPanel from './favorite/WptEditPanel';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { encodeString } from '../../util/Utils';
-import { getSharedFavOwner } from '../../manager/FavoritesManager';
+import { getSharedFavKey } from '../../manager/FavoritesManager';
 import LoginContext from '../../context/LoginContext';
 import MapContext from '../../context/MapContext';
 import { useUpdateQueryParam } from '../../util/hooks/menu/useUpdateQueryParam';
@@ -220,11 +220,15 @@ export default function InformationBlock({
             const favGroup = ctx.selectedGpxFile.nameGroup;
             const fullName =
                 encodeURIComponent(encodeString(favGroup)) + '/' + encodeURIComponent(encodeString(favName));
-            const owner = getSharedFavOwner(ctx.selectedGpxFile.file);
+            const shareKey = getSharedFavKey(ctx.selectedGpxFile.file);
             navigate(
                 {
                     pathname:
-                        MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName + (owner ? `/${owner}` : ''),
+                        MAIN_URL_WITH_SLASH +
+                        FAVORITES_URL +
+                        INFO_MENU_URL +
+                        fullName +
+                        (shareKey ? `/${shareKey}` : ''),
                     search: ctx.selectedGpxFile.openedFolderUrlParams,
                     hash: globalThis.location.hash,
                 },

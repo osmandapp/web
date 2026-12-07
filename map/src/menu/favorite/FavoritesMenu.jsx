@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useMemo, useState } from 'react';
 import AppContext, {
     FAVORITES_URL_PARAM_FOLDER,
-    FAVORITES_URL_PARAM_OWNER,
+    FAVORITES_URL_PARAM_SHARE,
     OBJECT_TYPE_FAVORITE,
 } from '../../context/AppContext';
 import FavoriteGroup from './FavoriteGroup';
@@ -137,7 +137,7 @@ export default function FavoritesMenu() {
             updateQueryParam({
                 key: FAVORITES_URL_PARAM_FOLDER,
                 value: null,
-                removeKeys: [FAVORITES_URL_PARAM_OWNER],
+                removeKeys: [FAVORITES_URL_PARAM_SHARE],
             });
         }
     }, [isGroupMissing, location]);

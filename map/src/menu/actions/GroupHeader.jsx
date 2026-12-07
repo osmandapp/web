@@ -1,7 +1,7 @@
 import { IconButton, Tooltip } from '@mui/material';
 import CloudGpxUploader from '../../frame/util/CloudGpxUploader';
 import React, { useContext, useEffect, useState } from 'react';
-import AppContext, { FAVORITES_URL_PARAM_FOLDER, FAVORITES_URL_PARAM_OWNER } from '../../context/AppContext';
+import AppContext, { FAVORITES_URL_PARAM_FOLDER, FAVORITES_URL_PARAM_SHARE } from '../../context/AppContext';
 import { ReactComponent as ImportIcon } from '../../assets/icons/ic_action_folder_import_outlined.svg';
 import { ReactComponent as AddFolderIcon } from '../../assets/icons/ic_action_folder_add_outlined.svg';
 import { ReactComponent as AddTrackIcon } from '../../assets/icons/ic_action_track_add.svg';
@@ -67,7 +67,7 @@ export default function GroupHeader({
         updateQueryParam({
             key: FAVORITES_URL_PARAM_FOLDER,
             value: null,
-            removeKeys: [FAVORITES_URL_PARAM_OWNER],
+            removeKeys: [FAVORITES_URL_PARAM_SHARE],
             expectedLocation: MAIN_URL_WITH_SLASH + FAVORITES_URL,
             replace: false,
         });

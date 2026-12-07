@@ -178,7 +178,7 @@ export default function MainMenu({
 
     const [searchParams] = useSearchParams();
 
-    const { filename, favgroup, favname, favowner } = useParams();
+    const { filename, favgroup, favname, favshare } = useParams();
 
     const isAccountOpen = location.pathname.startsWith(MAIN_URL_WITH_SLASH + LOGIN_URL) && ltx.openLoginMenu;
     const openObjectByUrl = location.pathname.includes(INFO_MENU_URL) && isEmpty(ctx.selectedGpxFile);
@@ -295,7 +295,7 @@ export default function MainMenu({
                         }).then();
                     }
                 } else if (favgroup && favname && ctx.favorites?.groups) {
-                    const group = findFavGroup(ctx.favorites.groups, decodeString(favgroup), favowner);
+                    const group = findFavGroup(ctx.favorites.groups, decodeString(favgroup), favshare);
                     if (!group) return;
 
                     const mapObj = ctx.favorites.mapObjs[group.id];
