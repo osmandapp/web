@@ -81,6 +81,7 @@ OsmAnd Plugins may augment these Feature groups: **Layers**, **Widgets**, **Cont
 |[Parking position](#parking-position) | [Context menu](../plugins/parking.md#set-a-spot), [Widget](../plugins/parking.md#parking-widget) |
 |[OpenStreetMap editing](#openstreetmap-editing)| [Map layer](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Map layer](../plugins/mapillary.md#map-layer), [Context menu](../plugins/mapillary.md#map-context-menu) , [Widget](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Map layer](../plugins/panoramax.md#map-layer) |
 |[External Sensors](#external-sensors) | [Widget](../plugins/external-sensors.md#widgets) |
 |[Vehicle Metrics](#vehicle-metrics)  | [Custom Settings](../plugins/vehicle-metrics#scanner-settings), [Widget](../plugins/vehicle-metrics#widgets) |
 |[Astronomy](#astronomy)  | [Screen](../plugins/astronomy.md#star-map-screen), [Context Menu](../plugins/astronomy.md#context-menu) |
@@ -184,6 +185,10 @@ The OpenStreetMap editing plugin allows you to contribute to OpenStreetMap, a gl
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 See street-level views of your routes or places of interest, provided by [Mapillary](https://www.mapillary.com/) (an internet connection is required).  
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Explore street-level photos from [Panoramax](https://panoramax.xyz/), a federated platform of openly licensed imagery, and see where photos have already been taken (an internet connection is required).  
 
 ### [External Sensors](./external-sensors.md) {#external-sensors}
 
