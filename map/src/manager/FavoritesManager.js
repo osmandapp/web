@@ -391,7 +391,7 @@ export function findFavGroupByFileName(groups, fileName) {
 }
 
 export function getSharedFavKey(file) {
-    return file?.sharedWithMe ? (file.details?.shareKey ?? null) : null;
+    return file?.details?.shareKey ?? null;
 }
 
 export function findFavGroup(groups, name, shareKey = null) {
