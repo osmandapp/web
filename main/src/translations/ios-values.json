@@ -4438,7 +4438,10 @@
   "panels_layout_wide": "Wide",
   "panels_layout_compact": "Compact",
   "copy_from_portrait_layout": "Copy from Portrait layout",
-  "copy_from_landscape_layout": "Copy from Landscape layout"
+  "copy_from_landscape_layout": "Copy from Landscape layout",
+  "unfolded_screen": "Unfolded screen",
+  "unfolded_screen_held_upright": "Held upright",
+  "unfolded_screen_held_sideways": "Held sideways"  
 
 
 

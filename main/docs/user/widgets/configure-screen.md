@@ -614,6 +614,13 @@ When **<Translate ios="true" ids="screen_elements"/>** is set to **<Translate io
 
 Only the widget list is copied, and the operation applies within the same profile.
 
+On iPhone Duo, the **<Translate ios="true" ids="unfolded_screen"/>** setting in *<Translate ios="true" ids="layer_map_appearance"/>* defines whether the **<Translate ios="true" ids="map_orientation_portrait"/>** or **<Translate ios="true" ids="map_orientation_landscape"/>** layout is used when the device is unfolded. The setting is saved separately for each profile. When the device is folded, the layout follows the screen orientation as usual.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – the Portrait layout is always used on the unfolded screen.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – the Landscape layout is used when the device is held upright, and the Portrait layout when it is held sideways.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – the Portrait layout is used when the device is held upright, and the Landscape layout when it is held sideways.
+- **<Translate ios="true" ids="shared_string_always"/>** – the Landscape layout is always used on the unfolded screen. This option is selected by default.
+
 </TabItem>
 
 </Tabs>
