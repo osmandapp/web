@@ -11162,6 +11162,7 @@
   "open_panoramax": "Open Panoramax",
   "panoramax_image": "Panoramax image",
   "panoramax_no_internet_desc": "Photos from Panoramax are only available online.",
+  "cloud_file_name_too_long": "File name is too long for this device, rename it in OsmAnd Cloud",
   "cast_shadows": "Shadows",
   "sun_light_live": "Live",
   "terrain_shadows": "Terrain shadows",
