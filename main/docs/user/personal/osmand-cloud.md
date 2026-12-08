@@ -193,6 +193,8 @@ Go to: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osm
 
 **Sync now** combines the *Upload all* and *Download all* buttons in the Changes menu, in the [Local and Cloud](#local-and-cloud) sections. **Conflicts** are not synchronized in this way.
 
+**Note:** If the name of a file in OsmAnd Cloud is too long for your device, this file is not downloaded, and the rest of your data is synced as usual. When you sync manually, OsmAnd shows the message *<Translate android="true" ids="cloud_file_name_too_long"/>*. To download the file, rename it in OsmAnd Cloud, for example, on the [OsmAnd website](../web/web-tracks.md).
+
 <!--
 #### Syncing GPX Collections {#syncing-gpx-collections}
 
