@@ -227,7 +227,7 @@ The *Speed range* is not available for profiles with straight line routing, for 
 
 The *Estimated arrival time* settings define how OsmAnd calculates the arrival time during navigation.
 
-- **Adapt to my speed** — off by default. When the setting is off, the arrival time comes from the expected speed on each road of the route. When it is on, OsmAnd divides the remaining distance by your average speed over the selected *Interval*. Only movement during navigation is counted, stops are skipped. Right after the navigation starts, the arrival time combines the route estimate with your average speed until you have been moving for the whole *Interval*.
+- **Adapt to my speed** — off by default. When the setting is off, the arrival time comes from the expected speed on each road of the route. When it is on, OsmAnd divides the remaining distance by your average speed over the selected *Interval*. Only movement during navigation is counted, stops are skipped. Right after the navigation starts, the arrival time combines the route estimate with your average speed until you have been moving for the whole *Interval* or for 15 minutes, whichever is shorter.
 - **Interval** — the period over which your average speed is measured, from 15 seconds to 60 minutes. The default value is 15 minutes. The setting is available when *Adapt to my speed* is on.
 
 The adapted arrival time is shown in the [*Time to destination*](../../widgets/nav-widgets.md#time-to-destination) and [*Time to intermediate*](../../widgets/nav-widgets.md#time-to-intermediate) widgets, in the navigation notification, and in [Android Auto](../auto-car.md). Time to the next turn and voice prompts are not affected.

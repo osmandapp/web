@@ -79,6 +79,8 @@ Here you can see a list of all purchases associated with your email:
 - One-time products (e.g. Maps+ or special editions).
 - Subscriptions that renew monthly or annually.
 
+One-time products that are no longer valid, for example refunded purchases, and subscriptions that expired more than a month ago are not shown in the list.
+
 For each item the list shows:
 - Product name and icon.
 - Type – monthly subscription, annual subscription or one-time payment.

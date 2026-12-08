@@ -238,7 +238,7 @@ OsmAnd allows you to search for points displayed on a map on your device's scree
 
 - Use [one of the ways](#how-to-use) to get to the Search tool.
 - Start typing the name or address into the search box.
-- A box with the *Show on map* button will appear below the search input field. On Android, the *Show on map* Floating Action Button (FAB) appears at the bottom of the search results screen.
+- A box with the *Show on map* button will appear below the search input field. On Android, the *Show on map* Floating Action Button (FAB) appears at the bottom of the search results screen when the results include at least one street, POI, or other map object. If the results contain only categories, coordinates, Favorites, or search suggestions, the button is hidden.
 - Tap this button to go to the map.
 - You can continue typing your query at the top of the screen.
 
