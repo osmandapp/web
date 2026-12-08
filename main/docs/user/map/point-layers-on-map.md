@@ -211,6 +211,12 @@ Go to: *<Translate ios="true" ids="shared_string_menu,configure_map,street_level
 
 Requires [Mapillary plugin](../plugins/mapillary.md).
 
+On Android, street-level imagery from [Panoramax](../plugins/panoramax.md) is displayed as purple lines and photo points. You can [filter](../plugins/panoramax.md#data-filtering) the photos by contributor, date, or type. To open a photo, tap a photo point.
+
+Go to: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+Requires [Panoramax plugin](../plugins/panoramax.md).
+
 
 ## * Parking Point {#-parking-point}
 

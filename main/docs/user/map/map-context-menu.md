@@ -403,7 +403,7 @@ OpenStreetMap link provides direct link to the OpenStreetMap object where you ca
 
 </Tabs>
 
-When you tap a Popular Place on map, the **Online Photos** section in the *POIs context menu* displays image previews sourced from [Wikipedia](https://www.wikipedia.org/) and [Wikimedia Commons](https://www.wikimedia.org/). If a POI has a [Mapillary](../plugins/mapillary.md) image linked in OpenStreetMap (the `mapillary` tag), this image is shown first in the **Online Photos** section. The Mapillary plugin does not need to be enabled.
+When you tap a Popular Place on map, the **Online Photos** section in the *POIs context menu* displays image previews sourced from [Wikipedia](https://www.wikipedia.org/) and [Wikimedia Commons](https://www.wikimedia.org/). If a POI has a [Mapillary](../plugins/mapillary.md) image linked in OpenStreetMap (the `mapillary` tag), this image is shown first in the **Online Photos** section. The Mapillary plugin does not need to be enabled. On Android, photos linked with the [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) tag come next, before Wikimedia photos. The [Panoramax plugin](../plugins/panoramax.md) does not need to be enabled either.
 
 Tapping a photo opens the **Gallery** view, where you can:
 
@@ -444,6 +444,10 @@ You can:
 - Tap the **Add Photos** button to contribute your own photos to the Mapillary platform.
 
 > *Learn more about how to activate and use this feature in the [Mapillary plugin guide](../plugins/mapillary.md).*
+
+On Android, you can also view street-level imagery from [Panoramax](https://panoramax.xyz/), an openly licensed photo platform. Its photo sequences appear on the map as a separate layer, and tapping a photo point opens the photo above the map.
+
+> *Learn more in the [Panoramax plugin guide](../plugins/panoramax.md).*
 
 
 ### * Audio/Video Note {#-audiovideo-note}
