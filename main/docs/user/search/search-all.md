@@ -198,6 +198,7 @@ With Spatial Search, you can:
 - Find areas, such as administrative boundaries. They appear in the results with the *<Translate android="true" ids="city_type_boundary"/>* type.
 - See Wikipedia articles and addresses with the same name as separate results.
 - Find places by a property that several POI types share, such as a medical speciality. For example, the `Paediatrics` row lists the types that have this speciality (*Hospital, Doctors…*). Tap it to see all places with this speciality, including doctors, clinics, and hospitals.
+- Get a corrected query when a word has a typo. If a word of four or more letters has one missing, extra, wrong, or swapped letter, a row with the corrected query and an orange search icon appears in the results. Tap it to search for the corrected query. For example, `dersden` suggests `dresden`.
 
 While you are typing a word, the search results show matching POI categories as rows and places with matching names. Places of a category appear in the results after you type a word of the category name in full. For example, `ca` shows category rows and matching names, and `cafe` lists cafés.
 
