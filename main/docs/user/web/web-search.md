@@ -64,7 +64,7 @@ The **POI Context Menu** displays key information about the selected place and p
 - **Name and icon** — shows the POI name and its icon.
 - **Distance and direction** — shows the distance and direction to the POI.
 - **Location** — displays the POI coordinates.
-- **Opening hours** — shows the parsed opening hours from [OSM data](https://wiki.openstreetmap.org/wiki/Key:opening_hours). The current status is displayed dynamically depending on the current time (for example, *Open now*, *Closed*, or *Opens at 10:00*), and the full schedule is shown below.
+- **Opening hours** — shows the parsed opening hours from [OSM data](https://wiki.openstreetmap.org/wiki/Key:opening_hours). The current status and all times are shown in the local time of the place, regardless of your browser's time zone. The status is updated each time you open the POI Context Menu (for example, `Open until 19:00`, `Opens at 14:00`, or `Opens tomorrow at 08:30`), and the full schedule is shown below.
 - **Description** — provides additional information about the POI when available (for example, from Wikipedia).
 - **Online photos** — shows Wikimedia photos related to the POI when available. Select Show all to open the Photo Gallery. Select a photo to open it in the gallery (Open photo mode).
 - **Object data** — additional POI information, including OSM tags and other details such as contacts, social links, Wikipedia and Wikivoyage links, descriptions, and inscriptions (when available).
