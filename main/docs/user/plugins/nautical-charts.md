@@ -169,7 +169,7 @@ Nautical map can be included in any profile. However, it is most valuable in the
 
 ## Nautical Map Style {#nautical-map-style}
 
-The Nautical plugin in OsmAnd extends the vector layer map styles with the Nautical map style. It allows you to display map data according to Nautical map rules, for example: yellow areas for land and shoals, light blue areas for shallow waters, etc. For more information, see [Map legend](../../user/map-legend/nautical-map.md).  
+The Nautical plugin in OsmAnd extends the vector layer map styles with the Nautical map style. It allows you to display map data according to Nautical map rules, for example: yellow areas for land and shoals, light blue areas for shallow waters, light green areas with the "NR" pattern for [nature reserves](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve), etc. For more information, see [Map legend](../../user/map-legend/nautical-map.md).  
 
 
 ### Seabed Detail {#seabed-detail}
