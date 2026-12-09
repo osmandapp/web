@@ -23,6 +23,7 @@ import SearchLayer from './layers/SearchLayer';
 import MapStateLayer from './layers/MapStateLayer';
 import HeightmapLayer from './layers/HeightmapLayer';
 import TravelLayer from './layers/TravelLayer';
+import MvtRouteLayer from './layers/MvtRouteLayer';
 import HeatmapLayer from './layers/HeatmapLayer';
 import ShareFileLayer from './layers/ShareFileLayer';
 import TrackAnalyzerLayer from './layers/TrackAnalyzerLayer';
@@ -228,6 +229,7 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
                 <TrackAnalyzerLayer />
                 <ShareFileLayer />
                 <TravelLayer />
+                <MvtRouteLayer />
                 <HeatmapLayer />
                 <FavoriteLayer />
                 <WeatherLayer />

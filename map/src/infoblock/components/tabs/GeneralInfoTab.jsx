@@ -132,7 +132,8 @@ export default function GeneralInfoTab() {
                     <Box className={styles.travelBlock}>
                         <ThickDivider mt={'8px'} mb={'0px'} />
                         <TravelTrackInfo />
-                        <TravelTrackReview />
+                        {/* OSM route from the vector map: no travel reviews */}
+                        {!ctx.selectedGpxFile?.osmRoute && <TravelTrackReview />}
                     </Box>
                 )}
             </Box>
