@@ -265,7 +265,7 @@ const CloudTrackLayer = () => {
 
     // control zoom-fit for cloud tracks
     useEffect(() => {
-        if (ctxTrack?.gpx && (isCloudTrack(ctx) || ctxTrack.sharedWithMe)) {
+        if (ctxTrack?.gpx && (isCloudTrack(ctx) || isShareTrack(ctx))) {
             if (ctxTrack.zoom) {
                 panToTrack({ map, layer: ctxTrack.gpx, mtx });
                 ctx.setSelectedGpxFile((o) => ({ ...o, zoom: false }));

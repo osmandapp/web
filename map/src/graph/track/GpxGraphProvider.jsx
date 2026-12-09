@@ -12,6 +12,7 @@ import { trackProfile } from '../model/profile';
 import { computeSlopes } from '../model/slopes';
 import { roadAttributeCharts, roadAttributeRuns } from './roadAttributes';
 import { useGraphUnits } from '../../util/hooks/useGraphUnits';
+import { visibleCacheName } from '../../menu/visibletracks/VisibleTracks';
 
 const DEFAULT_VISIBILITY = { [ELEVATION]: true, [ELEVATION_SRTM]: true, [SPEED]: false, [SLOPE]: false };
 const KEPT_FOR_ANOTHER_TRACK = [SPEED, SLOPE];
@@ -22,7 +23,7 @@ const GpxGraphProvider = ({ width }) => {
     const units = useGraphUnits();
 
     const [data, setData] = useState(null);
-    const [choices, setChoices] = useState({ trackName: null, values: {} });
+    const [choices, setChoices] = useState({ trackKey: null, values: {} });
     const [roadPoints, setRoadPoints] = useState(null);
     const [routeTypes, setRouteTypes] = useState(null);
 
@@ -56,9 +57,10 @@ const GpxGraphProvider = ({ width }) => {
         if (pointsChanged || !isEqual(available, data?.available)) {
             setData({ track, points, available });
         }
-        if (ctx.selectedGpxFile.name !== choices.trackName) {
+        const trackKey = visibleCacheName(ctx.selectedGpxFile, ctx.selectedGpxFile.sharedWithMe);
+        if (trackKey !== choices.trackKey) {
             setChoices((prev) => ({
-                trackName: ctx.selectedGpxFile.name,
+                trackKey,
                 values: pointsChanged ? pick(prev.values, KEPT_FOR_ANOTHER_TRACK) : prev.values,
             }));
         }

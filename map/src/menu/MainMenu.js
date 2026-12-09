@@ -271,10 +271,9 @@ export default function MainMenu({
             if (isEmpty(ctx.selectedGpxFile)) {
                 if (filename) {
                     const decodeFilename = decodeString(filename);
+                    const sharedTrack = ctx.shareWithMeFiles?.tracks?.[decodeFilename];
                     const file = trackshare
-                        ? Object.values(ctx.shareWithMeFiles?.tracks ?? {}).find(
-                              (track) => track.name === decodeFilename && getShareKey(track) === trackshare
-                          )
+                        ? getShareKey(sharedTrack) === trackshare && sharedTrack
                         : ctx.listFiles.uniqueFiles.find((file) => file.name === decodeFilename);
                     if (!file) {
                         return;
@@ -296,8 +295,6 @@ export default function MainMenu({
                             smartf: getTrackSmartf(file),
                             file: fileWithMapObj,
                             ctx,
-                            fileStorage: ctx.gpxFiles,
-                            setFileStorage: ctx.setGpxFiles,
                             recentSaver,
                             setLoading: setTrackUrlOpenLoading,
                         }).then();
@@ -768,10 +765,9 @@ export default function MainMenu({
                     showOnMap: true,
                     showInfo: true,
                     zoomToTrack: true,
+                    smartf: getTrackSmartf(ctx.selectedCloudTrackObj),
                     file: ctx.selectedCloudTrackObj,
                     ctx,
-                    fileStorage: ctx.gpxFiles,
-                    setFileStorage: ctx.setGpxFiles,
                     recentSaver,
                 }).then();
             }

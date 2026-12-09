@@ -35,7 +35,7 @@ export function getCountVisibleTracks(visibleTracks) {
 }
 
 // shared files are always kept in the visible cache with the SHARE_TYPE prefix
-function visibleCacheName(file, shared) {
+export function visibleCacheName(file, shared) {
     return shared ? VISIBLE_SHARE_MARKER + file.name : file.name;
 }
 

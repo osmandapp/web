@@ -28,8 +28,14 @@ export function createPointsGroups({ hidden = false } = {}) {
     };
 }
 
-export function createTrack({ name, pointsGroups = createPointsGroups(), info = undefined, tracks = undefined } = {}) {
-    return { name, pointsGroups, info, tracks };
+export function createTrack({
+    name,
+    pointsGroups = createPointsGroups(),
+    info = undefined,
+    tracks = undefined,
+    wpts = undefined,
+} = {}) {
+    return { name, pointsGroups, info, tracks, wpts };
 }
 
 export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {} } = {}) {

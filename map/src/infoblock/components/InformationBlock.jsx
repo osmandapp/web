@@ -6,6 +6,7 @@ import AppContext, {
     OBJECT_TYPE_WEATHER,
     isTrack,
     isCloudTrack,
+    isShareTrack,
     isTravelTrack,
     isTrackAnalyzer,
     OBJECT_TYPE_STOP,
@@ -17,13 +18,16 @@ import React, { useState, useContext, useEffect, useCallback } from 'react';
 import TrackTabList, { TRACK_TAB_IDS } from './tabs/TrackTabList';
 import TrackContextMenu from './track/TrackContextMenu';
 import isEmpty from 'lodash-es/isEmpty';
-import { hasSegmentTurns, findGroupByName, createTrackInfoUrl } from '../../manager/track/TracksManager';
+import { hasSegmentTurns, findGroupByName, createTrackInfoUrl, isSameTrack } from '../../manager/track/TracksManager';
+import { closeTrack } from '../../manager/track/DeleteTrackManager';
 import {
     createInfoMenuUrl,
     FAVORITES_URL,
     FAVOURITES,
+    getFileStorage,
     getShareKey,
-    INFO_MENU_URL,
+    getTrackSmartf,
+    GPX,
     MAIN_URL_WITH_SLASH,
     MENU_INFO_CLOSE_SIZE,
     MENU_INFO_OPEN_SIZE,
@@ -133,13 +137,13 @@ export default function InformationBlock({
             if (showTrackContextMenu && trackName) {
                 navigate(
                     {
-                        pathname: createTrackInfoUrl(trackName),
+                        pathname: createTrackInfoUrl(trackName, trackShareKey),
                         hash: window.location.hash,
                     },
                     { replace: true }
                 );
             } else {
-                setTrackName(null);
+                setUrlTrack(null);
                 navigate(MAIN_URL_WITH_SLASH + trackType);
             }
         }
@@ -160,7 +164,7 @@ export default function InformationBlock({
             ctx.setTrackRange(null);
             setHistoryClears((count) => count + 1);
             if (!ctx.currentObjectType) {
-                setTrackName(null);
+                setUrlTrack(null);
                 hideTrackFromMapIfNotVisible(ctx.selectedGpxFile);
                 if (!isEmpty(ctx.selectedGpxFile)) {
                     ctx.setSelectedGpxFile({});
@@ -201,7 +205,7 @@ export default function InformationBlock({
     useEffect(() => {
         const name = ctx.selectedGpxFile?.name;
         if (trackName && name && name !== trackName && !ctx.shareFile && isCloudTrack(ctx)) {
-            setTrackName(name);
+            setUrlTrack(name, getShareKey(ctx.selectedGpxFile));
         }
     }, [ctx.selectedGpxFile?.name]);
 
@@ -264,10 +268,9 @@ export default function InformationBlock({
                 } else if (showTrackContextMenu) {
                     // finally assume that default selectedGpxFile is a track
                     tObj = new TrackTabList().create(ctx, setShowInfoBlock);
-                    if (isCloudTrack(ctx) || ctx.selectedGpxFile.sharedWithMe) {
+                    if (isCloudTrack(ctx) || isShareTrack(ctx)) {
                         // set track identification for URL
-                        setTrackName(ctx.selectedGpxFile.name);
-                        setTrackShareKey(getShareKey(ctx.selectedGpxFile));
+                        setUrlTrack(ctx.selectedGpxFile.name, getShareKey(ctx.selectedGpxFile));
                         setTrackType(TRACKS_URL);
                         setOpenWptDetails(false);
                     }
@@ -302,20 +305,12 @@ export default function InformationBlock({
             }
             const name = ctx.shareFile.mainFile.name;
             const typeUrl = ctx.shareFile.mainFile.type === FAVOURITES ? FAVORITES_URL : TRACKS_URL;
-            setTrackName(name);
+            setUrlTrack(name);
             setTrackType(typeUrl);
 
-            navigate(
-                MAIN_URL_WITH_SLASH +
-                    typeUrl +
-                    INFO_MENU_URL +
-                    encodeURIComponent(encodeString(name)) +
-                    '/' +
-                    SHARE_MENU_URL,
-                {
-                    replace: true,
-                }
-            );
+            navigate(createInfoMenuUrl(typeUrl, encodeURIComponent(encodeString(name)) + '/' + SHARE_MENU_URL), {
+                replace: true,
+            });
         } else {
             setOpenShareFileMenu(false);
         }
@@ -340,29 +335,24 @@ export default function InformationBlock({
         }
     }, [openWptTab]);
 
+    function setUrlTrack(name, shareKey = null) {
+        setTrackName(name);
+        setTrackShareKey(shareKey);
+    }
+
     function hideTrackFromMapIfNotVisible(track) {
         if (!isEmpty(track) && !isVisibleTrack(track)) {
-            if (!track.sharedWithMe && !isEmpty(ctx.gpxFiles) && ctx.gpxFiles[track.name]) {
-                ctx.mutateGpxFiles((o) => (o[track.name].url = null));
-            }
-            // remove share file from visible tracks
-            if (track.sharedWithMe && ctx.shareWithMeFiles?.tracks[track.name]) {
-                ctx.setShareWithMeFiles({
-                    ...ctx.shareWithMeFiles,
-                    tracks: {
-                        ...ctx.shareWithMeFiles.tracks,
-                        [track.name]: {
-                            ...ctx.shareWithMeFiles.tracks[track.name],
-                            url: null,
-                        },
-                    },
-                });
+            const smartf = getTrackSmartf(track);
+            const file = getFileStorage({ ctx, smartf, type: GPX })?.[track.name];
+            // hide the track in its own storage: the own tracks or the shared files
+            if (file) {
+                closeTrack(ctx, file, smartf);
             }
         }
     }
 
     function clearStateIfObjChange() {
-        if (prevTrack && prevTrack.name !== ctx.selectedGpxFile.name) {
+        if (prevTrack && !isSameTrack(prevTrack, ctx.selectedGpxFile)) {
             setHistoryClears((count) => count + 1);
         }
     }
@@ -399,7 +389,7 @@ export default function InformationBlock({
         }
         if (ctx.selectedGpxFile.mapObj) {
             closeMapObjectMenu();
-        } else if (isCloudTrack(ctx) || ctx.selectedGpxFile.sharedWithMe) {
+        } else if (isCloudTrack(ctx) || isShareTrack(ctx)) {
             closeCloudTrack({ fromSearch: isTrackFromSearch(ctx) });
         } else if (isLocalTrack(ctx)) {
             if (!isEmpty(ctx.selectedGpxFile)) {
@@ -458,7 +448,7 @@ export default function InformationBlock({
         if (!isEmpty(ctx.selectedGpxFile)) {
             ctx.setSelectedGpxFile({});
         }
-        setTrackName(null);
+        setUrlTrack(null);
         setSavePrevState(true);
         ctx.setSelectedCloudTrackObj(null);
 
