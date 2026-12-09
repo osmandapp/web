@@ -86,6 +86,7 @@ describe('deleteTrack: a favorites group shared with me', () => {
     const favFile = (file) => ({ name: 'favorites-food.gpx', type: FAVORITE_FILE_TYPE, ...file });
     const ownGroup = FavoritesManager.createGroup(favFile({ userid: 1 }));
     const sharedGroup = FavoritesManager.createGroup(favFile({ userid: 2, sharedWithMe: true }));
+    const sharedRun = { name: 'Run.gpx', url: 'http://run', sharedWithMe: true };
 
     async function remove({ ok }) {
         apiPost.mockResolvedValue({ ok });
@@ -94,23 +95,27 @@ describe('deleteTrack: a favorites group shared with me', () => {
             groups: [ownGroup, sharedGroup],
             mapObjs: { [ownGroup.id]: { name: 'own' }, [sharedGroup.id]: { name: 'shared' } },
         };
+        ctx.shareWithMeFiles = { tracks: { 'Run.gpx': sharedRun } };
         await deleteTrack({ file: sharedGroup.file, ctx, ltx: LOGGED_IN, shared: true, type: FAVORITE_FILE_TYPE });
 
         return ctx;
     }
 
     test('it leaves the menu and the map, the own group of the same file name and the shared tracks stay', async () => {
-        const { favorites, setShareWithMeFiles } = await remove({ ok: true });
+        const { favorites, shareWithMeFiles } = await remove({ ok: true });
 
         expect(favorites).toEqual({ groups: [ownGroup], mapObjs: { [ownGroup.id]: { name: 'own' } } });
-        expect(setShareWithMeFiles).not.toHaveBeenCalled();
+        expect(shareWithMeFiles).toEqual({ tracks: { 'Run.gpx': sharedRun } });
     });
 
     test('it stays when the server did not remove it', async () => {
         const { favorites, setTrackErrorMsg } = await remove({ ok: false });
 
         expect(favorites.groups).toEqual([ownGroup, sharedGroup]);
-        expect(setTrackErrorMsg).toHaveBeenCalled();
+        expect(setTrackErrorMsg).toHaveBeenCalledWith({
+            title: 'Delete error',
+            msg: 'We could not delete the file. Please try again later.',
+        });
     });
 });
 
@@ -251,10 +256,11 @@ describe('deleteTracksFromMap', () => {
         const ownRun = { name: 'Run.gpx', url: 'http://run' };
         const sharedRun = { ...ownRun, sharedWithMe: true };
         ctx.selectedGpxFile = ownRun;
+        ctx.shareWithMeFiles = { tracks: { 'Run.gpx': sharedRun } };
 
         deleteTracksFromMap(ctx, [sharedRun]);
 
-        expect(ctx.setShareWithMeFiles).toHaveBeenCalled();
+        expect(ctx.shareWithMeFiles.tracks['Run.gpx'].url).toBeNull();
         expect(ctx.currentObjectType).toBe(OBJECT_TYPE_CLOUD_TRACK);
     });
 

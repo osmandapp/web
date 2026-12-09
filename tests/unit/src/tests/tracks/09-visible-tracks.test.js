@@ -145,7 +145,6 @@ describe('an own and a shared track of one name', () => {
         const shared = { name: 'run.gpx', url: 'shared', sharedWithMe: true };
         const ctx = createCtx({ track: {}, gpxFiles: { 'run.gpx': own } });
         ctx.shareWithMeFiles = { tracks: { 'run.gpx': shared } };
-        ctx.setShareWithMeFiles = jest.fn((update) => (ctx.shareWithMeFiles = update(ctx.shareWithMeFiles)));
         ctx.visibleTracks = { old: [], new: [own, shared] };
         ctx.setGpxLoading = jest.fn();
 
@@ -159,7 +158,6 @@ describe('an own and a shared track of one name', () => {
     test('the shared track is not drawn with the appearance of the own one', async () => {
         const ownInfo = createInfoFile({ name: 'run.gpx', data: { color: '#ff0000' } });
         const ctx = createCtx({ track: {}, uniqueFiles: [ownInfo] });
-        ctx.shareWithMeFiles = { tracks: {} };
         const points = [
             { lat: 50, lng: 30 },
             { lat: 50.01, lng: 30 },
