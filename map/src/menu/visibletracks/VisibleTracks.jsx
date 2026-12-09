@@ -41,7 +41,7 @@ export function visibleCacheName(file, shared) {
 
 export function isVisibleTrack(file) {
     const savedVisible = JSON.parse(localStorage.getItem(TRACK_VISIBLE_FLAG));
-    return !!savedVisible?.open?.includes(visibleCacheName(file, file.sharedWithMe));
+    return !!savedVisible?.open?.includes(getTrackKey(file));
 }
 
 export function updateVisibleCache({ visible, file, smartf = null }) {

@@ -35,6 +35,7 @@ import {
     SHARE_MENU_URL,
     TRACKS_URL,
     liveHash,
+    updateFileStorage,
 } from '../../manager/GlobalManager';
 import { isTrackFromSearch, navigateBackToSearchResults } from '../../manager/SearchManager';
 import { isVisibleTrack } from '../../menu/visibletracks/VisibleTracks';
@@ -344,7 +345,7 @@ export default function InformationBlock({
         if (!isEmpty(track) && !isVisibleTrack(track)) {
             const smartf = getTrackSmartf(track);
             const file = getFileStorage({ ctx, smartf, type: GPX })?.[track.name];
-            // remove share file from visible tracks
+            // take the track off the map, own or shared
             if (file) {
                 closeTrack(ctx, file, smartf);
             }
@@ -407,8 +408,10 @@ export default function InformationBlock({
 
     function closeMapObjectMenu() {
         ctx.setCloseMapObj(true);
-        if (!isShareTrack(ctx) && !isEmpty(ctx.gpxFiles) && ctx.gpxFiles[ctx.selectedGpxFile.name]) {
-            ctx.mutateGpxFiles((o) => (o[ctx.selectedGpxFile.name].mapObj = null));
+        const smartf = getTrackSmartf(ctx.selectedGpxFile);
+        const file = getFileStorage({ ctx, smartf, type: GPX })?.[ctx.selectedGpxFile.name];
+        if (file) {
+            updateFileStorage({ ctx, smartf, type: GPX, file: { ...file, mapObj: null } });
         }
     }
 

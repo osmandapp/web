@@ -145,7 +145,7 @@ export function getFileName(currentFile) {
 }
 
 export function isSameTrack(track, otherTrack) {
-    return track?.name === otherTrack?.name && !!track?.sharedWithMe === !!otherTrack?.sharedWithMe;
+    return !!track && !!otherTrack && getTrackKey(track) === getTrackKey(otherTrack);
 }
 
 export function getTrackKey(track) {
