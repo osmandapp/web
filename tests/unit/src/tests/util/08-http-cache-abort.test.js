@@ -1,4 +1,4 @@
-import { apiGet } from '@httpapi';
+import { apiGet, apiPost, clearApiCache } from '@httpapi';
 
 const SEARCH_URL = 'https://api.test/search/search';
 const ABORT_KEY = 'searchByWord';
@@ -133,4 +133,23 @@ test('a cached answer expires after inactivity, a url or a given key keeps only 
     expect(global.fetch).toHaveBeenCalledTimes(3);
     await route('a');
     expect(global.fetch).toHaveBeenCalledTimes(4);
+});
+
+test('a cleared cache of a url asks the server again, the answers of other urls stay', async () => {
+    global.fetch = jest.fn((url) => Promise.resolve(jsonResponse({ url })));
+    const analyze = (point) => apiPost('https://api.test/mapapi/get-tracks-by-seg', { point }, { apiCache: true });
+    const other = () => apiGet('https://api.test/mapapi/other', { apiCache: true });
+
+    await analyze('a');
+    await analyze('b');
+    await other();
+    await analyze('a');
+    await other();
+    expect(global.fetch).toHaveBeenCalledTimes(3);
+
+    clearApiCache('https://api.test/mapapi/get-tracks-by-seg');
+    await analyze('a');
+    await analyze('b');
+    await other();
+    expect(global.fetch).toHaveBeenCalledTimes(5);
 });

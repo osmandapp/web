@@ -1,6 +1,6 @@
 import { AppBar, Box, CircularProgress, Grid, IconButton, Toolbar, Tooltip, Typography } from '@mui/material';
 import React, { useContext, useEffect, useRef, useState } from 'react';
-import AppContext from '../../context/AppContext';
+import AppContext, { isTrackAnalyzer } from '../../context/AppContext';
 import CloseIcon from '@mui/icons-material/Close';
 import { ReactComponent as FilterIcon } from '../../assets/icons/ic_action_filter.svg';
 import { ReactComponent as DesertIcon } from '../../assets/icons/ic_action_desert.svg';
@@ -13,7 +13,7 @@ import TrackAnalyzerTips from './TrackAnalyzerTips';
 import { closeHeader } from '../actions/HeaderHelper';
 import headerStyles from '../trackfavmenu.module.css';
 import { useTranslation } from 'react-i18next';
-import { apiPost } from '../../util/HttpApi';
+import { apiPost, clearApiCache } from '../../util/HttpApi';
 import { quickNaNfix } from '../../util/Utils';
 import { getPointsForAnalysis } from './util/PointsManager';
 import TrackSegmentStat, { getAltitudeStats, getOtherStats, getSpeedStats } from './TrackSegmentStat';
@@ -31,6 +31,7 @@ import { START_POINT, FINISH_POINT } from '../../map/markers/trackPointMarkerFac
 export const ALL_GROUP_MARKER = '_all_';
 export const MAIN_BLOCK_SIZE = 340;
 const SELECTED_FILTERS = 'selectedSegmentFilters';
+const TRACKS_BY_SEGMENT_URL = `${process.env.REACT_APP_USER_API_SITE}/mapapi/get-tracks-by-seg`;
 
 export default function TrackAnalyzerMenu() {
     const ctx = useContext(AppContext);
@@ -50,6 +51,7 @@ export default function TrackAnalyzerMenu() {
     const [processing, setProcessing] = useState(false);
     const [showProcessing, setShowProcessing] = useState(false);
     const [emptySegResult, setEmptySegResult] = useState(false);
+    const [filesForAnalysis, setFilesForAnalysis] = useState(null);
 
     const [openFiltersDialog, setOpenFiltersDialog] = useState(false);
 
@@ -147,6 +149,16 @@ export default function TrackAnalyzerMenu() {
         }
     }, [startPoint, finishPoint]);
 
+    useEffect(() => {
+        clearApiCache(TRACKS_BY_SEGMENT_URL);
+    }, [ctx.listFiles]);
+
+    useEffect(() => {
+        if (isTrackAnalyzer(ctx)) {
+            setFilesForAnalysis(ctx.listFiles);
+        }
+    }, [ctx.listFiles, ctx.currentObjectType]);
+
     function isAnalysisReady() {
         let isReady = true;
         // check point
@@ -192,7 +204,7 @@ export default function TrackAnalyzerMenu() {
         return () => {
             ignore = true;
         };
-    }, [startAnalysis, tracksFolders, startPoint, finishPoint]);
+    }, [startAnalysis, tracksFolders, startPoint, finishPoint, filesForAnalysis]);
 
     useEffect(() => {
         if (emptySegResult) {
@@ -300,7 +312,7 @@ export default function TrackAnalyzerMenu() {
             points: coordinates,
             folders,
         };
-        const response = await apiPost(`${process.env.REACT_APP_USER_API_SITE}/mapapi/get-tracks-by-seg`, request, {
+        const response = await apiPost(TRACKS_BY_SEGMENT_URL, request, {
             apiCache: true,
         });
         if (response?.ok) {
