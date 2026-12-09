@@ -17,6 +17,7 @@ import { getFileName } from '../../../manager/track/TracksManager';
 import ThreeDotsButton from '../../../frame/components/btns/ThreeDotsButton';
 import ActionsMenu from '../../../menu/actions/ActionsMenu';
 import TrackActions from '../../../menu/actions/TrackActions';
+import MoveTrackPanel from '../../../menu/actions/components/MoveTrackPanel';
 import { useTrackVisibility } from '../../../util/hooks/menu/useTrackVisibility';
 import { useCompactOnScroll } from '../../../util/hooks/useCompactOnScroll';
 import CloudTrackActionsButtons from './CloudTrackActionsButtons';
@@ -35,6 +36,7 @@ export default function TrackContextMenu({ track, onClose, tabsObj, showBackButt
     const anchorEl = useRef(null);
     const collapsibleHeaderRef = useRef(null);
     const [openActions, setOpenActions] = useState(false);
+    const [openMovePanel, setOpenMovePanel] = useState(false);
     const [collapseReserve, setCollapseReserve] = useState(0);
     const { compact, scrollAreaHandlers } = useCompactOnScroll();
 
@@ -132,10 +134,12 @@ export default function TrackContextMenu({ track, onClose, tabsObj, showBackButt
                             track={track}
                             setDisplayTrack={toggleVisibility}
                             setOpenActions={setOpenActions}
+                            onMove={() => setOpenMovePanel(true)}
                         />
                     )
                 }
             />
+            {openMovePanel && track && <MoveTrackPanel track={track} onClose={() => setOpenMovePanel(false)} />}
         </Box>
     );
 }

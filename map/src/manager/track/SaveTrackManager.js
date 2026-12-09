@@ -30,6 +30,10 @@ import { cloneTrackObject, FILE_NAME_MAX_BYTES, sanitizedFileName, truncateToByt
 import i18n from '../../i18n';
 import { updateSortList } from '../../menu/actions/SortActions';
 import { deleteLocalTrack, saveTrackToLocalStorage } from '../../context/LocalTrackStorage';
+
+const RENAME_ERROR_KEYS = { title: 'web:rename_error_title', msg: 'web:rename_error_msg' };
+const MOVE_ERROR_KEYS = { title: 'web:move_error_title', msg: 'web:move_error_msg' };
+
 export function saveTrackToLocal({ ctx, track, selected = true, overwrite = false, cloudAutoSave = false } = {}) {
     const newLocalTracks = [...ctx.localTracks];
 
@@ -248,7 +252,7 @@ export function renameLocalTrack(ctx, oldName, rawNewName) {
     return { ok: true };
 }
 
-export async function renameTrack(oldName, folder, newName, ctx) {
+export async function renameTrack(oldName, folder, newName, ctx, errorKeys = RENAME_ERROR_KEYS) {
     const newFileName = folder + newName + GPX_FILE_EXT;
     if (newFileName !== oldName) {
         const res = await apiGet(`${process.env.REACT_APP_USER_API_SITE}/mapapi/rename-file`, {
@@ -263,16 +267,35 @@ export async function renameTrack(oldName, folder, newName, ctx) {
         if (res && res?.data?.status === 'ok') {
             await refreshGlobalFiles({ ctx, oldName, currentFileName: newFileName });
         } else {
-            const msg = i18n.t('web:rename_error_msg', { name: prepareName(oldName) });
+            const msg = i18n.t(errorKeys.msg, { name: prepareName(oldName) });
             const serverError = getServerErrorMessage(res);
             ctx.setTrackErrorMsg({
-                title: i18n.t('web:rename_error_title'),
+                title: i18n.t(errorKeys.title),
                 msg: serverError ? `${msg}: ${serverError}` : msg,
             });
             return false;
         }
     }
     return true;
+}
+
+/**
+ * Move a cloud track to another folder ('' = root), keeping its name; a name taken there gets " - N".
+ * Returns the new file name, or null if the server refused.
+ */
+export async function moveTrack(oldName, folderName, ctx) {
+    const name = createTrackFreeName(prepareName(oldName), ctx.tracksGroups, null, folderName);
+    const folder = folderName === DEFAULT_GROUP_NAME ? '' : folderName + '/';
+    const moved = await renameTrack(oldName, folder, name, ctx, MOVE_ERROR_KEYS);
+    if (!moved) {
+        return null;
+    }
+    const newFileName = folder + name + GPX_FILE_EXT;
+    if (ctx.selectedGpxFile?.name === oldName) {
+        ctx.setSelectedGpxFile((prev) => ({ ...prev, name: newFileName }));
+    }
+
+    return newFileName;
 }
 
 export async function updateGpxFiles(oldName, newFileName, listFiles, ctx) {

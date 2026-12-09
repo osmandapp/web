@@ -6,6 +6,7 @@ import { ReactComponent as DeleteIcon } from '../../assets/icons/ic_action_delet
 import { ReactComponent as RenameIcon } from '../../assets/icons/ic_action_edit_outlined.svg';
 import { ReactComponent as DuplicateIcon } from '../../assets/icons/ic_action_copy.svg';
 import { ReactComponent as ShareIcon } from '../../assets/icons/ic_group.svg';
+import { ReactComponent as MoveIcon } from '../../assets/icons/ic_action_folder_move_outlined.svg';
 import DeleteTrackDialog from '../../dialogs/tracks/DeleteTrackDialog';
 import TracksManager, { DEFAULT_GROUP_NAME, GPX_FILE_EXT } from '../../manager/track/TracksManager';
 import RenameDialog from '../../dialogs/tracks/RenameDialog';
@@ -18,6 +19,7 @@ import MakeTrackVisibleAction from './components/MakeTrackVisibleAction';
 import { SHARE_TYPE } from '../share/shareConstants';
 
 const MAKE_VISIBLE = 'makeVisible';
+const MOVE = 'move';
 const RENAME = 'rename';
 const DUPLICATE = 'duplicate';
 const SHARE = 'share';
@@ -32,7 +34,7 @@ const TRACK_TYPES = {
 };
 
 const LOCAL_ACTIONS = [RENAME, DELETE];
-const CLOUD_ACTIONS = [MAKE_VISIBLE, RENAME, DUPLICATE, SHARE, DOWNLOAD, DELETE];
+const CLOUD_ACTIONS = [MAKE_VISIBLE, MOVE, RENAME, DUPLICATE, SHARE, DOWNLOAD, DELETE];
 const SHARE_ACTIONS = [MAKE_VISIBLE, DUPLICATE, DOWNLOAD, DELETE];
 const TRAVEL_ACTIONS = [DOWNLOAD];
 
@@ -50,7 +52,7 @@ function getTrackType(smartf, ctx) {
     return TRACK_TYPES.CLOUD;
 }
 
-const TrackActions = forwardRef(({ track, setDisplayTrack, setOpenActions, smartf = null }, ref) => {
+const TrackActions = forwardRef(({ track, setDisplayTrack, setOpenActions, smartf = null, onMove = null }, ref) => {
     const ctx = useContext(AppContext);
     const { t } = useTranslation();
 
@@ -59,7 +61,7 @@ const TrackActions = forwardRef(({ track, setDisplayTrack, setOpenActions, smart
     const [openDownloadDialog, setOpenDownloadDialog] = useState(false);
 
     const trackType = getTrackType(smartf, ctx);
-    const actionList = TRACK_ACTION_LISTS[trackType];
+    const actionList = TRACK_ACTION_LISTS[trackType].filter((id) => id !== MOVE || onMove);
     const isShared = trackType === TRACK_TYPES.SHARE;
     const isTravel = trackType === TRACK_TYPES.TRAVEL;
 
@@ -90,6 +92,25 @@ const TrackActions = forwardRef(({ track, setDisplayTrack, setOpenActions, smart
                 setOpenActions={setOpenActions}
                 smartf={smartf}
             />
+        ),
+        [MOVE]: () => (
+            <MenuItem
+                id={`se-move-${trackType}-track`}
+                className={styles.action}
+                onClick={() => {
+                    setOpenActions?.(false);
+                    onMove();
+                }}
+            >
+                <ListItemIcon className={styles.iconAction}>
+                    <MoveIcon />
+                </ListItemIcon>
+                <ListItemText>
+                    <Typography variant="inherit" className={styles.actionName} noWrap>
+                        {t('web:move_track')}
+                    </Typography>
+                </ListItemText>
+            </MenuItem>
         ),
         [RENAME]: () => (
             <MenuItem
