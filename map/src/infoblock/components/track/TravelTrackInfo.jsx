@@ -19,10 +19,15 @@ export default function TravelTrackInfo() {
     const activity = file?.activity ? activityLabel(String(file.activity), t) : null;
     const tags = file?.tags?.length ? file.tags.join(', ') : null;
     const date = file?.date ? String(file.date).slice(0, 10) : null;
-    const osmUrl =
-        file?.id != null && file?.user
-            ? `https://www.openstreetmap.org/user/${encodeURIComponent(file.user)}/traces/${file.id}`
-            : null;
+    // OSM route from the vector map: route_id is O + id of the route relation
+    const relationId = file?.osmRoute ? String(file.osmRoute.routeId).replace(/^O/, '') : null;
+    const shownId = relationId ?? (file?.id != null ? String(file.id) : null);
+    let osmUrl = null;
+    if (relationId) {
+        osmUrl = /^\d+$/.test(relationId) ? `https://www.openstreetmap.org/relation/${relationId}` : null;
+    } else if (file?.id != null && file?.user) {
+        osmUrl = `https://www.openstreetmap.org/user/${encodeURIComponent(file.user)}/traces/${file.id}`;
+    }
 
     const rows = [
         file?.description && {
@@ -32,17 +37,17 @@ export default function TravelTrackInfo() {
             value: file.description,
         },
         activity && { key: 'activity', icon: <ActivityIcon />, name: t('web:shared_string_activity'), value: activity },
-        file?.id != null && {
+        shownId && {
             key: 'osmid',
             icon: <LinkIcon />,
             name: 'OSM ID',
             // render as a link (like WptDetails), or plain id when there is no user for the OSM url
             value: osmUrl ? (
                 <Link href={osmUrl} target="_blank" rel="noopener noreferrer">
-                    {String(file.id)}
+                    {shownId}
                 </Link>
             ) : (
-                String(file.id)
+                shownId
             ),
         },
         tags && { key: 'tags', icon: <TagsIcon />, name: t('web:shared_string_tags'), value: tags },

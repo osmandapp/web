@@ -24,6 +24,42 @@
             {
                 "type": "startsWith",
                 "filter": "poi_"
+            },
+            {
+                "type": "startsWith",
+                "filter": "rendering_value_"
+            },
+            {
+                "type": "startsWith",
+                "filter": "mtb_"
+            },
+            {
+                "type": "startsWith",
+                "filter": "shared_string_enabled"
+            },
+            {
+                "type": "startsWith",
+                "filter": "shared_string_disabled"
+            },
+            {
+                "type": "startsWith",
+                "filter": "shared_string_on"
+            },
+            {
+                "type": "startsWith",
+                "filter": "routes_color_by_type"
+            },
+            {
+                "type": "startsWith",
+                "filter": "walking_route_osmc_description"
+            },
+            {
+                "type": "startsWith",
+                "filter": "layer_route"
+            },
+            {
+                "type": "startsWith",
+                "filter": "map_widget_map_rendering"
             }
         ]
     }
