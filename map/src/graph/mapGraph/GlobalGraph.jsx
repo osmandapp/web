@@ -15,7 +15,7 @@ import {
     Tooltip,
     Legend,
 } from 'chart.js';
-import { hasValue } from '../model/sampling';
+import { hasValue, sampleSeries } from '../model/sampling';
 import { analyzerProfile } from '../model/profile';
 import { computeSlopes } from '../model/slopes';
 import { useGraphUnits } from '../../util/hooks/useGraphUnits';
@@ -33,6 +33,7 @@ import { getLargeLengthUnit, getSmallLengthUnit, getSpeedUnit } from '../../menu
 const MIN_GRAPH_HEIGHT = 34;
 const INNER_GRAPH_HEIGHT = 150;
 const INFO_BLOCK_WIDTH = 200;
+const MAX_SEGMENT_POINTS = 500;
 export const TYPE_ANALYZER = 'analyzer';
 
 ChartJS.register(
@@ -189,14 +190,14 @@ export default function GlobalGraph({ type = TYPE_ANALYZER }) {
                             lng: p.lng,
                         }));
 
-                        const distanceValues = points.map((p) => p.x);
                         const ind = trackSegments.length > 1 ? ` (${index + 1})` : '';
-                        allDistances.push(...distanceValues);
+                        allDistances.push(points[0].x, points.at(-1).x);
 
                         datasets.push({
                             name: trackName,
                             label: `${extractAndShorten(trackName)}${ind}`,
-                            data: points,
+                            data:
+                                points.length > MAX_SEGMENT_POINTS ? sampleSeries(points, MAX_SEGMENT_POINTS) : points,
                             borderColor: segment.color,
                             backgroundColor: segment.color,
                             borderWidth: 2,
