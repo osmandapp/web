@@ -1,13 +1,15 @@
 import { Box, IconButton, ListItemText } from '@mui/material';
-import React, { Fragment, useContext, useEffect, useState } from 'react';
+import React, { Fragment, useContext, useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import AppContext, { isTrack } from '../../../context/AppContext';
-import { Add, Delete } from '@mui/icons-material';
+import { Add, Delete, EditLocationAltOutlined } from '@mui/icons-material';
 import MarkerOptions, { resolvePoiIconKey } from '../../../map/markers/MarkerOptions';
 import FavoriteName from './structure/FavoriteName';
 import FavoriteAddress from './structure/FavoriteAddress';
 import FavoriteDescription from './structure/FavoriteDescription';
 import DescriptionPanel from './structure/DescriptionPanel';
+import ChangeLocationPanel from './structure/ChangeLocationPanel';
+import { hideMarkersUnderPin } from '../../../map/util/MarkerSelectionService';
 import FavoriteGroup from './structure/FavoriteGroup';
 import FavoriteShape from './structure/FavoriteShape';
 import IconSelectionPanel from './structure/IconSelectionPanel';
@@ -49,6 +51,7 @@ import SimpleItemWithRightIcon from '../../../frame/components/items/SimpleItemW
 import SubTitleMenu from '../../../frame/components/titles/SubTitleMenu';
 import styles from './wptEditPanel.module.css';
 import isEmpty from 'lodash-es/isEmpty';
+import L from 'leaflet';
 import isEqual from 'lodash-es/isEqual';
 import { htmlToText } from '../../../frame/components/editor/htmlUtils';
 import { getLanguageName } from '../../../util/LanguageDisplayName';
@@ -115,6 +118,18 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     const [deleteWptDialogOpen, setDeleteWptDialogOpen] = useState(false);
 
     const shortDescriptionsChanged = !isEqual(shortDescriptions, initialShortDescriptions);
+
+    // Change location: the stored place of the point being edited, and whether latLon moved off it
+    // only favorites for now; track waypoints are a follow-up
+    const savedLatLon =
+        isEditMode && !isEditTrackWpt
+            ? { lat: Number(editWpt.latlon?.lat ?? editWpt.lat), lon: Number(editWpt.latlon?.lon ?? editWpt.lon) }
+            : null;
+    const locationChanged =
+        !!savedLatLon && !!latLon && (Number(latLon.lat) !== savedLatLon.lat || Number(latLon.lon) !== savedLatLon.lon);
+    const locationSavedRef = useRef(false);
+    const locationChangedRef = useRef(false);
+    locationChangedRef.current = locationChanged;
     const filledShortDescriptions = Object.fromEntries(
         Object.entries(shortDescriptions).filter(([, value]) => htmlToText(value))
     );
@@ -127,7 +142,8 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         favoriteIcon !== (editWpt?.icon ?? MarkerOptions.DEFAULT_WPT_ICON) ||
         favoriteColor !== (editWpt?.color ?? MarkerOptions.DEFAULT_WPT_COLOR) ||
         favoriteShape !== (editWpt?.background ?? MarkerOptions.BACKGROUND_WPT_SHAPE_CIRCLE) ||
-        shortDescriptionsChanged;
+        shortDescriptionsChanged ||
+        locationChanged;
 
     const hasAddChanges =
         favoriteName !== initialName ||
@@ -165,9 +181,13 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         // Remove the preview marker when this panel instance unmounts.
         const myOpenKey = ctx.addFavorite?.openKey;
         return () => {
+            ctx.setChangeLocation(null);
+            if (isEditMode && locationChangedRef.current && !locationSavedRef.current) {
+                movePinTo(savedLatLon);
+            }
             ctx.setAddFavorite((prev) => {
                 if (!prev || prev.openKey !== myOpenKey) return prev;
-                return { ...prev, location: null, previewAppearance: null };
+                return { ...prev, location: null, previewAppearance: null, movedLatLng: null };
             });
         };
     }, []);
@@ -380,6 +400,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         );
 
         if (result) {
+            locationSavedRef.current = true;
             updateFavoriteGroups({ result, selectedGroupId, oldGroupId, ctx, useSelected, favoriteName });
             setProcess(false);
             closePanel();
@@ -431,6 +452,10 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             w.background = favoriteShape;
             w.icon = favoriteIcon;
             w.category = selectedGroupName !== FavoritesManager.DEFAULT_GROUP_NAME ? selectedGroupName : null;
+            if (locationChanged) {
+                w.lat = Number(latLon.lat);
+                w.lon = Number(latLon.lon);
+            }
             if (shortDescriptionsChanged) {
                 w.ext = withShortDescriptions(w.ext, filledShortDescriptions);
             }
@@ -456,6 +481,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             editTrack: false,
             editWpt: null,
             previewAppearance: null,
+            movedLatLng: null,
         }));
         // In case of track waypoint, we need to update info block to show new/edited waypoint details
         if (isTrackWpt) {
@@ -549,6 +575,9 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     }
 
     function togglePanel(panel) {
+        if (activePanel === 'location') {
+            closeChangeLocation(null);
+        }
         const next = activePanel === panel ? null : panel;
         setActivePanel(next);
         const infoBlockWidthPx = next !== null ? MENU_INFO_OPEN_SIZE * 2 : MENU_INFO_OPEN_SIZE;
@@ -557,6 +586,47 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     function handleClose() {
         guardAction(closePanel);
+    }
+
+    function movePinTo(ll) {
+        const pin = ctx.selectedCreatedLayerRef?.current;
+        if (!pin || !ll) return;
+        pin.setLatLng(L.latLng(Number(ll.lat), Number(ll.lng ?? ll.lon)));
+        if (pin._map) hideMarkersUnderPin(pin._map, ctx);
+    }
+
+    function openChangeLocation() {
+        if (!latLon || activePanel === 'location') return;
+        setActivePanel('location');
+        ctx.setChangeLocation({
+            start: { lat: Number(latLon.lat), lng: Number(latLon.lon) },
+            infoBlockWidthPx: MENU_INFO_OPEN_SIZE * 2,
+            center: null,
+        });
+    }
+
+    function closeChangeLocation(newLatLng) {
+        setActivePanel(null);
+        ctx.setChangeLocation(null);
+        const ll = newLatLng ?? { lat: Number(latLon.lat), lng: Number(latLon.lon) };
+        movePinTo(ll);
+        // keep the point in the middle of the map once the second panel is gone
+        ctx.setAddFavorite((prev) => ({
+            ...prev,
+            movedLatLng: ll,
+            panRequest: { key: Date.now(), infoBlockWidthPx: MENU_INFO_OPEN_SIZE },
+        }));
+    }
+
+    function applyChangeLocation(center, newAddress) {
+        const lat = Number(center.lat.toFixed(7));
+        const lon = Number(center.lng.toFixed(7));
+        setLatLon({ lat, lon });
+        if (newAddress) {
+            setFavoriteAddress(newAddress);
+            setAddAddress(true);
+        }
+        closeChangeLocation({ lat, lng: lon });
     }
 
     function selectFavoriteGroup(group) {
@@ -653,6 +723,13 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                     onClose={closeActivePanel}
                 />
             )}
+            {activePanel === 'location' && (
+                <ChangeLocationPanel
+                    savedLatLon={savedLatLon}
+                    onApply={applyChangeLocation}
+                    onCancel={() => closeChangeLocation(null)}
+                />
+            )}
             {activePanel === 'icon' && (
                 <IconSelectionPanel
                     selectedIcon={favoriteIcon}
@@ -721,6 +798,18 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                             />
                         )}
                     </Box>
+                    {savedLatLon && latLon && (
+                        <>
+                            <ThickDivider mt={0} mb={0} />
+                            <DefaultItem
+                                id="se-edit-fav-change-location"
+                                icon={<EditLocationAltOutlined sx={{ color: '#237BFF' }} />}
+                                name={t('web:change_location')}
+                                additionalInfo={`${Number(latLon.lat).toFixed(6)}, ${Number(latLon.lon).toFixed(6)}`}
+                                onClick={openChangeLocation}
+                            />
+                        </>
+                    )}
                     <ThickDivider />
                     <FavoriteDescription
                         favoriteDescription={favoriteDescription}

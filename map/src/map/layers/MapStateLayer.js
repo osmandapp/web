@@ -80,7 +80,7 @@ export function getVisibleMapPadding(ctx, margin = 0) {
     };
 }
 
-function calcVisibleCenterPx(map, infoBlockWidthPx) {
+export function calcVisibleCenterPx(map, infoBlockWidthPx) {
     const containerSize = map.getSize();
     if (!containerSize?.x || !containerSize?.y) return null;
     const infoColumnWidthPx = Number.isFinite(infoBlockWidthPx) ? infoBlockWidthPx : 0;

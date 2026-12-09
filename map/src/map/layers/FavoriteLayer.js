@@ -45,8 +45,9 @@ import { MARKER_Z_INDEX_MAIN } from '../util/ZIndexes';
 import { NAVIGATION_OBJECT_TYPE_FAVORITE, passClickToNavigation } from '../../manager/NavigationManager';
 
 function getAddFavoritePinLatLng(addFavorite) {
-    const { location, editWpt } = addFavorite;
+    const { location, editWpt, movedLatLng } = addFavorite;
     if (location) return { lat: location.lat, lng: location.lng };
+    if (editWpt && movedLatLng) return movedLatLng;
     if (editWpt) return { lat: editWpt.latlon?.lat ?? editWpt.lat, lng: editWpt.latlon?.lon ?? editWpt.lon };
     return null;
 }

@@ -8,6 +8,7 @@ import { createMapHash, formatMapHash } from './util/mapHash';
 import 'leaflet-contextmenu';
 import 'leaflet-contextmenu/dist/leaflet.contextmenu.css';
 import FavoriteLayer from './layers/FavoriteLayer';
+import ChangeLocationLayer from './layers/ChangeLocationLayer';
 import CloudTrackLayer from './layers/CloudTrackLayer';
 import LocalClientTrackLayer from './layers/LocalClientTrackLayer';
 import MarkerOptions from './markers/MarkerOptions';
@@ -230,6 +231,7 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
                 <TravelLayer />
                 <HeatmapLayer />
                 <FavoriteLayer />
+                <ChangeLocationLayer />
                 <WeatherLayer />
                 <GraphLayer />
                 <PoiLayer />
