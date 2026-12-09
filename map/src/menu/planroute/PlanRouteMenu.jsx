@@ -1,4 +1,4 @@
-import React, { useContext, useEffect } from 'react';
+import React, { useContext, useEffect, useState } from 'react';
 import LocalTrackItem from './LocalTrackItem';
 import AppContext, { OBJECT_TYPE_LOCAL_TRACK } from '../../context/AppContext';
 import TracksManager, { createTrackGroups, getGpxFiles, withClosePrev } from '../../manager/track/TracksManager';
@@ -10,8 +10,7 @@ import { useNavigate } from 'react-router-dom';
 import HeaderWithUnderline from '../../frame/components/header/HeaderWithUnderline';
 import ThickDivider from '../../frame/components/dividers/ThickDivider';
 import LoginContext from '../../context/LoginContext';
-import { confirm } from '../../dialogs/GlobalConfirmationDialog';
-import { clearAllLocalTracks } from '../../context/LocalTrackStorage';
+import DeleteLocalTrackDialog from '../../dialogs/tracks/DeleteLocalTrackDialog';
 import { ReactComponent as AddTrackIcon } from '../../assets/icons/ic_action_track_add.svg';
 import { ReactComponent as FolderIcon } from '../../assets/icons/ic_action_folder.svg';
 import { ReactComponent as ImportIcon } from '../../assets/icons/ic_action_folder_import_outlined.svg';
@@ -64,6 +63,7 @@ export default function PlanRouteMenu() {
     const [, height] = useWindowSize();
     const ltx = useContext(LoginContext);
     const navigate = useNavigate();
+    const [openClearAll, setOpenClearAll] = useState(false);
 
     // get gpx files and create groups
     useEffect(() => {
@@ -93,10 +93,6 @@ export default function PlanRouteMenu() {
     }, [ctx.selectedLocalTrackObj]);
 
     const tracks = ctx.localTracks.filter((track) => track?.name);
-
-    function clearLocalTracks() {
-        confirm({ ctx, text: t('web:delete_all_local_tracks'), callback: () => clearAllLocalTracks(ctx) });
-    }
 
     // Same order as Android StartPlanRouteBottomSheet: Create new route, Open existing track, Import track,
     // then the local tracks. Header and rows follow the Tracks menu.
@@ -137,7 +133,12 @@ export default function PlanRouteMenu() {
                         {tracks.length > 0 ? ` · ${tracks.length}` : ''}
                     </Typography>
                     {tracks.length > 0 && (
-                        <Button id="se-local-tracks-clear" size="small" color="error" onClick={clearLocalTracks}>
+                        <Button
+                            id="se-local-tracks-clear"
+                            size="small"
+                            color="error"
+                            onClick={() => setOpenClearAll(true)}
+                        >
                             {t('shared_string_clear_all')}
                         </Button>
                     )}
@@ -153,6 +154,7 @@ export default function PlanRouteMenu() {
                     />
                 ))}
             </Box>
+            {openClearAll && <DeleteLocalTrackDialog setOpenDialog={setOpenClearAll} />}
         </Box>
     );
 }

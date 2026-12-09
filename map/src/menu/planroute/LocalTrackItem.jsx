@@ -11,8 +11,7 @@ import ThreeDotsButton from '../../frame/components/btns/ThreeDotsButton';
 import ActionsMenu from '../actions/ActionsMenu';
 import DividerWithMargin from '../../frame/components/dividers/DividerWithMargin';
 import RenameDialog from '../../dialogs/tracks/RenameDialog';
-import { confirm } from '../../dialogs/GlobalConfirmationDialog';
-import { deleteLocalTracksByIndexes } from '../../context/LocalTrackStorage';
+import DeleteLocalTrackDialog from '../../dialogs/tracks/DeleteLocalTrackDialog';
 import { ReactComponent as TrackIcon } from '../../assets/icons/ic_action_polygom_dark.svg';
 import { ReactComponent as EditIcon } from '../../assets/icons/ic_action_edit_track.svg';
 import { ReactComponent as RenameIcon } from '../../assets/icons/ic_action_edit_outlined.svg';
@@ -28,6 +27,7 @@ export default function LocalTrackItem({ track, isLastItem }) {
     const anchorEl = useRef(null);
     const [openActions, setOpenActions] = useState(false);
     const [openRename, setOpenRename] = useState(false);
+    const [openDelete, setOpenDelete] = useState(false);
 
     const index = ctx.localTracks.findIndex((t) => t?.name === track.name);
     const ref = ctx.localTracks[index];
@@ -52,11 +52,7 @@ export default function LocalTrackItem({ track, isLastItem }) {
 
     function deleteTrack() {
         setOpenActions(false);
-        confirm({
-            ctx,
-            text: t('web:delete_local_track', { name: track.name }),
-            callback: () => deleteLocalTracksByIndexes(ctx, [index]),
-        });
+        setOpenDelete(true);
     }
 
     const action = (id, Icon, name, onClick) => (
@@ -118,6 +114,7 @@ export default function LocalTrackItem({ track, isLastItem }) {
                 }
             />
             {openRename && <RenameDialog setOpenDialog={setOpenRename} track={track} isLocalTrack={true} />}
+            {openDelete && <DeleteLocalTrackDialog setOpenDialog={setOpenDelete} track={track} index={index} />}
         </>
     );
 }
