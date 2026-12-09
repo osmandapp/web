@@ -233,7 +233,8 @@ const GlobalFrame = () => {
                 return prev ? { ...prev, open: false } : prev;
             });
         }
-    }, [location.pathname]);
+        // search too: Back/Forward between two objects keeps the pathname
+    }, [location.pathname, location.search]);
 
     useEffect(() => {
         if (location.pathname.includes(STOP_URL)) {
