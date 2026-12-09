@@ -21,6 +21,7 @@ import FileShareIcon from '../share/FileShareIcon.jsx';
 import DividerWithMargin from '../../frame/components/dividers/DividerWithMargin';
 import ThreeDotsButton from '../../frame/components/btns/ThreeDotsButton';
 import ActionsMenu from '../actions/ActionsMenu';
+import MoveTrackPanel from '../actions/components/MoveTrackPanel';
 import { convertMeters, getLargeLengthUnit, LARGE_UNIT } from '../settings/units/UnitsConverter';
 import { useTrackVisibility } from '../../util/hooks/menu/useTrackVisibility';
 
@@ -48,6 +49,7 @@ export default function CloudTrackItem({ id = null, file, visible = null, isLast
     const [loadingTrack, setLoadingTrack] = useState(false);
     const [error, setError] = useState('');
     const [openActions, setOpenActions] = useState(false);
+    const [openMovePanel, setOpenMovePanel] = useState(false);
     const [showMenu, setShowMenu] = useState(false);
     const anchorEl = useRef(null);
 
@@ -151,9 +153,11 @@ export default function CloudTrackItem({ id = null, file, visible = null, isLast
                             setDisplayTrack={toggleVisibility}
                             setOpenActions={setOpenActions}
                             smartf={smartf}
+                            onMove={() => setOpenMovePanel(true)}
                         />
                     }
                 />
+                {openMovePanel && <MoveTrackPanel track={file} onClose={() => setOpenMovePanel(false)} />}
                 {loadingTrack ? <OverlayLinearProgress /> : <></>}
                 {error !== '' && (
                     <Alert onClose={() => setError('')} severity="warning">
@@ -169,6 +173,7 @@ export default function CloudTrackItem({ id = null, file, visible = null, isLast
         loadingTrack,
         error,
         openActions,
+        openMovePanel,
         showMenu,
         checkedSwitch,
         visible,

@@ -15,6 +15,9 @@ import ThickDivider from '../../../../frame/components/dividers/ThickDivider';
 import DividerWithMargin from '../../../../frame/components/dividers/DividerWithMargin';
 import IconBtn from '../../../../frame/components/btns/IconBtn';
 import AddFolderDialog from '../AddFolderDialog';
+import AddTrackFolderDialog from '../../../../dialogs/tracks/AddFolderDialog';
+import { DEFAULT_GROUP_NAME, EMPTY_FILE_NAME } from '../../../../manager/track/TracksManager';
+import { SMART_TYPE } from '../../../../menu/share/shareConstants';
 import isEmpty from 'lodash-es/isEmpty';
 import values from 'lodash-es/values';
 import SmallRadio from '../../../../frame/components/items/SmallRadio';
@@ -25,11 +28,19 @@ const ROW_PADDING_LEFT = 4;
 const LEVEL_INDENT = 24;
 const ARROW_BOX_WIDTH = 36;
 
-export default function FolderSelectionPanel({ selectedGroup, defaultGroup, isTrackWpt, onSelect, onClose }) {
+export default function FolderSelectionPanel({
+    selectedGroup,
+    defaultGroup,
+    isTrackWpt,
+    isTracks = false,
+    title = null,
+    onSelect,
+    onClose,
+}) {
     const ctx = useContext(AppContext);
     const { t } = useTranslation();
 
-    const groups = isTrackWpt ? ctx.selectedGpxFile?.pointsGroups : ctx.favorites.groups;
+    const groups = isTracks ? ctx.tracksGroups : isTrackWpt ? ctx.selectedGpxFile?.pointsGroups : ctx.favorites.groups;
 
     const [expanded, setExpanded] = useState(() => {
         const set = new Set();
@@ -45,7 +56,10 @@ export default function FolderSelectionPanel({ selectedGroup, defaultGroup, isTr
     const [addFolderDialogOpen, setAddFolderDialogOpen] = useState(false);
     const [addFolderParent, setAddFolderParent] = useState(null);
 
-    const groupTree = useMemo(() => buildTree(groups, isTrackWpt, t), [groups, isTrackWpt, t]);
+    const groupTree = useMemo(
+        () => (isTracks ? buildTracksTree(groups, t) : buildTree(groups, isTrackWpt, t)),
+        [groups, isTrackWpt, isTracks, t]
+    );
     function toggleExpanded(name, e) {
         e.stopPropagation();
         setExpanded((prev) => {
@@ -161,7 +175,7 @@ export default function FolderSelectionPanel({ selectedGroup, defaultGroup, isTr
             <SecondaryMenuDrawer onClose={onClose}>
                 <Box className={styles.panel}>
                     <HeaderWithUnderline
-                        title={t('folder')}
+                        title={title ?? t('folder')}
                         onClose={onClose}
                         showBackButton
                         appBarProps={{ id: 'se-back-folder-selection-panel' }}
@@ -188,7 +202,10 @@ export default function FolderSelectionPanel({ selectedGroup, defaultGroup, isTr
                     </List>
                 </Box>
             </SecondaryMenuDrawer>
-            {addFolderDialogOpen && (
+            {addFolderDialogOpen && isTracks && (
+                <AddTrackFolderDialog trackGroup={addFolderParent} setOpenAddFolderDialog={setAddFolderDialogOpen} />
+            )}
+            {addFolderDialogOpen && !isTracks && (
                 <AddFolderDialog
                     dialogOpen={addFolderDialogOpen}
                     setDialogOpen={setAddFolderDialogOpen}
@@ -212,6 +229,29 @@ function rowPaddingLeft(level) {
 
 function folderIconOffset(level) {
     return rowPaddingLeft(level) + ARROW_BOX_WIDTH;
+}
+
+// Track folders as a tree: the root ("Tracks") first, then its subfolders; smart folders are not real folders
+function buildTracksTree(groups, t) {
+    const folders = (groups ?? []).filter((g) => g.type !== SMART_TYPE);
+    const root = folders.find((g) => g.fullName === DEFAULT_GROUP_NAME);
+    const topFolders = root ? root.subfolders : folders;
+    const toNode = (g) => ({
+        name: g.fullName,
+        displayName: g.name,
+        size: g.realSize ?? 0,
+        group: g,
+        subfolders: (g.subfolders ?? []).map(toNode),
+    });
+    const rootNode = {
+        name: DEFAULT_GROUP_NAME,
+        displayName: t('shared_string_tracks'),
+        size: root ? (root.groupFiles ?? []).filter((f) => !f.name?.endsWith(EMPTY_FILE_NAME)).length : 0,
+        group: root ?? { name: DEFAULT_GROUP_NAME, fullName: DEFAULT_GROUP_NAME, subfolders: topFolders },
+        subfolders: [],
+    };
+
+    return [rootNode, ...topFolders.map(toNode)];
 }
 
 function buildTree(groups, isTrackWpt, t) {
