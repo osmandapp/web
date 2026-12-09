@@ -87,6 +87,8 @@ import {
     POI_URL,
     MENU_IDS,
     liveHash,
+    getShareKey,
+    getTrackSmartf,
 } from '../manager/GlobalManager';
 import { LEFT_MENU_Z_INDEX, OPEN_LEFT_MENU_Z_INDEX, OPEN_MENU_INFOBLOCK_Z_INDEX } from '../map/util/ZIndexes';
 import { createUrlParams, decodeString } from '../util/Utils';
@@ -178,10 +180,11 @@ export default function MainMenu({
 
     const [searchParams] = useSearchParams();
 
-    const { filename, favgroup, favname, favshare } = useParams();
+    const { filename, trackshare, favgroup, favname, favshare } = useParams();
 
     const isAccountOpen = location.pathname.startsWith(MAIN_URL_WITH_SLASH + LOGIN_URL) && ltx.openLoginMenu;
     const openObjectByUrl = location.pathname.includes(INFO_MENU_URL) && isEmpty(ctx.selectedGpxFile);
+    const sharedTracksLoaded = !!ctx.shareWithMeFiles?.tracks;
 
     const timerRef = useRef(null);
     const lastMenuUrlsRef = useRef({});
@@ -268,7 +271,11 @@ export default function MainMenu({
             if (isEmpty(ctx.selectedGpxFile)) {
                 if (filename) {
                     const decodeFilename = decodeString(filename);
-                    const file = ctx.listFiles.uniqueFiles.find((file) => file.name === decodeFilename);
+                    const file = trackshare
+                        ? Object.values(ctx.shareWithMeFiles?.tracks ?? {}).find(
+                              (track) => track.name === decodeFilename && getShareKey(track) === trackshare
+                          )
+                        : ctx.listFiles.uniqueFiles.find((file) => file.name === decodeFilename);
                     if (!file) {
                         return;
                     }
@@ -286,6 +293,7 @@ export default function MainMenu({
                             showOnMap: true,
                             showInfo: true,
                             zoomToTrack: true,
+                            smartf: getTrackSmartf(file),
                             file: fileWithMapObj,
                             ctx,
                             fileStorage: ctx.gpxFiles,
@@ -332,7 +340,7 @@ export default function MainMenu({
                 }
             }
         }
-    }, [location.pathname, ctx.listFiles.uniqueFiles, ctx.favorites?.groups, ctx.updateFiles]);
+    }, [location.pathname, ctx.listFiles.uniqueFiles, sharedTracksLoaded, ctx.favorites?.groups, ctx.updateFiles]);
 
     useEffect(() => {
         if (location.pathname.includes(POI_URL)) {

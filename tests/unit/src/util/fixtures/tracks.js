@@ -59,7 +59,7 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
         setShareWithMeFiles: jest.fn(),
         setFavorites: setter('favorites'),
         setVisibleTracks: jest.fn(),
-        setCurrentObjectType: jest.fn(),
+        setCurrentObjectType: setter('currentObjectType'),
         openGroups: [],
         setOpenGroups: jest.fn(),
         setSelectedGpxFile: setter('selectedGpxFile'),

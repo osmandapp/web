@@ -16,13 +16,13 @@ import FavoritesManager, {
     getFavPointsGroupKey,
     getOpenedFavFolderUrlParams,
     getSelectedFavoriteObj,
-    getSharedFavKey,
     getSize,
     isDefaultFavGroup,
     normalizeFavoritePointsGroupName,
     normalizeGroupNameForFile,
 } from '@map/manager/FavoritesManager';
 import TracksManager from '@map/manager/track/TracksManager';
+import { getShareKey } from '@map/manager/GlobalManager';
 import { buildGroupTree, groupTreeToList } from '@map/infoblock/components/favorite/FavoriteGroupTree';
 import { apiGet } from '@map/util/HttpApi';
 import { fakeIndexedDbStore } from '../../util/indexedDb';
@@ -223,7 +223,7 @@ describe('an own and a shared group of one name', () => {
     });
 
     test('the folder link opens the group it was made for', () => {
-        const link = (group) => createFavFolderUrlParams(group.name, getSharedFavKey(group.file));
+        const link = (group) => createFavFolderUrlParams(group.name, getShareKey(group.file));
         const open = (groups, url) => findOpenedFavGroup(groups, new URLSearchParams(url));
         const groups = [ownGroup, sharedGroup, otherSharedGroup];
 
@@ -233,7 +233,7 @@ describe('an own and a shared group of one name', () => {
         expect(link(ownGroup)).toBe('?folder=food');
         expect(link(sharedGroup)).toBe('?folder=food&share=key-2');
         // the owner's user id is never shown, even when the server sends no key
-        expect(getSharedFavKey({ ...favFile('food'), userid: 2, sharedWithMe: true })).toBeNull();
+        expect(getShareKey({ ...favFile('food'), userid: 2, sharedWithMe: true })).toBeNull();
         expect(getOpenedFavFolderUrlParams(new URLSearchParams(link(sharedGroup)))).toBe(link(sharedGroup));
         expect(open([sharedGroup], link(ownGroup))).toBe(sharedGroup);
         // a group that is no longer shared is not replaced by the own one

@@ -1,15 +1,22 @@
 import { useCallback, useContext, useEffect, useState } from 'react';
-import AppContext, { isCloudTrack, isShareTrack, OBJECT_TYPE_CLOUD_TRACK } from '../../context/AppContext';
+import AppContext, {
+    isCloudTrack,
+    isShareTrack,
+    OBJECT_TYPE_CLOUD_TRACK,
+    OBJECT_TYPE_SHARE_FILE,
+} from '../../context/AppContext';
 import MapContext from '../../context/MapContext';
 import { useMap } from 'react-leaflet';
 import TrackLayerProvider, { isWptClick, redrawWptsOnLayer, WPT_SIMPLIFY_THRESHOLD } from '../util/TrackLayerProvider';
 import TracksManager, {
+    createTrackInfoUrl,
     fitBoundsOptions,
     getResolvedPointsGroups,
     getTracksArrBounds,
+    isSameTrack,
 } from '../../manager/track/TracksManager';
-import { encodeString, useMutator } from '../../util/Utils';
-import { INFO_MENU_URL, MAIN_URL_WITH_SLASH, MENU_INFO_OPEN_SIZE, TRACKS_URL } from '../../manager/GlobalManager';
+import { useMutator } from '../../util/Utils';
+import { getShareKey, MENU_INFO_OPEN_SIZE } from '../../manager/GlobalManager';
 import { passClickToNavigation } from '../../manager/NavigationManager';
 import { clusterMarkers } from '../util/Clusterizer';
 import { DEFAULT_ICON_SIZE } from '../markers/MarkerOptions';
@@ -34,7 +41,7 @@ function clickHandler({ ctx, file, navigate, recentSaver, map, e }) {
     }
     L.DomEvent.stopPropagation(e);
     const clickLatLng = wptClick ? null : (GeometryUtil.closest(map, e.propagatedFrom, e.latlng) ?? e.latlng);
-    if (file.name === ctx.selectedGpxFile?.name) {
+    if (isSameTrack(file, ctx.selectedGpxFile)) {
         if (!wptClick) {
             ctx.setSelectedWpt(null);
             ctx.setSelectedGpxFile((o) => ({ ...o, clickLatLng }));
@@ -224,9 +231,9 @@ const CloudTrackLayer = () => {
         return simplified;
     }
 
-    function cleanupZombieLayers({ id, name }) {
+    function cleanupZombieLayers({ id, file }) {
         for (let x in allLayers) {
-            if (x !== id && allLayers[x].name === name) {
+            if (x !== id && isSameTrack(allLayers[x], file)) {
                 map.removeLayer(allLayers[x].layer);
                 mutateAllLayers((o) => delete o[x]);
             }
@@ -234,17 +241,15 @@ const CloudTrackLayer = () => {
     }
 
     function registerCleanupFileLayer(file) {
-        const name = file.name;
         const layer = file.gpx;
         const id = file.gpx._leaflet_id;
-        cleanupZombieLayers({ id, name });
-        mutateAllLayers((o) => (o[id] = { name, layer }));
+        cleanupZombieLayers({ id, file });
+        mutateAllLayers((o) => (o[id] = { name: file.name, sharedWithMe: file.sharedWithMe, layer }));
     }
 
     function unregisterCleanupFileLayer(file) {
-        const name = file.name;
         const id = file.gpx._leaflet_id;
-        cleanupZombieLayers({ id, name });
+        cleanupZombieLayers({ id, file });
         mutateAllLayers((o) => delete o[id]);
     }
 
@@ -256,11 +261,11 @@ const CloudTrackLayer = () => {
                 file.gpx.on('click', (e) => clickHandler({ ctx, file, navigate, recentSaver, map, e }));
             }
         });
-    }, [ctx.selectedGpxFile?.name, ctx.infoBlockWidth, ctx.createTrack?.enable]);
+    }, [ctx.selectedGpxFile?.name, ctx.selectedGpxFile?.sharedWithMe, ctx.infoBlockWidth, ctx.createTrack?.enable]);
 
     // control zoom-fit for cloud tracks
     useEffect(() => {
-        if (ctxTrack?.gpx && isCloudTrack(ctx)) {
+        if (ctxTrack?.gpx && (isCloudTrack(ctx) || ctxTrack.sharedWithMe)) {
             if (ctxTrack.zoom) {
                 panToTrack({ map, layer: ctxTrack.gpx, mtx });
                 ctx.setSelectedGpxFile((o) => ({ ...o, zoom: false }));
@@ -297,7 +302,7 @@ const CloudTrackLayer = () => {
                     registerCleanupFileLayer(newGpxFiles[l]);
 
                     // update setSelectedGpxFile cloud layer
-                    if (ctxTrack.name === newGpxFiles[l].name) {
+                    if (isSameTrack(newGpxFiles[l], ctxTrack)) {
                         ctx.setSelectedGpxFile((o) => ({ ...o, gpx: newGpxFiles[l].gpx }));
                     }
                 }
@@ -318,7 +323,7 @@ const CloudTrackLayer = () => {
                 processed++;
                 file.gpx = addTrackToMap({ ctx, mtx, file, map, recentSaver, navigate });
                 if (!file.gpx) return;
-                if (file.name === ctxTrack.name) {
+                if (isSameTrack(file, ctxTrack)) {
                     ctx.setSelectedGpxFile((o) => ({ ...o, gpx: file.gpx, cloudRedrawWpts: true }));
                 }
                 registerCleanupFileLayer(file);
@@ -376,10 +381,10 @@ function isTrackRenderedOnMap(file) {
 }
 
 function showTrackMenu({ ctx, file, navigate }) {
-    ctx.setCurrentObjectType(OBJECT_TYPE_CLOUD_TRACK);
+    ctx.setCurrentObjectType(file.sharedWithMe ? OBJECT_TYPE_SHARE_FILE : OBJECT_TYPE_CLOUD_TRACK);
     navigate(
         {
-            pathname: MAIN_URL_WITH_SLASH + TRACKS_URL + INFO_MENU_URL + encodeURIComponent(encodeString(file.name)),
+            pathname: createTrackInfoUrl(file.name, getShareKey(file)),
             hash: window.location.hash,
         },
         { replace: true }

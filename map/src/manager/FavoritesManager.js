@@ -21,7 +21,7 @@ import {
     FAVORITES_URL_PARAM_SHARE,
 } from '../context/AppContext';
 import FavoriteHelper from '../infoblock/components/favorite/FavoriteHelper';
-import { getUniqFileId, MAIN_URL_WITH_SLASH, FAVORITES_URL } from './GlobalManager';
+import { getShareKey, getUniqFileId, MAIN_URL_WITH_SLASH, FAVORITES_URL } from './GlobalManager';
 import { getFavoriteFromDB, saveFavoriteToDB } from '../context/FavoriteStorage';
 
 export const FAVORITE_FILE_TYPE = 'FAVOURITES';
@@ -390,12 +390,8 @@ export function findFavGroupByFileName(groups, fileName) {
     return groups?.find((g) => g.file.folder === folder);
 }
 
-export function getSharedFavKey(file) {
-    return file?.details?.shareKey ?? null;
-}
-
 export function findFavGroup(groups, name, shareKey = null) {
-    const group = groups?.find((g) => g.name === name && getSharedFavKey(g.file) === shareKey);
+    const group = groups?.find((g) => g.name === name && getShareKey(g.file) === shareKey);
     if (group || shareKey) {
         return group;
     }

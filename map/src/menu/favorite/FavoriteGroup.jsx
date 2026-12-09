@@ -5,7 +5,6 @@ import FavoritesManager, {
     FAVORITE_FILE_TYPE,
     createFavFolderUrlParams,
     getFavPointsGroupKey,
-    getSharedFavKey,
     getSize,
 } from '../../manager/FavoritesManager';
 import styles from '../trackfavmenu.module.css';
@@ -23,7 +22,7 @@ import ThreeDotsButton from '../../frame/components/btns/ThreeDotsButton';
 import { SHARE_TYPE } from '../share/shareConstants';
 import { fmt } from '../../util/dateFmt';
 import { useNavigate } from 'react-router-dom';
-import { FAVORITES_URL, liveHash, MAIN_URL_WITH_SLASH } from '../../manager/GlobalManager';
+import { FAVORITES_URL, getShareKey, liveHash, MAIN_URL_WITH_SLASH } from '../../manager/GlobalManager';
 import { useZoomToFit } from '../../util/hooks/map/useZoomToFit';
 import { useProcessDownload } from '../../util/hooks/menu/useProcessDownload';
 
@@ -69,7 +68,7 @@ export default function FavoriteGroup({ index, group, smartf = null, showDivider
                         navigate(
                             {
                                 pathname: MAIN_URL_WITH_SLASH + FAVORITES_URL,
-                                search: createFavFolderUrlParams(group.name, getSharedFavKey(group.file)),
+                                search: createFavFolderUrlParams(group.name, getShareKey(group.file)),
                                 hash: liveHash(),
                             },
                             { preventScrollReset: true }

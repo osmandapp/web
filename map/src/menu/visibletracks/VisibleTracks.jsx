@@ -22,6 +22,7 @@ import {
     TRACKS_URL,
     HEADER_SIZE,
     liveHash,
+    getTrackSmartf,
 } from '../../manager/GlobalManager';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
@@ -146,13 +147,13 @@ export default function VisibleTracks({ source, open }) {
         const items = [];
         ctx.visibleTracks?.new?.map((file, index) => {
             const trackName = getFileName(file);
-            const smartf = file.sharedWithMe ? { type: SHARE_TYPE } : null;
+            const smartf = getTrackSmartf(file);
             const isLastItem = !isEmpty(ctx.visibleTracks?.new) ? index === ctx.visibleTracks?.new.length - 1 : false;
             if (file.filesize !== 0) {
                 items.push(
                     <CloudTrackItem
-                        id={`se-new-visible-track-${trackName}`}
-                        key={'visible-cloudtrack-' + file.name}
+                        id={`se-new-visible-track-${file.sharedWithMe ? VISIBLE_SHARE_MARKER : ''}${trackName}`}
+                        key={'visible-cloudtrack-' + visibleCacheName(file, file.sharedWithMe)}
                         file={file}
                         visible={true}
                         isLastItem={isLastItem}
@@ -168,13 +169,13 @@ export default function VisibleTracks({ source, open }) {
         const items = [];
         ctx.visibleTracks?.old?.map((file, index) => {
             const trackName = getFileName(file);
-            const smartf = file.sharedWithMe ? { type: SHARE_TYPE } : null;
+            const smartf = getTrackSmartf(file);
             const isLastItem = !isEmpty(ctx.visibleTracks?.old) ? index === ctx.visibleTracks?.old.length - 1 : false;
             if (file.filesize !== 0) {
                 items.push(
                     <CloudTrackItem
-                        id={`se-old-visible-track-${trackName}`}
-                        key={'visible-cloudtrack-' + file.name}
+                        id={`se-old-visible-track-${file.sharedWithMe ? VISIBLE_SHARE_MARKER : ''}${trackName}`}
+                        key={'visible-cloudtrack-' + visibleCacheName(file, file.sharedWithMe)}
                         file={file}
                         visible={true}
                         isLastItem={isLastItem}

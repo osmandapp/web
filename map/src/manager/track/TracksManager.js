@@ -1,4 +1,4 @@
-import Utils, { cloneTrackObject, quickNaNfix, toHHMMSS } from '../../util/Utils';
+import Utils, { cloneTrackObject, encodeString, quickNaNfix, toHHMMSS } from '../../util/Utils';
 import FavoritesManager from '../FavoritesManager';
 import isEmpty from 'lodash-es/isEmpty';
 import cloneDeep from 'lodash-es/cloneDeep';
@@ -17,7 +17,7 @@ import L from 'leaflet';
 import MarkerOptions from '../../map/markers/MarkerOptions';
 import anchorme from 'anchorme';
 import { isVisibleTrack, updateVisibleCache } from '../../menu/visibletracks/VisibleTracks';
-import { getFileStorage, GPX } from '../GlobalManager';
+import { createInfoMenuUrl, getFileStorage, GPX, TRACKS_URL } from '../GlobalManager';
 import { closeTrack } from './DeleteTrackManager';
 import { SHARE_TYPE, SMART_TYPE } from '../../menu/share/shareConstants';
 import { doSort } from '../../menu/actions/SortActions';
@@ -142,6 +142,14 @@ export function getFileName(currentFile) {
         return '';
     }
     return prepareName(currentFile.name, currentFile.local);
+}
+
+export function isSameTrack(track, otherTrack) {
+    return track?.name === otherTrack?.name && !!track?.sharedWithMe === !!otherTrack?.sharedWithMe;
+}
+
+export function createTrackInfoUrl(name, shareKey) {
+    return createInfoMenuUrl(TRACKS_URL, encodeURIComponent(encodeString(name)), shareKey);
 }
 
 export function removeGpxExtension(name) {
@@ -1566,7 +1574,7 @@ export async function openTrackOnMap({
     if (files[file.name]?.url) {
         if (showOnMap || zoomToTrack) {
             if (!isEmpty(ctx.selectedGpxFile) && !isVisibleTrack(ctx.selectedGpxFile)) {
-                if (newGpxFiles[ctx.selectedGpxFile.name]) {
+                if (isSameTrack(newGpxFiles[ctx.selectedGpxFile.name], ctx.selectedGpxFile)) {
                     newGpxFiles[ctx.selectedGpxFile.name].url = null;
                 }
             }
@@ -1609,7 +1617,7 @@ export async function openTrackOnMap({
                 });
             }
         } else if (isEmptyTrack(track) === false) {
-            const infoFile = findInfoFile(ctx, file.name);
+            const infoFile = sharedFile ? null : findInfoFile(ctx, file.name);
             track.info = infoFile?.details?.data;
             track.name = file.name;
             track.key = track.name;

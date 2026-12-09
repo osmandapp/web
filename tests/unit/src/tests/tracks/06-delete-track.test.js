@@ -3,6 +3,7 @@ import { apiGet, apiPost } from '@map/util/HttpApi';
 import { findRequest } from '../../util/requests';
 import { createTrackGroups, findGroupByName } from '@map/manager/track/TracksManager';
 import FavoritesManager, { FAVORITE_FILE_TYPE } from '@map/manager/FavoritesManager';
+import { OBJECT_TYPE_CLOUD_TRACK } from '@map/context/AppContext';
 import { createCtx, LOGGED_IN } from '../../util/fixtures/tracks';
 
 function cloudCtx() {
@@ -43,6 +44,17 @@ describe('deleteTrack', () => {
         const files = { 'Folder/Track.gpx': { url: 'http://track' } };
         mutate(files);
         expect(files['Folder/Track.gpx']).toEqual({ url: null, delete: true });
+    });
+
+    test('the shared track of the same name stays in the visible tracks', async () => {
+        const ctx = cloudCtx();
+        const own = { name: 'Folder/Track.gpx' };
+        const shared = { ...own, sharedWithMe: true };
+
+        await deleteTrack({ file: own, ctx, ltx: LOGGED_IN });
+
+        const update = ctx.setVisibleTracks.mock.calls[0][0];
+        expect(update({ new: [own, shared], old: [own, shared] })).toEqual({ new: [shared], old: [shared] });
     });
 
     test('a local track is deleted from the local list only, the cloud is not asked', async () => {
@@ -232,6 +244,18 @@ describe('deleteTracksFromMap', () => {
         deleteTracksFromMap(ctx, [{ name: 'Shown.gpx', url: 'http://shown' }]);
 
         expect(ctx.setCurrentObjectType).toHaveBeenCalledWith(null);
+    });
+
+    test('hiding a shared track does not close the open own track of the same name', () => {
+        const ctx = cloudCtx();
+        const ownRun = { name: 'Run.gpx', url: 'http://run' };
+        const sharedRun = { ...ownRun, sharedWithMe: true };
+        ctx.selectedGpxFile = ownRun;
+
+        deleteTracksFromMap(ctx, [sharedRun]);
+
+        expect(ctx.setShareWithMeFiles).toHaveBeenCalled();
+        expect(ctx.currentObjectType).toBe(OBJECT_TYPE_CLOUD_TRACK);
     });
 
     test('nothing to hide', () => {
