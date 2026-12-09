@@ -9,7 +9,7 @@ import { getAddressByLatLon } from '../../wpt/WptDetails';
 import styles from '../wptEditPanel.module.css';
 
 // the address is asked only when the map has rested this long, not on every pan
-const ADDRESS_DELAY_MS = 2000;
+const ADDRESS_DELAY_MS = 1000;
 
 const formatDistance = (m) => (m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(2)} km`);
 
