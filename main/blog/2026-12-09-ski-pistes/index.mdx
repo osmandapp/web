@@ -1,0 +1,107 @@
+---
+slug: ski-pistes
+title: Picking a Piste for Every Skier with OsmAnd
+authors: 
+ - tina 
+tags: [marketing,map,android,ios]
+unlisted: true
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+import AndroidStore from '@site/src/components/buttons/AndroidStore.mdx';
+import AppleStore from '@site/src/components/buttons/AppleStore.mdx';
+import LinksTelegram from '@site/src/components/_linksTelegram.mdx';
+import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
+import Translate from '@site/src/components/Translate.js';
+import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.mdx';
+import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
+
+You know the meme about twelve friends planning a winter trip back in September? Four of them are now in St. Anton am Arlberg, having breakfast and arguing about where to start. One has skied every winter since school and wants a red run straight away. Another would rather warm up on a blue. The other two have a lesson in the afternoon and want the easiest slope on the mountain until then.
+
+Here's the catch: Austrian resorts don't use green, so the easiest runs in St. Anton are blue. And the local blues are known for being steeper than blues in most other places, closer to what other resorts would mark red. The color only settles part of the argument. For the rest, they have OsmAnd, which shows every run and lift in the resort offline and lets you check a piste in much more detail than its color.
+
+![St. Anton am Arlberg](./img/st_anton.webp)
+
+{/*truncate*/}
+
+Photo by [Maarten Scheer](https://unsplash.com/@maartenscheer) on [Unsplash](https://unsplash.com/photos/a-snow-covered-mountain-with-a-ski-lift-in-the-distance-oftYYTU7IV0)
+
+
+## A Map Made for Snow
+
+The regular map is good for finding the hotel. Streets, cafés and bus stops all belong there, but on the mountain most of that gets in the way, and the things you actually need are hard to pick out: the pistes, the lifts, and which of them connect.
+
+OsmAnd has a separate map style for this. Turn on the [Ski map view](https://osmand.net/docs/user/plugins/ski-maps) plugin, then open [Configure map](https://osmand.net/docs/user/map/configure-map-menu) and pick [Winter and Ski](https://osmand.net/docs/user/plugins/ski-maps#set-winter-and-ski-map-style) as the map style. Nothing extra needs to be downloaded, because piste data is already part of the regular offline map, so the map you'd take on the trip anyway is enough. Once the style is on, the map looks different. Pistes appear as colored lines, lifts and gondolas get their stations, and the town below fades into the background.
+
+The style works in any profile, but it fits best with the [Skiing profile](https://osmand.net/docs/user/plugins/ski-maps#skiing-profile), where it's turned on by default. That profile also comes with its own navigation, which builds routes along pistes and lifts, and we'll get back to it when the four of them try to plan a day together. Back in town, switching to the walking profile brings the usual map back, and nothing set up for the mountain changes.
+
+If the trip goes beyond the resort, there's one more switch worth knowing about. [Ski slopes and routes](https://osmand.net/docs/user/plugins/ski-maps#ski-slope-routes) in the Routes section of Configure map shows Nordic trails, ski touring routes and sledding paths outside the resort boundaries, all of which the ski navigation can use.
+
+![Winter and Ski Map Style](./img/winter_ski_style.webp)
+
+
+## What the Colors Say
+
+On the mountain itself, there isn't much color. Everything is white except the poles along the runs and the signs at the top. On the map it's the other way around: every piste is a colored line, and the color tells you how hard it is.
+
+In Europe, OsmAnd uses five colors: green for beginner slopes, blue for easy runs, red for intermediate, gray for advanced (these are black on resort signs), and yellow for expert. In North America and Japan, the map follows local signs instead, so an easy run in Colorado is green on the map, just like on the slope. All the symbols are in the [Ski map legend](https://osmand.net/docs/user/map-legend/ski-map).
+
+Nordic trails, ski touring routes and sledding paths are on the map too, each drawn in its own style. Nordic trails often leave the resort and go on for kilometers through the valley.
+
+![Piste Colors](./img/piste_colors.webp)
+
+
+## Look Past the Color
+
+Tap a piste, and OsmAnd shows its name, number, difficulty, grooming, length, how much height it drops, and whether it's lit in the evening. Open it as a track, and you get an elevation profile. Slide your finger along it, and a marker moves down the run on the map, showing the altitude and the slope at each point.
+
+That's handy in St. Anton, where the blues are steeper than in most places. [Ski Arlberg](https://www.skiarlberg.at/en/st-anton/live-info/ski-runs) allows up to 25% on blue runs, 25 to 40% on red, and more than 40% on black. The profile shows whether a blue run reaches 25% only near the top or stays close to it all the way down. For someone on their second day on skis, that matters more than the color.
+
+|| |
+|:--------|:---------|
+|![Piste Details](./img/piste_details.webp)| ![Elevation Profile](./img/elevation_profile.webp) |
+
+For the ground around the runs, there's the Topography plugin. [Contour lines](https://osmand.net/docs/user/plugins/topography#contour-lines) show the shape of the terrain. [Terrain](https://osmand.net/docs/user/plugins/topography#terrain) can shade the relief or color it by altitude or slope angle, and with OsmAnd Pro, Slope can switch to an Avalanche color scheme that marks the angles where avalanches usually start. [3D Relief](https://osmand.net/docs/user/plugins/topography#3d-relief) lets you tilt the map and see which side of the mountain a run goes down. Contour lines and Terrain are [paid features](https://osmand.net/docs/user/purchases/), and 3D Relief comes with OsmAnd Pro.
+
+
+
+## Groomed, Lit, or Left Wild
+
+Besides its pistes, St. Anton has ski routes. They're marked and protected from avalanches, but they aren't groomed and nobody checks them regularly. On the map, most of them look just like the pistes next to them, red or gray, and the only obvious hint is the word Skiroute in the name.
+
+To see the difference, turn on [Piste grooming](https://osmand.net/docs/user/plugins/ski-maps#grooming-trails) in the Details section of Configure map. Each piste then shows how it's prepared, and runs that aren't groomed at all get a dotted line on top. On a red line, that dotted pattern is a good reason to read the name before you drop in.
+
+In the same Details list, [Street lighting](https://osmand.net/docs/user/plugins/ski-maps#night-and-lighting) shows which runs are lit in the evening. Night mode works with the Winter and Ski style, so the map stays readable after dark and doesn't light up the whole chairlift.
+
+
+## One Day, Different Pistes
+
+The Skiing profile builds routes along pistes and lifts. If it's not in your list yet, switch it on in the profile settings first. Then set a start and a finish, and OsmAnd finds the way down, or the lift up when the finish is above you.
+
+The [route settings](https://osmand.net/docs/user/navigation/routing/ski-routing) decide which pistes are fair game. Preferred difficulty can be set to Beginner, Intermediate, Advanced or Expert. The route tries to keep to that level, though it may use an easier or harder piste if that's much shorter. If some levels should never come up, turn off Allow intermediate routes, Allow advanced routes or Allow expert routes. Off-piste goes from Do not go offpiste to Prefer offpiste, and it's best left on the first option unless you know the mountain well.
+
+So everyone sets their own level, gets their own line down, and puts the same hut as the finish for lunch. The phone takes care of the rest.
+
+|| |
+|:--------|:---------|
+|![Ski Routing Settings](./img/ski_routing_settings.webp)| ![Ski Route](./img/ski_route.webp) |
+
+
+## Which Piste Is Yours?
+
+By the end of the day, nobody argues about colors anymore. Everyone has found their own run on the map and knows why it's theirs. Everything you need to set up the ski map is in the [Ski Maps](https://osmand.net/docs/user/plugins/ski-maps) documentation.
+
+
+______________________________________________
+
+
+
+
+**We appreciate your interest in us and thank you for taking the time to read this article. Join us on social media to keep up to date with the latest news and share your experiences. Your opinion is important to us.**
+
+- **Follow**: <LinksSocial/>
+
+- **Join**: <LinksTelegram/>
+
+- **Get**: &nbsp;<AndroidStore/> <AppleStore/>
