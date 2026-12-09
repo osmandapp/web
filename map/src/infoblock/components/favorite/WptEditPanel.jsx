@@ -204,7 +204,9 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                 lon: ctx.addFavorite.location.lng.toFixed(7),
             });
         }
-    }, [ctx.addFavorite]);
+        // only when another point is opened: other addFavorite updates (preview, pan, Change location)
+        // must not reset a location picked with Change location
+    }, [ctx.addFavorite?.editWpt, ctx.addFavorite?.location]);
 
     useEffect(() => {
         ctx.setAddFavorite((prev) => ({
