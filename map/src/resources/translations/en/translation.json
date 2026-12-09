@@ -392,6 +392,7 @@
   "shared_string_settings": "Settings",
   "general_settings_2": "General settings",
   "preferred_locale": "Display language",
+  "system_locale": "System",
   "reset_to_default": "Reset to default",
   "shared_string_show": "Show",
   "shared_string_appearance": "Appearance",
