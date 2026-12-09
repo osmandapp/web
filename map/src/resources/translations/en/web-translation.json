@@ -509,6 +509,8 @@
     "route_too_many_points_title": "Route can't be calculated",
     "route_too_many_points_msg": "This track has {{points}} track points. The web calculates a route for up to {{count}} of them. Trim the track or use the OsmAnd app.",
     "alt_route_label": "Route {{n}}",
+    "alt_route_fastest": "Fastest",
+    "alt_route_shortest": "Shortest",
     "alt_route_longer": "{{value}} {{unit}} longer",
     "alt_route_shorter": "{{value}} {{unit}} shorter",
     "selected_track": "Selected track",
