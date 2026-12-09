@@ -10,11 +10,14 @@ import AppContext, {
     isTrackAnalyzer,
     OBJECT_TYPE_STOP,
     OBJECT_TYPE_TRAVEL,
+    OBJECT_TYPE_POI,
+    OBJECT_TYPE_FAVORITE,
+    OBJECT_TYPE_CLOUD_TRACK,
     TRAVEL_ROUTE_ID_PARAM,
     FAVORITES_URL_PARAM_FOLDER,
 } from '../../context/AppContext';
 import TravelContext from '../../context/TravelContext';
-import React, { useState, useContext, useEffect, useCallback } from 'react';
+import React, { useState, useContext, useEffect, useCallback, useRef } from 'react';
 import TrackTabList, { TRACK_TAB_IDS } from './tabs/TrackTabList';
 import TrackContextMenu from './track/TrackContextMenu';
 import isEmpty from 'lodash-es/isEmpty';
@@ -46,6 +49,15 @@ import { useUpdateQueryParam } from '../../util/hooks/menu/useUpdateQueryParam';
 import { useZoomToFit } from '../../util/hooks/map/useZoomToFit';
 import { useFocusMode } from '../../util/hooks/map/useFocusMode';
 import Loading from '../../menu/errors/Loading';
+
+// objects that Back/Forward closes when the URL no longer points to them
+const HISTORY_CLOSED_OBJECT_TYPES = [
+    OBJECT_TYPE_POI,
+    OBJECT_TYPE_STOP,
+    OBJECT_TYPE_FAVORITE,
+    OBJECT_TYPE_CLOUD_TRACK,
+    OBJECT_TYPE_TRAVEL,
+];
 
 export default function InformationBlock({
     showInfoBlock,
@@ -189,13 +201,8 @@ export default function InformationBlock({
     // update URL for info track menu
     useEffect(() => {
         if (trackName && !ctx.shareFile) {
-            navigate(
-                {
-                    pathname:
-                        MAIN_URL_WITH_SLASH + TRACKS_URL + INFO_MENU_URL + encodeURIComponent(encodeString(trackName)),
-                    hash: window.location.hash,
-                },
-                { replace: true }
+            navigateToInfoUrl(
+                MAIN_URL_WITH_SLASH + TRACKS_URL + INFO_MENU_URL + encodeURIComponent(encodeString(trackName))
             );
         }
     }, [trackName]);
@@ -221,16 +228,24 @@ export default function InformationBlock({
             const fullName =
                 encodeURIComponent(encodeString(favGroup)) + '/' + encodeURIComponent(encodeString(favName));
             const folder = ctx.selectedGpxFile.openedFolder;
-            navigate(
-                {
-                    pathname: MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName,
-                    search: folder ? createUrlParams({ [FAVORITES_URL_PARAM_FOLDER]: folder }) : undefined,
-                    hash: globalThis.location.hash,
-                },
-                { replace: true }
+            navigateToInfoUrl(
+                MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName,
+                folder ? createUrlParams({ [FAVORITES_URL_PARAM_FOLDER]: folder }) : undefined
             );
         }
     }, [ctx.selectedGpxFile.markerCurrent]);
+
+    // Opening a track or a favorite from a list is a step of browser history, so Back returns to the list.
+    // Switching or renaming inside the info menu replaces the step; the same URL (opened by Back/Forward) adds none.
+    function navigateToInfoUrl(pathname, search) {
+        if (pathname === location.pathname) {
+            return;
+        }
+        navigate(
+            { pathname, search, hash: globalThis.location.hash },
+            { replace: location.pathname.includes(INFO_MENU_URL) }
+        );
+    }
 
     // detect leaving from Local Track Editor when another kind of object type is activated
     useEffect(() => {
@@ -341,6 +356,63 @@ export default function InformationBlock({
             setOpenWptTab(false);
         }
     }, [openWptTab]);
+
+    // Browser Back/Forward: the URL decides what is open. The open object is closed here, together with
+    // the router's location update; the code that opens objects by URL then opens what the new URL points to.
+    const lastUrlRef = useRef(null);
+    const closeObjectOnHistoryStepRef = useRef(null);
+    closeObjectOnHistoryStepRef.current = closeObjectOnHistoryStep;
+
+    useEffect(() => {
+        lastUrlRef.current = location.pathname + location.search;
+    }, [location.pathname, location.search]);
+
+    useEffect(() => {
+        const onPopState = () => {
+            // the map position lives in the hash, moving the map is not a step to react to
+            if (globalThis.location.pathname + globalThis.location.search !== lastUrlRef.current) {
+                closeObjectOnHistoryStepRef.current();
+            }
+        };
+        globalThis.addEventListener('popstate', onPopState);
+        return () => globalThis.removeEventListener('popstate', onPopState);
+    }, []);
+
+    function closeObjectOnHistoryStep() {
+        // the route editor and an edited favorite keep their state
+        if (ctx.createTrack?.enable || showWptEditPanel || ctx.exitGuards.wptEdit?.hasChanges) {
+            return;
+        }
+        // a hovered list row keeps its id, and an object URL is not opened while an id is set (GlobalFrame)
+        ctx.setSelectedWptId(null);
+        const objectType = ctx.currentObjectType;
+        const openTrack =
+            !isEmpty(ctx.selectedGpxFile) &&
+            [OBJECT_TYPE_CLOUD_TRACK, OBJECT_TYPE_FAVORITE, OBJECT_TYPE_TRAVEL].includes(objectType);
+        if (!ctx.selectedWpt && !ctx.selectedSearchObj && !openTrack) {
+            return;
+        }
+        if (objectType === OBJECT_TYPE_CLOUD_TRACK) {
+            hideTrackFromMapIfNotVisible(ctx.selectedGpxFile);
+            ctx.setSelectedCloudTrackObj(null);
+        }
+        if (objectType === OBJECT_TYPE_TRAVEL) {
+            ttx.setSelectedTravelRoute(null);
+        }
+        if (openTrack) {
+            ctx.setSelectedGpxFile({});
+            setTrackName(null);
+        }
+        ctx.setSelectedWpt(null);
+        ctx.setSelectedSearchObj(null);
+        ctx.setSelectedFavoriteObj(null);
+        ctx.setPoiByUrl((prev) => (prev ? { ...prev, open: false } : prev));
+        ctx.setStopByUrl((prev) => (prev ? { ...prev, open: false } : prev));
+        if (HISTORY_CLOSED_OBJECT_TYPES.includes(objectType)) {
+            ctx.setCurrentObjectType(null);
+        }
+        setShowInfoBlock(false);
+    }
 
     function hideTrackFromMapIfNotVisible(track) {
         if (!isEmpty(track) && !isVisibleTrack(track)) {

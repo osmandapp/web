@@ -160,7 +160,9 @@ const GlobalFrame = () => {
             if (menuInfo !== null) {
                 setMenuInfo(null);
             }
-            if (location.pathname !== MAIN_URL_WITH_SLASH) {
+            // the real URL: a navigation started in the same tick is not in the router's location yet,
+            // and a second push of the same page would make Back do nothing once
+            if (globalThis.location.pathname !== MAIN_URL_WITH_SLASH) {
                 if (ctx.pageParams[MAIN_PAGE_TYPE] !== undefined) {
                     navigate(MAIN_URL_WITH_SLASH + ctx.pageParams[MAIN_PAGE_TYPE] + liveHash());
                 } else {
@@ -231,7 +233,8 @@ const GlobalFrame = () => {
                 return prev ? { ...prev, open: false } : prev;
             });
         }
-    }, [location.pathname]);
+        // search too: Back/Forward between two objects keeps the pathname
+    }, [location.pathname, location.search]);
 
     useEffect(() => {
         if (location.pathname.includes(STOP_URL)) {
