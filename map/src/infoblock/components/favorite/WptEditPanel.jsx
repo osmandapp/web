@@ -1,5 +1,5 @@
 import { Box, IconButton, ListItemText } from '@mui/material';
-import React, { Fragment, useContext, useEffect, useRef, useState } from 'react';
+import React, { Fragment, useContext, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import AppContext, { isTrack } from '../../../context/AppContext';
 import { Add, Delete, EditLocationAltOutlined } from '@mui/icons-material';
@@ -119,17 +119,11 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     const shortDescriptionsChanged = !isEqual(shortDescriptions, initialShortDescriptions);
 
-    // Change location: the stored place of the point being edited, and whether latLon moved off it
-    // only favorites for now; track waypoints are a follow-up
+    // Change location: the stored place of the point being edited (favorites only; track waypoints are a follow-up)
     const savedLatLon =
         isEditMode && !isEditTrackWpt
             ? { lat: Number(editWpt.latlon?.lat ?? editWpt.lat), lon: Number(editWpt.latlon?.lon ?? editWpt.lon) }
             : null;
-    const locationChanged =
-        !!savedLatLon && !!latLon && (Number(latLon.lat) !== savedLatLon.lat || Number(latLon.lon) !== savedLatLon.lon);
-    const locationSavedRef = useRef(false);
-    const locationChangedRef = useRef(false);
-    locationChangedRef.current = locationChanged;
     const filledShortDescriptions = Object.fromEntries(
         Object.entries(shortDescriptions).filter(([, value]) => htmlToText(value))
     );
@@ -142,8 +136,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         favoriteIcon !== (editWpt?.icon ?? MarkerOptions.DEFAULT_WPT_ICON) ||
         favoriteColor !== (editWpt?.color ?? MarkerOptions.DEFAULT_WPT_COLOR) ||
         favoriteShape !== (editWpt?.background ?? MarkerOptions.BACKGROUND_WPT_SHAPE_CIRCLE) ||
-        shortDescriptionsChanged ||
-        locationChanged;
+        shortDescriptionsChanged;
 
     const hasAddChanges =
         favoriteName !== initialName ||
@@ -182,12 +175,9 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         const myOpenKey = ctx.addFavorite?.openKey;
         return () => {
             ctx.setChangeLocation(null);
-            if (isEditMode && locationChangedRef.current && !locationSavedRef.current) {
-                movePinTo(savedLatLon);
-            }
             ctx.setAddFavorite((prev) => {
                 if (!prev || prev.openKey !== myOpenKey) return prev;
-                return { ...prev, location: null, previewAppearance: null, movedLatLng: null };
+                return { ...prev, location: null, previewAppearance: null };
             });
         };
     }, []);
@@ -215,7 +205,8 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         }));
     }, [favoriteColor, favoriteIcon, favoriteShape]);
 
-    async function save() {
+    // location: { lat, lon, address } from Change location, saved together with the form
+    async function save(location = null) {
         setSubmitted(true);
         if (!favoriteName?.trim()) return;
         setProcess(true);
@@ -223,7 +214,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             if (isEditTrackWpt) {
                 saveEditTrackWpt();
             } else {
-                await saveEditFavorite();
+                await saveEditFavorite(location);
             }
         } else if (isAddTrackWpt) {
             saveNewTrackWpt();
@@ -374,13 +365,13 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     }
 
     // Edit existing regular favorite
-    async function saveEditFavorite() {
+    async function saveEditFavorite(location = null) {
         const selectedGroupId = favoriteGroup !== null ? favoriteGroup.id : editWpt.groupId;
         const oldGroupId = useSelected ? ctx.selectedGpxFile.id : editWpt.groupId;
         const selectedGroupName = favoriteGroup !== null ? favoriteGroup.name : editWpt.category;
         const oldGroupName = useSelected ? ctx.selectedGpxFile.file.name : editWpt.group.file.name;
 
-        const currentWpt = getCurrentWpt(selectedGroupName);
+        const currentWpt = getCurrentWpt(selectedGroupName, location);
         if (!currentWpt) {
             setProcess(false);
             return;
@@ -402,7 +393,9 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         );
 
         if (result) {
-            locationSavedRef.current = true;
+            if (location) {
+                movePinTo({ lat: location.lat, lng: location.lon });
+            }
             updateFavoriteGroups({ result, selectedGroupId, oldGroupId, ctx, useSelected, favoriteName });
             setProcess(false);
             closePanel();
@@ -442,7 +435,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         closePanel();
     }
 
-    function getCurrentWpt(selectedGroupName) {
+    function getCurrentWpt(selectedGroupName, location = null) {
         const group = useSelected ? ctx.selectedGpxFile.trackData : ctx.favorites.mapObjs[editWpt.group?.id];
         const wpts = group?.wpts ?? ctx.selectedGpxFile.wpts;
         const w = findSelectedWpt(editWpt, wpts);
@@ -454,9 +447,12 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             w.background = favoriteShape;
             w.icon = favoriteIcon;
             w.category = selectedGroupName !== FavoritesManager.DEFAULT_GROUP_NAME ? selectedGroupName : null;
-            if (locationChanged) {
-                w.lat = Number(latLon.lat);
-                w.lon = Number(latLon.lon);
+            if (location) {
+                w.lat = location.lat;
+                w.lon = location.lon;
+                if (location.address) {
+                    w.address = location.address;
+                }
             }
             if (shortDescriptionsChanged) {
                 w.ext = withShortDescriptions(w.ext, filledShortDescriptions);
@@ -483,7 +479,6 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             editTrack: false,
             editWpt: null,
             previewAppearance: null,
-            movedLatLng: null,
         }));
         // In case of track waypoint, we need to update info block to show new/edited waypoint details
         if (isTrackWpt) {
@@ -578,7 +573,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     function togglePanel(panel) {
         if (activePanel === 'location') {
-            closeChangeLocation(null);
+            closeChangeLocation();
         }
         const next = activePanel === panel ? null : panel;
         setActivePanel(next);
@@ -602,33 +597,28 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         setActivePanel('location');
         ctx.setChangeLocation({
             start: { lat: Number(latLon.lat), lng: Number(latLon.lon) },
-            infoBlockWidthPx: MENU_INFO_OPEN_SIZE * 2,
+            infoBlockWidthPx: MENU_INFO_OPEN_SIZE,
             center: null,
         });
     }
 
-    function closeChangeLocation(newLatLng) {
+    // back to the edit form, nothing changed: the point returns to the middle of the map
+    function closeChangeLocation() {
         setActivePanel(null);
         ctx.setChangeLocation(null);
-        const ll = newLatLng ?? { lat: Number(latLon.lat), lng: Number(latLon.lon) };
-        movePinTo(ll);
-        // keep the point in the middle of the map once the second panel is gone
         ctx.setAddFavorite((prev) => ({
             ...prev,
-            movedLatLng: ll,
             panRequest: { key: Date.now(), infoBlockWidthPx: MENU_INFO_OPEN_SIZE },
         }));
     }
 
-    function applyChangeLocation(center, newAddress) {
-        const lat = Number(center.lat.toFixed(7));
-        const lon = Number(center.lng.toFixed(7));
-        setLatLon({ lat, lon });
-        if (newAddress) {
-            setFavoriteAddress(newAddress);
-            setAddAddress(true);
-        }
-        closeChangeLocation({ lat, lng: lon });
+    // Apply saves the favorite at the map centre and leaves Edit
+    async function applyChangeLocation(center, newAddress) {
+        await save({
+            lat: Number(center.lat.toFixed(7)),
+            lon: Number(center.lng.toFixed(7)),
+            address: newAddress,
+        });
     }
 
     function selectFavoriteGroup(group) {
@@ -725,13 +715,6 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                     onClose={closeActivePanel}
                 />
             )}
-            {activePanel === 'location' && (
-                <ChangeLocationPanel
-                    savedLatLon={savedLatLon}
-                    onApply={applyChangeLocation}
-                    onCancel={() => closeChangeLocation(null)}
-                />
-            )}
             {activePanel === 'icon' && (
                 <IconSelectionPanel
                     selectedIcon={favoriteIcon}
@@ -749,148 +732,157 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                     onClose={closeActivePanel}
                 />
             )}
-            <Box className={styles.panel}>
-                {process && <OverlayLinearProgress />}
-                <HeaderWithUnderline
-                    title={title}
-                    onClose={handleClose}
-                    showBackButton={isEditMode}
-                    appBarProps={{ id: isEditMode ? 'se-back-edit-wpt-panel' : 'se-close-add-wpt-panel' }}
-                    rightContent={
-                        <Box className={styles.saveAction}>
-                            <PrimaryBtn
-                                id={isEditMode ? 'se-edit-fav-item-submit' : 'se-add-fav-btn'}
-                                text={t('web:shared_string_save')}
-                                disabled={errorName || groupHasSameWpt()}
-                                action={save}
-                            />
-                        </Box>
-                    }
+            {activePanel === 'location' ? (
+                <ChangeLocationPanel
+                    savedLatLon={savedLatLon}
+                    process={process}
+                    onApply={applyChangeLocation}
+                    onCancel={closeChangeLocation}
                 />
-                <Box id={isEditMode ? 'se-edit-fav-dialog' : 'se-add-fav-dialog'} className={styles.content}>
-                    <Box className={styles.fields}>
-                        <FavoriteName
-                            favoriteName={favoriteName}
-                            setFavoriteName={setFavoriteName}
-                            onAutoFill={isAddMode ? setInitialName : undefined}
-                            favoriteGroup={favoriteGroup}
-                            favorite={isEditMode ? editWpt : undefined}
-                            setErrorName={setErrorName}
-                            submitted={submitted}
-                        />
-                        {!addAddress && (
-                            <ListItemText sx={{ maxWidth: `${PANEL_CONTENT_WIDTH}px` }}>
-                                <IconButton
-                                    id={'se-add-fav-add-address-btn'}
-                                    sx={{ mt: -1 }}
-                                    onClick={() => setAddAddress(true)}
-                                >
-                                    <Add />
-                                </IconButton>
-                                {t('web:fav_add_address')}
-                            </ListItemText>
-                        )}
-                        {addAddress && (
-                            <FavoriteAddress
-                                favoriteAddress={favoriteAddress}
-                                setFavoriteAddress={setFavoriteAddress}
-                                onAutoFill={setInitialAddress}
-                                latLon={isAddMode ? latLon : null}
-                                searchOnOpen={openedAddress !== ADDRESS_NOT_FOUND}
-                            />
-                        )}
-                    </Box>
-                    {savedLatLon && latLon && (
-                        <>
-                            <ThickDivider mt={0} mb={0} />
-                            <DefaultItem
-                                id="se-edit-fav-change-location"
-                                icon={<EditLocationAltOutlined sx={{ color: '#237BFF' }} />}
-                                name={t('web:change_location')}
-                                additionalInfo={`${Number(latLon.lat).toFixed(6)}, ${Number(latLon.lon).toFixed(6)}`}
-                                onClick={openChangeLocation}
-                            />
-                        </>
-                    )}
-                    <ThickDivider />
-                    <FavoriteDescription
-                        favoriteDescription={favoriteDescription}
-                        onClick={() => togglePanel('description')}
-                    />
-                    {!isTrackWpt &&
-                        visibleShortDescriptions.map(([key, value]) => (
-                            <Fragment key={key}>
-                                <ThickDivider />
-                                <FavoriteDescription
-                                    id={`se-edit-fav-short-desc-${getShortDescriptionLang(key)}`}
-                                    title={getShortDescriptionTitle(key)}
-                                    favoriteDescription={value}
-                                    onClick={() => togglePanel(key)}
+            ) : (
+                <Box className={styles.panel}>
+                    {process && <OverlayLinearProgress />}
+                    <HeaderWithUnderline
+                        title={title}
+                        onClose={handleClose}
+                        showBackButton={isEditMode}
+                        appBarProps={{ id: isEditMode ? 'se-back-edit-wpt-panel' : 'se-close-add-wpt-panel' }}
+                        rightContent={
+                            <Box className={styles.saveAction}>
+                                <PrimaryBtn
+                                    id={isEditMode ? 'se-edit-fav-item-submit' : 'se-add-fav-btn'}
+                                    text={t('web:shared_string_save')}
+                                    disabled={errorName || groupHasSameWpt()}
+                                    action={save}
                                 />
-                            </Fragment>
-                        ))}
-                    <ThickDivider />
-                    <FavoriteGroup
-                        favoriteGroup={favoriteGroup}
-                        setFavoriteGroup={selectFavoriteGroup}
-                        defaultGroup={defaultGroup}
-                        isTrackWpt={isTrackWpt}
-                    />
-                    <ThickDivider mt={0} mb={0} />
-                    <SubTitleMenu text={t('shared_string_appearance')} />
-                    <SimpleItemWithRightIcon
-                        id="se-fav-icon-row"
-                        name={t('web:wpt_appearance_icon_label')}
-                        onClick={() => togglePanel('icon')}
-                        rightIcon={
-                            <WptIconPreview
-                                icon={favoriteIcon}
-                                color={favoriteColor}
-                                shape={favoriteShape}
-                                size={APPEARANCE_PREVIEW_SIZE}
-                            />
+                            </Box>
                         }
                     />
-                    <DividerWithMargin margin={'16px'} />
-                    <SimpleItemWithRightIcon
-                        id="se-fav-color-row"
-                        name={t('web:wpt_appearance_color_label')}
-                        onClick={() => togglePanel('color')}
-                        rightIcon={
-                            <Box
-                                sx={{ width: APPEARANCE_PREVIEW_SIZE, height: APPEARANCE_PREVIEW_SIZE }}
-                                dangerouslySetInnerHTML={{
-                                    __html: getShapeSvg(favoriteShape, favoriteColor, APPEARANCE_PREVIEW_SIZE),
-                                }}
+                    <Box id={isEditMode ? 'se-edit-fav-dialog' : 'se-add-fav-dialog'} className={styles.content}>
+                        <Box className={styles.fields}>
+                            <FavoriteName
+                                favoriteName={favoriteName}
+                                setFavoriteName={setFavoriteName}
+                                onAutoFill={isAddMode ? setInitialName : undefined}
+                                favoriteGroup={favoriteGroup}
+                                favorite={isEditMode ? editWpt : undefined}
+                                setErrorName={setErrorName}
+                                submitted={submitted}
                             />
-                        }
-                    />
-                    <DividerWithMargin margin={'16px'} />
-                    <FavoriteShape
-                        favoriteShape={favoriteShape}
-                        setFavoriteShape={setByUser('shape', setFavoriteShape)}
-                    />
-                    {isEditMode && !isEditTrackWpt && (
-                        <>
-                            <ThickDivider mt={0} mb={0} />
-                            <DefaultItem
-                                id={'se-delete-fav-item'}
-                                icon={<Delete sx={{ color: 'error.main' }} />}
-                                name={t('web:remove_favorite')}
-                                onClick={() => setDeleteWptDialogOpen(true)}
-                            />
-                            {deleteWptDialogOpen && (
-                                <DeleteWptDialog
-                                    dialogOpen={deleteWptDialogOpen}
-                                    setDialogOpen={setDeleteWptDialogOpen}
-                                    wpt={editWpt}
+                            {!addAddress && (
+                                <ListItemText sx={{ maxWidth: `${PANEL_CONTENT_WIDTH}px` }}>
+                                    <IconButton
+                                        id={'se-add-fav-add-address-btn'}
+                                        sx={{ mt: -1 }}
+                                        onClick={() => setAddAddress(true)}
+                                    >
+                                        <Add />
+                                    </IconButton>
+                                    {t('web:fav_add_address')}
+                                </ListItemText>
+                            )}
+                            {addAddress && (
+                                <FavoriteAddress
+                                    favoriteAddress={favoriteAddress}
+                                    setFavoriteAddress={setFavoriteAddress}
+                                    onAutoFill={setInitialAddress}
+                                    latLon={isAddMode ? latLon : null}
+                                    searchOnOpen={openedAddress !== ADDRESS_NOT_FOUND}
                                 />
                             )}
-                        </>
-                    )}
-                    <ColorBlock color={'#f0f0f0'} />
+                        </Box>
+                        {savedLatLon && latLon && (
+                            <>
+                                <ThickDivider mt={0} mb={0} />
+                                <DefaultItem
+                                    id="se-edit-fav-change-location"
+                                    icon={<EditLocationAltOutlined sx={{ color: '#237BFF' }} />}
+                                    name={t('web:change_location')}
+                                    additionalInfo={`${Number(latLon.lat).toFixed(6)}, ${Number(latLon.lon).toFixed(6)}`}
+                                    onClick={openChangeLocation}
+                                />
+                            </>
+                        )}
+                        <ThickDivider />
+                        <FavoriteDescription
+                            favoriteDescription={favoriteDescription}
+                            onClick={() => togglePanel('description')}
+                        />
+                        {!isTrackWpt &&
+                            visibleShortDescriptions.map(([key, value]) => (
+                                <Fragment key={key}>
+                                    <ThickDivider />
+                                    <FavoriteDescription
+                                        id={`se-edit-fav-short-desc-${getShortDescriptionLang(key)}`}
+                                        title={getShortDescriptionTitle(key)}
+                                        favoriteDescription={value}
+                                        onClick={() => togglePanel(key)}
+                                    />
+                                </Fragment>
+                            ))}
+                        <ThickDivider />
+                        <FavoriteGroup
+                            favoriteGroup={favoriteGroup}
+                            setFavoriteGroup={selectFavoriteGroup}
+                            defaultGroup={defaultGroup}
+                            isTrackWpt={isTrackWpt}
+                        />
+                        <ThickDivider mt={0} mb={0} />
+                        <SubTitleMenu text={t('shared_string_appearance')} />
+                        <SimpleItemWithRightIcon
+                            id="se-fav-icon-row"
+                            name={t('web:wpt_appearance_icon_label')}
+                            onClick={() => togglePanel('icon')}
+                            rightIcon={
+                                <WptIconPreview
+                                    icon={favoriteIcon}
+                                    color={favoriteColor}
+                                    shape={favoriteShape}
+                                    size={APPEARANCE_PREVIEW_SIZE}
+                                />
+                            }
+                        />
+                        <DividerWithMargin margin={'16px'} />
+                        <SimpleItemWithRightIcon
+                            id="se-fav-color-row"
+                            name={t('web:wpt_appearance_color_label')}
+                            onClick={() => togglePanel('color')}
+                            rightIcon={
+                                <Box
+                                    sx={{ width: APPEARANCE_PREVIEW_SIZE, height: APPEARANCE_PREVIEW_SIZE }}
+                                    dangerouslySetInnerHTML={{
+                                        __html: getShapeSvg(favoriteShape, favoriteColor, APPEARANCE_PREVIEW_SIZE),
+                                    }}
+                                />
+                            }
+                        />
+                        <DividerWithMargin margin={'16px'} />
+                        <FavoriteShape
+                            favoriteShape={favoriteShape}
+                            setFavoriteShape={setByUser('shape', setFavoriteShape)}
+                        />
+                        {isEditMode && !isEditTrackWpt && (
+                            <>
+                                <ThickDivider mt={0} mb={0} />
+                                <DefaultItem
+                                    id={'se-delete-fav-item'}
+                                    icon={<Delete sx={{ color: 'error.main' }} />}
+                                    name={t('web:remove_favorite')}
+                                    onClick={() => setDeleteWptDialogOpen(true)}
+                                />
+                                {deleteWptDialogOpen && (
+                                    <DeleteWptDialog
+                                        dialogOpen={deleteWptDialogOpen}
+                                        setDialogOpen={setDeleteWptDialogOpen}
+                                        wpt={editWpt}
+                                    />
+                                )}
+                            </>
+                        )}
+                        <ColorBlock color={'#f0f0f0'} />
+                    </Box>
                 </Box>
-            </Box>
+            )}
         </>
     );
 }

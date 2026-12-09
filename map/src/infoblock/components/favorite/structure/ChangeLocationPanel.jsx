@@ -3,7 +3,6 @@ import { Box, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import L from 'leaflet';
 import AppContext from '../../../../context/AppContext';
-import SecondaryMenuDrawer from '../../../../frame/components/other/SecondaryMenuDrawer';
 import HeaderWithUnderline from '../../../../frame/components/header/HeaderWithUnderline';
 import PrimaryBtn from '../../../../frame/components/btns/PrimaryBtn';
 import { getAddressByLatLon } from '../../wpt/WptDetails';
@@ -15,10 +14,11 @@ const ADDRESS_DELAY_MS = 2000;
 const formatDistance = (m) => (m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(2)} km`);
 
 /**
- * Second panel of Edit favorite: the point stays in the centre of the map (ChangeLocationLayer),
- * the user moves the map, Apply takes the centre as the new location.
+ * Change location, shown in place of Edit favorite: the point stays in the centre of the map
+ * (ChangeLocationLayer), the user moves the map; Apply saves the favorite there and leaves Edit,
+ * Back returns to the edit form.
  */
-export default function ChangeLocationPanel({ savedLatLon, onApply, onCancel }) {
+export default function ChangeLocationPanel({ savedLatLon, process = false, onApply, onCancel }) {
     const ctx = useContext(AppContext);
     const { t } = useTranslation();
 
@@ -49,10 +49,14 @@ export default function ChangeLocationPanel({ savedLatLon, onApply, onCancel }) 
         };
     }, [center?.lat, center?.lng]);
 
-    function apply() {
-        if (!center) return;
-        // an address of a place the map has already left is not passed on
-        onApply(center, searching || waiting ? null : address);
+    async function apply() {
+        if (!center || process) return;
+        // the delayed lookup may not have run yet: the saved address must describe the new place
+        let found = waiting || searching ? null : address;
+        if (!found) {
+            found = await getAddressByLatLon(center.lat, center.lng).catch(() => null);
+        }
+        onApply(center, found || null);
     }
 
     useEffect(() => {
@@ -64,13 +68,13 @@ export default function ChangeLocationPanel({ savedLatLon, onApply, onCancel }) 
         };
         document.addEventListener('keydown', onKey);
         return () => document.removeEventListener('keydown', onKey);
-    }, [center, address, searching, waiting]);
+    }, [center, address, searching, waiting, process]);
 
     const distance =
         center && savedLatLon ? L.latLng(savedLatLon.lat, savedLatLon.lon).distanceTo(L.latLng(center)) : 0;
 
     return (
-        <SecondaryMenuDrawer onClose={onCancel}>
+        <Box className={styles.panel}>
             <HeaderWithUnderline
                 title={t('web:change_location')}
                 onClose={onCancel}
@@ -81,7 +85,7 @@ export default function ChangeLocationPanel({ savedLatLon, onApply, onCancel }) 
                         <PrimaryBtn
                             id="se-change-location-apply"
                             text={t('shared_string_apply')}
-                            disabled={!center}
+                            disabled={!center || process}
                             action={apply}
                         />
                     </Box>
@@ -105,6 +109,6 @@ export default function ChangeLocationPanel({ savedLatLon, onApply, onCancel }) 
                     </Typography>
                 )}
             </Box>
-        </SecondaryMenuDrawer>
+        </Box>
     );
 }
