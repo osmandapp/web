@@ -16,7 +16,7 @@ import {
 } from '@mui/material';
 import { Cancel, ExpandLess, ExpandMore, KeyboardDoubleArrowDown, KeyboardDoubleArrowUp } from '@mui/icons-material';
 import PointManager from '../../../manager/PointManager';
-import { getResolvedPointsGroups, isWptGroupShown } from '../../../manager/track/TracksManager';
+import { getResolvedPointsGroups, getTrackKey, isWptGroupShown } from '../../../manager/track/TracksManager';
 import { confirm } from '../../../dialogs/GlobalConfirmationDialog';
 import { useWindowSize } from '../../../util/hooks/useWindowSize';
 import { createPoiIcon } from '../../../map/markers/MarkerOptions';
@@ -26,7 +26,6 @@ import { updateGroupsVisibility } from '../../../manager/track/TrackAppearanceMa
 import { ReactComponent as EmptyIcon } from '../../../assets/icons/ic_action_track_disabled.svg';
 import styles from '../../../menu/errors/errors.module.css';
 import { useTranslation } from 'react-i18next';
-import { visibleCacheName } from '../../../menu/visibletracks/VisibleTracks';
 
 // distinct component
 const WaypointGroup = ({
@@ -344,7 +343,7 @@ export default function WaypointsTab() {
         updateGroupsVisibility(ctx, groupNames, !newMassVisible, debouncerTimer);
     };
 
-    const trackKey = visibleCacheName(ctx.selectedGpxFile, ctx.selectedGpxFile.sharedWithMe);
+    const trackKey = getTrackKey(ctx.selectedGpxFile);
 
     const pointsChangedString = useMemo(() => {
         const nLayers = getLayers().length; // used to react to undo/redo

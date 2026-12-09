@@ -205,7 +205,7 @@ export default function InformationBlock({
     useEffect(() => {
         const name = ctx.selectedGpxFile?.name;
         if (trackName && name && name !== trackName && !ctx.shareFile && isCloudTrack(ctx)) {
-            setUrlTrack(name, getShareKey(ctx.selectedGpxFile));
+            setUrlTrack(name);
         }
     }, [ctx.selectedGpxFile?.name]);
 
@@ -344,7 +344,7 @@ export default function InformationBlock({
         if (!isEmpty(track) && !isVisibleTrack(track)) {
             const smartf = getTrackSmartf(track);
             const file = getFileStorage({ ctx, smartf, type: GPX })?.[track.name];
-            // hide the track in its own storage: the own tracks or the shared files
+            // remove share file from visible tracks
             if (file) {
                 closeTrack(ctx, file, smartf);
             }
@@ -407,7 +407,7 @@ export default function InformationBlock({
 
     function closeMapObjectMenu() {
         ctx.setCloseMapObj(true);
-        if (!ctx.selectedGpxFile.sharedWithMe && !isEmpty(ctx.gpxFiles) && ctx.gpxFiles[ctx.selectedGpxFile.name]) {
+        if (!isShareTrack(ctx) && !isEmpty(ctx.gpxFiles) && ctx.gpxFiles[ctx.selectedGpxFile.name]) {
             ctx.mutateGpxFiles((o) => (o[ctx.selectedGpxFile.name].mapObj = null));
         }
     }
@@ -430,7 +430,7 @@ export default function InformationBlock({
         // If openGroups is empty (e.g. track was opened directly from Garmin last-sync menu),
         // rebuild the full folder stack from the track name so the back button navigates
         // correctly through each parent folder (openGroups acts as a stack — pop() goes up one level).
-        if (!ctx.selectedGpxFile?.sharedWithMe && (!ctx.openGroups || ctx.openGroups.length === 0)) {
+        if (!isShareTrack(ctx) && (!ctx.openGroups || ctx.openGroups.length === 0)) {
             const fileName = ctx.selectedGpxFile?.name;
             if (fileName) {
                 const folderParts = fileName.split('/').slice(0, -1);

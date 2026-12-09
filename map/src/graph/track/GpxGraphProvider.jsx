@@ -1,7 +1,13 @@
 import React, { useContext, useEffect, useMemo, useState } from 'react';
 import GpxGraph from './GpxGraph';
 import AppContext from '../../context/AppContext';
-import { equalsPoints, getAllPoints, getTrackPoints, withEditedPoints } from '../../manager/track/TracksManager';
+import {
+    equalsPoints,
+    getAllPoints,
+    getTrackKey,
+    getTrackPoints,
+    withEditedPoints,
+} from '../../manager/track/TracksManager';
 import isEmpty from 'lodash-es/isEmpty';
 import isEqual from 'lodash-es/isEqual';
 import pick from 'lodash-es/pick';
@@ -12,7 +18,6 @@ import { trackProfile } from '../model/profile';
 import { computeSlopes } from '../model/slopes';
 import { roadAttributeCharts, roadAttributeRuns } from './roadAttributes';
 import { useGraphUnits } from '../../util/hooks/useGraphUnits';
-import { visibleCacheName } from '../../menu/visibletracks/VisibleTracks';
 
 const DEFAULT_VISIBILITY = { [ELEVATION]: true, [ELEVATION_SRTM]: true, [SPEED]: false, [SLOPE]: false };
 const KEPT_FOR_ANOTHER_TRACK = [SPEED, SLOPE];
@@ -57,7 +62,7 @@ const GpxGraphProvider = ({ width }) => {
         if (pointsChanged || !isEqual(available, data?.available)) {
             setData({ track, points, available });
         }
-        const trackKey = visibleCacheName(ctx.selectedGpxFile, ctx.selectedGpxFile.sharedWithMe);
+        const trackKey = getTrackKey(ctx.selectedGpxFile);
         if (trackKey !== choices.trackKey) {
             setChoices((prev) => ({
                 trackKey,

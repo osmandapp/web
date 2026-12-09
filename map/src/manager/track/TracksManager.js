@@ -16,7 +16,7 @@ import { saveTrackToLocal } from './SaveTrackManager';
 import L from 'leaflet';
 import MarkerOptions from '../../map/markers/MarkerOptions';
 import anchorme from 'anchorme';
-import { isVisibleTrack, updateVisibleCache } from '../../menu/visibletracks/VisibleTracks';
+import { isVisibleTrack, updateVisibleCache, visibleCacheName } from '../../menu/visibletracks/VisibleTracks';
 import { createInfoMenuUrl, getFileStorage, GPX, TRACKS_URL } from '../GlobalManager';
 import { closeTrack } from './DeleteTrackManager';
 import { SHARE_TYPE, SMART_TYPE } from '../../menu/share/shareConstants';
@@ -146,6 +146,10 @@ export function getFileName(currentFile) {
 
 export function isSameTrack(track, otherTrack) {
     return track?.name === otherTrack?.name && !!track?.sharedWithMe === !!otherTrack?.sharedWithMe;
+}
+
+export function getTrackKey(track) {
+    return visibleCacheName(track, track.sharedWithMe);
 }
 
 export function createTrackInfoUrl(name, shareKey) {
