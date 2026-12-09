@@ -189,13 +189,8 @@ export default function InformationBlock({
     // update URL for info track menu
     useEffect(() => {
         if (trackName && !ctx.shareFile) {
-            navigate(
-                {
-                    pathname:
-                        MAIN_URL_WITH_SLASH + TRACKS_URL + INFO_MENU_URL + encodeURIComponent(encodeString(trackName)),
-                    hash: window.location.hash,
-                },
-                { replace: true }
+            navigateToInfoUrl(
+                MAIN_URL_WITH_SLASH + TRACKS_URL + INFO_MENU_URL + encodeURIComponent(encodeString(trackName))
             );
         }
     }, [trackName]);
@@ -221,16 +216,24 @@ export default function InformationBlock({
             const fullName =
                 encodeURIComponent(encodeString(favGroup)) + '/' + encodeURIComponent(encodeString(favName));
             const folder = ctx.selectedGpxFile.openedFolder;
-            navigate(
-                {
-                    pathname: MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName,
-                    search: folder ? createUrlParams({ [FAVORITES_URL_PARAM_FOLDER]: folder }) : undefined,
-                    hash: globalThis.location.hash,
-                },
-                { replace: true }
+            navigateToInfoUrl(
+                MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName,
+                folder ? createUrlParams({ [FAVORITES_URL_PARAM_FOLDER]: folder }) : undefined
             );
         }
     }, [ctx.selectedGpxFile.markerCurrent]);
+
+    // Opening a track or a favorite from a list is a step of browser history, so Back returns to the list.
+    // Switching or renaming inside the info menu replaces the step; the same URL (opened by Back/Forward) adds none.
+    function navigateToInfoUrl(pathname, search) {
+        if (pathname === location.pathname) {
+            return;
+        }
+        navigate(
+            { pathname, search, hash: globalThis.location.hash },
+            { replace: location.pathname.includes(INFO_MENU_URL) }
+        );
+    }
 
     // detect leaving from Local Track Editor when another kind of object type is activated
     useEffect(() => {
