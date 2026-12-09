@@ -165,13 +165,18 @@ export default function TrackAnalyzerMenu() {
 
     useEffect(() => {
         if (!isAnalysisReady()) {
+            setProcessing(false);
             return;
         }
+        let ignore = false;
         setProcessing(true);
         if (emptySegResult) {
             setEmptySegResult(false);
         }
         getTracksBySegment().then((res) => {
+            if (ignore) {
+                return;
+            }
             if (res?.files?.length > 0) {
                 addColorsToSegments(res);
                 prepareSegmentsForSort(res);
@@ -183,6 +188,10 @@ export default function TrackAnalyzerMenu() {
             setStartAnalysis(false);
             setProcessing(false);
         });
+
+        return () => {
+            ignore = true;
+        };
     }, [startAnalysis, tracksFolders, startPoint, finishPoint]);
 
     useEffect(() => {
