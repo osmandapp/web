@@ -113,6 +113,7 @@ The default [render.xml](https://github.com/osmandapp/OsmAnd-resources/blob/mast
 | Slate coast | A recolored default style in the spirit of open-world game maps: grey city blocks and teal water by day, a neon palette at night. Made by the OsmAnd team, described in the [blog article](https://osmand.net/blog/slate-coast-style). |[slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=docs&utm_medium=website&utm_campaign=slate_coast_style)|
 | ExplorerRS | [The ExplorerRS rendering style](https://github.com/sykoram/OsmAnd-ExplorerRS) is mainly based on UniMap and routes.addon.render.xml  |["ExplorerRS" Map Style](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
 | Storm Chasing | [This is an OsmAnd rendering style optimized for storm chasing](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing rendering style](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Forest and Wildlife Sanctuaries | Highlights the forest and wildlife sanctuary areas in the Bavarian Alps either by colored boundaries or shaded polygons. | [ProtectedAreasRendering](https://github.com/Chefche/OsmandProtectedAreasRendering) |
 
 
 ### Routing
