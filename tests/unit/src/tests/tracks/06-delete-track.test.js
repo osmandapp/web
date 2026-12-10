@@ -4,6 +4,7 @@ import { findRequest } from '../../util/requests';
 import { createTrackGroups, findGroupByName } from '@map/manager/track/TracksManager';
 import FavoritesManager, { FAVORITE_FILE_TYPE } from '@map/manager/FavoritesManager';
 import { OBJECT_TYPE_CLOUD_TRACK } from '@map/context/AppContext';
+import { SHARE_TYPE } from '@map/menu/share/shareConstants';
 import { createCtx, LOGGED_IN } from '../../util/fixtures/tracks';
 
 function cloudCtx() {
@@ -57,6 +58,22 @@ describe('deleteTrack', () => {
         expect(update({ new: [own, shared], old: [own, shared] })).toEqual({ new: [shared], old: [shared] });
     });
 
+    test('the open folder keeps the track of the same name from the other storage', async () => {
+        apiPost.mockResolvedValue({ ok: true, status: 200 });
+        const own = { name: 'Folder/Track.gpx' };
+        const shared = { ...own, sharedWithMe: true };
+        const sharedFolderOpen = cloudCtx();
+        sharedFolderOpen.openGroups = [{ files: [shared], type: SHARE_TYPE }];
+        const ownFolderOpen = cloudCtx();
+        ownFolderOpen.openGroups = [{ groupFiles: [own], realSize: 1 }];
+
+        await deleteTrack({ file: own, ctx: sharedFolderOpen, ltx: LOGGED_IN });
+        await deleteTrack({ file: shared, ctx: ownFolderOpen, ltx: LOGGED_IN, shared: true });
+
+        expect(sharedFolderOpen.openGroups[0].files).toEqual([shared]);
+        expect(ownFolderOpen.openGroups[0].groupFiles).toEqual([own]);
+    });
+
     test('a local track is deleted from the local list only, the cloud is not asked', async () => {
         const ctx = createCtx({ track: { name: 'Local' }, cloud: false });
 
@@ -86,14 +103,19 @@ describe('deleteTrack: a favorites group shared with me', () => {
     const favFile = (file) => ({ name: 'favorites-food.gpx', type: FAVORITE_FILE_TYPE, ...file });
     const ownGroup = FavoritesManager.createGroup(favFile({ userid: 1 }));
     const sharedGroup = FavoritesManager.createGroup(favFile({ userid: 2, sharedWithMe: true }));
+    const otherSharedGroup = FavoritesManager.createGroup(favFile({ userid: 3, sharedWithMe: true }));
     const sharedRun = { name: 'Run.gpx', url: 'http://run', sharedWithMe: true };
 
     async function remove({ ok }) {
         apiPost.mockResolvedValue({ ok });
         const ctx = createCtx();
         ctx.favorites = {
-            groups: [ownGroup, sharedGroup],
-            mapObjs: { [ownGroup.id]: { name: 'own' }, [sharedGroup.id]: { name: 'shared' } },
+            groups: [ownGroup, otherSharedGroup, sharedGroup],
+            mapObjs: {
+                [ownGroup.id]: { name: 'own' },
+                [otherSharedGroup.id]: { name: 'other' },
+                [sharedGroup.id]: { name: 'shared' },
+            },
         };
         ctx.shareWithMeFiles = { tracks: { 'Run.gpx': sharedRun } };
         await deleteTrack({ file: sharedGroup.file, ctx, ltx: LOGGED_IN, shared: true, type: FAVORITE_FILE_TYPE });
@@ -101,17 +123,20 @@ describe('deleteTrack: a favorites group shared with me', () => {
         return ctx;
     }
 
-    test('it leaves the menu and the map, the own group of the same file name and the shared tracks stay', async () => {
+    test('it leaves the menu and the map, the groups of the same file name and the shared tracks stay', async () => {
         const { favorites, shareWithMeFiles } = await remove({ ok: true });
 
-        expect(favorites).toEqual({ groups: [ownGroup], mapObjs: { [ownGroup.id]: { name: 'own' } } });
+        expect(favorites).toEqual({
+            groups: [ownGroup, otherSharedGroup],
+            mapObjs: { [ownGroup.id]: { name: 'own' }, [otherSharedGroup.id]: { name: 'other' } },
+        });
         expect(shareWithMeFiles).toEqual({ tracks: { 'Run.gpx': sharedRun } });
     });
 
     test('it stays when the server did not remove it', async () => {
         const { favorites, setTrackErrorMsg } = await remove({ ok: false });
 
-        expect(favorites.groups).toEqual([ownGroup, sharedGroup]);
+        expect(favorites.groups).toEqual([ownGroup, otherSharedGroup, sharedGroup]);
         expect(setTrackErrorMsg).toHaveBeenCalledWith({
             title: 'Delete error',
             msg: 'We could not delete the file. Please try again later.',

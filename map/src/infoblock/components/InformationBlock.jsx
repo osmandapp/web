@@ -35,7 +35,6 @@ import {
     SHARE_MENU_URL,
     TRACKS_URL,
     liveHash,
-    updateFileStorage,
 } from '../../manager/GlobalManager';
 import { isTrackFromSearch, navigateBackToSearchResults } from '../../manager/SearchManager';
 import { isVisibleTrack } from '../../menu/visibletracks/VisibleTracks';
@@ -411,7 +410,7 @@ export default function InformationBlock({
         const smartf = getTrackSmartf(ctx.selectedGpxFile);
         const file = getFileStorage({ ctx, smartf, type: GPX })?.[ctx.selectedGpxFile.name];
         if (file) {
-            updateFileStorage({ ctx, smartf, type: GPX, file: { ...file, mapObj: null } });
+            file.mapObj = null;
         }
     }
 

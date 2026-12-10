@@ -9,7 +9,7 @@ import { FAVORITE_FILE_TYPE } from '../FavoritesManager';
 import isEmpty from 'lodash-es/isEmpty';
 import { hideAllVisTracks, showAllVisTracks, updateVisibleCache } from '../../menu/visibletracks/VisibleTracks';
 import { deleteSharedWithMe } from '../ShareManager';
-import { getTrackSmartf, GPX, updateFileStorage } from '../GlobalManager';
+import { getTrackSmartf, getUniqFileId, GPX, updateFileStorage } from '../GlobalManager';
 import { deleteLocalTrack } from '../../context/LocalTrackStorage';
 
 export async function deleteTrack({ file, ctx, ltx, shared = false, type = 'GPX' }) {
@@ -19,7 +19,7 @@ export async function deleteTrack({ file, ctx, ltx, shared = false, type = 'GPX'
             return;
         }
         if (shared) {
-            await deleteSharedWithMeFile(trackName, type, ctx);
+            await deleteSharedWithMeFile(file, type, ctx);
         } else {
             await deleteCloudFile(trackName, type, ctx);
         }
@@ -28,17 +28,17 @@ export async function deleteTrack({ file, ctx, ltx, shared = false, type = 'GPX'
     }
 }
 
-async function deleteSharedWithMeFile(name, type, ctx) {
-    const res = await deleteSharedWithMe(name, type);
+async function deleteSharedWithMeFile(file, type, ctx) {
+    const res = await deleteSharedWithMe(file.name, type);
     if (!res) {
         ctx.setTrackErrorMsg({
             title: 'Delete error',
             msg: 'We could not delete the file. Please try again later.',
         });
     } else if (type === FAVORITE_FILE_TYPE) {
-        deleteSharedFavGroup(name, ctx);
+        deleteSharedFavGroup(file, ctx);
     } else {
-        deleteTracksFromLastGroup(name, ctx);
+        deleteTracksFromLastGroup(file, ctx);
         await loadShareFiles(ctx.setShareWithMeFiles);
     }
 }
@@ -77,7 +77,7 @@ async function deleteCloudFile(name, type, ctx) {
             deleteTracksFromGroups(name, ctx);
 
             // delete track from ctx.openGroups
-            deleteTracksFromLastGroup(name, ctx);
+            deleteTracksFromLastGroup({ name }, ctx);
 
             // delete track from ctx.listFiles.uniqueFiles
             // used to refresh list-files in TracksManager.saveTrack
@@ -311,9 +311,9 @@ function deleteTracksFromGroups(trackName, ctx) {
     ctx.setTracksGroups([...ctx.tracksGroups]);
 }
 
-function deleteSharedFavGroup(fileName, ctx) {
+function deleteSharedFavGroup(file, ctx) {
     ctx.setFavorites((prev) => {
-        const group = prev.groups?.find((g) => g.sharedWithMe && g.file.name === fileName);
+        const group = prev.groups?.find((g) => g.id === getUniqFileId(file));
         if (!group) return prev;
 
         const mapObjs = { ...prev.mapObjs };
@@ -323,18 +323,18 @@ function deleteSharedFavGroup(fileName, ctx) {
     });
 }
 
-function deleteTracksFromLastGroup(trackName, ctx) {
+function deleteTracksFromLastGroup(track, ctx) {
     if (ctx.openGroups.length > 0) {
         const lastGroup = ctx.openGroups[ctx.openGroups.length - 1];
         if (lastGroup.groupFiles) {
-            const fileIndexInGroupFiles = lastGroup.groupFiles.findIndex((file) => file.name === trackName);
+            const fileIndexInGroupFiles = lastGroup.groupFiles.findIndex((file) => isSameTrack(file, track));
             if (fileIndexInGroupFiles !== -1) {
                 lastGroup.groupFiles.splice(fileIndexInGroupFiles, 1);
                 lastGroup.realSize--;
             }
         }
         if (lastGroup.files) {
-            const fileIndexInFiles = lastGroup.files.findIndex((file) => file.name === trackName);
+            const fileIndexInFiles = lastGroup.files.findIndex((file) => isSameTrack(file, track));
             if (fileIndexInFiles !== -1) {
                 lastGroup.files.splice(fileIndexInFiles, 1);
             }
