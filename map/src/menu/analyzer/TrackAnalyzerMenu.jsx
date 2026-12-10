@@ -13,7 +13,7 @@ import TrackAnalyzerTips from './TrackAnalyzerTips';
 import { closeHeader } from '../actions/HeaderHelper';
 import headerStyles from '../trackfavmenu.module.css';
 import { useTranslation } from 'react-i18next';
-import { apiPost, clearApiCache } from '../../util/HttpApi';
+import { abortApiRequest, apiPost, clearApiCache } from '../../util/HttpApi';
 import { quickNaNfix } from '../../util/Utils';
 import { getPointsForAnalysis } from './util/PointsManager';
 import TrackSegmentStat, { getAltitudeStats, getOtherStats, getSpeedStats } from './TrackSegmentStat';
@@ -27,6 +27,7 @@ import ErrorBlock from './ErrorBlock';
 import ColorBlock from '../../frame/components/other/ColorBlock';
 import LoginContext from '../../context/LoginContext';
 import { START_POINT, FINISH_POINT } from '../../map/markers/trackPointMarkerFactory';
+import { getGpxFiles } from '../../manager/track/TracksManager';
 
 export const ALL_GROUP_MARKER = '_all_';
 export const MAIN_BLOCK_SIZE = 340;
@@ -51,7 +52,7 @@ export default function TrackAnalyzerMenu() {
     const [processing, setProcessing] = useState(false);
     const [showProcessing, setShowProcessing] = useState(false);
     const [emptySegResult, setEmptySegResult] = useState(false);
-    const [filesForAnalysis, setFilesForAnalysis] = useState(null);
+    const [tracksKey, setTracksKey] = useState(null);
 
     const [openFiltersDialog, setOpenFiltersDialog] = useState(false);
 
@@ -150,14 +151,18 @@ export default function TrackAnalyzerMenu() {
     }, [startPoint, finishPoint]);
 
     useEffect(() => {
-        clearApiCache(TRACKS_BY_SEGMENT_URL);
-    }, [ctx.listFiles]);
-
-    useEffect(() => {
         if (isTrackAnalyzer(ctx)) {
-            setFilesForAnalysis(ctx.listFiles);
+            setTracksKey(
+                getGpxFiles(ctx.listFiles)
+                    .map((file) => `${file.name} ${file.updatetimems}`)
+                    .join()
+            );
         }
     }, [ctx.listFiles, ctx.currentObjectType]);
+
+    useEffect(() => {
+        clearApiCache(TRACKS_BY_SEGMENT_URL);
+    }, [tracksKey]);
 
     function isAnalysisReady() {
         let isReady = true;
@@ -203,8 +208,9 @@ export default function TrackAnalyzerMenu() {
 
         return () => {
             ignore = true;
+            abortApiRequest(TRACKS_BY_SEGMENT_URL);
         };
-    }, [startAnalysis, tracksFolders, startPoint, finishPoint, filesForAnalysis]);
+    }, [startAnalysis, tracksFolders, startPoint, finishPoint, tracksKey]);
 
     useEffect(() => {
         if (emptySegResult) {
@@ -314,6 +320,7 @@ export default function TrackAnalyzerMenu() {
         };
         const response = await apiPost(TRACKS_BY_SEGMENT_URL, request, {
             apiCache: true,
+            abortControllerKey: TRACKS_BY_SEGMENT_URL,
         });
         if (response?.ok) {
             const text = await response.text();

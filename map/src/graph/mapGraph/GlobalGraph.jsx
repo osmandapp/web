@@ -29,11 +29,11 @@ import debounce from 'lodash-es/debounce';
 import isEmpty from 'lodash-es/isEmpty';
 import annotationsPlugin from 'chartjs-plugin-annotation';
 import { getLargeLengthUnit, getSmallLengthUnit, getSpeedUnit } from '../../menu/settings/units/UnitsConverter';
+import { GRAPH_SAMPLING_LIMIT } from '../track/MainGraph';
 
 const MIN_GRAPH_HEIGHT = 34;
 const INNER_GRAPH_HEIGHT = 150;
 const INFO_BLOCK_WIDTH = 200;
-const MAX_SEGMENT_POINTS = 500;
 export const TYPE_ANALYZER = 'analyzer';
 
 ChartJS.register(
@@ -197,7 +197,9 @@ export default function GlobalGraph({ type = TYPE_ANALYZER }) {
                             name: trackName,
                             label: `${extractAndShorten(trackName)}${ind}`,
                             data:
-                                points.length > MAX_SEGMENT_POINTS ? sampleSeries(points, MAX_SEGMENT_POINTS) : points,
+                                points.length > GRAPH_SAMPLING_LIMIT
+                                    ? sampleSeries(points, GRAPH_SAMPLING_LIMIT)
+                                    : points,
                             borderColor: segment.color,
                             backgroundColor: segment.color,
                             borderWidth: 2,
