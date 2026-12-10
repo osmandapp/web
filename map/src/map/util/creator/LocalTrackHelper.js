@@ -30,6 +30,7 @@ export function initNewSelectedTrack({ ctx, map, geoRouter, setRegisteredLayers 
         layers: newPoint ? createFirstLayers(setRegisteredLayers) : null,
         updateLayers: !!newPoint,
         routeTypes: [],
+        selected: true,
     };
 
     if (newPoint) {

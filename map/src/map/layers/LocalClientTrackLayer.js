@@ -200,9 +200,10 @@ export default function LocalClientTrackLayer() {
                 continue;
             }
             const currLayer = localLayers[track.name];
+            const created = ctx.createTrack?.enable && !ctx.createTrack.edit && track.name === ctxTrack.name;
 
             // Check if the track is selected and not already added to the map
-            if (track.selected && !currLayer) {
+            if (track.selected && !currLayer && !created) {
                 const needFitBounds = track.name === ctxTrack.name && !isEmptyTrack(track);
                 addTrackToMap(track, needFitBounds, true);
             } else if (currLayer) {
@@ -268,7 +269,7 @@ export default function LocalClientTrackLayer() {
         }
         if (ctx.createTrack?.closePrev && !isEmpty(ctx.createTrack.closePrev.file)) {
             clearCreateLayers(ctx.createTrack.closePrev.file.layers);
-            saveResult(ctx.createTrack.closePrev.file, true);
+            saveResult(ctx.createTrack.closePrev.file);
             clearAllRegisteredLayers(map, setRegisteredLayers);
             delete ctx.createTrack.closePrev;
             ctx.setCreateTrack({ ...ctx.createTrack }); // closePrev, not always stop-editor
@@ -295,29 +296,25 @@ export default function LocalClientTrackLayer() {
                 clearAllRegisteredLayers(map, setRegisteredLayers); // reset+cleanup track-closed (edited, by Close button)
             }
             let savedFile;
-            let closePrev = false;
             if (ctx.createTrack.deletePrev && ctxTrack.prevState) {
                 savedFile = ctxTrack.prevState;
             } else if (isEmpty(ctxTrack) && ctx.selectedLocalTrackObj) {
                 savedFile = ctx.localTracks.find((t) => t?.name === ctx.selectedLocalTrackObj.name);
-                closePrev = true;
             } else {
                 savedFile = ctxTrack;
             }
             if (savedFile) {
-                saveResult(savedFile, closePrev);
+                saveResult(savedFile);
             }
             ctx.setCreateTrack(null); // stop-editor (finished)
         }
     }, [ctx.createTrack]);
 
-    function saveResult(file, closePrev) {
+    function saveResult(file) {
         const ind = ctx.localTracks.findIndex((t) => t?.name === file?.name);
         if (ind !== -1) {
             if (ctx.createTrack.clear) {
                 file.selected = false;
-            } else if (!ctx.createTrack.edit && !closePrev) {
-                file.selected = true;
             }
             saveTrackToLocalStorage({ ctx, track: file }); // ctx.localTracks might be modified there
             ctx.setLocalTracks([...ctx.localTracks]); // save our mutations which were made before
