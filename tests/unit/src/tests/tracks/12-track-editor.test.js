@@ -170,7 +170,7 @@ describe('a new track of the editor', () => {
     beforeEach(() => jest.useFakeTimers({ now: NOW }));
     afterEach(() => jest.useRealTimers());
 
-    test('a track created on the map starts with the clicked point and is stored, one created by the button is empty', () => {
+    test('a new track is shown on the map: one created on the map starts with the clicked point and is stored, one created by the button is empty', () => {
         const ctx = createEditorCtx();
         ctx.localTracks = [];
         ctx.setSelectedLocalTrackObj = jest.fn();
@@ -183,6 +183,7 @@ describe('a new track of the editor', () => {
 
         expect(ctx.selectedGpxFile).toMatchObject({
             name: TODAY,
+            selected: true,
             points: [
                 {
                     lat: 50,
@@ -194,12 +195,12 @@ describe('a new track of the editor', () => {
                 },
             ],
         });
-        expect(ctx.localTracks.map((t) => t.name)).toEqual([TODAY]);
+        expect(ctx.localTracks).toMatchObject([{ name: TODAY, selected: true }]);
         expect(ctx.trackState.update).toBe(true);
 
         create({ enable: true });
 
-        expect(ctx.selectedGpxFile).toMatchObject({ name: `${TODAY} - 2`, points: [] });
+        expect(ctx.selectedGpxFile).toMatchObject({ name: `${TODAY} - 2`, selected: true, points: [] });
         // an empty track is stored with its first point, not before
         expect(ctx.localTracks).toHaveLength(1);
     });

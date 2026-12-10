@@ -358,12 +358,15 @@ async function showPointFromTab() {
     await clickBy(By.css("[testid='se-tab-overview']"));
 }
 
-// Back closes the editor and takes the track off the map, the track keeps its points
+// Back closes the editor and leaves the new track on the map, Hide track takes it off, the track keeps its points
 async function closeTrack() {
     const name = await getOpenTrackName();
 
     await clickBy(By.id('se-button-back'));
     await waitByRemoved(By.id('se-panel-button-undo'));
+    await validateTrackLines(name);
+    await clickBy(By.id(`se-plan-route-track-menu-${name}`));
+    await clickBy(By.id('se-plan-route-hide-track'));
     await validateNoTrackLines(name);
 
     await clickBy(By.id('se-local-track-' + name));
