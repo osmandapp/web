@@ -71,6 +71,7 @@ const PanelButtons = ({ orientation, tooltipOrientation, historyClears, bsize })
                     marginTop: getMarginTop(),
                     marginLeft: getMarginLeft(),
                     marginBottom: 'auto',
+                    pointerEvents: 'auto',
                 }}
             >
                 <Paper>

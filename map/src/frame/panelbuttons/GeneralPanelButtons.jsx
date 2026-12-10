@@ -129,6 +129,8 @@ export default function GeneralPanelButtons({
                     height: useFlexButtons() && height - 2 * HEADER_HEIGHT - GPS_CONTROL_HEIGHT,
                     alignItems: useFlexButtons() && 'center',
                     flexDirection: useFlexButtons() && 'column',
+                    // the column runs down the map: only its buttons take clicks, the rest reaches the map
+                    pointerEvents: 'none',
                 }}
             >
                 {showInfoBlock && ctx.currentObjectType !== OBJECT_TYPE_WEATHER && !ctx.shareFile && (

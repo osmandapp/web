@@ -4,6 +4,8 @@ import AppContext, { isLocalTrack, OBJECT_TYPE_LOCAL_TRACK } from '../../context
 import MapContext from '../../context/MapContext';
 import { useMap } from 'react-leaflet';
 import L from 'leaflet';
+import i18n from 'i18next';
+import { formatDistance, toNextPoint } from '../../infoblock/components/tabs/planRouteStats';
 import TrackLayerProvider, {
     checkShowPoints,
     isWptClick,
@@ -59,6 +61,8 @@ export const LOCAL_TRACKS_LAYERS_ID = 'localTracksLayers';
 export function isTrackEditorPicksPoint(map) {
     return L.DomUtil.hasClass(map.getContainer(), EDITOR_PICKS_POINT_CLASS);
 }
+
+const CURSOR_HINT_DELAY_MS = 800;
 
 export default function LocalClientTrackLayer() {
     const ctx = useContext(AppContext);
@@ -185,6 +189,48 @@ export default function LocalClientTrackLayer() {
         return () => map.off('click', clickMap);
         // ctx.pointContextMenu was added to monitor menu state and ignore click
     }, [ctx.createTrack, ctxTrack, geoRouter.getEffectDeps(), ctx.pointContextMenu, ctx.openContextMenu]);
+
+    // PROTOTYPE #3480: the distance and bearing from the last point to the place of the next one
+    // (iOS shows them in the summary for the map centre); here a hint under the cursor when it stops for 0.8 s
+    const lastPointRef = useRef(null);
+    lastPointRef.current = ctx.createTrack?.enable ? (ctx.selectedGpxFile?.points?.at(-1) ?? null) : null;
+    useEffect(() => {
+        if (!ctx.createTrack?.enable) {
+            return;
+        }
+        const hint = L.tooltip({
+            permanent: true,
+            direction: 'bottom',
+            offset: [0, 14],
+            className: 'plan-route-cursor-hint',
+        });
+        let timer = null;
+        const hide = () => {
+            clearTimeout(timer);
+            hint.remove();
+        };
+        const onMove = (e) => {
+            hide();
+            const latlng = e.latlng.wrap();
+            timer = setTimeout(() => {
+                const last = lastPointRef.current;
+                if (!last) {
+                    return;
+                }
+                const next = toNextPoint(last, latlng);
+                hint.setLatLng(e.latlng)
+                    .setContent(`${formatDistance(ctx, i18n.t, next.distance)} • ${next.bearing}°`)
+                    .addTo(map);
+            }, CURSOR_HINT_DELAY_MS);
+        };
+        map.on('mousemove', onMove);
+        map.on('mouseout mousedown movestart zoomstart', hide);
+        return () => {
+            hide();
+            map.off('mousemove', onMove);
+            map.off('mouseout mousedown movestart zoomstart', hide);
+        };
+    }, [ctx.createTrack?.enable, ctx.unitsSettings]);
 
     /**
      * Refresh visible (active) localTracks.

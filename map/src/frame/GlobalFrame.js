@@ -80,7 +80,7 @@ const GlobalFrame = () => {
         const trackOpen =
             [OBJECT_TYPE_CLOUD_TRACK, OBJECT_TYPE_LOCAL_TRACK].includes(ctx.currentObjectType) &&
             (track?.points?.length > 1 || track?.tracks?.some((t) => t.points?.length > 1));
-        const show = !mobile && !!trackOpen;
+        const show = !mobile && !!trackOpen && !ctx.trackGraphHidden;
         ctx.setGlobalGraph((prev) => {
             if (prev.type && prev.type !== TYPE_TRACK) {
                 return prev; // the track analyzer owns the graph
@@ -90,7 +90,7 @@ const GlobalFrame = () => {
             }
             return { ...prev, show, type: show ? TYPE_TRACK : null };
         });
-    }, [ctx.currentObjectType, ctx.selectedGpxFile, mobile]);
+    }, [ctx.currentObjectType, ctx.selectedGpxFile, mobile, ctx.trackGraphHidden]);
     const navigate = useNavigate();
     const location = useLocation();
     const [searchParams] = useSearchParams();

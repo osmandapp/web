@@ -701,5 +701,21 @@
     "add_points_description": "Select places on the map or copy them from your Favorites to see them along your route.",
     "change_location": "Change location",
     "change_location_hint": "Move the map: the point stays in the center.",
-    "change_location_moved": "{{distance}} from the saved location"
+    "change_location_moved": "{{distance}} from the saved location",
+    "int_hour": "h",
+    "int_min": "min.",
+    "altitude_range": "Altitude range",
+    "average_speed": "Avg. speed",
+    "recalculate_elevation": "Recalculate elevation",
+    "shared_string_distance": "Distance",
+    "shared_string_time": "Time",
+    "get_elevation_data": "Get elevation data",
+    "get_elevation_data_description": "Select a method to retrieve altitude data from offline maps or terrain maps.",
+    "use_nearby_roads": "Use nearby roads",
+    "may_adjust_track_geometry": "May adjust track geometry",
+    "use_terrain_maps": "Use Terrain maps",
+    "track_geometry_stays_unchanged": "Track geometry stays unchanged",
+    "shared_string_graph": "Graph",
+    "no_elevation_data": "No elevation data",
+    "no_elevation_data_description": "OsmAnd can retrieve elevation data from nearby roads or terrain maps."
 }

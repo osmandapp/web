@@ -197,6 +197,8 @@ export const AppContextProvider = (props) => {
     // Edit favorite → Change location (web#2436): { start: {lat, lng}, infoBlockWidthPx, center: {lat, lng} | null }
     // PROTOTYPE #3480: also "Move Point" of a route point, with pointId
     const [changeLocation, setChangeLocation] = useState(null);
+    // PROTOTYPE #3479/#3480: the track graph under the map is hidden with the map button
+    const [trackGraphHidden, setTrackGraphHidden] = useState(false);
 
     const [processingGroups, setProcessingGroups] = useState(false);
     const [processingDownloads, setProcessingDownloads] = useState([]);
@@ -547,6 +549,8 @@ export const AppContextProvider = (props) => {
                 setExitGuards,
                 changeLocation,
                 setChangeLocation,
+                trackGraphHidden,
+                setTrackGraphHidden,
                 localTracks,
                 setLocalTracks,
                 currentObjectType,

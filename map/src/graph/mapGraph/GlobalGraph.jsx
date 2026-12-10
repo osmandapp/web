@@ -1,6 +1,6 @@
 import { GLOBAL_GRAPH_HEIGHT_SIZE, MAIN_MENU_MIN_SIZE, MENU_INFO_OPEN_SIZE } from '../../manager/GlobalManager';
 import { GRAPH_Z_INDEX } from '../../map/util/ZIndexes';
-import { Box, Divider, Drawer, IconButton, Typography } from '@mui/material';
+import { Box, Divider, Drawer, Typography } from '@mui/material';
 import React, { useContext, useEffect, useMemo, useRef, useState } from 'react';
 import AppContext from '../../context/AppContext';
 import { Chart } from 'react-chartjs-2';
@@ -25,6 +25,7 @@ import SegmentSelector from '../analyzer/SegmentSelector';
 import { ExpandLess, ExpandMore } from '@mui/icons-material';
 import { useTranslation } from 'react-i18next';
 import YAxisSelector from './YAxisSelector';
+import TrackChart from './TrackChart';
 import debounce from 'lodash-es/debounce';
 import isEmpty from 'lodash-es/isEmpty';
 import annotationsPlugin from 'chartjs-plugin-annotation';
@@ -398,14 +399,31 @@ export default function GlobalGraph({ type = TYPE_ANALYZER }) {
                 open={true}
                 hideBackdrop
             >
-                <Box className={styles.graphTitleBox}>
-                    <IconButton sx={{ ml: -1 }} onClick={() => setCollapsed(!collapsed)} size="small">
-                        {collapsed ? <ExpandMore /> : <ExpandLess />}
-                    </IconButton>
-                    <GraphName />
-                </Box>
-                <Divider />
-                {!collapsed && (
+                {/* the whole title row collapses the graph, with a row hover instead of a round one;
+                    the track graph has no title: the map buttons show it and the route */}
+                {type !== TYPE_TRACK && (
+                    <Box
+                        id="se-global-graph-toggle"
+                        className={styles.graphTitleBox}
+                        role="button"
+                        onClick={() => setCollapsed(!collapsed)}
+                        sx={{ cursor: 'pointer', '&:hover': { background: 'var(--svg-icon-color-bg, #f0f2f5)' } }}
+                    >
+                        <Box sx={{ display: 'flex', mr: 1, color: 'var(--text-secondary)' }}>
+                            {collapsed ? <ExpandMore /> : <ExpandLess />}
+                        </Box>
+                        <GraphName />
+                    </Box>
+                )}
+                {type !== TYPE_TRACK && <Divider />}
+                {!collapsed && type === TYPE_TRACK && (
+                    <TrackChart
+                        variant="bottom"
+                        height={GLOBAL_GRAPH_HEIGHT_SIZE - 24}
+                        width={width - MENU_INFO_OPEN_SIZE - MAIN_MENU_MIN_SIZE - INFO_BLOCK_WIDTH - 30}
+                    />
+                )}
+                {!collapsed && type !== TYPE_TRACK && (
                     <Box sx={{ display: 'flex', height: '100%' }}>
                         <Box className={styles.graphSelector}>
                             {type === TYPE_ANALYZER && (

@@ -113,6 +113,9 @@ function parseType(styles, tag, style = DEFAULT_STYLE) {
     const prefix = tag === ROAD_CLASS ? 'highway_class' : tag;
     const res = {};
     styles[style][`routeInfo_${tag}`].forEach((data) => {
+        if (!data.attrStringValue) {
+            return; // the style's default case (e.g. surface #00000000) would overwrite "undefined"
+        }
         const value = data.attrStringValue === `${prefix}_undefined` ? UNDEFINED_DATA : data.attrStringValue;
         const attr = value?.replace(`${prefix}_`, '');
         res[data.value || attr] = {

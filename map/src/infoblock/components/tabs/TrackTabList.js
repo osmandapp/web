@@ -6,6 +6,7 @@ import PointsTab from './PointsTab';
 import TurnsTab from './TurnsTab';
 import WaypointsTab from './WaypointsTab';
 import PoiTab from './PoiTab';
+import PlanRouteAnalyzeTab from './PlanRouteAnalyzeTab';
 import TrackInProgressTab from './TrackInProgressTab';
 import { hasSegmentTurns } from '../../../manager/track/TracksManager';
 import { isCloudTrack, isLocalTrack, isRouteTrack, isTravelTrack } from '../../../context/AppContext';
@@ -38,11 +39,9 @@ export default class TrackTabList {
         if (isLocalTrack(ctx)) {
             // Plan Route editing (#3480): iOS order POI / Analyze / Route, Route opens first
             tabs.POI = <PoiTab key={TRACK_TAB_IDS.POINTS} />;
-            tabs.Analyze = <GeneralInfoTab key={TRACK_TAB_IDS.GENERAL} />;
+            tabs.Analyze = <PlanRouteAnalyzeTab key={TRACK_TAB_IDS.GENERAL} />;
             tabs.Route = <PointsTab key={TRACK_TAB_IDS.TRACK} />;
-            if (isRouteTrack(ctx) || hasSegmentTurns({ track: ctx.selectedGpxFile })) {
-                tabs.Turns = <TurnsTab key={TRACK_TAB_IDS.TURNS} />;
-            }
+            // no Turns here: iOS Plan route has no such tab (turns stay for routes and opened tracks)
             this.state.defaultTab = TRACK_TAB_IDS.TRACK;
             return this.toTabList(tabs, TAB_LABEL_KEYS, true);
         }

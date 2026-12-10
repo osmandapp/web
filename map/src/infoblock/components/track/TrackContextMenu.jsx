@@ -26,6 +26,7 @@ import ShareTrackActionsButtons from './ShareTrackActionsButtons';
 import TravelTrackActionsButtons from './TravelTrackActionsButtons';
 import TravelFocusToggleBtn from './TravelFocusToggleBtn';
 import LocationInfoLine from '../common/LocationInfoLine';
+import PlanRouteSummary from './PlanRouteSummary';
 import { useFocusMode } from '../../../util/hooks/map/useFocusMode';
 
 export default function TrackContextMenu({ track, onClose, tabsObj, showBackButton = false }) {
@@ -103,7 +104,8 @@ export default function TrackContextMenu({ track, onClose, tabsObj, showBackButt
                         </Box>
                     </Box>
                 )}
-                {track && <LocationInfoLine track={track} />}
+                {track &&
+                    (ctx.createTrack?.enable ? <PlanRouteSummary track={track} /> : <LocationInfoLine track={track} />)}
                 {isCloudTrack(ctx) && track && (
                     <CloudTrackActionsButtons
                         track={track}
