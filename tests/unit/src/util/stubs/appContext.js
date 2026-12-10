@@ -9,6 +9,8 @@ module.exports = {
     default: createContext(),
     OBJECT_TYPE_LOCAL_TRACK,
     OBJECT_TYPE_CLOUD_TRACK,
+    FAVORITES_URL_PARAM_FOLDER: 'folder',
+    FAVORITES_URL_PARAM_SHARE: 'share',
     isLocalTrack: (ctx) => ctx.currentObjectType === OBJECT_TYPE_LOCAL_TRACK,
     isCloudTrack: (ctx) => ctx.currentObjectType === OBJECT_TYPE_CLOUD_TRACK,
     collator: new Intl.Collator(undefined, { numeric: true }),

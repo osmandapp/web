@@ -16,7 +16,7 @@ import {
 } from '@mui/material';
 import { Cancel, ExpandLess, ExpandMore, KeyboardDoubleArrowDown, KeyboardDoubleArrowUp } from '@mui/icons-material';
 import PointManager from '../../../manager/PointManager';
-import { getResolvedPointsGroups, isWptGroupShown } from '../../../manager/track/TracksManager';
+import { getResolvedPointsGroups, getTrackKey, isWptGroupShown } from '../../../manager/track/TracksManager';
 import { confirm } from '../../../dialogs/GlobalConfirmationDialog';
 import { useWindowSize } from '../../../util/hooks/useWindowSize';
 import { createPoiIcon } from '../../../map/markers/MarkerOptions';
@@ -343,17 +343,17 @@ export default function WaypointsTab() {
         updateGroupsVisibility(ctx, groupNames, !newMassVisible, debouncerTimer);
     };
 
+    const trackKey = getTrackKey(ctx.selectedGpxFile);
+
     const pointsChangedString = useMemo(() => {
-        const name = ctx.selectedGpxFile.name;
         const nLayers = getLayers().length; // used to react to undo/redo
         const wptsString = JSON.stringify(ctx.selectedGpxFile.wpts); // slow
-        return name + nLayers + wptsString;
-    }, [ctx.selectedGpxFile.name, ctx.selectedGpxFile.wptChangedFlag]);
+        return trackKey + nLayers + wptsString;
+    }, [trackKey, ctx.selectedGpxFile.wptChangedFlag]);
 
     const allGroups = useMemo(() => {
         const groups = getSortedGroups();
         const keys = Object.keys(groups);
-        const trackName = ctx.selectedGpxFile.name;
         const pointsGroups = getResolvedPointsGroups(ctx.selectedGpxFile);
 
         setShowMass(keys.length > 1);
@@ -362,7 +362,7 @@ export default function WaypointsTab() {
             <Box>
                 {keys.map((g) => (
                     <WaypointGroup
-                        key={'wpg' + trackName + g}
+                        key={'wpg' + trackKey + g}
                         ctx={ctx}
                         group={g}
                         points={groups[g]}

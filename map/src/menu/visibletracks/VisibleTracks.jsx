@@ -8,7 +8,7 @@ import { ReactComponent as BackIcon } from '../../assets/icons/ic_arrow_back.svg
 import CloudTrackItem from '../tracks/CloudTrackItem';
 import EmptyVisible from '../errors/EmptyVisible';
 import isEmpty from 'lodash-es/isEmpty';
-import { DEFAULT_GROUP_NAME, getFileName, TRACK_VISIBLE_FLAG } from '../../manager/track/TracksManager';
+import { DEFAULT_GROUP_NAME, getFileName, getTrackKey, TRACK_VISIBLE_FLAG } from '../../manager/track/TracksManager';
 import Empty from '../errors/Empty';
 import { hideAllTracks, showAllVisibleTracks } from '../../manager/track/DeleteTrackManager';
 import { useTranslation } from 'react-i18next';
@@ -22,6 +22,7 @@ import {
     TRACKS_URL,
     HEADER_SIZE,
     liveHash,
+    getTrackSmartf,
 } from '../../manager/GlobalManager';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
@@ -34,13 +35,13 @@ export function getCountVisibleTracks(visibleTracks) {
 }
 
 // shared files are always kept in the visible cache with the SHARE_TYPE prefix
-function visibleCacheName(file, shared) {
+export function visibleCacheName(file, shared) {
     return shared ? VISIBLE_SHARE_MARKER + file.name : file.name;
 }
 
 export function isVisibleTrack(file) {
     const savedVisible = JSON.parse(localStorage.getItem(TRACK_VISIBLE_FLAG));
-    return !!savedVisible?.open?.includes(visibleCacheName(file, file.sharedWithMe));
+    return !!savedVisible?.open?.includes(getTrackKey(file));
 }
 
 export function updateVisibleCache({ visible, file, smartf = null }) {
@@ -146,13 +147,13 @@ export default function VisibleTracks({ source, open }) {
         const items = [];
         ctx.visibleTracks?.new?.map((file, index) => {
             const trackName = getFileName(file);
-            const smartf = file.sharedWithMe ? { type: SHARE_TYPE } : null;
+            const smartf = getTrackSmartf(file);
             const isLastItem = !isEmpty(ctx.visibleTracks?.new) ? index === ctx.visibleTracks?.new.length - 1 : false;
             if (file.filesize !== 0) {
                 items.push(
                     <CloudTrackItem
-                        id={`se-new-visible-track-${trackName}`}
-                        key={'visible-cloudtrack-' + file.name}
+                        id={`se-new-visible-track-${file.sharedWithMe ? VISIBLE_SHARE_MARKER : ''}${trackName}`}
+                        key={'visible-cloudtrack-' + getTrackKey(file)}
                         file={file}
                         visible={true}
                         isLastItem={isLastItem}
@@ -168,13 +169,13 @@ export default function VisibleTracks({ source, open }) {
         const items = [];
         ctx.visibleTracks?.old?.map((file, index) => {
             const trackName = getFileName(file);
-            const smartf = file.sharedWithMe ? { type: SHARE_TYPE } : null;
+            const smartf = getTrackSmartf(file);
             const isLastItem = !isEmpty(ctx.visibleTracks?.old) ? index === ctx.visibleTracks?.old.length - 1 : false;
             if (file.filesize !== 0) {
                 items.push(
                     <CloudTrackItem
-                        id={`se-old-visible-track-${trackName}`}
-                        key={'visible-cloudtrack-' + file.name}
+                        id={`se-old-visible-track-${file.sharedWithMe ? VISIBLE_SHARE_MARKER : ''}${trackName}`}
+                        key={'visible-cloudtrack-' + getTrackKey(file)}
                         file={file}
                         visible={true}
                         isLastItem={isLastItem}

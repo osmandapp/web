@@ -3,15 +3,14 @@ import { loadShareFiles } from '../../util/hooks/useInitialFilesLoad';
 import { loadSmartFolders } from '../SmartFoldersManager';
 import { apiGet, apiPost } from '../../util/HttpApi';
 import i18n from '../../i18n';
-import { calculateLastModified, getAllVisibleFiles, openTrackOnMap } from './TracksManager';
+import { calculateLastModified, getAllVisibleFiles, isSameTrack, openTrackOnMap } from './TracksManager';
 import { refreshGlobalFiles } from './SaveTrackManager';
 import { FAVORITE_FILE_TYPE } from '../FavoritesManager';
 import isEmpty from 'lodash-es/isEmpty';
 import { hideAllVisTracks, showAllVisTracks, updateVisibleCache } from '../../menu/visibletracks/VisibleTracks';
 import { deleteSharedWithMe } from '../ShareManager';
-import { GPX, updateFileStorage } from '../GlobalManager';
+import { getTrackSmartf, getUniqFileId, GPX, updateFileStorage } from '../GlobalManager';
 import { deleteLocalTrack } from '../../context/LocalTrackStorage';
-import { SHARE_TYPE } from '../../menu/share/shareConstants';
 
 export async function deleteTrack({ file, ctx, ltx, shared = false, type = 'GPX' }) {
     if ((isCloudTrack(ctx) || file) && ltx.loginUser) {
@@ -20,7 +19,7 @@ export async function deleteTrack({ file, ctx, ltx, shared = false, type = 'GPX'
             return;
         }
         if (shared) {
-            await deleteSharedWithMeFile(trackName, type, ctx);
+            await deleteSharedWithMeFile(file, type, ctx);
         } else {
             await deleteCloudFile(trackName, type, ctx);
         }
@@ -29,15 +28,17 @@ export async function deleteTrack({ file, ctx, ltx, shared = false, type = 'GPX'
     }
 }
 
-async function deleteSharedWithMeFile(name, type, ctx) {
-    const res = await deleteSharedWithMe(name, type);
+async function deleteSharedWithMeFile(file, type, ctx) {
+    const res = await deleteSharedWithMe(file.name, type);
     if (!res) {
         ctx.setTrackErrorMsg({
             title: 'Delete error',
             msg: 'We could not delete the file. Please try again later.',
         });
+    } else if (type === FAVORITE_FILE_TYPE) {
+        deleteSharedFavGroup(file, ctx);
     } else {
-        deleteTracksFromLastGroup(name, ctx, type === FAVORITE_FILE_TYPE);
+        deleteTracksFromLastGroup(file, ctx);
         await loadShareFiles(ctx.setShareWithMeFiles);
     }
 }
@@ -64,8 +65,8 @@ async function deleteCloudFile(name, type, ctx) {
             if (!prev) return prev;
             return {
                 ...prev,
-                new: prev.new?.filter((f) => f.name !== name) ?? [],
-                old: prev.old?.filter((f) => f.name !== name) ?? [],
+                new: prev.new?.filter((f) => !isSameTrack(f, { name })) ?? [],
+                old: prev.old?.filter((f) => !isSameTrack(f, { name })) ?? [],
             };
         });
 
@@ -76,7 +77,7 @@ async function deleteCloudFile(name, type, ctx) {
             deleteTracksFromGroups(name, ctx);
 
             // delete track from ctx.openGroups
-            deleteTracksFromLastGroup(name, ctx);
+            deleteTracksFromLastGroup({ name }, ctx);
 
             // delete track from ctx.listFiles.uniqueFiles
             // used to refresh list-files in TracksManager.saveTrack
@@ -151,7 +152,7 @@ function separateFilesBySource(files, ctx) {
             } else {
                 cloudFiles.push(file);
             }
-            if (ctx.selectedGpxFile?.name === file.name) {
+            if (isSameTrack(file, ctx.selectedGpxFile)) {
                 ctx.setCurrentObjectType(null);
             }
         }
@@ -215,7 +216,7 @@ export async function showAllVisibleTracks(ctx) {
                 showOnMap: true,
                 showInfo: false,
                 zoomToTrack: false,
-                smartf: file.sharedWithMe ? { type: SHARE_TYPE } : null,
+                smartf: getTrackSmartf(file),
                 ctx,
                 setError: null,
                 returnOneTrack: true,
@@ -226,15 +227,19 @@ export async function showAllVisibleTracks(ctx) {
         allResults.push(...results);
     }
 
-    const fulfilledValues = allResults.filter((result) => result.status === 'fulfilled').map((result) => result.value);
-    const allUpdatedFiles = Object.assign({}, ...fulfilledValues);
+    const allUpdatedFiles = { cloud: {}, shared: {} };
+    allResults.forEach((result, i) => {
+        if (result.status === 'fulfilled') {
+            Object.assign(files[i].sharedWithMe ? allUpdatedFiles.shared : allUpdatedFiles.cloud, result.value);
+        }
+    });
 
     const cloudUpdates = {};
     const sharedUpdates = {};
     const newVisibleList = [];
 
     const updateFile = (file) => {
-        const updated = allUpdatedFiles[file.name];
+        const updated = (file.sharedWithMe ? allUpdatedFiles.shared : allUpdatedFiles.cloud)[file.name];
         if (updated) {
             if (file.sharedWithMe) {
                 sharedUpdates[file.name] = updated;
@@ -316,30 +321,30 @@ function deleteTracksFromGroups(trackName, ctx) {
     ctx.setTracksGroups([...ctx.tracksGroups]);
 }
 
-function deleteTracksFromLastGroup(trackName, ctx, isFavorite = false) {
+function deleteSharedFavGroup(file, ctx) {
+    ctx.setFavorites((prev) => {
+        const group = prev.groups?.find((g) => g.id === getUniqFileId(file));
+        if (!group) return prev;
+
+        const mapObjs = { ...prev.mapObjs };
+        delete mapObjs[group.id];
+
+        return { ...prev, groups: prev.groups.filter((g) => g !== group), mapObjs };
+    });
+}
+
+function deleteTracksFromLastGroup(track, ctx) {
     if (ctx.openGroups.length > 0) {
         const lastGroup = ctx.openGroups[ctx.openGroups.length - 1];
-        if (isFavorite) {
-            const fileIndexInGroupFiles = lastGroup.files.findIndex((file) => file.file.name === trackName);
-            if (fileIndexInGroupFiles !== -1) {
-                lastGroup.files.splice(fileIndexInGroupFiles, 1);
-                ctx.setOpenGroups((prev) => {
-                    const updatedOpenGroups = [...prev];
-                    updatedOpenGroups[updatedOpenGroups.length - 1] = lastGroup;
-                    return updatedOpenGroups;
-                });
-                return;
-            }
-        }
         if (lastGroup.groupFiles) {
-            const fileIndexInGroupFiles = lastGroup.groupFiles.findIndex((file) => file.name === trackName);
+            const fileIndexInGroupFiles = lastGroup.groupFiles.findIndex((file) => isSameTrack(file, track));
             if (fileIndexInGroupFiles !== -1) {
                 lastGroup.groupFiles.splice(fileIndexInGroupFiles, 1);
                 lastGroup.realSize--;
             }
         }
         if (lastGroup.files) {
-            const fileIndexInFiles = lastGroup.files.findIndex((file) => file.name === trackName);
+            const fileIndexInFiles = lastGroup.files.findIndex((file) => isSameTrack(file, track));
             if (fileIndexInFiles !== -1) {
                 lastGroup.files.splice(fileIndexInFiles, 1);
             }

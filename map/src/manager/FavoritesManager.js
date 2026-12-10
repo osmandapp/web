@@ -7,16 +7,21 @@ import MarkerOptions, {
     getBackground,
     removeShadowFromIconWpt,
 } from '../map/markers/MarkerOptions';
-import Utils, { getBearing, getDistance, quickNaNfix } from '../util/Utils';
+import Utils, { createUrlParams, getBearing, getDistance, quickNaNfix } from '../util/Utils';
 import { hexToRgba } from '../util/ColorUtil';
 import isEmpty from 'lodash-es/isEmpty';
 import { apiPost } from '../util/HttpApi';
 import i18n from '../i18n';
 import TracksManager from './track/TracksManager';
 import { getServerErrorMessage, refreshGlobalFiles } from './track/SaveTrackManager';
-import { OBJECT_SEARCH, OBJECT_TYPE_FAVORITE, FAVORITES_URL_PARAM_FOLDER } from '../context/AppContext';
+import {
+    OBJECT_SEARCH,
+    OBJECT_TYPE_FAVORITE,
+    FAVORITES_URL_PARAM_FOLDER,
+    FAVORITES_URL_PARAM_SHARE,
+} from '../context/AppContext';
 import FavoriteHelper from '../infoblock/components/favorite/FavoriteHelper';
-import { getUniqFileId, MAIN_URL_WITH_SLASH, FAVORITES_URL } from './GlobalManager';
+import { getShareKey, getUniqFileId, MAIN_URL_WITH_SLASH, FAVORITES_URL } from './GlobalManager';
 import { getFavoriteFromDB, saveFavoriteToDB } from '../context/FavoriteStorage';
 
 export const FAVORITE_FILE_TYPE = 'FAVOURITES';
@@ -385,6 +390,36 @@ export function findFavGroupByFileName(groups, fileName) {
     return groups?.find((g) => g.file.folder === folder);
 }
 
+export function findFavGroup(groups, name, shareKey = null) {
+    const group = groups?.find((g) => g.name === name && getShareKey(g.file) === shareKey);
+    if (group || shareKey) {
+        return group;
+    }
+
+    return groups?.find((g) => g.name === name);
+}
+
+export function findOpenedFavGroup(groups, searchParams) {
+    return findFavGroup(
+        groups,
+        searchParams.get(FAVORITES_URL_PARAM_FOLDER),
+        searchParams.get(FAVORITES_URL_PARAM_SHARE)
+    );
+}
+
+export function createFavFolderUrlParams(name, shareKey) {
+    return createUrlParams({
+        [FAVORITES_URL_PARAM_FOLDER]: name,
+        ...(shareKey && { [FAVORITES_URL_PARAM_SHARE]: shareKey }),
+    });
+}
+
+export function getOpenedFavFolderUrlParams(searchParams) {
+    const name = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
+
+    return name ? createFavFolderUrlParams(name, searchParams.get(FAVORITES_URL_PARAM_SHARE)) : undefined;
+}
+
 export async function saveFavoriteGroup(data, groupName, ctx) {
     if (data.pointsGroups[groupName]) {
         groupName = normalizeGroupNameForFile(groupName);
@@ -572,7 +607,7 @@ export async function addFavGroupsToMap(favGroups) {
 function addExistFavGroup(obj, g, favGroups) {
     favGroups.mapObjs[g.id] = obj;
 
-    const ind = favGroups.groups.findIndex((obj) => obj.name === g.name);
+    const ind = favGroups.groups.findIndex((obj) => obj.id === g.id);
     favGroups.groups[ind].pointsGroups = obj.pointsGroups;
     favGroups.groups[ind].name = obj.name;
     const pointsGroupKey = getFavPointsGroupKey({ file: g.file, name: obj.name });
@@ -623,7 +658,7 @@ async function createFavGroupObj(g, favGroups) {
         const favoriteFile = new File([gpxFile], g.file.name, {
             type: 'text/plain',
         });
-        const ind = favGroups.groups.findIndex((obj) => obj.name === g.name);
+        const ind = favGroups.groups.findIndex((obj) => obj.id === g.id);
         const favData = await TracksManager.getTrackData(favoriteFile);
         if (favData) {
             const pointsGroups = favData.pointsGroups;
@@ -857,7 +892,7 @@ export function getSelectedFavoriteObj({
     ctx,
     sharedFile = false,
     mapObj = false,
-    openedFolder = undefined,
+    openedFolderUrlParams = undefined,
 }) {
     const favObj = {};
     if (marker?.layer) {
@@ -883,18 +918,25 @@ export function getSelectedFavoriteObj({
     favObj.key = `${group.id}:${marker.name}`;
     favObj.trackData = trackData;
     favObj.sharedWithMe = sharedFile;
-    favObj.file = ctx.favorites.groups.find((g) => g.name === group.name).file;
+    favObj.file = ctx.favorites.groups.find((g) => g.id === group.id).file;
     favObj.name = marker.name;
     favObj.prevState = ctx.selectedGpxFile;
     favObj.favItem = true;
     favObj.mapObj = mapObj;
-    favObj.openedFolder = openedFolder;
+    favObj.openedFolderUrlParams = openedFolderUrlParams;
 
     return favObj;
 }
 
-export function addFavoriteToMap({ group, marker, ctx, sharedFile = false, mapObj = false, openedFolder = undefined }) {
-    const favoriteObj = getSelectedFavoriteObj({ group, marker, ctx, sharedFile, mapObj, openedFolder });
+export function addFavoriteToMap({
+    group,
+    marker,
+    ctx,
+    sharedFile = false,
+    mapObj = false,
+    openedFolderUrlParams = undefined,
+}) {
+    const favoriteObj = getSelectedFavoriteObj({ group, marker, ctx, sharedFile, mapObj, openedFolderUrlParams });
     openFavoriteObj({ ctx, favoriteObj });
 }
 
@@ -950,6 +992,7 @@ export function resetFavoritesMenu(ctx) {
     ctx.setPageParams((prev) => {
         const params = new URLSearchParams(prev[OBJECT_TYPE_FAVORITE]);
         params.delete(FAVORITES_URL_PARAM_FOLDER);
+        params.delete(FAVORITES_URL_PARAM_SHARE);
 
         return { ...prev, [OBJECT_TYPE_FAVORITE]: params.size ? `?${params}` : '' };
     });

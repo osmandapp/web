@@ -1,6 +1,7 @@
 import FavoritesManager, {
     addFavGroupsToMap,
     addLocDist,
+    createFavFolderUrlParams,
     createFavGroupFreeName,
     decodeGroupNameFromFile,
     DEFAULT_FAV_FILE_NAME,
@@ -8,19 +9,24 @@ import FavoritesManager, {
     DEFAULT_GROUP_NAME_POINTS_GROUPS,
     extractBaseFavFileName,
     findFavGroupByFileName,
+    findOpenedFavGroup,
     findSelectedWpt,
     getFavGroupKey,
     getFavMenuListByLayers,
     getFavPointsGroupKey,
+    getOpenedFavFolderUrlParams,
+    getSelectedFavoriteObj,
     getSize,
     isDefaultFavGroup,
     normalizeFavoritePointsGroupName,
     normalizeGroupNameForFile,
 } from '@map/manager/FavoritesManager';
 import TracksManager from '@map/manager/track/TracksManager';
+import { getShareKey } from '@map/manager/GlobalManager';
 import { buildGroupTree, groupTreeToList } from '@map/infoblock/components/favorite/FavoriteGroupTree';
 import { apiGet } from '@map/util/HttpApi';
 import { fakeIndexedDbStore } from '../../util/indexedDb';
+import { readBlob } from '../../util/infoFile';
 import { SHARE_TYPE } from '@map/menu/share/shareConstants';
 import { FAVORITE_SORT_KEYS_VERSION, getFavoriteSortKey, migrateFavoriteSortKeys } from '@map/menu/actions/SortActions';
 
@@ -153,7 +159,7 @@ describe('the default group next to a group named favorites on load', () => {
             expect(res.menu).toEqual([{ hidden: 'true', pinned: true }]);
         });
 
-        test('each of the two groups is shown or hidden on the map by its own file', async () => {
+        test('each of the two groups is shown or hidden on the map and in the menu by its own file', async () => {
             const favoritesFirst = await load(source, [
                 favoritesGroupFile({ hidden: false }),
                 defaultGroupFile({ hidden: true }),
@@ -165,7 +171,89 @@ describe('the default group next to a group named favorites on load', () => {
 
             expect(favoritesFirst.map).toEqual(['false', 'true']);
             expect(defaultFirst.map).toEqual(['false', 'true']);
+            expect(favoritesFirst.menu.map((g) => g.hidden)).toEqual(['false', 'true']);
+            expect(defaultFirst.menu.map((g) => g.hidden)).toEqual(['false', 'true']);
         });
+    });
+});
+
+describe('an own and a shared group of one name', () => {
+    const ownGroup = FavoritesManager.createGroup(favFile('food'));
+    const sharedFile = (userid) => ({
+        ...favFile('food'),
+        userid,
+        sharedWithMe: true,
+        details: { shareKey: `key-${userid}` },
+    });
+    const sharedGroup = FavoritesManager.createGroup(sharedFile(2));
+    const otherSharedGroup = FavoritesManager.createGroup(sharedFile(3));
+
+    const ownData = { name: 'food', pointsGroups: { food: { color: '#10c0f0', points: [{}, {}] } }, wpts: [] };
+    const sharedData = { name: 'food', pointsGroups: { food: { color: '#ff5020', points: [{}] } }, wpts: [] };
+
+    function fromCache() {
+        fakeIndexedDbStore(
+            new Map([
+                [getFavGroupKey(ownGroup), ownData],
+                [getFavGroupKey(sharedGroup), sharedData],
+            ])
+        );
+    }
+
+    function fromFile() {
+        fakeIndexedDbStore();
+        apiGet.mockImplementation(async (url) => ({
+            ok: true,
+            text: async () => JSON.stringify(url.includes('shared=true') ? sharedData : ownData),
+        }));
+        jest.spyOn(TracksManager, 'getTrackData').mockImplementation(async (file) =>
+            JSON.parse(Buffer.from(await readBlob(file)).toString())
+        );
+    }
+
+    test.each([
+        ['the cache', fromCache],
+        ['the file', fromFile],
+    ])('each keeps its own points and color read from %s', async (_, source) => {
+        source();
+
+        const { groups } = await addFavGroupsToMap({ groups: [{ ...ownGroup }, { ...sharedGroup }], mapObjs: {} });
+
+        expect(groups.map((g) => g.pointsGroups)).toEqual([ownData.pointsGroups, sharedData.pointsGroups]);
+    });
+
+    test('the folder link opens the group it was made for', () => {
+        const link = (group) => createFavFolderUrlParams(group.name, getShareKey(group.file));
+        const open = (groups, url) => findOpenedFavGroup(groups, new URLSearchParams(url));
+        const groups = [ownGroup, sharedGroup, otherSharedGroup];
+
+        expect(groups.map((group) => open(groups, link(group)))).toEqual(groups);
+        expect(open([...groups].reverse(), link(ownGroup))).toBe(ownGroup);
+        // links of own groups stay as they were, a link to a shared group made before has no key
+        expect(link(ownGroup)).toBe('?folder=food');
+        expect(link(sharedGroup)).toBe('?folder=food&share=key-2');
+        // the owner's user id is never shown, even when the server sends no key
+        expect(getShareKey({ ...favFile('food'), userid: 2, sharedWithMe: true })).toBeNull();
+        expect(getOpenedFavFolderUrlParams(new URLSearchParams(link(sharedGroup)))).toBe(link(sharedGroup));
+        expect(open([sharedGroup], link(ownGroup))).toBe(sharedGroup);
+        // a group that is no longer shared is not replaced by the own one
+        expect(open([ownGroup], link(sharedGroup))).toBeUndefined();
+    });
+
+    test('the card of a shared favorite gets the file of the shared group', () => {
+        const wpt = { name: 'Cafe', lat: 50, lon: 30 };
+        const layer = { options: { name: 'Cafe' }, getLatLng: () => ({ lat: 50, lng: 30 }) };
+        const ctx = {
+            selectedGpxFile: {},
+            favorites: {
+                groups: [ownGroup, sharedGroup],
+                mapObjs: { [sharedGroup.id]: { wpts: [wpt], markers: { _layers: { 1: layer } } } },
+            },
+        };
+
+        const card = getSelectedFavoriteObj({ group: sharedGroup, marker: { name: 'Cafe', point: wpt, layer }, ctx });
+
+        expect(card.file).toBe(sharedGroup.file);
     });
 });
 

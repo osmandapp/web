@@ -87,6 +87,8 @@ import {
     POI_URL,
     MENU_IDS,
     liveHash,
+    getShareKey,
+    getTrackSmartf,
 } from '../manager/GlobalManager';
 import { LEFT_MENU_Z_INDEX, OPEN_LEFT_MENU_Z_INDEX, OPEN_MENU_INFOBLOCK_Z_INDEX } from '../map/util/ZIndexes';
 import { createUrlParams, decodeString } from '../util/Utils';
@@ -105,6 +107,8 @@ import {
     getFavMenuListByLayers,
     openFavoriteObj,
     addFavoriteToMap,
+    findFavGroup,
+    getOpenedFavFolderUrlParams,
     resetFavoritesMenu,
 } from '../manager/FavoritesManager';
 import useMenuDots from '../util/hooks/menu/useMenuDots';
@@ -176,10 +180,11 @@ export default function MainMenu({
 
     const [searchParams] = useSearchParams();
 
-    const { filename, favgroup, favname } = useParams();
+    const { filename, trackshare, favgroup, favname, favshare } = useParams();
 
     const isAccountOpen = location.pathname.startsWith(MAIN_URL_WITH_SLASH + LOGIN_URL) && ltx.openLoginMenu;
     const openObjectByUrl = location.pathname.includes(INFO_MENU_URL) && isEmpty(ctx.selectedGpxFile);
+    const sharedTracksLoaded = !!ctx.shareWithMeFiles?.tracks;
 
     const timerRef = useRef(null);
     const lastMenuUrlsRef = useRef({});
@@ -266,7 +271,10 @@ export default function MainMenu({
             if (isEmpty(ctx.selectedGpxFile)) {
                 if (filename) {
                     const decodeFilename = decodeString(filename);
-                    const file = ctx.listFiles.uniqueFiles.find((file) => file.name === decodeFilename);
+                    const sharedTrack = ctx.shareWithMeFiles?.tracks?.[decodeFilename];
+                    const file = trackshare
+                        ? getShareKey(sharedTrack) === trackshare && sharedTrack
+                        : ctx.listFiles.uniqueFiles.find((file) => file.name === decodeFilename);
                     if (!file) {
                         return;
                     }
@@ -284,16 +292,15 @@ export default function MainMenu({
                             showOnMap: true,
                             showInfo: true,
                             zoomToTrack: true,
+                            smartf: getTrackSmartf(file),
                             file: fileWithMapObj,
                             ctx,
-                            fileStorage: ctx.gpxFiles,
-                            setFileStorage: ctx.setGpxFiles,
                             recentSaver,
                             setLoading: setTrackUrlOpenLoading,
                         }).then();
                     }
                 } else if (favgroup && favname && ctx.favorites?.groups) {
-                    const group = ctx.favorites.groups.find((g) => g.name === decodeString(favgroup));
+                    const group = findFavGroup(ctx.favorites.groups, decodeString(favgroup), favshare);
                     if (!group) return;
 
                     const mapObj = ctx.favorites.mapObjs[group.id];
@@ -313,8 +320,8 @@ export default function MainMenu({
 
                     ctx.setInfoBlockWidth(MENU_INFO_OPEN_SIZE + 'px');
                     if (
-                        ctx.selectedFavoriteObj?.name === marker.name &&
-                        ctx.selectedFavoriteObj?.nameGroup === group.name
+                        ctx.selectedFavoriteObj?.groupId === group.id &&
+                        ctx.selectedFavoriteObj?.name === marker.name
                     ) {
                         openFavoriteObj({ ctx, favoriteObj: ctx.selectedFavoriteObj });
                         return;
@@ -325,12 +332,12 @@ export default function MainMenu({
                         ctx,
                         sharedFile: location.pathname.includes(SHARE_MENU_URL),
                         mapObj: true,
-                        openedFolder: searchParams.get(FAVORITES_URL_PARAM_FOLDER) ?? undefined,
+                        openedFolderUrlParams: getOpenedFavFolderUrlParams(searchParams),
                     });
                 }
             }
         }
-    }, [location.pathname, ctx.listFiles.uniqueFiles, ctx.favorites?.groups, ctx.updateFiles]);
+    }, [location.pathname, ctx.listFiles.uniqueFiles, sharedTracksLoaded, ctx.favorites?.groups, ctx.updateFiles]);
 
     useEffect(() => {
         if (location.pathname.includes(POI_URL)) {
@@ -758,10 +765,9 @@ export default function MainMenu({
                     showOnMap: true,
                     showInfo: true,
                     zoomToTrack: true,
+                    smartf: getTrackSmartf(ctx.selectedCloudTrackObj),
                     file: ctx.selectedCloudTrackObj,
                     ctx,
-                    fileStorage: ctx.gpxFiles,
-                    setFileStorage: ctx.setGpxFiles,
                     recentSaver,
                 }).then();
             }

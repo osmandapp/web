@@ -1,7 +1,13 @@
 import React, { useContext, useEffect, useMemo, useState } from 'react';
 import GpxGraph from './GpxGraph';
 import AppContext from '../../context/AppContext';
-import { equalsPoints, getAllPoints, getTrackPoints, withEditedPoints } from '../../manager/track/TracksManager';
+import {
+    equalsPoints,
+    getAllPoints,
+    getTrackKey,
+    getTrackPoints,
+    withEditedPoints,
+} from '../../manager/track/TracksManager';
 import isEmpty from 'lodash-es/isEmpty';
 import isEqual from 'lodash-es/isEqual';
 import pick from 'lodash-es/pick';
@@ -22,7 +28,7 @@ const GpxGraphProvider = ({ width }) => {
     const units = useGraphUnits();
 
     const [data, setData] = useState(null);
-    const [choices, setChoices] = useState({ trackName: null, values: {} });
+    const [choices, setChoices] = useState({ trackKey: null, values: {} });
     const [roadPoints, setRoadPoints] = useState(null);
     const [routeTypes, setRouteTypes] = useState(null);
 
@@ -56,9 +62,10 @@ const GpxGraphProvider = ({ width }) => {
         if (pointsChanged || !isEqual(available, data?.available)) {
             setData({ track, points, available });
         }
-        if (ctx.selectedGpxFile.name !== choices.trackName) {
+        const trackKey = getTrackKey(ctx.selectedGpxFile);
+        if (trackKey !== choices.trackKey) {
             setChoices((prev) => ({
-                trackName: ctx.selectedGpxFile.name,
+                trackKey,
                 values: pointsChanged ? pick(prev.values, KEPT_FOR_ANOTHER_TRACK) : prev.values,
             }));
         }

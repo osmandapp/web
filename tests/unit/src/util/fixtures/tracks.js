@@ -28,8 +28,14 @@ export function createPointsGroups({ hidden = false } = {}) {
     };
 }
 
-export function createTrack({ name, pointsGroups = createPointsGroups(), info = undefined, tracks = undefined } = {}) {
-    return { name, pointsGroups, info, tracks };
+export function createTrack({
+    name,
+    pointsGroups = createPointsGroups(),
+    info = undefined,
+    tracks = undefined,
+    wpts = undefined,
+} = {}) {
+    return { name, pointsGroups, info, tracks, wpts };
 }
 
 export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {} } = {}) {
@@ -42,6 +48,7 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
         createTrack: null,
         listFiles: { uniqueFiles },
         gpxFiles,
+        shareWithMeFiles: { tracks: {} },
         tracksGroups: [],
         // useMutator: the callback gets a shallow copy of the previous state and mutates it
         mutateGpxFiles: jest.fn((update) => {
@@ -56,9 +63,10 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
         setUpdateFiles: jest.fn(),
         setSelectedSort: jest.fn(),
         setSmartFoldersCache: jest.fn(),
-        setShareWithMeFiles: jest.fn(),
+        setShareWithMeFiles: setter('shareWithMeFiles'),
+        setFavorites: setter('favorites'),
         setVisibleTracks: jest.fn(),
-        setCurrentObjectType: jest.fn(),
+        setCurrentObjectType: setter('currentObjectType'),
         openGroups: [],
         setOpenGroups: jest.fn(),
         setSelectedGpxFile: setter('selectedGpxFile'),
