@@ -73,6 +73,7 @@ export default function TrackContextMenu({ track, onClose, tabsObj, showBackButt
                 rightContent={
                     <>
                         {isTravelTrack(ctx) && track && <TravelFocusToggleBtn />}
+                        {isLocalTrack(ctx) && track && <LocalTrackActionsButtons track={track} inHeader />}
                         {showActionsBtn && (
                             <ThreeDotsButton
                                 name={'action_menu_track'}
@@ -110,7 +111,6 @@ export default function TrackContextMenu({ track, onClose, tabsObj, showBackButt
                         checkedSwitch={checkedSwitch}
                     />
                 )}
-                {isLocalTrack(ctx) && track && <LocalTrackActionsButtons track={track} />}
                 {isRouteTrack(ctx) && track && <RouteTrackActionsButtons track={track} />}
                 {isShareTrack(ctx) && track && <ShareTrackActionsButtons track={track} />}
                 {isTravelTrack(ctx) && track && <TravelTrackActionsButtons track={track} />}

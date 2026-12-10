@@ -36,6 +36,12 @@ export default class EditableMarker {
         marker.on('contextmenu', (e) => this.createPointContextMenu(e));
         marker.on('click', (e) => {
             e.originalEvent.stopPropagation();
+            if (e.target.options.isRoutePoint) {
+                // PROTOTYPE #3480: a click on a route point selects its row in the Route tab
+                window.dispatchEvent(
+                    new CustomEvent('osmand-route-point-click', { detail: { pointId: e.target.options.pointId } })
+                );
+            }
             if (e.target.options.wpt) {
                 const track = this.ctx.selectedGpxFileRef.current;
                 const point = track.wpts[findWptIndex(track.wpts, e.target.options.point?.wptId)];

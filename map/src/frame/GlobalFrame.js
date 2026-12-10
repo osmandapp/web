@@ -3,7 +3,11 @@ import { Alert, Box, Button, Dialog, Snackbar } from '@mui/material';
 import OsmAndMap from '../map/OsmAndMap';
 import MainMenu from '../menu/MainMenu';
 import { useLocation, useNavigate, useSearchParams } from 'react-router-dom';
-import AppContext, { TRAVEL_ROUTE_ID_PARAM } from '../context/AppContext';
+import AppContext, {
+    OBJECT_TYPE_CLOUD_TRACK,
+    OBJECT_TYPE_LOCAL_TRACK,
+    TRAVEL_ROUTE_ID_PARAM,
+} from '../context/AppContext';
 import TravelContext from '../context/TravelContext';
 import MapContext from '../context/MapContext';
 import GeneralPanelButtons from './panelbuttons/GeneralPanelButtons';
@@ -43,7 +47,7 @@ import PhotosModal from '../menu/search/explore/PhotosModal';
 import InstallBanner from './components/InstallBanner';
 import OfflineNotification from './components/OfflineNotification';
 import { hideAllTracks } from '../manager/track/DeleteTrackManager';
-import GlobalGraph from '../graph/mapGraph/GlobalGraph';
+import GlobalGraph, { TYPE_TRACK } from '../graph/mapGraph/GlobalGraph';
 import TracksFileDragController from './TracksFileDragController';
 import LoginContext from '../context/LoginContext';
 import { poiUrlParams } from '../manager/PoiManager';
@@ -68,7 +72,25 @@ const GlobalFrame = () => {
     const [openErrorDialog, setOpenErrorDialog] = useState(false);
     const [menuInfo, setMenuInfo] = useState(null);
 
-    const [width, height] = useWindowSize();
+    const [width, height, mobile] = useWindowSize();
+
+    // prototype #3479/#3480: graph of the open track under the map on desktop (mobile keeps it in the menu)
+    useEffect(() => {
+        const track = ctx.selectedGpxFile;
+        const trackOpen =
+            [OBJECT_TYPE_CLOUD_TRACK, OBJECT_TYPE_LOCAL_TRACK].includes(ctx.currentObjectType) &&
+            (track?.points?.length > 1 || track?.tracks?.some((t) => t.points?.length > 1));
+        const show = !mobile && !!trackOpen;
+        ctx.setGlobalGraph((prev) => {
+            if (prev.type && prev.type !== TYPE_TRACK) {
+                return prev; // the track analyzer owns the graph
+            }
+            if (prev.show === show && (!show || prev.type === TYPE_TRACK)) {
+                return prev;
+            }
+            return { ...prev, show, type: show ? TYPE_TRACK : null };
+        });
+    }, [ctx.currentObjectType, ctx.selectedGpxFile, mobile]);
     const navigate = useNavigate();
     const location = useLocation();
     const [searchParams] = useSearchParams();
@@ -440,7 +462,7 @@ const GlobalFrame = () => {
                 <GlobalConfirmationDialog />
                 <TracksFileDragController />
                 <OsmAndMap mainMenuWidth={MAIN_MENU_MIN_SIZE + 'px'} menuInfoWidth={MENU_INFO_SIZE} />
-                {ctx.globalGraph?.show && <GlobalGraph type={ctx.globalGraph.type} />}
+                {ctx.globalGraph?.show && <GlobalGraph key={ctx.globalGraph.type} type={ctx.globalGraph.type} />}
                 <Snackbar
                     id="se-notification"
                     open={!!ctx.notification}

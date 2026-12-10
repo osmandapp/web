@@ -1,0 +1,124 @@
+/* PROTOTYPE #3480 Route tab: full-bleed list inside the 24px MUI TabPanel padding (same trick as .travelBlock) */
+.list {
+    display: flex;
+    flex-direction: column;
+    margin: -24px -24px 0;
+}
+
+/* guideline rows are 360px wide in the menus; here they follow the panel width */
+.list :global(.MuiMenuItem-root) {
+    width: auto !important;
+}
+
+/* profile group title: List Medium 16/500 from the web UI library, same as section titles */
+.groupName {
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    color: var(--text-primary) !important;
+}
+
+/* section title: larger than the list rows (iOS segment header is 20 semibold) */
+.sectionTitle {
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    line-height: 24px !important;
+    color: var(--text-primary) !important;
+}
+
+.secondary {
+    color: var(--text-secondary) !important;
+}
+
+.action {
+    color: var(--selected-element-color, #237bff) !important;
+}
+
+/* point row as iOS PlanRoutePointCell: delete, number, text */
+.pointRow {
+    gap: 0 !important;
+}
+
+.deleteButton {
+    padding: 0 !important;
+    margin-right: 24px !important;
+    width: 24px;
+    height: 24px;
+}
+
+.pointRow :global(.MuiListItemIcon-root) {
+    margin-right: 16px;
+}
+
+.number {
+    width: 24px;
+    height: 24px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* gap between segments: capsule "distance · bearing" (iOS PlanRouteSegmentGapCell) */
+.gapRow {
+    display: flex;
+    justify-content: center;
+    padding: 12px 16px;
+}
+
+.gapCapsule {
+    border: 1px solid var(--divider-color, #e0e0e0);
+    border-radius: 16px;
+    padding: 4px 12px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.sectionRow {
+    cursor: default !important;
+    gap: 16px;
+    padding-right: 16px !important;
+}
+
+.sectionRow:hover {
+    background: transparent !important;
+}
+
+/* expand arrow on the left, in the delete-button column of the point rows */
+.expand {
+    display: flex;
+    width: 24px;
+    margin-right: 24px;
+    flex-shrink: 0;
+}
+
+.sectionRow {
+    gap: 0 !important;
+}
+
+/* "Cut after this point" mode: stays on top while the end point is picked */
+.cutBar {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 56px;
+    padding: 6px 8px 6px 16px;
+    box-sizing: border-box;
+    background: #e8f1ff;
+    color: var(--text-primary);
+    font-size: 16px;
+    box-shadow: 0 1px 0 var(--divider-color, #e0e0e0);
+}
+
+.cutIcon {
+    color: var(--text-secondary);
+}
+
+.cutCancel {
+    flex-shrink: 0;
+}

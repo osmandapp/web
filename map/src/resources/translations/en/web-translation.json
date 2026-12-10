@@ -473,6 +473,13 @@
     "plan_route": "Plan route",
     "create_track": "Create track",
     "import_track": "Import track",
+    "local_tracks": "Local tracks",
+    "local_tracks_desc": "Kept in this browser until you save them to OsmAnd Cloud.",
+    "local_track_editing": "Editing",
+    "delete_local_track_title": "Delete track",
+    "delete_local_track": "This will delete \"{{name}}\" from local tracks.",
+    "delete_all_local_tracks_title": "Delete all local tracks",
+    "delete_all_local_tracks": "This will delete all local tracks ({{count}}) from this browser.",
     "drop_gpx_to_import": "Drop GPX file to import",
     "import_error_title": "Import error",
     "import_error_msg": "Unable to import {{name}}",
@@ -676,5 +683,8 @@
     "finish_btn": "Finish",
     "email_changed_successfully": "Email changed successfully",
     "login_new_credentials_btn": "Login using new credentials",
-    "available_with_vector_maps": "Available with vector maps"
+    "available_with_vector_maps": "Available with vector maps",
+    "plan_route_no_points_descr": "Click anywhere on the map or use search to add the first points of your route.",
+    "plan_route_cut_after": "Cut after this point",
+    "plan_route_cut": "Cut"
 }

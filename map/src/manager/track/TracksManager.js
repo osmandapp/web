@@ -1360,6 +1360,10 @@ function showSelectedPointOnMap(ctxTrack, map, selectedPointMarker, setSelectedP
         }
         let marker = createPointMarkerOnMap(ctxTrack, map);
         setSelectedPointMarker({ marker: marker, trackName: ctxTrack.name, pointId: showPoint.id });
+        if (showPoint.routePoint) {
+            // PROTOTYPE #3480: a click on a Route tab row moves the map to the point
+            map.setView([showPoint.lat, showPoint.lng], Math.max(map.getZoom(), 15));
+        }
     }
 }
 

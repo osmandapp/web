@@ -19,14 +19,14 @@ import { useTranslation } from 'react-i18next';
 
 ChartJS.register(Tooltip, Legend, BarElement, annotationsPlugin);
 
-export default function RoadAttributesGraph({ name, data, width, selectedPoint }) {
+export default function RoadAttributesGraph({ name, data, width, selectedPoint, defaultOpen = false }) {
     const ctx = useContext(AppContext);
 
     const { t } = useTranslation();
 
     const chartRef = useRef(null);
 
-    const [open, setOpen] = useState(false);
+    const [open, setOpen] = useState(defaultOpen);
     const [prevInd, setPrevInd] = useState(null);
 
     const options = useMemo(

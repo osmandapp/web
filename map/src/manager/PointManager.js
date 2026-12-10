@@ -46,11 +46,55 @@ function deletePoint(index, ctx) {
         deleteAllPoints(ctx);
         return;
     }
-    const points = TrackOperations.deletePoint(ctx.selectedGpxFile.points, index);
+    let points = TrackOperations.deletePoint(ctx.selectedGpxFile.points, index);
+    points = dropSinglePointType(ctx.selectedGpxFile.points, points, index);
     if (points.length === 1) {
         ctx.setUpdateInfoBlock(true);
     }
     applyOperation(ctx, points, [index]);
+}
+
+// PROTOTYPE #3480: a point alone in its route type group takes the type away with it - the merged leg gets the type
+// of the next leg (iOS and Android keep the previous point's type, so the type moves to the next point instead)
+function dropSinglePointType(before, after, index) {
+    const gap = TracksManager.PROFILE_GAP;
+    const removed = before[index];
+    const prev = before[index - 1];
+    if (!prev || !before[index + 1] || prev.profile === gap || removed.profile === gap) {
+        return after;
+    }
+    const inType = prev.profile;
+    if (!inType || inType === removed.profile) {
+        return after;
+    }
+    const prevIsSegmentStart = index - 1 === 0 || before[index - 2].profile === gap;
+    if (!prevIsSegmentStart && before[index - 2].profile === inType) {
+        return after; // the group has more points
+    }
+    const result = [...after];
+    result[index - 1] = { ...after[index - 1], profile: removed.profile, geoProfile: removed.geoProfile };
+    result[index] = { ...after[index], geometry: [] };
+    return result;
+}
+
+// PROTOTYPE #3480 while "Cut after this point" waits for the end point, a map click picks a point, adds none
+let pickingCutEnd = false;
+function setPickingCutEnd(value) {
+    pickingCutEnd = value;
+}
+function isPickingCutEnd() {
+    return pickingCutEnd;
+}
+
+// PROTOTYPE #3480 "Cut after this point": the points between from and to go away, from -> to is routed again
+function cutBetween(from, to, ctx) {
+    const points = ctx.selectedGpxFile.points;
+    if (!points || to - from < 2) {
+        return;
+    }
+    const end = points[to].geometry ? { ...points[to], geometry: [] } : points[to]; // routed legs: route again
+    const result = [...points.slice(0, from + 1), end, ...points.slice(to + 1)];
+    applyOperation(ctx, result, [from + 1]);
 }
 
 function deleteAllPoints(ctx) {
@@ -73,6 +117,18 @@ function trimAfter(index, ctx) {
 
 function split(index, ctx) {
     applyOperation(ctx, TrackOperations.split(ctx.selectedGpxFile.points, index));
+}
+
+// PROTOTYPE #3480: iOS/Android "Start new segment" - a gap after the last point, the next added point starts a segment
+function startNewSegment(ctx) {
+    const points = ctx.selectedGpxFile.points;
+    const last = points.length - 1;
+    if (last < 1 || points[last].profile === TracksManager.PROFILE_GAP) {
+        return;
+    }
+    const result = [...points];
+    result[last] = TrackOperations.withGap(points[last]);
+    applyOperation(ctx, result);
 }
 
 function join(index, ctx) {
@@ -142,6 +198,18 @@ function changeProfile({ ctx, geoProfile, changeOne, changeAll }) {
     }
 
     return changed;
+}
+
+// PROTOTYPE #3480: Route tab "Change route type" - the legs from..to get geoProfile (iOS profile group / range)
+function changeRangeProfile({ ctx, from, to, geoProfile }) {
+    const track = { ...ctx.selectedGpxFile, zoom: false };
+    changeSegmentsProfile(track, from, to, geoProfile);
+    routePlainSegments(track, ctx, geoProfile);
+    if (to >= track.points.length - 1) {
+        updateLastPointProfile(track, geoProfile);
+    }
+    ctx.setSelectedGpxFile(track);
+    TracksManager.updateState(ctx);
 }
 
 function changeTrackProfile({ track, ctx, geoProfile, changeOne, changeAll }) {
@@ -243,7 +311,12 @@ const PointManager = {
     trimAfter,
     split,
     join,
+    startNewSegment,
+    cutBetween,
+    setPickingCutEnd,
+    isPickingCutEnd,
     changeProfile,
+    changeRangeProfile,
     getPointMenuItems,
 };
 

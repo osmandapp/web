@@ -10,7 +10,9 @@ import { toHHMMSS } from '../../../util/Utils';
 import { applyAnalysisAnswer } from '../../../context/TracksRoutingCache';
 import {
     Box,
+    ButtonBase,
     CircularProgress,
+    Collapse,
     Divider,
     Link,
     ListItemIcon,
@@ -19,7 +21,17 @@ import {
     Tooltip,
     Typography,
 } from '@mui/material';
-import { AccessTime, AvTimer, Commit, ImportExport, RouteOutlined, Speed, Terrain } from '@mui/icons-material';
+import {
+    AccessTime,
+    AvTimer,
+    Commit,
+    ExpandLess,
+    ExpandMore,
+    ImportExport,
+    RouteOutlined,
+    Speed,
+    Terrain,
+} from '@mui/icons-material';
 import RouteIcon from '@mui/icons-material/Route';
 import {
     convertMeters,
@@ -56,7 +68,7 @@ export function formatRouteInfo(props, ctx) {
     return <span id="se-route-info">{res}</span>;
 }
 
-export default function GeneralInfo({ width }) {
+export default function GeneralInfo({ width, collapsible = false }) {
     const ctx = useContext(AppContext);
 
     const { t } = useTranslation();
@@ -71,6 +83,7 @@ export default function GeneralInfo({ width }) {
     const [elevation, setElevation] = useState('');
     const [elevationSRTM, setElevationSRTM] = useState('');
     const [loadingSrtm, setLoadingSrtm] = useState(0);
+    const [moreOpen, setMoreOpen] = useState(false);
 
     const DESC_MAX_HEIGHT = 150;
     const ref = useRef(null);
@@ -363,86 +376,117 @@ export default function GeneralInfo({ width }) {
                     }}
                 >
                     <div>{preparedDesc && Description({ desc: preparedDesc })}</div>
-                    {points !== 0 && (
-                        <MenuItem sx={{ ml: -2 }}>
-                            <ListItemIcon>
-                                <Commit fontSize="small" />
-                            </ListItemIcon>
-                            <ListItemText onClick={develRefreshLayers}>
-                                <Typography sx={{ ml: 1 }} variant="body2" noWrap>
-                                    {`Points: ${points}`}
-                                    {pointsTotal > 0 && pointsTotal !== points && ` (${pointsTotal})`}
-                                    {ctx.processRouting ? <CircularProgress size={13} sx={{ ml: 1 }} /> : <></>}
-                                </Typography>
-                            </ListItemText>
-                        </MenuItem>
-                    )}
-                    {isRouteTrack(ctx) && points >= 2 && (
-                        <MenuItem sx={{ ml: -2, mt: -1 }}>
-                            <ListItemIcon>
-                                <RouteIcon fontSize="small" />
-                            </ListItemIcon>
-                            <ListItemText>
-                                <Typography sx={{ ml: 1 }} variant="body2" noWrap>
-                                    {formatRouteInfo(ctx.routeObject.getRouteProps(), ctx)}
-                                </Typography>
-                            </ListItemText>
-                        </MenuItem>
-                    )}
-                    {distance > 0 && (
-                        <MenuItem sx={{ ml: -2, mt: -1 }}>
-                            <ListItemIcon>
-                                <RouteOutlined fontSize="small" />
-                            </ListItemIcon>
-                            <ListItemText>
-                                <Typography sx={{ ml: 1 }} variant="body2" noWrap>
-                                    {`Distance: ${convertMeters(distance, ctx.unitsSettings.len, LARGE_UNIT)?.toFixed(1)} ${t(getLargeLengthUnit(ctx))}`}
-                                </Typography>
-                            </ListItemText>
-                        </MenuItem>
-                    )}
-                    {timeRange && (
-                        <MenuItem sx={{ ml: -2, mt: -1 }}>
-                            <ListItemIcon>
-                                <AccessTime fontSize="small" />
-                            </ListItemIcon>
-                            <ListItemText>
-                                <Typography sx={{ ml: 1 }} variant="body2" noWrap>
-                                    {`Time: ${timeRange}`}
-                                </Typography>
-                            </ListItemText>
-                        </MenuItem>
-                    )}
-                    {speed && (
-                        <MenuItem sx={{ ml: -2, mt: -1 }}>
-                            <ListItemIcon>
-                                <Speed fontSize="small" />
-                            </ListItemIcon>
-                            <ListItemText>
-                                <Typography sx={{ ml: 1 }} variant="body2" noWrap>
-                                    {`Speed (min/avg/max): ${speed}`}
-                                </Typography>
-                            </ListItemText>
-                        </MenuItem>
-                    )}
-                    {timeMoving && (
-                        <MenuItem sx={{ ml: -2, mt: -1 }}>
-                            <ListItemIcon>
-                                <AvTimer fontSize="small" />
-                            </ListItemIcon>
-                            <ListItemText>
-                                <Typography sx={{ ml: 1 }} variant="body2" noWrap>
-                                    {`Time moving: ${timeMoving}`}
-                                </Typography>
-                            </ListItemText>
-                        </MenuItem>
-                    )}
                 </Typography>
-                {hasSegments(ctx.selectedGpxFile) && (
-                    <>
-                        <Elevation />
-                    </>
+                {collapsible && (
+                    <ButtonBase
+                        id="se-track-more-details"
+                        onClick={() => setMoreOpen(!moreOpen)}
+                        sx={{
+                            width: '100%',
+                            pr: 1,
+                            height: 48,
+                            display: 'flex',
+                            justifyContent: 'flex-start',
+                            gap: 1,
+                            borderTop: '1px solid #ececec',
+                            fontSize: 16,
+                        }}
+                    >
+                        <span>{t('web:more_details', 'More details')}</span>
+                        {moreOpen ? <ExpandLess sx={{ color: '#727272' }} /> : <ExpandMore sx={{ color: '#727272' }} />}
+                    </ButtonBase>
                 )}
+                <Collapse in={!collapsible || moreOpen} timeout="auto">
+                    <Typography
+                        variant="subtitle1"
+                        color="inherit"
+                        sx={{
+                            '& .MuiListItemIcon-root': {
+                                minWidth: 'auto !important',
+                            },
+                        }}
+                    >
+                        {points !== 0 && (
+                            <MenuItem sx={{ ml: -2 }}>
+                                <ListItemIcon>
+                                    <Commit fontSize="small" />
+                                </ListItemIcon>
+                                <ListItemText onClick={develRefreshLayers}>
+                                    <Typography sx={{ ml: 1 }} variant="body2" noWrap>
+                                        {`Points: ${points}`}
+                                        {pointsTotal > 0 && pointsTotal !== points && ` (${pointsTotal})`}
+                                        {ctx.processRouting ? <CircularProgress size={13} sx={{ ml: 1 }} /> : <></>}
+                                    </Typography>
+                                </ListItemText>
+                            </MenuItem>
+                        )}
+                        {isRouteTrack(ctx) && points >= 2 && (
+                            <MenuItem sx={{ ml: -2, mt: -1 }}>
+                                <ListItemIcon>
+                                    <RouteIcon fontSize="small" />
+                                </ListItemIcon>
+                                <ListItemText>
+                                    <Typography sx={{ ml: 1 }} variant="body2" noWrap>
+                                        {formatRouteInfo(ctx.routeObject.getRouteProps(), ctx)}
+                                    </Typography>
+                                </ListItemText>
+                            </MenuItem>
+                        )}
+                        {distance > 0 && (
+                            <MenuItem sx={{ ml: -2, mt: -1 }}>
+                                <ListItemIcon>
+                                    <RouteOutlined fontSize="small" />
+                                </ListItemIcon>
+                                <ListItemText>
+                                    <Typography sx={{ ml: 1 }} variant="body2" noWrap>
+                                        {`Distance: ${convertMeters(distance, ctx.unitsSettings.len, LARGE_UNIT)?.toFixed(1)} ${t(getLargeLengthUnit(ctx))}`}
+                                    </Typography>
+                                </ListItemText>
+                            </MenuItem>
+                        )}
+                        {timeRange && (
+                            <MenuItem sx={{ ml: -2, mt: -1 }}>
+                                <ListItemIcon>
+                                    <AccessTime fontSize="small" />
+                                </ListItemIcon>
+                                <ListItemText>
+                                    <Typography sx={{ ml: 1 }} variant="body2" noWrap>
+                                        {`Time: ${timeRange}`}
+                                    </Typography>
+                                </ListItemText>
+                            </MenuItem>
+                        )}
+                        {speed && (
+                            <MenuItem sx={{ ml: -2, mt: -1 }}>
+                                <ListItemIcon>
+                                    <Speed fontSize="small" />
+                                </ListItemIcon>
+                                <ListItemText>
+                                    <Typography sx={{ ml: 1 }} variant="body2" noWrap>
+                                        {`Speed (min/avg/max): ${speed}`}
+                                    </Typography>
+                                </ListItemText>
+                            </MenuItem>
+                        )}
+                        {timeMoving && (
+                            <MenuItem sx={{ ml: -2, mt: -1 }}>
+                                <ListItemIcon>
+                                    <AvTimer fontSize="small" />
+                                </ListItemIcon>
+                                <ListItemText>
+                                    <Typography sx={{ ml: 1 }} variant="body2" noWrap>
+                                        {`Time moving: ${timeMoving}`}
+                                    </Typography>
+                                </ListItemText>
+                            </MenuItem>
+                        )}
+                    </Typography>
+                    {hasSegments(ctx.selectedGpxFile) && (
+                        <>
+                            <Elevation />
+                        </>
+                    )}
+                </Collapse>
             </Box>
         </>
     );

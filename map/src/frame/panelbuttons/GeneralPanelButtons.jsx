@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import AppContext, { OBJECT_CONFIGURE_MAP, OBJECT_TYPE_WEATHER } from '../../context/AppContext';
 import PanelButtons from './PanelButtons';
 import { MAP_BUTTONS_Z_INDEX } from '../../map/util/ZIndexes';
-import ChangeProfileTrackDialog from '../../dialogs/tracks/ChangeProfileTrackDialog';
+import RouteTypeMenu from '../../infoblock/components/tabs/RouteTypeMenu';
 import PointContextMenu from '../../infoblock/components/PointContextMenu';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
 import styles from '../../map/map.module.css';
@@ -140,7 +140,9 @@ export default function GeneralPanelButtons({
                         bsize={BUTTON_SIZE}
                     />
                 )}
-                {ctx.trackProfileManager?.change && <ChangeProfileTrackDialog open={true} />}
+                {ctx.trackProfileManager?.menu && (
+                    <RouteTypeMenu menu={ctx.trackProfileManager.menu} onClose={() => ctx.setTrackProfileManager({})} />
+                )}
                 {ctx.pointContextMenu.element && <PointContextMenu anchorEl={ctx.pointContextMenu.element} />}
             </div>
         </>

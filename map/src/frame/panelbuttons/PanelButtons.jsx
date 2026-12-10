@@ -1,18 +1,16 @@
 import { ButtonGroup, IconButton, Paper, Tooltip, CircularProgress } from '@mui/material';
-import { Delete, Redo, Undo } from '@mui/icons-material';
+import { Redo, Undo } from '@mui/icons-material';
 import React, { useContext, useEffect, useState } from 'react';
-import AppContext, { isLocalTrack, OBJECT_TYPE_WEATHER, OBJECT_TYPE_POI } from '../../context/AppContext';
+import AppContext, { isLocalTrack } from '../../context/AppContext';
 import SaveTrackDialog from '../../dialogs/tracks/SaveTrackDialog';
-import DeleteTrackDialog from '../../dialogs/tracks/DeleteTrackDialog';
 import isEmpty from 'lodash-es/isEmpty';
-import TracksManager from '../../manager/track/TracksManager';
 import useUndoRedo from '../../infoblock/useUndoRedo';
 import { fromHistoryState, toHistoryState } from '../../manager/track/TrackHistory';
 
-const PanelButtons = ({ orientation, tooltipOrientation, setShowInfoBlock, historyClears, bsize }) => {
+// PROTOTYPE #3480: no Delete here, the track ⋮ menu already has Delete
+const PanelButtons = ({ orientation, tooltipOrientation, historyClears, bsize }) => {
     const ctx = useContext(AppContext);
 
-    const [openDeleteDialog, setOpenDeleteDialog] = useState(false);
     const [useSavedState, setUseSavedState] = useState(false);
 
     const { state, setState, undo, redo, clear, isUndoPossible, isRedoPossible, pastStates } = useUndoRedo();
@@ -93,9 +91,15 @@ const PanelButtons = ({ orientation, tooltipOrientation, setShowInfoBlock, histo
                                     sx={{ width: 40, height: 40 }}
                                     variant="contained"
                                     type="button"
-                                    onClick={() => {
-                                        ctx.trackProfileManager.change = TracksManager.CHANGE_PROFILE_ALL;
-                                        ctx.setTrackProfileManager({ ...ctx.trackProfileManager });
+                                    onClick={(e) => {
+                                        // PROTOTYPE #3480 dropdown of types for the points to come, no dialog
+                                        ctx.setTrackProfileManager({
+                                            menu: {
+                                                anchor: { current: e.currentTarget },
+                                                next: true,
+                                                current: ctx.trackRouter.getProfile()?.profile,
+                                            },
+                                        });
                                     }}
                                 >
                                     {isProfileProgress ? (
@@ -140,29 +144,9 @@ const PanelButtons = ({ orientation, tooltipOrientation, setShowInfoBlock, histo
                                 </IconButton>
                             </span>
                         </Tooltip>
-                        {ctx.currentObjectType !== OBJECT_TYPE_WEATHER && ctx.currentObjectType !== OBJECT_TYPE_POI && (
-                            <Tooltip title="Delete" arrow placement={tooltipOrientation}>
-                                <IconButton
-                                    id="se-panel-button-delete-track"
-                                    sx={{ mb: '1px' }}
-                                    variant="contained"
-                                    type="button"
-                                    onClick={() => setOpenDeleteDialog(true)}
-                                >
-                                    <Delete fontSize="small" />
-                                </IconButton>
-                            </Tooltip>
-                        )}
                     </ButtonGroup>
                 </Paper>
                 {ctx.selectedGpxFile.save && <SaveTrackDialog />}
-                {openDeleteDialog && (
-                    <DeleteTrackDialog
-                        dialogOpen={openDeleteDialog}
-                        setDialogOpen={setOpenDeleteDialog}
-                        setShowInfoBlock={setShowInfoBlock}
-                    />
-                )}
             </div>
         )
     );

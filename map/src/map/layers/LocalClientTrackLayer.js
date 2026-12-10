@@ -1,3 +1,4 @@
+import PointManager from '../../manager/PointManager';
 import React, { useCallback, useContext, useEffect, useRef, useState } from 'react';
 import AppContext, { isLocalTrack, OBJECT_TYPE_LOCAL_TRACK } from '../../context/AppContext';
 import MapContext from '../../context/MapContext';
@@ -526,7 +527,30 @@ export default function LocalClientTrackLayer() {
         }
     }, [addRoutingToTrack]);
 
+    // PROTOTYPE #3480 "Cut after this point": the part that goes away, red over the track
+    useEffect(() => {
+        let line = null;
+        const onPreview = (e) => {
+            line?.remove();
+            line = null;
+            const latlngs = e.detail?.latlngs;
+            if (latlngs?.length > 1) {
+                line = L.polyline(latlngs, { color: '#FF3B30', weight: 7, opacity: 0.9, interactive: false }).addTo(
+                    map
+                );
+            }
+        };
+        window.addEventListener('osmand-route-cut-preview', onPreview);
+        return () => {
+            window.removeEventListener('osmand-route-cut-preview', onPreview);
+            line?.remove();
+        };
+    }, [map]);
+
     function clickMap(e) {
+        if (PointManager.isPickingCutEnd()) {
+            return; // "Cut after this point": the end point is picked on a route point marker
+        }
         if (ctxTrack?.addWpt) {
             ctx.setAddFavorite((prev) => ({
                 ...prev,

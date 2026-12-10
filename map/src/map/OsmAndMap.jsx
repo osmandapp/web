@@ -26,6 +26,7 @@ import TravelLayer from './layers/TravelLayer';
 import HeatmapLayer from './layers/HeatmapLayer';
 import ShareFileLayer from './layers/ShareFileLayer';
 import TrackAnalyzerLayer from './layers/TrackAnalyzerLayer';
+import AttachRoadsLayer from './layers/AttachRoadsLayer';
 import { useGpxFileDragMapZone } from '../util/hooks/useGpxFileDragZone';
 import { Box } from '@mui/material';
 import TransportStopsLayer from './layers/TransportStopsLayer';
@@ -226,6 +227,7 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
                 {routersReady && <LocalClientTrackLayer />}
                 {routersReady && <NavigationLayer geocodingData={geocodingData} region={regionData} />}
                 <TrackAnalyzerLayer />
+                <AttachRoadsLayer />
                 <ShareFileLayer />
                 <TravelLayer />
                 <HeatmapLayer />

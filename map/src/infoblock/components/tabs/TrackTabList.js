@@ -5,6 +5,7 @@ import i18n from 'i18next';
 import PointsTab from './PointsTab';
 import TurnsTab from './TurnsTab';
 import WaypointsTab from './WaypointsTab';
+import PoiTab from './PoiTab';
 import TrackInProgressTab from './TrackInProgressTab';
 import { hasSegmentTurns } from '../../../manager/track/TracksManager';
 import { isCloudTrack, isLocalTrack, isRouteTrack, isTravelTrack } from '../../../context/AppContext';
@@ -16,6 +17,9 @@ export const TRACK_TAB_IDS = {
     TURNS: 'turns',
 };
 
+// keep selenium ids stable for the renamed Plan Route tabs
+const STABLE_TESTIDS = { POI: 'points', Analyze: 'overview', Route: 'track' };
+
 export default class TrackTabList {
     state = {
         tabs: null,
@@ -25,12 +29,23 @@ export default class TrackTabList {
 
     create(ctx, setShowInfoBlock) {
         let tabs = {};
-        let list = [];
         const TAB_LABEL_KEYS = {
             Info: 'shared_string_overview',
             Track: 'shared_string_gpx_track',
             Points: 'shared_string_gpx_points',
         };
+
+        if (isLocalTrack(ctx)) {
+            // Plan Route editing (#3480): iOS order POI / Analyze / Route, Route opens first
+            tabs.POI = <PoiTab key={TRACK_TAB_IDS.POINTS} />;
+            tabs.Analyze = <GeneralInfoTab key={TRACK_TAB_IDS.GENERAL} />;
+            tabs.Route = <PointsTab key={TRACK_TAB_IDS.TRACK} />;
+            if (isRouteTrack(ctx) || hasSegmentTurns({ track: ctx.selectedGpxFile })) {
+                tabs.Turns = <TurnsTab key={TRACK_TAB_IDS.TURNS} />;
+            }
+            this.state.defaultTab = TRACK_TAB_IDS.TRACK;
+            return this.toTabList(tabs, TAB_LABEL_KEYS, true);
+        }
 
         tabs.Overview = <GeneralInfoTab key={TRACK_TAB_IDS.GENERAL} />;
         if (!isTravelTrack(ctx)) {
@@ -47,13 +62,18 @@ export default class TrackTabList {
             tabs.Turns = <TurnsTab key={TRACK_TAB_IDS.TURNS} />;
         }
 
-        list = list.concat(
+        return this.toTabList(tabs, TAB_LABEL_KEYS);
+    }
+
+    toTabList(tabs, TAB_LABEL_KEYS, compact = false) {
+        const list = [].concat(
             Object.keys(tabs).map((item) => (
                 <Tab
-                    testid={`se-tab-${item.toLowerCase()}`}
+                    testid={`se-tab-${(STABLE_TESTIDS[item] ?? item).toLowerCase()}`}
                     value={tabs[item].key + ''}
                     label={TAB_LABEL_KEYS[item] ? i18n.t(TAB_LABEL_KEYS[item]) : item}
                     key={'tab:' + item}
+                    sx={compact ? { minWidth: 0, flex: 1, px: 1 } : undefined}
                 />
             ))
         );

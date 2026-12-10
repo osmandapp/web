@@ -1,7 +1,8 @@
-import React, { useContext } from 'react';
+import React, { useContext, useState } from 'react';
 import { Box, Divider, Checkbox, FormControlLabel } from '@mui/material';
 import AppContext, { isLocalTrack, isTravelTrack } from '../../../context/AppContext';
 import GeneralInfo from '../track/GeneralInfo';
+import TrackStatBlocks from '../track/TrackStatBlocks';
 import TravelTrackInfo from '../track/TravelTrackInfo';
 import TravelTrackReview from '../track/TravelTrackReview';
 import { hasSegments, isEmptyTrack } from '../../../manager/track/TracksManager';
@@ -20,6 +21,7 @@ export default function GeneralInfoTab() {
     const ctx = useContext(AppContext);
 
     const { t } = useTranslation();
+    const [pickedChart, setPickedChart] = useState(null);
 
     const author = ctx.selectedGpxFile?.metaData?.ext?.author ?? null;
 
@@ -84,7 +86,15 @@ export default function GeneralInfoTab() {
                         <ThickDivider mt={'0px'} mb={'0px'} />
                     </Box>
                 )}
-                <GeneralInfo width={ctx.infoBlockWidth} />
+                <TrackStatBlocks
+                    onPick={(key) => {
+                        setPickedChart({ key, at: Date.now() });
+                        document
+                            .getElementById('se-track-graphs-title')
+                            ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }}
+                />
+                <GeneralInfo width={ctx.infoBlockWidth} collapsible />
                 {isLocalTrack(ctx) && (
                     <>
                         {!isEmptyTrack(ctx.selectedGpxFile) && <Divider sx={{ mt: '3px', mb: '12px' }} />}
@@ -127,7 +137,9 @@ export default function GeneralInfoTab() {
                         </div>
                     </>
                 )}
-                {hasSegments(ctx.selectedGpxFile) && <GpxGraphProvider width={ctx.infoBlockWidth} />}
+                {hasSegments(ctx.selectedGpxFile) && (
+                    <GpxGraphProvider width={ctx.infoBlockWidth} pickedChart={pickedChart} />
+                )}
                 {isTravelTrack(ctx) && (
                     <Box className={styles.travelBlock}>
                         <ThickDivider mt={'8px'} mb={'0px'} />

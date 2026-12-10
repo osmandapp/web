@@ -1,4 +1,5 @@
 import EditableMarker from './EditableMarker';
+import MarkerOptions from '../../markers/MarkerOptions';
 import L from 'leaflet';
 import TrackLayerProvider, {
     POINTS_SIMPLIFY_THRESHOLD,
@@ -164,6 +165,60 @@ export function redrawPointMarkers({ map, ctx, points, trackLayers, drawn = getD
         keyOf: ({ id }) => id,
         isDrawn: (marker, point) => TracksManager.isEqualPoints(marker.options.pointLatLng, point),
         create: (point) => createEditableMarker({ ctx, point }),
+    });
+    numberPointMarkers({ map, ctx, points, trackLayers });
+}
+
+// PROTOTYPE #3480: point numbers on the map when zoomed in, in the colour of the leg that ends in the point
+// (same numbers and colours as the Route tab list)
+const POINT_NUMBERS_ZOOM = 13;
+const POINT_NUMBERS_MAX_POINTS = 300; // planned routes; on recorded tracks (thousands of points) numbers are noise
+
+function numberPointMarkers({ map, ctx, points, trackLayers }) {
+    const showNumbers = map.getZoom() >= POINT_NUMBERS_ZOOM && points.length <= POINT_NUMBERS_MAX_POINTS;
+    const indexById = new Map(points.map((p, i) => [p.id, i]));
+    // number inside the segment, as in the Route tab (iOS indexInSegment)
+    const numbers = [];
+    let n = 0;
+    points.forEach((p, i) => {
+        n = i > 0 && points[i - 1].profile === TracksManager.PROFILE_GAP ? 1 : n + 1;
+        numbers.push(n);
+    });
+    trackLayers.eachLayer((layer) => {
+        if (!layer.options.isRoutePoint) {
+            return;
+        }
+        const index = indexById.get(layer.options.pointId);
+        if (index === undefined) {
+            return;
+        }
+        const colorPoint =
+            index > 0 && points[index - 1].profile !== TracksManager.PROFILE_GAP ? points[index - 1] : points[index];
+        let color = '#1976d2';
+        try {
+            color = TrackLayerProvider.getLineColor(ctx, colorPoint) ?? color;
+        } catch (e) {
+            // keep the default colour
+        }
+        const key = showNumbers ? `${numbers[index]}:${color}` : 'plain';
+        if (layer.options.numberKey === key) {
+            return;
+        }
+        layer.options.numberKey = key;
+        layer.setIcon(
+            showNumbers
+                ? L.divIcon({
+                      className: '',
+                      html:
+                          `<div style="width:20px;height:20px;border-radius:10px;background:${color};color:#fff;` +
+                          'border:2px solid #fff;box-sizing:border-box;box-shadow:0 1px 3px rgba(0,0,0,.35);' +
+                          'font:500 10px/16px Roboto,sans-serif;text-align:center">' +
+                          `${numbers[index]}</div>`,
+                      iconSize: [20, 20],
+                      iconAnchor: [10, 10],
+                  })
+                : MarkerOptions.options.route
+        );
     });
 }
 

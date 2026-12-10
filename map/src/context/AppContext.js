@@ -342,6 +342,9 @@ export const AppContextProvider = (props) => {
         loadSort().then();
     }, []);
 
+    // prototype #3479: track attached to roads, not saved yet
+    const [attachRoads, setAttachRoads] = useState(null);
+
     // global graph
     const [globalGraph, setGlobalGraph] = useState({
         show: false,
@@ -677,6 +680,8 @@ export const AppContextProvider = (props) => {
                 setExcludedSegments,
                 globalGraph,
                 setGlobalGraph,
+                attachRoads,
+                setAttachRoads,
                 processingSaveTrack,
                 setProcessingSaveTrack,
                 graphHighlightedPoint,

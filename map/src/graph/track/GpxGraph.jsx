@@ -5,7 +5,15 @@ import { cap } from '../GraphManager';
 import { UNDEFINED_DATA } from './roadAttributes';
 import { useTranslation } from 'react-i18next';
 
-export default function GpxGraph({ profile, slopes, attrGraphData, visible, width }) {
+export default function GpxGraph({
+    profile,
+    slopes,
+    attrGraphData,
+    visible,
+    width,
+    shownAttrs = null,
+    attrOnly = false,
+}) {
     const [selectedPoint, setSelectedPoint] = useState(null);
 
     const { t } = useTranslation();
@@ -24,25 +32,29 @@ export default function GpxGraph({ profile, slopes, attrGraphData, visible, widt
 
     return (
         <>
-            <MainGraph
-                profile={profile}
-                slopes={slopes}
-                attrGraphData={attrGraphData}
-                visible={visible}
-                setSelectedPoint={setSelectedPoint}
-                width={width}
-            />
+            {!attrOnly && (
+                <MainGraph
+                    profile={profile}
+                    slopes={slopes}
+                    attrGraphData={attrGraphData}
+                    visible={visible}
+                    setSelectedPoint={setSelectedPoint}
+                    width={width}
+                />
+            )}
             {attrGraphData &&
                 Object.keys(attrGraphData).map(
                     (attrName) =>
                         !isEmptyAttrData(attrName) &&
-                        !isBigData(attrName) && (
+                        !isBigData(attrName) &&
+                        (!shownAttrs || shownAttrs.includes(attrName)) && (
                             <RoadAttributesGraph
                                 key={attrName}
                                 name={t(`routeInfo_${attrName}_name`)}
                                 data={attrGraphData[attrName]}
                                 width={width}
                                 selectedPoint={selectedPoint}
+                                defaultOpen={attrOnly}
                             />
                         )
                 )}

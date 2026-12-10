@@ -1,5 +1,19 @@
 import React, { forwardRef, useContext, useState } from 'react';
-import { Box, Divider, ListItemIcon, ListItemText, MenuItem, Paper, Typography } from '@mui/material';
+import {
+    Box,
+    Button,
+    Dialog,
+    DialogActions,
+    DialogTitle,
+    Divider,
+    ListItemIcon,
+    ListItemText,
+    MenuItem,
+    Paper,
+    Typography,
+} from '@mui/material';
+import dialogStyles from '../../dialogs/dialog.module.css';
+import PointManager from '../../manager/PointManager';
 import styles from '../trackfavmenu.module.css';
 import { ReactComponent as DownloadIcon } from '../../assets/icons/ic_action_gsave_dark.svg';
 import { ReactComponent as DeleteIcon } from '../../assets/icons/ic_action_delete_outlined.svg';
@@ -57,6 +71,7 @@ const TrackActions = forwardRef(({ track, setDisplayTrack, setOpenActions, smart
     const [openDeleteDialog, setOpenDeleteDialog] = useState(false);
     const [openRenameDialog, setOpenRenameDialog] = useState(false);
     const [openDownloadDialog, setOpenDownloadDialog] = useState(false);
+    const [openClearDialog, setOpenClearDialog] = useState(false);
 
     const trackType = getTrackType(smartf, ctx);
     const actionList = TRACK_ACTION_LISTS[trackType];
@@ -179,8 +194,49 @@ const TrackActions = forwardRef(({ track, setDisplayTrack, setOpenActions, smart
                             {actionHandlers[actionId]?.()}
                         </React.Fragment>
                     ))}
+                    {trackType === TRACK_TYPES.LOCAL && ctx.selectedGpxFile?.points?.length > 0 && (
+                        // PROTOTYPE #3480: iOS keeps "Clear all points" in the Plan Route options menu
+                        <>
+                            <Divider className={styles.dividerActions} />
+                            <MenuItem
+                                id="se-track-points-clear"
+                                className={styles.action}
+                                onClick={() => setOpenClearDialog(true)}
+                            >
+                                <ListItemIcon className={styles.iconAction}>
+                                    <DeleteIcon />
+                                </ListItemIcon>
+                                <ListItemText>
+                                    <Typography variant="inherit" className={styles.actionName} noWrap>
+                                        {t('distance_measurement_clear_route')}
+                                    </Typography>
+                                </ListItemText>
+                            </MenuItem>
+                        </>
+                    )}
                 </Paper>
             </Box>
+            {openClearDialog && (
+                <Dialog id="se-clear-route-points-dialog" open onClose={() => setOpenClearDialog(false)}>
+                    <DialogTitle className={dialogStyles.title}>{t('distance_measurement_clear_route')}</DialogTitle>
+                    <DialogActions>
+                        <Button className={dialogStyles.button} onClick={() => setOpenClearDialog(false)}>
+                            {t('shared_string_cancel')}
+                        </Button>
+                        <Button
+                            id="se-clear-route-points-submit"
+                            className={dialogStyles.button}
+                            onClick={() => {
+                                setOpenClearDialog(false);
+                                setOpenActions?.(false);
+                                PointManager.deleteAllPoints(ctx);
+                            }}
+                        >
+                            {t('shared_string_clear')}
+                        </Button>
+                    </DialogActions>
+                </Dialog>
+            )}
             {openDeleteDialog && (
                 <DeleteTrackDialog
                     dialogOpen={openDeleteDialog}

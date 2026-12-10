@@ -16,7 +16,7 @@ import {
     Legend,
 } from 'chart.js';
 import { hasValue } from '../model/sampling';
-import { analyzerProfile } from '../model/profile';
+import { analyzerProfile, trackProfile } from '../model/profile';
 import { computeSlopes } from '../model/slopes';
 import { useGraphUnits } from '../../util/hooks/useGraphUnits';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
@@ -34,6 +34,27 @@ const MIN_GRAPH_HEIGHT = 34;
 const INNER_GRAPH_HEIGHT = 150;
 const INFO_BLOCK_WIDTH = 200;
 export const TYPE_ANALYZER = 'analyzer';
+// prototype #3479/#3480: the open track (view or Plan route) under the map, like Android/iOS "Analyze on map"
+export const TYPE_TRACK = 'track';
+const TRACK_COLOR = '#237bff';
+
+function trackGraphObject(track) {
+    if (!track) {
+        return {};
+    }
+    const profile = trackProfile(track);
+    if (profile.length < 2) {
+        return {};
+    }
+    const points = profile.map((p) => ({
+        lat: p.lat,
+        lng: p.lng,
+        ele: p.elevation ?? p.srtmElevation ?? undefined,
+        speed: p.speed,
+        distance: p.distance,
+    }));
+    return { [track.name ?? 'Track']: [{ name: track.name, points, color: TRACK_COLOR }] };
+}
 
 ChartJS.register(
     CategoryScale,
@@ -66,6 +87,10 @@ export default function GlobalGraph({ type = TYPE_ANALYZER }) {
         analyzer: {
             name: t('web:tracks_analyzer'),
             object: ctx.trackAnalyzer?.segments || {},
+        },
+        track: {
+            name: ctx.selectedGpxFile?.name ?? '',
+            object: type === TYPE_TRACK ? trackGraphObject(ctx.selectedGpxFile) : {},
         },
     };
 
@@ -121,6 +146,12 @@ export default function GlobalGraph({ type = TYPE_ANALYZER }) {
     }, [ctx.trackAnalyzer?.segments, ctx.excludedSegments]);
 
     useEffect(() => {
+        if (type === TYPE_TRACK) {
+            setCurrentGraph(GRAPH_TYPES[TYPE_TRACK]);
+        }
+    }, [type, ctx.selectedGpxFile]);
+
+    useEffect(() => {
         if (ctx.graphHighlightedPoint && chartRef.current) {
             const { lat, lng } = ctx.graphHighlightedPoint;
 
@@ -168,10 +199,10 @@ export default function GlobalGraph({ type = TYPE_ANALYZER }) {
     const graphData = useMemo(() => {
         const datasets = [];
         let allDistances = []; // for setting x-axis limits
-        if (type === TYPE_ANALYZER && currentGraph.object) {
+        if (currentGraph.object) {
             Object.entries(currentGraph.object).forEach(([trackName, trackSegments]) => {
                 trackSegments.forEach((segment, index) => {
-                    if (!segmentVisibility[trackName]?.[index]) {
+                    if (type === TYPE_ANALYZER && !segmentVisibility[trackName]?.[index]) {
                         return;
                     }
                     if (!isEmpty(segment.points)) {

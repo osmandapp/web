@@ -71,6 +71,11 @@ export function addPointToTrack(track, newPoint) {
         return ADDED_POINT.FIRST;
     }
     const last = track.points.length - 1;
+    if (track.points[last].profile === PROFILE_GAP) {
+        // PROTOTYPE #3480 "Start new segment": the last point ends its segment, the new point starts the next one
+        track.points = [...track.points, newPoint];
+        return ADDED_POINT.ROUTED;
+    }
     const prevPoint = { ...track.points[last], profile: newPoint.profile, geoProfile: newPoint.geoProfile };
     track.points = [...track.points.slice(0, last), prevPoint, newPoint];
     if (newPoint.profile === TracksManager.PROFILE_LINE && !trackHasRouting(track)) {
