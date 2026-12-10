@@ -2,22 +2,31 @@ import React, { useContext } from 'react';
 import { Button, Dialog, DialogActions, DialogContent, DialogTitle } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import AppContext from '../../context/AppContext';
-import { clearAllLocalTracks, deleteLocalTracksByIndexes } from '../../context/LocalTrackStorage';
+import { clearAllLocalTracks, deleteLocalTracksByIndexes, getNamedLocalTracks } from '../../context/LocalTrackStorage';
+import { closeDeletedTrack } from '../../manager/track/DeleteTrackManager';
 import dialogStyles from '../dialog.module.css';
 
-// Deletes one local track (index) or all of them (index omitted). Styled like DeleteFolderDialog.
-export default function DeleteLocalTrackDialog({ setOpenDialog, track = null, index = null }) {
+export default function DeleteLocalTrackDialog({ setOpenDialog, track = null, all = false, setShowInfoBlock = null }) {
     const ctx = useContext(AppContext);
     const { t } = useTranslation();
-    const all = index === null;
 
     function deleteTracks() {
         if (all) {
             clearAllLocalTracks(ctx);
         } else {
-            deleteLocalTracksByIndexes(ctx, [index]);
+            deleteTrack();
         }
         setOpenDialog(false);
+    }
+
+    function deleteTrack() {
+        const index = ctx.localTracks.findIndex((tr) => tr?.name === track.name);
+        if (index !== -1) {
+            deleteLocalTracksByIndexes(ctx, [index]);
+        }
+        if (ctx.selectedGpxFile?.name === track.name) {
+            closeDeletedTrack(ctx, setShowInfoBlock);
+        }
     }
 
     return (
@@ -32,8 +41,8 @@ export default function DeleteLocalTrackDialog({ setOpenDialog, track = null, in
             </DialogTitle>
             <DialogContent className={dialogStyles.content}>
                 {all
-                    ? t('web:delete_all_local_tracks', { count: ctx.localTracks.length })
-                    : t('web:delete_local_track', { name: track?.name })}
+                    ? t('web:delete_all_local_tracks', { count: getNamedLocalTracks(ctx).length })
+                    : t('web:delete_local_track', { name: track.name })}
             </DialogContent>
             <DialogActions>
                 <Button className={dialogStyles.button} onClick={() => setOpenDialog(false)}>

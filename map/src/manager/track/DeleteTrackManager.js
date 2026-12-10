@@ -117,6 +117,16 @@ export async function deleteTrackFolder(folder, ctx) {
     }
 }
 
+export function isDiscardChanges(ctx) {
+    return !!ctx.createTrack?.cloudAutoSave;
+}
+
+export function closeDeletedTrack(ctx, setShowInfoBlock = null) {
+    setShowInfoBlock?.(false);
+    ctx.setSelectedGpxFile({});
+    ctx.setCurrentObjectType(null);
+}
+
 export function closeTrack(ctx, file, smartf) {
     const newFile = { ...file, url: null };
     updateFileStorage({ ctx, smartf, type: GPX, file: newFile });

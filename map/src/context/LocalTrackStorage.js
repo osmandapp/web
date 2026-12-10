@@ -284,6 +284,10 @@ export function deleteLocalTracksByIndexes(ctx, indexes = []) {
     });
 }
 
+export function getNamedLocalTracks(ctx) {
+    return ctx.localTracks.filter((t) => t?.name);
+}
+
 export function clearAllLocalTracks(ctx) {
     let localTracks = ctx.localTracks;
     localTracks = localTracks.filter((t, idx) => {
