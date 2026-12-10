@@ -1,4 +1,4 @@
-import TracksManager from '../../../manager/track/TracksManager';
+import TracksManager, { getAllPoints } from '../../../manager/track/TracksManager';
 import i18n from 'i18next';
 import { getDistance } from '../../../util/Utils';
 import {
@@ -121,4 +121,47 @@ export function toNextPoint(from, to) {
         Math.sin(toRad(from.lat)) * Math.cos(toRad(to.lat)) * Math.cos(dLng);
     const bearing = Math.round(((Math.atan2(y, x) * 180) / Math.PI + 360) % 360);
     return { distance, bearing };
+}
+
+// a recording: start / end and the moving time from the point times, as GpxTrackAnalysis (a step counts as moving
+// when it is faster than 0.1 m/s: distance > timeDiffMillis / 10000). null when the points carry no time.
+export function trackTimes(track) {
+    const time = (p) => p.ext?.time ?? p.time;
+    const timed = getAllPoints(track?.points ?? []).filter((p) => time(p) > 0);
+    if (timed.length < 2) {
+        return null;
+    }
+    let moving = 0;
+    let movingDistance = 0;
+    for (let i = 1; i < timed.length; i++) {
+        const dt = time(timed[i]) - time(timed[i - 1]);
+        const d = getDistance(timed[i - 1].lat, timed[i - 1].lng, timed[i].lat, timed[i].lng);
+        if (dt > 0 && d > dt / 10000) {
+            moving += dt;
+            movingDistance += d;
+        }
+    }
+    return {
+        start: time(timed[0]),
+        end: time(timed.at(-1)),
+        moving: moving > 0 ? moving / 1000 : null,
+        speed: moving > 0 ? movingDistance / (moving / 1000) : null,
+    };
+}
+
+// Start time / End time / Duration cells; one day: only the times, else date and time
+export function timeItems(times, t) {
+    if (!times) {
+        return null;
+    }
+    const sameDay = new Date(times.start).toDateString() === new Date(times.end).toDateString();
+    const format = (ms) =>
+        sameDay
+            ? new Date(ms).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })
+            : new Date(ms).toLocaleString(undefined, { dateStyle: 'short', timeStyle: 'short' });
+    return [
+        { key: 'start-time', value: format(times.start), label: t('shared_string_start_time') },
+        { key: 'end-time', value: format(times.end), label: t('shared_string_end_time') },
+        { key: 'duration', value: formatDuration(t, (times.end - times.start) / 1000), label: t('duration') },
+    ];
 }

@@ -12,11 +12,12 @@ import { ReactComponent as ProIcon } from '../../assets/pro.svg';
 // "Use nearby roads" (attach to roads: profile and threshold, may change the geometry) and
 // "Use Terrain maps" (SRTM, the geometry stays). On the web both are OsmAnd Pro.
 // The dialog does not block the map, so the attached track can be seen while the profile is picked.
-export default function GetElevationDialog({ onClose, onTerrain }) {
+// roadsOnly: straight to Attach to roads (Turn-by-turn of a track without turns)
+export default function GetElevationDialog({ onClose, onTerrain, roadsOnly = false }) {
     const ctx = useContext(AppContext);
     const { isProAccount } = useContext(LoginContext);
     const { t } = useTranslation();
-    const [roads, setRoads] = useState(false);
+    const [roads, setRoads] = useState(roadsOnly);
     const isPro = isProAccount();
 
     function pick(method) {
@@ -66,7 +67,7 @@ export default function GetElevationDialog({ onClose, onTerrain }) {
                     <Close />
                 </IconButton>
                 <Typography sx={{ flex: 1, textAlign: 'center', fontSize: 17, fontWeight: 600, mr: 5 }}>
-                    {t('web:get_elevation_data')}
+                    {roadsOnly ? t('web:attach_gpx_title') : t('web:get_elevation_data')}
                 </Typography>
             </Box>
             {roads ? (

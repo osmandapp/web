@@ -11,6 +11,9 @@ import { ReactComponent as DownloadIcon } from '../../../assets/icons/ic_action_
 import LoginContext from '../../../context/LoginContext';
 import UnavailableActionAlert from '../../../menu/errors/UnavailableActionAlert';
 import { isEmptyTrack } from '../../../manager/track/TracksManager';
+import { startEdit, updateTrackInfoBlock } from '../../../menu/planroute/PlanRouteMenu';
+import { ReactComponent as AppearanceIcon } from '../../../assets/icons/ic_action_appearance.svg';
+import { ReactComponent as EditIcon } from '../../../assets/icons/ic_action_edit_track.svg';
 
 export default function LocalTrackActionsButtons({ track, inHeader = false }) {
     const ctx = useContext(AppContext);
@@ -35,6 +38,15 @@ export default function LocalTrackActionsButtons({ track, inHeader = false }) {
         }
         ctx.selectedGpxFile.save = true;
         ctx.setSelectedGpxFile({ ...ctx.selectedGpxFile });
+    }
+
+    // preview (track opened without the editor): Edit opens the Plan route editor, as Edit in the cloud track row
+    function edit() {
+        if (ctx.selectedLocalTrackObj?.preview) {
+            ctx.setSelectedLocalTrackObj({ ...ctx.selectedLocalTrackObj, preview: false });
+        }
+        startEdit(ctx);
+        updateTrackInfoBlock(ctx);
     }
 
     const dialogs = (
@@ -79,6 +91,20 @@ export default function LocalTrackActionsButtons({ track, inHeader = false }) {
     return (
         <>
             <Box className={styles.wptActionButtonContainer}>
+                <BlueBtn
+                    action={() => {}}
+                    id="se-local-track-actions-appearance"
+                    icon={<AppearanceIcon className={styles.wptActionButtonIconDisabled} />}
+                    additionalStyle={{ flex: 1 }}
+                    disabled
+                />
+                <BlueBtn
+                    action={edit}
+                    id="se-local-track-actions-edit"
+                    icon={<EditIcon className={styles.wptActionButtonIcon} />}
+                    tooltipTitle={t('shared_string_edit')}
+                    additionalStyle={{ flex: 1 }}
+                />
                 <BlueBtn
                     action={saveToCloud}
                     id="se-local-track-actions-save-to-cloud"

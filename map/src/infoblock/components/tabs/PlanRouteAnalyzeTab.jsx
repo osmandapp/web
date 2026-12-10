@@ -29,8 +29,18 @@ import {
 } from '../../../graph/mapGraph/routeCursor';
 import ThickDivider from '../../../frame/components/dividers/ThickDivider';
 import DividerWithMargin from '../../../frame/components/dividers/DividerWithMargin';
-import { formatAltitude, formatDistance, formatHms, formatRange, formatSpeed, routeStats } from './planRouteStats';
+import {
+    formatAltitude,
+    formatDistance,
+    formatHms,
+    formatRange,
+    formatSpeed,
+    routeStats,
+    timeItems,
+    trackTimes,
+} from './planRouteStats';
 import local from './routepoints.module.css';
+import { TurnsSection } from './LocalTrackOverview';
 
 // PROTOTYPE #3480: Plan route "Analyze" after iOS PlanRouteAnalyzeViewController:
 // the statistics card (Uphill, Downhill, Altitude range / Avg. speed, Max. speed, Time in motion) and one
@@ -57,7 +67,14 @@ export default function PlanRouteAnalyzeTab() {
         const range = rangeStats(source.points, viewport.from * total, viewport.to * total);
         return range && { ...range, from: viewport.from * total, to: viewport.to * total };
     }, [source, viewport]);
-    const stats = part ?? totalStats;
+    const times = useMemo(() => trackTimes(track), [track?.points]);
+    // a recording has no route legs: the moving time and speed of the whole track come from the point times
+    const stats = part ?? {
+        ...totalStats,
+        timeInMotion: totalStats.timeInMotion ?? times?.moving ?? null,
+        avgSpeed: totalStats.avgSpeed ?? times?.speed ?? null,
+    };
+    const timeRow = !part && timeItems(times, t);
 
     // after "Use nearby roads" the cards show the track attached to roads until it is saved or discarded
     const attached = ctx.attachRoads?.trackName === track?.name ? ctx.attachRoads : null;
@@ -122,33 +139,22 @@ export default function PlanRouteAnalyzeTab() {
                 <StatsRow items={statItems.slice(0, 3)} />
                 <Divider sx={{ mx: 2 }} />
                 <StatsRow items={statItems.slice(3)} />
+                {timeRow && (
+                    <>
+                        <Divider sx={{ mx: 2 }} />
+                        <StatsRow items={timeRow} />
+                    </>
+                )}
             </Box>
-            {attached?.phase === 'preview' && (
-                <Box id="se-attach-preview" sx={{ mx: 2, mb: 1.5, p: 1.5, borderRadius: '4px', background: '#deebff' }}>
-                    <Typography sx={{ fontSize: 14, fontWeight: 600 }}>
-                        Attached to roads ({attached.profile}) — not saved
-                    </Typography>
-                    <Box sx={{ display: 'flex', gap: 1, mt: 1, '& .MuiButton-root': { textTransform: 'none' } }}>
-                        <Button
-                            variant="contained"
-                            disableElevation
-                            id="se-attach-save"
-                            onClick={() => ctx.setAttachRoads({ ...attached, phase: 'saved' })}
-                        >
-                            Save
-                        </Button>
-                        <Button color="inherit" id="se-attach-discard" onClick={() => ctx.setAttachRoads(null)}>
-                            Discard
-                        </Button>
-                    </Box>
-                </Box>
-            )}
+            {attached?.phase === 'preview' && <AttachPreviewBox attached={attached} />}
             {attributes.map(({ name, chart }) => (
                 <React.Fragment key={name}>
                     <ThickDivider mt={'0px'} mb={'0px'} />
                     <RoadAttributeCard name={name} chart={chart} />
                 </React.Fragment>
             ))}
+            {/* the track menu has it in Overview; the editor has no Overview, so it closes Analyze */}
+            {ctx.createTrack?.enable && <TurnsSection track={track} attachBox={false} />}
         </Box>
     );
 }
@@ -189,20 +195,48 @@ function NoElevationCard() {
     );
 }
 
-function StatsRow({ items }) {
+// Attach to roads applied but not saved yet: Save / Discard (Analyze tab, Turn-by-turn of the track Overview)
+export function AttachPreviewBox({ attached, sx }) {
+    const ctx = useContext(AppContext);
+    return (
+        <Box id="se-attach-preview" sx={{ mx: 2, mb: 1.5, p: 1.5, borderRadius: '4px', background: '#deebff', ...sx }}>
+            <Typography sx={{ fontSize: 14, fontWeight: 600 }}>
+                Attached to roads ({attached.profile}) — not saved
+            </Typography>
+            <Box sx={{ display: 'flex', gap: 1, mt: 1, '& .MuiButton-root': { textTransform: 'none' } }}>
+                <Button
+                    variant="contained"
+                    disableElevation
+                    id="se-attach-save"
+                    onClick={() => ctx.setAttachRoads({ ...attached, phase: 'saved' })}
+                >
+                    Save
+                </Button>
+                <Button color="inherit" id="se-attach-discard" onClick={() => ctx.setAttachRoads(null)}>
+                    Discard
+                </Button>
+            </Box>
+        </Box>
+    );
+}
+
+export function StatsRow({ items }) {
     return (
         <Box sx={{ display: 'flex' }}>
             {items.map((item, i) => (
                 <React.Fragment key={item.key}>
-                    {i > 0 && <Divider orientation="vertical" flexItem sx={{ my: 1.5 }} />}
+                    {i > 0 && <Divider orientation="vertical" flexItem sx={{ my: 2 }} />}
                     <Box
                         id={`se-plan-route-stat-${item.key}`}
                         title={`${item.label}: ${item.value}`}
                         sx={{
                             flex: 1,
                             minWidth: 0,
-                            px: 1.5,
-                            py: 1.5,
+                            // the hover is an inset rounded box: it does not run into the dividers
+                            m: 0.5,
+                            px: 1,
+                            py: 1,
+                            borderRadius: '8px',
                             '&:hover': { background: 'var(--svg-icon-color-bg, #f0f2f5)' },
                         }}
                     >

@@ -9,7 +9,7 @@ import AppContext from '../../context/AppContext';
 import TracksManager from '../../manager/track/TracksManager';
 import { applyAnalysisAnswer } from '../../context/TracksRoutingCache';
 import { chartSource, nearestByDistance } from './chartSource';
-import { CURSOR_LINE_COLOR, emitRouteCursor, emitRouteViewport, useRouteCursor } from './routeCursor';
+import { CURSOR_LINE_COLOR, emitRouteCursor, emitRouteViewport, useRouteCursor, useRouteZoom } from './routeCursor';
 import GetElevationDialog from './GetElevationDialog';
 import { useGraphUnits } from '../../util/hooks/useGraphUnits';
 import { getLargeLengthUnit, getSmallLengthUnit, getSpeedUnit } from '../../menu/settings/units/UnitsConverter';
@@ -85,6 +85,22 @@ export default function TrackChart({ variant = 'bottom', width = null, height = 
         : 1;
     const [view, setView] = useState(null);
     useEffect(() => setView(null), [data, xKey, units]);
+    // "Analyze on map" of a segment (Track tab): zoom to its part
+    useRouteZoom(
+        (request) => {
+            if (!request || !data.points.length) {
+                setView(null);
+                return;
+            }
+            const total = data.points.at(-1).distance || 1;
+            const x = (share) =>
+                xKey === 'time'
+                    ? (data.points.find((p) => p.distance >= share * total) ?? data.points.at(-1)).time
+                    : share * xMax;
+            setView(request.from <= 0 && request.to >= 1 ? null : { min: x(request.from), max: x(request.to) });
+        },
+        { takePending: true }
+    );
     useEffect(() => {
         const fraction = (x) => {
             if (xKey !== 'time') {

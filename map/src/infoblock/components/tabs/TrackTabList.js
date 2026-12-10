@@ -4,6 +4,7 @@ import { Tab } from '@mui/material';
 import i18n from 'i18next';
 import PointsTab from './PointsTab';
 import TurnsTab from './TurnsTab';
+import TrackSegmentsTab from './TrackSegmentsTab';
 import WaypointsTab from './WaypointsTab';
 import PoiTab from './PoiTab';
 import PlanRouteAnalyzeTab from './PlanRouteAnalyzeTab';
@@ -16,6 +17,7 @@ export const TRACK_TAB_IDS = {
     TRACK: 'track',
     POINTS: 'points',
     TURNS: 'turns',
+    ANALYZE: 'analyze',
 };
 
 // keep selenium ids stable for the renamed Plan Route tabs
@@ -36,7 +38,7 @@ export default class TrackTabList {
             Points: 'shared_string_gpx_points',
         };
 
-        if (isLocalTrack(ctx)) {
+        if (isLocalTrack(ctx) && ctx.createTrack?.enable) {
             // Plan Route editing (#3480): iOS order POI / Analyze / Route, Route opens first
             tabs.POI = <PoiTab key={TRACK_TAB_IDS.POINTS} />;
             tabs.Analyze = <PlanRouteAnalyzeTab key={TRACK_TAB_IDS.GENERAL} />;
@@ -46,13 +48,21 @@ export default class TrackTabList {
             return this.toTabList(tabs, TAB_LABEL_KEYS, true);
         }
 
+        if (isLocalTrack(ctx)) {
+            // a local track opened without the editor (preview), Android/iOS track menu order: Overview (turns are
+            // a section there), Track (segments, iOS OATrackMenuTabSegments), Points = the Plan route POI tab,
+            // Analyze = the Plan route Analyze tab
+            tabs.Overview = <GeneralInfoTab key={TRACK_TAB_IDS.GENERAL} />;
+            tabs.Track = <TrackSegmentsTab key={TRACK_TAB_IDS.TRACK} />;
+            tabs.Points = <PoiTab key={TRACK_TAB_IDS.POINTS} />;
+            tabs.Analyze = <PlanRouteAnalyzeTab key={TRACK_TAB_IDS.ANALYZE} />;
+            this.state.defaultTab = TRACK_TAB_IDS.GENERAL;
+            return this.toTabList(tabs, TAB_LABEL_KEYS, true);
+        }
+
         tabs.Overview = <GeneralInfoTab key={TRACK_TAB_IDS.GENERAL} />;
         if (!isTravelTrack(ctx)) {
-            tabs.Track = isLocalTrack(ctx) ? (
-                <PointsTab key={TRACK_TAB_IDS.TRACK} />
-            ) : (
-                <TrackInProgressTab key={TRACK_TAB_IDS.TRACK} />
-            );
+            tabs.Track = <TrackInProgressTab key={TRACK_TAB_IDS.TRACK} />;
         }
 
         tabs.Points = <WaypointsTab key={TRACK_TAB_IDS.POINTS} />;

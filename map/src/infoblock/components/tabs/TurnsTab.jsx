@@ -89,7 +89,7 @@ const CODES = {
     TSLR: 'Turn slightly right',
 };
 
-const codeToString = (code) => CODES[code] ?? code;
+export const codeToString = (code) => CODES[code] ?? code;
 
 const TURN = '^(Turn|Depart|Go ahead|Arrive|End of road|New name|Continue|Merge|On ramp|Fork)';
 const SL = '(Slight|slightly)';
@@ -129,7 +129,7 @@ const ICONS = [
 
 const MUTE = '[MUTE]';
 
-function getIconByTurnDescription({ description, finish }) {
+export function getIconByTurnDescription({ description, finish }) {
     description = description.trim();
     const muted = description.includes(MUTE);
     muted && (description = description.replace(MUTE + ' ', ''));

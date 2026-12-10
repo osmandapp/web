@@ -30,7 +30,9 @@ export function openSelectedLocalTrack(ctx) {
     if (!ref) return;
     updateLocalTrack(ref, ctx);
     updateTrackInfoBlock(ctx);
-    startEdit(ctx);
+    if (!track.preview) {
+        startEdit(ctx);
+    }
 }
 
 export function updateTrackInfoBlock(ctx) {
@@ -46,6 +48,16 @@ export function updateLocalTrack(ref, ctx) {
     TracksManager.addDistance(ref); // recalc-distance-local
     ctx.setLocalTracks([...ctx.localTracks]);
     ctx.setSelectedGpxFile({ ...ref });
+}
+
+// Open a local track without the editor (track menu preview); an open editor is closed and saved first
+export function openTrackPreview(ctx, ref, track) {
+    if (ctx.createTrack?.enable) {
+        ctx.setCreateTrack(withClosePrev(ctx, { enable: false }));
+    }
+    updateLocalTrack(ref, ctx);
+    updateTrackInfoBlock(ctx);
+    ctx.setSelectedLocalTrackObj({ ...track, preview: true }); // reopened as preview, not in the editor
 }
 
 export function startEdit(ctx) {

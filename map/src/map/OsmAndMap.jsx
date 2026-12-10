@@ -17,6 +17,7 @@ import PoiLayer from './layers/PoiLayer';
 import GraphLayer from './layers/GraphLayer';
 import { detectGeoByIp, LocationControl } from './components/LocationControl';
 import TrackMapButtons from './components/TrackMapButtons';
+import TrackTurnsLayer from './layers/TrackTurnsLayer';
 import { getInitialView, getPinPointFromUrl } from './util/initialMapView';
 import { useWindowSize } from '../util/hooks/useWindowSize';
 import CustomTileLayer from './layers/CustomTileLayer';
@@ -260,6 +261,7 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
                     position="bottomleft"
                     prefix='OsmAnd Web 1.03 &amp;copy <a href="https://osm.org/copyright" target="_blank">OpenStreetMap</a> contributors'
                 />
+                <TrackTurnsLayer />
                 <TrackMapButtons
                     left={`${(parseFloat(mainMenuWidth) || 0) + (parseFloat(menuInfoWidth) || 0) + 20}px`}
                 />

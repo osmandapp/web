@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 // PROTOTYPE #3479/#3480: one cursor for the track chart and the road attribute bars (iOS RouteChartSynchronizer):
 // a position along the route as a share of its distance (0..1), and the chart it came from.
@@ -38,4 +38,33 @@ export function useRouteViewport() {
         return () => window.removeEventListener(VIEWPORT_EVENT, listener);
     }, []);
     return range;
+}
+
+// a request to show one part of the route (iOS "Analyze on map" of a track segment): shares of the distance for
+// the track chart, points for the map. Kept until a chart takes it, because the chart may only appear after it.
+const ZOOM_EVENT = 'osmand-route-zoom';
+let pendingZoom = null;
+
+export function emitRouteZoom(request) {
+    pendingZoom = request;
+    window.dispatchEvent(new CustomEvent(ZOOM_EVENT, { detail: request }));
+}
+
+export function useRouteZoom(handler, { takePending = false } = {}) {
+    const ref = useRef(handler);
+    ref.current = handler;
+    useEffect(() => {
+        if (takePending && pendingZoom) {
+            ref.current(pendingZoom);
+            pendingZoom = null;
+        }
+        const listener = (e) => {
+            if (takePending) {
+                pendingZoom = null;
+            }
+            ref.current(e.detail);
+        };
+        window.addEventListener(ZOOM_EVENT, listener);
+        return () => window.removeEventListener(ZOOM_EVENT, listener);
+    }, []);
 }

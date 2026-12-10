@@ -2,6 +2,7 @@ import React, { useContext, useState } from 'react';
 import { Box, Divider, Checkbox, FormControlLabel } from '@mui/material';
 import AppContext, { isLocalTrack, isTravelTrack } from '../../../context/AppContext';
 import GeneralInfo from '../track/GeneralInfo';
+import LocalTrackOverview from './LocalTrackOverview';
 import TrackStatBlocks from '../track/TrackStatBlocks';
 import TravelTrackInfo from '../track/TravelTrackInfo';
 import TravelTrackReview from '../track/TravelTrackReview';
@@ -77,6 +78,10 @@ export default function GeneralInfoTab() {
         );
     }
 
+    if (isLocalTrack(ctx)) {
+        return <LocalTrackOverview />;
+    }
+
     return (
         <>
             <Box className={isTravelTrack(ctx) ? styles.fillHeight : undefined}>
@@ -86,14 +91,16 @@ export default function GeneralInfoTab() {
                         <ThickDivider mt={'0px'} mb={'0px'} />
                     </Box>
                 )}
-                <TrackStatBlocks
-                    onPick={(key) => {
-                        setPickedChart({ key, at: Date.now() });
-                        document
-                            .getElementById('se-track-graphs-title')
-                            ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                    }}
-                />
+                {!isLocalTrack(ctx) && (
+                    <TrackStatBlocks
+                        onPick={(key) => {
+                            setPickedChart({ key, at: Date.now() });
+                            document
+                                .getElementById('se-track-graphs-title')
+                                ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }}
+                    />
+                )}
                 <GeneralInfo width={ctx.infoBlockWidth} collapsible />
                 {isLocalTrack(ctx) && (
                     <>
@@ -137,7 +144,7 @@ export default function GeneralInfoTab() {
                         </div>
                     </>
                 )}
-                {hasSegments(ctx.selectedGpxFile) && (
+                {!isLocalTrack(ctx) && hasSegments(ctx.selectedGpxFile) && (
                     <GpxGraphProvider width={ctx.infoBlockWidth} pickedChart={pickedChart} />
                 )}
                 {isTravelTrack(ctx) && (

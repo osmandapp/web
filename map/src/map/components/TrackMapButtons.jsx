@@ -11,6 +11,7 @@ import MapContext from '../../context/MapContext';
 import { getAllPoints } from '../../manager/track/TracksManager';
 import { MAP_VIEW_ZOOM_FIT, pushMapView } from '../util/MapManager';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
+import { useRouteZoom } from '../../graph/mapGraph/routeCursor';
 
 // PROTOTYPE #3479/#3480: two map buttons at the bottom left while a track is open (desktop):
 // the whole route on the map (Android/iOS ic_action_center_on_track), and the track graph under the map shown / hidden.
@@ -29,6 +30,10 @@ export default function TrackMapButtons({ left }) {
         }
     });
 
+    // "Analyze on map" of a segment (Track tab): show its points
+    const fitRef = useRef(null);
+    useRouteZoom((request) => fitRef.current?.(request?.latlngs));
+
     const track = ctx.selectedGpxFile;
     const trackOpen =
         [OBJECT_TYPE_CLOUD_TRACK, OBJECT_TYPE_LOCAL_TRACK].includes(ctx.currentObjectType) &&
@@ -42,7 +47,12 @@ export default function TrackMapButtons({ left }) {
         (track.points ? [track.points] : track.tracks.map((tr) => tr.points)).forEach((points) =>
             getAllPoints(points ?? []).forEach((p) => p.lat != null && latlngs.push([p.lat, p.lng ?? p.lon]))
         );
-        if (latlngs.length > 0) {
+        fit(latlngs);
+    }
+
+    fitRef.current = fit;
+    function fit(latlngs) {
+        if (latlngs?.length > 0) {
             // the menu on the left and the graph below cover the map
             pushMapView({ map, mtx, key: MAP_VIEW_ZOOM_FIT, once: true });
             map.fitBounds(L.latLngBounds(latlngs), {
