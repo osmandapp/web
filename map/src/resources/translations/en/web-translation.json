@@ -686,5 +686,20 @@
     "available_with_vector_maps": "Available with vector maps",
     "plan_route_no_points_descr": "Click anywhere on the map or use search to add the first points of your route.",
     "plan_route_cut_after": "Cut after this point",
-    "plan_route_cut": "Cut"
+    "plan_route_cut": "Cut",
+    "coord_input_add_point": "Add point",
+    "poi": "POI",
+    "layer_route": "Route",
+    "move_point": "Move Point",
+    "enter_new_name": "Enter new name",
+    "shared_string_sort": "Sort",
+    "fav_add_new_group": "Add new group",
+    "shared_string_new_name": "New name",
+    "add_points": "Add Points",
+    "favorite_confirm_delete_group": "Delete \"{{name}}\" group and all included points ({{count}})?",
+    "delete_waypoints": "Delete waypoints",
+    "add_points_description": "Select places on the map or copy them from your Favorites to see them along your route.",
+    "change_location": "Change location",
+    "change_location_hint": "Move the map: the point stays in the center.",
+    "change_location_moved": "{{distance}} from the saved location"
 }

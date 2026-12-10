@@ -1,4 +1,4 @@
-import TracksManager, { publishEditedTrack } from './track/TracksManager';
+import TracksManager, { getEditorActions, publishEditedTrack } from './track/TracksManager';
 import * as TrackOperations from './track/TrackOperations';
 import { requestAnalysisNow } from '../context/TracksRoutingCache';
 import isEmpty from 'lodash-es/isEmpty';
@@ -84,6 +84,16 @@ function setPickingCutEnd(value) {
 }
 function isPickingCutEnd() {
     return pickingCutEnd;
+}
+
+// PROTOTYPE #3480 "Move Point" (iOS) applied from the Change location mode: the same as dragging the point marker: the legs to and from the point are routed again
+function movePointTo(index, { lat, lng }, ctx) {
+    const track = { ...ctx.selectedGpxFile };
+    if (!track.points?.[index]) {
+        return;
+    }
+    track.points = TrackOperations.movePoint(track.points, index, { lat, lng });
+    publishEditedTrack(getEditorActions(ctx), track);
 }
 
 // PROTOTYPE #3480 "Cut after this point": the points between from and to go away, from -> to is routed again
@@ -315,6 +325,7 @@ const PointManager = {
     cutBetween,
     setPickingCutEnd,
     isPickingCutEnd,
+    movePointTo,
     changeProfile,
     changeRangeProfile,
     getPointMenuItems,

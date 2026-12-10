@@ -76,13 +76,17 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     const isAddTrackWpt = isAddMode && !isPoi && !!ctx.addFavorite?.editTrack;
     const isEditTrackWpt = isEditMode && (editWpt.trackWpt || !!ctx.addFavorite?.editTrack);
     const isTrackWpt = isAddTrackWpt || isEditTrackWpt;
+    // PROTOTYPE #3480: "+ POI" on a map object card keeps the object's tags in the new track waypoint
+    const trackPoi = isAddTrackWpt ? (ctx.addFavorite?.trackPoi ?? null) : null;
+    const sourcePoi = poi ?? trackPoi;
 
     const useSelected = !isEmpty(ctx.selectedGpxFile);
 
     const openedAddress = editWpt?.address ?? ctx.addFavorite?.address;
     const formAddress = getFormAddress(openedAddress);
 
-    const [favoriteName, setFavoriteName] = useState(editWpt?.name ?? '');
+    // PROTOTYPE #3480: "Add waypoint" on a map object starts with the object's name
+    const [favoriteName, setFavoriteName] = useState(editWpt?.name ?? ctx.addFavorite?.name ?? '');
     const [initialName, setInitialName] = useState(editWpt?.name ?? '');
     const [favoriteAddress, setFavoriteAddress] = useState(formAddress);
     const [initialAddress, setInitialAddress] = useState(formAddress);
@@ -92,7 +96,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         isEditMode
             ? getShortDescriptions(editWpt.point?.ext?.extensions)
             : cleanShortDescriptions({
-                  ...getShortDescriptions(poi?.options ?? poi?.properties),
+                  ...getShortDescriptions(sourcePoi?.options ?? sourcePoi?.properties),
                   ...ctx.addFavorite?.shortDescriptions,
               })
     );
@@ -101,7 +105,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     const [activePanel, setActivePanel] = useState(null); // null | 'description' | 'icon' | 'color' | short description tag
     const [favoriteGroup, setFavoriteGroup] = useState(null);
     const [favoriteIcon, setFavoriteIcon] = useState(
-        editWpt?.icon ?? getPoiIcon(poi) ?? MarkerOptions.DEFAULT_WPT_ICON
+        editWpt?.icon ?? getPoiIcon(sourcePoi) ?? MarkerOptions.DEFAULT_WPT_ICON
     );
     const [favoriteColor, setFavoriteColor] = useState(editWpt?.color ?? MarkerOptions.DEFAULT_WPT_COLOR);
     const [favoriteShape, setFavoriteShape] = useState(
@@ -241,6 +245,18 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         );
     }
 
+    // the POI tags saved into the point (the same set for a favorite and a track waypoint)
+    function poiExt(source) {
+        const poiData = source?.options ?? source?.properties;
+        if (!poiData) {
+            return null;
+        }
+        const filteredOptions = Object.entries(poiData)
+            .filter(([key]) => !excludePoiTags(key))
+            .reduce((obj, [key, value]) => ({ ...obj, [key]: value }), {});
+        return { extensions: { ...filteredOptions, ...filledShortDescriptions } };
+    }
+
     // Add new regular favorite (or from POI)
     async function saveNewFavorite() {
         let selectedGroup = findFavoriteGroup(favoriteGroup?.name);
@@ -253,16 +269,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                 },
             };
         }
-        let ext = null;
-        if (isPoi) {
-            const poiData = poi.options ?? poi.properties;
-            if (poiData) {
-                const filteredOptions = Object.entries(poiData)
-                    .filter(([key]) => !excludePoiTags(key))
-                    .reduce((obj, [key, value]) => ({ ...obj, [key]: value }), {});
-                ext = { extensions: { ...filteredOptions, ...filledShortDescriptions } };
-            }
-        }
+        const ext = isPoi ? poiExt(poi) : null;
         const favorite = selectedGroup
             ? {
                   name: favoriteName,
@@ -300,6 +307,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             category: getCategoryName(selectedGroup.name),
             lat: latLon.lat,
             lon: latLon.lon,
+            ...(trackPoi && { ext: poiExt(trackPoi) }),
         };
         if (!ctx.selectedGpxFile.wpts) {
             ctx.selectedGpxFile.wpts = [];
@@ -568,7 +576,9 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         const appearance = getGroupAppearance(group);
         if (!manualAppearance.icon) {
             const groupIcon = resolvePoiIconKey(appearance.icon) ?? MarkerOptions.DEFAULT_WPT_ICON;
-            setFavoriteIcon(groupIcon === MarkerOptions.DEFAULT_WPT_ICON ? (getPoiIcon(poi) ?? groupIcon) : groupIcon);
+            setFavoriteIcon(
+                groupIcon === MarkerOptions.DEFAULT_WPT_ICON ? (getPoiIcon(sourcePoi) ?? groupIcon) : groupIcon
+            );
         }
         if (!manualAppearance.color) setFavoriteColor(appearance.color);
         if (!manualAppearance.shape) setFavoriteShape(appearance.background);

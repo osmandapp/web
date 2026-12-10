@@ -122,3 +122,12 @@
 .cutCancel {
     flex-shrink: 0;
 }
+
+/* POI tab: a hidden group shows an eye-off mark before its ⋮ */
+.hiddenMark {
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    flex-shrink: 0;
+    fill: var(--text-secondary);
+}

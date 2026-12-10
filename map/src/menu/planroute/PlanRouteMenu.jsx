@@ -1,5 +1,4 @@
-import React, { useContext, useEffect, useRef, useState } from 'react';
-import { saveTrackToLocal } from '../../manager/track/SaveTrackManager';
+import React, { useContext, useEffect, useState } from 'react';
 import LocalTrackItem from './LocalTrackItem';
 import AppContext, { OBJECT_TYPE_LOCAL_TRACK } from '../../context/AppContext';
 import TracksManager, { createTrackGroups, getGpxFiles, withClosePrev } from '../../manager/track/TracksManager';
@@ -66,25 +65,6 @@ export default function PlanRouteMenu() {
     const ltx = useContext(LoginContext);
     const navigate = useNavigate();
     const [openClearAll, setOpenClearAll] = useState(false);
-
-    // PROTOTYPE #3480 (do not merge): /map/plan/?demo=route opens a demo route
-    // (selenium test-routed-osmand.gpx: car / bicycle / pedestrian sections + 7 waypoints)
-    const demoLoaded = useRef(false);
-    useEffect(() => {
-        if (demoLoaded.current || new URLSearchParams(window.location.search).get('demo') !== 'route') {
-            return;
-        }
-        demoLoaded.current = true;
-        fetch(process.env.PUBLIC_URL + '/proto-planroute.gpx')
-            .then((r) => r.blob())
-            .then(async (blob) => {
-                const track = await TracksManager.getTrackData(new File([blob], 'Demo route.gpx'));
-                if (track) {
-                    track.name = 'Demo route';
-                    saveTrackToLocal({ ctx, track, selected: true, overwrite: true });
-                }
-            });
-    }, []);
 
     // get gpx files and create groups
     useEffect(() => {

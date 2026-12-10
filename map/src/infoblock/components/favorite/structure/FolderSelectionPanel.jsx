@@ -45,7 +45,8 @@ export default function FolderSelectionPanel({ selectedGroup, defaultGroup, isTr
     const [addFolderDialogOpen, setAddFolderDialogOpen] = useState(false);
     const [addFolderParent, setAddFolderParent] = useState(null);
 
-    const groupTree = useMemo(() => buildTree(groups, isTrackWpt, t), [groups, isTrackWpt, t]);
+    const wpts = isTrackWpt ? ctx.selectedGpxFile?.wpts : null;
+    const groupTree = useMemo(() => buildTree(groups, isTrackWpt, t, wpts), [groups, isTrackWpt, t, wpts]);
     function toggleExpanded(name, e) {
         e.stopPropagation();
         setExpanded((prev) => {
@@ -214,7 +215,7 @@ function folderIconOffset(level) {
     return rowPaddingLeft(level) + ARROW_BOX_WIDTH;
 }
 
-function buildTree(groups, isTrackWpt, t) {
+function buildTree(groups, isTrackWpt, t, wpts) {
     if (!groups || (Array.isArray(groups) && groups.length === 0) || isEmpty(groups)) {
         return [];
     }
@@ -224,7 +225,8 @@ function buildTree(groups, isTrackWpt, t) {
             name: g.name ?? '',
             displayName: g.name === '' || g.name === undefined ? t('shared_string_my_favorites') : g.name,
             color: g.color ? hexToRgba(g.color) : undefined,
-            size: g.points?.length ?? 0,
+            // PROTOTYPE #3480: count the track's waypoints of the group; pointsGroups[].points is the state at load
+            size: wpts ? wpts.filter((w) => (w.category ?? '') === (g.name ?? '')).length : (g.points?.length ?? 0),
             group: g,
             subfolders: [],
         }));

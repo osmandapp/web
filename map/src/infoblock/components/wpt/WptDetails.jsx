@@ -106,6 +106,7 @@ import capitalize from 'lodash-es/capitalize';
 import { getResolvedPointsGroups, prepareName } from '../../../manager/track/TracksManager';
 import { getCategory } from '../../../menu/search/explore/WikiPlacesItem';
 import PoiActionsButtons from './actions/PoiActionsButtons';
+import PlanRouteAddButtons from './actions/PlanRouteAddButtons';
 import TransportStopActionsButtons from './actions/TransportStopActionsButtons';
 import { fmt } from '../../../util/dateFmt';
 import { FAVORITES_KEY, POI_OBJECTS_KEY, useRecentDataSaver } from '../../../util/hooks/menu/useRecentDataSaver';
@@ -637,7 +638,10 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
 
     function getWptType(wpt) {
         return {
-            isPoi: ctx.currentObjectType === OBJECT_TYPE_POI && wpt?.poi,
+            // PROTOTYPE #3480: or a map object opened over the route editor
+            isPoi:
+                (ctx.currentObjectType === OBJECT_TYPE_POI || (ctx.createTrack?.enable && wpt?.poi?.mapObj)) &&
+                wpt?.poi,
             isSearch: ctx.currentObjectType === OBJECT_SEARCH && wpt?.poi && !wpt?.wikidata,
             isWikiPoi: wpt?.wikidata,
             isWpt: (isTrack(ctx) || isWptFromSearch(ctx)) && wpt?.trackWpt,
@@ -653,6 +657,13 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
     function closeDetails() {
         const type = newWpt?.type;
         if (!type) return;
+
+        // PROTOTYPE #3480: a map object opened while a route is edited: back to the editor
+        if (ctx.createTrack?.enable && newWpt?.mapObj && !type.isWpt) {
+            ctx.setSelectedWpt(null);
+            ctx.setSelectedWptId((prev) => (prev ? { ...prev, show: false } : prev));
+            return;
+        }
 
         ctx.setSelectedWpt(null);
 
@@ -735,8 +746,15 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
         const obj = { ...objects[index], mvtObjects: objects, mvtIndex: index };
         recentSaver(POI_OBJECTS_KEY, obj.poi);
         ctx.setSelectedWptId({ id: obj.poi.options[POI_ID], show: false, type: POI_LAYER_ID });
-        ctx.setCurrentObjectType(OBJECT_TYPE_POI);
+        // PROTOTYPE #3480: over the route editor the card keeps the editor open (no object type, no URL change)
+        const overEditor = !!ctx.createTrack?.enable;
+        if (!overEditor) {
+            ctx.setCurrentObjectType(OBJECT_TYPE_POI);
+        }
         ctx.setSelectedWpt(obj);
+        if (overEditor) {
+            return;
+        }
         if (obj.inPoiIndex) {
             navigateToPoi(obj, navigate);
         } else {
@@ -945,7 +963,7 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
         return (
             <HeaderWithUnderline
                 onClose={() => closeDetails()}
-                showBackButton={!mapObj}
+                showBackButton={!mapObj || !!ctx.createTrack?.enable}
                 appBarProps={{ id: mapObj ? 'se-close-wpt-details' : 'se-back-wpt-details' }}
                 rightContent={<MapObjectsNav />}
             />
@@ -1108,6 +1126,7 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
                                 <LocationInfoLine wpt={wpt} />
                                 {showFavoriteActions() && <FavoriteActionsButtons wpt={wpt} />}
                                 {showPoiActions() && <PoiActionsButtons wpt={wpt} />}
+                                {newWpt?.mapObj && <PlanRouteAddButtons wpt={wpt} />}
                                 {showTransportStopActions() && <TransportStopActionsButtons wpt={wpt} />}
                                 {(wpt?.type?.isStop || wpt?.stopId) && <TransportStopsRoutes wpt={wpt} />}
                                 {wpt?.wikiDesc && (

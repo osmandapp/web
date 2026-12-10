@@ -20,6 +20,7 @@ import { isSmallLengthUnitFeet } from '../../menu/settings/units/UnitsConverter'
 import { MENU_INFO_OPEN_SIZE, POI_LAYER_ID } from '../../manager/GlobalManager';
 import { isTravelSearchOn } from './TravelLayer';
 import { isTrackEditorPicksPoint } from './LocalClientTrackLayer';
+import PointManager from '../../manager/PointManager';
 import { createMvtObject, pickClickableFeatures } from '../util/MvtObjectSelection';
 import {
     getMvtDataTileUrl,
@@ -253,7 +254,12 @@ export default function MvtLayer({ config }) {
         // DOM listener runs after Leaflet map handlers; its inline pointer wins over the crosshair cursor classes
         const handleMouseMove = (mouseEvent) => {
             const container = map.getContainer();
-            if (!isMapClickTaken() && getClickableFeatures(mouseEvent).length > 0) {
+            // PROTOTYPE #3480: while a route is edited objects stay clickable (the editor opens their card),
+            // except when the editor waits for a point ("Cut after this point", "Move Point")
+            const taken = isTrackEditorPicksPoint(map)
+                ? isTravelSearchOn(map) || PointManager.isPickingCutEnd()
+                : isMapClickTaken();
+            if (!taken && getClickableFeatures(mouseEvent).length > 0) {
                 container.style.cursor = POINTER_CURSOR;
             } else {
                 resetPointerCursor(container);
@@ -281,6 +287,9 @@ export default function MvtLayer({ config }) {
         };
 
         if (clickable) {
+            // PROTOTYPE #3480: the route editor asks which objects are under its click
+            map._osmandObjectsAt = (event) =>
+                getClickableFeatures(event.originalEvent).map((f) => createMvtObject(f, event.latlng.wrap()));
             map.on('click', handleMapClick);
             L.DomEvent.on(map.getContainer(), 'mousemove', handleMouseMove);
         }
@@ -291,6 +300,7 @@ export default function MvtLayer({ config }) {
         return () => {
             window.seIsTilesLoaded = true;
             if (clickable) {
+                delete map._osmandObjectsAt;
                 map.off('click', handleMapClick);
                 L.DomEvent.off(map.getContainer(), 'mousemove', handleMouseMove);
                 resetPointerCursor(map.getContainer());

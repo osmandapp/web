@@ -20,6 +20,7 @@ import { DragDropContext, Draggable, Droppable } from '@hello-pangea/dnd';
 import { TabScrollerContext } from './TabPanels';
 import { getSegments, isGapPoint, legProfile, profileRangeAfter, profileRangeBefore } from './routeGroups';
 import RouteTypeMenu from './RouteTypeMenu';
+import { buildPointMenuItems } from './pointMenuItems';
 import VirtualizedList from '../../../frame/components/VirtualizedList';
 import AppContext from '../../../context/AppContext';
 import PointManager from '../../../manager/PointManager';
@@ -44,14 +45,8 @@ import titleStyles from '../../../frame/components/titles/titles.module.css';
 import emptyStyles from '../../../menu/errors/errors.module.css';
 import local from './routepoints.module.css';
 import { ReactComponent as PlanRouteIcon } from '../../../assets/menu/ic_action_plan_route.svg';
-import { ReactComponent as DeleteIcon } from '../../../assets/icons/ic_action_delete_outlined.svg';
 import { ReactComponent as RemoveIcon } from '../../../assets/icons/ic_custom_delete.svg';
-import { ReactComponent as TrimBeforeIcon } from '../../../assets/icons/ic_action_trim_left.svg';
-import { ReactComponent as TrimAfterIcon } from '../../../assets/icons/ic_action_trim_right.svg';
-import { ReactComponent as SplitBeforeIcon } from '../../../assets/icons/ic_action_split_before.svg';
-import { ReactComponent as SplitAfterIcon } from '../../../assets/icons/ic_action_split_after.svg';
 import { ReactComponent as NewSegmentIcon } from '../../../assets/icons/ic_action_new_segment.svg';
-import { ReactComponent as JoinIcon } from '../../../assets/icons/ic_action_join_segments.svg';
 
 /*
  * PROTOTYPE #3480: Route tab = iOS PlanRouteRouteViewController functions, drawn with the web guideline pieces
@@ -98,12 +93,23 @@ export default function PointsTab({ width }) {
 
     // a click on a route point on the map selects its row and scrolls the list to it
     const onMapPointRef = useRef(null);
+    const onMapPointMenuRef = useRef(null);
     const pendingScrollRef = useRef(null); // { id, tries } while the row of a long track is not rendered yet
     const virtualBoxRef = useRef(null);
     useEffect(() => {
         const onMapPoint = (e) => onMapPointRef.current?.(e.detail?.pointId);
+        // a right click on a route point on the map opens the same menu as ⋮ of its row
+        const onMapPointMenu = (e) => {
+            if (onMapPointMenuRef.current?.(e.detail?.pointId, e.detail?.element)) {
+                e.preventDefault();
+            }
+        };
         window.addEventListener('osmand-route-point-click', onMapPoint);
-        return () => window.removeEventListener('osmand-route-point-click', onMapPoint);
+        window.addEventListener('osmand-route-point-contextmenu', onMapPointMenu);
+        return () => {
+            window.removeEventListener('osmand-route-point-click', onMapPoint);
+            window.removeEventListener('osmand-route-point-contextmenu', onMapPointMenu);
+        };
     }, []);
 
     function rowElement(id) {
@@ -149,6 +155,16 @@ export default function PointsTab({ width }) {
             setTimeout(() => pendingScrollRef.current?.id === id && scrollToRow(id), 60);
         }
     }
+
+    onMapPointMenuRef.current = (id, element) => {
+        const index = points.findIndex((p) => p.id === id);
+        if (index === -1 || !element || cutFrom != null) {
+            return cutFrom != null; // in cut mode the map menu stays closed
+        }
+        setSelectedId(id);
+        setRowMenu({ kind: 'point', index, anchor: { current: element } });
+        return true;
+    };
 
     onMapPointRef.current = (id) => {
         if (cutFrom != null) {
@@ -211,6 +227,19 @@ export default function PointsTab({ width }) {
         () => () => window.dispatchEvent(new CustomEvent('osmand-route-cut-preview', { detail: { latlngs: null } })),
         []
     );
+
+    // "Move Point" (iOS PlanRoutePointMenu .movePoint) in the Change location mode of web#2436:
+    // the point stays in the centre, the user moves the map, Apply puts the point there (InformationBlock)
+    function startMove(index) {
+        cancelCut();
+        const point = points[index];
+        setSelectedId(point.id);
+        ctx.setChangeLocation({
+            start: { lat: point.lat, lng: point.lng },
+            infoBlockWidthPx: Number.parseInt(String(ctx.infoBlockWidth), 10),
+            pointId: point.id,
+        });
+    }
 
     function startCut(index) {
         setCutTo(null);
@@ -347,7 +376,6 @@ export default function PointsTab({ width }) {
     // ---------- menus ----------
 
     function pointActions(index) {
-        const items = PointManager.getPointMenuItems(points, index);
         const run = (fn) => () => {
             setRowMenu(null);
             fn();
@@ -357,72 +385,17 @@ export default function PointsTab({ width }) {
             setRowMenu(null);
             fn(index, anchor);
         };
-        const list = [
-            items.trimBefore && {
-                id: 'se-route-point-trim-before',
-                icon: <TrimBeforeIcon />,
-                label: t('trim_before'),
-                onClick: run(() => PointManager.trimBefore(index, ctx)),
-            },
-            items.trimAfter && {
-                id: 'se-route-point-trim-after',
-                icon: <TrimAfterIcon />,
-                label: t('trim_after'),
-                onClick: run(() => PointManager.trimAfter(index, ctx)),
-            },
-            index < segmentOf(index).end - 1 && {
-                id: 'se-route-point-cut-after',
-                icon: <ContentCutOutlinedIcon />,
-                label: t('web:plan_route_cut_after'),
-                onClick: run(() => startCut(index)),
-            },
-            items.splitBefore && {
-                id: 'se-route-point-split-before',
-                icon: <SplitBeforeIcon />,
-                label: t('plan_route_split_before'),
-                onClick: run(() => PointManager.split(index - 1, ctx)),
-            },
-            items.splitAfter && {
-                id: 'se-route-point-split-after',
-                icon: <SplitAfterIcon />,
-                label: t('plan_route_split_after'),
-                onClick: run(() => PointManager.split(index, ctx)),
-            },
-            (items.joinBefore || items.joinAfter) && {
-                id: 'se-route-point-join',
-                icon: <JoinIcon />,
-                label: t('join_segments'),
-                onClick: run(() => PointManager.join(items.joinBefore ? index - 1 : index, ctx)),
-            },
-            items.profileBefore && {
-                id: 'se-route-point-profile-before',
-                icon: profileIcon(legProfile(points, index - 1)),
-                label: t('change_route_type_before'),
-                onClick: profileChange(changeBefore),
-            },
-            items.profileAfter && {
-                id: 'se-route-point-profile-after',
-                icon: profileIcon(legProfile(points, index)),
-                label: t('change_route_type_after'),
-                onClick: profileChange(changeAfter),
-            },
-            {
-                id: 'se-route-point-delete',
-                icon: <DeleteIcon />,
-                label: t('delete_point'),
-                onClick: run(() => PointManager.deletePoint(index, ctx)),
-            },
-        ].filter(Boolean);
-        // dividers between the iOS groups: trim | split/join | route type | delete
-        const groupOf = (id) =>
-            id.includes('trim') || id.includes('cut')
-                ? 0
-                : id.includes('split') || id.includes('join')
-                  ? 1
-                  : id.includes('profile')
-                    ? 2
-                    : 3;
-        return list.map((it, i) => ({ ...it, dividerBefore: i > 0 && groupOf(it.id) !== groupOf(list[i - 1].id) }));
+        return buildPointMenuItems({
+            ctx,
+            t,
+            points,
+            index,
+            run,
+            onMove: startMove,
+            onCut: startCut,
+            onProfileBefore: profileChange(changeBefore),
+            onProfileAfter: profileChange(changeAfter),
+        });
     }
 
     function rowMenuItems() {

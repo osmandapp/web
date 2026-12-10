@@ -47,6 +47,7 @@ import {
 } from '../util/creator/LocalTrackLayerHelper';
 import { hideMarkersUnderPin } from '../util/MarkerSelectionService';
 import { passClickToNavigation } from '../../manager/NavigationManager';
+import { POI_LAYER_ID } from '../../manager/GlobalManager';
 import { assignPointIds, assignWptIds, findPointIndex } from '../../manager/track/TrackOperations';
 
 const EDITOR_PICKS_POINT_CLASS = 'track-editor-picks-point';
@@ -65,6 +66,7 @@ export default function LocalClientTrackLayer() {
     const map = useMap();
 
     const [registeredLayers, setRegisteredLayers] = useState({});
+    const addRoutePointRef = useRef(null);
 
     const [localLayers, setLocalLayers] = useState({});
     const [selectedPointMarker, setSelectedPointMarker] = useState(null);
@@ -562,24 +564,45 @@ export default function LocalClientTrackLayer() {
             ctx.setSelectedGpxFile({ ...ctxTrack });
             TracksManager.updateState(ctx);
         } else {
-            const newPoint = createNewPoint({ ctx, e, geoProfile: geoRouter.getShortGeoProfile() });
-            const added = addPointToTrack(ctxTrack, newPoint);
-            if (added === ADDED_POINT.ASK_ROUTING) {
-                setOpenAddRoutingToTrackDialog(true);
-                setAddNewPoint(newPoint);
-            } else if (added) {
-                if (added === ADDED_POINT.LINE) {
-                    // saveChanges does useful job, but setSelectedGpxFile() is double-called (later, by parent)
-                    saveChanges(null, null, null, ctxTrack);
-                } else {
-                    if (added === ADDED_POINT.FIRST) {
-                        ctxTrack.layers = updateTrackLayers(createFirstLayers(setRegisteredLayers));
-                    }
-                    TracksManager.addDistance(ctxTrack);
-                }
-                ctx.setSelectedGpxFile({ ...ctxTrack });
-                TracksManager.updateState(ctx);
+            // PROTOTYPE #3480: a click on a map object (POI) opens its card over the editor (as a track waypoint);
+            // the card has "+ POI" / "+ Route" while a route is edited
+            const objects = map._osmandObjectsAt?.(e) ?? [];
+            if (objects.length > 0) {
+                const obj = { ...objects[0], mvtPreviews: objects };
+                ctx.setSelectedWptId({ id: obj.mvt.osmId, show: false, type: POI_LAYER_ID });
+                ctx.setSelectedWpt(obj);
+                return;
             }
+            addRoutePoint(e);
+        }
+    }
+
+    // Right click menu "Add point" sends the place here
+    useEffect(() => {
+        const onAddPoint = (ev) => ev.detail?.latlng && addRoutePointRef.current?.({ latlng: ev.detail.latlng });
+        window.addEventListener('osmand-plan-route-add-point', onAddPoint);
+        return () => window.removeEventListener('osmand-plan-route-add-point', onAddPoint);
+    }, []);
+    addRoutePointRef.current = (e) => ctxTrack && addRoutePoint(e);
+
+    function addRoutePoint(e) {
+        const newPoint = createNewPoint({ ctx, e, geoProfile: geoRouter.getShortGeoProfile() });
+        const added = addPointToTrack(ctxTrack, newPoint);
+        if (added === ADDED_POINT.ASK_ROUTING) {
+            setOpenAddRoutingToTrackDialog(true);
+            setAddNewPoint(newPoint);
+        } else if (added) {
+            if (added === ADDED_POINT.LINE) {
+                // saveChanges does useful job, but setSelectedGpxFile() is double-called (later, by parent)
+                saveChanges(null, null, null, ctxTrack);
+            } else {
+                if (added === ADDED_POINT.FIRST) {
+                    ctxTrack.layers = updateTrackLayers(createFirstLayers(setRegisteredLayers));
+                }
+                TracksManager.addDistance(ctxTrack);
+            }
+            ctx.setSelectedGpxFile({ ...ctxTrack });
+            TracksManager.updateState(ctx);
         }
     }
 
@@ -626,11 +649,13 @@ export default function LocalClientTrackLayer() {
     }, [JSON.stringify(lastSegmentStart?.geoProfile ?? lastSegmentStart?.profile)]);
 
     return (
-        openAddRoutingToTrackDialog && (
-            <AddRoutingToTrackDialog
-                setOpenAddRoutingToTrackDialog={setOpenAddRoutingToTrackDialog}
-                setAddRoutingToTrack={setAddRoutingToTrack}
-            />
-        )
+        <>
+            {openAddRoutingToTrackDialog && (
+                <AddRoutingToTrackDialog
+                    setOpenAddRoutingToTrackDialog={setOpenAddRoutingToTrackDialog}
+                    setAddRoutingToTrack={setAddRoutingToTrack}
+                />
+            )}
+        </>
     );
 }

@@ -58,6 +58,19 @@ export default class EditableMarker {
     }
 
     createPointContextMenu(e) {
+        if (e.latlng && e.target.options.isRoutePoint) {
+            // PROTOTYPE #3480: the Route tab shows its own point menu (the ⋮ menu of the row)
+            const handled = !window.dispatchEvent(
+                new CustomEvent('osmand-route-point-contextmenu', {
+                    cancelable: true,
+                    detail: { pointId: e.target.options.pointId, element: e.originalEvent.target },
+                })
+            );
+            if (handled) {
+                this.ctx.setPointContextMenu({});
+                return;
+            }
+        }
         if (e.latlng) {
             this.ctx.setPointContextMenu({
                 coord: e.latlng,

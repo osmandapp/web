@@ -194,6 +194,9 @@ export const AppContextProvider = (props) => {
     });
 
     const [exitGuards, setExitGuards] = useState({});
+    // Edit favorite → Change location (web#2436): { start: {lat, lng}, infoBlockWidthPx, center: {lat, lng} | null }
+    // PROTOTYPE #3480: also "Move Point" of a route point, with pointId
+    const [changeLocation, setChangeLocation] = useState(null);
 
     const [processingGroups, setProcessingGroups] = useState(false);
     const [processingDownloads, setProcessingDownloads] = useState([]);
@@ -542,6 +545,8 @@ export const AppContextProvider = (props) => {
                 setAddFavorite,
                 exitGuards,
                 setExitGuards,
+                changeLocation,
+                setChangeLocation,
                 localTracks,
                 setLocalTracks,
                 currentObjectType,

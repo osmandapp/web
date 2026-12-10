@@ -254,7 +254,7 @@ export default function ContextMenu({ setGeocodingData, setRegionData }) {
                         </MenuItem>
                         <Divider className={styles.dividerMenu} />
                         {/*Create new route */}
-                        {showMenuItem() && (
+                        {showMenuItem() && !ctx.createTrack?.enable && (
                             <MenuItem
                                 id={'se-create-route-action'}
                                 className={styles.contextMenuItem}
@@ -271,6 +271,25 @@ export default function ContextMenu({ setGeocodingData, setRegionData }) {
                         {/*Add wpt */}
                         {ctx.createTrack?.enable && (
                             <>
+                                {/* PROTOTYPE #3480: a route point here, next to a waypoint (Android "Add point") */}
+                                <MenuItem
+                                    id={'se-add-route-point-action'}
+                                    className={styles.contextMenuItem}
+                                    onClick={() =>
+                                        handleMenuItemClick((latlng) =>
+                                            window.dispatchEvent(
+                                                new CustomEvent('osmand-plan-route-add-point', { detail: { latlng } })
+                                            )
+                                        )
+                                    }
+                                >
+                                    <ListItemIcon className={styles.contextMenuIcon}>
+                                        <PlanRouteIcon />
+                                    </ListItemIcon>
+                                    <ListItemText className={styles.contextMenuItemText}>
+                                        {t('web:coord_input_add_point')}
+                                    </ListItemText>
+                                </MenuItem>
                                 <MenuItem
                                     id={'se-add-wpt-action'}
                                     className={styles.contextMenuItem}

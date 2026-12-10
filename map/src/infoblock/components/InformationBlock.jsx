@@ -38,6 +38,7 @@ import WptPhotoList from './wpt/WptPhotoList';
 import ShareFileMenu from '../../menu/share/ShareFileMenu';
 import ShareFile from '../../menu/share/ShareFile';
 import WptEditPanel from './favorite/WptEditPanel';
+import MovePointPanel from './tabs/MovePointPanel';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { createUrlParams, encodeString } from '../../util/Utils';
 import LoginContext from '../../context/LoginContext';
@@ -494,7 +495,9 @@ export default function InformationBlock({
             {showInfoBlock &&
                 !trackUrlOpenLoading &&
                 !showTravelLoading &&
-                (showWptEditPanel ? (
+                (ctx.changeLocation?.pointId != null ? (
+                    <MovePointPanel />
+                ) : showWptEditPanel ? (
                     <WptEditPanel key={ctx.addFavorite?.openKey} setShowInfoBlock={setShowInfoBlock} />
                 ) : openWptDetails ? (
                     ctx.photoGallery ? (
