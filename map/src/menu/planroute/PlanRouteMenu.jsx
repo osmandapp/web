@@ -1,23 +1,29 @@
-import React, { useContext, useEffect } from 'react';
+import React, { useContext, useEffect, useState } from 'react';
 import LocalTrackItem from './LocalTrackItem';
 import AppContext, { OBJECT_TYPE_LOCAL_TRACK } from '../../context/AppContext';
 import TracksManager, { createTrackGroups, getGpxFiles, withClosePrev } from '../../manager/track/TracksManager';
 import isEmpty from 'lodash-es/isEmpty';
-import { HEADER_SIZE, MAIN_URL_WITH_SLASH, TRACKS_URL } from '../../manager/GlobalManager';
+import { HEADER_SIZE, liveHash, MAIN_URL_WITH_SLASH, TRACKS_URL } from '../../manager/GlobalManager';
 import gStyles from '../gstylesmenu.module.css';
-import { Box, Button, ListItemIcon, ListItemText, MenuItem, Typography } from '@mui/material';
+import styles from './planroute.module.css';
+import { Box, Tooltip, Typography } from '@mui/material';
 import { useNavigate } from 'react-router-dom';
 import HeaderWithUnderline from '../../frame/components/header/HeaderWithUnderline';
 import ThickDivider from '../../frame/components/dividers/ThickDivider';
+import DefaultItem from '../../frame/components/items/DefaultItem';
+import SubTitleMenu from '../../frame/components/titles/SubTitleMenu';
+import ActionIconBtn from '../../frame/components/btns/ActionIconBtn';
 import LoginContext from '../../context/LoginContext';
-import { confirm } from '../../dialogs/GlobalConfirmationDialog';
-import { clearAllLocalTracks } from '../../context/LocalTrackStorage';
+import DeleteLocalTrackDialog from '../../dialogs/tracks/DeleteLocalTrackDialog';
+import { getNamedLocalTracks } from '../../context/LocalTrackStorage';
 import { ReactComponent as AddTrackIcon } from '../../assets/icons/ic_action_track_add.svg';
 import { ReactComponent as FolderIcon } from '../../assets/icons/ic_action_folder.svg';
 import { ReactComponent as ImportIcon } from '../../assets/icons/ic_action_folder_import_outlined.svg';
-import headerStyles from '../trackfavmenu.module.css';
+import { ReactComponent as ClearIcon } from '../../assets/icons/ic_action_clear_all_fields.svg';
 import { useTranslation } from 'react-i18next';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
+import { useElementHeight } from '../../util/hooks/useElementHeight';
+import VirtualizedList from '../../frame/components/VirtualizedList';
 import LocalGpxUploader from '../../frame/util/LocalGpxUploader';
 import { closeHeader } from '../actions/HeaderHelper';
 
@@ -60,10 +66,12 @@ export function startEdit(ctx) {
 
 export default function PlanRouteMenu() {
     const ctx = useContext(AppContext);
+    const ltx = useContext(LoginContext);
     const { t } = useTranslation();
     const [, height] = useWindowSize();
-    const ltx = useContext(LoginContext);
     const navigate = useNavigate();
+    const [listContainerRef, listHeight] = useElementHeight();
+    const [openClearAll, setOpenClearAll] = useState(false);
 
     // get gpx files and create groups
     useEffect(() => {
@@ -92,67 +100,64 @@ export default function PlanRouteMenu() {
         }
     }, [ctx.selectedLocalTrackObj]);
 
-    const tracks = ctx.localTracks.filter((track) => track?.name);
-
-    function clearLocalTracks() {
-        confirm({ ctx, text: t('web:delete_all_local_tracks'), callback: () => clearAllLocalTracks(ctx) });
-    }
-
-    // Same order as Android StartPlanRouteBottomSheet: Create new route, Open existing track, Import track,
-    // then the local tracks. Header and rows follow the Tracks menu.
-    const startAction = (id, Icon, name, onClick) => (
-        <MenuItem id={id} className={headerStyles.item} onClick={onClick}>
-            <ListItemIcon className={headerStyles.icon}>
-                <Icon />
-            </ListItemIcon>
-            <ListItemText>
-                <Typography variant="inherit" noWrap>
-                    {name}
-                </Typography>
-            </ListItemText>
-        </MenuItem>
-    );
+    const tracks = getNamedLocalTracks(ctx);
+    const rows = [
+        <DefaultItem
+            key="create-route"
+            id="se-plan-route-create"
+            icon={<AddTrackIcon />}
+            name={t('plan_route_create_new_route')}
+            onClick={() => TracksManager.createTrack(ctx)}
+        />,
+        ltx.isLoggedIn() && (
+            <DefaultItem
+                key="open-existing-track"
+                id="se-plan-route-open-existing"
+                icon={<FolderIcon />}
+                name={t('plan_route_open_existing_track')}
+                onClick={() => navigate(MAIN_URL_WITH_SLASH + TRACKS_URL + liveHash())}
+            />
+        ),
+        <LocalGpxUploader key="import-track">
+            <DefaultItem id="se-plan-route-import" icon={<ImportIcon />} name={t('plan_route_import_track')} />
+        </LocalGpxUploader>,
+        <ThickDivider key="divider" />,
+        <SubTitleMenu
+            key="local-tracks-title"
+            text={[t('web:local_tracks'), tracks.length].filter(Boolean).join(' · ')}
+            rightContent={
+                tracks.length > 0 && (
+                    <Tooltip title={t('shared_string_clear_all')} arrow>
+                        <span>
+                            <ActionIconBtn
+                                id="se-local-tracks-clear"
+                                icon={<ClearIcon />}
+                                onClick={() => setOpenClearAll(true)}
+                            />
+                        </span>
+                    </Tooltip>
+                )
+            }
+        />,
+        <Typography key="local-tracks-desc" className={styles.hint}>
+            {t('web:local_tracks_desc')}
+        </Typography>,
+        ...tracks.map((track) => <LocalTrackItem key={'localtrack-' + track.name} track={track} />),
+    ].filter(Boolean);
 
     return (
         <Box sx={{ height: `${height - HEADER_SIZE}px` }} className={gStyles.scrollMainBlock}>
             <HeaderWithUnderline title={t('web:plan_route')} titleId="se-configure-map-menu-name" onClose={close} />
-            <Box className={gStyles.scrollActiveBlock}>
-                {startAction('se-plan-route-create', AddTrackIcon, t('plan_route_create_new_route'), () =>
-                    TracksManager.createTrack(ctx)
-                )}
-                {ltx.loginUser &&
-                    startAction('se-plan-route-open-existing', FolderIcon, t('plan_route_open_existing_track'), () =>
-                        navigate(MAIN_URL_WITH_SLASH + TRACKS_URL + window.location.hash)
-                    )}
-                <LocalGpxUploader>
-                    {startAction('se-plan-route-import', ImportIcon, t('plan_route_import_track'), () => {})}
-                </LocalGpxUploader>
-                <ThickDivider />
-                <Box sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', px: 2, pt: 1.5 }}>
-                    <Typography
-                        variant="body2"
-                        sx={{ fontWeight: 600, color: 'text.secondary', textTransform: 'uppercase' }}
-                    >
-                        {t('web:local_tracks')}
-                        {tracks.length > 0 ? ` · ${tracks.length}` : ''}
-                    </Typography>
-                    {tracks.length > 0 && (
-                        <Button id="se-local-tracks-clear" size="small" color="error" onClick={clearLocalTracks}>
-                            {t('shared_string_clear_all')}
-                        </Button>
-                    )}
-                </Box>
-                <Typography variant="body2" color="text.secondary" sx={{ px: 2, pb: 1, pt: 0.5 }}>
-                    {t('web:local_tracks_desc')}
-                </Typography>
-                {tracks.map((track, i) => (
-                    <LocalTrackItem
-                        key={'localtrack-' + track.name}
-                        track={track}
-                        isLastItem={i === tracks.length - 1}
-                    />
-                ))}
+            <Box ref={listContainerRef} className={gStyles.scrollMainBlock}>
+                <VirtualizedList
+                    items={rows}
+                    renderItem={(row) => row}
+                    getItemKey={(row) => row.key}
+                    height={listHeight}
+                    fillHeight
+                />
             </Box>
+            {openClearAll && <DeleteLocalTrackDialog setOpenDialog={setOpenClearAll} all={true} />}
         </Box>
     );
 }

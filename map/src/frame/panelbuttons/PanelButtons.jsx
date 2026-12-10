@@ -4,6 +4,8 @@ import React, { useContext, useEffect, useState } from 'react';
 import AppContext, { isLocalTrack, OBJECT_TYPE_WEATHER, OBJECT_TYPE_POI } from '../../context/AppContext';
 import SaveTrackDialog from '../../dialogs/tracks/SaveTrackDialog';
 import DeleteTrackDialog from '../../dialogs/tracks/DeleteTrackDialog';
+import { isDiscardChanges } from '../../manager/track/DeleteTrackManager';
+import DeleteLocalTrackDialog from '../../dialogs/tracks/DeleteLocalTrackDialog';
 import isEmpty from 'lodash-es/isEmpty';
 import TracksManager from '../../manager/track/TracksManager';
 import useUndoRedo from '../../infoblock/useUndoRedo';
@@ -156,13 +158,20 @@ const PanelButtons = ({ orientation, tooltipOrientation, setShowInfoBlock, histo
                     </ButtonGroup>
                 </Paper>
                 {ctx.selectedGpxFile.save && <SaveTrackDialog />}
-                {openDeleteDialog && (
-                    <DeleteTrackDialog
-                        dialogOpen={openDeleteDialog}
-                        setDialogOpen={setOpenDeleteDialog}
-                        setShowInfoBlock={setShowInfoBlock}
-                    />
-                )}
+                {openDeleteDialog &&
+                    (isDiscardChanges(ctx) ? (
+                        <DeleteTrackDialog
+                            dialogOpen={openDeleteDialog}
+                            setDialogOpen={setOpenDeleteDialog}
+                            setShowInfoBlock={setShowInfoBlock}
+                        />
+                    ) : (
+                        <DeleteLocalTrackDialog
+                            setOpenDialog={setOpenDeleteDialog}
+                            track={ctx.selectedGpxFile}
+                            setShowInfoBlock={setShowInfoBlock}
+                        />
+                    ))}
             </div>
         )
     );

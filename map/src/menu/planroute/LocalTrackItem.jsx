@@ -1,6 +1,6 @@
 import { useContext, useRef, useState } from 'react';
-import AppContext, { isLocalTrack } from '../../context/AppContext';
-import { Divider, ListItemIcon, ListItemText, MenuItem, Paper, Tooltip, Typography } from '@mui/material';
+import AppContext from '../../context/AppContext';
+import { ListItemIcon, ListItemText, MenuItem, Paper, Tooltip, Typography } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
 import TrackInfo from '../tracks/TrackInfo';
@@ -9,68 +9,76 @@ import { getTrackInfoText } from '../tracks/CloudTrackItem';
 import MenuItemWithLines from '../components/MenuItemWithLines';
 import ThreeDotsButton from '../../frame/components/btns/ThreeDotsButton';
 import ActionsMenu from '../actions/ActionsMenu';
+import ActionsMenuItems from '../../frame/components/other/ActionsMenuItems';
 import DividerWithMargin from '../../frame/components/dividers/DividerWithMargin';
 import RenameDialog from '../../dialogs/tracks/RenameDialog';
-import { confirm } from '../../dialogs/GlobalConfirmationDialog';
-import { deleteLocalTracksByIndexes } from '../../context/LocalTrackStorage';
+import DeleteLocalTrackDialog from '../../dialogs/tracks/DeleteLocalTrackDialog';
 import { ReactComponent as TrackIcon } from '../../assets/icons/ic_action_polygom_dark.svg';
 import { ReactComponent as EditIcon } from '../../assets/icons/ic_action_edit_track.svg';
+import { ReactComponent as HideIcon } from '../../assets/icons/ic_action_hide_outlined.svg';
 import { ReactComponent as RenameIcon } from '../../assets/icons/ic_action_edit_outlined.svg';
 import { ReactComponent as DeleteIcon } from '../../assets/icons/ic_action_delete_outlined.svg';
 import styles from '../trackfavmenu.module.css';
 
-// A local track row built like CloudTrackItem in the Tracks menu (track icon, name, track info, ⋮ actions).
-// Actions are the existing local ones: edit (open in the editor), rename, delete.
-export default function LocalTrackItem({ track, isLastItem }) {
+export default function LocalTrackItem({ track }) {
     const ctx = useContext(AppContext);
     const { t } = useTranslation();
     const [, , mobile] = useWindowSize();
     const anchorEl = useRef(null);
     const [openActions, setOpenActions] = useState(false);
     const [openRename, setOpenRename] = useState(false);
+    const [openDelete, setOpenDelete] = useState(false);
 
-    const index = ctx.localTracks.findIndex((t) => t?.name === track.name);
-    const ref = ctx.localTracks[index];
-    if (!ref) {
-        return null;
-    }
-
-    const editing = !!(ctx.createTrack?.enable && ctx.selectedGpxFile?.name === track.name && isLocalTrack(ctx));
-    const info = [getTrackInfoText(track, ctx.unitsSettings, t), editing ? t('web:local_track_editing') : '']
-        .filter(Boolean)
-        .join(' · ');
+    const info = getTrackInfoText(track, ctx.unitsSettings, t);
 
     function openTrack() {
         setOpenActions(false);
-        if (!editing) {
-            startEdit(ctx);
-            updateLocalTrack(ref, ctx);
-            updateTrackInfoBlock(ctx);
-            ctx.setSelectedLocalTrackObj({ ...track });
-        }
+        startEdit(ctx);
+        updateLocalTrack(track, ctx);
+        updateTrackInfoBlock(ctx);
+        ctx.setSelectedLocalTrackObj({ ...track });
+    }
+
+    function hideTrack() {
+        setOpenActions(false);
+        track.selected = false;
+        ctx.setLocalTracks([...ctx.localTracks]);
+    }
+
+    function renameTrack() {
+        setOpenActions(false);
+        setOpenRename(true);
     }
 
     function deleteTrack() {
         setOpenActions(false);
-        confirm({
-            ctx,
-            text: t('web:delete_local_track', { name: track.name }),
-            callback: () => deleteLocalTracksByIndexes(ctx, [index]),
-        });
+        setOpenDelete(true);
     }
 
-    const action = (id, Icon, name, onClick) => (
-        <MenuItem id={id} className={styles.action} onClick={onClick}>
-            <ListItemIcon className={styles.iconAction}>
-                <Icon />
-            </ListItemIcon>
-            <ListItemText>
-                <Typography variant="inherit" className={styles.actionName} noWrap>
-                    {name}
-                </Typography>
-            </ListItemText>
-        </MenuItem>
-    );
+    const actions = [
+        { id: 'se-plan-route-edit-track', icon: <EditIcon />, label: t('shared_string_edit'), onClick: openTrack },
+        track.selected && {
+            id: 'se-plan-route-hide-track',
+            icon: <HideIcon />,
+            label: t('web:hide_track'),
+            onClick: hideTrack,
+            dividerBefore: true,
+        },
+        {
+            id: 'se-plan-route-rename-track',
+            icon: <RenameIcon />,
+            label: t('shared_string_rename'),
+            onClick: renameTrack,
+            dividerBefore: true,
+        },
+        {
+            id: 'se-plan-route-delete-track',
+            icon: <DeleteIcon />,
+            label: t('shared_string_delete'),
+            onClick: deleteTrack,
+            dividerBefore: true,
+        },
+    ].filter(Boolean);
 
     return (
         <>
@@ -81,7 +89,7 @@ export default function LocalTrackItem({ track, isLastItem }) {
                 disableInteractive
             >
                 <MenuItem className={styles.item} id={'se-local-track-' + track.name} onClick={openTrack}>
-                    <ListItemIcon className={editing ? styles.visibleIcon : styles.icon}>
+                    <ListItemIcon className={track.selected ? styles.visibleIcon : styles.icon}>
                         <TrackIcon />
                     </ListItemIcon>
                     <ListItemText>
@@ -99,25 +107,19 @@ export default function LocalTrackItem({ track, isLastItem }) {
                     />
                 </MenuItem>
             </Tooltip>
-            {!isLastItem && <DividerWithMargin margin={'64px'} />}
+            <DividerWithMargin margin={'64px'} />
             <ActionsMenu
                 open={openActions}
                 setOpen={setOpenActions}
                 anchorEl={anchorEl}
                 actions={
                     <Paper id="se-plan-route-track-actions" className={styles.actions}>
-                        {action('se-plan-route-edit-track', EditIcon, t('shared_string_edit'), openTrack)}
-                        <Divider className={styles.dividerActions} />
-                        {action('se-plan-route-rename-track', RenameIcon, t('shared_string_rename'), () => {
-                            setOpenActions(false);
-                            setOpenRename(true);
-                        })}
-                        <Divider className={styles.dividerActions} />
-                        {action('se-plan-route-delete-track', DeleteIcon, t('shared_string_delete'), deleteTrack)}
+                        <ActionsMenuItems items={actions} />
                     </Paper>
                 }
             />
             {openRename && <RenameDialog setOpenDialog={setOpenRename} track={track} isLocalTrack={true} />}
+            {openDelete && <DeleteLocalTrackDialog setOpenDialog={setOpenDelete} track={track} />}
         </>
     );
 }
