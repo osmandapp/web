@@ -48,3 +48,45 @@ export function renderWithMapContexts(element, { ctx, mtx }) {
 
     return { rerender: render, unmount };
 }
+
+let frames = new Map();
+
+/** Leaflet's fractional zoom path with its animation frames held until nextFrame() / finishFrames() runs them. */
+export function holdMapAnimation() {
+    // jsdom has no CSS transforms; enable Leaflet's fractional zoom support.
+    jest.replaceProperty(L.Browser, 'any3d', true);
+    frames = new Map();
+    let frameId = 0;
+    jest.spyOn(L.Util, 'requestAnimFrame').mockImplementation((callback) => {
+        frames.set(++frameId, callback);
+        return frameId;
+    });
+    jest.spyOn(L.Util, 'cancelAnimFrame').mockImplementation((id) => frames.delete(id));
+}
+
+export function nextFrame() {
+    const pending = [...frames.values()];
+    frames.clear();
+    act(() => pending.forEach((callback) => callback()));
+}
+
+/** Runs the held frames until the animation ends, checkFrame() after each of them. */
+export function finishFrames(checkFrame = () => {}) {
+    for (let i = 0; frames.size && i < 100; i++) {
+        nextFrame();
+        checkFrame();
+    }
+    expect(frames.size).toBe(0);
+}
+
+export function wheel(map, deltaY, point = L.point(400, 300), timeStamp = Date.now()) {
+    const event = new WheelEvent('wheel', {
+        deltaY,
+        deltaMode: 0,
+        clientX: point.x,
+        clientY: point.y,
+        cancelable: true,
+    });
+    Object.defineProperty(event, 'timeStamp', { value: timeStamp });
+    map.getContainer().dispatchEvent(event);
+}

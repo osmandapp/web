@@ -926,7 +926,7 @@ export function formatLatLon(coords, digits = 5) {
     return `${coords.lat.toFixed(digits)}, ${coords.lon.toFixed(digits)}`;
 }
 
-/** The saved favorites file of a group: its icon and the name and address of each point. */
+/** The saved favorites file of a group: its icon and the name, address and place of each point. */
 export async function getSavedFavorites(groupName) {
     return await driver.executeAsyncScript(
         `
@@ -940,6 +940,8 @@ export async function getSavedFavorites(groupName) {
                 const points = [...doc.getElementsByTagName('wpt')].map((wpt) => ({
                     name: findTag(wpt, 'name')?.textContent,
                     address: findTag(wpt, 'address')?.textContent ?? null,
+                    lat: Number(wpt.getAttribute('lat')),
+                    lon: Number(wpt.getAttribute('lon')),
                 }));
                 done({ icon: findTag(doc, 'group')?.getAttribute('icon'), points });
             })
