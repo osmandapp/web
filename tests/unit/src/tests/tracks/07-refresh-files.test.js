@@ -139,6 +139,15 @@ describe('refreshGlobalFiles: the file is already in the list', () => {
         expect(findGroupByName(ctx.tracksGroups, 'Folder').lastModifiedMs).toBe(NOW);
     });
 
+    test('the save time of the file is updated in the file list', async () => {
+        const ctx = ctxWithGroups();
+        ctx.listFiles.uniqueFiles.push(file('Folder/Nested/Other.gpx'));
+
+        await refreshGlobalFiles({ ctx, currentFileName: 'Folder/Nested/Track.gpx' });
+
+        expect(ctx.listFiles.uniqueFiles.map((f) => f.updatetimems)).toEqual([NOW, 1000]);
+    });
+
     test('other files keep their save time', async () => {
         const ctx = ctxWithGroups();
         ctx.listFiles.uniqueFiles.push(file('Folder/Nested/Other.gpx'));

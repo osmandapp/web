@@ -440,8 +440,13 @@ export async function refreshGlobalFiles({
         }
     } else {
         if (type === GPX_FILE_TYPE) {
-            const updatedTrackGroups = updateUpdatetimemsInGroups(ctx.tracksGroups, currentFileName, Date.now());
+            const updatetimems = Date.now();
+            const updatedTrackGroups = updateUpdatetimemsInGroups(ctx.tracksGroups, currentFileName, updatetimems);
             ctx.setTracksGroups(updatedTrackGroups);
+            ctx.setListFiles((prev) => ({
+                ...prev,
+                uniqueFiles: prev.uniqueFiles?.map((file) => withUpdatetimems(file, currentFileName, updatetimems)),
+            }));
         }
     }
 }
@@ -499,9 +504,12 @@ function updateTrackGroups(listFiles, ctx) {
     }
 }
 
+function withUpdatetimems(file, fileName, updatetimems) {
+    return file.name === fileName ? { ...file, updatetimems, updatetime: updatetimems } : file;
+}
+
 function updateUpdatetimemsInGroups(groups, fileName, newUpdatetimems) {
-    const updateFile = (file) =>
-        file.name === fileName ? { ...file, updatetimems: newUpdatetimems, updatetime: newUpdatetimems } : file;
+    const updateFile = (file) => withUpdatetimems(file, fileName, newUpdatetimems);
 
     return groups.map((group) => {
         const updatedGroup = {
