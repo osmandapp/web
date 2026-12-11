@@ -68,13 +68,13 @@ There are two main ways to access this feature:
 
 - **Free version**  
   Access via [Search](#explore-in-search) to explore nearby places in list view.  
-  *<Translate android="true" ids="android_button_seq"/> & IOS*. Go to: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
+  Go to: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>* 
   
   This Explore list shows popularity-ranked Wikipedia/Wikidata places near you and works online. On Android, it displays up to 50 places. Because Explore/Wikipedia results are rating-ranked, the ordering in these results may differ from regular POI search.
 
 - **Paid versions** *(Maps+ and OsmAnd Pro)*  
   Enable the visual overlay in the [Configure Map](#enable-layer).  
-  *<Translate android="true" ids="android_button_seq"/> & IOS*. Go to: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
+  Go to: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
 
   In this mode, popular POIs appear directly on the map with thumbnail previews and Wikipedia content.
 

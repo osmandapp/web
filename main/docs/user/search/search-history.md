@@ -25,7 +25,7 @@ OsmAnd provides several ways to view your history.
 - On Android, go to the main *Menu → Search → Explore tab*.
 - When preparing to start a route, tap *Navigation → Set destination → Search field*.
 - Information block in the navigation menu of [route preparation](../navigation/setup/route-navigation.md#navigation-menu) displays a list of recent destination points, which are also part of the search history.
-- - Search history is available in [Android Auto](../navigation/auto-car.md#search) and [CarPlay](../navigation/car-play.md#search).
+- Search history is available in [Android Auto](../navigation/auto-car.md#search) and [CarPlay](../navigation/car-play.md#search).
 
 
 ## How to Use {#how-to-use}

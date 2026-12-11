@@ -180,7 +180,7 @@ This way of searching makes it easy to find specific locations within a selected
 
 <TabItem value="ios" label="iOS">
 
-![Search Street iOS](@site/static/img/search/address_street_search_4_ios.webp) ![Search Street Android](@site/static/img/search/address_street_search_4_ios.png)
+![Search Street iOS](@site/static/img/search/address_street_search_ios.webp) ![Search Street iOS](@site/static/img/search/address_street_search_4_ios.png)
 
 </TabItem>
 
