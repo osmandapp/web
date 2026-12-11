@@ -26,7 +26,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Go to: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
-![Profiles General Settings Android](@site/static/img/personal/profiles/global_sett_1_andr.png)  ![Profiles General Settings Android](@site/static/img/personal/profiles/global_sett_2_andr.png)
+![Profiles General Settings Android](@site/static/img/personal/profiles/global_sett_1_andr.webp)  ![Profiles General Settings Android](@site/static/img/personal/profiles/global_sett_2_andr.webp)
 
 </TabItem>
 
@@ -173,6 +173,17 @@ The image for the 3D view of the map is loaded tile by tile, then all the symbol
         <td><img src={require('@site/static/img/personal/global-settings/rendering_opengl_3_andr.png').default} alt="rendering"/></td>
     </tr>
 </table>
+
+
+### Battery Saving Mode {#battery-saving-mode}
+
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,battery_saving_mode"/> (Android only)*
+
+![General Settings Battery Saving Mode](@site/static/img/personal/global-settings/battery_saving_mode_andr.webp)
+
+**<Translate android="true" ids="battery_saving_mode"/>** limits the map to 20 frames per second to reduce battery drain and device heating. Map movement becomes less smooth. This setting also turns off the smooth fade-in and fade-out of map icons and labels.
+
+The setting is available only when [Version 2 (OpenGL)](#map-rendering-engine) is selected as the map rendering engine. On iOS, Battery saving mode is located in the [Development plugin](../plugins/development.md#troubleshooting) settings.
 
 
 ## Privacy and Security {#privacy-and-security}

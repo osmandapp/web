@@ -46,7 +46,7 @@ Use one of the following paths to open the plugin settings:
 
 <TabItem value="android" label="Android">  
 
-![Development Settings Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Development Settings 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Development Settings Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Development Settings 2 Android](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -67,7 +67,7 @@ Use one of the following paths to open the plugin settings:
 ### Troubleshooting {#troubleshooting}
 
 - **Simulate your position** (*Android* / *iOS*). [Simulate](#gpx-track-simulation) the location and movement using a GPX track.
-- **Battery saving mode** (*Android* / *iOS*). This setting reduces [the screen refresh rate](#map-rendering-fps-widget) by 20 frames per second to help save battery power while using applications. It also turns off the smooth fade-in and fade-out of map icons and labels.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). This setting limits [the map refresh rate](#map-rendering-fps-widget) to 20 frames per second to reduce battery drain and device heating. Map movement becomes less smooth. It also turns off the smooth fade-in and fade-out of map icons and labels. On Android, this setting is located in [Global Settings](../personal/global-settings.md#battery-saving-mode).
 - **Use 3D location position icons** (*iOS*). Allows you to select a 3D icon for the [My Location icon](../personal/profiles.md#my-location-appearance).
 - **Simulate obd data** (*Android* / *iOS*). Allows simulation of [OBD scanner](./vehicle-metrics.md) usage.
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Displays rendering and navigation performance.
