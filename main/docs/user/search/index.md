@@ -28,7 +28,7 @@ Address search helps you find an exact address by typing it in full, by selectin
 
 ### [Search Explore](./search-history.md) {#search-explore}
 
-The Explore tab helps you discover popular places around you and return to places from your history. On Android, the tab has two sections. Popular places nearby shows well-known landmarks and attractions near your location, and History lists your previous searches and navigation destinations. On iOS, only search history is available, on the History tab.
+The Explore tab helps you discover popular places around you and return to places from your history. The tab has two sections. Popular places nearby shows well-known landmarks and attractions near your location, and History lists your previous searches and navigation destinations. 
 
 
 ### [Search POI](./search-poi.md) {#search-poi}

@@ -19,13 +19,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Address search works offline using downloaded maps. Make sure the map for the region you are searching in is installed. Results depend on the address data available in OpenStreetMap.
 
-OsmAnd sorts search results automatically, so nearby and more relevant results appear higher in the list. On Android, you can change the order with the sorting chip at the top of the results list. The chip shows the selected option. Tap it and choose one of the following in the *Sort by* menu:
+OsmAnd sorts search results automatically, so nearby and more relevant results appear higher in the list. You can change the order with the sorting chip at the top of the results list. The chip shows the selected option. Tap it and choose one of the following in the *Sort by* menu:
 - *Relevance* — Sorts the results by how closely they match your query.
 - *Nearest* — Sorts the results by distance, with the closest results shown first.
 
-Also on Android, chips with object types, such as *Town*, *City*, *Street*, or *Postcode*, appear above the results. Tap a chip to show only results of that type. Read more in [Sorting Search Results](./search-all.md#sorting-search-results).
+Chips with object types, such as *Town*, *City*, *Street*, or *Postcode*, appear above the results. Tap a chip to show only results of that type. Read more in [Sorting Search Results](./search-all.md#sorting-search-results).
 
-On Android, when the map center is more than 50 m from your location and the map does not follow your position, the search runs around the map center, and the search field shows *Search N km away*. When the map center is more than 70 km from your location, a chip with the search area, *Map center* or *My location*, appears next to the sorting chip. Tap it to choose where to search. Read more in [Search Around](./search-all.md#search-around).
+When the map center is more than 50 m from your location and the map does not follow your position, the search runs around the map center. In this case, a chip with the search area can appear next to the sorting chip. Tap it to choose where to search: *Map center*, *My location* (*Android*) or *Near me* (*iOS*). Read more in [Search Around](./search-all.md#search-around).
 
 OsmAnd provides several ways to get to the *Search tool* where the **Search Address** section is located.
 
@@ -59,9 +59,11 @@ The *Address* tab contains buttons for different ways of searching by address. E
 - [**Postcode search**](#postcode-search) — Always available. Switches the search field to postcode input. The list stays empty until you type at least one character, then matching results appear.
 - [**Coordinates search**](#coordinates-search) — Always available. Opens the coordinates input screen.
 
+On iOS, the buttons are arranged in two groups: *Select street in &lt;city&gt;* and *Select city* in the first group, *Postcode search* and *Coordinates search* in the second.
+
 On Android, the *Address* tab shows only address results: cities, towns, villages, streets, buildings, and postcodes. POIs and Wikipedia articles do not appear in its lists.
 
-The **Nearest cities** list is displayed below the buttons and shows up to 15 cities and towns around the search location, your position or the map center. Each item shows the name, its type, *City* or *Town*, and the distance and direction from the search location. On Android, the region is also shown.
+The **Nearest cities** list is displayed below the buttons and shows up to 15 cities and towns around the search location, your position or the map center. Each item shows the name, its type, *City* or *Town*, the distance and direction from the search location, and the region. Tap a city to open the list of its streets.
 
 ## Full Text Search {#full-text-search}
 
@@ -145,7 +147,7 @@ The search engine also tolerates common variations in address formatting such as
 
 <TabItem value="ios" label="iOS">
 
-![Search Street iOS](@site/static/img/search/town_search_ios.png)
+![Search Street iOS](@site/static/img/search/town_search_ios.webp)
 
 </TabItem>
 
@@ -155,8 +157,8 @@ This way of searching makes it easy to find specific locations within a selected
 
 - To do this, tap **First specify city/town/locality** (Android) or **Select city** (iOS).
 - In the list that opens, select the required locality. [Here](#full-text-search) describes the order in which search queries are displayed and what information is available about each item.
-- On Android, tap the sorting chip to choose *Relevance* or *Nearest*. When the map center is more than 70 km from your location, use the search area chip to choose between *Map center* and *My location*. Chips with locality types found in the results, such as *City*, *Town*, or *Village*, appear above the list. Tap a chip to show only results of that type.
-- On the next screen, you can either continue to refine the address or show the locality on the map. On iOS, tap *Show on the map* below the search field. On Android, tap the *Show on map* button, the floating button in the bottom right corner.
+- Tap the sorting chip to choose *Relevance* or *Nearest*. Use the search area chip to choose where to search. Chips with locality types found in the results, such as *City*, *Town*, or *Village*, appear above the list. Tap a chip to show only results of that type.
+- On the next screen, you can either continue to refine the address or show the locality on the map. Tap the *Show on map* button at the bottom of the screen.
 - To specify your search, you can enter all or only part of the name of the city, town, or village where the address you are looking for is located. This allows you to narrow your search and get a more accurate list.
 - Tapping the last item in the address, house number, or intersection name, opens the [map context menu](../map/map-context-menu.md#select-an-object-single-tap) of the object.  
 
@@ -178,7 +180,7 @@ This way of searching makes it easy to find specific locations within a selected
 
 <TabItem value="ios" label="iOS">
 
-![Search Street iOS](@site/static/img/search/address_street_search_3_ios.png) ![Search Street Android](@site/static/img/search/address_street_search_4_ios.png)
+![Search Street iOS](@site/static/img/search/address_street_search_ios.webp) ![Search Street iOS](@site/static/img/search/address_street_search_4_ios.png)
 
 </TabItem>
 
@@ -188,7 +190,7 @@ Street search is performed in the last city you searched for. Its name is shown 
 
 - To use this type of search, tap **Search street in &lt;city&gt;** (*Android*) or **Select street in &lt;city&gt;** (*iOS*).
 - The city name is already entered in the search field, and the list of its streets opens right away. In the search field next to the city name, you can start typing the street name and the list will refine, giving you the most appropriate results.
-- On Android, tap the sorting chip to choose *Relevance* or *Nearest*. When the map center is more than 70 km from your location, use the search area chip to choose between *Map center* and *My location*. Chips with object types found in the results, such as *Street* or *Building*, appear above the list. Tap a chip to show only results of that type.
+- Tap the sorting chip to choose *Relevance* or *Nearest*. Use the search area chip to choose where to search. Chips with object types found in the results, such as *Street* or *Building*, appear above the list. Tap a chip to show only results of that type.
 - Select a street to open the list of its buildings. Select the required house number to open the [map context menu](../map/map-context-menu.md#select-an-object-single-tap) of the address.
 - In other items, the street search is the same as in [Select City](#select-city).
 
@@ -206,28 +208,22 @@ Street search is performed in the last city you searched for. Its name is shown 
 
 ![Search Postcode Android](@site/static/img/search/postcode_android.webp)
 
-Tap **Postcode search** on the *Address* tab. The list stays empty until you start typing. Enter the postcode, even a single digit, and the app offers a list of matching postcodes.
-
-- Tap the sorting chip to choose *Relevance* or *Nearest*. When the map center is more than 70 km from your location, use the search area chip to choose between *Map center* and *My location*. Tap the *Postcode* chip to show only postcodes in the list.
-- Select the required postcode. The list of streets with this postcode opens, and the postcode stays in the search field.
-- To refine the address, select a street and then the house number. This opens the [map context menu](../map/map-context-menu.md#select-an-object-single-tap) of the address.
-- To see the postcode itself on the map, tap the *Show on map* button, the floating button in the bottom right corner. The map opens with the [context menu](../map/map-context-menu.md#select-an-object-single-tap) of the postcode.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Search Postcode iOS](@site/static/img/search/postcode_ios.png)
-
-**To use the *Postcode search*, you just need to enter the number**, which can consist even of a single digit, and the application offers a list of available relevant postcodes.
-
-- Select the required code and tap it.
-- You can use the *Show &lt;postcode&gt; on the map* feature. This opens a [map context menu](../map/map-context-menu.md#select-an-object-single-tap) with the selected postcode without any additional information about the location.
-- You can refine your search by this code by first selecting the required street from the list and then the number.
+![Search Postcode iOS](@site/static/img/search/postcode_ios.webp)
 
 </TabItem>
 
 </Tabs>
+
+Tap **Postcode search** on the *Address* tab. The list stays empty until you start typing. Enter the postcode, even a single digit, and the app offers a list of matching postcodes.
+
+- Tap the sorting chip to choose *Relevance* or *Nearest*. Use the search area chip to choose where to search. Tap the *Postcode* chip to show only postcodes in the list.
+- Select the required postcode. The list of streets with this postcode opens, and the postcode stays in the search field.
+- To refine the address, select a street and then the house number. This opens the [map context menu](../map/map-context-menu.md#select-an-object-single-tap) of the address.
+- To see the postcode itself on the map, tap the *Show on map* button at the bottom of the screen. The map opens with the [context menu](../map/map-context-menu.md#select-an-object-single-tap) of the postcode.
 
 **Searching by postcode can be useful when:**
 
@@ -251,7 +247,7 @@ For more information, read the **[United Kingdom Postcode data](https://github.c
 
 <TabItem value="ios" label="iOS">
 
-![Search Coordinates iOS](@site/static/img/search/coordinates_search_ios.png)
+![Search Coordinates iOS](@site/static/img/search/coordinates_search_ios.webp)
 
 </TabItem>
 
