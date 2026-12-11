@@ -10,7 +10,7 @@ import DividerWithMargin from '../../../../frame/components/dividers/DividerWith
 import { ReactComponent as AddressIcon } from '../../../../assets/icons/ic_action_location_marker_outlined.svg';
 import { ReactComponent as CoordinatesIcon } from '../../../../assets/icons/ic_action_coordinates_location.svg';
 import { getAddressByLatLon } from '../../wpt/WptDetails';
-import { getDistance } from '../../../../util/Utils';
+import { formatCoordinates, getDistance } from '../../../../util/Utils';
 import { formatDistance } from '../../common/DistanceInfo';
 import { ESC_IGNORE_TARGETS } from '../../../../util/hooks/menu/useCloseMenuByEsc';
 import styles from '../wptEditPanel.module.css';
@@ -108,7 +108,7 @@ export default function ChangeLocationPanel({ savedLatLon, onApply, onCancel }) 
                     id="se-change-location-coords"
                     icon={<CoordinatesIcon />}
                     name={t('coordinates')}
-                    additionalInfo={center ? `${center.lat.toFixed(6)}, ${center.lng.toFixed(6)}` : '—'}
+                    additionalInfo={center ? formatCoordinates(center.lat, center.lng) : '—'}
                     rightText={distance >= 1 ? formatDistance(distance, ctx, t) : null}
                     revertText={true}
                 />

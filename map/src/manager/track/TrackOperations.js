@@ -37,6 +37,10 @@ export function updateWpt(wpts, index, changes) {
     return wpts.map((wpt, i) => (i === index ? { ...wpt, ...changes } : wpt));
 }
 
+export function getWptLatLon(wpt) {
+    return { lat: wpt.latlon?.lat ?? wpt.lat, lon: wpt.latlon?.lon ?? wpt.lon };
+}
+
 export function isPointUnrouted({ point, pointIndex, prevPoint }) {
     return (
         !point.profile || // empty profile is Unrouted but PROFILE_LINE is Routed

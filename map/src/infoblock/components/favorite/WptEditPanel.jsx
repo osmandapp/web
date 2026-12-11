@@ -40,7 +40,7 @@ import {
     WEB_PREFIX,
 } from '../wpt/WptTagsProvider';
 import TracksManager from '../../../manager/track/TracksManager';
-import { createPointId, findWptIndex, updateWpt } from '../../../manager/track/TrackOperations';
+import { createPointId, findWptIndex, getWptLatLon, updateWpt } from '../../../manager/track/TrackOperations';
 import { saveTrackToLocalStorage } from '../../../context/LocalTrackStorage';
 import { getUniqFileId, MENU_INFO_OPEN_SIZE } from '../../../manager/GlobalManager';
 import HeaderWithUnderline from '../../../frame/components/header/HeaderWithUnderline';
@@ -52,6 +52,7 @@ import styles from './wptEditPanel.module.css';
 import isEmpty from 'lodash-es/isEmpty';
 import isEqual from 'lodash-es/isEqual';
 import { htmlToText } from '../../../frame/components/editor/htmlUtils';
+import { formatCoordinates } from '../../../util/Utils';
 import { getLanguageName } from '../../../util/LanguageDisplayName';
 import ThickDivider from '../../../frame/components/dividers/ThickDivider';
 import DividerWithMargin from '../../../frame/components/dividers/DividerWithMargin';
@@ -117,11 +118,10 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     const shortDescriptionsChanged = !isEqual(shortDescriptions, initialShortDescriptions);
 
+    const editLatLon = isEditMode ? getWptLatLon(editWpt) : null;
     // Change location: the stored place of the point being edited (favorites only; track waypoints are a follow-up)
     const savedLatLon =
-        isEditMode && !isEditTrackWpt
-            ? { lat: Number(editWpt.latlon?.lat ?? editWpt.lat), lon: Number(editWpt.latlon?.lon ?? editWpt.lon) }
-            : null;
+        editLatLon && !isEditTrackWpt ? { lat: Number(editLatLon.lat), lon: Number(editLatLon.lon) } : null;
     const locationChanged =
         !!savedLatLon && !!latLon && (Number(latLon.lat) !== savedLatLon.lat || Number(latLon.lon) !== savedLatLon.lon);
     const filledShortDescriptions = Object.fromEntries(
@@ -157,10 +157,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     const blocker = useBlocker(hasChanges);
 
     useEffect(() => {
-        ctx.setAddFavorite((prev) => ({
-            ...prev,
-            panRequest: { key: Date.now(), infoBlockWidthPx: MENU_INFO_OPEN_SIZE },
-        }));
+        requestPan();
 
         if (!isTrackWpt) {
             const categoryName = isEditMode
@@ -185,10 +182,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     useEffect(() => {
         if (isEditMode) {
-            setLatLon({
-                lat: editWpt.latlon?.lat ?? editWpt.lat,
-                lon: editWpt.latlon?.lon ?? editWpt.lon,
-            });
+            setLatLon(editLatLon);
         } else if (ctx.addFavorite?.location) {
             setLatLon({
                 lat: ctx.addFavorite.location.lat.toFixed(7),
@@ -411,8 +405,8 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                 background: favoriteShape,
                 icon: favoriteIcon,
                 category: getCategoryName(selectedGroupName),
-                lat: editWpt.latlon?.lat ?? editWpt.lat,
-                lon: editWpt.latlon?.lon ?? editWpt.lon,
+                lat: editLatLon.lat,
+                lon: editLatLon.lon,
                 ...(shortDescriptionsChanged && {
                     ext: withShortDescriptions(ctx.selectedGpxFile.wpts[ind].ext, filledShortDescriptions),
                 }),
@@ -565,11 +559,14 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         togglePanel(activePanel);
     }
 
+    function requestPan(infoBlockWidthPx = MENU_INFO_OPEN_SIZE) {
+        ctx.setAddFavorite((prev) => ({ ...prev, panRequest: { key: Date.now(), infoBlockWidthPx } }));
+    }
+
     function togglePanel(panel) {
         const next = activePanel === panel ? null : panel;
         setActivePanel(next);
-        const infoBlockWidthPx = next !== null ? MENU_INFO_OPEN_SIZE * 2 : MENU_INFO_OPEN_SIZE;
-        ctx.setAddFavorite((prev) => ({ ...prev, panRequest: { key: Date.now(), infoBlockWidthPx } }));
+        requestPan(next !== null ? MENU_INFO_OPEN_SIZE * 2 : MENU_INFO_OPEN_SIZE);
     }
 
     function handleClose() {
@@ -592,10 +589,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     function closeChangeLocation() {
         setActivePanel(null);
         ctx.setChangeLocation(null);
-        ctx.setAddFavorite((prev) => ({
-            ...prev,
-            panRequest: { key: Date.now(), infoBlockWidthPx: MENU_INFO_OPEN_SIZE },
-        }));
+        requestPan();
     }
 
     // Apply puts the place under the pin and its address into the form, Save writes them
@@ -784,7 +778,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                                     id="se-edit-fav-change-location"
                                     icon={<EditLocationAltOutlined className={styles.changeLocationIcon} />}
                                     name={t('web:change_location')}
-                                    additionalInfo={`${Number(latLon.lat).toFixed(6)}, ${Number(latLon.lon).toFixed(6)}`}
+                                    additionalInfo={formatCoordinates(latLon.lat, latLon.lon)}
                                     onClick={openChangeLocation}
                                 />
                             </>

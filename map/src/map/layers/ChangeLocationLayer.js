@@ -3,8 +3,7 @@ import { useMap } from 'react-leaflet';
 import L from 'leaflet';
 import AppContext from '../../context/AppContext';
 import { calcVisibleCenterPoint, panToVisibleCenter } from './MapStateLayer';
-import { buildSelectedIcon } from '../util/MarkerSelectionService';
-import { createPoiIcon, ICONS_PREFIX } from '../markers/MarkerOptions';
+import { buildPreviewPinIcon } from '../util/MarkerSelectionService';
 import { MAP_CENTER_ICON_Z_INDEX } from '../util/ZIndexes';
 import styles from '../map.module.css';
 
@@ -17,15 +16,11 @@ export default function ChangeLocationLayer() {
 
     const [pinPositionPx, setPinPositionPx] = useState(null);
 
-    const pinIcon = useMemo(() => {
-        const appearance = ctx.addFavorite?.previewAppearance;
-        if (!appearance) {
-            return null;
-        }
-        const iconHtml = createPoiIcon({ ...appearance, icon: ICONS_PREFIX + appearance.icon }).options.html;
-
-        return buildSelectedIcon({ ...appearance, iconHtml }).options;
-    }, [ctx.addFavorite?.previewAppearance]);
+    const pinIcon = useMemo(
+        () =>
+            ctx.addFavorite?.previewAppearance ? buildPreviewPinIcon(ctx.addFavorite.previewAppearance).options : null,
+        [ctx.addFavorite?.previewAppearance]
+    );
 
     useEffect(() => {
         if (!ctx.changeLocation || !map) {
