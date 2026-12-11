@@ -119,7 +119,7 @@ test('the centre pin shows the edited favorite and hides only its own selected p
     );
     mountLayers({ selectedPin: otherPin });
     openChangeLocation(start);
-    const centrePin = map.getContainer().querySelector('.changeLocationPin');
+    const centrePin = document.querySelector('.changeLocationPin');
     expect(centrePin.innerHTML).not.toBe('');
     expect(centrePin.innerHTML).not.toContain('other object');
     expect(otherPin.getElement().style.visibility).toBe('');
