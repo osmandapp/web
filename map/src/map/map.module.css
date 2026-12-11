@@ -158,6 +158,5 @@
 
 .changeLocationPin {
     position: absolute;
-    z-index: 650;
     pointer-events: none;
 }

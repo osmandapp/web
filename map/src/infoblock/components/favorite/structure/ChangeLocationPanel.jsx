@@ -12,6 +12,7 @@ import { ReactComponent as CoordinatesIcon } from '../../../../assets/icons/ic_a
 import { getAddressByLatLon } from '../../wpt/WptDetails';
 import { getDistance } from '../../../../util/Utils';
 import { formatDistance } from '../../common/DistanceInfo';
+import { ESC_IGNORE_TARGETS } from '../../../../util/hooks/menu/useCloseMenuByEsc';
 import styles from '../wptEditPanel.module.css';
 
 // the address is asked only when the map has rested this long, not on every pan
@@ -62,16 +63,15 @@ export default function ChangeLocationPanel({ savedLatLon, onApply, onCancel }) 
 
     useEffect(() => {
         const onKey = (e) => {
-            const tag = e.target?.tagName;
-            if (tag === 'INPUT' || tag === 'TEXTAREA' || e.target?.isContentEditable) {
+            if (e.defaultPrevented || e.target.closest?.(ESC_IGNORE_TARGETS)) {
                 return;
             }
             if (e.key === 'Escape') onCancel();
             else if (e.key === 'Enter') apply();
         };
-        document.addEventListener('keydown', onKey);
+        window.addEventListener('keydown', onKey);
 
-        return () => document.removeEventListener('keydown', onKey);
+        return () => window.removeEventListener('keydown', onKey);
     }, [center, address, searching, waiting]);
 
     const distance = center && savedLatLon ? getDistance(savedLatLon.lat, savedLatLon.lon, center.lat, center.lng) : 0;

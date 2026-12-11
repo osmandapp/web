@@ -1,10 +1,11 @@
-import { useContext, useEffect } from 'react';
+import { useContext, useEffect, useMemo, useState } from 'react';
 import { useMap } from 'react-leaflet';
 import L from 'leaflet';
 import AppContext from '../../context/AppContext';
 import { calcVisibleCenterPoint, panToVisibleCenter } from './MapStateLayer';
 import { buildSelectedIcon } from '../util/MarkerSelectionService';
 import { createPoiIcon, ICONS_PREFIX } from '../markers/MarkerOptions';
+import { MAP_CENTER_ICON_Z_INDEX } from '../util/ZIndexes';
 import styles from '../map.module.css';
 
 const MAX_ROUNDING_PX = 1;
@@ -13,6 +14,18 @@ const MAX_ROUNDING_PX = 1;
 export default function ChangeLocationLayer() {
     const ctx = useContext(AppContext);
     const map = useMap();
+
+    const [pinPositionPx, setPinPositionPx] = useState(null);
+
+    const pinIcon = useMemo(() => {
+        const appearance = ctx.addFavorite?.previewAppearance;
+        if (!appearance) {
+            return null;
+        }
+        const iconHtml = createPoiIcon({ ...appearance, icon: ICONS_PREFIX + appearance.icon }).options.html;
+
+        return buildSelectedIcon({ ...appearance, iconHtml }).options;
+    }, [ctx.addFavorite?.previewAppearance]);
 
     useEffect(() => {
         if (!ctx.changeLocation || !map) {
@@ -24,32 +37,14 @@ export default function ChangeLocationLayer() {
 
         const centerPx = () => calcVisibleCenterPoint(map, infoBlockWidthPx);
         const centerLatLng = () => map.containerPointToLatLng(centerPx());
+        const updatePinPosition = () => setPinPositionPx(centerPx());
+        updatePinPosition();
+        map.on('resize', updatePinPosition);
 
-        // the favorite's own pin hides; a pin of its appearance sits over the map, its tip on the visible centre
+        // the favorite's own pin hides under the centre pin
         const pin = ctx.selectedCreatedLayerRef?.current;
-        const ownPin = pin?.getLatLng?.().equals(L.latLng(start)) ? pin : null;
-        const appearance = ctx.addFavorite?.previewAppearance;
-        const icon = appearance
-            ? buildSelectedIcon({
-                  ...appearance,
-                  iconHtml: createPoiIcon({ ...appearance, icon: ICONS_PREFIX + appearance.icon }).options.html,
-              }).options
-            : null;
-        const anchor = L.point(icon?.iconAnchor ?? [0, 0]);
-        const overlay = L.DomUtil.create('div', styles.changeLocationPin, container);
-        overlay.innerHTML = icon?.html ?? '';
-        const place = () => {
-            const c = centerPx();
-            overlay.style.left = `${c.x - anchor.x}px`;
-            overlay.style.top = `${c.y - anchor.y}px`;
-        };
-        place();
-        map.on('resize', place);
-        const setOwnPinVisibility = (visibility) => {
-            const el = ownPin?.getElement?.();
-            if (el) el.style.visibility = visibility;
-        };
-        setOwnPinVisibility('hidden');
+        const ownPinEl = pin?.getLatLng?.().equals(L.latLng(start)) ? pin.getElement?.() : null;
+        if (ownPinEl) ownPinEl.style.visibility = 'hidden';
 
         // zoom keeps the point under the pin: zoom around the visible centre, not the cursor/container
         const dblOpt = map.options.doubleClickZoom;
@@ -92,14 +87,29 @@ export default function ChangeLocationLayer() {
 
         return () => {
             map.off('moveend', settle);
-            map.off('resize', place);
+            map.off('resize', updatePinPosition);
             container.removeEventListener('click', blockClick, true);
             container.removeEventListener('contextmenu', blockClick, true);
             map.options.doubleClickZoom = dblOpt;
-            overlay.remove();
-            setOwnPinVisibility('');
+            if (ownPinEl) ownPinEl.style.visibility = '';
         };
     }, [!!ctx.changeLocation]);
 
-    return null;
+    if (!ctx.changeLocation || !pinPositionPx || !pinIcon) {
+        return null;
+    }
+
+    const anchor = L.point(pinIcon.iconAnchor ?? [0, 0]);
+
+    return (
+        <div
+            className={styles.changeLocationPin}
+            style={{
+                left: pinPositionPx.x - anchor.x,
+                top: pinPositionPx.y - anchor.y,
+                zIndex: MAP_CENTER_ICON_Z_INDEX,
+            }}
+            dangerouslySetInnerHTML={{ __html: pinIcon.html }}
+        />
+    );
 }
