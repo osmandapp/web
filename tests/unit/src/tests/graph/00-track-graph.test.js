@@ -37,6 +37,22 @@ test('the distance skips the gap between segments and tracks, a point without el
     ]);
 });
 
+test('the analyzer graph shows the speed the server calculated for a track with time only', () => {
+    const timeOnly = [
+        { lat: 50, lon: 30, speed: 0, attributes: { speed: 0 } },
+        { lat: 50.001, lon: 30, speed: 0, attributes: { speed: 1.85 } },
+    ];
+    const withSpeed = [{ lat: 50.002, lon: 30, speed: 3, attributes: { speed: 3 } }];
+    const notAnalysed = [{ lat: 50.003, lon: 30, speed: 4 }];
+
+    expect(analyzerProfile([...timeOnly, ...withSpeed, ...notAnalysed]).map((p) => p.speed)).toEqual([
+        null,
+        1.85,
+        3,
+        4,
+    ]);
+});
+
 test('the graph of a track opened in the editor follows its edited points until an analysis answer brings new tracks', () => {
     const tracks = [{ points: createRoutedPoints(3) }];
     const opened = { tracks };

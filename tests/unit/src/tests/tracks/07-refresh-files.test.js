@@ -117,11 +117,12 @@ describe('refreshGlobalFiles: the file is already in the list', () => {
         expect(apiGet).not.toHaveBeenCalled();
     });
 
-    test('the save time of the file is updated in every group holding it', async () => {
+    test('the save time of the file is updated in the file list and in every group holding it', async () => {
         const ctx = ctxWithGroups();
 
         await refreshGlobalFiles({ ctx, currentFileName: 'Folder/Nested/Track.gpx' });
 
+        expect(ctx.listFiles.uniqueFiles[0].updatetimems).toBe(NOW);
         const nested = findGroupByName(ctx.tracksGroups, 'Folder/Nested');
         expect(nested.groupFiles[0].updatetimems).toBe(NOW);
         expect(nested.files[0].updatetimems).toBe(NOW);
@@ -146,6 +147,7 @@ describe('refreshGlobalFiles: the file is already in the list', () => {
 
         await refreshGlobalFiles({ ctx, currentFileName: 'Folder/Nested/Track.gpx' });
 
+        expect(ctx.listFiles.uniqueFiles.find((f) => f.name === 'Folder/Nested/Other.gpx').updatetimems).toBe(1000);
         const nested = findGroupByName(ctx.tracksGroups, 'Folder/Nested');
         expect(nested.groupFiles.find((f) => f.name === 'Folder/Nested/Other.gpx').updatetimems).toBe(1000);
     });
