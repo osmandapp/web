@@ -6,53 +6,32 @@ import { addMarkerTooltip, clusterMarkers } from '@map/map/util/Clusterizer';
 import { createTooltip } from '@map/map/util/MapManager';
 import { DEFAULT_POI_ICON } from '@map/manager/PoiManager';
 import { FINAL_POI_ICON_NAME, POI_ELO, POI_ID, POI_NAME } from '@map/infoblock/components/wpt/WptTagsProvider';
-import { createMap, removeMap, renderWithMapContexts } from '../../util/map';
-
-jest.mock('react-router-dom', () => ({ useLocation: () => ({ pathname: '/map' }) }));
-jest.mock('leaflet-spin', () => ({}));
-jest.mock('leaflet.markercluster', () => ({}));
+import {
+    createMap,
+    finishFrames,
+    holdMapAnimation,
+    nextFrame,
+    removeMap,
+    renderWithMapContexts,
+    wheel,
+} from '../../util/map';
 
 let map;
 let view;
-let frames;
-let any3d;
 
 beforeEach(() => {
-    // jsdom has no CSS transforms; enable Leaflet's fractional zoom support.
-    any3d = L.Browser.any3d;
-    L.Browser.any3d = true;
-    frames = new Map();
-    let frameId = 0;
-    jest.spyOn(L.Util, 'requestAnimFrame').mockImplementation((callback) => {
-        frames.set(++frameId, callback);
-        return frameId;
-    });
-    jest.spyOn(L.Util, 'cancelAnimFrame').mockImplementation((id) => frames.delete(id));
-
+    holdMapAnimation();
     map = createMap([0, 0], 10, { zoomSnap: 0.01, minZoom: 2, maxZoom: 20, scrollWheelZoom: false });
 });
 
 afterEach(() => {
     view?.unmount();
     removeMap(map);
-    L.Browser.any3d = any3d;
 });
 
 function mountLayers({ infoBlockWidth = 0 } = {}) {
     const context = { setVisibleBboxInfo: jest.fn(), setZoomToFitInProgress: jest.fn() };
     view = renderWithMapContexts(React.createElement(MapStateLayer), { ctx: { infoBlockWidth }, mtx: context });
-}
-
-function wheel(deltaY, point = L.point(400, 300), timeStamp = Date.now()) {
-    const event = new WheelEvent('wheel', {
-        deltaY,
-        deltaMode: 0,
-        clientX: point.x,
-        clientY: point.y,
-        cancelable: true,
-    });
-    Object.defineProperty(event, 'timeStamp', { value: timeStamp });
-    map.getContainer().dispatchEvent(event);
 }
 
 // ScrollZoomHandler of MapLibre: 100 px per level for a trackpad, 450 for a mouse, compressed by a sigmoid
@@ -64,20 +43,6 @@ function zoomStep(deltaY, pxPerZoom) {
     return Math.log2(2 / (1 + Math.exp(-Math.abs(deltaY) / pxPerZoom)));
 }
 
-function nextFrame() {
-    const pending = [...frames.values()];
-    frames.clear();
-    act(() => pending.forEach((callback) => callback()));
-}
-
-function finishZoom(checkFrame = () => {}) {
-    for (let i = 0; frames.size && i < 100; i++) {
-        nextFrame();
-        checkFrame();
-    }
-    expect(frames.size).toBe(0);
-}
-
 describe('fractional wheel zoom', () => {
     test('a wheel notch finishes once, keeps hundredths and does not reset raster tiles', () => {
         mountLayers();
@@ -86,8 +51,8 @@ describe('fractional wheel zoom', () => {
         const viewreset = jest.fn();
         map.on({ zoomend, moveend, viewreset });
 
-        wheel(-100);
-        finishZoom();
+        wheel(map, -100);
+        finishFrames();
 
         expect(map.getZoom()).toBeCloseTo(10 + zoomStep(100, MOUSE_PX));
         expect(zoomend).toHaveBeenCalledTimes(1);
@@ -98,10 +63,10 @@ describe('fractional wheel zoom', () => {
     test('small trackpad deltas accumulate across animation frames', () => {
         mountLayers();
         for (let i = 0; i < 100; i++) {
-            wheel(-1);
+            wheel(map, -1);
             nextFrame();
         }
-        finishZoom();
+        finishFrames();
 
         expect(map.getZoom()).toBeCloseTo(10 + 100 * zoomStep(1, TRACKPAD_PX));
     });
@@ -109,13 +74,13 @@ describe('fractional wheel zoom', () => {
     test('a lone tick zooms as a mouse, a fast series of small deltas as a trackpad, a tick multiple as a mouse', () => {
         mountLayers();
         // a pause longer than 400 ms starts a new gesture: the lone tick is a mouse
-        wheel(-20, undefined, 1000);
+        wheel(map, -20, undefined, 1000);
         // 8 ms * 20 px < 200: the series is a trackpad and stays one
-        wheel(-20, undefined, 1008);
-        wheel(-20, undefined, 1016);
+        wheel(map, -20, undefined, 1008);
+        wheel(map, -20, undefined, 1016);
         // a multiple of the mouse tick is a mouse even inside the series
-        wheel(-2 * MOUSE_TICK, undefined, 1024);
-        finishZoom();
+        wheel(map, -2 * MOUSE_TICK, undefined, 1024);
+        finishFrames();
 
         expect(map.getZoom()).toBeCloseTo(
             10 + zoomStep(20, MOUSE_PX) + 2 * zoomStep(20, TRACKPAD_PX) + zoomStep(2 * MOUSE_TICK, MOUSE_PX)
@@ -125,17 +90,17 @@ describe('fractional wheel zoom', () => {
     test('a trackpad flick zooms further than the same wheel distance of a mouse', () => {
         mountLayers();
         for (let i = 0; i < 20; i++) {
-            wheel(-20, undefined, 1000 + 8 * i);
+            wheel(map, -20, undefined, 1000 + 8 * i);
         }
-        finishZoom();
+        finishFrames();
         const trackpadZoom = map.getZoom() - 10;
 
         act(() => map.setZoom(10, { animate: false }));
         // 50 ms * 100 px > 200: a mouse
         for (let i = 0; i < 4; i++) {
-            wheel(-100, undefined, 3000 + 50 * i);
+            wheel(map, -100, undefined, 3000 + 50 * i);
         }
-        finishZoom();
+        finishFrames();
 
         // the first event of a gesture is a lone tick until the next one classifies the series
         expect(trackpadZoom).toBeCloseTo(zoomStep(20, MOUSE_PX) + 19 * zoomStep(20, TRACKPAD_PX));
@@ -145,11 +110,11 @@ describe('fractional wheel zoom', () => {
 
     test('an explicit setView supersedes an unfinished wheel gesture', () => {
         mountLayers();
-        wheel(-100);
+        wheel(map, -100);
         nextFrame();
         act(() => map.setView([1, 1], 15, { animate: false }));
         expect(map.getZoom()).toBe(15);
-        finishZoom();
+        finishFrames();
 
         expect(map.getZoom()).toBe(15);
         expect(map.getCenter().equals([1, 1])).toBe(true);
@@ -224,7 +189,7 @@ describe('zoom button animation regression (89f4884fe)', () => {
         expect((map.getZoom() - initialZoom) * delta).toBeGreaterThan(0);
         expect((map.getZoom() - initialZoom) * delta).toBeLessThan(1);
         expectAnchor();
-        finishZoom(expectAnchor);
+        finishFrames(expectAnchor);
 
         expect(map.getZoom()).toBeCloseTo(initialZoom + delta);
         expect(zooms.length).toBeGreaterThan(1);
@@ -245,7 +210,7 @@ describe('zoom button animation regression (89f4884fe)', () => {
         clickZoom(direction);
         await advanceButtonFrame();
         clickZoom(direction);
-        finishZoom();
+        finishFrames();
 
         expect(map.getZoom()).toBeCloseTo(initialZoom + 2 * delta);
         expect(zoomanim).not.toHaveBeenCalled();
@@ -440,8 +405,8 @@ describe('POI wheel jitter regression (b6981228)', () => {
             const initialZoom = map.getZoom();
             let checkedFrames = 0;
 
-            wheel(deltaY, anchor);
-            finishZoom(() => {
+            wheel(map, deltaY, anchor);
+            finishFrames(() => {
                 // The POI under the cursor stays fixed; distances to other POIs scale with zoom.
                 const scale = 2 ** (map.getZoom() - initialZoom);
                 markers.forEach((marker, i) => expectPosition(marker, anchor.add(offsets[i].multiplyBy(scale))));
@@ -457,16 +422,16 @@ describe('POI wheel jitter regression (b6981228)', () => {
         mountLayers();
         const anchor = L.point(637, 219);
         const [marker] = await addPois([anchor]);
-        wheel(-100, anchor);
+        wheel(map, -100, anchor);
         nextFrame();
 
         const position = markerPosition(marker);
         const zoom = map.getZoom();
         const nextAnchor = L.point(481, 327);
-        wheel(-100, nextAnchor);
+        wheel(map, -100, nextAnchor);
         expectPosition(marker, position);
 
-        finishZoom(() => {
+        finishFrames(() => {
             const scale = 2 ** (map.getZoom() - zoom);
             expectPosition(marker, nextAnchor.add(position.subtract(nextAnchor).multiplyBy(scale)));
         });

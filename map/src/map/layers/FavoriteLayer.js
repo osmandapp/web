@@ -17,11 +17,10 @@ import { clusterMarkers, addMarkerTooltip } from '../util/Clusterizer';
 import {
     restoreOriginalIcon,
     hideMarkersUnderPin,
-    toShape,
-    SELECTED_PIN_SIZE,
-    SELECTED_ICON_SIZE,
     applySelectedPin,
     resetSelectedPin,
+    buildPreviewPinIcon,
+    buildSelectedIcon,
 } from '../util/MarkerSelectionService';
 import { panToIfNeeded } from '../util/MapManager';
 import { panToVisibleCenter } from './MapStateLayer';
@@ -32,7 +31,6 @@ import MarkerOptions, {
     DEFAULT_WPT_COLOR,
     ICONS_PREFIX,
 } from '../markers/MarkerOptions';
-import { createLayeredPinIcon } from '../markers/SelectedPinMarker';
 import useHashParams from '../../util/hooks/useHashParams';
 import L from 'leaflet';
 import { hexToRgba } from '../../util/ColorUtil';
@@ -43,11 +41,17 @@ import LoginContext from '../../context/LoginContext';
 import { MENU_INFO_OPEN_SIZE } from '../../manager/GlobalManager';
 import { MARKER_Z_INDEX_MAIN } from '../util/ZIndexes';
 import { NAVIGATION_OBJECT_TYPE_FAVORITE, passClickToNavigation } from '../../manager/NavigationManager';
+import { getWptLatLon } from '../../manager/track/TrackOperations';
 
 function getAddFavoritePinLatLng(addFavorite) {
-    const { location, editWpt } = addFavorite;
+    const { location, editWpt, movedLatLng } = addFavorite;
     if (location) return { lat: location.lat, lng: location.lng };
-    if (editWpt) return { lat: editWpt.latlon?.lat ?? editWpt.lat, lng: editWpt.latlon?.lon ?? editWpt.lon };
+    if (movedLatLng) return movedLatLng;
+    if (editWpt) {
+        const { lat, lon } = getWptLatLon(editWpt);
+
+        return { lat, lng: lon };
+    }
     return null;
 }
 
@@ -178,24 +182,7 @@ const FavoriteLayer = () => {
         const pin = ctx.selectedCreatedLayerRef?.current;
         if (!pin || !map.hasLayer(pin)) return;
 
-        const iconHtml = createPoiIcon({
-            color: preview.color,
-            background: preview.background,
-            icon: ICONS_PREFIX + preview.icon,
-        }).options.html;
-
-        const shape = toShape(preview.background);
-        const color = preview.color?.startsWith('#') ? hexToRgba(preview.color) : (preview.color ?? DEFAULT_WPT_COLOR);
-
-        pin.setIcon(
-            createLayeredPinIcon({
-                shape,
-                color,
-                iconHtml,
-                size: SELECTED_PIN_SIZE,
-                iconSize: SELECTED_ICON_SIZE,
-            })
-        );
+        pin.setIcon(buildPreviewPinIcon(preview));
 
         const el = pin.getElement?.();
         if (el) {
@@ -205,6 +192,29 @@ const FavoriteLayer = () => {
             el.id = `se-add-fav-map-preview--${bg}--${icon}--${color}`;
         }
     }, [ctx.addFavorite?.previewAppearance]);
+
+    // The selected pin stands at the place picked with Change location until the edit is saved or left.
+    useEffect(() => {
+        const movedLatLng = ctx.addFavorite?.movedLatLng;
+        const editWpt = ctx.addFavorite?.editWpt;
+        const pin = ctx.selectedCreatedLayerRef?.current;
+        if (!movedLatLng || !editWpt || !pin || !map.hasLayer(pin)) {
+            return;
+        }
+        const savedLatLng = L.latLng(getAddFavoritePinLatLng({ editWpt }));
+        if (!pin.getLatLng().equals(savedLatLng)) {
+            return;
+        }
+        pin.setLatLng(movedLatLng);
+        hideMarkersUnderPin(map, ctx);
+
+        return () => {
+            if (map.hasLayer(pin) && pin.getLatLng().equals(movedLatLng)) {
+                pin.setLatLng(savedLatLng);
+                hideMarkersUnderPin(map, ctx);
+            }
+        };
+    }, [ctx.addFavorite?.movedLatLng]);
 
     const openGroupId = useMemo(() => {
         const folderName = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
@@ -495,18 +505,15 @@ const FavoriteLayer = () => {
         const existingPin = ctx.selectedCreatedLayerRef?.current;
         if (existingPin && map.hasLayer(existingPin)) {
             const opts = layer.options;
-            const iconHtml = opts.icon?.options?.html ?? '';
-            const shape = toShape(opts.background);
-            const color = opts.color?.startsWith('#') ? hexToRgba(opts.color) : (opts.color ?? DEFAULT_WPT_COLOR);
             existingPin.setIcon(
-                createLayeredPinIcon({
-                    shape,
-                    color,
-                    iconHtml,
-                    size: SELECTED_PIN_SIZE,
-                    iconSize: SELECTED_ICON_SIZE,
+                buildSelectedIcon({
+                    color: opts.color,
+                    background: opts.background,
+                    iconHtml: opts.icon?.options?.html ?? '',
                 })
             );
+            existingPin.setLatLng(layer.getLatLng());
+            existingPin.options.idObj = layer.options.idObj;
         }
 
         const opts = layer.options;

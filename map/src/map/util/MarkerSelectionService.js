@@ -1,4 +1,4 @@
-import { DEFAULT_WPT_COLOR } from '../markers/MarkerOptions';
+import { createPoiIcon, DEFAULT_WPT_COLOR, ICONS_PREFIX } from '../markers/MarkerOptions';
 import {
     createLayeredPinIcon,
     createHoverOutlineIcon,
@@ -76,7 +76,7 @@ export function hideMarkersUnderPin(map, ctx) {
     ctx.selectedHiddenLayersRef.current = hidden;
 }
 
-function buildSelectedIcon(marker, layerOptions = {}) {
+export function buildSelectedIcon(marker, layerOptions = {}) {
     return createLayeredPinIcon({
         shape: toShape(marker.background ?? layerOptions.background),
         color: toColor(marker.color ?? layerOptions.color),
@@ -85,6 +85,12 @@ function buildSelectedIcon(marker, layerOptions = {}) {
         size: SELECTED_PIN_SIZE,
         iconSize: SELECTED_ICON_SIZE,
     });
+}
+
+export function buildPreviewPinIcon({ color, icon, background }) {
+    const iconHtml = createPoiIcon({ color, background, icon: ICONS_PREFIX + icon }).options.html;
+
+    return buildSelectedIcon({ color, background, iconHtml });
 }
 
 // Replaces the icon of an existing marker in-place (used for hover)

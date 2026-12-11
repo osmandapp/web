@@ -25,7 +25,7 @@ selenium tests. The number is what `yarn test 01` matches.
 | `requests.js` | finds the request the app has sent to a given endpoint |
 | `infoFile.js` | reads the `.info` payload the app uploaded (FormData → gunzip → JSON) |
 | `login.js` | renders inside the real `LoginContextProvider` with a Pro session; holds `get-account-info` to switch accounts |
-| `map.js` | an 800×600 Leaflet map that `useMap()` returns; renders a component inside `AppContext` and `MapContext` providers |
+| `map.js` | an 800×600 Leaflet map that `useMap()` returns; renders a component inside `AppContext` and `MapContext` providers; holds the animation frames of a zoom (`holdMapAnimation`, `nextFrame`, `finishFrames`) and sends wheel events |
 | `reactRoot.js` | a React root in the document with `act()` enabled until `unmount()`; used by `login.js` and `map.js` |
 | `setup.js` | jsdom polyfills (`TextEncoder`, `createSVGRect`) and `REACT_APP_*` env |
 
@@ -40,6 +40,8 @@ selenium tests. The number is what `yarn test 01` matches.
 | `context/AppContext$` | `stubs/appContext.js` | the real one pulls in the whole app; only track-type helpers and a context for `AppContext.Provider` are needed |
 | `menu/`, `frame/`, `infoblock/`, `dialogs/`, `map/layers/`… | `stubs/empty.js` | UI layers are not covered by unit tests |
 | `^react-leaflet$` | `stubs/reactLeaflet.js` | ESM; its own file, so a `jest.mock('react-leaflet')` in a suite does not replace `stubs/empty.js` |
+| `^react-router-dom$` | `stubs/reactRouterDom.js` | the map layers read the route outside a router |
+| `^leaflet-spin$`, `^leaflet\.markercluster$` | `stubs/empty.js` | plugins of the poi layer that jsdom does not need |
 | `*.css`, `*.svg`, … | `stubs/style.js`, `stubs/file.js` | static assets |
 
 `stubs/empty.js` is a proxy: any named export of a stubbed module is a `jest.fn()`.
