@@ -76,7 +76,7 @@ export function hideMarkersUnderPin(map, ctx) {
     ctx.selectedHiddenLayersRef.current = hidden;
 }
 
-function buildSelectedIcon(marker, layerOptions = {}) {
+export function buildSelectedIcon(marker, layerOptions = {}) {
     return createLayeredPinIcon({
         shape: toShape(marker.background ?? layerOptions.background),
         color: toColor(marker.color ?? layerOptions.color),

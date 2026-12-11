@@ -80,7 +80,7 @@ export function getVisibleMapPadding(ctx, margin = 0) {
     };
 }
 
-export function calcVisibleCenterPx(map, infoBlockWidthPx) {
+function calcVisibleCenterPx(map, infoBlockWidthPx) {
     const containerSize = map.getSize();
     if (!containerSize?.x || !containerSize?.y) return null;
     const infoColumnWidthPx = Number.isFinite(infoBlockWidthPx) ? infoBlockWidthPx : 0;
@@ -90,6 +90,12 @@ export function calcVisibleCenterPx(map, infoBlockWidthPx) {
         y: TOP_PADDING + (containerSize.y - TOP_PADDING - BOTTOM_PADDING) / 2,
         containerSize,
     };
+}
+
+export function calcVisibleCenterPoint(map, infoBlockWidthPx) {
+    const center = calcVisibleCenterPx(map, infoBlockWidthPx);
+
+    return center ? L.point(center.x, center.y) : map.getSize().divideBy(2);
 }
 
 function centerPercentsForInfoBlockPx(map, infoBlockWidthPx) {
@@ -318,13 +324,16 @@ export default function MapStateLayer() {
             // sigmoid as MapLibre: small deltas zoom linearly, a fast flick is compressed to a level per event
             const scale = 2 / (1 + Math.exp(-Math.abs(value) / pxPerZoom));
             const delta = -Math.sign(value) * (fractionalZoom ? Math.log2(scale) : 1);
-            zoomBy(delta, map.mouseEventToContainerPoint(event));
+            zoomBy(delta, ctx.changeLocation ? visibleCenterPoint() : map.mouseEventToContainerPoint(event));
+        }
+
+        function visibleCenterPoint() {
+            return calcVisibleCenterPoint(map, Number.parseInt(String(ctx.infoBlockWidth), 10));
         }
 
         // the +/- buttons zoom around the center of the map part not covered by the side panel
         function zoomFromButton(delta, options) {
-            const center = calcVisibleCenterPx(map, Number.parseInt(String(ctx.infoBlockWidth), 10));
-            const point = center ? L.point(center.x, center.y) : map.getSize().divideBy(2);
+            const point = visibleCenterPoint();
             if (options?.animate === false) {
                 map.setZoomAround(point, map.getZoom() + delta, options);
             } else {
@@ -359,7 +368,7 @@ export default function MapStateLayer() {
             map.setZoomAround = originalSetZoomAround;
             stopZoom();
         };
-    }, [ctx.infoBlockWidth, fractionalZoom]);
+    }, [ctx.infoBlockWidth, fractionalZoom, !!ctx.changeLocation]);
 
     // Central zoom-to-fit handler driven by useZoomToFit.
     useEffect(() => {

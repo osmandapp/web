@@ -678,6 +678,5 @@
     "login_new_credentials_btn": "Login using new credentials",
     "available_with_vector_maps": "Available with vector maps",
     "change_location": "Change location",
-    "change_location_hint": "Move the map: the point stays in the center.",
-    "change_location_moved": "{{distance}} from the saved location"
+    "change_location_hint": "Move the map: the point stays in the center."
 }

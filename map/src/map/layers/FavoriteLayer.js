@@ -45,8 +45,9 @@ import { MARKER_Z_INDEX_MAIN } from '../util/ZIndexes';
 import { NAVIGATION_OBJECT_TYPE_FAVORITE, passClickToNavigation } from '../../manager/NavigationManager';
 
 function getAddFavoritePinLatLng(addFavorite) {
-    const { location, editWpt } = addFavorite;
+    const { location, editWpt, movedLatLng } = addFavorite;
     if (location) return { lat: location.lat, lng: location.lng };
+    if (movedLatLng) return movedLatLng;
     if (editWpt) return { lat: editWpt.latlon?.lat ?? editWpt.lat, lng: editWpt.latlon?.lon ?? editWpt.lon };
     return null;
 }
@@ -205,6 +206,29 @@ const FavoriteLayer = () => {
             el.id = `se-add-fav-map-preview--${bg}--${icon}--${color}`;
         }
     }, [ctx.addFavorite?.previewAppearance]);
+
+    // The selected pin stands at the place picked with Change location until the edit is saved or left.
+    useEffect(() => {
+        const movedLatLng = ctx.addFavorite?.movedLatLng;
+        const editWpt = ctx.addFavorite?.editWpt;
+        const pin = ctx.selectedCreatedLayerRef?.current;
+        if (!movedLatLng || !editWpt || !pin || !map.hasLayer(pin)) {
+            return;
+        }
+        const savedLatLng = L.latLng(getAddFavoritePinLatLng({ editWpt }));
+        if (!pin.getLatLng().equals(savedLatLng)) {
+            return;
+        }
+        pin.setLatLng(movedLatLng);
+        hideMarkersUnderPin(map, ctx);
+
+        return () => {
+            if (map.hasLayer(pin) && pin.getLatLng().equals(movedLatLng)) {
+                pin.setLatLng(savedLatLng);
+                hideMarkersUnderPin(map, ctx);
+            }
+        };
+    }, [ctx.addFavorite?.movedLatLng]);
 
     const openGroupId = useMemo(() => {
         const folderName = searchParams.get(FAVORITES_URL_PARAM_FOLDER);
@@ -507,6 +531,8 @@ const FavoriteLayer = () => {
                     iconSize: SELECTED_ICON_SIZE,
                 })
             );
+            existingPin.setLatLng(layer.getLatLng());
+            existingPin.options.idObj = layer.options.idObj;
         }
 
         const opts = layer.options;
