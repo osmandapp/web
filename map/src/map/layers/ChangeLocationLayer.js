@@ -8,7 +8,7 @@ import { createPoiIcon, ICONS_PREFIX } from '../markers/MarkerOptions';
 import { MAP_CENTER_ICON_Z_INDEX } from '../util/ZIndexes';
 import styles from '../map.module.css';
 
-const MAX_ROUNDING_PX = 1;
+const ZOOM_ROUNDING_TOLERANCE_PX = 1;
 
 // Edit favorite → Change location: the pin stays in the visible centre, the map moves under it
 export default function ChangeLocationLayer() {
@@ -60,7 +60,7 @@ export default function ChangeLocationLayer() {
             const drift = offset.subtract(lastOffset.multiplyBy(2 ** (map.getZoom() - zoom)));
             const zoomed = map.getZoom() !== zoom;
             zoom = map.getZoom();
-            if (Math.abs(drift.x) > MAX_ROUNDING_PX || Math.abs(drift.y) > MAX_ROUNDING_PX) {
+            if (Math.abs(drift.x) > ZOOM_ROUNDING_TOLERANCE_PX || Math.abs(drift.y) > ZOOM_ROUNDING_TOLERANCE_PX) {
                 point = centerLatLng();
                 ctx.setChangeLocation((prev) =>
                     prev ? { ...prev, center: { lat: point.lat, lng: point.lng } } : prev
