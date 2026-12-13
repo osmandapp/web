@@ -45,6 +45,17 @@ ________________________________
 [Here](https://osmand.net/docs/user/plugins/ski-maps) you can read more about the OsmAnd Ski map view plugin.
 
 ![Ski plugin](@site/static/img/promo/backdrop/skiplugin.png)
+
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', marginBottom: '1.5rem'}}>
+  <iframe
+    src="https://www.youtube.com/embed/0NaFlZ1pBQw"
+    title="Beyond Downhill: Cross-Country Ski Trails in OsmAnd"
+    style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}}
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerPolicy="strict-origin-when-cross-origin"
+    allowFullScreen
+  ></iframe>
+</div>
 _______________________________
 
 
