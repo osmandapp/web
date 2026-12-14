@@ -1,5 +1,5 @@
 import React, { useContext, useEffect, useRef, useState } from 'react';
-import AppContext, { OBJECT_TRACK_ANALYZER } from '../../context/AppContext';
+import AppContext, { isTrackAnalyzer, OBJECT_TRACK_ANALYZER } from '../../context/AppContext';
 import { Marker, GeoJSON, useMap } from 'react-leaflet';
 import MarkerOptions from '../markers/MarkerOptions';
 import { LINE_STRING, getDistance } from '../../util/Utils';
@@ -53,7 +53,7 @@ export default function TrackAnalyzerLayer() {
     }, [geoJsonRef]);
 
     useEffect(() => {
-        if (ctx.trackAnalyzer?.segments) {
+        if (ctx.trackAnalyzer?.segments && isTrackAnalyzer(ctx)) {
             const segmentsMap = ctx.trackAnalyzer.segments;
             const geoJsonFeatures = Object.keys(segmentsMap).flatMap((key) => {
                 const segments = segmentsMap[key];

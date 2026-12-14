@@ -52,7 +52,7 @@ export default function TrackAnalyzerMenu() {
     const [processing, setProcessing] = useState(false);
     const [showProcessing, setShowProcessing] = useState(false);
     const [emptySegResult, setEmptySegResult] = useState(false);
-    const [tracksKey, setTracksKey] = useState(null);
+    const [tracksKey, setTracksKey] = useState(ctx.trackAnalyzer?.tracksKey ?? null);
 
     const [openFiltersDialog, setOpenFiltersDialog] = useState(false);
 
@@ -124,6 +124,7 @@ export default function TrackAnalyzerMenu() {
                 start: startPoint,
                 finish: finishPoint,
                 tracksFolders: tracksFolders,
+                tracksKey,
             });
             return;
         }
@@ -161,7 +162,11 @@ export default function TrackAnalyzerMenu() {
     }, [ctx.listFiles, ctx.currentObjectType]);
 
     useEffect(() => {
+        if (tracksKey === ctx.trackAnalyzer?.tracksKey) {
+            return;
+        }
         clearApiCache(TRACKS_BY_SEGMENT_URL);
+        ctx.setTrackAnalyzer((prev) => (prev ? { ...prev, tracksKey } : prev));
     }, [tracksKey]);
 
     function isAnalysisReady() {
@@ -232,16 +237,19 @@ export default function TrackAnalyzerMenu() {
                 start: startPoint,
                 finish: finishPoint,
                 tracksFolders,
+                tracksKey,
                 segmentsUpdateDate: new Date().getMilliseconds(),
                 segments: analyseResult.segments,
             });
-            ctx.setGlobalGraph((prev) => {
-                return {
-                    ...prev,
-                    show: true,
-                    type: TYPE_ANALYZER,
-                };
-            });
+            if (isTrackAnalyzer(ctx)) {
+                ctx.setGlobalGraph((prev) => {
+                    return {
+                        ...prev,
+                        show: true,
+                        type: TYPE_ANALYZER,
+                    };
+                });
+            }
         } else {
             clearSegmentsFromMap();
         }
