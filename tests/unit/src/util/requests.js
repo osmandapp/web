@@ -12,3 +12,7 @@ export function findRequest(apiMock, endpoint) {
 
     return { url, body, options };
 }
+
+export function findRequests(apiMock, endpoint) {
+    return apiMock.mock.calls.filter(([url]) => url.endsWith(endpoint));
+}
