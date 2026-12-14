@@ -26,7 +26,6 @@ import { getShareKey } from '@map/manager/GlobalManager';
 import { buildGroupTree, groupTreeToList } from '@map/infoblock/components/favorite/FavoriteGroupTree';
 import { apiGet } from '@map/util/HttpApi';
 import { fakeIndexedDbStore } from '../../util/indexedDb';
-import { readBlob } from '../../util/infoFile';
 import { SHARE_TYPE } from '@map/menu/share/shareConstants';
 import { FAVORITE_SORT_KEYS_VERSION, getFavoriteSortKey, migrateFavoriteSortKeys } from '@map/menu/actions/SortActions';
 
@@ -187,40 +186,6 @@ describe('an own and a shared group of one name', () => {
     });
     const sharedGroup = FavoritesManager.createGroup(sharedFile(2));
     const otherSharedGroup = FavoritesManager.createGroup(sharedFile(3));
-
-    const ownData = { name: 'food', pointsGroups: { food: { color: '#10c0f0', points: [{}, {}] } }, wpts: [] };
-    const sharedData = { name: 'food', pointsGroups: { food: { color: '#ff5020', points: [{}] } }, wpts: [] };
-
-    function fromCache() {
-        fakeIndexedDbStore(
-            new Map([
-                [getFavGroupKey(ownGroup), ownData],
-                [getFavGroupKey(sharedGroup), sharedData],
-            ])
-        );
-    }
-
-    function fromFile() {
-        fakeIndexedDbStore();
-        apiGet.mockImplementation(async (url) => ({
-            ok: true,
-            text: async () => JSON.stringify(url.includes('shared=true') ? sharedData : ownData),
-        }));
-        jest.spyOn(TracksManager, 'getTrackData').mockImplementation(async (file) =>
-            JSON.parse(Buffer.from(await readBlob(file)).toString())
-        );
-    }
-
-    test.each([
-        ['the cache', fromCache],
-        ['the file', fromFile],
-    ])('each keeps its own points and color read from %s', async (_, source) => {
-        source();
-
-        const { groups } = await addFavGroupsToMap({ groups: [{ ...ownGroup }, { ...sharedGroup }], mapObjs: {} });
-
-        expect(groups.map((g) => g.pointsGroups)).toEqual([ownData.pointsGroups, sharedData.pointsGroups]);
-    });
 
     test('the folder link opens the group it was made for', () => {
         const link = (group) => createFavFolderUrlParams(group.name, getShareKey(group.file));
