@@ -291,7 +291,7 @@ The **Other** section provides additional profile settings to customize OsmAnd�
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Android only*) – Tap an empty space on the map to hide control buttons and widgets, maximizing map visibility.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Android only*) – Tap an empty space on the map to hide control buttons and widgets, maximizing map visibility. Tap the setting row to choose which system bars are hidden as well: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; off by default) and *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; on by default). Swipe from the edge of the screen to show hidden bars for a moment, and tap the map again to bring everything back. When the status bar is hidden on a device with a camera cutout, the map fills the cutout area. The settings apply to the current profile, and after closing them you can select *<Translate android="true" ids="apply_to_all_profiles"/>*.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*Android only*) – Disable animations in navigation mode for faster screen transitions.
 
