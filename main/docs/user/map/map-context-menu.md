@@ -184,7 +184,7 @@ Beyond the fields listed above, OsmAnd may also show extra descriptive informati
 
 This part contains a part of the description from [Wikipedia article](../plugins/wikipedia.md#wikipedia-article), [Favorite](../personal/favorites.md) or Waypoint description, by tapping you can open the full description.
 
-If the selected place has a Wikipedia article, a short preview is shown in this section. When the full article is not available offline, the *Read on Wikipedia* button appears. Tapping it opens a dialog with options depending on the user’s access: users with a purchased plan can download the regional Wikipedia data or open the article in a browser, while free users can open the article online or proceed to the screen that offers offline access.
+If the selected place has a Wikipedia article, a short preview is shown in this section. When the full article is not available offline, the *Read on Wikipedia* button appears. Tapping it opens a dialog with options depending on the user’s access: users with a purchased plan can download the regional Wikipedia data or open the article in a browser, while free users can open the article online or proceed to the screen that offers offline access. On Android, if the place also has its own description in OpenStreetMap, it is shown below the Wikipedia article. A short description is shown in full, and the *<Translate android="true" ids="context_menu_read_full"/>* button appears only when the text does not fit. Long tap the description to copy its text.
 
 
 ### Alternative Names {#alternative-names}
