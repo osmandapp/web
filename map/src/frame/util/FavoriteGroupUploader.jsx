@@ -1,6 +1,5 @@
 import React, { useContext, useEffect, useState } from 'react';
-import AppContext from '../../context/AppContext';
-import LoginContext from '../../context/LoginContext';
+import AppContext, { OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
 import { cloneTrackObject, useMutator } from '../../util/Utils';
 import TracksManager, { isEmptyTrack, rejectTooLargeFiles } from '../../manager/track/TracksManager';
 import { styled } from '@mui/material/styles';
@@ -12,13 +11,13 @@ import {
     saveFavoriteGroup,
 } from '../../manager/FavoritesManager';
 import ImportFavoriteDialog from '../../dialogs/favorites/ImportFavoriteDialog';
-import ImportAsTrackDialog, { hasPoints } from '../../dialogs/favorites/ImportAsTrackDialog';
+import ImportAsTrackDialog from '../../dialogs/favorites/ImportAsTrackDialog';
 import cloneDeep from 'lodash-es/cloneDeep';
 import { CLOUD_TRACK_ACCEPT } from '../../util/hooks/useCloudGpxImport';
+import { refreshGlobalFiles } from '../../manager/track/SaveTrackManager';
 
 export default function FavoriteGroupUploader({ children }) {
     const ctx = useContext(AppContext);
-    const ltx = useContext(LoginContext);
     const [uploadedFiles, mutateUploadedFiles] = useMutator({});
     const [importFile, setImportFile] = useState(null);
     const [openDialog, setOpenDialog] = useState(false);
@@ -37,8 +36,13 @@ export default function FavoriteGroupUploader({ children }) {
     }
 
     useEffect(() => {
-        for (const file in uploadedFiles) {
-            const track = uploadedFiles[file].track;
+        const fileNames = Object.keys(uploadedFiles);
+        if (fileNames.length === 0) {
+            return;
+        }
+        const saves = [];
+        for (const fileName of fileNames) {
+            const track = uploadedFiles[fileName].track;
             const pointsGroups = track.pointsGroups;
             const hasSeveralGroups = Object.keys(pointsGroups).length > 1;
             for (const group of Object.values(pointsGroups)) {
@@ -48,14 +52,20 @@ export default function FavoriteGroupUploader({ children }) {
                     renameGroup(track, newGroupName, importFile.oldName);
                 }
                 const updatedTrack = hasSeveralGroups ? preparedCurrentFile(track, newGroupName) : track;
-                saveFavoriteGroup(updatedTrack, newGroupName, ctx).then();
+                saves.push(saveFavoriteGroup(updatedTrack, newGroupName, ctx, { refresh: false }));
             }
-            mutateUploadedFiles((o) => delete o[file]);
-            setImportFile(null);
-            ctx.setFavLoading(false);
-            setImportFavoriteGroup(false);
-            break; // process 1 file per 1 render
         }
+        mutateUploadedFiles((o) => fileNames.forEach((fileName) => delete o[fileName]));
+        setImportFile(null);
+        setImportFavoriteGroup(false);
+        Promise.allSettled(saves)
+            .then((saveResults) => {
+                if (saveResults.some((r) => r.value)) {
+                    return refreshGlobalFiles({ ctx, type: OBJECT_TYPE_FAVORITE });
+                }
+            })
+            .catch((e) => console.error('Failed to refresh favorites after import', e))
+            .finally(() => ctx.setFavLoading(false));
     }, [uploadedFiles]);
 
     useEffect(() => {
@@ -83,53 +93,56 @@ export default function FavoriteGroupUploader({ children }) {
         ctx.setFavLoading(true);
         const selected = e.target.files.length === 1;
         const files = rejectTooLargeFiles(Array.from(e.target.files), ctx);
-        if (files.length === 0) {
+        const readResults = await Promise.allSettled(files.map((file) => readFavoriteFile(file, selected)));
+        const readyFiles = readResults.map((r) => r.value).filter((f) => f?.track);
+        if (readyFiles.length > 0) {
+            mutateUploadedFiles((o) => readyFiles.forEach(({ name, track }) => (o[name] = { track, selected })));
+        } else if (!readResults.some((r) => r.value?.importAsTrack)) {
+            // the import-as-track dialog turns the loading off when it closes
             ctx.setFavLoading(false);
-            return;
         }
-        files.forEach((file) => {
-            const reader = new FileReader();
-            reader.addEventListener('load', async () => {
-                const track = await TracksManager.getTrackData(file);
-                if (track) {
-                    if (isEmptyTrack(track, true, false)) {
-                        setOpenImportAsTrackDialog({ track, fileName: file.name });
-                        return;
-                    }
-                    const pointsGroups = track.pointsGroups;
-                    for (const name of Object.keys(pointsGroups)) {
-                        let groupName = name !== DEFAULT_GROUP_NAME_POINTS_GROUPS ? name : DEFAULT_FAV_GROUP_NAME;
-                        if (isFavGroupExists(groupName, ctx.favorites.groups)) {
-                            if (selected) {
-                                setImportFile({
-                                    name: groupName,
-                                    oldName: name ?? DEFAULT_GROUP_NAME_POINTS_GROUPS,
-                                    track: track,
-                                });
-                                setOpenDialog(true);
-                            } else {
-                                ctx.setTrackErrorMsg({
-                                    title: 'Import error',
-                                    msg: `Favorite group ${groupName} already exist`,
-                                });
-                                ctx.setFavLoading(false);
-                            }
-                        } else {
-                            track.name = groupName;
-                            mutateUploadedFiles((o) => (o[file.name] = { track, selected }));
-                        }
-                    }
+    };
+
+    async function readFavoriteFile(file, selected) {
+        const track = await TracksManager.getTrackData(file);
+        if (!track) {
+            ctx.setTrackErrorMsg({
+                title: 'Import error',
+                msg: `Unable to import ${file.name}`,
+            });
+
+            return null;
+        }
+        if (isEmptyTrack(track, true, false)) {
+            setOpenImportAsTrackDialog({ track, fileName: file.name });
+
+            return { importAsTrack: true };
+        }
+        let hasNewGroup = false;
+        for (const name of Object.keys(track.pointsGroups)) {
+            const groupName = name !== DEFAULT_GROUP_NAME_POINTS_GROUPS ? name : DEFAULT_FAV_GROUP_NAME;
+            if (isFavGroupExists(groupName, ctx.favorites.groups)) {
+                if (selected) {
+                    setImportFile({
+                        name: groupName,
+                        oldName: name ?? DEFAULT_GROUP_NAME_POINTS_GROUPS,
+                        track: track,
+                    });
+                    setOpenDialog(true);
                 } else {
                     ctx.setTrackErrorMsg({
                         title: 'Import error',
-                        msg: `Unable to import ${file.name}`,
+                        msg: `Favorite group ${groupName} already exist`,
                     });
                 }
-                ctx.setFavLoading(false);
-            });
-            reader.readAsText(file);
-        });
-    };
+            } else {
+                track.name = groupName;
+                hasNewGroup = true;
+            }
+        }
+
+        return hasNewGroup ? { name: file.name, track } : null;
+    }
 
     const HiddenInput = styled('input')({ display: 'none' });
 

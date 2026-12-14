@@ -420,7 +420,7 @@ export function getOpenedFavFolderUrlParams(searchParams) {
     return name ? createFavFolderUrlParams(name, searchParams.get(FAVORITES_URL_PARAM_SHARE)) : undefined;
 }
 
-export async function saveFavoriteGroup(data, groupName, ctx) {
+export async function saveFavoriteGroup(data, groupName, ctx, { refresh = true } = {}) {
     if (data.pointsGroups[groupName]) {
         groupName = normalizeGroupNameForFile(groupName);
         const resp = await apiPost(`${process.env.REACT_APP_USER_API_SITE}/mapapi/fav/add-group`, data, {
@@ -430,6 +430,9 @@ export async function saveFavoriteGroup(data, groupName, ctx) {
         });
         if (resp.data) {
             const res = resp.data;
+            if (!refresh) {
+                return FavoritesManager.createGroup(res);
+            }
             const refreshed = await refreshGlobalFiles({
                 ctx,
                 currentFileName: groupName,
