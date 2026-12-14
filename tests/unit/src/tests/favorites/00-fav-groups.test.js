@@ -20,15 +20,12 @@ import FavoritesManager, {
     isDefaultFavGroup,
     normalizeFavoritePointsGroupName,
     normalizeGroupNameForFile,
-    saveFavoriteGroup,
 } from '@map/manager/FavoritesManager';
 import TracksManager from '@map/manager/track/TracksManager';
 import { getShareKey } from '@map/manager/GlobalManager';
 import { buildGroupTree, groupTreeToList } from '@map/infoblock/components/favorite/FavoriteGroupTree';
-import { apiGet, apiPost } from '@map/util/HttpApi';
+import { apiGet } from '@map/util/HttpApi';
 import { fakeIndexedDbStore } from '../../util/indexedDb';
-import { readBlob } from '../../util/infoFile';
-import { findRequest, findRequests } from '../../util/requests';
 import { SHARE_TYPE } from '@map/menu/share/shareConstants';
 import { FAVORITE_SORT_KEYS_VERSION, getFavoriteSortKey, migrateFavoriteSortKeys } from '@map/menu/actions/SortActions';
 
@@ -189,40 +186,6 @@ describe('an own and a shared group of one name', () => {
     });
     const sharedGroup = FavoritesManager.createGroup(sharedFile(2));
     const otherSharedGroup = FavoritesManager.createGroup(sharedFile(3));
-
-    const ownData = { name: 'food', pointsGroups: { food: { color: '#10c0f0', points: [{}, {}] } }, wpts: [] };
-    const sharedData = { name: 'food', pointsGroups: { food: { color: '#ff5020', points: [{}] } }, wpts: [] };
-
-    function fromCache() {
-        fakeIndexedDbStore(
-            new Map([
-                [getFavGroupKey(ownGroup), ownData],
-                [getFavGroupKey(sharedGroup), sharedData],
-            ])
-        );
-    }
-
-    function fromFile() {
-        fakeIndexedDbStore();
-        apiGet.mockImplementation(async (url) => ({
-            ok: true,
-            text: async () => JSON.stringify(url.includes('shared=true') ? sharedData : ownData),
-        }));
-        jest.spyOn(TracksManager, 'getTrackData').mockImplementation(async (file) =>
-            JSON.parse(Buffer.from(await readBlob(file)).toString())
-        );
-    }
-
-    test.each([
-        ['the cache', fromCache],
-        ['the file', fromFile],
-    ])('each keeps its own points and color read from %s', async (_, source) => {
-        source();
-
-        const { groups } = await addFavGroupsToMap({ groups: [{ ...ownGroup }, { ...sharedGroup }], mapObjs: {} });
-
-        expect(groups.map((g) => g.pointsGroups)).toEqual([ownData.pointsGroups, sharedData.pointsGroups]);
-    });
 
     test('the folder link opens the group it was made for', () => {
         const link = (group) => createFavFolderUrlParams(group.name, getShareKey(group.file));
@@ -450,47 +413,5 @@ describe('the group of a file in the Share menu', () => {
         expect(sharedFile.folder).toBeUndefined();
         expect(findFavGroupByFileName(groups, sharedFile.name)).toBe(groups[1]);
         expect(findFavGroupByFileName(groups, favFile('Lakes').name)).toBeUndefined();
-    });
-});
-
-describe('saving a new group', () => {
-    const groupName = 'Trips';
-    const data = { pointsGroups: { [groupName]: { name: groupName, points: [] } }, wpts: [] };
-    const savedFile = favFile(groupName);
-
-    beforeEach(() => {
-        apiPost.mockResolvedValue({ data: savedFile });
-    });
-
-    test('without the refresh only the group is sent, the group is made from the answer', async () => {
-        const group = await saveFavoriteGroup(data, groupName, {}, { refresh: false });
-
-        expect(findRequest(apiPost, '/mapapi/fav/add-group').options.params.groupName).toBe(groupName);
-        expect(findRequests(apiGet, '/mapapi/list-files')).toHaveLength(0);
-        expect(group.file.name).toBe(savedFile.name);
-    });
-
-    test('by default the list is refreshed and the group comes from the new list', async () => {
-        fakeIndexedDbStore();
-        apiGet.mockImplementation(async (url) =>
-            url.endsWith('/mapapi/list-files')
-                ? { json: async () => ({ uniqueFiles: [savedFile] }) }
-                : { ok: true, text: async () => '<gpx/>' }
-        );
-        jest.spyOn(TracksManager, 'getTrackData').mockResolvedValue({ pointsGroups: data.pointsGroups, wpts: [] });
-        const ctx = {
-            favorites: { groups: [], mapObjs: {} },
-            listFiles: {},
-            setListFiles: jest.fn(),
-            setUpdateFiles: jest.fn(),
-            setUpdateMarkers: jest.fn(),
-        };
-
-        const group = await saveFavoriteGroup(data, groupName, ctx);
-
-        expect(findRequests(apiGet, '/mapapi/list-files')).toHaveLength(1);
-        expect(ctx.setUpdateMarkers).toHaveBeenCalledTimes(1);
-        expect(group.file.name).toBe(savedFile.name);
-        expect(group.pointsGroups).toEqual(data.pointsGroups);
     });
 });

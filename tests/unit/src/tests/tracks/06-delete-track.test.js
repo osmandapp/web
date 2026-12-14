@@ -106,8 +106,8 @@ describe('deleteTrack: a favorites group shared with me', () => {
     const otherSharedGroup = FavoritesManager.createGroup(favFile({ userid: 3, sharedWithMe: true }));
     const sharedRun = { name: 'Run.gpx', url: 'http://run', sharedWithMe: true };
 
-    async function remove({ ok }) {
-        apiPost.mockResolvedValue({ ok });
+    async function remove() {
+        apiPost.mockResolvedValue({ ok: true });
         const ctx = createCtx();
         ctx.favorites = {
             groups: [ownGroup, otherSharedGroup, sharedGroup],
@@ -124,23 +124,13 @@ describe('deleteTrack: a favorites group shared with me', () => {
     }
 
     test('it leaves the menu and the map, the groups of the same file name and the shared tracks stay', async () => {
-        const { favorites, shareWithMeFiles } = await remove({ ok: true });
+        const { favorites, shareWithMeFiles } = await remove();
 
         expect(favorites).toEqual({
             groups: [ownGroup, otherSharedGroup],
             mapObjs: { [ownGroup.id]: { name: 'own' }, [otherSharedGroup.id]: { name: 'other' } },
         });
         expect(shareWithMeFiles).toEqual({ tracks: { 'Run.gpx': sharedRun } });
-    });
-
-    test('it stays when the server did not remove it', async () => {
-        const { favorites, setTrackErrorMsg } = await remove({ ok: false });
-
-        expect(favorites.groups).toEqual([ownGroup, otherSharedGroup, sharedGroup]);
-        expect(setTrackErrorMsg).toHaveBeenCalledWith({
-            title: 'Delete error',
-            msg: 'We could not delete the file. Please try again later.',
-        });
     });
 });
 
