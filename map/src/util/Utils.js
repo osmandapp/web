@@ -98,6 +98,10 @@ export const getDistance = (lat1, lon1, lat2, lon2) => {
     return 2 * R * 1000 * Math.asin(Math.sqrt(a));
 };
 
+export function formatCoordinates(lat, lon, digits = 6) {
+    return `${Number(lat).toFixed(digits)}, ${Number(lon).toFixed(digits)}`;
+}
+
 export const getBearing = (fromLat, fromLng, toLat, toLng) => {
     const toDeg = (r) => (r * 180) / Math.PI;
     const lat1 = toRadians(fromLat),

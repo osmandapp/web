@@ -22,7 +22,8 @@ The **Configure map** menu is an important item in the OsmAnd *Main Menu*, where
 
 Section **Show**:  
 
-![Configure map android](@site/static/img/map/configure_map_show1_new_andr.png)  ![Configure map android](@site/static/img/map/configure_map_show2_new_andr.png)  
+![Configure map android](@site/static/img/map/configure_map_show1_new_andr.png)  
+![Configure map android](@site/static/img/map/configure_map_show2_new_andr.webp)  
 
 Section **Topography**:  
 
@@ -98,6 +99,7 @@ The **<Translate android="true" ids="configure_map"/>** menu is divided into two
    - [Transport](../map/vector-maps.md#transport) - shows public transport stops.
    - [Tracks](../map/tracks/index.md) - displays imported, planned, or recorded tracks over the map.
    - [Street level imagery](../plugins/mapillary.md#map-layer) - displays points with available street-level imagery.
+   - [Panoramax](../plugins/panoramax.md#map-layer) - displays street-level imagery from Panoramax on the map (Android only).
    - [Travel guides](../plan-route/travel-guides.md) - displays travel guides on the map.
    - [Popular places](../map/popular_places.md) - highlights popular places based on Wikipedia articles and displays them on the map.
    - [OSM editing](../plugins/osm-editing.md#osm-editing-layer) - displays OpenStreetMap edits, notes, and mapping-related helper layers.

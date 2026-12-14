@@ -29,6 +29,7 @@ import { ReactComponent as TimeIcon } from '../../../assets/icons/ic_action_date
 import { ReactComponent as FolderIcon } from '../../../assets/icons/ic_action_folder.svg';
 import { ReactComponent as TrackIcon } from '../../../assets/icons/ic_action_polygom_dark.svg';
 import { ReactComponent as LocationIcon } from '../../../assets/icons/ic_action_coordinates_location.svg';
+import { formatCoordinates } from '../../../util/Utils';
 import { ReactComponent as OsmIcon } from '../../../assets/icons/ic_action_openstreetmap_logo.svg';
 import { ReactComponent as DescriptionIcon } from '../../../assets/icons/ic_action_note_dark.svg';
 import { ReactComponent as InfoIcon } from '../../../assets/icons/ic_action_info_dark.svg';
@@ -491,6 +492,11 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
                 if ((prev?.id === newWpt.id || prev?.pending) && prev?.address) {
                     base.address = prev.address;
                 }
+                // the photos of an MVT preview were asked without its tags
+                if (prev?.id === newWpt.id && !prev?.pending && prev?.photos) {
+                    base.photos = prev.photos;
+                }
+
                 return base;
             });
             setIsAddressAdded(false);
@@ -617,7 +623,9 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
     }, [wpt?.id, wpt?.pending, isAddressAdded]);
 
     useEffect(() => {
-        if (!wpt || !objWithPhotos(wpt) || isPhotosAdded) return;
+        if (!wpt || wpt.photos || !objWithPhotos(wpt) || isPhotosAdded) {
+            return;
+        }
 
         setIsPhotosAdded(true);
         getPhotos(wpt).then((photosData) => {
@@ -626,7 +634,7 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
                 return { ...prev, photos: photosData || [] };
             });
         });
-    }, [wpt?.id]);
+    }, [wpt?.id, isPhotosAdded]);
 
     function getWptType(wpt) {
         return {
@@ -1254,7 +1262,7 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
                                                 baseTag={{
                                                     icon: <LocationIcon />,
                                                     name: t('coordinates'),
-                                                    value: wpt.latlon.lat.toFixed(6) + ', ' + wpt.latlon.lon.toFixed(6),
+                                                    value: formatCoordinates(wpt.latlon.lat, wpt.latlon.lon),
                                                 }}
                                             />
                                         )}

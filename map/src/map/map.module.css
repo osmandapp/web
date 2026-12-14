@@ -155,3 +155,8 @@
 .routeTooltipTitle {
     font-weight: 500;
 }
+
+.changeLocationPin {
+    position: absolute;
+    pointer-events: none;
+}

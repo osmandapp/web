@@ -163,27 +163,83 @@ describe('getWptTags: the tags of a poi', () => {
     });
 
     test('a generic row of the server keeps its local name and its stored value', async () => {
+        // the points of test-resources/ui/25226_custom-tags.gpx (OsmAnd-resources) as the server sends them
+        const appearance = { icon: 'place_town', background: 'circle', color: '#ff4e4eff' };
+        const point = await gpxPointTags(
+            { ...appearance, address: 'Floyd Avenue (The Fan) 907, Richmond' },
+            {
+                'test:country': 'United States',
+                'test:state': 'Virginia',
+                'test:telephone': '(804) 828-0100',
+                'test:postcode': '23284',
+                'test:start_date': 'Thursday, June 8, 2023',
+            }
+        );
+        const allTags = await gpxPointTags(appearance, {
+            my_note: 'yes',
+            'test:status': 'air_conditioning_yes',
+            'test:color': 'red',
+        });
+        const filteredKeys = await gpxPointTags(appearance, {
+            'test:route_id': '1234',
+            'test:content': 'abc',
+            'test:wikipedia': 'en:Richmond, Virginia',
+        });
+
+        expect(shownRows(point)).toEqual({
+            'test:country': ['country', 'United States', true],
+            'test:state': ['state', 'Virginia', true],
+            'test:telephone': ['telephone', '(804) 828-0100', true],
+            'test:postcode': ['postcode', '23284', true],
+            'test:start_date': ['start_date', 'Thursday, June 8, 2023', true],
+        });
+        expect(point['test:telephone'].isPhoneNumber).toBeFalsy();
+        expect(point['test:telephone'].isUrl).toBe(false);
+        expect(shownRows(allTags)).toEqual({
+            my_note: ['my_note', 'yes', true],
+            'test:status': ['status', 'air_conditioning_yes', true],
+            'test:color': ['color', 'red', true],
+        });
+        expect(shownRows(filteredKeys)).toEqual({
+            'test:route_id': ['route_id', '1234', true],
+            'test:content': ['content', 'abc', true],
+            wikipedia: ['wikipedia', 'en:Richmond, Virginia', false],
+        });
+
         apiPost.mockResolvedValueOnce({
             data: [
-                { key: 'test:country', value: 'US', generic: true },
-                { key: 'test:status', value: 'air_conditioning_yes', generic: true },
-                { key: 'test:telephone', value: '+1 804 828 0100', generic: true },
-                { key: 'my_note', value: 'yes', generic: true },
                 { key: 'internet_access:fee', value: 'no' },
                 { key: 'brand', value: 'Blau', lang: 'de' },
             ],
         });
+        const poi = await tagsOf({ 'internet_access:fee': 'no', 'brand:de': 'Blau' });
 
-        const tags = await tagsOf({ 'test:country': 'US' });
+        expect(poi['internet_access:fee'].isRawValue).toBeUndefined();
+        expect(poi.brand.lang).toBe('de');
+        expect(poi.brand.isRawValue).toBeUndefined();
 
-        expect(tags['test:country']).toMatchObject({ textPrefix: 'country', value: 'US', isRawValue: true });
-        expect(tags['test:status']).toMatchObject({ value: 'air_conditioning_yes', isRawValue: true });
-        expect(tags['test:telephone'].isPhoneNumber).toBeFalsy();
-        expect(tags['test:telephone'].isUrl).toBe(false);
-        expect(tags.my_note).toMatchObject({ textPrefix: 'my_note', value: 'yes', isRawValue: true });
-        expect(tags['internet_access:fee'].isRawValue).toBeUndefined();
-        expect(tags.brand.lang).toBe('de');
-        expect(tags.brand.isRawValue).toBeUndefined();
+        async function gpxPointTags(osmandFields, customFields) {
+            apiPost.mockImplementationOnce(async (url, tags) => ({
+                data: Object.keys(customFields)
+                    .filter((key) => key in tags)
+                    .map((key) => ({ key, value: tags[key], generic: true })),
+            }));
+            const { res } = await WptTagsProvider.getWptTags(
+                { ext: { extensions: { ...osmandFields, ...customFields } } },
+                { isWpt: true },
+                CTX
+            );
+
+            return Object.fromEntries(res.map((tag) => [tag.key, tag]));
+        }
+
+        function shownRows(tags) {
+            return Object.fromEntries(
+                Object.values(tags)
+                    .filter((tag) => typeof tag.value === 'string')
+                    .map((tag) => [tag.key, [tag.textPrefix, tag.value, Boolean(tag.isRawValue)]])
+            );
+        }
     });
 
     test('a group of the server keeps the values of its items', async () => {

@@ -9,6 +9,7 @@ import { ReactComponent as CloudIcon } from '../../../assets/icons/ic_action_clo
 import { ReactComponent as DownloadIcon } from '../../../assets/icons/ic_action_gsave_dark.svg';
 import LoginContext from '../../../context/LoginContext';
 import UnavailableActionAlert from '../../../menu/errors/UnavailableActionAlert';
+import { isEmptyTrack } from '../../../manager/track/TracksManager';
 
 export default function LocalTrackActionsButtons({ track }) {
     const ctx = useContext(AppContext);
@@ -29,6 +30,10 @@ export default function LocalTrackActionsButtons({ track }) {
                     action={() => {
                         if (!ltx.isProAccount()) {
                             setOpenUnavailableDialog(true);
+                            return;
+                        }
+                        if (isEmptyTrack(ctx.selectedGpxFile)) {
+                            ctx.setNotification({ text: t('web:none_point_error'), severity: 'warning' });
                             return;
                         }
                         ctx.selectedGpxFile.save = true;

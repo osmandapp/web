@@ -11,3 +11,7 @@
     min-height: 48px !important;
     max-height: 48px !important;
 }
+.subtitleRight {
+    margin-left: auto;
+    pointer-events: auto;
+}

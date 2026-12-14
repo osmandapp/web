@@ -34,7 +34,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-![Search POI list iOS](@site/static/img/search/poi_list_1_ios.png)  
+![Search POI list iOS](@site/static/img/search/poi_list_1_ios.webp)  
 
 </TabItem>
 
@@ -96,6 +96,16 @@ To avoid confusion, sometimes the key or value is surrounded by quotation marks:
 
 ![Search POI list Android](@site/static/img/search/search_sort_by.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Search POI list iOS](@site/static/img/search/search_sort_by_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
 OsmAnd automatically sorts search results by several criteria:
 
 1. **Matching queries** — Results containing exact or partial matches to the words you entered are displayed higher.
@@ -112,34 +122,6 @@ You can also manually change the sorting order of search results using the sorti
 - **Relevance** — Sorts the search results by relevance to the search query.
 - **Nearest** — Sorts the search results by distance, with the closest results shown first.
 
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-OsmAnd automatically sorts search results by several criteria:
-
-1. **Matching queries** — Results containing exact or partial matches to the words you entered are displayed higher.
-
-2. **Relevance** — Objects whose names closely match the search query are usually shown higher in the results.
-
-3. **Object type** — Depending on the query, results may include different types of objects such as cities, streets, addresses, or POIs.
-
-4. **Distance** — When results have similar matching criteria and object types, the results closest to the user's current location are shown first.
-
-5. **Importance** — Well-known landmarks or frequently referenced places may appear higher in the results when they closely match the search query.
-
-***For example***, a search query *post office* will show the nearest post offices first, even if there are other items with similar names at a greater distance.  
-
-***Current limitations:***
-
-- There is no manual setting to change the sorting order of search results.
-- The sorting process is **automatically managed** by OsmAnd, based on the criteria listed above.
-- In cases where search results are too broad, OsmAnd can **limit the displayed results** to those with the highest word match accuracy.
-
-</TabItem>
-
-</Tabs>
-
 
 ### Full Text Search {#full-text-search}
 
@@ -153,7 +135,7 @@ OsmAnd automatically sorts search results by several criteria:
 
 <TabItem value="ios" label="iOS">
 
-![Favorite search iOS](@site/static/img/search/favorite_search_ios.png)  
+![Favorite search iOS](@site/static/img/search/favorite_search_ios.webp)  
 
 </TabItem>
 
@@ -165,11 +147,13 @@ You can find the required location on the map from the list of points that appea
 
 2. As you type, the list displays the results that match your query. The results are sorted as described in the [Sorting Search Results](#sorting-search-results) section.
 
-3. When searching by name on Android, OsmAnd displays POI type chips based on the types represented in the search results. Tap a chip to filter the results by the selected POI type. You can select multiple POI types. Once selected, a chip moves to the first position in the list. Tap a selected chip again to deselect it and return to the full search results.
+3. When searching by name, OsmAnd displays POI type chips based on the types represented in the search results. Tap a chip to filter the results by the selected POI type. You can select multiple POI types. Once selected, a chip moves to the first position in the list. Tap a selected chip again to deselect it and return to the full search results.
 
 4. If you enter a [brand name](../search/search-poi.md#how-to-use), the list will start with results by this name, sorted by closest distance.
 
 5. The search results may also include a [Travel guide article](../plan-route/travel-guides.md#travel-article). Tapping it opens the article directly, rather than showing a location on the map.
+
+If nothing is found, the search results show the *No results for* message with your query and the search radius. Tap *Increase radius* to search in a wider area. If filters are applied to a POI category, tap *Clear filters* to reset them.
 
 :::note TIGER data limitations in address searches
 OsmAnd has integrated [**TIGER data**](../../technical/algorithms/trace-address-search-issues.md#us-address-search-and-tiger-data) into the US maps to provide information about US addresses. TIGER dataset is **range-based** and does not contain precise house numbers, so some addresses may be missing or inaccurate.
@@ -181,9 +165,11 @@ OsmAnd has integrated [**TIGER data**](../../technical/algorithms/trace-address-
 
 ![Spatial Search](@site/static/img/search/spatial_search.webp)
 
-Spatial Search is an experimental search engine that takes into account where objects are located relative to each other, not only how their names match your query. It helps OsmAnd correctly interpret queries that combine several parts, such as a place name and a POI category.
+Spatial Search is a search engine that takes into account where objects are located relative to each other, not only how their names match your query. It helps OsmAnd correctly interpret queries that combine several parts, such as a place name and a POI category.
 
-Spatial Search is disabled by default. To enable it, go to the [OsmAnd Development plugin](../plugins/development.md#internal-algorithms) settings and turn on *Use spatial text search*. When enabled, Spatial Search replaces the standard search engine for POI and address queries.
+Spatial Search is enabled by default and is used for POI and address queries. To use the standard search engine instead, go to the [OsmAnd Development plugin](../plugins/development.md#internal-algorithms) settings and turn off *<Translate android="true" ids="use_spatial_search"/>*.
+
+**Note:** Spatial Search works with maps of the July 2026 edition or newer. If a map of an older edition is downloaded within 100 km of the search location, the standard search engine is used, and a row at the top of the search results offers to update your maps. Tap it to open *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*. After the update, Spatial Search is used from your next query.
 
 With Spatial Search, you can:
 - Search for a POI in a specific place. Enter a category and a place name in one query, for example, Hotel Berlin. The place name is used as the search area, and the category is searched within it.
@@ -192,21 +178,40 @@ With Spatial Search, you can:
 - Use different formats of street names and translated category names in your queries. Categories are found by their names in the app language, in English, in the [map language](../map/vector-maps.md#map-language), and in the main language of the region where you search. For example, with the app in Ukrainian, `schule` in Leipzig finds the School category.
 - Find a category by other words people commonly use for it. For example, `RV park` finds Caravan site.
 - Get faster results when searching by popular POI categories, such as pharmacy, parking, or restaurant.
+- See address results in two lines. The first line shows the house number and street, and the second line shows the city. Tap a street in the results to see a list of its buildings.
+- Find areas, such as administrative boundaries. They appear in the results with the *<Translate android="true" ids="city_type_boundary"/>* type.
+- See Wikipedia articles and addresses with the same name as separate results.
+- Find places by a property that several POI types share, such as a medical speciality. For example, the `Paediatrics` row lists the types that have this speciality (*Hospital, Doctors…*). Tap it to see all places with this speciality, including doctors, clinics, and hospitals.
+- Get a corrected query when a word has a typo. If a word of four or more letters has one missing, extra, wrong, or swapped letter, a row with the corrected query and an orange search icon appears in the results. Tap it to search for the corrected query. For example, `dersden` suggests `dresden`.
 
 While you are typing a word, the search results show matching POI categories as rows and places with matching names. Places of a category appear in the results after you type a word of the category name in full. For example, `ca` shows category rows and matching names, and `cafe` lists cafés.
+
+If the place you are looking for is far from the search location, tap *<Translate android="true" ids="show_more"/>* until all results are shown, then tap *<Translate android="true" ids="increase_search_radius"/>* below the list. You can increase the radius twice, up to 700 km. After that, the button is no longer shown.
 
 **Note:** If a short word matches a very large number of objects in your downloaded maps, it is matched only as a whole word. Type more letters to see results that start with it.
 
 ### Search Around {#search-around}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Search Around](@site/static/img/search/search_around_berlin.webp)
 
-When the map center is more than 50 m from your location and the map does not follow your position, the search runs around the map center, and the search field shows *Search N km away*. When the map center is more than 70 km from your location, a chip with the search area appears next to the sorting chip. The chip shows the selected option. Tap it and choose one of the following in the *Search around* menu:
-- **Map center** — Searches around the current center of the map. This option is selected by default.
-- **My location** — Searches around your current location.
-- **Place name** — Searches around a place you found with [Spatial Search](#spatial-search). For example, enter *Hotel Berlin*, then tap *Hotel near Berlin* at the top of the search results. *Berlin* appears on the chip, and hotels around Berlin are shown. This option is available only when Spatial Search is enabled. 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Favorite search iOS](@site/static/img/search/search_around_ios.webp)  
+
+</TabItem>
+
+</Tabs>
+
+When the map center is more than 50 m from your location and the map does not follow your position, the search runs around the map center. On Android, the search field shows *Search N km away*, and a chip with the search area appears next to the sorting chip when the map center is more than 70 km from your location. On iOS, the chip appears whenever the search runs around the map center. The chip shows the selected option. Tap it and choose one of the following:
+- **Map center** — Searches around the current center of the map. This option is selected by default. On iOS, the option shows the distance from the map center to your location.
+- **My location** (*Android*) / **Near me** (*iOS*) — Searches around your current location.
+- **Place name** — Searches around a place you found with [Spatial Search](#spatial-search). For example, enter *Hotel Berlin*, then tap *Hotel near Berlin* at the top of the search results. *Berlin* appears on the chip, and hotels around Berlin are shown. This option is not available when the standard search engine is used. 
 
 ### Search on the Map {#search-on-the-map}
 
@@ -228,11 +233,14 @@ When the map center is more than 50 m from your location and the map does not fo
 
 OsmAnd allows you to search for points displayed on a map on your device's screen. To do this:
 
-- Use [one of the ways](#how-to-use) to get to the Search tool.
+- Use [one of the ways](#how-to-use) to get to the Search tool. On iOS, Search opens as a side panel, and you can move and zoom the map while it is open.
 - Start typing the name or address into the search box.
-- A box with the *Show on map* button will appear below the search input field. On Android, the *Show on map* Floating Action Button (FAB) appears at the bottom of the search results screen.
-- Tap this button to go to the map.
+- The *Show on map* button appears when the results include at least one street, POI, or other map object. It is a Floating Action Button (FAB) at the bottom of the search results screen. If the results contain only categories, coordinates, Favorites, or search suggestions, the button is hidden.
+- Tap this button to go to the map. The found places are shown on the map. Tap a place to open its [context menu](../map/map-context-menu.md).
 - You can continue typing your query at the top of the screen.
+- To see the found places as a list, tap the *List* button in the search toolbar. The list opens in a panel over the map.
+
+When you return from the map, the previous search screen opens again.
 
 
 ### Search Nearby {#search-nearby}
@@ -254,7 +262,7 @@ You can use the search in the vicinity of a specific location. To do this, selec
 
 <TabItem value="ios" label="iOS">
 
-![Search iOS](@site/static/img/search/street_search_ios.png)  
+![Search iOS](@site/static/img/search/street_search_ios_2.webp)  
 
 </TabItem>
 
@@ -275,13 +283,13 @@ You can use the search in the vicinity of a specific location. To do this, selec
 
 <TabItem value="ios" label="iOS">
 
-![History search](@site/static/img/search/history_search_ios.png)
+![History search](@site/static/img/search/history_search_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-On Android, the **Explore** tab in the Search tool helps you quickly discover places near your current location and access your history. On iOS, the **History** tab allows you to search again for previously found places, addresses, or frequently visited places without entering the query again. For more information, see the [Search Explore](./search-history.md) article.
+The **Explore** tab in the Search tool helps you quickly discover places near your current location and access your history. For more information, see the [Search Explore](./search-history.md) article.
 
 
 ## Search POI {#search-poi}
@@ -296,7 +304,7 @@ On Android, the **Explore** tab in the Search tool helps you quickly discover pl
 
 <TabItem value="ios" label="iOS">
 
-![Search POI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Search POI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 

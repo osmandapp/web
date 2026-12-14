@@ -39,6 +39,22 @@ When you select a favorites folder, the map automatically centers and adjusts th
 
 You can also use the **Focus** button to hide all other favorites and tracks on the map, making it easier to review the selected folder. Turn off Focus mode to restore the visibility of other map objects.
 
+### Sort Favorites {#sort-favorites}
+
+Use the Sort button to change the order of favorite folders in the Favorites list and of favorite points inside a folder. The selected sorting is saved separately for the Favorites list and for each folder.
+
+- *Favorite folders* — Last modified, Name: A – Z, Name: Z – A, Newest date first, Oldest date first.
+- *Favorite points* — Nearest to current location, Nearest to map center, Last modified, Name: A – Z, Name: Z – A.
+
+Each favorite point in the list shows the distance and a direction arrow. They are blue when measured from your current location and orange when measured from the center of the visible map area.
+
+- *Nearest to current location* — sorts points by distance from your current location. If your location is unavailable, for example, when location access is blocked in the browser, the map center is used.
+- *Nearest to map center* — sorts points by distance from the center of the visible map area.
+
+The order is calculated when you open a folder or select a sorting option. When you move the map or your location changes, the distances and arrows are updated, but the order stays the same. To sort the points again from the new position, select the same option again.
+
+![Favorites sorting](@site/static/img/web/favorites_sort.webp) ![Favorites sorting](@site/static/img/web/favorites_sort_map_center.webp)
+
 ### Share {#share}
 
 Selecting **Share** opens the sharing screen, where access to a Favorites folder can be configured. One of the following access modes can be selected:

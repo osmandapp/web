@@ -9,6 +9,7 @@ import actionOpenFavorites from '../../actions/favorites/actionOpenFavorites.mjs
 import actionDeleteFavGroup from '../../actions/favorites/actionDeleteFavGroup.mjs';
 import actionsUploadFavorites from '../../actions/favorites/actionsUploadFavorites.mjs';
 import actionIdleWait from '../../actions/actionIdleWait.mjs';
+import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
 
 export default async function test() {
     await actionOpenMap();
@@ -55,9 +56,7 @@ export default async function test() {
         await clickBy(By.id('se-back-folder-button-favorites'));
         await waitBy(By.id(`se-menu-fav-${shopGroupName}`));
         // --- Test 2: Add from map → type name → open context menu again → add favorite → guard fires → dialog ---
-        await actionOpenContextMenu();
-        await clickBy(By.id('se-add-favorite-action'));
-        await waitBy(By.id('se-add-fav-dialog'));
+        await actionOpenAddFavorite();
         await sendKeysBy(By.id('se-fav-name-input'), 'My New Favorite');
         await actionIdleWait();
         await actionOpenContextMenu();

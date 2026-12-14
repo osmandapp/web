@@ -47,6 +47,8 @@ While your device is connected to *CarPlay*, the map on the app screen is locked
 - [My Location](../widgets/map-buttons.md#my-position-and-zoom). Moves the visible part of the map so that your current location is in the center of the screen.
 - [Zoom](../widgets/map-buttons.md#my-position-and-zoom). Allows you to zoom in and out of the visible part of the map.
 
+To keep the map smooth and responsive during long drives, OsmAnd automatically limits the map frame rate in *CarPlay* to 20 FPS (15 FPS on vehicle screens with a 30 Hz refresh rate). This also applies to the [Multifunction Dashboard](#multifunction-dashboard).
+
 
 ## Required Setup Parameters {#required-setup-parameters}
 
@@ -147,13 +149,15 @@ To build a route to a *POI* in *CarPlay*, follow these steps:
 
 ### Favorites {#favorites}
 
-![CarPlay screen](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![CarPlay screen](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **Favorites** is one of the features of OsmAnd that allows you to make a kind of notes on the map.
 
 - While using **CarPlay**, you cannot add or modify *Favorites*, only use existing ones.
 - The list of [Favorites](../personal/favorites.md#manage-favorites) can be found in the OsmAnd app *Menu → My Places → Favorites*.
 - If you want to use them for navigation, configure everything you need before connecting the device to your vehicle multimedia system.  
+
+The *Favorites* list in *CarPlay* starts with the [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal) point, if it is set. Tap it to build a route home in one step. Below it are the [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified) folder, the *<Translate ios="true" ids="personal_category_name"/>* folder, and then all other folders in alphabetical order.
 
 
 ### Map Markers {#map-markers}

@@ -3,7 +3,7 @@ import AppContext from '../../../context/AppContext';
 
 export const CLOSE_MENU_BUTTON_ID = 'se-close-menu-button';
 
-const ESC_IGNORE_TARGETS = 'input, textarea, [contenteditable="true"]';
+export const ESC_IGNORE_TARGETS = 'input, textarea, [contenteditable="true"]';
 
 // the menu panels stay mounted while hidden, so Esc follows the Close button that is actually visible
 function isCloseMenuButtonVisible() {

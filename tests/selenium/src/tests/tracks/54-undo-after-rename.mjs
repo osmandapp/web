@@ -1,5 +1,5 @@
 import { By } from 'selenium-webdriver';
-import { clickBy, enclose, getOpenTrackName, matchPointsCount, waitBy } from '../../lib.mjs';
+import { clickBy, enclose, getOpenTrackName, matchPointsCount, waitBy, waitByRemoved } from '../../lib.mjs';
 import { driver } from '../../options.mjs';
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import actionFinish from '../../actions/actionFinish.mjs';
@@ -30,7 +30,8 @@ export default async function test() {
     await clickBy(By.id('se-panel-button-undo'));
     await matchPointsCount(2);
     await actionIdleWait();
-    await clickBy(By.id('se-show-menu-planroute'));
+    await clickBy(By.id('se-button-back'));
+    await waitByRemoved(By.id('se-panel-button-undo'));
     await waitBy(By.id(`se-local-track-${name}${SUFFIX}`));
     await enclose(async () => (await driver.findElements(By.id(`se-local-track-${name}`))).length === 0, {
         tag: 'no track under the old name',

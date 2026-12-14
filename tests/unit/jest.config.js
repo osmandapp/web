@@ -48,6 +48,10 @@ module.exports = {
         '^leaflet$': path.join(MAP_DIR, 'node_modules/leaflet/dist/leaflet-src.js'),
         // react-leaflet is ESM and only used by the layer components, the marker selection helpers need plain leaflet
         '^react-leaflet$': `${STUBS}/reactLeaflet.js`,
+        // the map layers read the route and load leaflet plugins that jsdom does not need
+        '^react-router-dom$': `${STUBS}/reactRouterDom.js`,
+        '^leaflet-spin$': `${STUBS}/empty.js`,
+        '^leaflet\\.markercluster$': `${STUBS}/empty.js`,
         // sorting is plain logic that createTrackGroups depends on, keep it real
         'menu/actions/SortActions$': path.join(MAP_DIR, 'src/menu/actions/SortActions.jsx'),
         // the visible-tracks cache is plain localStorage logic used by the managers
@@ -73,6 +77,7 @@ module.exports = {
         'map/util/LayerUtils$': path.join(MAP_DIR, 'src/map/util/LayerUtils.js'),
         // only direct test imports load these layers; other suites keep their UI stubs
         '^@map/map/layers/MapStateLayer$': path.join(MAP_DIR, 'src/map/layers/MapStateLayer.js'),
+        '^@map/map/layers/ChangeLocationLayer$': path.join(MAP_DIR, 'src/map/layers/ChangeLocationLayer.js'),
         '^@map/map/layers/PoiLayer$': path.join(MAP_DIR, 'src/map/layers/PoiLayer.js'),
         '^@map/map/layers/HeightmapLayer$': path.join(MAP_DIR, 'src/map/layers/HeightmapLayer.js'),
         '^@map/map/layers/FavoriteLayer$': path.join(MAP_DIR, 'src/map/layers/FavoriteLayer.js'),

@@ -358,12 +358,15 @@ async function showPointFromTab() {
     await clickBy(By.css("[testid='se-tab-overview']"));
 }
 
-// Back closes the editor and takes the track off the map, the track keeps its points
+// Back closes the editor and leaves the new track on the map, Hide track takes it off, the track keeps its points
 async function closeTrack() {
     const name = await getOpenTrackName();
 
     await clickBy(By.id('se-button-back'));
     await waitByRemoved(By.id('se-panel-button-undo'));
+    await validateTrackLines(name);
+    await clickBy(By.id(`se-plan-route-track-menu-${name}`));
+    await clickBy(By.id('se-plan-route-hide-track'));
     await validateNoTrackLines(name);
 
     await clickBy(By.id('se-local-track-' + name));
@@ -405,11 +408,12 @@ async function addPointsToPlainTrack() {
     await validateLine(EXTENDED_TRACK_POINTS);
     await enclose(async () => (await getTrackDistance()) > lineDistance, { tag: 'distance after the routed segment' });
 
-    // Back leaves the track opened from the list on the map, its switch takes it off, the points are kept
+    // Back leaves the track opened from the list on the map, Hide track takes it off, the points are kept
     await clickBy(By.id('se-button-back'));
     await waitByRemoved(By.id('se-panel-button-undo'));
     await validateTrackLines(PLAIN_TRACK);
-    await clickBy(By.css(`[id="se-local-track-${PLAIN_TRACK}"] .MuiSwitch-root`));
+    await clickBy(By.id(`se-plan-route-track-menu-${PLAIN_TRACK}`));
+    await clickBy(By.id('se-plan-route-hide-track'));
     await validateNoTrackLines(PLAIN_TRACK);
     await clickBy(By.id('se-local-track-' + PLAIN_TRACK));
     await matchPointsCount(3);

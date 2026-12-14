@@ -386,7 +386,7 @@ OsmAnd in *Android Auto* has its own map mode setting, separate from the [map mo
 
 ![Android Auto Map Magnifier](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-*Map magnifier* changes the magnification of the map on the *Android Auto* screen. To change it, go to *Android Auto (OsmAnd) → Setting button → Map magnifier*, select a value, and tap *Apply*. The current value is shown under *Map magnifier* in the settings list.  
+*Map magnifier* changes the magnification of the map on the *Android Auto* screen. To change it, go to *Android Auto (OsmAnd) → Setting button → Map magnifier*, select a value, and tap *Apply*. During navigation, the selected value is applied immediately, and the settings list opens again. The current value is shown under *Map magnifier* in the settings list. 
 
 To learn how magnification affects the map display, see [Map magnifier](../map/vector-maps.md#map-magnifier).
 

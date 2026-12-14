@@ -22,7 +22,7 @@ export function getPhotoUrl({ photo = null, photoTitle = null, size = 320 }) {
         return title;
     }
     if (USE_OSMAND_SERVER) {
-        const hash = md5(title);
+        const hash = md5(decodePhotoTitle(title));
         const hashPrefix = hash.substring(0, 1) + '/' + hash.substring(0, 2);
         return `${OSMAND_WIKI_BASE_URL}${hashPrefix}/${title}?width=${size}`;
     } else {
@@ -41,8 +41,8 @@ export function filterPhotos(photos) {
         })
         .sort((a, b) => a.properties.rowNum - b.properties.rowNum)
         .reduce((acc, photo) => {
-            const uniqueKey = photo.properties.mediaId || photo.properties.imageTitle;
-            if (!acc.find((item) => (item.properties.mediaId || item.properties.imageTitle) === uniqueKey)) {
+            const uniqueKey = getPhotoKey(photo);
+            if (!acc.find((item) => getPhotoKey(item) === uniqueKey)) {
                 photo.properties.imageTitle = photo.properties.imageTitle.replaceAll(' ', '_');
                 acc.push(photo);
             }
@@ -64,16 +64,18 @@ export default function PhotoGallery({ photos }) {
     const { t } = useTranslation();
 
     const [loading, setLoading] = useState(true);
-    const [error, setError] = useState({});
+    const [failedPhotoKeys, setFailedPhotoKeys] = useState([]);
 
-    const filteredPhotos = filterPhotos(photos)?.slice(0, MAX_PHOTOS);
+    const filteredPhotos = filterPhotos(photos)
+        ?.filter((photo) => !failedPhotoKeys.includes(getPhotoKey(photo)))
+        .slice(0, MAX_PHOTOS);
 
     const handleImageLoad = () => {
         setLoading(false);
     };
 
-    const handleImageError = (index) => {
-        setError((prevError) => ({ ...prevError, [index]: true }));
+    const handleImageError = (photo) => {
+        setFailedPhotoKeys((prev) => [...prev, getPhotoKey(photo)]);
     };
 
     const handleOpen = () => ctx.setPhotoGallery(filteredPhotos);
@@ -108,20 +110,18 @@ export default function PhotoGallery({ photos }) {
                             } else {
                                 return (
                                     <Grid item xs={12} sm={6} key={index + photo.properties.mediaId}>
-                                        {!error[index] && (
-                                            <img
-                                                id={`se-photo-${photo.properties.mediaId}`}
-                                                onLoad={handleImageLoad}
-                                                onError={() => handleImageError(index)}
-                                                onClick={() => handleImageClick(index)}
-                                                src={getPhotoUrl({ photo })}
-                                                alt={`Photo ${index + 1}`}
-                                                className={styles.mainPhotoGallery}
-                                                style={{
-                                                    display: loading ? 'none' : 'block',
-                                                }}
-                                            />
-                                        )}
+                                        <img
+                                            id={`se-photo-${photo.properties.mediaId}`}
+                                            onLoad={handleImageLoad}
+                                            onError={() => handleImageError(photo)}
+                                            onClick={() => handleImageClick(index)}
+                                            src={getPhotoUrl({ photo })}
+                                            alt={`Photo ${index + 1}`}
+                                            className={styles.mainPhotoGallery}
+                                            style={{
+                                                display: loading ? 'none' : 'block',
+                                            }}
+                                        />
                                     </Grid>
                                 );
                             }
@@ -143,19 +143,17 @@ export default function PhotoGallery({ photos }) {
                                 } else {
                                     return (
                                         <Grid item xs={6} key={index + 1}>
-                                            {!error[index + 1] && (
-                                                <img
-                                                    onLoad={handleImageLoad}
-                                                    onError={() => handleImageError(index + 1)}
-                                                    onClick={() => handleImageClick(index + 1)}
-                                                    src={getPhotoUrl({ photo })}
-                                                    alt={`Photo ${index + 2}`}
-                                                    className={styles.littlePhotoGallery}
-                                                    style={{
-                                                        display: loading ? 'none' : 'block',
-                                                    }}
-                                                />
-                                            )}
+                                            <img
+                                                onLoad={handleImageLoad}
+                                                onError={() => handleImageError(photo)}
+                                                onClick={() => handleImageClick(index + 1)}
+                                                src={getPhotoUrl({ photo })}
+                                                alt={`Photo ${index + 2}`}
+                                                className={styles.littlePhotoGallery}
+                                                style={{
+                                                    display: loading ? 'none' : 'block',
+                                                }}
+                                            />
                                         </Grid>
                                     );
                                 }
@@ -172,4 +170,17 @@ export default function PhotoGallery({ photos }) {
             )}
         </>
     );
+}
+
+function getPhotoKey(photo) {
+    return photo.properties.mediaId || photo.properties.imageTitle;
+}
+
+// the server sends the name URL-encoded, the mirror folders are hashed by the decoded name
+function decodePhotoTitle(title) {
+    try {
+        return decodeURIComponent(title);
+    } catch {
+        return title;
+    }
 }

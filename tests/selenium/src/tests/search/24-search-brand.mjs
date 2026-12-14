@@ -22,10 +22,11 @@ export default async function test() {
     await waitByRemoved(By.id('se-loading-page'));
     await waitBy(By.id('se-search-results'));
 
-    await waitBy(By.id(`se-search-result-${searchWord1}`));
-    await waitBy(By.id('se-Brand (english)'));
+    // the brand row of an English query shows the local brand name
+    await waitBy(By.id(`se-search-result-${searchWord2}`));
+    await waitBy(By.id('se-Brand'));
 
-    await clickBy(By.id(`se-search-result-${searchWord1}`));
+    await clickBy(By.id(`se-search-result-${searchWord2}`));
     await waitByRemoved(By.id('se-loading-page'));
     await waitBy(By.id('se-search-results'));
 

@@ -525,3 +525,7 @@
     padding-left: 16px;
     gap: 8px;
 }
+
+.changeLocationIcon {
+    color: var(--selected-color);
+}

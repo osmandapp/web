@@ -15,10 +15,6 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Overview {#overview}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 The **Explore** tab in the Search tool helps you discover popular places around you and quickly return to places you have searched for or navigated to before. It contains two sections: [Popular Places Nearby](#popular-places-nearby) and [History](#history-items).
 
 *History* is a record of all searches and navigation destinations that you have entered or searched for in the app over the period of use. This tool allows you to easily find and access previously searched locations, which makes navigation easier and saves your time.
@@ -26,27 +22,10 @@ The **Explore** tab in the Search tool helps you discover popular places around 
 OsmAnd provides several ways to view your history.
 
 - The [Search button](../widgets/map-buttons.md#search) is always displayed on the map, and tapping it will take you to the tool's [general screen](#how-to-use).
-- Go to the main *Menu → Search → Explore tab*.
+- On Android, go to the main *Menu → Search → Explore tab*.
 - When preparing to start a route, tap *Navigation → Set destination → Search field*.
 - Information block in the navigation menu of [route preparation](../navigation/setup/route-navigation.md#navigation-menu) displays a list of recent destination points, which are also part of the search history.
-- Search history is available in [Android Auto](../navigation/auto-car.md#search).
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-*Search History* is a record of all searches and locations that you have entered or searched for in the app over the period of use. This tool allows you to easily find and access previously searched locations, which makes navigation easier and saves your time.
-
-OsmAnd provides several ways to view your search history.  
-
-- The [Search button](../widgets/map-buttons.md#search) is always displayed on the map. Tap it to open the tool's [general screen](#how-to-use), and then select the *History* tab.
-- When preparing to start a route, tap *Navigation → Set destination → Search field*.
-- Information block in the navigation menu of [route preparation](../navigation/setup/route-navigation.md#navigation-menu) displays a list of recent destination points, which are also part of the search history.
-- Search history is available in [CarPlay](../navigation/car-play.md#search).
-
-</TabItem>
-
-</Tabs>
+- Search history is available in [Android Auto](../navigation/auto-car.md#search) and [CarPlay](../navigation/car-play.md#search).
 
 
 ## How to Use {#how-to-use}
@@ -57,41 +36,50 @@ OsmAnd provides several ways to view your search history.
 
 ![Explore search](@site/static/img/search/explore_search_android.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![History search](@site/static/img/search/history_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
 The **Explore** tab opens when you open the Search tool. The Explore tab serves to provide relevant information about places around you and your previous actions.
 
 - *Discover places nearby*. The [Popular Places Nearby](#popular-places-nearby) section shows well-known landmarks and attractions around you, so you can find interesting places without entering a query.
 - *Re-search*. You can use the search history to search again for previously searched places or addresses without having to re-enter the query.
 - *Quick access to frequently visited places*. If you visit certain places frequently, such as your home, work, or favorite places, Search History saves those places, providing quick access to them.
 - *Track previous trips*. The search history can be useful for tracking previous trips and routes. You can track routes you have taken before, or [plan your next route](../plan-route/create-route.md) based on previous ones.
-- *Search for places over a certain period of time*. On the History screen, items sorted by *Recent* are grouped by period: *Today*, *Yesterday*, *Last week*, and then by month. To find a specific item, tap the *History* title at the top of the screen and enter its name.
+- *Search for places over a certain period of time*. On the History screen, items sorted by *Recent* are grouped by period: *Today*, *Yesterday*, *Last week*, and then by month. To find a specific item, on Android, tap the *History* title at the top of the screen and enter its name. On iOS, enter the name, type, or category of the item in the search field at the top of the screen.
 - *Delete entries*. Search History provides the ability to [delete](#delete) previous entries, which can be useful for confidentiality or to keep your history organized.
+
+
+## Popular Places Nearby {#popular-places-nearby}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Popular Places Nearby](@site/static/img/search/popular_places_nearby.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![History search](@site/static/img/search/history_search_ios.png)
-
-The search history serves to provide relevant information about your previous actions.
-
-- *Re-search*. You can use the search history to search again for previously searched places or addresses without having to re-enter the query.
-- *Quick access to frequently visited places*. If you visit certain places frequently, such as your home, work, or favorite places, Search History saves those places, providing quick access to them.  
-- *Track previous trips*. The search history can be useful for tracking previous trips and routes. You can track routes you have taken before, or [plan your next route](../plan-route/create-route.md) based on previous ones.  
-- *Search for places over a certain period of time*. The search history list is already divided into blocks by month.
-- *Delete entries*. Search History provides the ability to [delete](#delete) previous entries, which can be useful for confidentiality or to keep your history organized.
+![History search](@site/static/img/search/popular_places_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
+The **Popular places nearby** section displays well-known landmarks and attractions near your location. Each item may include the name of the place, its category, distance and direction, and a preview image if available.
 
-## Popular Places Nearby {#popular-places-nearby}
+- On Android, the section displays a scrollable list. Tap *Show all* to open the full list or *Show on map* to display these places on the map.
+- On iOS, the section displays 3 places. The section is expanded by default. Tap the section title to collapse or expand it; OsmAnd remembers your choice. Tap *Show all* to open the *Popular places* screen, where you can search the list by name, sort places by *Relevance* or *Nearest*, and tap *Show on map* to display these places on the map.
 
-<InfoAndroidOnly/>
-
-![Popular Places Nearby](@site/static/img/search/popular_places_nearby.webp)
-
-The **Popular places nearby** section displays a scrollable list of well-known landmarks and attractions near your location. Each item may include the name of the place, its category, distance and direction, and a preview image if available. Tap *Show all* to open the full list or *Show on map* to display these places on the map.
+If there is no internet connection, the section displays the *No internet connection* card. Tap *Try again* to reload the list. If there are no places to show, the section displays the list of [Wikipedia maps](../plugins/wikipedia.md) available for download or the *No places available* message.
 
 For more details, see the [Popular Places](../map/popular_places.md#explore-in-search) article.
 
@@ -104,6 +92,16 @@ For more details, see the [Popular Places](../map/popular_places.md#explore-in-s
 
 ![History section](@site/static/img/search/history_section_list.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![History search](@site/static/img/search/history_search.webp)
+
+</TabItem>
+
+</Tabs>
+
 The **History** section of the Explore tab displays up to 25 most recent items. The section is expanded by default. Tap the section title to collapse or expand it; OsmAnd remembers your choice. Tap *View all* to open the full *History* screen.
 
 If both *Search history* and *Navigation history* are turned off, the section displays the *History is turned off* card. Tap *Open History settings* to enable them.
@@ -112,22 +110,7 @@ Each field in the History list contains some of the **information** available to
 
 - An icon that identifies the type or category of the found object.
 - The object name, location, address, or type query. For tracks, information about the distance, number of waypoints, and time is displayed.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![History search](@site/static/img/search/history_search_ios.png)
-
-Each field in the Search History list contains some of the **information** available to the application.
-
-- An icon that identifies the type or category of the found object.
-- The object name, location, address, or type query. For tracks, information about the distance, number of waypoints, and time is displayed.
 - Distance from your current location to the point and direction by compass.
-
-</TabItem>
-
-</Tabs>
 
 
 ### Sort and Filter {#sort-and-filter}
@@ -137,6 +120,16 @@ Each field in the Search History list contains some of the **information** avail
 <TabItem value="android" label="Android">
 
 ![History section](@site/static/img/search/history_section_android.webp) ![History section](@site/static/img/search/history_section_2_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![History section](@site/static/img/search/history_section_ios.webp) ![History section](@site/static/img/search/history_section_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 On the full *History* screen, you can sort and filter your history items using the following options:
 
@@ -150,56 +143,29 @@ On the full *History* screen, you can sort and filter your history items using t
     - *Search* — displays items from your search history.
     - *Navigation* — displays items from your navigation history.
 
-If *Search history* or *Navigation history* is turned off in the History settings, the *Type* filter is not available.
+    If *Search history* or *Navigation history* is turned off in the History settings, the *Type* filter is not available.
 
 3. **Category filters** — filter history items by category. The available category filters depend on the types of items available in your History. For example, you may see categories such as POI, Track, Location, Favorite, or Address. You can select several categories at once.
 
-4. **Settings** — tap the gear icon in the upper-right corner to open the History settings, where you can enable or disable *Search history*, *Navigation history*, and *Map markers history*, back up history as a file, or clear all history.
+4. **Settings** — tap the gear icon in the upper-right corner to open the History settings, where you can enable or disable *Search history*, *Navigation history*, and *Map markers history*, back up history as a file (*Android*) or export it (*iOS*), and clear all history.
 
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-- **Recent Items**. The most recent requests or locations are displayed at the top of the list. This allows quick access to recently used items.
-- **Chronological order**. Items in the Search History list are arranged in chronological order, starting with the oldest or earliest entries and ending with the most recent or latest. Old items gradually move down the list as new entries are added, unless old items in the search history have been used, in which case they will be moved to the top of the list.
-- The list is sorted by month.
-
-</TabItem>
-
-</Tabs>
 
 ### Type of Objects {#type-of-objects}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 The following **types of objects** get into the Search History list:
 
 - **Locations**. This can be an address, business name, route number, coordinates, markers, points of interest, OSM notes, or places you tapped on the map.
-- **Tracks and Waypoints**. The list includes tracks you created, recorded, or downloaded that you used in previous routes, and waypoints if you navigated to them separately.
-- **Favorites and Photos**. Favorite points and photo notes you have opened.
+- **Tracks and Waypoints**. The list includes tracks you created, recorded, or downloaded that you used in previous routes, tracks you opened from Search, and waypoints if you navigated to them separately.
+- **Favorites and Photos**. Favorite points and photo notes (*Android*) you have opened.
 - **Destinations**. Points you have navigated to.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-The following **types of objects** get into the Search History list:
-
-- **Locations**. This can be an address, business name, route number, coordinates, markers, points of interest, OSM notes, or places you tapped on the map.
-- **Tracks and Waypoints**. The list includes tracks you created, recorded, or downloaded that you used in previous routes, and waypoints if you navigated to them separately.
-
-</TabItem>
-
-</Tabs>
+- **POI categories and filters**. Categories and [custom filters](./search-poi.md#custom-poi-filter) you have opened from Search.
 
 
 ## Actions {#actions}
 
 In the Search History tool, you can [delete](#delete) unnecessary queries, all at once or by individual items. You can use History [export](#export-and-share). The Android app provides an additional action of [sharing](#share-android) search items as a [GPX](../../technical/osmand-file-formats/osmand-gpx.md) file.  
 
-You can **disable or enable** the display of the entire search history. In this case, the queries are not deleted from the device. In Android, the switch is located at the top of the [Delete](#delete) screen and in the History settings, which you can open with the gear icon on the [History](#sort-and-filter) screen. In iOS, it is located in *Menu → Settings → OsmAnd Settings → History → Search History*.
+You can **disable or enable** the display of the entire search history. In this case, the queries are not deleted from the device. The switch is located in the History settings, which you can open with the gear icon on the [History](#sort-and-filter) screen or from *Menu → Settings → OsmAnd Settings → History*. On Android, the switch is also located at the top of the [Delete](#delete) screen.
 
 
 ### Delete {#delete}

@@ -126,7 +126,7 @@ The **Download** tab lets you download various map types from OsmAnd servers, re
 ***The downloads tab consists of map groups:***
 
 - **Device memory info**. Visualize the amount of occupied and free space on your device.
-- **Map counter** (***Free version***). Displays how many maps you have left for download.
+- **<Translate android="true" ids="free_version_title"/> banner** (*free version only*). Shows your free region and the *<Translate android="true" ids="get_unlimited_downloads"/>* button. [Read more](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Extra maps](#extra-maps). Displays the map data for the [Custom package](../plugins/custom.md).
 - **Regions**. List by continent and world region: *Africa, Antarctica, Asia, Australia and Oceania, Central America, Europe, North America, Russia, and South America.*
 - [World maps](#world-maps). A list of maps of the entire world: *World altitude correction (Android only)*, *World overview map*, *All world (Weather forecast)*

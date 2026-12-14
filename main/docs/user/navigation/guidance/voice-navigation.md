@@ -127,7 +127,7 @@ In some countries or regions, using speed camera warning applications is illegal
 
 <TabItem value="ios" label="iOS">
 
-![Voice Navigation](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Voice Navigation](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -136,7 +136,9 @@ In some countries or regions, using speed camera warning applications is illegal
 The **Speed limit** option allows OsmAnd to inform you when your current speed exceeds a specified threshold. Data on maximum legal speed limits is sourced from OpenStreetMap.
 
 **Announce when exceeded**  
-*Speed limit tolerance* lets you select an allowable deviation (e.g., -10 km/h to +20 km/h) from the [legal maximum speed limit](https://wiki.openstreetmap.org/wiki/Key:maxspeed) on the current road. When your speed exceeds this tolerance, OsmAnd issues a voice prompt.  
+*Speed limit tolerance* lets you select an allowable deviation from the [legal maximum speed limit](https://wiki.openstreetmap.org/wiki/Key:maxspeed) on the current road using a slider. When your speed exceeds this tolerance, OsmAnd issues a voice prompt.  
+
+The slider range depends on the profile's [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) and is at most -10 km/h to +20 km/h. For slower profiles, such as *<Translate android="true" ids="app_mode_pedestrian" />*, the range is narrower and the value changes in 0.1 steps. The value is shown in the speed units selected for the profile.  
 
 *Rules for activating voice prompts* when the speed limit is exceeded:
 

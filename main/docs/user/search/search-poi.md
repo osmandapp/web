@@ -143,7 +143,7 @@ This place may appear when searching for:
 
 <TabItem value="ios" label="iOS">
 
-![Search POI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Search POI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -161,6 +161,8 @@ How it works:
 - *Characteristic Filters* - After selecting a category, the application shows additional characteristics that can be used to refine the search. For example, for the Restaurants category, you can select filters such as cuisine type (Italian, Chinese, etc.), price range, rating, and parking availability.
 - *Applying Filters* - You select the required values in the filters, and then the application applies these filters to the search results to show only those properties that match the specified characteristics.
 - *Displaying results* - After applying filters, the OsmAnd displays a list with brief information matching the category and characteristics set.
+
+On iOS, the actions *Add custom category*, *Rearrange categories*, and *Delete custom categories* are at the end of the categories list. *Delete custom categories* appears only if you have created custom categories.
 
 <!--
 Benefits:
@@ -197,8 +199,9 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 With the **Filter** function, you can select the necessary characteristics and as a result get a list containing only relevant objects. To use the filter:
 
 - Select the category you are interested in from the category list.
-- On the screen that opens, tap the icon that displays the filter. It is located below the input field, next to the *Sort by* chip on Android and next to *Show on the map* on iOS.
+- On the screen that opens, tap the filter chip below the input field, next to the *Sort by* chip. On iOS, the chip is called *Filters* and shows the number of applied filters.
 - In the filter, select the type of characteristics.
+- To show the results, tap *<Translate android="true" ids="apply_filters"/>* at the bottom of the filter screen on Android, or the checkmark button in the upper-right corner on iOS.
 
 ![Search POI Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -206,6 +209,8 @@ Characteristics are shown in the filter in two ways:
 
 - *Characteristic with one value* — a switch, for example, *Bicycle*. Turn it on to show only the places that have this characteristic.
 - *Characteristic with several values* — a group with the characteristic name as the header. Expand it and select the values you need, for example, *Caravan access* → *Designated*, *Yes*.
+
+Each characteristic shows the number of places with it around the search location, and values are sorted by this number. A group shows up to 5 values with places; tap *Show all* to see the rest. Groups that have no places nearby are collapsed under *Other*.
 
 A filter can consist of quite a number of items, the presence of which depends on the selected category. Each category has a number of filters specific to it, organized in folders by type. There are a total of *21 default categories*. They are listed here:
 
@@ -485,7 +490,7 @@ Another way to **save**:
 
 <TabItem value="ios" label="iOS">
 
-![Custom POI delete iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Custom POI delete iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -496,7 +501,7 @@ From the main screen:
 - Tap the *Magnifying Glass* button in the upper left corner of the device screen to open the *Search* menu.
 - Select the *Categories* tab.
 - Select a saved custom category, and the search results screen appears.
-- Tap the *Filter* icon next to *Show on Map* to open the *Filters* screen.
+- Tap the filter chip next to the *Sort by* chip to open the *Filters* screen.
 - Tap the *three-dot menu*.
 - In the drop-down menu, select **Edit filter**.
 - To save a custom POI search after editing:  
@@ -515,7 +520,7 @@ From the main screen:
 
 <TabItem value="ios" label="iOS">
 
-![Custom POI delete iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Custom POI delete iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -524,7 +529,7 @@ From the main screen:
 You can only delete categories that were created using filters or custom search.
 
 - Go to the [Categories](#poi-search-by-categories) tab and select the required one.
-- In the field next to *Show on Map*, tap the icon representing the *filter*.
+- Tap the filter chip next to the *Sort by* chip.
 - In the *Filters* menu, tap the *three-dot menu* ( &#8285; ) located in the upper right corner of the screen.
 - Select **Delete Filter**.
 - ***You cannot undo the deletion.***

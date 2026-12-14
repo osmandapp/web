@@ -1,15 +1,20 @@
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import actionLogIn from '../../actions/login/actionLogIn.mjs';
 import actionFinish from '../../actions/actionFinish.mjs';
-import actionOpenContextMenu from '../../actions/map/actionOpenContextMenu.mjs';
 import { clickBy, expectSelectedPinAtFavorite, matchTextBy, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
 import { By } from 'selenium-webdriver';
 import actionOpenFavorites from '../../actions/favorites/actionOpenFavorites.mjs';
 import { cleanupCloud } from '../../util.mjs';
 import actionDeleteFavGroup from '../../actions/favorites/actionDeleteFavGroup.mjs';
+import actionSelectDefaultFavColor, {
+    DEFAULT_FAV_COLOR_PART,
+} from '../../actions/favorites/actionSelectDefaultFavColor.mjs';
+import actionSelectLastUsedFavIcon from '../../actions/favorites/actionSelectLastUsedFavIcon.mjs';
+import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
+import actionCloseAddWptPanel from '../../actions/favorites/actionCloseAddWptPanel.mjs';
+import actionCreateFavFolder from '../../actions/favorites/actionCreateFavFolder.mjs';
 
 const PREVIEW_DEFAULT_ICON = 'special_star';
-const PREVIEW_DEFAULT_COLOR_PART = 'eecc22';
 const PREVIEW_DEFAULT_SHAPE = 'circle';
 const PREVIEW_SELECTED_SHAPE = 'octagon';
 
@@ -27,24 +32,19 @@ export default async function test() {
         const idPreviewCircleDefault = favPreviewMarkerId(
             PREVIEW_DEFAULT_SHAPE,
             PREVIEW_DEFAULT_ICON,
-            PREVIEW_DEFAULT_COLOR_PART
+            DEFAULT_FAV_COLOR_PART
         );
 
         // prepare
         await actionOpenFavorites();
 
         // add favorite — cancel once: preview must disappear
-        await actionOpenContextMenu();
-        await clickBy(By.id('se-add-favorite-action'));
-        await waitBy(By.id('se-add-fav-dialog'));
+        await actionOpenAddFavorite();
         await waitBy(By.id(idPreviewCircleDefault));
-        await clickBy(By.id('se-close-add-wpt-panel'));
-        await waitByRemoved(By.id('se-add-fav-dialog'));
+        await actionCloseAddWptPanel();
         await waitByRemoved(By.id(idPreviewCircleDefault));
         // add favorite
-        await actionOpenContextMenu();
-        await clickBy(By.id('se-add-favorite-action'));
-        await waitBy(By.id('se-add-fav-dialog'));
+        await actionOpenAddFavorite();
         await sendKeysBy(By.id('se-fav-name-input'), favoriteName);
         await sendKeysBy(By.id('se-edit-fav-dialog-address'), favoriteAddress);
         // open description panel, type, save and return
@@ -54,29 +54,16 @@ export default async function test() {
         await clickBy(By.id('se-back-description-panel'));
         await waitByRemoved(By.id('se-back-description-panel'));
         // create new favorite group via folder selection panel
-        await clickBy(By.id('se-fav-group-selector'));
-        await waitBy(By.id('se-back-folder-selection-panel'));
-        await clickBy(By.id('se-add-folder-btn'));
-        await waitBy(By.id('se-add-fav-folder-dialog'));
-        await sendKeysBy(By.id('se-add-fav-folder-name-input'), favoriteGroupName);
-        await clickBy(By.id('se-add-fav-folder-save-btn'));
-        await waitByRemoved(By.id('se-add-fav-folder-dialog'));
-        await clickBy(By.id('se-back-folder-selection-panel'));
-        await waitByRemoved(By.id('se-back-folder-selection-panel'));
+        await actionCreateFavFolder(favoriteGroupName);
         // pick a color (palette panel; empty palette → add via color picker)
-        await selectFavoriteColor();
+        await actionSelectDefaultFavColor();
         // open icon selection panel, pick first icon, go back
-        await clickBy(By.id('se-fav-icon-row'));
-        await waitBy(By.id('se-back-icon-selection-panel'));
-        await waitBy(By.id(`se-fav-icon-last-used-${PREVIEW_DEFAULT_ICON}`));
-        await clickBy(By.id(`se-fav-icon-last-used-${PREVIEW_DEFAULT_ICON}`));
-        await clickBy(By.id('se-back-icon-selection-panel'));
-        await waitByRemoved(By.id('se-back-icon-selection-panel'));
+        await actionSelectLastUsedFavIcon(PREVIEW_DEFAULT_ICON);
         await clickBy(By.id('se-favorite-shape-1'));
         const idPreviewComplete = favPreviewMarkerId(
             PREVIEW_SELECTED_SHAPE,
             PREVIEW_DEFAULT_ICON,
-            PREVIEW_DEFAULT_COLOR_PART
+            DEFAULT_FAV_COLOR_PART
         );
         await waitBy(By.id(idPreviewComplete));
         await clickBy(By.id('se-add-fav-btn'));
@@ -117,20 +104,4 @@ export default async function test() {
 function favPreviewMarkerId(background, icon, color) {
     const c = String(color ?? '').replace(/^#/, '');
     return `se-add-fav-map-preview--${background}--${icon}--${c}`;
-}
-
-async function selectFavoriteColor() {
-    await clickBy(By.id('se-fav-color-row'));
-    await waitBy(By.id('se-back-color-selection-panel'));
-    const swatch = await waitBy(By.id(`se-color-item-${PREVIEW_DEFAULT_COLOR_PART}`), { optional: true, idle: true });
-    if (swatch) {
-        await swatch.click();
-    } else {
-        await clickBy(By.id('se-color-add-btn'));
-        await waitBy(By.id('se-color-picker-dialog'));
-        await clickBy(By.id('se-color-picker-apply'));
-        await waitByRemoved(By.id('se-color-picker-dialog'));
-    }
-    await clickBy(By.id('se-back-color-selection-panel'));
-    await waitByRemoved(By.id('se-back-color-selection-panel'));
 }

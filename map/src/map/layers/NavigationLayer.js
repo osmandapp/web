@@ -66,7 +66,7 @@ function moveableMarker(routeObject, map, marker) {
         const moved = Math.abs(endPx.x - startPx.x) + Math.abs(endPx.y - startPx.y);
 
         if (moved > 10) {
-            routeObject.routeAddViaPoint({ ll: marker.getLatLng(), old: startLL });
+            routeObject.routeAddViaPoint({ ll: marker.getLatLng().wrap(), old: startLL });
         }
 
         startPx = null;
@@ -140,7 +140,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
                 event.preventDefault();
             }
 
-            const point = wpt ? navigationObject.fromWpt(wpt, wpt.type) : L.latLng(coords.lat, coords.lng);
+            const point = wpt ? navigationObject.fromWpt(wpt, wpt.type) : coords.wrap();
 
             // remove focus from all inputs
             globalThis.dispatchEvent(new Event('nav-blur'));
@@ -227,7 +227,9 @@ const NavigationLayer = ({ geocodingData, region }) => {
             drag(e) {
                 const marker = e.target;
                 setMarkerIconHtml(marker, getStartPointIconSvg(ICON_STATE_MOVED));
-                if (marker != null) debouncer(() => routeObject.setOption(ROUTE_POINTS_START, marker.getLatLng()));
+                if (marker != null) {
+                    debouncer(() => routeObject.setOption(ROUTE_POINTS_START, marker.getLatLng().wrap()));
+                }
             },
             dragstart(e) {
                 routeObject.onDragStart();
@@ -238,7 +240,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
                 const marker = e.target;
                 if (marker != null) {
                     setMarkerIconHtml(marker, getStartPointIconSvg(ICON_STATE_DEFAULT));
-                    routeObject.setOption(ROUTE_POINTS_START, marker.getLatLng());
+                    routeObject.setOption(ROUTE_POINTS_START, marker.getLatLng().wrap());
                     ctx.setRouteTrackFile(null);
                 }
             },
@@ -262,7 +264,9 @@ const NavigationLayer = ({ geocodingData, region }) => {
             drag(e) {
                 const marker = e.target;
                 setMarkerIconHtml(marker, getDestinationPointIconSvg(ICON_STATE_MOVED));
-                if (marker != null) debouncer(() => routeObject.setOption(ROUTE_POINTS_FINISH, marker.getLatLng()));
+                if (marker != null) {
+                    debouncer(() => routeObject.setOption(ROUTE_POINTS_FINISH, marker.getLatLng().wrap()));
+                }
             },
             dragstart(e) {
                 routeObject.onDragStart();
@@ -273,7 +277,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
                 const marker = e.target;
                 if (marker != null) {
                     setMarkerIconHtml(marker, getDestinationPointIconSvg(ICON_STATE_DEFAULT));
-                    routeObject.setOption(ROUTE_POINTS_FINISH, marker.getLatLng());
+                    routeObject.setOption(ROUTE_POINTS_FINISH, marker.getLatLng().wrap());
                     ctx.setRouteTrackFile(null);
                 }
             },
@@ -297,7 +301,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
             dragend() {
                 const marker = pinPointRef.current;
                 if (marker != null) {
-                    mtx.setPinPoint(marker.getLatLng());
+                    mtx.setPinPoint(marker.getLatLng().wrap());
                     ctx.setRouteTrackFile(null);
                 }
             },
@@ -314,7 +318,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
                 debouncer(() => {
                     if (ind == null) return;
                     const newViaPoints = Object.assign([], viaPoints);
-                    newViaPoints[ind] = marker.getLatLng();
+                    newViaPoints[ind] = marker.getLatLng().wrap();
                     routeObject.setOption(ROUTE_POINTS_VIA, newViaPoints);
                 });
             },
@@ -332,7 +336,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
                     const ind = getMarkerIndex(marker);
                     setMarkerIconHtml(marker, getIntermediatePointIconHtml(ICON_STATE_DEFAULT, ind));
                     const newViaPoints = Object.assign([], viaPoints);
-                    newViaPoints[ind] = marker.getLatLng();
+                    newViaPoints[ind] = marker.getLatLng().wrap();
                     routeObject.setOption(ROUTE_POINTS_VIA, newViaPoints);
                 }
             },

@@ -95,8 +95,8 @@ In the list, there is information about prices of OsmAnd product for the US and 
 | [Access without advertising](#free-and-paid-features) | Ad-free | Ad-free | Ad-free |
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [All Pro Features](#pro-features) | **-** | **-** | ✔ |
-| [Map downloads](../start-with/download-maps.md) |  <details><summary>**5 map downloads** <br /> (map update counts as download):</summary> <br /> - Map download or update is meant only download-update of a country (region) map.<br /> - **World overview map**, **World altitude correction**, **Map fonts** and **Voice prompts** are not counted as 5 possibilities to download.</details> | ✔ | ✔ |
-| [Monthly map updates](../personal/maps-resources.md#updates-menu) |  <details><summary>**Once a month** <br /> (with 2 days delay):</summary> * limited to 5 downloads (map update counts as download) </details> |  ✔ | ✔ |
+| [Map downloads](../start-with/download-maps.md) | <details><summary>**All maps of one region**</summary> - A region is a country, or a state in the USA, Canada, Russia, Brazil, India, China, and Australia. <br/> - The first map you download sets your free region. <br/> - The world overview map and plugin maps, such as contour lines and Wikipedia, are not counted. <br/> - [Read more](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Monthly map updates](../personal/maps-resources.md#updates-menu) | <details><summary>**Once a month** <br /> (with 2 days delay):</summary> Updates of maps already on your device are free.</details> | ✔ | ✔ |
 | [Hourly map updates](../personal/maps-resources.md#live-updates)<br/>Live updates (1 hour delay) - [**](#-map-updates) | **-** | **-**| ✔ |
 | [3D Relief](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Topography data](../plugins/topography.md#overview)<br/>(Contour lines and Terrain) | **-** | ✔ | ✔ |

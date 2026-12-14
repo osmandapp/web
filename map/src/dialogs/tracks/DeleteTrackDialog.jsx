@@ -6,7 +6,7 @@ import AppContext, { isCloudTrack, isLocalTrack } from '../../context/AppContext
 import TracksManager from '../../manager/track/TracksManager';
 import DialogActions from '@mui/material/DialogActions';
 import DialogContentText from '@mui/material/DialogContentText';
-import { deleteTrack } from '../../manager/track/DeleteTrackManager';
+import { closeDeletedTrack, deleteTrack, isDiscardChanges } from '../../manager/track/DeleteTrackManager';
 import LoginContext from '../../context/LoginContext';
 
 export default function DeleteTrackDialog({
@@ -39,15 +39,11 @@ export default function DeleteTrackDialog({
 
     function cleanContextMenu() {
         setDialogOpen(false);
-        if (setShowInfoBlock) {
-            setShowInfoBlock(false);
-        }
         if (setOpenActions) {
             setOpenActions(false);
         }
         // close TrackContextMenu
-        ctx.setSelectedGpxFile({});
-        ctx.setCurrentObjectType(null);
+        closeDeletedTrack(ctx, setShowInfoBlock);
     }
 
     function getName() {
@@ -59,7 +55,7 @@ export default function DeleteTrackDialog({
         }
     }
 
-    const discard = !!ctx.createTrack?.cloudAutoSave;
+    const discard = isDiscardChanges(ctx);
 
     const Description = () => {
         if (shared) {

@@ -78,7 +78,7 @@ async function checkPlanRouteTrack(track) {
     await checkOwnPoints('Plan route track', track.points);
 
     await clickBy(By.id('se-panel-button-delete-track'));
-    await clickBy(By.id('se-delete-track-dialog'));
+    await clickBy(By.id('se-delete-local-track-submit'));
     await waitByRemoved(By.id('se-panel-button-delete-track'));
     await waitByRemoved(By.id(`se-local-track-${TRACK}`));
 }

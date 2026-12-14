@@ -128,7 +128,7 @@ export default function LocationInfoLine({ wpt = null, track = null }) {
             );
         }
         if (wpt?.address !== ADDRESS_NOT_FOUND) {
-            return <CircularProgress className={wptStyles.locationInfoLoader} size={19} />;
+            return <CircularProgress id="se-wpt-address-loader" className={wptStyles.locationInfoLoader} size={19} />;
         }
         return null;
     }

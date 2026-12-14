@@ -6,6 +6,7 @@ import actionFinish from '../../actions/actionFinish.mjs';
 import setView from '../../actions/setView.mjs';
 import actionOpenContextMenu from '../../actions/map/actionOpenContextMenu.mjs';
 import { driver } from '../../options.mjs';
+import actionOpenAddFavorite from '../../actions/favorites/actionOpenAddFavorite.mjs';
 
 export default async function test() {
     await actionOpenMap();
@@ -25,9 +26,7 @@ export default async function test() {
     await clickBy(By.id('se-show-menu-planroute'));
 
     // Add favorite
-    await actionOpenContextMenu();
-    await clickBy(By.id('se-add-favorite-action'));
-    await waitBy(By.id('se-add-fav-dialog'));
+    await actionOpenAddFavorite();
     await clickBy(By.id('se-close-add-wpt-panel'));
 
     // Direction from/to

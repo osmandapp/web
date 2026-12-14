@@ -6,13 +6,22 @@ import { useTranslation } from 'react-i18next';
 import { getAddressByLatLon } from '../../wpt/WptDetails';
 import styles from '../wptEditPanel.module.css';
 
-export default function FavoriteAddress({ favoriteAddress, setFavoriteAddress, onAutoFill, widthDialog, latLon }) {
+export default function FavoriteAddress({
+    favoriteAddress,
+    setFavoriteAddress,
+    onAutoFill,
+    widthDialog,
+    latLon,
+    searchOnOpen = true,
+}) {
     const { t } = useTranslation();
 
     const [searching, setSearching] = useState(false);
 
     useEffect(() => {
-        if (!latLon?.lat || !latLon?.lon || favoriteAddress) return;
+        if (!searchOnOpen || !latLon?.lat || !latLon?.lon || favoriteAddress) {
+            return;
+        }
         searchAddress();
     }, [latLon]);
 

@@ -15,12 +15,14 @@ import { navigationObject } from '../../store/navigationObject/navigationObject'
 import { apiGet } from '../../util/HttpApi';
 import { parseCoordinates } from '../analyzer/util/PointsManager';
 import { getMapCenter } from '../../map/layers/MapStateLayer';
+import { formatCoordinates } from '../../util/Utils';
 
 export function formatLatLon(pnt) {
     if (!pnt) {
         return '';
     }
-    return pnt.lat.toFixed(5) + ', ' + pnt.lng.toFixed(5);
+
+    return formatCoordinates(pnt.lat, pnt.lng, 5);
 }
 
 async function getValidatedLatLon(value, centrePoint) {

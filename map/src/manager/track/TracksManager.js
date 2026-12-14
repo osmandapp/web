@@ -26,7 +26,7 @@ import { TRACKS_KEY } from '../../util/hooks/menu/useRecentDataSaver';
 import { compressFileToBlob, compressJSONToBlob } from '../../util/GzipCompression';
 import { findInfoFile } from './TrackAppearanceManager';
 import i18n from '../../i18n';
-import { PROFILE_GAP, withGap } from './TrackOperations';
+import { isWaitingForRouter, PROFILE_GAP, withGap } from './TrackOperations';
 
 export const GPX_FILE_TYPE = 'GPX';
 export const GPX_FILE_EXT = '.gpx';
@@ -484,6 +484,9 @@ export function addDistanceToPoints(points) {
                         }
                     }
                 }
+            } else if (isWaitingForRouter(points, ind)) {
+                const prevPoint = points[ind - 1];
+                point.dist = Utils.getDistance(point.lat, point.lng, prevPoint.lat, prevPoint.lng);
             }
 
             distanceTotal += point.dist;
@@ -1613,7 +1616,7 @@ export async function openTrackOnMap({
         }
         if (!track) {
             if (setError) {
-                setError('Something went wrong!');
+                setError(i18n.t('web:something_went_wrong'));
             } else {
                 ctx.setTrackErrorMsg({
                     title: i18n.t('web:open_error_title'),
@@ -1651,7 +1654,7 @@ export async function openTrackOnMap({
             }
         } else {
             if (setError) {
-                setError('Empty track is not supported!');
+                setError(i18n.t('web:empty_track_not_supported'));
             }
         }
     }

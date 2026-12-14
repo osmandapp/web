@@ -38,6 +38,12 @@ Currently, the curated database includes approximately **50,000 to 150,000 top-r
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+![Popular places](@site/static/img/map/popular_places/popular_places.webp) ![Popular places](@site/static/img/map/popular_places/popular_places_1.webp)
+
+</TabItem>
+
 </Tabs>
 
 
@@ -62,13 +68,13 @@ There are two main ways to access this feature:
 
 - **Free version**  
   Access via [Search](#explore-in-search) to explore nearby places in list view.  
-  *<Translate android="true" ids="android_button_seq"/> only*. Go to: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
+  Go to: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>* 
   
-  This Explore list shows popularity-ranked Wikipedia/Wikidata places near you and works online. It displays up to 50 places. Because Explore/Wikipedia results are rating-ranked, the ordering in these results may differ from regular POI search.
+  This Explore list shows popularity-ranked Wikipedia/Wikidata places near you and works online. On Android, it displays up to 50 places. Because Explore/Wikipedia results are rating-ranked, the ordering in these results may differ from regular POI search.
 
 - **Paid versions** *(Maps+ and OsmAnd Pro)*  
   Enable the visual overlay in the [Configure Map](#enable-layer).  
-  *<Translate android="true" ids="android_button_seq"/> & IOS*. Go to: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
+  Go to: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
 
   In this mode, popular POIs appear directly on the map with thumbnail previews and Wikipedia content.
 
@@ -76,8 +82,6 @@ There are two main ways to access this feature:
 
 
 ## Explore in Search {#explore-in-search}
-
-<InfoAndroidOnly/>
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -89,9 +93,17 @@ Go to: *<Translate android="true" ids="map_widget_search,shared_string_explore,p
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+Go to: *<Translate ios="true" ids="shared_string_search,shared_string_explore,popular_places_nearby"/>*
+
+![Explore Mode iOS](@site/static/img/search/history_search_new_ios.webp) ![Explore Mode iOS](@site/static/img/search/popular_places_ios.webp)
+
+</TabItem>
+
 </Tabs>
 
-The **<Translate android="true" ids="popular_places_nearby"/>** section displays a scrollable list of top-rated landmarks near your current location. Each item includes:
+The **<Translate android="true" ids="popular_places_nearby"/>** section displays top-rated landmarks near your current location. Each item includes:
 
 - Name of the place.
 - Short description.
@@ -99,13 +111,15 @@ The **<Translate android="true" ids="popular_places_nearby"/>** section displays
 - Distance and direction.
 - Thumbnail image (if available).
 
-Tap **Show All** to view the full list, or **Show on Map** to display all listed POIs on the map.
+On Android, the section displays a scrollable list. Tap **Show All** to view the full list, or **Show on Map** to display all listed POIs on the map.
+
+On iOS, the section displays 3 places. Tap *Show all* to open the *Popular places* screen. There you can search the list by name, sort places by *Relevance* or *Nearest*, and tap *Show on map* to display the places on the map. Cards on this screen also show the address, opening hours, and a description.
 
 Tapping any place opens the [POI context menu](./map-context-menu.md), where you can preview photos and access related [Wikipedia content](../plugins/wikipedia.md).
 
 :::tip
 The search-based Explore Mode works **online only** in the free version.  
-To use it **offline**, you need a [Maps+ or OsmAnd Pro](../purchases/android.md) subscription and downloaded [Wikipedia maps](../plugins/wikipedia.md).
+To use it **offline**, you need a [Maps+ or OsmAnd Pro](../purchases/index.md) subscription and downloaded [Wikipedia maps](../plugins/wikipedia.md).
 :::
 
 
@@ -175,7 +189,7 @@ Tapping a POI on the map opens the [POI context menu](./map-context-menu.md), wh
 
 </Tabs>
 
-This is a section within the [POI context menu](./map-context-menu.md) that displays a photo preview of the selected Popular Place (Wikipedia) and photos linked to the POI in OpenStreetMap. A photo from the POI's [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) tag is shown first, even when the [Mapillary plugin](../plugins/mapillary.md) is disabled. On Android, photos from the [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) tag come next, so the order is Mapillary, Panoramax, Wikimedia. You can scroll horizontally to browse through the available photos, or tap any image to open it in [full screen mode](#gallery).
+This is a section within the [POI context menu](./map-context-menu.md) that displays a photo preview of the selected Popular Place (Wikipedia) and photos linked to the POI in OpenStreetMap. A photo from the POI's [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) tag is shown first, even when the [Mapillary plugin](../plugins/mapillary.md) is disabled. On Android, photos from the [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) tag come next, so the order is Mapillary, Panoramax, Wikimedia. If the `panoramax` tag lists several photos, each of them is shown. You can scroll horizontally to browse through the available photos, or tap any image to open it in [full screen mode](#gallery).
 
 Images viewed online are automatically cached for offline access. Cached photos display a small offline badge in the corner. The preview grid adapts to the screen size on iPadOS and macOS, ensuring comfortable image layout on larger displays. OsmAnd also avoids triggering repeated network requests when the Online Photos section is closed, and cancels previous requests when switching quickly between different POIs.
 
@@ -209,12 +223,12 @@ You can also perform the following actions on each photo:
   Share the selected image using any compatible app installed on your device (e.g., messaging, email, or social media). The shared content includes the image and its source link (if available).
 
 - **Details**  
-    Open a detailed view showing metadata about the image, including: *Description (full text)*, *Name*, *Date added*, *Author*, *License*, *Source*, and *Direct link*. On Android, Mapillary photos show *Author*, *Added* (the capture date), *Source*, *License*, and a *Link* to the photo page on [Mapillary](https://www.mapillary.com/).
+  Open a detailed view showing metadata about the image, including: *Description (full text)*, *Name*, *Date added*, *Author*, *License*, *Source*, and *Direct link*. On Android, Mapillary and Panoramax photos show *Author*, *Added* (the capture date), *Source*, *License*, and a *Link* to the photo page on [Mapillary](https://www.mapillary.com/) or [Panoramax](https://panoramax.xyz/). Panoramax 360° photos are shown flat in OsmAnd. To rotate them, open the photo page with the *Link*.
 
   **Note:** The description language depends on the display language of the application. If the description in the selected language is not available, OsmAnd shows the English version or the first available translation.
 
 - **Open in browser**  
-  Launch the image’s source page (usually on [Wikimedia Commons](https://commons.wikimedia.org/), or the photo viewer page for Mapillary photos) in your default browser. This allows you to view the full image, licensing information, and related content.
+  Launch the image’s source page (usually on [Wikimedia Commons](https://commons.wikimedia.org/), or the photo viewer page for Mapillary and Panoramax photos) in your default browser. This allows you to view the full image, licensing information, and related content.
 
 - **Download**  
   Save the image to your device’s storage. The downloaded image can be found in your device’s default Downloads folder and accessed offline.
