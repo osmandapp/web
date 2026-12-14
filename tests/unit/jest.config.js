@@ -87,6 +87,8 @@ module.exports = {
             MAP_DIR,
             'src/infoblock/components/tabs/WaypointsTab.jsx'
         ),
+        // the favorites import reads the picked files and saves their groups; only its direct test import loads it
+        '^@map/frame/util/FavoriteGroupUploader$': path.join(MAP_DIR, 'src/frame/util/FavoriteGroupUploader.jsx'),
         // which segments a profile change routes again is plain logic over the polylines of the track
         '/TrackLayerProvider$': path.join(MAP_DIR, 'src/map/util/TrackLayerProvider.js'),
         // a dragged point and a point dropped from the line change the points and the polylines of the track
