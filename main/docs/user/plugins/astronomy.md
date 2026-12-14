@@ -329,7 +329,7 @@ This section controls the main display modes of the Star map.
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Switches between a celestial path view (2D), which shows the sky as a projected dome with object paths, and a globe-style sky view (3D) representing the celestial sphere.
 - **<Translate android="true" ids="shared_string_map"/>**. Enables an additional Earth map view displayed below the Star map, allowing you to relate celestial objects to your real geographic surroundings.
-- **<Translate android="true" ids="red_filter"/>**. Applies a red color filter to the entire screen to reduce light pollution and preserve night vision during dark-sky observations.
+- **<Translate android="true" ids="red_filter"/>**. Applies a red color filter to the entire screen to reduce light pollution and preserve night vision during dark-sky observations. On Android, the status bar and navigation bar are hidden while the filter is on, except in Search. Swipe from the edge of the screen to show them for a moment.
 
 ### Visible Objects {#visible-objects}
 
