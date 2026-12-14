@@ -72,7 +72,7 @@ export function getFilesForUpdateDetails(files, setUpdateFiles) {
 }
 
 /**
- * Loads and sets shared files (tracks and favorites) from other users.
+ * Loads shared files (tracks and favorites) from other users and sets the tracks.
  * Returns array of favorite files marked as shared.
  */
 export async function loadShareFiles(setShareWithMeFiles) {
@@ -86,7 +86,6 @@ export async function loadShareFiles(setShareWithMeFiles) {
     setShareWithMeFiles((prev) => ({
         ...prev,
         tracks: preparedTracks,
-        favorites: favorites?.uniqueFiles ?? [],
     }));
 
     return (favorites?.uniqueFiles ?? []).map((f) => {

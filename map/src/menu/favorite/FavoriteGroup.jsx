@@ -1,7 +1,12 @@
 import { ListItemIcon, ListItemText, MenuItem, Typography } from '@mui/material';
 import React, { useContext, useEffect, useRef, useState } from 'react';
-import AppContext, { FAVORITES_URL_PARAM_FOLDER, OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
-import FavoritesManager, { FAVORITE_FILE_TYPE, getFavPointsGroupKey, getSize } from '../../manager/FavoritesManager';
+import AppContext, { OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
+import FavoritesManager, {
+    FAVORITE_FILE_TYPE,
+    createFavFolderUrlParams,
+    getFavPointsGroupKey,
+    getSize,
+} from '../../manager/FavoritesManager';
 import styles from '../trackfavmenu.module.css';
 import ActionsMenu from '../actions/ActionsMenu';
 import { ReactComponent as FolderIcon } from '../../assets/icons/ic_action_folder.svg';
@@ -17,8 +22,7 @@ import ThreeDotsButton from '../../frame/components/btns/ThreeDotsButton';
 import { SHARE_TYPE } from '../share/shareConstants';
 import { fmt } from '../../util/dateFmt';
 import { useNavigate } from 'react-router-dom';
-import { createUrlParams } from '../../util/Utils';
-import { FAVORITES_URL, liveHash, MAIN_URL_WITH_SLASH } from '../../manager/GlobalManager';
+import { FAVORITES_URL, getShareKey, liveHash, MAIN_URL_WITH_SLASH } from '../../manager/GlobalManager';
 import { useZoomToFit } from '../../util/hooks/map/useZoomToFit';
 import { useProcessDownload } from '../../util/hooks/menu/useProcessDownload';
 
@@ -64,7 +68,7 @@ export default function FavoriteGroup({ index, group, smartf = null, showDivider
                         navigate(
                             {
                                 pathname: MAIN_URL_WITH_SLASH + FAVORITES_URL,
-                                search: createUrlParams({ [FAVORITES_URL_PARAM_FOLDER]: group.name }),
+                                search: createFavFolderUrlParams(group.name, getShareKey(group.file)),
                                 hash: liveHash(),
                             },
                             { preventScrollReset: true }

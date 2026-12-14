@@ -15,7 +15,7 @@ import { ReactComponent as LongDurationIcon } from '../../assets/icons/ic_action
 import { ReactComponent as ShortDurationIcon } from '../../assets/icons/ic_action_sort_duration_short_to_long.svg';
 import styles from '../trackfavmenu.module.css';
 import AppContext from '../../context/AppContext';
-import FavoritesManager, { DEFAULT_FAV_GROUP_NAME } from '../../manager/FavoritesManager';
+import { DEFAULT_FAV_GROUP_NAME } from '../../manager/FavoritesManager';
 import i18n from '../../i18n';
 import ActionItem from '../components/ActionItem';
 import { TRAVEL_CUSTOM_GROUP } from '../components/buttons/SortFilesButton';
@@ -335,12 +335,7 @@ const SortActions = forwardRef(
                 return trackGroup.subfolders;
             } else if (favoriteGroup) {
                 if (smartf?.type === SHARE_TYPE) {
-                    let groups = [];
-                    ctx.shareWithMeFiles.favorites.forEach((file) => {
-                        const favGroup = FavoritesManager.createGroup(file);
-                        groups.push(favGroup);
-                    });
-                    return groups;
+                    return smartf.files;
                 }
                 return ctx.favorites.groups;
             }

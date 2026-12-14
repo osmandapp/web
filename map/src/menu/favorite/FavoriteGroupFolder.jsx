@@ -78,10 +78,13 @@ export default function FavoriteGroupFolder({ folder, smartf = null, onClose = n
 
     const groupItems = useMemo(() => {
         const items = [];
+        if (!isSharedWithMeBaseFolder) {
+            return items;
+        }
         let groups = null;
         if (sortGroups && sortGroups.length > 0) {
-            groups = sortGroups;
-        } else if (isSharedWithMeBaseFolder && smartf.files?.length > 0) {
+            groups = sortGroups.filter((g) => smartf.files.some((f) => f.id === g.id));
+        } else if (smartf.files?.length > 0) {
             groups = byTime(smartf.files, true, true);
         }
         if (groups) {
@@ -99,7 +102,7 @@ export default function FavoriteGroupFolder({ folder, smartf = null, onClose = n
             });
         }
         return items;
-    }, [smartf, sortGroups]);
+    }, [smartf, sortGroups, isSharedWithMeBaseFolder]);
 
     useEffect(() => {
         if (!isSharedWithMeBaseFolder) return;
@@ -107,7 +110,7 @@ export default function FavoriteGroupFolder({ folder, smartf = null, onClose = n
         if (method) {
             doSort({ method, setSortGroups, groups: smartf.files, favoriteGroup: DEFAULT_FAV_GROUP_NAME });
         }
-    }, [smartf, ctx.selectedSort?.favorites]);
+    }, [smartf, ctx.selectedSort?.favorites, isSharedWithMeBaseFolder]);
 
     useEffect(() => {
         if (ctx.openedPopper) return;

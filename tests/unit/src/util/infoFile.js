@@ -2,7 +2,7 @@ import { gunzipSync } from 'node:zlib';
 import { findRequest } from './requests';
 
 /** jsdom Blob has no arrayBuffer() */
-function readBlob(blob) {
+export function readBlob(blob) {
     return new Promise((resolve, reject) => {
         const reader = new FileReader();
         reader.onload = () => resolve(reader.result);

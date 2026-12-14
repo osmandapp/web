@@ -6,23 +6,28 @@ import AppContext, {
     OBJECT_TYPE_WEATHER,
     isTrack,
     isCloudTrack,
+    isShareTrack,
     isTravelTrack,
     isTrackAnalyzer,
     OBJECT_TYPE_STOP,
     OBJECT_TYPE_TRAVEL,
     TRAVEL_ROUTE_ID_PARAM,
-    FAVORITES_URL_PARAM_FOLDER,
 } from '../../context/AppContext';
 import TravelContext from '../../context/TravelContext';
 import React, { useState, useContext, useEffect, useCallback } from 'react';
 import TrackTabList, { TRACK_TAB_IDS } from './tabs/TrackTabList';
 import TrackContextMenu from './track/TrackContextMenu';
 import isEmpty from 'lodash-es/isEmpty';
-import { hasSegmentTurns, findGroupByName } from '../../manager/track/TracksManager';
+import { hasSegmentTurns, findGroupByName, createTrackInfoUrl, isSameTrack } from '../../manager/track/TracksManager';
+import { closeTrack } from '../../manager/track/DeleteTrackManager';
 import {
+    createInfoMenuUrl,
     FAVORITES_URL,
     FAVOURITES,
-    INFO_MENU_URL,
+    getFileStorage,
+    getShareKey,
+    getTrackSmartf,
+    GPX,
     MAIN_URL_WITH_SLASH,
     MENU_INFO_CLOSE_SIZE,
     MENU_INFO_OPEN_SIZE,
@@ -39,7 +44,7 @@ import ShareFileMenu from '../../menu/share/ShareFileMenu';
 import ShareFile from '../../menu/share/ShareFile';
 import WptEditPanel from './favorite/WptEditPanel';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { createUrlParams, encodeString } from '../../util/Utils';
+import { encodeString } from '../../util/Utils';
 import LoginContext from '../../context/LoginContext';
 import MapContext from '../../context/MapContext';
 import { useUpdateQueryParam } from '../../util/hooks/menu/useUpdateQueryParam';
@@ -75,6 +80,7 @@ export default function InformationBlock({
     const [openShareFileMenu, setOpenShareFileMenu] = useState(false);
     const [openShareFileItem, setOpenShareFileItem] = useState(false);
     const [trackName, setTrackName] = useState(null);
+    const [trackShareKey, setTrackShareKey] = useState(null);
     const [trackType, setTrackType] = useState(null);
     const [closeShareMenu, setCloseShareMenu] = useState(false);
 
@@ -131,17 +137,13 @@ export default function InformationBlock({
             if (showTrackContextMenu && trackName) {
                 navigate(
                     {
-                        pathname:
-                            MAIN_URL_WITH_SLASH +
-                            TRACKS_URL +
-                            INFO_MENU_URL +
-                            encodeURIComponent(encodeString(trackName)),
+                        pathname: createTrackInfoUrl(trackName, trackShareKey),
                         hash: window.location.hash,
                     },
                     { replace: true }
                 );
             } else {
-                setTrackName(null);
+                setUrlTrack(null);
                 navigate(MAIN_URL_WITH_SLASH + trackType);
             }
         }
@@ -162,7 +164,7 @@ export default function InformationBlock({
             ctx.setTrackRange(null);
             setHistoryClears((count) => count + 1);
             if (!ctx.currentObjectType) {
-                setTrackName(null);
+                setUrlTrack(null);
                 hideTrackFromMapIfNotVisible(ctx.selectedGpxFile);
                 if (!isEmpty(ctx.selectedGpxFile)) {
                     ctx.setSelectedGpxFile({});
@@ -191,20 +193,19 @@ export default function InformationBlock({
         if (trackName && !ctx.shareFile) {
             navigate(
                 {
-                    pathname:
-                        MAIN_URL_WITH_SLASH + TRACKS_URL + INFO_MENU_URL + encodeURIComponent(encodeString(trackName)),
+                    pathname: createTrackInfoUrl(trackName, trackShareKey),
                     hash: window.location.hash,
                 },
                 { replace: true }
             );
         }
-    }, [trackName]);
+    }, [trackName, trackShareKey]);
 
     // a renamed track keeps its menu open, so the URL follows its new name
     useEffect(() => {
         const name = ctx.selectedGpxFile?.name;
         if (trackName && name && name !== trackName && !ctx.shareFile && isCloudTrack(ctx)) {
-            setTrackName(name);
+            setUrlTrack(name);
         }
     }, [ctx.selectedGpxFile?.name]);
 
@@ -220,11 +221,11 @@ export default function InformationBlock({
             const favGroup = ctx.selectedGpxFile.nameGroup;
             const fullName =
                 encodeURIComponent(encodeString(favGroup)) + '/' + encodeURIComponent(encodeString(favName));
-            const folder = ctx.selectedGpxFile.openedFolder;
+            const shareKey = getShareKey(ctx.selectedGpxFile.file);
             navigate(
                 {
-                    pathname: MAIN_URL_WITH_SLASH + FAVORITES_URL + INFO_MENU_URL + fullName,
-                    search: folder ? createUrlParams({ [FAVORITES_URL_PARAM_FOLDER]: folder }) : undefined,
+                    pathname: createInfoMenuUrl(FAVORITES_URL, fullName, shareKey),
+                    search: ctx.selectedGpxFile.openedFolderUrlParams,
                     hash: globalThis.location.hash,
                 },
                 { replace: true }
@@ -267,9 +268,9 @@ export default function InformationBlock({
                 } else if (showTrackContextMenu) {
                     // finally assume that default selectedGpxFile is a track
                     tObj = new TrackTabList().create(ctx, setShowInfoBlock);
-                    if (isCloudTrack(ctx)) {
+                    if (isCloudTrack(ctx) || isShareTrack(ctx)) {
                         // set track identification for URL
-                        setTrackName(ctx.selectedGpxFile.name);
+                        setUrlTrack(ctx.selectedGpxFile.name, getShareKey(ctx.selectedGpxFile));
                         setTrackType(TRACKS_URL);
                         setOpenWptDetails(false);
                     }
@@ -304,20 +305,12 @@ export default function InformationBlock({
             }
             const name = ctx.shareFile.mainFile.name;
             const typeUrl = ctx.shareFile.mainFile.type === FAVOURITES ? FAVORITES_URL : TRACKS_URL;
-            setTrackName(name);
+            setUrlTrack(name);
             setTrackType(typeUrl);
 
-            navigate(
-                MAIN_URL_WITH_SLASH +
-                    typeUrl +
-                    INFO_MENU_URL +
-                    encodeURIComponent(encodeString(name)) +
-                    '/' +
-                    SHARE_MENU_URL,
-                {
-                    replace: true,
-                }
-            );
+            navigate(createInfoMenuUrl(typeUrl, encodeURIComponent(encodeString(name)) + '/' + SHARE_MENU_URL), {
+                replace: true,
+            });
         } else {
             setOpenShareFileMenu(false);
         }
@@ -342,29 +335,24 @@ export default function InformationBlock({
         }
     }, [openWptTab]);
 
+    function setUrlTrack(name, shareKey = null) {
+        setTrackName(name);
+        setTrackShareKey(shareKey);
+    }
+
     function hideTrackFromMapIfNotVisible(track) {
         if (!isEmpty(track) && !isVisibleTrack(track)) {
-            if (!isEmpty(ctx.gpxFiles) && ctx.gpxFiles[track.name]) {
-                ctx.mutateGpxFiles((o) => (o[track.name].url = null));
-            }
-            // remove share file from visible tracks
-            if (ctx.shareWithMeFiles?.tracks[track.name]) {
-                ctx.setShareWithMeFiles({
-                    ...ctx.shareWithMeFiles,
-                    tracks: {
-                        ...ctx.shareWithMeFiles.tracks,
-                        [track.name]: {
-                            ...ctx.shareWithMeFiles.tracks[track.name],
-                            url: null,
-                        },
-                    },
-                });
+            const smartf = getTrackSmartf(track);
+            const file = getFileStorage({ ctx, smartf, type: GPX })?.[track.name];
+            // take the track off the map, own or shared
+            if (file) {
+                closeTrack(ctx, file, smartf);
             }
         }
     }
 
     function clearStateIfObjChange() {
-        if (prevTrack && prevTrack.name !== ctx.selectedGpxFile.name) {
+        if (prevTrack && !isSameTrack(prevTrack, ctx.selectedGpxFile)) {
             setHistoryClears((count) => count + 1);
         }
     }
@@ -401,7 +389,7 @@ export default function InformationBlock({
         }
         if (ctx.selectedGpxFile.mapObj) {
             closeMapObjectMenu();
-        } else if (isCloudTrack(ctx)) {
+        } else if (isCloudTrack(ctx) || isShareTrack(ctx)) {
             closeCloudTrack({ fromSearch: isTrackFromSearch(ctx) });
         } else if (isLocalTrack(ctx)) {
             if (!isEmpty(ctx.selectedGpxFile)) {
@@ -419,8 +407,10 @@ export default function InformationBlock({
 
     function closeMapObjectMenu() {
         ctx.setCloseMapObj(true);
-        if (!isEmpty(ctx.gpxFiles) && ctx.gpxFiles[ctx.selectedGpxFile.name]) {
-            ctx.mutateGpxFiles((o) => (o[ctx.selectedGpxFile.name].mapObj = null));
+        const smartf = getTrackSmartf(ctx.selectedGpxFile);
+        const file = getFileStorage({ ctx, smartf, type: GPX })?.[ctx.selectedGpxFile.name];
+        if (file) {
+            file.mapObj = null;
         }
     }
 
@@ -442,7 +432,7 @@ export default function InformationBlock({
         // If openGroups is empty (e.g. track was opened directly from Garmin last-sync menu),
         // rebuild the full folder stack from the track name so the back button navigates
         // correctly through each parent folder (openGroups acts as a stack — pop() goes up one level).
-        if (!ctx.openGroups || ctx.openGroups.length === 0) {
+        if (!isShareTrack(ctx) && (!ctx.openGroups || ctx.openGroups.length === 0)) {
             const fileName = ctx.selectedGpxFile?.name;
             if (fileName) {
                 const folderParts = fileName.split('/').slice(0, -1);
@@ -460,7 +450,7 @@ export default function InformationBlock({
         if (!isEmpty(ctx.selectedGpxFile)) {
             ctx.setSelectedGpxFile({});
         }
-        setTrackName(null);
+        setUrlTrack(null);
         setSavePrevState(true);
         ctx.setSelectedCloudTrackObj(null);
 

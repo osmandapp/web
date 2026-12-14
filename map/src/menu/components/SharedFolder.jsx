@@ -37,7 +37,7 @@ export default function SharedFolder({ subtype, files, onOpenFolder = null }) {
     function openFiles() {
         if (subtype === 'favorite') {
             if (onOpenFolder) {
-                onOpenFolder({ files: Object.values(files), type: SHARE_TYPE });
+                onOpenFolder();
             }
         } else if (subtype === 'track') {
             ctx.setOpenGroups((prevState) => [...prevState, { files: Object.values(files), type: SHARE_TYPE }]);

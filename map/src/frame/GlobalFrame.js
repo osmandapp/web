@@ -37,6 +37,7 @@ import {
     filterSmartFolders,
     TRACK_VISIBLE_FLAG,
     FIT_BOUNDS_EXTRA_PADDING,
+    isSameTrack,
 } from '../manager/track/TracksManager';
 import { addCloseTracksToRecently, VISIBLE_SHARE_MARKER } from '../menu/visibletracks/VisibleTracks';
 import PhotosModal from '../menu/search/explore/PhotosModal';
@@ -292,15 +293,15 @@ const GlobalFrame = () => {
         const mergedVisFiles = {
             old: [
                 ...newVisFiles.old.filter(
-                    (track) => !ctx.visibleTracks?.old.some((existing) => existing.name === track.name)
+                    (track) => !ctx.visibleTracks?.old.some((existing) => isSameTrack(existing, track))
                 ),
                 ...(ctx.visibleTracks?.old.filter(
-                    (track) => !newVisFiles.new.some((newTrack) => newTrack.name === track.name)
+                    (track) => !newVisFiles.new.some((newTrack) => isSameTrack(newTrack, track))
                 ) || []),
             ],
             new: [
                 ...newVisFiles.new.filter(
-                    (track) => !ctx.visibleTracks?.new.some((existing) => existing.name === track.name)
+                    (track) => !ctx.visibleTracks?.new.some((existing) => isSameTrack(existing, track))
                 ),
                 ...(ctx.visibleTracks?.new || []),
             ],
@@ -319,8 +320,10 @@ const GlobalFrame = () => {
 
         let oldFiles = [];
         savedVisible.old.forEach((name) => {
-            const fileName = name.startsWith(prefix) ? name.slice(prefix.length) : name;
-            const file = files[fileName];
+            if (!name.startsWith(prefix)) {
+                return;
+            }
+            const file = files[name.slice(prefix.length)];
             if (file && !file.delete) {
                 oldFiles.push(file);
             }

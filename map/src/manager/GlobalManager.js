@@ -91,6 +91,18 @@ export function getUniqFileId(file) {
     return `_id_${file.name}_${file.userid}`;
 }
 
+export function getShareKey(file) {
+    return file?.details?.shareKey ?? null;
+}
+
+export function createInfoMenuUrl(menuUrl, path, shareKey = null) {
+    return MAIN_URL_WITH_SLASH + menuUrl + INFO_MENU_URL + path + (shareKey ? `/${shareKey}` : '');
+}
+
+export function getTrackSmartf(file) {
+    return file?.sharedWithMe ? { type: SHARE_TYPE } : null;
+}
+
 export function getFileStorage({ ctx, smartf, type }) {
     if (type === GPX) {
         return smartf?.type === SHARE_TYPE ? ctx.shareWithMeFiles?.tracks : ctx.gpxFiles;

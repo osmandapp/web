@@ -164,7 +164,7 @@ const App = () => {
                                         element: <TracksMenu />,
                                         children: [
                                             {
-                                                path: INFO_MENU_URL + ':filename',
+                                                path: INFO_MENU_URL + ':filename/:trackshare?',
                                                 element: <InformationBlock />,
                                                 children: [{ path: SHARE_MENU_URL, element: <ShareFileMenu /> }],
                                             },
@@ -176,7 +176,7 @@ const App = () => {
                                         element: <FavoritesMenu />,
                                         children: [
                                             {
-                                                path: INFO_MENU_URL + ':favgroup/:favname',
+                                                path: INFO_MENU_URL + ':favgroup/:favname/:favshare?',
                                                 element: <InformationBlock />,
                                             },
                                             {

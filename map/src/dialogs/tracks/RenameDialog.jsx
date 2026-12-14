@@ -5,7 +5,13 @@ import { Button, LinearProgress, TextField, Dialog } from '@mui/material';
 import DialogActions from '@mui/material/DialogActions';
 import React, { useContext, useState } from 'react';
 import AppContext from '../../context/AppContext';
-import { DEFAULT_GROUP_NAME, findGroupByName, GPX_FILE_EXT, prepareName } from '../../manager/track/TracksManager';
+import {
+    DEFAULT_GROUP_NAME,
+    findGroupByName,
+    GPX_FILE_EXT,
+    isSameTrack,
+    prepareName,
+} from '../../manager/track/TracksManager';
 import { renameFolder, renameLocalTrack, renameTrack, sanitizedTrackName } from '../../manager/track/SaveTrackManager';
 import { renameSmartFolder } from '../../manager/SmartFoldersManager';
 import { sanitizedFileName } from '../../util/Utils';
@@ -190,8 +196,8 @@ async function performRenameCloud(ctx, track, rawNewName, groupByTrack) {
     const folder = groupByTrack.fullName === DEFAULT_GROUP_NAME ? '' : groupByTrack.fullName + '/';
     const newFileName = folder + rawNewName + GPX_FILE_EXT;
     const renamed = await renameTrack(track.name, folder, rawNewName, ctx);
-    if (renamed && ctx.selectedGpxFile?.name === track.name) {
-        ctx.setSelectedGpxFile((prev) => ({ ...prev, name: newFileName }));
+    if (renamed) {
+        ctx.setSelectedGpxFile((prev) => (isSameTrack(track, prev) ? { ...prev, name: newFileName } : prev));
     }
 }
 
