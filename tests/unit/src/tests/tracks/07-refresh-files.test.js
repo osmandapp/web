@@ -151,6 +151,27 @@ describe('refreshGlobalFiles: the file is already in the list', () => {
         const nested = findGroupByName(ctx.tracksGroups, 'Folder/Nested');
         expect(nested.groupFiles.find((f) => f.name === 'Folder/Nested/Other.gpx').updatetimems).toBe(1000);
     });
+
+    test('the new version is queued for an update of its details, as a new file', async () => {
+        const ctx = ctxWithGroups();
+
+        await refreshGlobalFiles({ ctx, currentFileName: 'Folder/Nested/Track.gpx' });
+
+        expect(ctx.setUpdateFiles).toHaveBeenCalledWith([
+            { name: 'Folder/Nested/Track.gpx', type: 'GPX', isError: false },
+        ]);
+    });
+
+    test('an error in the details of the old version is not sent for the new version', async () => {
+        const ctx = ctxWithGroups();
+        ctx.listFiles.uniqueFiles[0].details = { error: 'corrupted', updatetime: 'time' };
+
+        await refreshGlobalFiles({ ctx, currentFileName: 'Folder/Nested/Track.gpx' });
+
+        expect(ctx.setUpdateFiles).toHaveBeenCalledWith([
+            { name: 'Folder/Nested/Track.gpx', type: 'GPX', isError: false },
+        ]);
+    });
 });
 
 describe('refreshGlobalFiles: rename', () => {

@@ -447,6 +447,9 @@ export async function refreshGlobalFiles({
                 ...prev,
                 uniqueFiles: prev.uniqueFiles?.map((file) => withUpdatetimems(file, currentFileName, updatetimems)),
             }));
+            // the new version gets its details and track tiles from refresh-list-files, as a new file does
+            const savedFile = ctx.listFiles.uniqueFiles.find((f) => f.name === currentFileName);
+            getFilesForUpdateDetails([{ ...savedFile, details: { update: true } }], ctx.setUpdateFiles);
         }
     }
 }
