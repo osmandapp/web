@@ -39,7 +39,7 @@ export const products = [
         name: 'Start',
         icon: <StartIcon />,
         shortFeaturesList: [
-            'web:feature_7_map_downloads',
+            'web:feature_limited_map_downloads',
             'web:feature_offline_navigation',
             'web:feature_settings_favorites_sync',
         ],
