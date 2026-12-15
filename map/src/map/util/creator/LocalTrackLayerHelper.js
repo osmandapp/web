@@ -76,11 +76,6 @@ export function updateLayers({ map, ctx, localLayers, ctxTrack, points, wpts, tr
             if (layer.options?.type === LOCAL_TRACKS_LAYERS_ID) {
                 map.removeLayer(layer);
             }
-            const innerLayers = layer._layers;
-            // cleanup empty layers
-            if (innerLayers !== undefined && isEmpty(innerLayers)) {
-                map.removeLayer(layer);
-            }
         });
         trackLayers.eachLayer((layer) => {
             trackLayers.removeLayer(layer); // cleanup sub-layers

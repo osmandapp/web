@@ -136,7 +136,7 @@ export default function TrackAnalyzerMenu() {
                     start: startPoint,
                     finish: finishPoint,
                     segments: null,
-                    segmentsUpdateDate: new Date().getMilliseconds(),
+                    segmentsUpdateDate: Date.now(),
                 });
                 return;
             }
@@ -238,7 +238,7 @@ export default function TrackAnalyzerMenu() {
                 finish: finishPoint,
                 tracksFolders,
                 tracksKey,
-                segmentsUpdateDate: new Date().getMilliseconds(),
+                segmentsUpdateDate: Date.now(),
                 segments: analyseResult.segments,
             });
             if (isTrackAnalyzer(ctx)) {
@@ -260,7 +260,7 @@ export default function TrackAnalyzerMenu() {
 
         ctx.setTrackAnalyzer({
             ...ctx.trackAnalyzer,
-            segmentsUpdateDate: new Date().getMilliseconds(),
+            segmentsUpdateDate: Date.now(),
             segments: null,
         });
         setSegmentsResult(null);
