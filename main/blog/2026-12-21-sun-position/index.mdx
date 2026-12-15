@@ -1,0 +1,103 @@
+---
+slug: sun-position
+title: "Sun Position in OsmAnd — See Any Day's Light on the 3D Map"
+authors: 
+ - tina 
+tags: [marketing,map,android]
+unlisted: true
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+import AndroidStore from '@site/src/components/buttons/AndroidStore.mdx';
+import AppleStore from '@site/src/components/buttons/AppleStore.mdx';
+import LinksTelegram from '@site/src/components/_linksTelegram.mdx';
+import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
+import Translate from '@site/src/components/Translate.js';
+import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.mdx';
+import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
+
+December 21 is the day the sun gives the least. In Oslo, it rises after nine, sets before half past three, and at noon it climbs only seven degrees above the horizon. A lamppost at that hour casts a shadow more than eight times its own height. Still, Oslo is lucky.
+
+About 120 kilometers to the west, in a narrow valley in Telemark, lies the town of Rjukan. From late September to mid-March, direct sunlight never reaches its streets. The mountains to the south are too tall, and the winter sun travels too low to climb over them. And yet, on the shortest day of the year, people in Rjukan can stand in the sunshine in their town square. The light comes from three mirrors placed high on the mountainside above the town.
+
+It's the story of a town that refused to give up on the sun. It's also a good reason to look at a feature that shows how sunlight falls on any place, on any date. [Sun position](https://osmand.net/docs/user/plugins/topography#sun-position) in OsmAnd puts the real sun above the 3D map: the sun as it is right now, the sun on a day you choose, or a sun you place exactly where you want it.
+
+![Rjukan in the winter shadow](./img/rjukan_gausta.webp)
+
+{/*truncate*/}
+
+Photo by [Bengt-Inge Larsson](https://commons.wikimedia.org/wiki/User:BIL) on [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rjukan_from_Gausta_20190316.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+
+## The Same Valley on the 3D Map
+
+Rjukan's winter is easy to describe and hard to imagine. This is where Sun position helps. With [3D Relief](https://osmand.net/docs/user/plugins/topography#3d-relief) turned on and the date set to December 21 at local noon, OsmAnd places the sun exactly where it stands over Rjukan that day: due south, seven degrees above the horizon. The valley turns flat and dim. Hardly any slope catches direct light, and the whole landscape sinks into the same even shade.
+
+Switch the date to March 21, keep the same time of day, and the picture changes completely. The sun has climbed to thirty degrees. The slopes facing it turn bright, the slopes facing away fall into deep shade, and the mountains around the town suddenly have shape again. Two dates, one valley, and the whole story of Rjukan fits into two screenshots.
+
+|| |
+|:--------|:---------|
+|![Rjukan on December 21](./img/rjukan_december.webp)| ![Rjukan on March 21](./img/rjukan_march.webp) |
+
+
+## One Sun, Two Ways In
+
+In OsmAnd for Android, Sun position can be opened from two places, depending on what's on the map. In the [3D buildings](https://osmand.net/docs/user/plugins/topography#3d-buildings) settings, it sits next to the [Shadows](https://osmand.net/docs/user/plugins/topography#performance) switch, so it's right at hand when the question is about streets, courtyards, and how far a building's shadow reaches. In the 3D Relief settings, it shares the screen with [Vertical exaggeration](https://osmand.net/docs/user/plugins/topography#vertical-exaggeration) and Terrain shadows, ready for mountains and valleys. Both lead to the same panel and the same sun, so a date chosen for the buildings also lights the relief, and the other way around.
+
+The panel offers three modes.
+
+**Live** shows the sun as it is now, above the center of the map. Move the map from Oslo to Rjukan, and the sun moves with it. It also updates every minute, so the evening light really does fade on the screen as the day ends.
+
+**Date** lets you choose any day and time. This is the mode for planning and for curiosity: when will the sun reach a cabin in a valley, how high will it stand above a campsite in October, what will a mountain trail look like on a summer morning. The panel shows the sun's azimuth and altitude, so you can see the exact numbers behind the picture.
+
+**Manual** sets the sun's direction and height by hand. It's handy when the goal is simply the clearest view of the relief, a shadow at a perfect angle, or a screenshot that looks good.
+
+|| |
+|:--------|:---------|
+|![3D Relief settings](./img/relief_3d_settings.webp)| ![Sun position in Date mode](./img/sun_position_date.webp) |
+
+
+## Terrain Shadows: How Much Drama the Mountains Get
+
+Buildings and mountains react to the sun in different ways. A building casts a shadow onto the ground. A mountain is shaded on its own surface: the slopes turned toward the sun stay bright, and the slopes turned away grow darker. That shading is what [Terrain shadows](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android) controls, and it's what makes the 3D relief read as real mountains rather than a gently crumpled green blanket.
+
+The strength of the shading is adjustable from 10 to 100 percent, with 40 as the default. The map responds while the slider moves, so it's easy to find the right look before keeping it. A lower value keeps the relief calm and leaves the map labels and lines in the spotlight. A higher value brings out every ridge and gully. The March view of Rjukan above was taken at 70 percent, which is enough for the valley walls to stand out clearly.
+
+|| |
+|:--------|:---------|
+|![Terrain shadows at 10 percent](./img/terrain_shadows_10.webp)| ![Terrain shadows at 100 percent](./img/terrain_shadows_100.webp) |
+
+Because Terrain shadows follow Sun position, the same slope can be bright in the morning and dark in the afternoon, or barely lit in December and sharply drawn in March. There's one exception worth knowing: when the [Terrain](https://osmand.net/docs/user/plugins/topography#terrain) layer is set to Hillshade, Terrain shadows step aside, because the hillshade already shades the relief, and two shadings on top of each other would only muddy the map.
+
+
+## Try It Closer to Home
+
+Rjukan's story is dramatic, but Sun position is just as useful for much smaller questions. Will the balcony get any sun in January? Which side of the street stays warm on an autumn afternoon? Is a garden plot behind a tall building worth planting at all?
+
+It also works the other way around, for places where the sun is too generous. Take Oslo's Holmenkollen ski jump on the map. At noon on December 21, the sun stands only seven degrees high, and the jump throws a long shadow across the ground. Set the date to June 21, and the sun climbs to fifty-three degrees. The shadow shrinks to a narrow strip right under the structure.
+
+|| |
+|:--------|:---------|
+|![Holmenkollen on December 21](./img/holmenkollen_december.webp)| ![Holmenkollen on June 21](./img/holmenkollen_june.webp) |
+
+
+## After December 21
+
+The solstice falls on the evening of December 21. From the next day on, the sun over Oslo climbs a little higher at noon, and shadows grow a little shorter. In Rjukan, the change takes longer to show. The sun will reach the town square on its own only in mid-March.
+
+Until then, the mirrors keep doing their job, and the map can show what the town is waiting for. Set the date to spring, and watch the light come back to the valley a few months early.
+
+
+______________________________________________
+
+
+
+
+**We appreciate your interest in us and thank you for taking the time to read this article. Join us on social media to keep up to date with the latest news and share your experiences. Your opinion is important to us.**
+
+- **Follow**: <LinksSocial/>
+
+- **Join**: <LinksTelegram/>
+
+- **Get**: &nbsp;<AndroidStore/> <AppleStore/>
