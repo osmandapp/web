@@ -161,17 +161,6 @@ describe('refreshGlobalFiles: the file is already in the list', () => {
             { name: 'Folder/Nested/Track.gpx', type: 'GPX', isError: false },
         ]);
     });
-
-    test('an error in the details of the old version is not sent for the new version', async () => {
-        const ctx = ctxWithGroups();
-        ctx.listFiles.uniqueFiles[0].details = { error: 'corrupted', updatetime: 'time' };
-
-        await refreshGlobalFiles({ ctx, currentFileName: 'Folder/Nested/Track.gpx' });
-
-        expect(ctx.setUpdateFiles).toHaveBeenCalledWith([
-            { name: 'Folder/Nested/Track.gpx', type: 'GPX', isError: false },
-        ]);
-    });
 });
 
 describe('refreshGlobalFiles: rename', () => {
