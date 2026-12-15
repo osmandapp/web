@@ -106,7 +106,7 @@ A marker group is not a copy of the points, it stays linked to its Favorites fol
 - Changes to the points in the folder or track are applied to the markers.
 - If the Favorites folder or the track is hidden on the map, the markers of the group are hidden too.
 
-To get markers that do not depend on the folder or track, add the points one by one: select Favorites in the folder and choose *Add to map markers*, or tap a track waypoint on the map and tap *Marker*. To copy all waypoints of a track at once, first add the waypoint group to Favorites (*Add to Favorites* in the group options on the track's *Points* tab), then add these Favorites to markers.
+*Workaround for individual markers*: select Favorites in a folder and choose *Add to map markers*, or tap a track waypoint and tap *Marker*. To add all waypoints of a track, add them to Favorites first.
 
 ### History {#history}
 
