@@ -132,7 +132,7 @@ When you download a map outside your free region, OsmAnd offers two options:
 - **<Translate android="true" ids="free_region_delete_and_download"/>** — the region of the new map becomes your free region. Maps of the previous region are deleted, while the world overview map and plugin maps stay on your device.
 - **<Translate android="true" ids="get_unlimited_downloads"/>** — opens the purchase of [Maps+](../purchases/index.md) with maps of all regions.
 
-The number of free region replacements is limited. When a replacement is not available, OsmAnd asks for your email to replace your free region once more, or offers Maps+.
+Replacing your free region is possible, but the number of replacements may be limited.
 
 
 ## Verification Code for OsmAnd Cloud Not Received {#verification-code-for-osmand-cloud-not-received}
