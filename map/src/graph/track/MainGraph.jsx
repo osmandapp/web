@@ -45,7 +45,7 @@ ChartJS.register(
     annotationsPlugin
 );
 
-const GRAPH_SAMPLING_LIMIT = 500;
+export const GRAPH_SAMPLING_LIMIT = 500;
 
 const ELEVATION_AXIS = 'y1';
 const SPEED_AXIS = 'y2';

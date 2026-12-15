@@ -440,8 +440,16 @@ export async function refreshGlobalFiles({
         }
     } else {
         if (type === GPX_FILE_TYPE) {
-            const updatedTrackGroups = updateUpdatetimemsInGroups(ctx.tracksGroups, currentFileName, Date.now());
+            const updatetimems = Date.now();
+            const updatedTrackGroups = updateUpdatetimemsInGroups(ctx.tracksGroups, currentFileName, updatetimems);
             ctx.setTracksGroups(updatedTrackGroups);
+            ctx.setListFiles((prev) => ({
+                ...prev,
+                uniqueFiles: prev.uniqueFiles?.map((file) => withUpdatetimems(file, currentFileName, updatetimems)),
+            }));
+            // the new version gets its details and track tiles from refresh-list-files, as a new file does
+            const savedFile = ctx.listFiles.uniqueFiles.find((f) => f.name === currentFileName);
+            getFilesForUpdateDetails([{ ...savedFile, details: { update: true } }], ctx.setUpdateFiles);
         }
     }
 }
@@ -499,9 +507,12 @@ function updateTrackGroups(listFiles, ctx) {
     }
 }
 
+function withUpdatetimems(file, fileName, updatetimems) {
+    return file.name === fileName ? { ...file, updatetimems, updatetime: updatetimems } : file;
+}
+
 function updateUpdatetimemsInGroups(groups, fileName, newUpdatetimems) {
-    const updateFile = (file) =>
-        file.name === fileName ? { ...file, updatetimems: newUpdatetimems, updatetime: newUpdatetimems } : file;
+    const updateFile = (file) => withUpdatetimems(file, fileName, newUpdatetimems);
 
     return groups.map((group) => {
         const updatedGroup = {

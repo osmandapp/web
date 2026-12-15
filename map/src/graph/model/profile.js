@@ -31,7 +31,10 @@ export function pointDistances(points, start = 0) {
 }
 
 export function analyzerProfile(points) {
-    return points.map((point) => profilePoint(point, point.distance ?? 0));
+    return points.map((point) => ({
+        ...profilePoint(point, point.distance ?? 0),
+        speed: speedOf(point.attributes ?? point),
+    }));
 }
 
 export function routeProfile(coordinates) {

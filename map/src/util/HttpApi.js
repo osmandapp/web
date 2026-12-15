@@ -293,6 +293,11 @@ export function abortApiRequest(abortKey) {
     }
 }
 
+export function clearApiCache(keepLastKey) {
+    deleteCached(cacheKeepLastKeys[keepLastKey] ?? []);
+    delete cacheKeepLastKeys[keepLastKey];
+}
+
 /*
     axios post() wrapper
 
