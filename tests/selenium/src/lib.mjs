@@ -453,7 +453,7 @@ export async function getRequestCount() {
 const TRACK_HIT_LINE_PANE = 'trackHitLinePane';
 
 // Counts on-map items (markers + vector layers) by opacity bucket.
-// Used to verify Focus mode: dim=0.35 by default, hidden=0 when Focus toggle is on.
+// Used to verify Focus mode: dimmed (opacity below 1) by default, hidden (opacity 0) when Focus toggle is on.
 export async function countMapItemsByOpacity() {
     return await driver.executeScript(`
         const map = window.__leafletMap;

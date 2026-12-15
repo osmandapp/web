@@ -179,15 +179,18 @@ export default async function test() {
         // Wide view to keep markers of both groups on the map
         await setView({ lat: 51, lon: 12, zoom: 5 });
         await actionIdleWait();
+        const wideHash = await getMapHash();
 
         // Open food — zoom-to-fit will narrow the bbox onto food's markers
         await clickBy(By.id('se-menu-fav-food'));
         await waitBy(By.id('se-opened-fav-group-food'));
+        await enclose(async () => (await getMapHash()) !== wideHash, { tag: 'food-zoom-to-fit' });
 
         // Restore the wide view so markers from both groups are back in the current bbox
         // (FavoriteLayer.addMarkersOnMap filters by mapBounds — narrow view drops the other group).
         await setView({ lat: 51, lon: 12, zoom: 5 });
         await actionIdleWait();
+        await enclose(async () => (await getMapHash()) === wideHash, { tag: 'wide-view-restored' });
 
         const dimmed = await countMapItemsByOpacity();
         await assert(dimmed.dim > 0, `Other group should be dimmed by default, got: ${JSON.stringify(dimmed)}`);
