@@ -54,6 +54,11 @@ const options = {
         iconSize: [16, 16],
         clickable: false,
     }),
+    pointerGraphRing: L.icon({
+        iconUrl: '/map/images/map_icons/circle_ring.svg',
+        iconSize: [36, 36],
+        clickable: false,
+    }),
     route: L.icon({
         iconUrl: '/map/images/map_icons/circle.svg',
         iconSize: [13, 13],

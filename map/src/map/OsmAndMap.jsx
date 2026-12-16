@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useContext, useState } from 'react';
 import { MapContainer, Marker, ScaleControl, AttributionControl, ZoomControl } from 'react-leaflet';
-import AppContext from '../context/AppContext';
+import AppContext, { isTrackAnalyzer } from '../context/AppContext';
 import MapContext from '../context/MapContext';
 import NavigationLayer from './layers/NavigationLayer';
 import WeatherLayer from './layers/WeatherLayer';
@@ -33,6 +33,11 @@ import TransportStopsLayer from './layers/TransportStopsLayer';
 import MvtDemoLayer from './layers/MvtDemoLayer';
 import MvtOsmLayer from './layers/MvtOsmLayer';
 import { isMvtTileURL } from './layers/MvtLayerConfig';
+
+const POINTER_COVERS_ANALYZER_POINT_PX =
+    (MarkerOptions.options.pointerGraph.options.iconSize[0] +
+        MarkerOptions.options.trackAnalyzerPointA.options.iconSize[0]) /
+    2;
 
 const updateMarker = ({ lat, lng, setHoverPoint, hoverPointRef, ctx }) => {
     if (lat) {
@@ -162,6 +167,23 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
         };
     }, [ctx]);
 
+    useEffect(() => {
+        const pointer = hoverPointRef.current;
+        if (!pointer || !ctx.graphHighlightedPoint) {
+            return;
+        }
+        const analyzerPoint = isTrackAnalyzer(ctx)
+            ? findAnalyzerPointUnderPointer(mapRef.current, ctx.graphHighlightedPoint, ctx.trackAnalyzer)
+            : null;
+        const icon = analyzerPoint ? MarkerOptions.options.pointerGraphRing : MarkerOptions.options.pointerGraph;
+        if (pointer.options.icon !== icon) {
+            pointer.setIcon(icon);
+        }
+        if (analyzerPoint) {
+            pointer.setLatLng(analyzerPoint);
+        }
+    }, [ctx.graphHighlightedPoint]);
+
     const routersReady = ctx.trackRouter.isReady() && ctx.routeObject.isReady();
 
     return (
@@ -266,3 +288,11 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
 };
 
 export default OsmAndMap;
+
+function findAnalyzerPointUnderPointer(map, pointerPoint, trackAnalyzer) {
+    const pointerPx = map.latLngToContainerPoint(pointerPoint);
+
+    return [trackAnalyzer?.start, trackAnalyzer?.finish].find(
+        (point) => point && map.latLngToContainerPoint(point).distanceTo(pointerPx) < POINTER_COVERS_ANALYZER_POINT_PX
+    );
+}
