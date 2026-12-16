@@ -272,7 +272,12 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
                 <MvtOsmLayer />
                 <HeightmapLayer />
                 {hoverPoint && (
-                    <Marker ref={hoverPointRef} position={hoverPoint} icon={MarkerOptions.options.pointerGraph} />
+                    <Marker
+                        ref={hoverPointRef}
+                        position={hoverPoint}
+                        icon={MarkerOptions.options.pointerGraph}
+                        interactive={false}
+                    />
                 )}
                 <ScaleControl position="bottomleft" imperial={false} />
                 <AttributionControl
