@@ -109,10 +109,12 @@ export default function TrackAnalyzerLayer() {
             });
         } else {
             // reopen current track analyzer
+            setStartPoint(ctx.trackAnalyzer.start);
+            setFinishPoint(ctx.trackAnalyzer.finish);
             ctx.setTrackAnalyzer((prev) => {
                 return {
                     ...prev,
-                    segmentsUpdateDate: new Date().getMilliseconds(),
+                    segmentsUpdateDate: Date.now(),
                 };
             });
             ctx.setGlobalGraph((prev) => {

@@ -21,6 +21,7 @@ import TracksManager, {
     calculateLastModified,
     takePointsFromTracks,
     withClosePrev,
+    isSameTrack,
 } from './TracksManager';
 import { syncCloudTrackInfo, findInfoFile } from './TrackAppearanceManager';
 import isEmpty from 'lodash-es/isEmpty';
@@ -463,6 +464,11 @@ async function downloadAfterUpload(ctx, file, showOnMap) {
 
     // cleanup
     ctx.setCreateTrack(withClosePrev(ctx, createState));
+
+    const reopenedByTracksMenu = isSameTrack(ctx.selectedCloudTrackObj, file);
+    if (reopenedByTracksMenu) {
+        return;
+    }
 
     const newGpxFiles = { ...ctx.gpxFiles };
 
