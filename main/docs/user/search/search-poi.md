@@ -210,7 +210,7 @@ Characteristics are shown in the filter in two ways:
 - *Characteristic with one value* — a switch, for example, *Bicycle*. Turn it on to show only the places that have this characteristic.
 - *Characteristic with several values* — a group with the characteristic name as the header. Expand it and select the values you need, for example, *Caravan access* → *Designated*, *Yes*.
 
-Each characteristic shows the number of places with it around the search location, and values are sorted by this number. A group shows up to 5 values with places; tap *Show all* to see the rest. Groups that have no places nearby are collapsed under *Other*.
+Each characteristic shows the number of places with it around the search location, and groups and values are sorted by this number. A group shows up to 5 values with places; tap *Show all* to see the rest. Groups that have no places nearby are collapsed under *Other*.
 
 A filter can consist of quite a number of items, the presence of which depends on the selected category. Each category has a number of filters specific to it, organized in folders by type. There are a total of *21 default categories*. They are listed here:
 
