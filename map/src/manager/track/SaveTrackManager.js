@@ -31,6 +31,10 @@ import { cloneTrackObject, FILE_NAME_MAX_BYTES, sanitizedFileName, truncateToByt
 import i18n from '../../i18n';
 import { updateSortList } from '../../menu/actions/SortActions';
 import { deleteLocalTrack, saveTrackToLocalStorage } from '../../context/LocalTrackStorage';
+
+let listFilesRequestsSent = 0;
+let listFilesRequestApplied = 0;
+
 export function saveTrackToLocal({ ctx, track, selected = true, overwrite = false, cloudAutoSave = false } = {}) {
     const newLocalTracks = [...ctx.localTracks];
 
@@ -424,16 +428,21 @@ export async function refreshGlobalFiles({
 }) {
     // refresh list-files but skip if uploaded file is already there
     if (currentFileName == null || !ctx.listFiles.uniqueFiles?.find((f) => f.name === currentFileName)) {
+        const request = ++listFilesRequestsSent;
         const respGetFiles = await apiGet(`${process.env.REACT_APP_USER_API_SITE}/mapapi/list-files`, {});
         const resJson = await respGetFiles.json();
-        if (resJson && resJson.uniqueFiles) {
+        const isOutdated = request < listFilesRequestApplied;
+        if (resJson?.uniqueFiles && !isOutdated) {
+            listFilesRequestApplied = request;
             getFilesForUpdateDetails(resJson.uniqueFiles, ctx.setUpdateFiles);
             ctx.setListFiles(resJson);
         }
         if (type === OBJECT_TYPE_FAVORITE) {
             return await updateFavGroups(resJson, ctx, updateMarkers);
         } else if (type === GPX_FILE_TYPE) {
-            updateTrackGroups(resJson, ctx);
+            if (!isOutdated) {
+                updateTrackGroups(resJson, ctx);
+            }
             if (oldName) {
                 updateVisibleTracks(oldName, currentFileName);
                 await updateGpxFiles(oldName, currentFileName, resJson, ctx);
