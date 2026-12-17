@@ -3,7 +3,12 @@ import { useTranslation } from 'react-i18next';
 import AppContext from '../../context/AppContext';
 import LoginContext from '../../context/LoginContext';
 import { GPX_FILE_EXT, KMZ_FILE_EXT, validName } from '../../manager/track/TracksManager';
-import { createTrackFreeName, removeFileExtension, saveTrackToCloud } from '../../manager/track/SaveTrackManager';
+import {
+    createTrackFreeName,
+    refreshGlobalFiles,
+    removeFileExtension,
+    saveTrackToCloud,
+} from '../../manager/track/SaveTrackManager';
 import useGpxImport from './useGpxImport';
 
 export const CLOUD_TRACK_EXTENSIONS = ['.gpx', '.kmz', '.kml'];
@@ -50,9 +55,7 @@ export default function useCloudGpxImport() {
                         title: t('web:import_error_title'),
                         msg: t('web:import_error_msg', { name: file.name }),
                     });
-                    ctx.setTrackLoading((prev) =>
-                        prev.filter((lt) => !(lt.name === freeName + GPX_FILE_EXT && lt.folder === folder))
-                    );
+                    removeTrackLoading(ctx, { folder, freeName });
                     resolve(null);
                 };
                 reader.addEventListener('load', (e) => {
@@ -83,25 +86,30 @@ export default function useCloudGpxImport() {
         [ctx]
     );
 
-    const saveFile = useCallback(
-        (uploadedFile) => {
-            const { folder, freeName } = uploadedFile;
-            if (validName(uploadedFile.name) && freeName) {
-                const freeLoadingName = freeName + GPX_FILE_EXT;
+    const saveFiles = useCallback(
+        (uploadedFiles) => {
+            const filesToSave = uploadedFiles.filter(
+                (uploadedFile) => validName(uploadedFile.name) && uploadedFile.freeName
+            );
+            const saves = filesToSave.map((uploadedFile) =>
                 saveTrackToCloud({
                     ctx,
                     ltx,
-                    currentFolder: folder,
-                    fileName: freeName,
+                    currentFolder: uploadedFile.folder,
+                    fileName: uploadedFile.freeName,
                     type: 'GPX',
                     uploadedFile,
                     open: uploadedFile.selected,
-                }).finally(() => {
-                    ctx.setTrackLoading((prev) =>
-                        prev.filter((lt) => !(lt.name === freeLoadingName && lt.folder === folder))
-                    );
-                });
-            }
+                    refresh: false,
+                })
+            );
+            Promise.allSettled(saves)
+                .then((saveResults) => {
+                    if (saveResults.some((r) => r.value)) {
+                        return refreshGlobalFiles({ ctx });
+                    }
+                })
+                .finally(() => filesToSave.forEach((file) => removeTrackLoading(ctx, file)));
         },
         [ctx, ltx]
     );
@@ -111,7 +119,7 @@ export default function useCloudGpxImport() {
         isTrackFile: isCloudTrackFile,
         onFilesSelected,
         readFile,
-        saveFile,
+        saveFiles,
     });
 }
 
@@ -119,4 +127,8 @@ export function isCloudTrackFile(file) {
     const name = file?.name?.toLowerCase() ?? '';
 
     return CLOUD_TRACK_EXTENSIONS.some((ext) => name.endsWith(ext));
+}
+
+function removeTrackLoading(ctx, { folder, freeName }) {
+    ctx.setTrackLoading((prev) => prev.filter((lt) => !(lt.name === freeName + GPX_FILE_EXT && lt.folder === folder)));
 }

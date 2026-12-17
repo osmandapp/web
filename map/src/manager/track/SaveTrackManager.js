@@ -85,6 +85,7 @@ export async function saveTrackToCloud({
     gpxFile = null,
     uploadedFile = null,
     open = true,
+    refresh = true,
 }) {
     const trackData = gpxFile ?? ctx.selectedGpxFile?.file ?? ctx.selectedGpxFile;
     const routeTypes = ctx.selectedGpxFile.routeTypes;
@@ -153,7 +154,9 @@ export async function saveTrackToCloud({
                     downloadAfterUpload(ctx, downloadFile, true).then();
                 }
                 deleteLocalTrack(ctx);
-                refreshGlobalFiles({ ctx, currentFileName: params.name }).then();
+                if (refresh) {
+                    refreshGlobalFiles({ ctx, currentFileName: params.name }).then();
+                }
                 return true;
             }
             serverError = getServerErrorMessage(res);
