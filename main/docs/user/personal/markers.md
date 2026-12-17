@@ -100,6 +100,14 @@ Itinerary list represents an ordered list of markers where top 1st marker used i
 
 Markers can be added and deleted as a whole group from Favorite group or GPX file with waypoints. That makes it's very convenient to be used in a special navigation mode - [Navigate by markers](../navigation/setup/markers-navigation.md#add-group-of-favorite).
 
+A marker group is not a copy of the points, it stays linked to its Favorites folder or track:
+
+- On the map, the markers of a group are shown as the Favorites or track waypoints themselves, with a flag icon, not as separate marker flags.
+- Changes to the points in the folder or track are applied to the markers.
+- If the Favorites folder or the track is hidden on the map, the markers of the group are hidden too.
+
+*Workaround for individual markers*: select Favorites in a folder and choose *Add to map markers*, or tap a track waypoint and tap *Marker*. To add all waypoints of a track, add them to Favorites first.
+
 ### History {#history}
 
 <Tabs groupId="operating-systems" queryString="current-os">
