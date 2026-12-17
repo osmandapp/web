@@ -2,7 +2,7 @@ import React, { useContext } from 'react';
 import { Box, CircularProgress, Link, ListItemText, MenuItem, Stack, TextField, Typography } from '@mui/material';
 import MapContext from '../../context/MapContext';
 import MvtContext from '../../context/MvtContext';
-import { isMvtTileURL, isOsmAndTileURL } from '../../map/layers/MvtLayerConfig';
+import { getMvtDataZoomShift, isOsmAndTileURL } from '../../map/layers/MvtLayerConfig';
 import { parseMinZoomIdFilter } from '../../map/util/MvtMapUtils';
 import SimpleItemWithSwitch from '../../frame/components/items/SimpleItemWithSwitch';
 import ActionIconBtn from '../../frame/components/btns/ActionIconBtn';
@@ -20,10 +20,12 @@ const MAX_MVT_ZOOM_SHIFT = 3;
 export default function MvtTweaks() {
     const mtx = useContext(MapContext);
     const vtx = useContext(MvtContext);
-    if (!isMvtTileURL(mtx.tileURL)) {
+    if (!isOsmAndTileURL(mtx.tileURL)) {
         return null;
     }
     const size = Number.isFinite(vtx.mvtTileStats?.bytes) ? (vtx.mvtTileStats.bytes / 1024 ** 2).toFixed(2) : '—';
+    const tileZoom = vtx.mvtTileStats?.zoom;
+    const dataZoomShift = getMvtDataZoomShift(tileZoom, vtx.mvtTweaks.dataZoomShiftOverrides);
     const invalidFilter = !parseMinZoomIdFilter(vtx.mvtTweaks.minZoomIdFilter);
     const changeMinZoomIdFilter = (minZoomIdFilter) => {
         if (minZoomIdFilter === vtx.mvtTweaks.minZoomIdFilter) {
@@ -46,17 +48,21 @@ export default function MvtTweaks() {
         {
             id: 'data-zoom-shift',
             name: 'Data zoom shift',
-            value: isOsmAndTileURL(mtx.tileURL) ? vtx.mvtTweaks.dataZoomShift : 0,
-            disabled: !isOsmAndTileURL(mtx.tileURL),
+            value: dataZoomShift ?? '—',
+            disabled: dataZoomShift === undefined,
             loading: vtx.mvtTileStats?.count == null,
             onChange: (delta) =>
-                vtx.setMvtTweaks((prev) => ({
-                    ...prev,
-                    dataZoomShift: Math.max(
-                        -MAX_MVT_ZOOM_SHIFT,
-                        Math.min(MAX_MVT_ZOOM_SHIFT, prev.dataZoomShift + delta)
-                    ),
-                })),
+                vtx.setMvtTweaks((prev) => {
+                    const shift = getMvtDataZoomShift(tileZoom, prev.dataZoomShiftOverrides) + delta;
+
+                    return {
+                        ...prev,
+                        dataZoomShiftOverrides: {
+                            ...prev.dataZoomShiftOverrides,
+                            [tileZoom]: Math.max(-MAX_MVT_ZOOM_SHIFT, Math.min(MAX_MVT_ZOOM_SHIFT, shift)),
+                        },
+                    };
+                }),
         },
         {
             id: 'style-detail-shift',

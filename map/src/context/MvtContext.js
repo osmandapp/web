@@ -5,8 +5,8 @@ const MvtContext = React.createContext();
 export const MvtContextProvider = ({ children }) => {
     const [mvtTileStats, setMvtTileStats] = useState(null);
     const [mvtTweaks, setMvtTweaks] = useState({
-        fractionalZoom: true,
-        dataZoomShift: 0,
+        fractionalZoom: !process.env.REACT_APP_USE_LOCAL_API,
+        dataZoomShiftOverrides: {},
         styleDetailShift: 0,
         minZoomIdFilter: '',
     });
