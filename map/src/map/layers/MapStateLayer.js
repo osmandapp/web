@@ -13,7 +13,7 @@ import { initialPosition, initialZoom } from '../util/initialMapView';
 import { applyZoomToFit, getZoomToFitBounds, popMapView } from '../util/MapManager';
 import { applySubpixelMarkerPosition } from '../markers/subpixelMarkerPosition';
 import { useFocusVisibility } from '../../util/hooks/map/useFocusMode';
-import { isMvtTileURL } from './MvtLayerConfig';
+import { isOsmAndTileURL } from './MvtLayerConfig';
 
 // In layers, we don't use cache — always compute from map; otherwise debouncer gets stale bbox on move.
 export function getVisibleBboxInfo(ctx, map) {
@@ -142,7 +142,8 @@ export default function MapStateLayer() {
     const vtx = useContext(MvtContext);
     const map = useMap();
     const { pathname } = useLocation();
-    const fractionalZoom = !ctx.develFeatures || !isMvtTileURL(mtx.tileURL) || vtx.mvtTweaks?.fractionalZoom !== false;
+    const fractionalZoom =
+        !ctx.develFeatures || !isOsmAndTileURL(mtx.tileURL) || vtx.mvtTweaks?.fractionalZoom !== false;
 
     const [zoom, setZoom] = useState(map ? map.getZoom() : 0);
     const [move, setMove] = useState(false);
