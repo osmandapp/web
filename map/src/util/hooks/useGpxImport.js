@@ -1,14 +1,12 @@
-import { useCallback, useContext, useEffect } from 'react';
+import { useCallback, useContext } from 'react';
 import AppContext from '../../context/AppContext';
 import { rejectTooLargeFiles } from '../../manager/track/TracksManager';
-import { useMutator } from '../Utils';
 
-export default function useGpxImport({ canImport, isTrackFile, onFilesSelected, readFile, saveFile }) {
+export default function useGpxImport({ canImport, isTrackFile, onFilesSelected, readFile, saveFiles }) {
     const ctx = useContext(AppContext);
-    const [uploadedFiles, mutateUploadedFiles] = useMutator({});
 
     const importGpxFiles = useCallback(
-        (fileList, folder) => {
+        async (fileList, folder) => {
             if (canImport?.() === false) {
                 return;
             }
@@ -21,23 +19,13 @@ export default function useGpxImport({ canImport, isTrackFile, onFilesSelected, 
             const selected = files.length === 1;
             const freeNames = onFilesSelected?.(files, folder);
 
-            files.forEach(async (file, i) => {
-                const uploadedFile = await readFile(file, { folder, selected, freeName: freeNames?.[i] });
-                if (uploadedFile) {
-                    mutateUploadedFiles((o) => (o[file.name] = uploadedFile));
-                }
-            });
+            const readResults = await Promise.allSettled(
+                files.map((file, i) => readFile(file, { folder, selected, freeName: freeNames?.[i] }))
+            );
+            saveFiles(readResults.map((r) => r.value).filter(Boolean));
         },
-        [canImport, isTrackFile, mutateUploadedFiles, onFilesSelected, readFile]
+        [canImport, isTrackFile, onFilesSelected, readFile, saveFiles]
     );
-
-    useEffect(() => {
-        for (const file in uploadedFiles) {
-            saveFile(uploadedFiles[file]);
-            mutateUploadedFiles((o) => delete o[file]);
-            break; // process 1 file per 1 render
-        }
-    }, [saveFile, uploadedFiles, mutateUploadedFiles]);
 
     return { importGpxFiles };
 }
