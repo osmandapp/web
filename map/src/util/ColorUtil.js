@@ -47,9 +47,11 @@ export function hexToRgba(hex) {
     return rgba ? toCssRgb(rgba) : hex;
 }
 
-// Packed ARGB integer → CSS `rgb(...)`. Written by OsmAnd Android before 2025-04-30.
-export function numberToRgba(argb) {
-    return toCssRgb(parseArgbInt(argb));
+// Packed ARGB integer → '#rrggbb' / '#aarrggbb'. Written by OsmAnd Android before 2025-04-30.
+export function numberToColorString(argb) {
+    const { r, g, b, a } = parseArgbInt(argb);
+
+    return toColorString(r, g, b, a);
 }
 
 // sRGB channels 0–255 → HSV (h 0–360, s,v 0–1).
@@ -165,7 +167,7 @@ export function parseShortHex(clean) {
 }
 
 // Channel quartet → CSS `rgb(r g b)` / `rgb(r g b / xx%)`. Single source of truth
-// for CSS formatting used by hexToRgba / numberToRgba.
+// for CSS formatting used by hexToRgba.
 function toCssRgb({ r, g, b, a }) {
     if (a === 255) return `rgb(${r} ${g} ${b})`;
     const pct = Number(((a / 255) * 100).toFixed(2));

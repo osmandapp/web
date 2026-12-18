@@ -15,6 +15,7 @@ import ConfigureMap from '../../menu/configuremap/ConfigureMap';
 import { HEADER_SIZE, INSTALL_BANNER_SIZE, MAIN_MENU_MIN_SIZE, MENU_INFO_OPEN_SIZE } from '../../manager/GlobalManager';
 import SearchMenu from '../../menu/search/SearchMenu';
 import { closeHeader } from '../../menu/actions/HeaderHelper';
+import { guardExit } from '../../util/hooks/useExitGuard';
 
 export default function GeneralPanelButtons({
     mainMenuWidth,
@@ -95,13 +96,13 @@ export default function GeneralPanelButtons({
                 }}
             >
                 <Paper sx={{ mr: '8px' }} className={styles.button}>
-                    <IconButton onClick={openMapStyle}>
+                    <IconButton onClick={() => guardExit(ctx, openMapStyle)}>
                         <SvgIcon className={styles.customIconPath} component={ConfigureMapIcon} inheritViewBox />
                     </IconButton>
                 </Paper>
                 <Paper id={'se-open-search-button'} className={styles.button}>
                     <Box
-                        onClick={openSearch}
+                        onClick={() => guardExit(ctx, openSearch)}
                         sx={{
                             display: 'flex',
                             flexDirection: 'row',

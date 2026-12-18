@@ -1,7 +1,6 @@
 import React from 'react';
-import { Box, ListItemText, MenuItem } from '@mui/material';
+import { ListItemText, MenuItem } from '@mui/material';
 import { useTranslation } from 'react-i18next';
-import clsx from 'clsx';
 import {
     BACKGROUND_WPT_SHAPE_CIRCLE,
     BACKGROUND_WPT_SHAPE_OCTAGON,
@@ -11,6 +10,7 @@ import { ReactComponent as CircleIcon } from '../../../../assets/icons/ic_action
 import { ReactComponent as SquareIcon } from '../../../../assets/icons/ic_action_bg_shape_square.svg';
 import { ReactComponent as OctagonIcon } from '../../../../assets/icons/ic_action_bg_shape_octagon.svg';
 import MenuItemWithLines from '../../../../menu/components/MenuItemWithLines';
+import IconToggleGroup from '../../../../frame/components/btns/IconToggleGroup';
 import styles from '../wptEditPanel.module.css';
 
 const SHAPES = [
@@ -39,23 +39,12 @@ export default function FavoriteShape({ favoriteShape, setFavoriteShape }) {
             <ListItemText className={styles.shapeRowText}>
                 <MenuItemWithLines name={t('web:wpt_appearance_shape_label')} maxLines={1} />
             </ListItemText>
-            <Box className={styles.shapeToggleGroup}>
-                {SHAPES.map(({ value, Icon, id }) => {
-                    const isSelected = favoriteShape === value;
-                    return (
-                        <Box
-                            key={value}
-                            id={id}
-                            className={clsx(styles.shapeToggleBtn, isSelected && styles.shapeToggleBtnSelected)}
-                            onClick={() => setFavoriteShape(value)}
-                        >
-                            <Icon
-                                className={clsx(styles.shapeToggleIcon, isSelected && styles.shapeToggleIconSelected)}
-                            />
-                        </Box>
-                    );
-                })}
-            </Box>
+            <IconToggleGroup
+                className={styles.shapeToggle}
+                options={SHAPES}
+                value={favoriteShape}
+                onChange={setFavoriteShape}
+            />
         </MenuItem>
     );
 }

@@ -43,6 +43,8 @@ import WptPhotoList from './wpt/WptPhotoList';
 import ShareFileMenu from '../../menu/share/ShareFileMenu';
 import ShareFile from '../../menu/share/ShareFile';
 import WptEditPanel from './favorite/WptEditPanel';
+import TrackAppearancePanel from './track/TrackAppearancePanel';
+import { hasUnsavedChanges } from '../../util/hooks/useExitGuard';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { encodeString } from '../../util/Utils';
 import LoginContext from '../../context/LoginContext';
@@ -127,9 +129,16 @@ export default function InformationBlock({
                     previewAppearance: null,
                 };
             });
-        if (ctx.exitGuards.wptEdit?.hasChanges) return;
+        if (hasUnsavedChanges(ctx)) return;
         close();
     }, [ctx.selectedWpt, ctx.currentObjectType]);
+
+    useEffect(() => {
+        if (hasUnsavedChanges(ctx)) return;
+        if (ctx.editAppearance && (!isCloudTrack(ctx) || ctx.selectedGpxFile?.name !== ctx.editAppearance.trackName)) {
+            ctx.setEditAppearance(null);
+        }
+    }, [ctx.currentObjectType, ctx.selectedGpxFile?.name, ctx.editAppearance]);
 
     useEffect(() => {
         if (closeShareMenu) {
@@ -486,6 +495,8 @@ export default function InformationBlock({
                 !showTravelLoading &&
                 (showWptEditPanel ? (
                     <WptEditPanel key={ctx.addFavorite?.openKey} setShowInfoBlock={setShowInfoBlock} />
+                ) : ctx.editAppearance ? (
+                    <TrackAppearancePanel key={ctx.editAppearance.trackName} />
                 ) : openWptDetails ? (
                     ctx.photoGallery ? (
                         <WptPhotoList photos={ctx.photoGallery} />

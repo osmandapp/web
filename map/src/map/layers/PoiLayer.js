@@ -33,6 +33,7 @@ import {
     showProcessingNotification,
 } from '../../manager/GlobalManager';
 import { NAVIGATION_OBJECT_TYPE_SEARCH, passClickToNavigation } from '../../manager/NavigationManager';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 import useZoomMoveMapHandlers from '../../util/hooks/map/useZoomMoveMapHandlers';
 import { findFeatureGroupById, getIconFromMap, panToIfNeeded } from '../util/MapManager';
 import { EXPLORE_OBJS_KEY, POI_OBJECTS_KEY, useRecentDataSaver } from '../../util/hooks/menu/useRecentDataSaver';
@@ -595,6 +596,9 @@ export default function PoiLayer() {
 
         // If NavigationLayer handled it (found empty input), don't open info
         if (lat && lon && passClickToNavigation(e, wpt)) {
+            return;
+        }
+        if (deferObjectOpening(ctx, () => onClick(e))) {
             return;
         }
 

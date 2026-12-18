@@ -23,10 +23,17 @@ import TracksManager, {
     withClosePrev,
     isSameTrack,
 } from './TracksManager';
-import { syncCloudTrackInfo, findInfoFile } from './TrackAppearanceManager';
+import {
+    syncCloudTrackInfo,
+    findInfoFile,
+    buildAppearanceInfo,
+    createOrUpdateInfoFile,
+    loadInfoData,
+} from './TrackAppearanceManager';
 import isEmpty from 'lodash-es/isEmpty';
 import { OBJECT_TYPE_CLOUD_TRACK, OBJECT_TYPE_FAVORITE, OBJECT_TYPE_LOCAL_TRACK } from '../../context/AppContext';
 import { getFilesForUpdateDetails } from '../../util/hooks/useInitialFilesLoad';
+import { compressFileToBlob } from '../../util/GzipCompression';
 import { cloneTrackObject, FILE_NAME_MAX_BYTES, sanitizedFileName, truncateToBytes } from '../../util/Utils';
 import i18n from '../../i18n';
 import { updateSortList } from '../../menu/actions/SortActions';
@@ -127,8 +134,6 @@ export async function saveTrackToCloud({
             const zippedResult = require('pako').gzip(convertedData, { to: 'Uint8Array' });
             const convertedZipped = zippedResult.buffer;
             const oMyBlob = new Blob([convertedZipped], { type: 'gpx' });
-            const data = new FormData();
-            data.append('file', oMyBlob, currentFile.originalName);
 
             const params = {
                 type: type,
@@ -140,9 +145,11 @@ export async function saveTrackToCloud({
 
             // close possibly loaded Cloud track (clean up layers)
             ctx.mutateGpxFiles((o) => o[params.name] && (o[params.name].url = null));
-            const res = await apiPost(`${process.env.REACT_APP_USER_API_SITE}/mapapi/upload-file`, data, {
+            const res = await uploadFileToCloud({
+                blob: oMyBlob,
+                fileName: currentFile.originalName,
                 params,
-                dataOnErrors: true,
+                options: { dataOnErrors: true },
             });
             if (res?.data?.status === 'ok') {
                 if (type !== FavoritesManager.FAVORITE_FILE_TYPE) {
@@ -168,6 +175,41 @@ export async function saveTrackToCloud({
         });
     }
     return false;
+}
+
+export async function saveTrackAppearance(ctx, trackName, appearance) {
+    const infoFile = findInfoFile(ctx, trackName);
+    const prevInfo = (await loadInfoData(trackName)) ?? ctx.gpxFiles?.[trackName]?.info ?? infoFile?.details?.data;
+    const selected = ctx.selectedGpxFileRef.current;
+    const info = withLocalPointsGroups(
+        buildAppearanceInfo(prevInfo, trackName, appearance),
+        selected?.name === trackName ? selected.info : null
+    );
+    const infoSaved =
+        (!infoFile || !!prevInfo) &&
+        (await createOrUpdateInfoFile(ctx, { name: trackName, info }, trackName, infoFile));
+    if (infoSaved) {
+        ctx.mutateGpxFiles((files) => {
+            if (files[trackName]) {
+                files[trackName].info = withLocalPointsGroups(info, files[trackName].info);
+                files[trackName].redrawAppearance = true;
+            }
+        });
+        ctx.setSelectedGpxFile((prev) =>
+            prev?.name === trackName ? { ...prev, info: withLocalPointsGroups(info, prev.info) } : prev
+        );
+    }
+    const saved = infoSaved && (await uploadNewGpxVersion(trackName));
+    if (!saved) {
+        ctx.setTrackErrorMsg({
+            title: i18n.t('web:save_error_title'),
+            msg: i18n.t('web:save_error_msg', { name: trackName }),
+        });
+        return false;
+    }
+    await refreshGlobalFiles({ ctx, currentFileName: trackName });
+
+    return true;
 }
 
 // nginx answers some errors with its own html page instead of the server text
@@ -398,15 +440,12 @@ export async function saveEmptyTrack(folderName, ctx) {
     const convertedZipped = zippedResult.buffer;
     const oMyBlob = new Blob([convertedZipped], { type: 'gpx' });
 
-    //create data
-    const data = new FormData();
-    data.append('file', oMyBlob, 'empty');
     const params = {
         type: 'GPX',
         name: `${folderName}/${EMPTY_FILE_NAME}`,
     };
     //save empty file with new folder's name
-    const res = await apiPost(`${process.env.REACT_APP_USER_API_SITE}/mapapi/upload-file`, data, { params });
+    const res = await uploadFileToCloud({ blob: oMyBlob, fileName: 'empty', params });
     if (res && res?.data?.status === 'ok') {
         refreshGlobalFiles({ ctx, currentFileName: params.name }).then();
         return true;
@@ -416,6 +455,13 @@ export async function saveEmptyTrack(folderName, ctx) {
         msg: i18n.t('web:create_folder_error_msg', { name: folderName }),
     });
     return false;
+}
+
+export function uploadFileToCloud({ blob, fileName, params, options = {} }) {
+    const data = new FormData();
+    data.append('file', blob, fileName);
+
+    return apiPost(`${process.env.REACT_APP_USER_API_SITE}/mapapi/upload-file`, data, { params, ...options });
 }
 
 export async function refreshGlobalFiles({
@@ -445,8 +491,7 @@ export async function refreshGlobalFiles({
     } else {
         if (type === GPX_FILE_TYPE) {
             const updatetimems = Date.now();
-            const updatedTrackGroups = updateUpdatetimemsInGroups(ctx.tracksGroups, currentFileName, updatetimems);
-            ctx.setTracksGroups(updatedTrackGroups);
+            ctx.setTracksGroups((groups) => updateUpdatetimemsInGroups(groups, currentFileName, updatetimems));
             ctx.setListFiles((prev) => ({
                 ...prev,
                 uniqueFiles: prev.uniqueFiles?.map((file) => withUpdatetimems(file, currentFileName, updatetimems)),
@@ -566,4 +611,20 @@ function openNewLocalTrack({ ctx, track, cloudAutoSave = false }) {
 
 function withName(track, name) {
     return { ...track, name, id: name, metaData: { ...track.metaData, name } };
+}
+
+// same GPX uploaded again: a new version makes other devices pick up the new .info, as Android does
+async function uploadNewGpxVersion(name) {
+    const params = { type: GPX_FILE_TYPE, name };
+    const file = await apiGet(preparedGpxFile({ file: params }).url, { responseType: 'blob' });
+    if (!file?.ok || !file.data?.size) {
+        return false;
+    }
+    const res = await uploadFileToCloud({ blob: await compressFileToBlob(file.data), fileName: name, params });
+
+    return res?.data?.status === 'ok';
+}
+
+function withLocalPointsGroups(info, localInfo) {
+    return localInfo?.pointsGroups ? { ...info, pointsGroups: localInfo.pointsGroups } : info;
 }

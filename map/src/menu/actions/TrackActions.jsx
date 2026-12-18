@@ -15,9 +15,11 @@ import { createTrackFreeName, duplicateTrack, refreshGlobalFiles } from '../../m
 import { useTranslation } from 'react-i18next';
 import { getShareFileInfo, saveSharedFileToCloud } from '../../manager/ShareManager';
 import MakeTrackVisibleAction from './components/MakeTrackVisibleAction';
+import TrackAppearanceAction from './components/TrackAppearanceAction';
 import { SHARE_TYPE } from '../share/shareConstants';
 
 const MAKE_VISIBLE = 'makeVisible';
+const APPEARANCE = 'appearance';
 const RENAME = 'rename';
 const DUPLICATE = 'duplicate';
 const SHARE = 'share';
@@ -32,7 +34,7 @@ const TRACK_TYPES = {
 };
 
 const LOCAL_ACTIONS = [RENAME, DELETE];
-const CLOUD_ACTIONS = [MAKE_VISIBLE, RENAME, DUPLICATE, SHARE, DOWNLOAD, DELETE];
+const CLOUD_ACTIONS = [MAKE_VISIBLE, APPEARANCE, RENAME, DUPLICATE, SHARE, DOWNLOAD, DELETE];
 const SHARE_ACTIONS = [MAKE_VISIBLE, DUPLICATE, DOWNLOAD, DELETE];
 const TRAVEL_ACTIONS = [DOWNLOAD];
 
@@ -90,6 +92,9 @@ const TrackActions = forwardRef(({ track, setDisplayTrack, setOpenActions, smart
                 setOpenActions={setOpenActions}
                 smartf={smartf}
             />
+        ),
+        [APPEARANCE]: () => (
+            <TrackAppearanceAction track={track} setDisplayTrack={setDisplayTrack} setOpenActions={setOpenActions} />
         ),
         [RENAME]: () => (
             <MenuItem

@@ -56,6 +56,7 @@ import {
     getMatchedAmenityProperties,
     hasValidMatchedObjectCoords,
 } from '../../manager/SpatialSearchMatchedObjects';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
 export const ZOOM_TO_MAP = 17;
 
@@ -379,6 +380,9 @@ export default function SearchLayer() {
     }, [ctx.searchResult, ctx.searchVisibleLevel]);
 
     function onClick(e) {
+        if (deferObjectOpening(ctx, () => onClick(e))) {
+            return;
+        }
         ctx.setCurrentObjectType(OBJECT_SEARCH);
 
         const poi = {

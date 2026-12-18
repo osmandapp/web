@@ -44,6 +44,11 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
     const ctx = {
         currentObjectType: cloud ? OBJECT_TYPE_CLOUD_TRACK : OBJECT_TYPE_LOCAL_TRACK,
         selectedGpxFile: track,
+        selectedGpxFileRef: {
+            get current() {
+                return ctx.selectedGpxFile;
+            },
+        },
         localTracks: cloud ? [] : [track],
         createTrack: null,
         listFiles: { uniqueFiles },
@@ -194,11 +199,6 @@ export function createEditorCtx({ points = [] } = {}) {
     ctx.trackState = {};
     ctx.routingCache = {};
     ctx.mutateRoutingCache = (update) => update(ctx.routingCache);
-    ctx.selectedGpxFileRef = {
-        get current() {
-            return ctx.selectedGpxFile;
-        },
-    };
     const router = {
         profile: PROFILE_TRUCK,
         routed: [],
