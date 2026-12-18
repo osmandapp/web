@@ -131,6 +131,35 @@ You can also open the *Track tab* and switch to the *Altitude view* to see the f
 
 **Note:** Elevation data is generated automatically and may slightly differ depending on available data.
 
+### Super-Routes {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Section of a super-route on the map Android](@site/static/img/map/super_route_map_andr.webp) ![Super-route context menu Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Section of a super-route on the map iOS](@site/static/img/map/super_route_map_ios.webp) ![Super-route context menu iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Some long routes, such as *EuroVelo 11* or *Tatranská magistrála*, are super-routes: they are made up of several separate routes. A super-route has no track of its own, so it opens as a regular [map context menu](../../map/map-context-menu.md) instead of a track view.
+
+In the context menu of a super-route or of one of its sections, the following rows link the routes to each other:
+
+- **<Translate android="true" ids="route_members"/>**. The sections that make up the super-route. Each section shows the distance to it from the opened point.
+- **<Translate android="true" ids="route_part_of"/>**. The super-route that the selected route belongs to.
+- **<Translate android="true" ids="multipoligon_related"/>**. Other routes connected with the selected one.
+
+Tap a section to open it as a track, with the same [route info](#route-info-and-elevation) and actions as for any other route. If a section has no track in the map data, its regular context menu opens instead.
+
+
 ### Save as a Track {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -202,6 +231,8 @@ Find routes using the [Search function](../../search/index.md) by name or by sel
 To search, go to the *<Translate android="true" ids="search_button"/>* menu or *<Translate android="true" ids="search_button,search_categories"/>* and enter your activity.
 
 Navigate to *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* to find desired routes. Routes search results display the route name, activity type, length, location, uphill/downhill (on Android), and distance to the nearest point. 
+
+A result that shows the length of a route opens this route as a track, even when the route shares its name with a [super-route](#super-routes).
 
 ### Routes Filters {#routes-filters}
 
