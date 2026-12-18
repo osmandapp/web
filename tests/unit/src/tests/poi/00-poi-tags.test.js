@@ -130,24 +130,26 @@ describe('getWptTags: the tags of a poi', () => {
         );
     });
 
-    test('a measure is shown in the units of the user', async () => {
-        const tags = await tagsOf({ ele: '1234', distance: '5000', maxweight: '3.25' });
+    test('a measure is named once and shown in the units of the user', async () => {
+        const tags = await tagsOf({ ele: '1234', distance: '50.2', maxweight: '3.25' });
         const inFeet = await WptTagsProvider.getWptTags(
-            { options: { ele: '1234' } },
+            { options: { ele: '1234', distance: '50.2' } },
             { isPoi: true },
             { ...CTX, unitsSettings: { len: 'si_mi_feet' } }
         );
 
         expect(tags.ele.value).toBe('1234 m');
-        expect(tags.distance.value).toBe('5 km');
+        expect(tags.distance).toMatchObject({ value: '50.2 km', textPrefix: 'distance' });
         expect(tags.maxweight.value).toBe('3.3 metric_ton');
         expect(inFeet.res.find((tag) => tag.key === 'ele').value).toBe('4048.6 foot');
+        expect(inFeet.res.find((tag) => tag.key === 'distance').value).toBe('31.2 mile');
     });
 
     test('a measure that is not a number is left as it is', async () => {
-        const tags = await tagsOf({ ele: 'high' });
+        const tags = await tagsOf({ ele: 'high', distance: '431 km' });
 
         expect(tags.ele.value).toBe('high');
+        expect(tags.distance.value).toBe('431 km');
     });
 
     test('the tags of the web itself are not shown', async () => {

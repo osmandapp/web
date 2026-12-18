@@ -21,6 +21,8 @@ export const lengthUnitsMap = {
 export const LARGE_UNIT = 'large';
 export const SMALL_UNIT = 'small';
 
+const MIN_VALUE_IN_LARGE_UNIT = { km: 0.999, mile: 0.249, nmi: 0.99 };
+
 /**
  * Converts speed from meters per second (m/s) to the specified target unit.
  *
@@ -112,6 +114,22 @@ export function isSmallLengthUnitFeet(ctx) {
 
 export function getLargeLengthUnit(ctx) {
     return lengthUnitsMap[ctx.unitsSettings.len].native.large;
+}
+
+export function formatLength(meters, ctx, t) {
+    const largeUnit = getLargeLengthUnit(ctx);
+    const value = convertMeters(meters, ctx.unitsSettings.len, LARGE_UNIT);
+    if (value <= MIN_VALUE_IN_LARGE_UNIT[largeUnit]) {
+        return `${Math.round(convertMeters(meters, ctx.unitsSettings.len))} ${t(getSmallLengthUnit(ctx))}`;
+    }
+    let digits = 2;
+    if (value >= 100) {
+        digits = 0;
+    } else if (value > 9.99) {
+        digits = 1;
+    }
+
+    return `${Number(value.toFixed(digits))} ${t(largeUnit)}`;
 }
 
 export function getSpeedUnit(ctx) {
