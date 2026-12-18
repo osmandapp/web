@@ -50,6 +50,7 @@ import LoginContext from '../context/LoginContext';
 import { poiUrlParams } from '../manager/PoiManager';
 import { createUrlParams } from '../util/Utils';
 import { useGpxFileDragRootZone } from '../util/hooks/useGpxFileDragZone';
+import ExitGuardDialog from '../dialogs/ExitGuardDialog';
 
 const ENCODED_COMMA = '%2C';
 const ENCODED_COLON = '%3A';
@@ -480,6 +481,7 @@ const GlobalFrame = () => {
                 setHistoryClears={setHistoryClears}
                 showInstallBanner={showInstallBanner}
             />
+            <ExitGuardDialog />
             <Dialog id={'se-error-dialog'} open={openErrorDialog} onClose={() => setOpenErrorDialog(false)}>
                 <DialogTitle className={dialogStyles.title}>{ctx.trackErrorMsg?.title}</DialogTitle>
                 <DialogContent className={dialogStyles.content}>{ctx.trackErrorMsg?.msg}</DialogContent>

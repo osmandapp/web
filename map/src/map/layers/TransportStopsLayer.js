@@ -16,6 +16,7 @@ import debounce from 'lodash-es/debounce';
 import { BBOX_COORDS_DECIMALS, MENU_INFO_OPEN_SIZE, MAIN_URL_WITH_SLASH, STOP_URL } from '../../manager/GlobalManager';
 import { getTransportStopApi } from '../../manager/SearchApi';
 import { createMapObject } from '../../manager/SearchManager';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
 export const TRANSPORT_STOPS_LAYER_ID = 'transport-stops-layer';
 
@@ -366,6 +367,9 @@ const TransportStopsLayer = () => {
                     hoverFromMap: true,
                     fromClick: true,
                 });
+                return;
+            }
+            if (deferObjectOpening(ctx, () => onClick(e))) {
                 return;
             }
 

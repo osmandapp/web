@@ -40,6 +40,7 @@ import { useNavigate } from 'react-router-dom';
 import { BBOX_COORDS_DECIMALS, EXPLORE_LAYER_ID } from '../../manager/GlobalManager';
 import { MARKER_Z_INDEX_MAIN } from '../util/ZIndexes';
 import { NAVIGATION_OBJECT_TYPE_SEARCH, passClickToNavigation } from '../../manager/NavigationManager';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
 export const EXPLORE_MIN_ZOOM = 6;
 
@@ -492,13 +493,16 @@ export default function ExploreLayer() {
 
     function addEventListeners({ marker, place, main = false, latlng, iconSize = SIMPLE_ICON_SIZE }) {
         // Add click event to open information about the place
-        marker.on('click', (e) => {
+        marker.on('click', function openPlace(e) {
             const lat = e.latlng?.lat ?? latlng?.lat;
             const lon = e.latlng?.lng ?? latlng?.lng;
             const wpt = { ...place.properties, lat, lng: lon, type: NAVIGATION_OBJECT_TYPE_SEARCH };
 
             // If NavigationLayer handled it (found empty input), don't open info
             if (lat && lon && passClickToNavigation(e, wpt)) {
+                return;
+            }
+            if (deferObjectOpening(ctx, () => openPlace(e))) {
                 return;
             }
             // Normal logic: open info

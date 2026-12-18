@@ -6,6 +6,7 @@ import BlueBtn from '../../../frame/components/btns/BlueBtn';
 import AppContext from '../../../context/AppContext';
 import TracksManager from '../../../manager/track/TracksManager';
 import { getShareFileInfo } from '../../../manager/ShareManager';
+import { openTrackAppearance } from '../../../manager/track/TrackAppearanceManager';
 import DownloadTrackDialog from '../../../dialogs/tracks/DownloadTrackDialog';
 import { ReactComponent as HideTrackIcon } from '../../../assets/icons/ic_action_hide.svg';
 import { ReactComponent as ShowTrackIcon } from '../../../assets/icons/ic_action_show.svg';
@@ -42,11 +43,11 @@ export default function CloudTrackActionsButtons({ track, toggleVisibility, chec
                     additionalStyle={flexBtn}
                 />
                 <BlueBtn
-                    action={() => {}}
+                    action={() => openTrackAppearance(ctx, track, toggleVisibility)}
                     id="se-track-actions-appearance"
-                    icon={<AppearanceIcon className={styles.wptActionButtonIconDisabled} />}
+                    icon={<AppearanceIcon className={styles.wptActionButtonIcon} />}
+                    tooltipTitle={t('shared_string_appearance')}
                     additionalStyle={flexBtn}
-                    disabled
                 />
                 <BlueBtn
                     action={() => TracksManager.handleEditCloudTrack(ctx)}

@@ -6,6 +6,7 @@ import { ReactComponent as RenameIcon } from '../../assets/icons/ic_action_edit_
 import DeleteWptDialog from '../../dialogs/favorites/DeleteWptDialog';
 import FavoritesManager, { findSelectedWpt, isNoValue, resolveWptAppearance } from '../../manager/FavoritesManager';
 import AppContext from '../../context/AppContext';
+import { guardExit } from '../../util/hooks/useExitGuard';
 import { useTranslation } from 'react-i18next';
 
 const FavoriteItemActions = forwardRef(({ marker, group, setOpenActions }, ref) => {
@@ -53,11 +54,7 @@ const FavoriteItemActions = forwardRef(({ marker, group, setOpenActions }, ref) 
                                 ctx.setAddFavorite({ editWpt: favorite, openKey: Date.now() });
                                 setOpenActions(false);
                             };
-                            if (ctx.exitGuards.wptEdit) {
-                                ctx.exitGuards.wptEdit.guard(action);
-                            } else {
-                                action();
-                            }
+                            guardExit(ctx, action, { replacesEditor: true });
                         }}
                     >
                         <ListItemIcon className={styles.iconAction}>

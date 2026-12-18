@@ -28,6 +28,7 @@ import { ensureLeafletPane } from '../util/LayerUtils';
 import { TRAVEL_SEARCH_PANE_Z_INDEX } from '../util/ZIndexes';
 import { formatActivity } from '../../menu/travel/TravelRoutesResult';
 import styles from '../map.module.css';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
 const ROUTE_GPX_DATA = 'gpx_data';
 const SEARCH_RADIUS_PX = 20;
@@ -191,8 +192,11 @@ export default function TravelLayer() {
                             id: route.properties.id,
                             baseColor: color,
                         });
-                        polyline.on('click', (e) => {
+                        polyline.on('click', function openTravelRoute(e) {
                             L.DomEvent.stopPropagation(e);
+                            if (deferObjectOpening(ctx, () => openTravelRoute(e))) {
+                                return;
+                            }
                             ttx.setSelectedTravelRoute({ route, show: true });
                             updateQueryParam({
                                 key: TRAVEL_ROUTE_ID_PARAM,
@@ -278,7 +282,10 @@ export default function TravelLayer() {
                         user: place.properties.user,
                     });
                     attachAutoClosePopup(marker, html, [0, -POINT_RADIUS]);
-                    marker.on('click', () => {
+                    marker.on('click', function openTravelPlace() {
+                        if (deferObjectOpening(ctx, openTravelPlace)) {
+                            return;
+                        }
                         ttx.setSelectedTravelRoute({ route: { properties: place.properties }, show: true });
                         updateQueryParam({ key: TRAVEL_ROUTE_ID_PARAM, value: String(id), replace: false });
                     });

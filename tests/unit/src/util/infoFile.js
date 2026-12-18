@@ -11,11 +11,16 @@ function readBlob(blob) {
     });
 }
 
-/** Read the gzipped JSON the app has sent as a request body. */
-export async function readGzipJson(blob) {
+/** Read the gzipped text the app has sent as a request body. */
+export async function readGzipText(blob) {
     const buffer = await readBlob(blob);
 
-    return JSON.parse(gunzipSync(Buffer.from(buffer)).toString('utf-8'));
+    return gunzipSync(Buffer.from(buffer)).toString('utf-8');
+}
+
+/** Read the gzipped JSON the app has sent as a request body. */
+export async function readGzipJson(blob) {
+    return JSON.parse(await readGzipText(blob));
 }
 
 /** Read what the app has actually uploaded to /mapapi/update-info (gzipped JSON inside FormData). */

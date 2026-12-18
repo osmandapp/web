@@ -134,46 +134,8 @@
     margin-bottom: 0 !important;
 }
 
-.shapeToggleGroup {
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    padding: 4px;
-    border-radius: 10px;
-    background: rgba(33, 33, 33, 0.06);
-    flex-shrink: 0;
+.shapeToggle {
     margin-right: 6px;
-}
-
-.shapeToggleBtn {
-    width: 50px;
-    height: 28px;
-    border-radius: 6px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: background-color 0.15s ease;
-    fill: var(--svg-icon-color);
-}
-
-.shapeToggleBtn:not(.shapeToggleBtnSelected):hover {
-    background-color: rgba(33, 33, 33, 0.06);
-}
-
-.shapeToggleBtnSelected {
-    background-color: #ffffff;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
-}
-
-.shapeToggleIcon {
-    width: 24px;
-    height: 24px;
-    fill: inherit;
-}
-
-.shapeToggleIconSelected {
-    fill: var(--selected-color);
 }
 
 .colorCircleContainer {

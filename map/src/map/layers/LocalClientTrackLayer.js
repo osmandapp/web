@@ -47,6 +47,7 @@ import {
 import { hideMarkersUnderPin } from '../util/MarkerSelectionService';
 import { passClickToNavigation } from '../../manager/NavigationManager';
 import { assignPointIds, assignWptIds, findPointIndex } from '../../manager/track/TrackOperations';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
 const EDITOR_PICKS_POINT_CLASS = 'track-editor-picks-point';
 
@@ -375,12 +376,15 @@ export default function LocalClientTrackLayer() {
             if (fitBounds) {
                 pendingZoomRef.current = true;
             }
-            layer.on('click', (e) => {
+            layer.on('click', function openLocalTrack(e) {
                 if (!isWptClick(e) && passClickToNavigation(e)) {
                     return;
                 }
                 if (!ctx.createTrack?.enable) {
                     L.DomEvent.stopPropagation(e);
+                    if (deferObjectOpening(ctx, () => openLocalTrack(e))) {
+                        return;
+                    }
                     ctx.setCreateTrack({
                         enable: true, // start-editor
                         edit: true,

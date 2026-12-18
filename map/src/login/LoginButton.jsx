@@ -9,6 +9,7 @@ import { ReactComponent as PersonIcon } from '../assets/icons/ic_action_user_acc
 import { MAIN_URL_WITH_SLASH } from '../manager/GlobalManager';
 import LoginContext from '../context/LoginContext';
 import { closeSubPages } from '../menu/MainMenu';
+import { guardExit } from '../util/hooks/useExitGuard';
 
 export default function LoginButton({ openMainMenu, setMenuInfo, setShowInfoBlock }) {
     const ctx = useContext(AppContext);
@@ -62,7 +63,7 @@ export default function LoginButton({ openMainMenu, setMenuInfo, setShowInfoBloc
                 minHeight: 'var(--profile-menu-button-height)',
                 maxHeight: 'var(--profile-menu-button-height)',
             }}
-            onClick={openLogin}
+            onClick={() => guardExit(ctx, openLogin)}
         >
             <ListItemButton
                 id={ltx.loginUser && ltx.isLoggedIn() ? 'se-logout-button' : 'se-login-button'}

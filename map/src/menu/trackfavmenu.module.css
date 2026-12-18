@@ -224,3 +224,13 @@
     font-weight: 500 !important;
     line-height: 140% !important;
 }
+
+.quickColors {
+    display: flex;
+    gap: 4px;
+    padding: 8px 12px;
+}
+
+.quickColor {
+    border-radius: 50% !important;
+}

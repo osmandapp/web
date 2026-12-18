@@ -1,11 +1,116 @@
 import { apiPost } from '../../util/HttpApi';
-import { getResolvedPointsGroups, INFO_FILE_EXT, GPX_FILE_TYPE } from './TracksManager';
+import { getResolvedPointsGroups, INFO_FILE_EXT, GPX_FILE_TYPE, isSameTrack, preparedGpxFile } from './TracksManager';
 import { isCloudTrack, isLocalTrack } from '../../context/AppContext';
 import { saveTrackToLocalStorage } from '../../context/LocalTrackStorage';
 import isEmpty from 'lodash-es/isEmpty';
+import { numberToColorString } from '../../util/ColorUtil';
+import Utils from '../../util/Utils';
 
 const VISIBILITY_DEBOUNCE_MS = 1000;
 const TRACKS_PREFIX = '/tracks/';
+
+export const TRACK_WIDTH_THIN = 'thin';
+export const TRACK_WIDTH_MEDIUM = 'medium';
+export const TRACK_WIDTH_BOLD = 'bold';
+export const TRACK_WIDTH_CUSTOM_MIN = 1;
+export const TRACK_WIDTH_CUSTOM_MAX = 24;
+
+const INFO_COLOR = 'color';
+const INFO_WIDTH = 'width';
+const INFO_SHOW_ARROWS = 'show_arrows';
+const INFO_SHOW_START_FINISH = 'show_start_finish';
+const INFO_KEYS = {
+    color: INFO_COLOR,
+    width: INFO_WIDTH,
+    showArrows: INFO_SHOW_ARROWS,
+    showStartFinish: INFO_SHOW_START_FINISH,
+};
+const UNSET_INFO_COLOR = '#00000000';
+const UNSET_INFO_WIDTH = '';
+
+/** Track appearance: a field set in `.info` wins over the same GPX tag. */
+export function getTrackAppearance(track) {
+    const info = isUnsetAppearanceInfo(track?.info) ? null : track?.info;
+    const gpx = track?.trackAppearance;
+
+    return {
+        color: valueIfSet(infoColorToString(info?.[INFO_COLOR]), UNSET_INFO_COLOR) ?? gpx?.color,
+        width: valueIfSet(info?.[INFO_WIDTH], UNSET_INFO_WIDTH) ?? gpx?.width,
+        showArrows: toBoolean(info?.[INFO_SHOW_ARROWS] ?? gpx?.showArrows),
+        showStartFinish: toBoolean(info?.[INFO_SHOW_START_FINISH] ?? gpx?.showStartFinish),
+    };
+}
+
+export function getAppearanceTrack(ctx, name) {
+    const loaded = ctx.gpxFiles?.[name];
+    if (loaded?.url) {
+        return loaded;
+    }
+
+    return ctx.selectedGpxFile?.name === name ? ctx.selectedGpxFile : null;
+}
+
+export function getCloudTrackAppearance(ctx, name) {
+    return getTrackAppearance(getAppearanceTrack(ctx, name) ?? { info: findInfoFile(ctx, name)?.details?.data });
+}
+
+export async function openTrackAppearance(ctx, track, toggleVisibility) {
+    if (!isSameTrack(track, ctx.selectedGpxFile) || !isCloudTrack(ctx)) {
+        await toggleVisibility(true, { showInfo: true, zoomToTrack: true });
+    }
+    ctx.setAppearanceEditor({ trackName: track.name });
+}
+
+export function getGpxTrackAppearance(track) {
+    return getTrackAppearance({ trackAppearance: track?.trackAppearance });
+}
+
+/** Writes only the given appearance fields; a field given as undefined is removed. */
+export function buildAppearanceInfo(info, cloudName, appearance) {
+    const result = buildGpxTrackInfo(info, cloudName);
+    if (isUnsetAppearanceInfo(info)) {
+        Object.values(INFO_KEYS).forEach((key) => delete result[key]);
+    }
+    Object.entries(appearance).forEach(([field, value]) =>
+        setInfoValue(result, INFO_KEYS[field], INFO_KEYS[field] === INFO_COLOR ? value?.toUpperCase() : value)
+    );
+
+    return result;
+}
+
+/** Appearance with the values the map uses when a field is not set. */
+export function getEffectiveTrackAppearance(appearance) {
+    return {
+        ...appearance,
+        width: appearance.width ?? TRACK_WIDTH_MEDIUM,
+        showArrows: !!appearance.showArrows,
+        showStartFinish: appearance.showStartFinish !== false,
+    };
+}
+
+export async function loadInfoData(cloudName) {
+    const { infoUrl } = preparedGpxFile({ file: { type: GPX_FILE_TYPE, name: cloudName } });
+    const data = await Utils.getFileData({ url: infoUrl });
+    try {
+        return data ? JSON.parse(data) : null;
+    } catch {
+        return null;
+    }
+}
+
+export function setTrackAppearancePreview(ctx, trackName, appearance) {
+    ctx.mutateGpxFiles((files) => {
+        const file = files[trackName];
+        if (file && (file.appearancePreview ?? null) !== appearance) {
+            file.appearancePreview = appearance;
+            file.redrawAppearance = true;
+        }
+    });
+}
+
+export function isCustomTrackWidth(width) {
+    return width != null && ![TRACK_WIDTH_THIN, TRACK_WIDTH_MEDIUM, TRACK_WIDTH_BOLD].includes(width);
+}
 
 /** Strip `points` arrays from groups and their `ext` (they are large and not needed in `.info`). */
 export function sanitizePointsGroups(pointsGroups = {}) {
@@ -149,13 +254,15 @@ export function updateGroupsVisibility(ctx, groupNames, hidden, debouncerTimer) 
                     files[updatedGpxFile.name].info = updatedGpxFile.info;
                 }
             });
-            const infoFile = findInfoFile(ctx, updatedGpxFile.name);
             if (debouncerTimer.current) {
                 clearTimeout(debouncerTimer.current);
             }
             debouncerTimer.current = setTimeout(async () => {
                 debouncerTimer.current = null;
-                const success = await createOrUpdateInfoFile(ctx, updatedGpxFile, updatedGpxFile.name, infoFile);
+                const current = ctx.selectedGpxFileRef.current;
+                const fileToSave = current?.name === updatedGpxFile.name ? current : updatedGpxFile;
+                const infoFile = findInfoFile(ctx, fileToSave.name);
+                const success = await createOrUpdateInfoFile(ctx, fileToSave, fileToSave.name, infoFile);
                 if (success) {
                     ctx.setSelectedGpxFile((cur) => ({ ...cur, cloudRedrawWpts: true, infoChanged: false }));
                 } else {
@@ -169,4 +276,28 @@ export function updateGroupsVisibility(ctx, groupNames, hidden, debouncerTimer) 
 
         return updatedGpxFile;
     });
+}
+
+function isUnsetAppearanceInfo(info) {
+    return info?.[INFO_WIDTH] === UNSET_INFO_WIDTH && info?.[INFO_COLOR] === UNSET_INFO_COLOR;
+}
+
+function valueIfSet(value, unsetValue) {
+    return value === unsetValue ? undefined : value;
+}
+
+function infoColorToString(color) {
+    return typeof color === 'number' ? numberToColorString(color) : color;
+}
+
+function toBoolean(value) {
+    return value == null ? undefined : value === true || value === 'true';
+}
+
+function setInfoValue(info, key, value) {
+    if (value == null) {
+        delete info[key];
+    } else {
+        info[key] = value;
+    }
 }

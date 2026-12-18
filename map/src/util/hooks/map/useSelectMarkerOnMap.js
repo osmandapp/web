@@ -23,6 +23,7 @@ import { FAVORITE_FILE_TYPE } from '../../../manager/FavoritesManager';
 import { TRANSPORT_STOPS_LAYER_ID } from '../../../map/layers/TransportStopsLayer';
 import { SEARCH_LAYER_ID } from '../../../manager/GlobalManager';
 import { OBJECT_TYPE_CLOUD_TRACK } from '../../../context/AppContext';
+import { hasUnsavedChanges } from '../useExitGuard';
 
 const EXPLORE_MAIN_MARKER_PIN_BACKGROUND = '#ffffff';
 const HOVER_OUTLINE_GAP = 6;
@@ -128,7 +129,7 @@ export function useSelectMarkerOnMap({ ctx, getLayers, layers: layersProp, type,
     useEffect(() => {
         if (!map) return;
 
-        if (ctx.addFavorite?.editWpt && ctx.exitGuards.wptEdit?.hasChanges) {
+        if (ctx.addFavorite?.editWpt && hasUnsavedChanges(ctx)) {
             return;
         }
 

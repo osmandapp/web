@@ -40,7 +40,7 @@ export default async function test() {
         await waitBy(By.id('se-edit-fav-dialog'));
         await sendKeysBy(By.id('se-fav-name-input'), ' edited');
         await actionIdleWait(); // guard is re-registered in context after typing, let it settle
-        // click tracks menu → navigates to tracks URL → guard intercepts → dialog appears
+        // click tracks menu → guard asks before the menu switches
         await clickBy(By.id('se-show-menu-tracks'));
         await waitBy(By.id('se-exit-dialog-keep-editing'));
         await clickBy(By.id('se-exit-dialog-keep-editing'));
@@ -51,8 +51,7 @@ export default async function test() {
         await waitBy(By.id('se-exit-dialog-exit'));
         await clickBy(By.id('se-exit-dialog-exit'));
         await waitByRemoved(By.id('se-edit-fav-dialog'));
-        // navigate back to favorites root
-        await actionOpenFavorites();
+        // the dialog comes before the menu switches, so the favorites stay open after Keep editing
         await clickBy(By.id('se-back-folder-button-favorites'));
         await waitBy(By.id(`se-menu-fav-${shopGroupName}`));
         // --- Test 2: Add from map → type name → open context menu again → add favorite → guard fires → dialog ---

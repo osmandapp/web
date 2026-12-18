@@ -2,7 +2,7 @@ import {
     hasAlpha,
     hexToRgba,
     hsvToRgb,
-    numberToRgba,
+    numberToColorString,
     parseColorToRgba,
     parseCssRgb,
     parseHexAlphaLast,
@@ -104,14 +104,14 @@ describe('hexToRgba', () => {
     });
 });
 
-describe('numberToRgba', () => {
+describe('numberToColorString', () => {
     test('packed 0xAARRGGBB', () => {
-        expect(numberToRgba(0xff4caf50)).toBe('rgb(76 175 80)');
-        expect(numberToRgba(0x804caf50)).toBe('rgb(76 175 80 / 50.2%)');
+        expect(numberToColorString(0xff4caf50)).toBe('#4caf50');
+        expect(numberToColorString(0x804caf50)).toBe('#804caf50');
     });
 
     test('negative int is read as unsigned', () => {
-        expect(numberToRgba(-15679248)).toBe('rgb(16 192 240)');
+        expect(numberToColorString(-15679248)).toBe('#10c0f0');
     });
 });
 

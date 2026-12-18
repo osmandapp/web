@@ -28,6 +28,7 @@ import { SHARE_FILE_TYPE } from '../../menu/share/shareConstants';
 import { addLayerToMap, applyZoomToFit } from '../util/MapManager';
 import { TRACKS_KEY, useRecentDataSaver } from '../../util/hooks/menu/useRecentDataSaver';
 import { useNavigate } from 'react-router-dom';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 import GeometryUtil from 'leaflet-geometryutil';
 import L from 'leaflet';
 
@@ -49,6 +50,9 @@ function clickHandler({ ctx, file, navigate, recentSaver, map, e }) {
                 showTrackMenu({ ctx, file, navigate });
             }
         }
+        return;
+    }
+    if (deferObjectOpening(ctx, () => clickHandler({ ctx, file, navigate, recentSaver, map, e }))) {
         return;
     }
     ctx.setSelectedWpt(null);
@@ -319,6 +323,12 @@ const CloudTrackLayer = () => {
         const newFiles = { ...files };
 
         Object.values(newFiles).forEach((file) => {
+            // appearance is applied when the layer is built, so a changed one needs a new layer
+            if (file.gpx && file.redrawAppearance) {
+                file.redrawAppearance = false;
+                unregisterCleanupFileLayer(file);
+                file.gpx = removeLayerFromMap(file, map);
+            }
             if (file.url && !file.gpx && (file.showOnMap || file.zoomToTrack)) {
                 processed++;
                 file.gpx = addTrackToMap({ ctx, mtx, file, map, recentSaver, navigate });
