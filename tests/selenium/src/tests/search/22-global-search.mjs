@@ -1,6 +1,6 @@
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import actionLogIn from '../../actions/login/actionLogIn.mjs';
-import { clickBy, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
+import { clickBy, matchTextBy, sendKeysBy, waitBy, waitByRemoved } from '../../lib.mjs';
 import { By } from 'selenium-webdriver';
 import actionFinish from '../../actions/actionFinish.mjs';
 import setView from '../../actions/setView.mjs';
@@ -44,6 +44,15 @@ export default async function test() {
     await clickBy(By.id('se-search-input-search'));
     await waitByRemoved(By.id('se-loading-page'));
     await waitBy(By.id('se-search-results'));
+
+    await setView({ lat: 49.083, lon: 19.612, zoom: 12 });
+    await clickBy(By.id('se-search-input-cancel'));
+    await waitBy(By.id('se-empty-search'));
+    await clickBy(By.id('se-search-input'));
+    await sendKeysBy(By.id('se-search-input'), 'Tatranska magistrala');
+    await clickBy(By.id('se-search-input-search'));
+    await waitByRemoved(By.id('se-loading-page'));
+    await matchTextBy(By.id('se-search-route-stats'), 'km');
 
     await actionFinish();
 }

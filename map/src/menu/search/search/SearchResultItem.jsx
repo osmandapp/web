@@ -12,6 +12,9 @@ import {
 import { ReactComponent as InfoIcon } from '../../../assets/icons/ic_action_info_outlined.svg';
 import { ReactComponent as LocationIcon } from '../../../assets/icons/ic_action_location_marker_outlined.svg';
 import { ReactComponent as ShowOutlinedIcon } from '../../../assets/icons/ic_action_show_outlined.svg';
+import { ReactComponent as LengthIcon } from '../../../assets/icons/ic_action_length_12.svg';
+import { ReactComponent as UphillIcon } from '../../../assets/icons/ic_action_arrow_up_12.svg';
+import { ReactComponent as DownhillIcon } from '../../../assets/icons/ic_action_arrow_down_12.svg';
 import MenuItemWithLines from '../../components/MenuItemWithLines';
 import DefaultItem from '../../../frame/components/items/DefaultItem';
 import styles from '../search.module.css';
@@ -34,6 +37,7 @@ import {
 } from '../../../manager/searchConstants';
 import { createSearchMatchedObjectActions } from '../../../manager/SpatialSearchMatchedObjects';
 import DistanceInfo from '../../../infoblock/components/common/DistanceInfo';
+import { formatLength } from '../../settings/units/UnitsConverter';
 import {
     ADDRESS_1,
     ADDRESS_2,
@@ -53,7 +57,12 @@ import {
     TYPE,
     WEB_PREFIX,
 } from '../../../infoblock/components/wpt/WptTagsProvider';
-import { getObjIdSearch, getPoiParentCategory, openTrackWptFromSearch } from '../../../manager/SearchManager';
+import {
+    getObjIdSearch,
+    getPoiParentCategory,
+    getRouteStats,
+    openTrackWptFromSearch,
+} from '../../../manager/SearchManager';
 import { LatLng } from 'leaflet';
 import { POI_LAYER_ID } from '../../../manager/GlobalManager';
 import DividerWithMargin from '../../../frame/components/dividers/DividerWithMargin';
@@ -310,6 +319,8 @@ export default function SearchResultItem({ item, typeItem, index, loc = null, is
         }
     }
 
+    const routeStats = getRouteStats(item.properties);
+
     function addInfo() {
         return info ?? '';
     }
@@ -326,7 +337,7 @@ export default function SearchResultItem({ item, typeItem, index, loc = null, is
     }
 
     function addCity() {
-        if (!city) return '';
+        if (!city || routeStats) return '';
         return ` · ${city}`;
     }
 
@@ -382,10 +393,10 @@ export default function SearchResultItem({ item, typeItem, index, loc = null, is
                 id={id}
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
-                className={`${styles.searchItem} ${isHovered ? styles.searchHoverItem : ''}`}
+                className={`${styles.searchItem} ${isHovered ? styles.searchHoverItem : ''} ${routeStats ? styles.routeItem : ''}`}
                 onClick={clickHandler}
             >
-                <ListItemText>
+                <ListItemText className={routeStats ? styles.routeItemText : undefined}>
                     <MenuItemWithLines className={styles.titleText} name={name} maxLines={2}>
                         {altName && (
                             <Typography component="span" className={styles.titleText}>
@@ -454,6 +465,18 @@ export default function SearchResultItem({ item, typeItem, index, loc = null, is
                     )}
                 </ListItemText>
                 <ListItemIcon className={styles.categoryItemIcon}>{icon}</ListItemIcon>
+                {routeStats && (
+                    <Typography
+                        id="se-search-route-stats"
+                        component="div"
+                        className={`${styles.placeTypes} ${styles.routeStats}`}
+                    >
+                        <RouteStat icon={LengthIcon} meters={routeStats.length} />
+                        {routeStats.uphill && <RouteStat icon={UphillIcon} meters={routeStats.uphill} />}
+                        {routeStats.downhill && <RouteStat icon={DownhillIcon} meters={routeStats.downhill} />}
+                        {city && <span>{`· ${city}`}</span>}
+                    </Typography>
+                )}
             </MenuItem>
             <DividerWithMargin margin={'16px'} />
             {showMatched && (
@@ -510,4 +533,16 @@ function buildWptMarker(item, name, distance, bearing) {
             getLatLng: () => ({ lat: item.geometry.coordinates[1], lng: item.geometry.coordinates[0] }),
         },
     };
+}
+
+function RouteStat({ icon: Icon, meters }) {
+    const ctx = useContext(AppContext);
+    const { t } = useTranslation();
+
+    return (
+        <span className={styles.routeStat}>
+            <Icon className={styles.routeStatIcon} />
+            {formatLength(meters, ctx, t)}
+        </span>
+    );
 }
