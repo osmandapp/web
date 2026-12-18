@@ -384,9 +384,11 @@ export async function renameFolder(folder, newName, ctx) {
         updateSortList({ oldName: folder.fullName, newName: newFolderName, isTracks: true, ctx });
         refreshGlobalFiles({ ctx }).then();
     } else {
+        const msg = i18n.t('web:rename_error_msg', { name: folder.name });
+        const serverError = getServerErrorMessage(res);
         ctx.setTrackErrorMsg({
-            title: 'Duplicate error',
-            msg: res.data,
+            title: i18n.t('web:rename_error_title'),
+            msg: serverError ? `${msg}: ${serverError}` : msg,
         });
     }
 }
