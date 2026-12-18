@@ -62,7 +62,7 @@ export default function TrackAppearancePanel() {
 
     const { t } = useTranslation();
 
-    const { trackName } = ctx.editAppearance;
+    const { trackName } = ctx.appearanceEditor;
     const [savedAppearance] = useState(() => getCloudTrackAppearance(ctx, trackName));
     const [draft, setDraft] = useState(savedAppearance);
     const [customWidth, setCustomWidth] = useState(() =>
@@ -96,7 +96,7 @@ export default function TrackAppearancePanel() {
         : t(WIDTH_MODES.find((mode) => mode.value === widthMode)?.label);
 
     function close() {
-        ctx.setEditAppearance(null);
+        ctx.setAppearanceEditor({ trackName: null });
     }
 
     function setValue(key, value) {

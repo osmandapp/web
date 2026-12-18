@@ -12,7 +12,7 @@ export default function CloseMenuBtn() {
     const { t } = useTranslation();
 
     const editingFavorite = !!ctx.addFavorite?.location || !!ctx.addFavorite?.editWpt;
-    if (!ctx.closableMenu || editingFavorite || ctx.editAppearance) {
+    if (!ctx.closableMenu || editingFavorite || ctx.appearanceEditor.trackName) {
         return null;
     }
 

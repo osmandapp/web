@@ -198,8 +198,7 @@ export const AppContextProvider = (props) => {
     const [pendingExitAction, setPendingExitAction] = useState(null);
     // Edit favorite → Change location: { start: {lat, lng}, infoBlockWidthPx, center: {lat, lng} | null }
     const [changeLocation, setChangeLocation] = useState(null);
-    // Track → Appearance: { trackName }
-    const [editAppearance, setEditAppearance] = useState(null);
+    const [appearanceEditor, setAppearanceEditor] = useState({ trackName: null });
 
     const [processingGroups, setProcessingGroups] = useState(false);
     const [processingDownloads, setProcessingDownloads] = useState([]);
@@ -548,8 +547,8 @@ export const AppContextProvider = (props) => {
                 setPendingExitAction,
                 changeLocation,
                 setChangeLocation,
-                editAppearance,
-                setEditAppearance,
+                appearanceEditor,
+                setAppearanceEditor,
                 localTracks,
                 setLocalTracks,
                 currentObjectType,

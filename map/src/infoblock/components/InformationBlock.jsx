@@ -135,10 +135,13 @@ export default function InformationBlock({
 
     useEffect(() => {
         if (hasUnsavedChanges(ctx)) return;
-        if (ctx.editAppearance && (!isCloudTrack(ctx) || ctx.selectedGpxFile?.name !== ctx.editAppearance.trackName)) {
-            ctx.setEditAppearance(null);
+        if (
+            ctx.appearanceEditor.trackName &&
+            (!isCloudTrack(ctx) || ctx.selectedGpxFile?.name !== ctx.appearanceEditor.trackName)
+        ) {
+            ctx.setAppearanceEditor({ trackName: null });
         }
-    }, [ctx.currentObjectType, ctx.selectedGpxFile?.name, ctx.editAppearance]);
+    }, [ctx.currentObjectType, ctx.selectedGpxFile?.name, ctx.appearanceEditor]);
 
     useEffect(() => {
         if (closeShareMenu) {
@@ -495,8 +498,8 @@ export default function InformationBlock({
                 !showTravelLoading &&
                 (showWptEditPanel ? (
                     <WptEditPanel key={ctx.addFavorite?.openKey} setShowInfoBlock={setShowInfoBlock} />
-                ) : ctx.editAppearance ? (
-                    <TrackAppearancePanel key={ctx.editAppearance.trackName} />
+                ) : ctx.appearanceEditor.trackName ? (
+                    <TrackAppearancePanel key={ctx.appearanceEditor.trackName} />
                 ) : openWptDetails ? (
                     ctx.photoGallery ? (
                         <WptPhotoList photos={ctx.photoGallery} />
