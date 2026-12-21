@@ -1,4 +1,4 @@
-import React, { useContext, useEffect, useState } from 'react';
+import React, { useContext, useState } from 'react';
 import { Box, IconButton, ListItem, ListItemButton, Menu } from '@mui/material';
 import { ReactComponent as AddIcon } from '../../../../assets/icons/ic_action_add.svg';
 import { useTranslation } from 'react-i18next';
@@ -12,14 +12,8 @@ import ActionsMenuItems from '../../../../frame/components/other/ActionsMenuItem
 import ColorBlock from '../../../../frame/components/other/ColorBlock';
 import { getShapeSvg, SelectedMarker } from './WptIconPreview';
 import ColorPickerDialog from './ColorPickerDialog';
-import {
-    clearLocalPalette,
-    loadColorPalette,
-    loadLocalPalette,
-    nextPaletteId,
-    saveColorPalette,
-    saveLocalPalette,
-} from '../../../../manager/ColorPaletteManager';
+import { isSameColor, nextPaletteId, saveUserPalette } from '../../../../manager/ColorPaletteManager';
+import useUserPalette from '../../../../util/hooks/useUserPalette';
 import { hasAlpha } from '../../../../util/ColorUtil';
 import { ReactComponent as EditIcon } from '../../../../assets/icons/ic_action_appearance.svg';
 import { ReactComponent as DuplicateIcon } from '../../../../assets/icons/ic_action_copy.svg';
@@ -31,46 +25,40 @@ const CIRCLE = BACKGROUND_WPT_SHAPE_CIRCLE;
 const COLOR_ITEM_SIZE = 36;
 const COLOR_ITEM_CONTAINER = 48;
 
-export default function ColorSelectionPanel({ selectedColor, setSelectedColor, favoriteShape, onClose }) {
+export function ColorCircle({ color, shape, size, containerSize, selected }) {
+    return (
+        <Box className={styles.colorCircleContainer} sx={{ width: containerSize, height: containerSize }}>
+            <Box
+                className={hasAlpha(color) ? styles.colorCheckerBg : undefined}
+                sx={{ width: size, height: size, borderRadius: '50%', overflow: 'hidden' }}
+                dangerouslySetInnerHTML={{ __html: getShapeSvg(shape ?? CIRCLE, color, size) }}
+            />
+            {selected && <SelectedMarker size={containerSize} />}
+        </Box>
+    );
+}
+
+export default function ColorSelectionPanel({
+    selectedColor,
+    setSelectedColor,
+    favoriteShape,
+    onClose,
+    colorRequired = true,
+}) {
     const ctx = useContext(AppContext);
     const { isProAccount } = useContext(LoginContext);
     const { t } = useTranslation();
 
-    const [colors, setColors] = useState([]); // [{ id, value }] — id is the stable palette index
+    const [colors, setColors] = useUserPalette({ reload: true });
+
     const [contextMenu, setContextMenu] = useState(null); // { index, anchorEl }
     const [pickerOpen, setPickerOpen] = useState(false);
     const [editIndex, setEditIndex] = useState(null);
 
     const isPro = isProAccount();
 
-    useEffect(() => {
-        if (isPro) {
-            loadColorPalette().then((cloudColors) => {
-                const localColors = loadLocalPalette();
-                if (localColors.length > 0) {
-                    // Migrate local colors to cloud: merge, deduplicate by value, cloud takes priority
-                    const merged = mergeColors(cloudColors, localColors);
-                    saveColorPalette(merged, ctx.setNotification).then((ok) => {
-                        if (ok) clearLocalPalette();
-                    });
-                    setColors(merged);
-                } else {
-                    if (cloudColors.length > 0) setColors(cloudColors);
-                }
-            });
-        } else {
-            const localColors = loadLocalPalette();
-            if (localColors.length > 0) setColors(localColors);
-        }
-    }, []);
-
     async function savePalette(items) {
-        if (isPro) {
-            return saveColorPalette(items, ctx.setNotification);
-        }
-        saveLocalPalette(items);
-
-        return true;
+        return saveUserPalette(isPro, items, ctx.setNotification);
     }
 
     function handleSelect(color) {
@@ -96,7 +84,7 @@ export default function ColorSelectionPanel({ selectedColor, setSelectedColor, f
     async function handleDuplicate() {
         const idx = contextMenu.index;
         closeContextMenu();
-        const copy = { id: nextPaletteId(colors), value: colors[idx].value };
+        const copy = { id: nextPaletteId(colors), value: colors[idx].value, lastUsed: colors[idx].lastUsed };
         const updated = [copy, ...colors];
         const ok = await savePalette(updated);
         if (ok) {
@@ -113,7 +101,7 @@ export default function ColorSelectionPanel({ selectedColor, setSelectedColor, f
         if (ok) {
             setColors(updated);
             const colorStillAvailable = updated.some((c) => c.value === removed.value);
-            if (removed.value === selectedColor && !colorStillAvailable) {
+            if (colorRequired && isSameColor(removed.value, selectedColor) && !colorStillAvailable) {
                 setSelectedColor(updated[0]?.value ?? MarkerOptions.DEFAULT_WPT_COLOR);
             }
         }
@@ -135,7 +123,7 @@ export default function ColorSelectionPanel({ selectedColor, setSelectedColor, f
             if (!ok) return;
             setPickerOpen(false);
             setColors(updated);
-            if (colors[editIndex].value === selectedColor) {
+            if (isSameColor(colors[editIndex].value, selectedColor)) {
                 setSelectedColor(color);
             }
         } else {
@@ -169,7 +157,7 @@ export default function ColorSelectionPanel({ selectedColor, setSelectedColor, f
             <Box className={styles.iconSelectionContent}>
                 <Box className={styles.iconGrid}>
                     {colors.map(({ id, value }, index) => {
-                        const isSelected = value === selectedColor;
+                        const isSelected = isSameColor(value, selectedColor);
                         return (
                             <ListItem key={id} className={styles.iconGridItem} component="div" disablePadding>
                                 <ListItemButton
@@ -234,26 +222,5 @@ export default function ColorSelectionPanel({ selectedColor, setSelectedColor, f
                 onClose={handlePickerClose}
             />
         </SecondaryMenuDrawer>
-    );
-}
-
-function mergeColors(cloudColors, localColors) {
-    const cloudValues = new Set(cloudColors.map((c) => c.value));
-    const localOnly = localColors.filter((c) => !cloudValues.has(c.value));
-    const merged = [...cloudColors, ...localOnly];
-
-    return merged.map((c, i) => ({ ...c, id: i + 1 }));
-}
-
-function ColorCircle({ color, shape, size, containerSize, selected }) {
-    return (
-        <Box className={styles.colorCircleContainer} sx={{ width: containerSize, height: containerSize }}>
-            <Box
-                className={hasAlpha(color) ? styles.colorCheckerBg : undefined}
-                sx={{ width: size, height: size, borderRadius: '50%', overflow: 'hidden' }}
-                dangerouslySetInnerHTML={{ __html: getShapeSvg(shape ?? CIRCLE, color, size) }}
-            />
-            {selected && <SelectedMarker size={containerSize} />}
-        </Box>
     );
 }

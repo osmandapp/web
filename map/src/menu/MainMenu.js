@@ -101,6 +101,7 @@ import { getShareFileInfo, updateUserRequests } from '../manager/ShareManager';
 import { debouncer } from '../context/TracksRoutingCache';
 import TrackAnalyzerMenu from './analyzer/TrackAnalyzerMenu';
 import { processDisplayTrack, resetCloudTracksMenu } from '../manager/track/TracksManager';
+import { guardExit, hasUnsavedChanges } from '../util/hooks/useExitGuard';
 import { getLoginRedirect, openLoginMenu } from '../manager/LoginManager';
 import { saveSortToDB } from '../context/FavoriteStorage';
 import {
@@ -231,7 +232,7 @@ export default function MainMenu({
             openMenuInNewTab(item);
             return;
         }
-        selectMenu({ item });
+        guardExit(ctx, () => selectMenu({ item }));
     };
 
     const handleDrawer = () => {
@@ -830,7 +831,7 @@ export default function MainMenu({
     }
 
     function doSelectMenu({ item }) {
-        const editInProgress = !!ctx.exitGuards.wptEdit?.hasChanges;
+        const editInProgress = hasUnsavedChanges(ctx);
         if (!editInProgress) {
             closeSubPages({ ctx, ltx });
         }

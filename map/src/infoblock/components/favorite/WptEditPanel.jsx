@@ -2,6 +2,8 @@ import { Box, IconButton, ListItemText } from '@mui/material';
 import React, { Fragment, useContext, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import AppContext, { isTrack } from '../../../context/AppContext';
+import LoginContext from '../../../context/LoginContext';
+import { markPaletteColorUsed } from '../../../manager/ColorPaletteManager';
 import { Add, Delete, EditLocationAltOutlined } from '@mui/icons-material';
 import MarkerOptions, { resolvePoiIconKey } from '../../../map/markers/MarkerOptions';
 import FavoriteName from './structure/FavoriteName';
@@ -25,9 +27,7 @@ import FavoritesManager, {
 } from '../../../manager/FavoritesManager';
 import FavoriteHelper from './FavoriteHelper';
 import DeleteWptDialog from '../../../dialogs/favorites/DeleteWptDialog';
-import ExitWithoutSavingDialog from '../../../dialogs/favorites/ExitWithoutSavingDialog';
-import useExitGuard from '../../../util/hooks/useExitGuard';
-import { useBlocker } from 'react-router-dom';
+import useExitGuard, { guardExit } from '../../../util/hooks/useExitGuard';
 import { ADDRESS_NOT_FOUND } from '../wpt/WptDetails';
 import {
     cleanShortDescriptions,
@@ -65,6 +65,7 @@ const APPEARANCE_PREVIEW_SIZE = 36;
 
 export default function WptEditPanel({ setShowInfoBlock }) {
     const ctx = useContext(AppContext);
+    const { isProAccount } = useContext(LoginContext);
     const { t } = useTranslation();
 
     const editWpt = ctx.addFavorite?.editWpt ?? null;
@@ -147,14 +148,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     const hasChanges = isEditMode ? hasEditChanges : hasAddChanges;
 
-    const { guardAction, dialog } = useExitGuard({
-        hasChanges,
-        renderDialog: ({ onKeepEditing, onExit }) => (
-            <ExitWithoutSavingDialog open={true} onKeepEditing={onKeepEditing} onExit={onExit} />
-        ),
-        register: (guard) => ctx.setExitGuards((prev) => ({ ...prev, wptEdit: guard ?? undefined })),
-    });
-    const blocker = useBlocker(hasChanges);
+    useExitGuard({ hasChanges, close: closePanel, discard: clearEditState });
 
     useEffect(() => {
         requestPan();
@@ -203,16 +197,17 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         setSubmitted(true);
         if (!favoriteName?.trim()) return;
         setProcess(true);
+        let saved = true;
         if (isEditMode) {
             if (isEditTrackWpt) {
                 saveEditTrackWpt();
             } else {
-                await saveEditFavorite();
+                saved = await saveEditFavorite();
             }
         } else if (isAddTrackWpt) {
             saveNewTrackWpt();
         } else {
-            const saved = await saveNewFavorite();
+            saved = await saveNewFavorite();
             if (saved) {
                 await updateGroupMarkers(saved.res, saved.selectedGroup);
                 setProcess(false);
@@ -222,6 +217,9 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                     openSavedFavoriteDetails(saved);
                 }
             }
+        }
+        if (saved && manualAppearance.color) {
+            markPaletteColorUsed(ctx, isProAccount(), favoriteColor).then();
         }
         const groupName = favoriteGroup?.name ?? FavoritesManager.DEFAULT_GROUP_NAME;
         ctx.setWptRecents((prev) => ({
@@ -390,6 +388,8 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             setProcess(false);
             closePanel();
         }
+
+        return result;
     }
 
     // Edit existing track waypoint
@@ -458,6 +458,14 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             ctx.setCloseMapObj(true);
             setShowInfoBlock(false);
         }
+        clearEditState();
+        // In case of track waypoint, we need to update info block to show new/edited waypoint details
+        if (isTrackWpt) {
+            ctx.setUpdateInfoBlock(true);
+        }
+    }
+
+    function clearEditState() {
         ctx.setAddFavorite((prev) => ({
             ...prev,
             add: false,
@@ -468,10 +476,6 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             previewAppearance: null,
             movedLatLng: null,
         }));
-        // In case of track waypoint, we need to update info block to show new/edited waypoint details
-        if (isTrackWpt) {
-            ctx.setUpdateInfoBlock(true);
-        }
     }
 
     async function updateGroupMarkers(result, selectedGroup) {
@@ -570,7 +574,7 @@ export default function WptEditPanel({ setShowInfoBlock }) {
     }
 
     function handleClose() {
-        guardAction(closePanel);
+        guardExit(ctx, closePanel, { replacesEditor: true });
     }
 
     function openChangeLocation() {
@@ -669,17 +673,6 @@ export default function WptEditPanel({ setShowInfoBlock }) {
 
     return (
         <>
-            {dialog}
-            {blocker.state === 'blocked' && (
-                <ExitWithoutSavingDialog
-                    open={true}
-                    onKeepEditing={() => blocker.reset()}
-                    onExit={() => {
-                        closePanel();
-                        blocker.proceed();
-                    }}
-                />
-            )}
             {activePanel === 'description' && (
                 <DescriptionPanel
                     description={favoriteDescription}

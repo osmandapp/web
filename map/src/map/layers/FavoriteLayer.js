@@ -43,6 +43,7 @@ import LoginContext from '../../context/LoginContext';
 import { MENU_INFO_OPEN_SIZE } from '../../manager/GlobalManager';
 import { MARKER_Z_INDEX_MAIN } from '../util/ZIndexes';
 import { NAVIGATION_OBJECT_TYPE_FAVORITE, passClickToNavigation } from '../../manager/NavigationManager';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 import { getWptLatLon } from '../../manager/track/TrackOperations';
 
 function getAddFavoritePinLatLng(addFavorite) {
@@ -450,6 +451,9 @@ const FavoriteLayer = () => {
 
             // If NavigationLayer handled it (found empty input), don't open info
             if (lat && lon && passClickToNavigation(e, wpt)) {
+                return;
+            }
+            if (deferObjectOpening(ctx, () => onClick(e))) {
                 return;
             }
 

@@ -11,9 +11,18 @@ import { isWaitingForRouter } from '../../manager/track/TrackOperations';
 import { FAVORITE_FILE_TYPE, getFavoriteId, resolveWptAppearance } from '../../manager/FavoritesManager';
 import { clusterMarkers, addMarkerTooltip, removeTooltip } from './Clusterizer';
 import Utils from '../../util/Utils';
-import { hexToRgba, numberToRgba } from '../../util/ColorUtil';
+import { hexToRgba } from '../../util/ColorUtil';
 import { createTooltip, TOOLTIP_MAX_LENGTH, formatTrackName } from './MapManager';
 import { disablePointerEventsIfHidden, ensureLeafletPane, TRACK_HIT_LINE_PANE } from './LayerUtils';
+import {
+    getEffectiveTrackAppearance,
+    getTrackAppearance,
+    isCustomTrackWidth,
+    TRACK_WIDTH_BOLD,
+    TRACK_WIDTH_MEDIUM,
+    TRACK_WIDTH_THIN,
+} from '../../manager/track/TrackAppearanceManager';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
 export const TEMP_LINE_STYLE = {
     color: '#fbc73a',
@@ -32,16 +41,7 @@ const hitLinesByMap = new WeakMap();
 
 function createLayersByTrackData({ data, ctx, map, groupId, type = GPX_FILE_TYPE, simplifyWpts = false }) {
     const layers = [];
-    const emptyInfo = data?.info?.width === '' && data.info.color === '#00000000';
-    const trackAppearance =
-        data?.info && !emptyInfo
-            ? {
-                  color: data.info.color,
-                  width: data.info.width,
-                  showArrows: data.info.show_arrows,
-                  showStartFinish: data.info.show_start_finish,
-              }
-            : data.trackAppearance;
+    const trackAppearance = getEffectiveTrackAppearance(data?.appearancePreview ?? getTrackAppearance(data));
     data.tracks?.forEach((track) => {
         if (track.points?.length > 0) {
             const res = parsePoints({
@@ -51,7 +51,7 @@ function createLayersByTrackData({ data, ctx, map, groupId, type = GPX_FILE_TYPE
                 layers,
                 trackAppearance,
             });
-            if (trackAppearance?.showStartFinish !== false) {
+            if (trackAppearance.showStartFinish) {
                 addStartEnd(track.points, layers, res.coordsTrk, res.coordsAll);
             }
         }
@@ -92,7 +92,7 @@ function setTrackName(layers, trackName) {
     }
 }
 
-function parsePoints({ map, ctx, points, layers, trackAppearance = null }) {
+function parsePoints({ map, ctx, points, layers, trackAppearance }) {
     const lines = getTrackLines(points);
     const last = lines.length - 1;
     let coordsAll = [];
@@ -223,17 +223,20 @@ function getLineColor(ctx, colorPoint) {
     return ctx.trackRouter.getColor(getColorProfile(colorPoint));
 }
 
-function createPolyline({ coords, map, color, trackAppearance, pointIds, draggable = false }) {
-    if (trackAppearance?.color) {
-        if (typeof trackAppearance.color === 'string') {
-            color = hexToRgba(trackAppearance.color);
-        } else if (typeof trackAppearance.color === 'number') {
-            color = numberToRgba(trackAppearance.color);
-        }
+function createPolyline({
+    coords,
+    map,
+    color,
+    trackAppearance = getEffectiveTrackAppearance({}),
+    pointIds,
+    draggable = false,
+}) {
+    if (trackAppearance.color) {
+        color = hexToRgba(trackAppearance.color);
     }
-    const width = trackAppearance?.width ?? 'medium';
+    const width = trackAppearance.width;
     const arrowSettings = {
-        show: trackAppearance?.showArrows,
+        show: trackAppearance.showArrows,
         color: 'white',
     };
     const polyline = new L.Polyline(coords, {
@@ -277,10 +280,7 @@ function createPolyline({ coords, map, color, trackAppearance, pointIds, draggab
             polyline.off('redraw-arrows', updateStyle);
             unregisterHitLine(polyline, map);
             if (arrowSettings.show) {
-                const svg = polyline._renderer?._container;
-                if (svg) {
-                    svg.querySelectorAll('.arrowhead').forEach((el) => el.remove());
-                }
+                map.removeLayer(polyline.options.renderer);
             }
         });
     });
@@ -385,17 +385,17 @@ function renderArrows({ polyline, lineWidth, coords, map, arrowSettings }) {
 }
 
 function getPolylineWeight(width, zoom) {
-    if (width === 'thin') {
+    if (width === TRACK_WIDTH_THIN) {
         if (zoom <= 10) return 2;
         if (zoom <= 13) return 3;
         if (zoom <= 15) return 4;
         return 5;
-    } else if (width === 'medium') {
+    } else if (width === TRACK_WIDTH_MEDIUM) {
         if (zoom <= 10) return 2;
         if (zoom <= 13) return 5;
         if (zoom <= 15) return 6;
         return 7;
-    } else if (width === 'bold') {
+    } else if (width === TRACK_WIDTH_BOLD) {
         if (zoom <= 10) return 2;
         if (zoom <= 13) return 6;
         if (zoom <= 15) return 9;
@@ -424,15 +424,15 @@ function getArrowSize(zoom) {
 }
 
 function getArrowWidth(width, zoom) {
-    if (typeof width === 'number') {
+    if (isCustomTrackWidth(width)) {
         const scale = Math.min(1, zoom / 12);
-        return Math.max(1, Math.round(width * 0.25 * scale));
+        return Math.max(1, Math.round(Number(width) * 0.25 * scale));
     }
-    if (width === 'thin') {
+    if (width === TRACK_WIDTH_THIN) {
         return 1;
-    } else if (width === 'medium') {
+    } else if (width === TRACK_WIDTH_MEDIUM) {
         return getDefaultArrowWidth(zoom);
-    } else if (width === 'bold') {
+    } else if (width === TRACK_WIDTH_BOLD) {
         if (zoom <= 13) return 2;
         if (zoom <= 15) return 3;
         return 3;
@@ -561,7 +561,10 @@ function parseWpt({
         bindWptVisibilityOnAdd(marker, resolvedPointsGroups);
         if (ctx && map && data) {
             if (type === GPX_FILE_TYPE) {
-                marker.on('click', (e) => {
+                marker.on('click', function openTrackWpt(e) {
+                    if (deferObjectOpening(ctx, () => openTrackWpt(e))) {
+                        return;
+                    }
                     const wpt = {
                         trackWpt: true,
                         mapObj: true,

@@ -576,7 +576,7 @@ export function isTooLargeToOpen(file) {
 
 export const downloadOriginalGpxFromCloud = async ({ track, sharedFile = null, simplified, ctx }) => {
     const urlFile = `${process.env.REACT_APP_USER_API_SITE}/mapapi/download-file`;
-    const qs = `?type=${encodeURIComponent(track.type)}&name=${encodeURIComponent(track.name)}&shared=${sharedFile ? 'true' : 'false'}&simplified=${simplified ? 'true' : 'false'}`;
+    const qs = `?type=${encodeURIComponent(track.type)}&name=${encodeURIComponent(track.name)}&shared=${sharedFile ? 'true' : 'false'}&simplified=${simplified ? 'true' : 'false'}&appearance=true`;
     const oneGpxFile = {
         url: urlFile + qs,
         clienttimems: track.clienttimems,

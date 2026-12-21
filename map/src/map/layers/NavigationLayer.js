@@ -26,6 +26,7 @@ import {
     isAlternativeFeature,
 } from '../../store/geoRouter/legacy/calculateRoute';
 import { LINE_STRING } from '../../util/Utils';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
 const DRAG_DEBOUNCE_MS = 10;
 const ALTERNATIVE_HOVER_OPACITY = 0.9;
@@ -219,6 +220,16 @@ const NavigationLayer = ({ geocodingData, region }) => {
         }
     }
 
+    function openRouteMenu() {
+        if (globalThis.location.pathname.includes(NAVIGATE_URL)) {
+            return;
+        }
+        if (deferObjectOpening(ctx, openRouteMenu)) {
+            return;
+        }
+        ctx.setCurrentObjectType(OBJECT_TYPE_NAVIGATION_ALONE);
+    }
+
     const startPointRef = useRef(null);
     const finishPointRef = useRef(null);
     const pinPointRef = useRef(null);
@@ -250,11 +261,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
             mouseout(e) {
                 setMarkerIconHtml(e.target, getStartPointIconSvg(ICON_STATE_DEFAULT));
             },
-            click() {
-                if (!globalThis.location.pathname.includes(NAVIGATE_URL)) {
-                    ctx.setCurrentObjectType(OBJECT_TYPE_NAVIGATION_ALONE);
-                }
-            },
+            click: openRouteMenu,
         },
         [startPointRef]
     );
@@ -287,11 +294,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
             mouseout(e) {
                 setMarkerIconHtml(e.target, getDestinationPointIconSvg(ICON_STATE_DEFAULT));
             },
-            click() {
-                if (!globalThis.location.pathname.includes(NAVIGATE_URL)) {
-                    ctx.setCurrentObjectType(OBJECT_TYPE_NAVIGATION_ALONE);
-                }
-            },
+            click: openRouteMenu,
         },
         [finishPointRef]
     );
@@ -474,11 +477,7 @@ const NavigationLayer = ({ geocodingData, region }) => {
             layer.bindPopup(desc);
         }
         if (id !== 'se-geojson-search') {
-            layer.on('click', () => {
-                if (!globalThis.location.pathname.includes(NAVIGATE_URL)) {
-                    ctx.setCurrentObjectType(OBJECT_TYPE_NAVIGATION_ALONE);
-                }
-            });
+            layer.on('click', openRouteMenu);
         }
     };
 

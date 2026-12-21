@@ -30,6 +30,7 @@ import { GLOBAL_GRAPH_HEIGHT_SIZE, MENU_IDS, POI_URL } from '../../manager/Globa
 import LoginContext from '../../context/LoginContext';
 import { isMvtTileURL } from '../layers/MvtLayerConfig';
 import { getMvtTileDownloads } from '../layers/MvtLayer';
+import { guardExit } from '../../util/hooks/useExitGuard';
 
 export default function ContextMenu({ setGeocodingData, setRegionData }) {
     const ctx = useContext(AppContext);
@@ -67,11 +68,7 @@ export default function ContextMenu({ setGeocodingData, setRegionData }) {
     const handleMenuItemClick = (callback) => {
         const latlng = clickLatLng;
         handleClose();
-        if (ctx.exitGuards.wptEdit) {
-            ctx.exitGuards.wptEdit.guard(() => callback(latlng));
-        } else {
-            callback(latlng);
-        }
+        guardExit(ctx, () => callback(latlng), { replacesEditor: true });
     };
 
     const openLogin = () => {

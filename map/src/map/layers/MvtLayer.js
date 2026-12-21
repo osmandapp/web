@@ -34,6 +34,7 @@ import {
 } from '../util/MvtMapUtils';
 import { setMapHybridVisibility, setStyleHybridVisibility, useHybridUnderlayUrl } from './MvtHybridDemo';
 import { ensureLeafletPane } from '../util/LayerUtils';
+import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
 const SHOW_TILE_BOUNDARIES = true;
 const TILE_SOURCES_KEY = '__osmandMvtTileSources';
@@ -266,6 +267,9 @@ export default function MvtLayer({ config }) {
             }
             const features = getClickableFeatures(event.originalEvent);
             if (features.length === 0) {
+                return;
+            }
+            if (deferObjectOpening(ctx, () => handleMapClick(event))) {
                 return;
             }
             const clickLatlng = event.latlng.wrap();

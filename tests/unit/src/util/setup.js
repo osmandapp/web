@@ -6,6 +6,15 @@ const { TextDecoder, TextEncoder } = require('node:util');
 global.TextEncoder = global.TextEncoder ?? TextEncoder;
 global.TextDecoder = global.TextDecoder ?? TextDecoder;
 SVGSVGElement.prototype.createSVGRect ??= () => ({ x: 0, y: 0, width: 0, height: 0 });
+// missing in jsdom: the app gzips a downloaded file again before it uploads it
+Blob.prototype.arrayBuffer ??= function () {
+    return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsArrayBuffer(this);
+    });
+};
 
 // the app builds request urls from this - nothing is ever requested, the host is a placeholder
 process.env.REACT_APP_USER_API_SITE = 'https://api.test';

@@ -194,9 +194,11 @@ export const AppContextProvider = (props) => {
         location: null,
     });
 
-    const [exitGuards, setExitGuards] = useState({});
+    const exitGuardRef = useRef(null);
+    const [pendingExitAction, setPendingExitAction] = useState(null);
     // Edit favorite → Change location: { start: {lat, lng}, infoBlockWidthPx, center: {lat, lng} | null }
     const [changeLocation, setChangeLocation] = useState(null);
+    const [appearanceEditor, setAppearanceEditor] = useState({ trackName: null });
 
     const [processingGroups, setProcessingGroups] = useState(false);
     const [processingDownloads, setProcessingDownloads] = useState([]);
@@ -206,6 +208,7 @@ export const AppContextProvider = (props) => {
         icons: new Set([MarkerOptions.DEFAULT_WPT_ICON]),
         groups: [],
     });
+    const [userPalette, setUserPalette] = useState(null);
 
     const [localTracks, setLocalTracks] = useState([]);
     const [visibleTracks, setVisibleTracks] = useState({});
@@ -540,10 +543,13 @@ export const AppContextProvider = (props) => {
                 setFavorites,
                 addFavorite,
                 setAddFavorite,
-                exitGuards,
-                setExitGuards,
+                exitGuardRef,
+                pendingExitAction,
+                setPendingExitAction,
                 changeLocation,
                 setChangeLocation,
+                appearanceEditor,
+                setAppearanceEditor,
                 localTracks,
                 setLocalTracks,
                 currentObjectType,
@@ -698,6 +704,8 @@ export const AppContextProvider = (props) => {
                 setNotification,
                 wptRecents,
                 setWptRecents,
+                userPalette,
+                setUserPalette,
                 recentObjs,
                 setRecentObjs,
                 selectedFavoriteObj,

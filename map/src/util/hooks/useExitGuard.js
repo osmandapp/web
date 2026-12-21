@@ -1,64 +1,44 @@
-import { useLayoutEffect, useState } from 'react';
+import { useContext, useLayoutEffect } from 'react';
+import AppContext from '../../context/AppContext';
 
-/**
- * Guards actions with an "Exit without saving?" dialog.
- *
- * Handles two kinds of triggers:
- *   1. Local (back button, close icon): call guardAction(fn) directly.
- *   2. External (map marker click, context menu, etc.): pass a `register`
- *      callback — the hook registers itself in context so any caller can do
- *      ctx.exitGuards.wptEdit.guard(fn).  Re-registers automatically when hasChanges
- *      changes so callers always see the current state.
- * For URL navigations use React Router's useBlocker.
- *
- * Usage:
- *   const { guardAction, dialog } = useExitGuard({
- *       hasChanges,
- *       renderDialog: ({ onKeepEditing, onExit }) => (
- *           <ExitWithoutSavingDialog open={true} onKeepEditing={onKeepEditing} onExit={onExit} />
- *       ),
- *       register: (g) => ctx.setExitGuards((prev) => ({ ...prev, wptEdit: g ?? undefined })), // optional
- *   });
- *
- *   guardAction(() => doSomething());  // wrap any local action
- *   {dialog}                           // place once in JSX
- *
- * @param {boolean}  hasChanges   - whether there are unsaved changes
- * @param {Function} renderDialog - ({ onKeepEditing, onExit }) => ReactElement
- * @param {Function} [register]   - (guard | null) => void — called with
- *                                  { hasChanges, guard: fn } on mount/update
- *                                  and with null on unmount
- */
-export default function useExitGuard({ hasChanges, renderDialog, register }) {
-    const [pendingAction, setPendingAction] = useState(null);
+export function hasUnsavedChanges(ctx) {
+    return !!ctx.exitGuardRef.current?.hasChanges;
+}
 
-    function guardAction(action) {
-        if (hasChanges) {
-            setPendingAction(() => action);
-            return;
-        }
+export function guardExit(ctx, action, options) {
+    if (!deferUntilExit(ctx, action, options)) {
         action();
     }
+}
 
-    // Register in context using useLayoutEffect (fires synchronously after DOM
-    // update, before paint) so callers never see a stale or missing guard.
-    // Re-runs whenever hasChanges flips to keep the registered snapshot current.
+export function deferObjectOpening(ctx, open) {
+    return deferUntilExit(ctx, open, { replacesEditor: true });
+}
+
+/**
+ * One exit guard for the right panel: the open editor registers here, ExitGuardDialog asks before it is left.
+ * `discard` drops the changes when the next action replaces the editor itself; by default it is `close`.
+ */
+export default function useExitGuard({ hasChanges, close, discard = close }) {
+    const ctx = useContext(AppContext);
+
     useLayoutEffect(() => {
-        register?.({ hasChanges, guard: guardAction });
-        return () => register?.(null);
-    }, [hasChanges]);
+        const guard = { hasChanges, close, discard };
+        ctx.exitGuardRef.current = guard;
 
-    const dialog =
-        pendingAction !== null
-            ? renderDialog({
-                  onKeepEditing: () => setPendingAction(null),
-                  onExit: () => {
-                      const action = pendingAction;
-                      setPendingAction(null);
-                      action();
-                  },
-              })
-            : null;
+        return () => {
+            if (ctx.exitGuardRef.current === guard) {
+                ctx.exitGuardRef.current = null;
+            }
+        };
+    });
+}
 
-    return { guardAction, dialog };
+function deferUntilExit(ctx, action, { replacesEditor = false } = {}) {
+    if (!hasUnsavedChanges(ctx)) {
+        return false;
+    }
+    ctx.setPendingExitAction({ action, replacesEditor });
+
+    return true;
 }
