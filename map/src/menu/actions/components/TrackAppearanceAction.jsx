@@ -37,7 +37,7 @@ export default function TrackAppearanceAction({ track, setDisplayTrack, setOpenA
         }
         const saved = await saveTrackAppearance(ctx, track.name, { color });
         if (saved) {
-            markPaletteColorUsed(isProAccount(), color, ctx.setNotification).then();
+            markPaletteColorUsed(ctx, isProAccount(), color).then();
         }
     }
 

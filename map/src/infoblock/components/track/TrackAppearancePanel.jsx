@@ -1,5 +1,6 @@
 import React, { useContext, useEffect, useState } from 'react';
 import { Box, Slider, Typography } from '@mui/material';
+import clsx from 'clsx';
 import { useTranslation } from 'react-i18next';
 import AppContext from '../../../context/AppContext';
 import LoginContext from '../../../context/LoginContext';
@@ -63,7 +64,7 @@ export default function TrackAppearancePanel() {
     const { t } = useTranslation();
 
     const { trackName } = ctx.appearanceEditor;
-    const [savedAppearance] = useState(() => getCloudTrackAppearance(ctx, trackName));
+    const [savedAppearance, setSavedAppearance] = useState(() => getCloudTrackAppearance(ctx, trackName));
     const [draft, setDraft] = useState(savedAppearance);
     const [customWidth, setCustomWidth] = useState(() =>
         isCustomTrackWidth(savedAppearance.width) ? Number(savedAppearance.width) : TRACK_WIDTH_CUSTOM_MIN
@@ -73,8 +74,9 @@ export default function TrackAppearancePanel() {
 
     const changes = getChanges(draft, savedAppearance);
     const changed = Object.keys(changes).length > 0;
+    const trackInfo = getAppearanceTrack(ctx, trackName)?.info;
 
-    useExitGuard({ hasChanges: changed, close });
+    useExitGuard({ hasChanges: changed && !saving, close });
 
     useEffect(() => {
         setTrackAppearancePreview(ctx, trackName, changed ? draft : null);
@@ -88,6 +90,13 @@ export default function TrackAppearancePanel() {
         []
     );
 
+    useEffect(() => {
+        const latest = getCloudTrackAppearance(ctx, trackName);
+        if (isSameAppearance(latest, savedAppearance)) return;
+        applyDraft({ ...latest, ...changes });
+        setSavedAppearance(latest);
+    }, [trackInfo]);
+
     const effectiveDraft = getEffectiveTrackAppearance(draft);
     const customWidthMode = isCustomTrackWidth(draft.width);
     const widthMode = customWidthMode ? CUSTOM_WIDTH : effectiveDraft.width;
@@ -96,7 +105,7 @@ export default function TrackAppearancePanel() {
         : t(WIDTH_MODES.find((mode) => mode.value === widthMode)?.label);
 
     function close() {
-        ctx.setAppearanceEditor({ trackName: null });
+        ctx.setAppearanceEditor((editor) => (editor === ctx.appearanceEditor ? { trackName: null } : editor));
     }
 
     function setValue(key, value) {
@@ -112,12 +121,15 @@ export default function TrackAppearancePanel() {
         setValue('width', String(value));
     }
 
-    function resetToDefault() {
-        const gpxAppearance = getGpxTrackAppearance(getAppearanceTrack(ctx, trackName));
-        setDraft(gpxAppearance);
-        if (isCustomTrackWidth(gpxAppearance.width)) {
-            setCustomWidth(Number(gpxAppearance.width));
+    function applyDraft(appearance) {
+        setDraft(appearance);
+        if (isCustomTrackWidth(appearance.width)) {
+            setCustomWidth(Number(appearance.width));
         }
+    }
+
+    function resetToDefault() {
+        applyDraft(getGpxTrackAppearance(getAppearanceTrack(ctx, trackName)));
     }
 
     async function apply() {
@@ -130,7 +142,7 @@ export default function TrackAppearancePanel() {
         setSaving(false);
         if (saved) {
             if (changes.color) {
-                markPaletteColorUsed(isProAccount(), draft.color, ctx.setNotification).then();
+                markPaletteColorUsed(ctx, isProAccount(), draft.color).then();
             }
             close();
         }
@@ -143,6 +155,7 @@ export default function TrackAppearancePanel() {
                     selectedColor={draft.color}
                     setSelectedColor={(value) => setValue('color', value)}
                     onClose={() => setOpenColors(false)}
+                    colorRequired={false}
                 />
             )}
             <Box className={favoriteStyles.panel}>
@@ -163,7 +176,7 @@ export default function TrackAppearancePanel() {
                         </Box>
                     }
                 />
-                <Box className={favoriteStyles.content}>
+                <Box className={clsx(favoriteStyles.content, saving && styles.saving)}>
                     <SimpleItemWithSwitch
                         id="se-track-appearance-arrows"
                         text={t('web:track_direction_arrows')}
@@ -250,6 +263,10 @@ function getChanges(draft, savedAppearance) {
             .filter((field) => !isSameValue(field, effectiveDraft[field], effectiveSaved[field]))
             .map((field) => [field, draft[field]])
     );
+}
+
+function isSameAppearance(a, b) {
+    return Object.keys(getChanges(a, b)).length === 0;
 }
 
 function isSameValue(field, a, b) {

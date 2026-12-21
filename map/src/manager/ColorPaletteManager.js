@@ -62,10 +62,11 @@ export function isSameColor(a, b) {
 
 async function loadColorPalette() {
     const resp = await apiGet(`${process.env.REACT_APP_USER_API_SITE}/mapapi/get-color-palette`, {});
-    if (resp?.data) {
-        return parsePalette(resp.data);
+    if (!resp?.ok) {
+        return null;
     }
-    return [];
+
+    return parsePalette(resp.data);
 }
 
 async function saveColorPalette(items, setNotification) {
@@ -125,7 +126,7 @@ export async function loadUserPalette(isPro, setNotification) {
         return localColors;
     }
     const cloudColors = await loadColorPalette();
-    if (localColors.length === 0) {
+    if (!cloudColors || localColors.length === 0) {
         return cloudColors;
     }
     // Migrate local colors to cloud: merge, deduplicate by value, cloud takes priority
@@ -146,10 +147,13 @@ export async function saveUserPalette(isPro, items, setNotification) {
     return true;
 }
 
-export async function markPaletteColorUsed(isPro, color, setNotification) {
-    const items = await loadUserPalette(isPro, setNotification);
-    if (items.some((item) => isSameColor(item.value, color))) {
-        await saveUserPalette(isPro, markColorUsed(items, color), setNotification);
+export async function markPaletteColorUsed(ctx, isPro, color) {
+    const items = await loadUserPalette(isPro, ctx.setNotification);
+    if (items?.some((item) => isSameColor(item.value, color))) {
+        const marked = markColorUsed(items, color);
+        if (await saveUserPalette(isPro, marked, ctx.setNotification)) {
+            ctx.setUserPalette((palette) => palette && { ...palette, colors: marked });
+        }
     }
 }
 

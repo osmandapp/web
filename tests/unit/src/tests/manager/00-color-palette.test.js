@@ -24,7 +24,7 @@ const ANDROID_PALETTE = [
 beforeEach(() => {
     localStorage.clear();
     apiGet.mockImplementation(async (url) =>
-        url.endsWith('/mapapi/get-color-palette') ? { data: ANDROID_PALETTE } : null
+        url.endsWith('/mapapi/get-color-palette') ? { ok: true, data: ANDROID_PALETTE } : null
     );
     apiPost.mockImplementation(async (url) =>
         url.endsWith('/mapapi/upload-file') ? { ok: true, data: { status: 'ok' } } : null
@@ -42,7 +42,8 @@ test('the palette file is read and written in the Android order', () => {
 });
 
 test('a color applied to a track goes to the top of the palette file and keeps its place in the list', async () => {
-    await markPaletteColorUsed(true, '#D00D0D');
+    const ctx = { setNotification: jest.fn(), setUserPalette: jest.fn() };
+    await markPaletteColorUsed(ctx, true, '#D00D0D');
 
     const { body, options } = findRequest(apiPost, '/mapapi/upload-file');
     expect(options.params).toEqual({ name: 'color-palette/user_palette_default.txt', type: 'FILE' });
@@ -54,13 +55,13 @@ test('a color applied to a track goes to the top of the palette file and keeps i
 
     // a color that is not in the palette changes nothing
     apiPost.mockClear();
-    await markPaletteColorUsed(true, '#123456');
+    await markPaletteColorUsed(ctx, true, '#123456');
     expect(findRequests(apiPost, '/mapapi/upload-file')).toEqual([]);
 
     // a Free user keeps the palette in the browser, it moves the same way and nothing is sent
     apiPost.mockClear();
     await saveUserPalette(false, parsePalette(ANDROID_PALETTE));
-    await markPaletteColorUsed(false, '#eecc22');
+    await markPaletteColorUsed(ctx, false, '#eecc22');
     expect(getLastUsedColors(await loadUserPalette(false), 2)).toEqual(['#eecc22', '#ff5020']);
     expect(findRequests(apiPost, '/mapapi/upload-file')).toEqual([]);
 });

@@ -38,12 +38,18 @@ export function ColorCircle({ color, shape, size, containerSize, selected }) {
     );
 }
 
-export default function ColorSelectionPanel({ selectedColor, setSelectedColor, favoriteShape, onClose }) {
+export default function ColorSelectionPanel({
+    selectedColor,
+    setSelectedColor,
+    favoriteShape,
+    onClose,
+    colorRequired = true,
+}) {
     const ctx = useContext(AppContext);
     const { isProAccount } = useContext(LoginContext);
     const { t } = useTranslation();
 
-    const [colors, setColors] = useUserPalette();
+    const [colors, setColors] = useUserPalette({ reload: true });
 
     const [contextMenu, setContextMenu] = useState(null); // { index, anchorEl }
     const [pickerOpen, setPickerOpen] = useState(false);
@@ -95,7 +101,7 @@ export default function ColorSelectionPanel({ selectedColor, setSelectedColor, f
         if (ok) {
             setColors(updated);
             const colorStillAvailable = updated.some((c) => c.value === removed.value);
-            if (isSameColor(removed.value, selectedColor) && !colorStillAvailable) {
+            if (colorRequired && isSameColor(removed.value, selectedColor) && !colorStillAvailable) {
                 setSelectedColor(updated[0]?.value ?? MarkerOptions.DEFAULT_WPT_COLOR);
             }
         }

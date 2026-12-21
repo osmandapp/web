@@ -197,19 +197,17 @@ export default function WptEditPanel({ setShowInfoBlock }) {
         setSubmitted(true);
         if (!favoriteName?.trim()) return;
         setProcess(true);
-        if (manualAppearance.color) {
-            markPaletteColorUsed(isProAccount(), favoriteColor, ctx.setNotification).then();
-        }
+        let saved = true;
         if (isEditMode) {
             if (isEditTrackWpt) {
                 saveEditTrackWpt();
             } else {
-                await saveEditFavorite();
+                saved = await saveEditFavorite();
             }
         } else if (isAddTrackWpt) {
             saveNewTrackWpt();
         } else {
-            const saved = await saveNewFavorite();
+            saved = await saveNewFavorite();
             if (saved) {
                 await updateGroupMarkers(saved.res, saved.selectedGroup);
                 setProcess(false);
@@ -219,6 +217,9 @@ export default function WptEditPanel({ setShowInfoBlock }) {
                     openSavedFavoriteDetails(saved);
                 }
             }
+        }
+        if (saved && manualAppearance.color) {
+            markPaletteColorUsed(ctx, isProAccount(), favoriteColor).then();
         }
         const groupName = favoriteGroup?.name ?? FavoritesManager.DEFAULT_GROUP_NAME;
         ctx.setWptRecents((prev) => ({
@@ -387,6 +388,8 @@ export default function WptEditPanel({ setShowInfoBlock }) {
             setProcess(false);
             closePanel();
         }
+
+        return result;
     }
 
     // Edit existing track waypoint

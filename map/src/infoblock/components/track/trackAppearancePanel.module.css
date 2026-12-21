@@ -1,3 +1,7 @@
+.saving {
+    pointer-events: none;
+}
+
 .resetIcon {
     fill: var(--selected-color);
 }

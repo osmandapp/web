@@ -208,6 +208,7 @@ export const AppContextProvider = (props) => {
         icons: new Set([MarkerOptions.DEFAULT_WPT_ICON]),
         groups: [],
     });
+    const [userPalette, setUserPalette] = useState(null);
 
     const [localTracks, setLocalTracks] = useState([]);
     const [visibleTracks, setVisibleTracks] = useState({});
@@ -703,6 +704,8 @@ export const AppContextProvider = (props) => {
                 setNotification,
                 wptRecents,
                 setWptRecents,
+                userPalette,
+                setUserPalette,
                 recentObjs,
                 setRecentObjs,
                 selectedFavoriteObj,

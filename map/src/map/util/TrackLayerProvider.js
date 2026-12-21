@@ -280,10 +280,7 @@ function createPolyline({
             polyline.off('redraw-arrows', updateStyle);
             unregisterHitLine(polyline, map);
             if (arrowSettings.show) {
-                const svg = polyline._renderer?._container;
-                if (svg) {
-                    svg.querySelectorAll('.arrowhead').forEach((el) => el.remove());
-                }
+                map.removeLayer(polyline.options.renderer);
             }
         });
     });

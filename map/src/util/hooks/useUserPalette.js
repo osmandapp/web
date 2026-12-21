@@ -1,17 +1,28 @@
-import { useContext, useEffect, useState } from 'react';
+import { useContext, useEffect } from 'react';
 import AppContext from '../../context/AppContext';
 import LoginContext from '../../context/LoginContext';
 import { loadUserPalette } from '../../manager/ColorPaletteManager';
 
-export default function useUserPalette() {
+export default function useUserPalette({ reload = false } = {}) {
     const ctx = useContext(AppContext);
-    const { isProAccount } = useContext(LoginContext);
+    const ltx = useContext(LoginContext);
 
-    const [colors, setColors] = useState([]); // [{ id, value, lastUsed }] — id is the stable palette index
+    const isPro = ltx.isProAccount();
+    const owner = `${ltx.loginUser}:${isPro}`;
+    const loaded = ctx.userPalette?.owner === owner;
 
     useEffect(() => {
-        loadUserPalette(isProAccount(), ctx.setNotification).then(setColors);
-    }, []);
+        if (reload || !loaded) {
+            loadUserPalette(isPro, ctx.setNotification).then((colors) => {
+                if (colors) {
+                    ctx.setUserPalette({ owner, colors });
+                }
+            });
+        }
+    }, [owner]);
 
-    return [colors, setColors];
+    // [{ id, value, lastUsed }] — id is the stable palette index
+    const colors = loaded ? ctx.userPalette.colors : [];
+
+    return [colors, (updated) => ctx.setUserPalette({ owner, colors: updated })];
 }

@@ -55,7 +55,7 @@ export function getCloudTrackAppearance(ctx, name) {
 }
 
 export async function openTrackAppearance(ctx, track, toggleVisibility) {
-    if (!isSameTrack(track, ctx.selectedGpxFile) || !isCloudTrack(ctx)) {
+    if (!isSameTrack(track, ctx.selectedGpxFile) || !isCloudTrack(ctx) || !ctx.gpxFiles?.[track.name]?.url) {
         await toggleVisibility(true, { showInfo: true, zoomToTrack: true });
     }
     ctx.setAppearanceEditor({ trackName: track.name });
