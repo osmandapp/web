@@ -144,6 +144,13 @@ export default function InformationBlock({
     }, [ctx.currentObjectType, ctx.selectedGpxFile?.name, ctx.appearanceEditor]);
 
     useEffect(() => {
+        if (hasUnsavedChanges(ctx)) return;
+        if (ctx.selectedWpt && ctx.appearanceEditor.trackName) {
+            ctx.setAppearanceEditor({ trackName: null });
+        }
+    }, [ctx.selectedWpt]);
+
+    useEffect(() => {
         if (closeShareMenu) {
             setCloseShareMenu(false);
             if (showTrackContextMenu && trackName) {

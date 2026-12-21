@@ -188,26 +188,32 @@ export async function saveTrackAppearance(ctx, trackName, appearance) {
     const infoSaved =
         (!infoFile || !!prevInfo) &&
         (await createOrUpdateInfoFile(ctx, { name: trackName, info }, trackName, infoFile));
-    if (infoSaved) {
-        ctx.mutateGpxFiles((files) => {
-            if (files[trackName]) {
-                files[trackName].info = withLocalPointsGroups(info, files[trackName].info);
-                files[trackName].redrawAppearance = true;
-            }
-        });
-        ctx.setSelectedGpxFile((prev) =>
-            prev?.name === trackName ? { ...prev, info: withLocalPointsGroups(info, prev.info) } : prev
-        );
-    }
     const saved = infoSaved && (await uploadNewGpxVersion(trackName));
     if (!saved) {
+        if (infoSaved) {
+            await createOrUpdateInfoFile(
+                ctx,
+                { name: trackName, info: prevInfo ?? buildAppearanceInfo(null, trackName, {}) },
+                trackName,
+                findInfoFile(ctx, trackName)
+            );
+        }
         ctx.setTrackErrorMsg({
             title: i18n.t('web:save_error_title'),
             msg: i18n.t('web:save_error_msg', { name: trackName }),
         });
         return false;
     }
-    await refreshGlobalFiles({ ctx, currentFileName: trackName });
+    ctx.mutateGpxFiles((files) => {
+        if (files[trackName]) {
+            files[trackName].info = withLocalPointsGroups(info, files[trackName].info);
+            files[trackName].redrawAppearance = true;
+        }
+    });
+    ctx.setSelectedGpxFile((prev) =>
+        prev?.name === trackName ? { ...prev, info: withLocalPointsGroups(info, prev.info) } : prev
+    );
+    await refreshGlobalFiles({ ctx, currentFileName: trackName, withInfoFile: true });
 
     return true;
 }
@@ -470,6 +476,7 @@ export async function refreshGlobalFiles({
     currentFileName = null,
     type = GPX_FILE_TYPE,
     updateMarkers = true,
+    withInfoFile = false,
 }) {
     // refresh list-files but skip if uploaded file is already there
     if (currentFileName == null || !ctx.listFiles.uniqueFiles?.find((f) => f.name === currentFileName)) {
@@ -498,7 +505,11 @@ export async function refreshGlobalFiles({
             }));
             // the new version gets its details and track tiles from refresh-list-files, as a new file does
             const savedFile = ctx.listFiles.uniqueFiles.find((f) => f.name === currentFileName);
-            getFilesForUpdateDetails([{ ...savedFile, details: { update: true } }], ctx.setUpdateFiles);
+            const savedFiles = withInfoFile ? [savedFile, findInfoFile(ctx, currentFileName)] : [savedFile];
+            getFilesForUpdateDetails(
+                savedFiles.map((file) => ({ ...file, details: { update: true } })),
+                ctx.setUpdateFiles
+            );
         }
     }
 }

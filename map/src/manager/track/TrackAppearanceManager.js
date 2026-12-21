@@ -177,6 +177,7 @@ export async function createOrUpdateInfoFile(ctx, gpxFile, fileName, infoFile) {
         } else {
             ctx.listFiles?.uniqueFiles?.push({
                 name: infoFileName,
+                type: GPX_FILE_TYPE,
                 updatetimems: res.data.updatetime,
                 details: { data: gpxFile.info },
             });
