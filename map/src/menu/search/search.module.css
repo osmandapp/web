@@ -43,13 +43,6 @@
 .searchHoverItem {
     background-color: #f0f0f0 !important;
 }
-.routeItem {
-    flex-wrap: wrap !important;
-    row-gap: 0 !important;
-}
-.routeItemText {
-    flex: 1 1 0 !important;
-}
 .searchIcon {
     padding: 8px;
 }
@@ -71,17 +64,31 @@
     font-weight: 400 !important;
 }
 .routeStats {
-    flex-basis: 100%;
-    line-height: 24px !important;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 14px;
+    overflow: hidden;
     white-space: normal;
     overflow-wrap: anywhere;
+}
+.routeStatValues {
+    display: flex;
+    column-gap: 6px;
 }
 .routeStat {
     display: inline-flex;
     align-items: center;
     gap: 3px;
-    margin-right: 6px;
-    vertical-align: bottom;
+}
+.routeCity {
+    position: relative;
+}
+.routeCity::before {
+    content: '·';
+    position: absolute;
+    right: 100%;
+    width: 14px;
+    text-align: center;
 }
 .routeStatIcon {
     fill: var(--svg-icon-color);

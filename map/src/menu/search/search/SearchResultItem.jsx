@@ -393,10 +393,10 @@ export default function SearchResultItem({ item, typeItem, index, loc = null, is
                 id={id}
                 onMouseEnter={handleMouseEnter}
                 onMouseLeave={handleMouseLeave}
-                className={`${styles.searchItem} ${isHovered ? styles.searchHoverItem : ''} ${routeStats ? styles.routeItem : ''}`}
+                className={`${styles.searchItem} ${isHovered ? styles.searchHoverItem : ''}`}
                 onClick={clickHandler}
             >
-                <ListItemText className={routeStats ? styles.routeItemText : undefined}>
+                <ListItemText>
                     <MenuItemWithLines className={styles.titleText} name={name} maxLines={2}>
                         {altName && (
                             <Typography component="span" className={styles.titleText}>
@@ -463,20 +463,22 @@ export default function SearchResultItem({ item, typeItem, index, loc = null, is
                             )}
                         </MenuItemWithLines>
                     )}
+                    {routeStats && (
+                        <Typography
+                            id="se-search-route-stats"
+                            component="div"
+                            className={`${styles.placeTypes} ${styles.routeStats}`}
+                        >
+                            <span className={styles.routeStatValues}>
+                                <RouteStat icon={LengthIcon} meters={routeStats.length} />
+                                {routeStats.uphill && <RouteStat icon={UphillIcon} meters={routeStats.uphill} />}
+                                {routeStats.downhill && <RouteStat icon={DownhillIcon} meters={routeStats.downhill} />}
+                            </span>
+                            {city && <span className={styles.routeCity}>{city}</span>}
+                        </Typography>
+                    )}
                 </ListItemText>
                 <ListItemIcon className={styles.categoryItemIcon}>{icon}</ListItemIcon>
-                {routeStats && (
-                    <Typography
-                        id="se-search-route-stats"
-                        component="div"
-                        className={`${styles.placeTypes} ${styles.routeStats}`}
-                    >
-                        <RouteStat icon={LengthIcon} meters={routeStats.length} />
-                        {routeStats.uphill && <RouteStat icon={UphillIcon} meters={routeStats.uphill} />}
-                        {routeStats.downhill && <RouteStat icon={DownhillIcon} meters={routeStats.downhill} />}
-                        {city && <span>{`· ${city}`}</span>}
-                    </Typography>
-                )}
             </MenuItem>
             <DividerWithMargin margin={'16px'} />
             {showMatched && (
