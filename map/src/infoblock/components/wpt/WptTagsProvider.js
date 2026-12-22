@@ -376,11 +376,6 @@ async function getOtherTagIconProps({ key, value, lang, categoryIcon, ctx }) {
         const svgData = await getCategorySvgIcon(XMAS_ICON, ctx);
         return { icon: getIcon(svgData, DEFAULT_TAG_ICON_SIZE, DEFAULT_TAG_ICON_COLOR) };
     }
-    if (key.includes('internet_access')) {
-        const prepValue = value.replace(TYPE, '').replace('__', '_');
-        const svgData = await getSvgIcon({ value: prepValue, ctx });
-        return { icon: getIcon(svgData, DEFAULT_TAG_ICON_SIZE, DEFAULT_TAG_ICON_COLOR) };
-    }
     if (lang) {
         return { icon: <DisplayLanguageIcon /> };
     }
@@ -398,9 +393,6 @@ function applyCollapsablePrefix(tagObj, key) {
     if (key.startsWith(COLLAPSABLE_PREFIX)) {
         tagObj.collapsable = true;
         tagObj.textPrefix = key.replace(COLLAPSABLE_PREFIX, '');
-        if (tagObj.textPrefix === CUISINE) {
-            tagObj.icon = <CuisineIcon />;
-        }
     }
 }
 
