@@ -258,3 +258,37 @@ ul.no-bullets {
     min-width: 0;
   }
 }
+
+/* Sale button in the navbar */
+.navbar__item.navbar-sale-link {
+  margin: 0 0.4rem;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(217, 47, 53, 0.3);
+  background: rgba(217, 47, 53, 0.08);
+  color: #c4282e;
+}
+
+.navbar__item.navbar-sale-link:hover {
+  background: rgba(217, 47, 53, 0.16);
+  color: #c4282e;
+}
+
+[data-theme='dark'] .navbar__item.navbar-sale-link {
+  border-color: rgba(255, 122, 125, 0.35);
+  background: rgba(255, 122, 125, 0.1);
+  color: #ff8f92;
+}
+
+[data-theme='dark'] .navbar__item.navbar-sale-link:hover {
+  background: rgba(255, 122, 125, 0.2);
+  color: #ff8f92;
+}
+
+.menu__link.navbar-sale-link {
+  color: #c4282e;
+}
+
+[data-theme='dark'] .menu__link.navbar-sale-link {
+  color: #ff8f92;
+}

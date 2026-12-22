@@ -39,11 +39,10 @@ A continuación se muestran los precios de los productos OsmAnd en EE. UU. y la 
 
 
 
-<!--
 
-:::danger 🍂 Rebajas de otoño
+:::danger 🎄 Rebajas de Navidad
 
-*¡Date prisa! Esta oferta solo está disponible hasta el* **4 de octubre (23:59 UTC)**.
+*¡Date prisa! Esta oferta solo está disponible hasta el* **1 de enero (23:59 UTC)**.
 
 :::
 
@@ -52,8 +51,8 @@ A continuación se muestran los precios de los productos OsmAnd en EE. UU. y la 
 | :------------- | :------------- | :----------------------- | :------------------- | :-------------------  |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Purchase Type** | **Free** | **One-Time Purchase** (Lifetime) | **Subscription** (12 Months) | **Subscription** (1 Month / 12 Months) |**One-Time Purchase** (15 Years Pro / Maps+ Lifetime) |
-| **Price (EUR)** | €0| <s>€69,99</s> **€34.99**| <s>€14.99</s> **€7.49**| €2.99 / <s>€39.99</s> **€19.99**|<s>€450</s> **€299.00**|
-| **Price (USD)** | $0| <s>$69,99</s> **$34.99**| <s>$14.99</s> **$7.49**| $2.99 / <s>$39.99</s> **$19.99**|<s>$450</s> **$299.00**|
+| **Price (EUR)** | €0| <s>€69,99</s> **€34.99**| <s>€14.99</s> **€7.49**| €5.99 / <s>€39.99</s> **€19.99**|<s>€450</s> **€299.00**|
+| **Price (USD)** | $0| <s>$69,99</s> **$34.99**| <s>$14.99</s> **$7.49**| $5.99 / <s>$39.99</s> **$19.99**|<s>$450</s> **$299.00**|
 
 
 :::note 
@@ -61,7 +60,7 @@ Al comprar una suscripción con descuento en nuestro [sitio web](https://osmand.
 A partir del tercer año se aplicará el precio completo.
 :::
 
--->
+<!--
 
 
 |    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
@@ -70,6 +69,8 @@ A partir del tercer año se aplicará el precio completo.
 | **Purchase Type** | **Free** | **One-Time Purchase** (Lifetime) | **Subscription** (12 Months) | **Subscription** (1 Month / 12 Months) |**One-Time Purchase** (15 Years Pro / Maps+ Lifetime) |
 | **Price (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 | €450.00  |
 | **Price (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 | $450.00  |
+
+-->
 
 
 
