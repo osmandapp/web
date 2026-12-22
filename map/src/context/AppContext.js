@@ -458,7 +458,7 @@ export const AppContextProvider = (props) => {
                         if (!prev.uniqueFiles) return prev;
 
                         const updatedUniqueFiles = prev.uniqueFiles.map((file) => {
-                            const updatedFile = updatedData.find((f) => f.id === file.id);
+                            const updatedFile = updatedData.find((f) => f.name === file.name && f.type === file.type);
                             return updatedFile ? { ...file, details: updatedFile.details } : file;
                         });
 
