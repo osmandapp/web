@@ -206,12 +206,13 @@ export default function MvtLayer({ config }) {
             isUsed: () => maplibreMap.style?.tileManagers?.[source.id]?.used,
         }));
         map[TILE_SOURCES_KEY] = [...(map[TILE_SOURCES_KEY] || []), ...sources];
-        const stopZoomStats = ctx.develFeatures ? watchMvtZoom(map, sources, vtx.setMvtTileStats) : null;
-        const tileStatsCache = ctx.develFeatures ? new WeakMap() : null;
+        const collectTileStats = ctx.develFeatures && isOsmAnd;
+        const stopZoomStats = collectTileStats ? watchMvtZoom(map, sources, vtx.setMvtTileStats) : null;
+        const tileStatsCache = collectTileStats ? new WeakMap() : null;
 
         const handleLoading = () => {
             window.seIsTilesLoaded = false;
-            if (ctx.develFeatures) {
+            if (collectTileStats) {
                 vtx.setMvtTileStats((stats) =>
                     stats?.count == null && stats?.bytes == null
                         ? stats
@@ -224,7 +225,7 @@ export default function MvtLayer({ config }) {
             // the first idle comes before the tiles of the view are loaded
             if (maplibreMap.loaded() && maplibreMap.areTilesLoaded()) {
                 window.seIsTilesLoaded = true;
-                if (ctx.develFeatures) {
+                if (collectTileStats) {
                     const nextStats = getMvtTileStats(maplibreMap, map, tileStatsCache);
                     vtx.setMvtTileStats((stats) => (isEqual(stats, nextStats) ? stats : nextStats));
                 }
@@ -302,7 +303,7 @@ export default function MvtLayer({ config }) {
             maplibreMap.off('idle', handleIdle);
             maplibreMap.off('error', handleError);
             stopZoomStats?.();
-            if (ctx.develFeatures) {
+            if (collectTileStats) {
                 vtx.setMvtTileStats(null);
                 vtx.setMvtStyleUpdating(false);
             }
