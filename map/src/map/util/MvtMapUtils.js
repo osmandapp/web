@@ -1,9 +1,12 @@
 import L from 'leaflet';
-import { MVT_CONTOURS_SOURCE } from '../layers/MvtLayerConfig';
+import { getMvtDataZoomShift, MVT_CONTOURS_SOURCE } from '../layers/MvtLayerConfig';
 
 const MAX_MVT_ZOOM = 24;
+const MVT_TILE_PATH = /\/vector\/(\d+)\/\d+\/\d+\.mvt(?:\?|$)/;
 
-export function getMvtDataTileUrl(tileUrl, shift) {
+export function getMvtDataTileUrl(tileUrl, overrides) {
+    const zoom = tileUrl.match(MVT_TILE_PATH)?.[1];
+    const shift = getMvtDataZoomShift(zoom, overrides);
     return shift ? `${tileUrl}${tileUrl.includes('?') ? '&' : '?'}shift=${shift}` : tileUrl;
 }
 
@@ -15,10 +18,10 @@ export function hasMvtTiles(source, zoom) {
     return Math.floor(zoom) >= source.minzoom;
 }
 
-export function setMapSourceTiles(maplibreMap, sources, newSources) {
+export function setMapSourceTiles(maplibreMap, sources, newSources, reload) {
     newSources.forEach(({ id, url }) => {
         const source = maplibreMap.getSource(id);
-        if (source && source.tiles?.[0] !== url) {
+        if (source && (reload || source.tiles?.[0] !== url)) {
             source.setTiles([url]);
         }
         sources.forEach((source) => {
@@ -88,7 +91,7 @@ export function getMvtTileStats(maplibreMap, map, tileStatsCache) {
             const size = worldSize / 2 ** z;
             const min = L.point((x + wrap * 2 ** z) * size, y * size);
             if (viewport.overlaps(L.bounds(min, min.add([size, size])))) {
-                zoom = Math.max(zoom ?? z, z);
+                zoom = Math.max(zoom ?? 0, Math.min(z, manager.getSource().maxzoom));
                 // World copies share the same payload; missing data must not appear as zero bytes.
                 tiles.set(`${source}/${z}/${x}/${y}`, tile);
             }

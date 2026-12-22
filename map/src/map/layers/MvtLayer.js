@@ -57,18 +57,13 @@ function createStyle(baseStyle, tileUrl, options = {}) {
         ...style.sources,
         osm: {
             ...style.sources.osm,
-            tiles: [getMvtDataTileUrl(tileUrl, options.dataZoomShift)],
+            tiles: [tileUrl],
         },
     };
     if (style.sources[MVT_CONTOURS_SOURCE]) {
         style.sources[MVT_CONTOURS_SOURCE] = {
             ...style.sources[MVT_CONTOURS_SOURCE],
-            tiles: [
-                getMvtDataTileUrl(
-                    options.contourLinesFeet ? MVT_OSMAND_CONTOURS_FEET_URL : MVT_OSMAND_CONTOURS_URL,
-                    options.dataZoomShift
-                ),
-            ],
+            tiles: [options.contourLinesFeet ? MVT_OSMAND_CONTOURS_FEET_URL : MVT_OSMAND_CONTOURS_URL],
         };
     }
     style.sprite = getPublicAssetUrl('/mvt/sprites/sprite');
@@ -83,8 +78,8 @@ function createStyle(baseStyle, tileUrl, options = {}) {
     return style;
 }
 
-function getMvtSources(config, dataZoomShift, contourLinesFeet) {
-    const sources = createStyle(config.style, config.tileUrl, { dataZoomShift, contourLinesFeet }).sources || {};
+function getMvtSources(config, contourLinesFeet) {
+    const sources = createStyle(config.style, config.tileUrl, { contourLinesFeet }).sources || {};
     return Object.entries(sources).flatMap(([id, source]) =>
         source?.type === 'vector' && source.tiles?.length
             ? [
@@ -121,10 +116,11 @@ export function getMvtTileDownloads(map, latlng) {
             return [];
         }
         const { z, x, y } = getTileCoord(latlng, source, zoom);
+        const url = source.url.replace('{z}', z).replace('{x}', x).replace('{y}', y);
 
         return [
             {
-                url: source.url.replace('{z}', z).replace('{x}', x).replace('{y}', y),
+                url: source.dataZoom ? getMvtDataTileUrl(url, source.dataZoom.overrides) : url,
                 name: `${source.layerKey}-${source.id}-${z}-${x}-${y}.mvt`,
             },
         ];
@@ -146,7 +142,8 @@ export default function MvtLayer({ config }) {
     const hybridUnderlayUrl = useHybridUnderlayUrl();
     const hybridUnderlayUrlRef = useRef(hybridUnderlayUrl);
     const maplibreMapRef = useRef(null);
-    const dataZoomShift = ctx.develFeatures && isOsmAndTileURL(mtx.tileURL) ? vtx.mvtTweaks.dataZoomShift : 0;
+    const isOsmAnd = isOsmAndTileURL(mtx.tileURL);
+    const dataZoomShiftOverrides = ctx.develFeatures ? vtx.mvtTweaks.dataZoomShiftOverrides : undefined;
     const showContourLines = ctx.configureMapState.showContourLines && ltx.hasMapsPlus();
     const contourLinesFeet = isSmallLengthUnitFeet(ctx);
 
@@ -178,14 +175,19 @@ export default function MvtLayer({ config }) {
             ensureLeafletPane(map, paneName, paneZIndex);
         }
 
+        const dataZoom = isOsmAnd ? { overrides: dataZoomShiftOverrides } : null;
         const glLayer = L.maplibreGL({
             style: createStyle(style, tileUrl, {
                 hideHybridLayers: Boolean(hybridUnderlayUrlRef.current),
                 showContourLines,
-                dataZoomShift,
                 contourLinesFeet,
             }),
             interactive: false,
+            ...(dataZoom && {
+                // Apply MVT_DATA_ZOOM_SHIFT to OsmAnd map tiles, excluding contour tiles.
+                transformRequest: (url, type) =>
+                    type === 'Tile' ? { url: getMvtDataTileUrl(url, dataZoom.overrides) } : undefined,
+            }),
             // Split overzoomed tiles to keep repeated contour ticks below MapLibre's 32768-symbol limit.
             experimentalZoomLevelsToOverscale: 4,
             ...(paneName ? { pane: paneName } : {}),
@@ -196,20 +198,22 @@ export default function MvtLayer({ config }) {
         maplibreMap.showTileBoundaries = SHOW_TILE_BOUNDARIES && ctx.develFeatures === true;
 
         const sourceOwner = Symbol(config.tileUrl);
-        const sources = getMvtSources(config, dataZoomShift, contourLinesFeet).map((source) => ({
+        const sources = getMvtSources(config, contourLinesFeet).map((source) => ({
             ...source,
             sourceOwner,
             layerKey: mtx.tileURL?.key,
             getZoom: () => maplibreMap.getZoom(),
+            dataZoom,
             isUsed: () => maplibreMap.style?.tileManagers?.[source.id]?.used,
         }));
         map[TILE_SOURCES_KEY] = [...(map[TILE_SOURCES_KEY] || []), ...sources];
-        const stopZoomStats = ctx.develFeatures ? watchMvtZoom(map, sources, vtx.setMvtTileStats) : null;
-        const tileStatsCache = ctx.develFeatures ? new WeakMap() : null;
+        const collectTileStats = ctx.develFeatures && isOsmAnd;
+        const stopZoomStats = collectTileStats ? watchMvtZoom(map, sources, vtx.setMvtTileStats) : null;
+        const tileStatsCache = collectTileStats ? new WeakMap() : null;
 
         const handleLoading = () => {
             window.seIsTilesLoaded = false;
-            if (ctx.develFeatures) {
+            if (collectTileStats) {
                 vtx.setMvtTileStats((stats) =>
                     stats?.count == null && stats?.bytes == null
                         ? stats
@@ -222,7 +226,7 @@ export default function MvtLayer({ config }) {
             // the first idle comes before the tiles of the view are loaded
             if (maplibreMap.loaded() && maplibreMap.areTilesLoaded()) {
                 window.seIsTilesLoaded = true;
-                if (ctx.develFeatures) {
+                if (collectTileStats) {
                     const nextStats = getMvtTileStats(maplibreMap, map, tileStatsCache);
                     vtx.setMvtTileStats((stats) => (isEqual(stats, nextStats) ? stats : nextStats));
                 }
@@ -303,7 +307,7 @@ export default function MvtLayer({ config }) {
             maplibreMap.off('idle', handleIdle);
             maplibreMap.off('error', handleError);
             stopZoomStats?.();
-            if (ctx.develFeatures) {
+            if (collectTileStats) {
                 vtx.setMvtTileStats(null);
                 vtx.setMvtStyleUpdating(false);
             }
@@ -317,12 +321,17 @@ export default function MvtLayer({ config }) {
 
     useEffect(() => {
         const maplibreMap = maplibreMapRef.current;
-        if (!maplibreMap || !config.isActive(mtx.tileURL) || !isOsmAndTileURL(mtx.tileURL)) {
+        if (!maplibreMap || !config.isActive(mtx.tileURL) || !isOsmAnd) {
             return undefined;
         }
         const applySourceTiles = () => {
             const sources = (map[TILE_SOURCES_KEY] || []).filter((source) => source.layerKey === mtx.tileURL.key);
-            setMapSourceTiles(maplibreMap, sources, getMvtSources(config, dataZoomShift, contourLinesFeet));
+            const dataZoom = sources[0]?.dataZoom;
+            const reload = dataZoom && dataZoom.overrides !== dataZoomShiftOverrides;
+            if (reload) {
+                dataZoom.overrides = dataZoomShiftOverrides;
+            }
+            setMapSourceTiles(maplibreMap, sources, getMvtSources(config, contourLinesFeet), reload);
         };
         if (maplibreMap.isStyleLoaded()) {
             applySourceTiles();
@@ -331,7 +340,7 @@ export default function MvtLayer({ config }) {
         }
 
         return () => maplibreMap.off('idle', applySourceTiles);
-    }, [config, mtx.tileURL, ctx.develFeatures, dataZoomShift, contourLinesFeet]);
+    }, [config, mtx.tileURL, isOsmAnd, dataZoomShiftOverrides, contourLinesFeet]);
 
     useEffect(() => {
         const maplibreMap = maplibreMapRef.current;
@@ -346,7 +355,7 @@ export default function MvtLayer({ config }) {
             setMapStyleDetailShift(
                 maplibreMap,
                 config.style,
-                ctx.develFeatures ? vtx.mvtTweaks.styleDetailShift : 0,
+                ctx.develFeatures && isOsmAnd ? vtx.mvtTweaks.styleDetailShift : 0,
                 vtx.mvtTweaks.minZoomIdFilter
             );
             maplibreMap.once('idle', finishStyle);
@@ -367,6 +376,7 @@ export default function MvtLayer({ config }) {
         mtx.tileURL,
         hybridUnderlayUrl,
         showContourLines,
+        isOsmAnd,
         ctx.develFeatures,
         vtx.mvtTweaks.styleDetailShift,
         vtx.mvtTweaks.minZoomIdFilter,
