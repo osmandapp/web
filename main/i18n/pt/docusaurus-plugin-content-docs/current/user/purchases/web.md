@@ -39,11 +39,10 @@ Abaixo estão os preços dos produtos OsmAnd nos EUA e na UE. Os preços em outr
 
 
 
-<!--
 
-:::danger 🍂 Promoção de outono
+:::danger 🎄 Promoção de Natal
 
-*Aproveite! Esta oferta está disponível apenas até* **4 de outubro (23:59 UTC)**.
+*Aproveite! Esta oferta está disponível apenas até* **1 de janeiro (23:59 UTC)**.
 
 :::
 
@@ -52,15 +51,15 @@ Abaixo estão os preços dos produtos OsmAnd nos EUA e na UE. Os preços em outr
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Tipo de Compra** | **Grátis** | **Compra Única** (Vitalícia) | **Assinatura** (12 Meses) | **Assinatura** (1 Mês / 12 Meses) |**Compra Única** (15 Anos Pro / Maps+ Vitalícia) |
-| **Preço (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** | <s>€450</s> **€299.00** |
-| **Preço (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** | <s>$450</s> **$299.00** |
+| **Preço (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** | <s>€450</s> **€299.00** |
+| **Preço (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** | <s>$450</s> **$299.00** |
 
 :::note 
 Ao adquirir uma assinatura com desconto pelo nosso [site](https://osmand.net/pricing), você recebe um plano com desconto de 2 anos.  
 A partir do terceiro ano, aplica-se o preço integral.
 :::
 
--->
+<!--
 
 
 |    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
@@ -69,6 +68,8 @@ A partir do terceiro ano, aplica-se o preço integral.
 | **Tipo de Compra** | **Grátis** | **Compra Única** (Vitalícia) | **Assinatura** (12 Meses) | **Assinatura** (1 Mês / 12 Meses) |**Compra Única** (15 Anos Pro / Maps+ Vitalícia) |
 | **Preço (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 | €450.00  |
 | **Preço (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 | $450.00  |
+
+-->
 
 
 

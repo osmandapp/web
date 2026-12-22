@@ -78,11 +78,10 @@ Nell'elenco sono riportate le informazioni sui prezzi dei prodotti OsmAnd per le
 
 
 
-<!--
 
-:::danger 🍂 Saldi d'autunno
+:::danger 🎄 Saldi di Natale
 
-*Affrettati! Questa offerta è valida solo fino al* **4 ottobre (23:59 UTC)**.
+*Affrettati! Questa offerta è valida solo fino al* **1° gennaio (23:59 UTC)**.
 
 *Per gli abbonamenti, il prezzo scontato vale per il primo anno.*
 
@@ -93,10 +92,10 @@ Nell'elenco sono riportate le informazioni sui prezzi dei prodotti OsmAnd per le
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
 | **Tipo di acquisto** | **Gratuito** | **Acquisto una tantum** (a vita) | **Abbonamento** (12 mesi) | **Abbonamento** (1 mese / 12 mesi) |
-| **Prezzo (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €2.99 / <s>€39.99</s> **€19.99** |
-| **Prezzo (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $2.99 / <s>$39.99</s> **$19.99** |
+| **Prezzo (EUR)** | €0 | €69.99 / <s>€69.99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
+| **Prezzo (USD)** | $0 | $69.99 / <s>$69.99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
 
--->
+<!--
 
 
 |    | OsmAnd Gratuito   | [OsmAnd+](#install-osmand-android) /<br/> [Maps+](#install-osmand-android) In-App | Abbonamento [Maps+](#install-osmand-android) | [OsmAnd Pro](#install-osmand-android) |
@@ -105,6 +104,8 @@ Nell'elenco sono riportate le informazioni sui prezzi dei prodotti OsmAnd per le
 | **Tipo di acquisto** | **Gratuito** | **Acquisto una tantum** (a vita) | **Abbonamento** (12 mesi) | **Abbonamento** (1 mese / 12 mesi) |
 | **Prezzo (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 |
 | **Prezzo (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 |
+
+-->
 
 
 
