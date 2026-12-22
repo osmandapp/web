@@ -50,7 +50,7 @@ export default function MvtTweaks() {
             name: 'Data zoom shift',
             value: dataZoomShift ?? '—',
             disabled: dataZoomShift === undefined,
-            loading: vtx.mvtTileStats?.count == null,
+            loading: vtx.mvtTilesPendingPercent !== null,
             onChange: (delta) =>
                 vtx.setMvtTweaks((prev) => {
                     const shift = getMvtDataZoomShift(tileZoom, prev.dataZoomShiftOverrides) + delta;

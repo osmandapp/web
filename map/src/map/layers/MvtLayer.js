@@ -24,6 +24,7 @@ import { createMvtObject, pickClickableFeatures } from '../util/MvtObjectSelecti
 import {
     getMvtDataTileUrl,
     getMvtTileStats,
+    getMvtTilesPendingPercent,
     getMvtTileZoom,
     hasMvtTiles,
     setMapContourVisibility,
@@ -156,10 +157,35 @@ export default function MvtLayer({ config }) {
             return undefined;
         }
 
+        let progressTimer = null;
+        let loadingStartedAt = 0;
+        let lastZoom = Math.floor(map.getZoom());
+        let lastBounds = map.getBounds();
+        const handleMoveEnd = () => {
+            const zoom = Math.floor(map.getZoom());
+            const bounds = map.getBounds();
+            if (zoom !== lastZoom || !bounds.overlaps(lastBounds)) {
+                loadingStartedAt = performance.now();
+            }
+            lastZoom = zoom;
+            lastBounds = bounds;
+        };
+        const setTilesLoading = (loading) => {
+            window.seIsTilesLoaded = !loading;
+            if (loading && progressTimer === null) {
+                loadingStartedAt = performance.now();
+                vtx.setMvtTilesPendingPercent(0);
+                progressTimer = setInterval(updateTileProgress, 1000);
+            } else if (!loading && progressTimer !== null) {
+                clearInterval(progressTimer);
+                progressTimer = null;
+                vtx.setMvtTilesPendingPercent(null);
+            }
+        };
         window.seIsTilesLoaded = false;
 
         const fallbackToRaster = (error) => {
-            window.seIsTilesLoaded = true;
+            setTilesLoading(false);
             console.warn(errorLabel, error);
             mtx.setTileURL(osmandTileURL);
             const configureMap = {
@@ -207,6 +233,7 @@ export default function MvtLayer({ config }) {
         }
 
         const maplibreMap = glLayer.getMaplibreMap();
+        setTilesLoading(true);
         maplibreMapRef.current = maplibreMap;
         maplibreMap.showTileBoundaries = SHOW_TILE_BOUNDARIES && ctx.develFeatures === true;
 
@@ -220,31 +247,40 @@ export default function MvtLayer({ config }) {
             isUsed: () => maplibreMap.style?.tileManagers?.[source.id]?.used,
         }));
         map[TILE_SOURCES_KEY] = [...(map[TILE_SOURCES_KEY] || []), ...sources];
-        const collectTileStats = ctx.develFeatures && isOsmAnd;
-        const stopZoomStats = collectTileStats ? watchMvtZoom(map, sources, vtx.setMvtTileStats) : null;
-        const tileStatsCache = collectTileStats ? new WeakMap() : null;
+        const collectDetailedStats = ctx.develFeatures && isOsmAnd;
+        const stopZoomStats = collectDetailedStats ? watchMvtZoom(map, sources, vtx.setMvtTileStats) : null;
+        const tileStatsCache = collectDetailedStats ? new WeakMap() : null;
 
         const handleLoading = () => {
-            window.seIsTilesLoaded = false;
-            if (collectTileStats) {
-                vtx.setMvtTileStats((stats) =>
-                    stats?.count == null && stats?.bytes == null
-                        ? stats
-                        : { ...stats, bytes: null, features: null, vertices: null, count: null }
-                );
-            }
+            setTilesLoading(true);
+            vtx.setMvtTileStats((stats) =>
+                stats?.count == null && stats?.bytes == null
+                    ? stats
+                    : { ...stats, bytes: null, features: null, vertices: null, count: null }
+            );
         };
 
         const handleIdle = () => {
             // the first idle comes before the tiles of the view are loaded
             if (maplibreMap.loaded() && maplibreMap.areTilesLoaded()) {
-                window.seIsTilesLoaded = true;
-                if (collectTileStats) {
-                    const nextStats = getMvtTileStats(maplibreMap, map, tileStatsCache);
-                    vtx.setMvtTileStats((stats) => (isEqual(stats, nextStats) ? stats : nextStats));
-                }
+                setTilesLoading(false);
+                const nextStats = getMvtTileStats(maplibreMap, map, tileStatsCache);
+                vtx.setMvtTileStats((stats) => (isEqual(stats, nextStats) ? stats : nextStats));
             }
         };
+
+        function updateTileProgress() {
+            if (progressTimer === null) {
+                return;
+            }
+            const remainingPercent = getMvtTilesPendingPercent(maplibreMap);
+            if (!remainingPercent) {
+                vtx.setMvtTilesPendingPercent(0);
+                return;
+            }
+            const elapsedSeconds = Math.floor((performance.now() - loadingStartedAt) / 1000);
+            vtx.setMvtTilesPendingPercent(Math.max(100 / 60, remainingPercent - (elapsedSeconds * 100) / 60));
+        }
 
         const handleError = (event) => {
             console.warn(errorLabel, event?.error ?? event);
@@ -306,22 +342,26 @@ export default function MvtLayer({ config }) {
             L.DomEvent.on(map.getContainer(), 'mousemove', handleMouseMove);
         }
         maplibreMap.on('dataloading', handleLoading);
+        maplibreMap.on('render', updateTileProgress);
+        map.on('moveend', handleMoveEnd);
         maplibreMap.on('idle', handleIdle);
         maplibreMap.on('error', handleError);
 
         return () => {
-            window.seIsTilesLoaded = true;
+            setTilesLoading(false);
             if (clickable) {
                 map.off('click', handleMapClick);
                 L.DomEvent.off(map.getContainer(), 'mousemove', handleMouseMove);
                 resetPointerCursor(map.getContainer());
             }
             maplibreMap.off('dataloading', handleLoading);
+            maplibreMap.off('render', updateTileProgress);
+            map.off('moveend', handleMoveEnd);
             maplibreMap.off('idle', handleIdle);
             maplibreMap.off('error', handleError);
             stopZoomStats?.();
-            if (collectTileStats) {
-                vtx.setMvtTileStats(null);
+            vtx.setMvtTileStats(null);
+            if (collectDetailedStats) {
                 vtx.setMvtStyleUpdating(false);
             }
             map[TILE_SOURCES_KEY] = (map[TILE_SOURCES_KEY] || []).filter(

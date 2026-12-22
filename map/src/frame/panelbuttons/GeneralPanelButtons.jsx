@@ -1,7 +1,8 @@
-import { Box, IconButton, Paper, SvgIcon, Typography } from '@mui/material';
+import { Box, CircularProgress, IconButton, Paper, SvgIcon, Typography } from '@mui/material';
 import React, { useContext } from 'react';
 import { useTranslation } from 'react-i18next';
 import AppContext, { OBJECT_CONFIGURE_MAP, OBJECT_TYPE_WEATHER } from '../../context/AppContext';
+import MvtContext from '../../context/MvtContext';
 import PanelButtons from './PanelButtons';
 import { MAP_BUTTONS_Z_INDEX } from '../../map/util/ZIndexes';
 import ChangeProfileTrackDialog from '../../dialogs/tracks/ChangeProfileTrackDialog';
@@ -27,6 +28,9 @@ export default function GeneralPanelButtons({
     showInstallBanner,
 }) {
     const ctx = useContext(AppContext);
+    const vtx = useContext(MvtContext);
+    const tileBytes = vtx.mvtTileStats?.bytes;
+    const tileSize = Number.isFinite(tileBytes) ? `${(tileBytes / 1024 ** 2).toFixed(2)} MB` : undefined;
     const { t } = useTranslation();
 
     const [width, height] = useWindowSize();
@@ -96,8 +100,25 @@ export default function GeneralPanelButtons({
                 }}
             >
                 <Paper sx={{ mr: '8px' }} className={styles.button}>
-                    <IconButton onClick={() => guardExit(ctx, openMapStyle)}>
+                    <IconButton title={tileSize} onClick={() => guardExit(ctx, openMapStyle)}>
                         <SvgIcon className={styles.customIconPath} component={ConfigureMapIcon} inheritViewBox />
+                        <CircularProgress
+                            variant="determinate"
+                            value={vtx.mvtTilesPendingPercent ?? 0}
+                            size={38}
+                            thickness={3}
+                            aria-label="Map tiles remaining"
+                            aria-hidden={vtx.mvtTilesPendingPercent === null}
+                            sx={{
+                                position: 'absolute',
+                                pointerEvents: 'none',
+                                color: '#a6a6a6',
+                                '& .MuiCircularProgress-svg': { transform: 'scaleY(-1)' },
+                                opacity: vtx.mvtTilesPendingPercent === null ? 0 : 1,
+                                transition: 'opacity 180ms ease',
+                                transitionDelay: vtx.mvtTilesPendingPercent === null ? '0ms' : '150ms',
+                            }}
+                        />
                     </IconButton>
                 </Paper>
                 <Paper id={'se-open-search-button'} className={styles.button}>

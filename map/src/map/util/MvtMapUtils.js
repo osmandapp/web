@@ -74,6 +74,29 @@ export function watchMvtZoom(map, sources, setStats) {
     return () => map.off('zoomend', update);
 }
 
+export function getMvtTilesPendingPercent(maplibreMap) {
+    const zoom = Math.floor(maplibreMap.getZoom());
+    let total = 0;
+    let pending = 0;
+    // Exclude tiles from previous views retained for fallback rendering or symbol fading.
+    for (const manager of Object.values(maplibreMap.style?.tileManagers ?? {})) {
+        if (!manager.used || manager.getSource().type !== 'vector') {
+            continue;
+        }
+        for (const id of manager.getIds()) {
+            const tile = manager.getTileByID(id);
+            if (tile.tileID.overscaledZ !== zoom || tile.holdingForSymbolFade()) {
+                continue;
+            }
+            total++;
+            if (tile.state !== 'loaded' && tile.state !== 'errored') {
+                pending++;
+            }
+        }
+    }
+    return total ? (pending / total) * 100 : 0;
+}
+
 export function getMvtTileStats(maplibreMap, map, tileStatsCache) {
     const viewport = map.getPixelBounds();
     const worldSize = map.options.crs.scale(map.getZoom());
@@ -120,12 +143,13 @@ export function parseMinZoomIdFilter(pattern) {
 
 function getMvtTileDataStats(tile, cache) {
     const data = tile.latestRawTileData;
-    const cached = data && cache.get(data);
+    const cached = data && cache?.get(data);
     if (cached) {
         return cached;
     }
     const stats = { bytes: data?.byteLength ?? NaN, features: NaN, vertices: NaN };
-    const layers = data && tile.latestFeatureIndex?.loadVTLayers();
+    // Without a stats cache, only the byte size is needed for the map tooltip.
+    const layers = cache && data && tile.latestFeatureIndex?.loadVTLayers();
     if (!layers) {
         return stats;
     }
