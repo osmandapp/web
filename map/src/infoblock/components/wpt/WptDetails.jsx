@@ -48,6 +48,7 @@ import {
 } from '../../../manager/PoiManager';
 import { changeIconColor, createPoiIcon, removeShadowFromIconWpt } from '../../../map/markers/MarkerOptions';
 import FavoritesManager, {
+    favoriteIdFromLatLng,
     findSelectedWpt,
     navigateToFavoritesMenu,
     resolveWptAppearance,
@@ -328,7 +329,7 @@ export default function WptDetails({ setOpenWptTab, setShowInfoBlock }) {
             if (currentWpt) {
                 const newWpt = getDataFromWpt(type, ctx.selectedWpt, currentWpt);
                 newWpt.point = currentWpt;
-                newWpt.id = ctx.selectedWpt.groupId;
+                newWpt.id = `${ctx.selectedWpt.groupId}:${favoriteIdFromLatLng(newWpt.latlon.lat, newWpt.latlon.lon)}`;
                 newWpt.group = ctx.favorites?.groups?.find((g) => g.id === ctx.selectedWpt.groupId);
                 return newWpt;
             }
