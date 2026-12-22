@@ -158,9 +158,9 @@ export default function MvtLayer({ config }) {
 
         window.seIsTilesLoaded = false;
 
-        if (!isWebGLAvailable()) {
+        const fallbackToRaster = (error) => {
             window.seIsTilesLoaded = true;
-            console.warn(`${errorLabel}: WebGL is not available`);
+            console.warn(errorLabel, error);
             mtx.setTileURL(osmandTileURL);
             const configureMap = {
                 ...ctx.configureMapState,
@@ -168,7 +168,10 @@ export default function MvtLayer({ config }) {
             };
             updateConfigureMapCache(configureMap);
             ctx.setConfigureMapState(configureMap);
-            return undefined;
+        };
+
+        if (!isWebGLAvailable()) {
+            return fallbackToRaster('WebGL is not available');
         }
 
         if (paneName) {
@@ -191,7 +194,17 @@ export default function MvtLayer({ config }) {
             // Split overzoomed tiles to keep repeated contour ticks below MapLibre's 32768-symbol limit.
             experimentalZoomLevelsToOverscale: 4,
             ...(paneName ? { pane: paneName } : {}),
-        }).addTo(map);
+        });
+        try {
+            glLayer.addTo(map);
+        } catch (error) {
+            // Leaflet registers the layer before MapLibre initializes its WebGL context.
+            if (!glLayer.getMaplibreMap()) {
+                glLayer.onRemove = () => glLayer.getContainer()?.remove();
+            }
+            map.removeLayer(glLayer);
+            return fallbackToRaster(error);
+        }
 
         const maplibreMap = glLayer.getMaplibreMap();
         maplibreMapRef.current = maplibreMap;
