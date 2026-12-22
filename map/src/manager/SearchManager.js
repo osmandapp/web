@@ -5,9 +5,13 @@ import {
     COLOR_NAME_EXTENSION,
     FINAL_POI_ICON_NAME,
     ICON_KEY_NAME,
+    getDistanceTagMeters,
     MAIN_CATEGORY_KEY_NAME,
+    OSM_PREFIX,
     POI_ID,
     POI_NAME,
+    POI_SUBTYPE,
+    SEPARATOR,
     WEB_POI_ADDITIONAL_CATEGORY,
     WEB_POI_FILTER_NAME,
 } from '../infoblock/components/wpt/WptTagsProvider';
@@ -37,6 +41,14 @@ import { buildSearchParamsFromQuery } from '../util/hooks/search/useSearchNav';
 export const USE_OSMAND_SERVER = true;
 export const OSMAND_WIKI_BASE_URL = 'https://data.osmand.net/wikimedia/images-1280/';
 export const COMMONS_WIKI_BASE_URL = 'https://commons.wikimedia.org/wiki/Special:FilePath/';
+
+const ROUTES_SUBTYPE_PREFIX = 'routes_';
+const PISTE_SUBTYPE_PREFIX = 'piste_';
+const ROUTE_TRACK_SUBTYPE = 'route_track';
+const ROUTE_DISTANCE = 'distance';
+const ROUTE_DIFF_ELE_UP = 'diff_ele_up';
+const ROUTE_DIFF_ELE_DOWN = 'diff_ele_down';
+const MIN_ELEVATION_DIFF_TO_SHOW = 10;
 
 // id of a search result: the poi id when the server sent one, the coordinates otherwise
 export function getObjIdSearch(obj) {
@@ -189,6 +201,36 @@ export function addWikiPlacesDefaultFilters(ctx, mainSearch = false, selectedFil
         selectedFilters: new Set(defaultFilters),
         useWikiImages: false,
     }));
+}
+
+function isRouteSubtype(subtype) {
+    return subtype
+        ?.split(SEPARATOR)
+        .some(
+            (s) =>
+                s.startsWith(ROUTES_SUBTYPE_PREFIX) || s.startsWith(PISTE_SUBTYPE_PREFIX) || s === ROUTE_TRACK_SUBTYPE
+        );
+}
+
+function getElevationDiff(value) {
+    const meters = Number.parseFloat(value);
+    return meters >= MIN_ELEVATION_DIFF_TO_SHOW ? meters : null;
+}
+
+export function getRouteStats(props) {
+    if (!isRouteSubtype(props?.[POI_SUBTYPE])) {
+        return null;
+    }
+    const length = getDistanceTagMeters(props[OSM_PREFIX + ROUTE_DISTANCE]);
+    if (!(length > 0)) {
+        return null;
+    }
+
+    return {
+        length,
+        uphill: getElevationDiff(props[OSM_PREFIX + ROUTE_DIFF_ELE_UP]),
+        downhill: getElevationDiff(props[OSM_PREFIX + ROUTE_DIFF_ELE_DOWN]),
+    };
 }
 
 export function getPoiParentCategory(props, t) {

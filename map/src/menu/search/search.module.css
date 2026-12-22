@@ -63,6 +63,36 @@
     font-size: 14px !important;
     font-weight: 400 !important;
 }
+.routeStats {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 14px;
+    overflow: hidden;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+.routeStatValues {
+    display: flex;
+    column-gap: 6px;
+}
+.routeStat {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+}
+.routeCity {
+    position: relative;
+}
+.routeCity::before {
+    content: '·';
+    position: absolute;
+    right: 100%;
+    width: 14px;
+    text-align: center;
+}
+.routeStatIcon {
+    fill: var(--svg-icon-color);
+}
 .placeDistance {
     color: #727272;
     font-size: 14px !important;

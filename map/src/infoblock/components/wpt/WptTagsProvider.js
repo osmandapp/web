@@ -537,6 +537,10 @@ function isNumeric(value) {
     return IS_NUMERIC_REGEX.test(value);
 }
 
+export function getDistanceTagMeters(value) {
+    return isNumeric(value) ? Number(value) * 1000 : null;
+}
+
 function formatLengthValue(value, ctx, unitType) {
     const numValue = isNumeric(value) ? Number(value) : undefined;
     if (numValue === undefined || !ctx.unitsSettings.len) {
@@ -568,8 +572,7 @@ function getFormattedPrefixAndText(key, prefix, value, subtype, ctx) {
             formattedValue = formatLengthValue(value, ctx, SMALL_UNIT);
             break;
         case 'distance':
-            formattedPrefix = `${formattedPrefix} ${i18n?.t('distance')}`;
-            formattedValue = formatLengthValue(value, ctx, LARGE_UNIT);
+            formattedValue = formatLengthValue(getDistanceTagMeters(value) ?? value, ctx, LARGE_UNIT);
             break;
         case 'capacity':
             if (subtype === 'water_tower' || subtype === 'storage_tank') {
