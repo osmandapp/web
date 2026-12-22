@@ -1,0 +1,28 @@
+<svg width="300" height="40" viewBox="0 0 300 40" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+
+<g transform="translate(130.000000, 0.000000) scale(2.000000 2.000000) "> 
+
+<g clip-path="url(#clip0)">
+<path opacity="0.958" d="M9.9994 1C14.9626 1 19 5.00182 19 10C19 14.9655 14.9626 19 9.9994 19C5.03739 19 1 14.9655 1 10C1 5.00182 5.03739 1 9.9994 1Z" fill="#BA9171"/>
+<path opacity="0.95" fill-rule="evenodd" clip-rule="evenodd" d="M10 19C14.9706 19 19 14.9706 19 10C19 5.02944 14.9706 1 10 1C5.02944 1 1 5.02944 1 10C1 14.9706 5.02944 19 10 19ZM10 20C15.5228 20 20 15.5228 20 10C20 4.47715 15.5228 0 10 0C4.47715 0 0 4.47715 0 10C0 15.5228 4.47715 20 10 20Z" fill="#AF7A57"/>
+</g>
+<defs>
+<clipPath id="clip0">
+<path d="M0 0H20V20H0V0Z" fill="white"/>
+</clipPath>
+</defs>
+
+</g>%n%n
+<g transform="translate(138.000000, 8.000000) scale(2.000000 2.000000) "> 
+
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 1.242188 5.171875 L 6 2.277344 L 10.757812 5.171875 Z M 1.242188 5.171875 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 1.65625 5.171875 L 10.34375 5.171875 L 10.34375 5.957031 L 1.65625 5.957031 Z M 1.65625 5.171875 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 1.964844 5.957031 L 3 5.957031 L 3 9.269531 L 1.964844 9.269531 Z M 1.964844 5.957031 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 3.929688 5.957031 L 4.964844 5.957031 L 4.964844 9.269531 L 3.929688 9.269531 Z M 3.929688 5.957031 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 5.792969 5.957031 L 6.828125 5.957031 L 6.828125 9.269531 L 5.792969 9.269531 Z M 5.792969 5.957031 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 7.65625 5.957031 L 8.691406 5.957031 L 8.691406 9.269531 L 7.65625 9.269531 Z M 7.65625 5.957031 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 9.621094 5.957031 L 10.65625 5.957031 L 10.65625 9.269531 L 9.621094 9.269531 Z M 9.621094 5.957031 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 1.035156 9.269531 L 10.964844 9.269531 L 10.964844 9.972656 L 1.035156 9.972656 Z M 1.035156 9.269531 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0.515625 9.972656 L 11.484375 9.972656 L 11.484375 10.675781 L 0.515625 10.675781 Z M 0.515625 9.972656 "/>
+
+</g>%n%n</svg>
