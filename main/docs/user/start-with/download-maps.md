@@ -160,7 +160,7 @@ On the small screen, the map selected for downloading will be highlighted in yel
 
 <TabItem value="android" label="Android">
 
-![Search function to download map Android](@site/static/img/settings/search_download_map_3_andr.png) ![Search function to download map Android](@site/static/img/settings/search_download_map_4_andr.png)
+![Search function to download map Android](@site/static/img/settings/search_download_map_3_andr.webp) ![Search function to download map Android](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -174,9 +174,11 @@ On the small screen, the map selected for downloading will be highlighted in yel
 
 Search makes it easy to find a specific map or region, providing a convenient and quick way to download the data you need. You can find and download the map using the [search function](../search/index.md).
 
-- Start a search by entering the name of a country or region in the search field. Then select the required map from the list that appears.
+- Start a search by entering the name of a country, region, or city in the search field. Then select the required map from the list that appears.
+- On Android, the results are divided into *<Translate android="true" ids="regions"/>* and *<Translate android="true" ids="shared_string_maps"/>*. The second line of a result shows the country it belongs to.
+- When you search for a city, the results show the map that covers it. For example, `Amsterdam` finds the *North Holland* map. On Android, the city name is displayed above the map name.
 - Maps available for download are displayed in gray with a download icon, downloaded maps have a green color and a menu button.
-- Tap the name of the required result and the Regionwide map list will open.
+- Tap a region to open the list of its maps.
 - Select [map types](../personal/maps-resources.md#map-types): *Standard map, Road-only map, Contour lines, Wikipedia*.
 
 
