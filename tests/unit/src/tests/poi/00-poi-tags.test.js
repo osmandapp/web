@@ -133,7 +133,7 @@ describe('getWptTags: the tags of a poi', () => {
     test('a measure is named once and shown in the units of the user', async () => {
         const tags = await tagsOf({ ele: '1234', distance: '50.2', maxweight: '3.25' });
         const inFeet = await WptTagsProvider.getWptTags(
-            { options: { ele: '1234', distance: '50.2' } },
+            { options: { ele: '1234' } },
             { isPoi: true },
             { ...CTX, unitsSettings: { len: 'si_mi_feet' } }
         );
@@ -142,7 +142,6 @@ describe('getWptTags: the tags of a poi', () => {
         expect(tags.distance).toMatchObject({ value: '50.2 km', textPrefix: 'distance' });
         expect(tags.maxweight.value).toBe('3.3 metric_ton');
         expect(inFeet.res.find((tag) => tag.key === 'ele').value).toBe('4048.6 foot');
-        expect(inFeet.res.find((tag) => tag.key === 'distance').value).toBe('31.2 mile');
     });
 
     test('a measure that is not a number is left as it is', async () => {

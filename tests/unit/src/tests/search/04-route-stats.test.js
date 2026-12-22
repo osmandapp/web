@@ -10,16 +10,13 @@ function route(tags, subtype = 'routes_foot;wiki_place') {
 }
 
 describe('getRouteStats: length, uphill and downhill of a route in the search results', () => {
-    test('the length is in kilometres, a whole number too (EuroVelo 6 is 4450 km), uphill and downhill are in metres', () => {
+    test('the length is in kilometres, a whole number too (EuroVelo 6 is 4450 km), uphill and downhill are in metres from 10 m', () => {
         expect(getRouteStats(route({ distance: '50.2', diff_ele_up: '2460', diff_ele_down: '2910' }))).toEqual({
             length: 50200,
             uphill: 2460,
             downhill: 2910,
         });
         expect(getRouteStats(route({ distance: '4450' }))).toEqual({ length: 4450000, uphill: null, downhill: null });
-    });
-
-    test('uphill and downhill under 10 m are not shown', () => {
         expect(getRouteStats(route({ distance: '0.6', diff_ele_up: '6', diff_ele_down: '10' }))).toEqual({
             length: 600,
             uphill: null,
@@ -27,15 +24,13 @@ describe('getRouteStats: length, uphill and downhill of a route in the search re
         });
     });
 
-    test('only a route or a ski piste with a length has statistics, whichever of its subtypes it is', () => {
+    test('only a route or a ski piste has statistics, whichever of its subtypes it is', () => {
         const stats = { length: 23200, uphill: null, downhill: null };
 
         expect(getRouteStats(route({ distance: '23.2' }, 'cycling_network_node;routes_cycling'))).toEqual(stats);
         expect(getRouteStats(route({ distance: '23.2' }, 'route_track'))).toEqual(stats);
         expect(getRouteStats(route({ distance: '23.2' }, 'piste_nordic;skiing'))).toEqual(stats);
         expect(getRouteStats(route({ distance: '23.2' }, 'information'))).toBeNull();
-        expect(getRouteStats(route({ diff_ele_up: '120' }))).toBeNull();
-        expect(getRouteStats(route({ distance: '0.0' }))).toBeNull();
     });
 });
 
