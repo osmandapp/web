@@ -477,6 +477,8 @@ Go to: *<Translate android="true" ids="shared_string_navigation,shared_string_se
 
 To build a route all **necessary maps** need to be downloaded and have the same release date. On Android, if the required maps have different release dates, OsmAnd may switch to Standard routing when the [Route calculation method](../routing/car-based-routing.md#route-parameters---car) is set to Auto.
 
+If a fast route is still built from such maps, it may be incomplete and end before the destination. In this case, OsmAnd for Android shows a message with the names of the maps to update. Update them in *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*, then build the route again.
+
 Please note, that in some situations missing maps message could be hidden in the route preparation menu. If you pull the navigation menu up, you will see possible reasons why your route couldn't be calculated.
 
 ### Required Maps {#required-maps}
