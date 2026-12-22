@@ -1,9 +1,11 @@
----
+sagar01
+chahen
+tam
 sidebar_position: 9
----
-
+tidat
+tiwra
 # Purchases {#purchases}
-
+alkhal
 OsmAnd app is available for Android and iOS systems. There is a great variety of features that OsmAnd offers. Most of them are available in a free version of the application. The paid OsmAnd services provide extended functionality.
 
 ### [Android Purchases](./android.md) {#android-purchases}
