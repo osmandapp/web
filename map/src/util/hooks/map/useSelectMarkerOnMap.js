@@ -19,7 +19,8 @@ import { isOutsideVisibleMap } from '../../../map/layers/MapStateLayer';
 import { DEFAULT_POI_COLOR, DEFAULT_POI_SHAPE, getIconNameForPoiType } from '../../../manager/PoiManager';
 import { getIconUrlByName } from '../../../map/markers/MarkerOptions';
 import { iconPathMap } from '../../../map/util/MapManager';
-import { FAVORITE_FILE_TYPE } from '../../../manager/FavoritesManager';
+import { FAVORITE_FILE_TYPE, favoriteIdFromLatLng } from '../../../manager/FavoritesManager';
+import { getWptLatLon } from '../../../manager/track/TrackOperations';
 import { TRANSPORT_STOPS_LAYER_ID } from '../../../map/layers/TransportStopsLayer';
 import { SEARCH_LAYER_ID } from '../../../manager/GlobalManager';
 import { OBJECT_TYPE_CLOUD_TRACK } from '../../../context/AppContext';
@@ -65,6 +66,16 @@ function isAddFavoritePreviewActive(ctx) {
     return !!(ctx.addFavorite?.location && !ctx.addFavorite?.editWpt);
 }
 
+function getEditedFavoriteId(ctx) {
+    const editWpt = ctx.addFavorite?.editWpt;
+    if (!editWpt || editWpt.trackWpt || ctx.addFavorite?.editTrack) {
+        return null;
+    }
+    const { lat, lon } = getWptLatLon(editWpt);
+
+    return favoriteIdFromLatLng(lat, lon);
+}
+
 function resolveLayers(getLayers, layersProp) {
     if (typeof getLayers === 'function') return getLayers();
     if (Array.isArray(layersProp)) return layersProp;
@@ -103,7 +114,7 @@ function showsDirectionPinOnHover(type) {
 }
 
 export function useSelectMarkerOnMap({ ctx, getLayers, layers: layersProp, type, map, zoom, move }) {
-    const selectedObjId = ctx.selectedWpt?.id ?? null;
+    const selectedObjId = getEditedFavoriteId(ctx) ?? ctx.selectedWpt?.id ?? null;
 
     const hoverId =
         ctx.selectedWptId?.type === type &&

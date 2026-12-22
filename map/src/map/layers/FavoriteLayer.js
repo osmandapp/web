@@ -347,9 +347,6 @@ const FavoriteLayer = () => {
                     if (!mapBounds.contains(markerLatLng)) {
                         return;
                     }
-                    if (isUnderChangeLocationPin(layer.options.point, markerLatLng)) {
-                        return;
-                    }
                     layer.options.isFavorite = true;
                     if (!layer.options.hasClickHandler) {
                         layer.on('click', onClick);
@@ -419,15 +416,6 @@ const FavoriteLayer = () => {
         }
     }
 
-    function isUnderChangeLocationPin(point, latLng) {
-        const editedPoint = ctx.addFavorite?.editWpt?.point;
-        if (!ctx.changeLocation || !editedPoint) {
-            return false;
-        }
-
-        return point === editedPoint && latLng.equals(ctx.changeLocation.start);
-    }
-
     useEffect(() => {
         ctx.setFavLoading(false);
         updateMarkers();
@@ -445,10 +433,6 @@ const FavoriteLayer = () => {
             setMove(false);
         }
     }, [move]);
-
-    useEffect(() => {
-        updateMarkers({ onlyOpened: true });
-    }, [!!ctx.changeLocation]);
 
     useEffect(() => {
         if (!ctx.configureMapState.showFavorites && !openGroupId) return;
