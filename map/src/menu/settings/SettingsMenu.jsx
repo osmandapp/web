@@ -30,7 +30,7 @@ import SimpleDivider from '../../frame/components/dividers/SimpleDivider';
 import SubTitleMenu from '../../frame/components/titles/SubTitleMenu';
 import LoginContext from '../../context/LoginContext';
 import gStyles from '../gstylesmenu.module.css';
-import { handleLanguageChange } from '../../i18n';
+import { handleLanguageChange, isSystemLanguage, selectSystemLanguage } from '../../i18n';
 import { normalizeLang } from '../../util/lang';
 
 export default function SettingsMenu() {
@@ -55,6 +55,7 @@ export default function SettingsMenu() {
     );
 
     const [currentLang, setCurrentLang] = useState(() => getTransLanguage(i18n.language));
+    const [systemLang, setSystemLang] = useState(isSystemLanguage);
 
     function close() {
         ctx.setInfoBlockWidth(`${MENU_INFO_CLOSE_SIZE}px`);
@@ -79,6 +80,15 @@ export default function SettingsMenu() {
     const handleLangClick = async (lang) => {
         await handleLanguageChange(lang);
         setCurrentLang(getTransLanguage(lang));
+        setSystemLang(false);
+        setOpenLangList(false);
+        ctx.setOpenedPopper(null);
+    };
+
+    const handleSystemLangClick = async () => {
+        await selectSystemLanguage();
+        setCurrentLang(getTransLanguage(i18n.language));
+        setSystemLang(true);
         setOpenLangList(false);
         ctx.setOpenedPopper(null);
     };
@@ -113,7 +123,7 @@ export default function SettingsMenu() {
                                 {t('preferred_locale')}
                             </Typography>
                             <Typography ref={anchorEl} variant="body2" className={styles.lang} noWrap>
-                                {currentLang}
+                                {systemLang ? t('system_locale') : currentLang}
                             </Typography>
                         </div>
                     </ListItemText>
@@ -189,6 +199,14 @@ export default function SettingsMenu() {
                     }}
                 >
                     <div>
+                        <MenuItem key="system" onClick={handleSystemLangClick}>
+                            <ListItemText>
+                                <Typography variant="inherit" noWrap>
+                                    {t('system_locale')}
+                                </Typography>
+                            </ListItemText>
+                        </MenuItem>
+                        <SimpleDivider />
                         {languageList.map(({ lang, transLang }) => (
                             <MenuItem key={lang} onClick={() => handleLangClick(lang)}>
                                 <ListItemText>
