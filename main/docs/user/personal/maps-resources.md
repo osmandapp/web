@@ -135,7 +135,7 @@ The **Download** tab lets you download various map types from OsmAnd servers, re
 - **Other maps**. Maps that cannot be assigned to the current map hierarchy because they are not supported or will be available in future versions.
 - [Voice prompts](../navigation/guidance/voice-navigation.md) (*Android only*). Voice packs for voicing navigation prompts.
 - [Map fonts](../map/vector-maps.md#map-fonts-android) (*Android only*). Additional font files display text on the map.
-- **Search city or region** (*Android only*). A quick search tool at the top of the downloads tab (magnifying glass icon) to find the needed city or region.
+- **Search city or region**. A quick search tool in the downloads tab to find the needed city or region.
 
 ### World Maps {#world-maps}
 
