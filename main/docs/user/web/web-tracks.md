@@ -110,7 +110,9 @@ GPX tracks that you have in [OsmAnd Cloud](../personal/osmand-cloud.md) will be 
 
 When you select a track, the map automatically centers and adjusts the zoom level to display the entire track within the visible map area.
 
-You can also use the **Focus** button to hide all other favorites and tracks on the map, making it easier to review the selected track. Turn off Focus mode to restore the visibility of other map objects.
+You can also open a visible track directly from the map. Hover over the track line to see the track name, then click the line or right beside it to open the track panel. The clicked point is marked both on the track line and on the graph. Move the pointer over the graph to see other points of the track, or click elsewhere on the map to clear the mark.
+
+Use the **Focus** button to hide all other favorites and tracks on the map, making it easier to review the selected track. Turn off Focus mode to restore the visibility of other map objects.
 
 The following features are available after choosing cloud track:
 - *Information* - displaying track data.
