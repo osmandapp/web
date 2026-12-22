@@ -337,7 +337,10 @@ export default function SearchResultItem({ item, typeItem, index, loc = null, is
     }
 
     function addCity() {
-        if (!city || routeStats) return '';
+        if (!city || routeStats) {
+            return '';
+        }
+
         return ` · ${city}`;
     }
 

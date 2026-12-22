@@ -537,7 +537,7 @@ function isNumeric(value) {
     return IS_NUMERIC_REGEX.test(value);
 }
 
-export function getRouteDistanceMeters(value) {
+export function getDistanceTagMeters(value) {
     return isNumeric(value) ? Number(value) * 1000 : null;
 }
 
@@ -572,8 +572,7 @@ function getFormattedPrefixAndText(key, prefix, value, subtype, ctx) {
             formattedValue = formatLengthValue(value, ctx, SMALL_UNIT);
             break;
         case 'distance':
-            formattedPrefix = i18n?.t('distance');
-            formattedValue = formatLengthValue(getRouteDistanceMeters(value) ?? value, ctx, LARGE_UNIT);
+            formattedValue = formatLengthValue(getDistanceTagMeters(value) ?? value, ctx, LARGE_UNIT);
             break;
         case 'capacity':
             if (subtype === 'water_tower' || subtype === 'storage_tank') {

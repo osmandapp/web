@@ -5,7 +5,7 @@ import {
     COLOR_NAME_EXTENSION,
     FINAL_POI_ICON_NAME,
     ICON_KEY_NAME,
-    getRouteDistanceMeters,
+    getDistanceTagMeters,
     MAIN_CATEGORY_KEY_NAME,
     OSM_PREFIX,
     POI_ID,
@@ -41,6 +41,7 @@ import { buildSearchParamsFromQuery } from '../util/hooks/search/useSearchNav';
 export const USE_OSMAND_SERVER = true;
 export const OSMAND_WIKI_BASE_URL = 'https://data.osmand.net/wikimedia/images-1280/';
 export const COMMONS_WIKI_BASE_URL = 'https://commons.wikimedia.org/wiki/Special:FilePath/';
+
 const ROUTES_SUBTYPE_PREFIX = 'routes_';
 const PISTE_SUBTYPE_PREFIX = 'piste_';
 const ROUTE_TRACK_SUBTYPE = 'route_track';
@@ -220,7 +221,7 @@ export function getRouteStats(props) {
     if (!isRouteSubtype(props?.[POI_SUBTYPE])) {
         return null;
     }
-    const length = getRouteDistanceMeters(props[OSM_PREFIX + ROUTE_DISTANCE]);
+    const length = getDistanceTagMeters(props[OSM_PREFIX + ROUTE_DISTANCE]);
     if (!(length > 0)) {
         return null;
     }
