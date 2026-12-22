@@ -63,7 +63,7 @@ import { FEATURE_CONTOUR_LINES, FEATURE_TERRAIN_VISUALIZATION } from '../../shop
 import { ACCOUNT_PLAN_FREE } from '../../manager/LoginManager';
 import { toggleHybridUnderlayUrl, useHybridUnderlayUrl } from '../../map/layers/MvtHybridDemo';
 
-const DEFAULT_MAP_STYLE_OPTIONS = [osmandTileURL, mvtOsmAndURL];
+const DEFAULT_MAP_STYLE_OPTIONS = [mvtOsmAndURL, osmandTileURL];
 
 export default function ConfigureMap() {
     const ctx = useContext(AppContext);
@@ -124,7 +124,9 @@ export default function ConfigureMap() {
     }
 
     const isMapsPlusLocked = ltx.accountPlan === ACCOUNT_PLAN_FREE;
-    const mapStyleOptions = ctx.develFeatures ? Object.values(ctx.allTileURLs) : DEFAULT_MAP_STYLE_OPTIONS;
+    const mapStyleOptions = ctx.develFeatures && ctx.allTileURLs[mvtOsmAndURL.key]
+        ? Object.values(ctx.allTileURLs)
+        : DEFAULT_MAP_STYLE_OPTIONS;
     const mapStyleKey = mapStyleOptions.some((item) => item.key === mtx.tileURL.key) ? mtx.tileURL.key : '';
     const mapStyleLabel = mapStyleOptions.find((item) => item.key === mapStyleKey)?.uiname ?? mtx.tileURL?.uiname ?? '';
     const hasRenderingSettings = Boolean(ctx.allTileURLs[mtx.tileURL.key]?.properties?.length);

@@ -33,7 +33,7 @@ export const MVT_OSM_TEST_LAYER = 'mvt-osm-test';
 export const MVT_OSM_TEST_URL = 'https://tiles.openstreetmap.us/vector/openmaptiles/{z}/{x}/{y}.mvt';
 
 export const mvtOsmAndURL = {
-    uiname: 'OsmAnd vector (beta)',
+    uiname: 'OsmAnd vector (interactive)',
     key: MVT_OSMAND_LAYER,
     type: 'mvt',
     tileSize: 512,
@@ -41,7 +41,7 @@ export const mvtOsmAndURL = {
 };
 
 export const mvtOsmTestURL = {
-    uiname: 'OpenStreetMap vector (demo)',
+    uiname: 'OpenStreetMap vector',
     key: MVT_OSM_TEST_LAYER,
     type: 'mvt',
     tileSize: 512,

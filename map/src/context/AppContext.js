@@ -65,10 +65,10 @@ export const defaultConfigureMapStateValues = {
     showTracks: true,
     showContourLines: false,
     terrain: NO_HEIGHTMAP.key,
-    mapStyle: { tileURL: osmandTileURL },
+    mapStyle: { tileURL: mvtOsmAndURL },
 };
 
-export const TIME_UPDATE_CONFIGURE_MAP = 1744806975000; // 2025-04-16
+export const TIME_UPDATE_CONFIGURE_MAP = 1797897600000; // 2026-12-22
 export function updateConfigureMapCache(conf) {
     localStorage.setItem(
         LOCAL_STORAGE_CONFIGURE_MAP,
@@ -86,9 +86,14 @@ export const isTrack = (ctx) =>
 export const isTrackAnalyzer = (ctx) => ctx.currentObjectType === OBJECT_TRACK_ANALYZER;
 
 async function loadTileUrls(setAllTileURLs, develFeatures) {
+    const tileURLs = {
+        [MVT_OSMAND_LAYER]: mvtOsmAndURL,
+        [osmandTileURL.key]: osmandTileURL,
+        ...(develFeatures && { [MVT_OSM_TEST_LAYER]: mvtOsmTestURL }),
+    };
     const response = await apiGet(`${process.env.REACT_APP_TILES_API_SITE}/tile/styles`, {});
     if (response.ok) {
-        let data = await response.json();
+        const data = await response.json();
 
         Object.values(data).forEach((item) => {
             item.tileSize = 256 << item.tileSizeLog;
@@ -99,13 +104,9 @@ async function loadTileUrls(setAllTileURLs, develFeatures) {
                 item.uiname += ' HD';
             }
         });
-        data[osmandTileURL.key] = osmandTileURL;
-        if (develFeatures) {
-            data[MVT_OSMAND_LAYER] = mvtOsmAndURL;
-            data[MVT_OSM_TEST_LAYER] = mvtOsmTestURL;
-        }
-        setAllTileURLs(data);
+        Object.assign(tileURLs, data);
     }
+    setAllTileURLs(tileURLs);
 }
 
 const AppContext = React.createContext();
@@ -357,13 +358,16 @@ export const AppContextProvider = (props) => {
     function getConfigureMap() {
         let savedConfigureMap = localStorage.getItem(LOCAL_STORAGE_CONFIGURE_MAP);
         if (savedConfigureMap) {
-            savedConfigureMap = JSON.parse(savedConfigureMap);
-            if (!savedConfigureMap.updateTime || savedConfigureMap.updateTime < TIME_UPDATE_CONFIGURE_MAP) {
-                updateConfigureMapCache(defaultConfigureMapStateValues);
-                return defaultConfigureMapStateValues;
-            }
             // Normalize saved data to ensure all default fields are present
-            savedConfigureMap = { ...defaultConfigureMapStateValues, ...savedConfigureMap };
+            savedConfigureMap = { ...defaultConfigureMapStateValues, ...JSON.parse(savedConfigureMap) };
+            // Migrate the saved OsmAnd map style once when making vector the default.
+            if (!savedConfigureMap.updateTime || savedConfigureMap.updateTime < TIME_UPDATE_CONFIGURE_MAP) {
+                const key = savedConfigureMap.mapStyle?.tileURL?.key;
+                if (key === osmandTileURL.key || key === MVT_OSMAND_LAYER) {
+                    savedConfigureMap.mapStyle = defaultConfigureMapStateValues.mapStyle;
+                }
+                updateConfigureMapCache(savedConfigureMap);
+            }
             if (!isEmpty(savedConfigureMap.pois)) {
                 setShowPoiCategories(savedConfigureMap.pois);
             }
