@@ -2,7 +2,7 @@ import L from 'leaflet';
 import { getMvtDataZoomShift, MVT_CONTOURS_SOURCE } from '../layers/MvtLayerConfig';
 
 const MAX_MVT_ZOOM = 24;
-const MVT_TILE_PATH = /\/vector\/(?:contours(?:-feet)?\/)?(\d+)\/\d+\/\d+\.mvt(?:\?|$)/;
+const MVT_TILE_PATH = /\/vector\/(\d+)\/\d+\/\d+\.mvt(?:\?|$)/;
 
 export function getMvtDataTileUrl(tileUrl, overrides) {
     const zoom = tileUrl.match(MVT_TILE_PATH)?.[1];

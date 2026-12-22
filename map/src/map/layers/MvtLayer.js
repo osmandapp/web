@@ -183,6 +183,7 @@ export default function MvtLayer({ config }) {
             }),
             interactive: false,
             ...(dataZoom && {
+                // Apply MVT_DATA_ZOOM_SHIFT to OsmAnd map tiles, excluding contour tiles.
                 transformRequest: (url, type) =>
                     type === 'Tile' ? { url: getMvtDataTileUrl(url, dataZoom.overrides) } : undefined,
             }),
