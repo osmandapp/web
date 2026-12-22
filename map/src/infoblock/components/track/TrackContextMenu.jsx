@@ -72,7 +72,7 @@ export default function TrackContextMenu({ track, onClose, tabsObj, showBackButt
                 toolbarProps={compactToolbarProps}
                 rightContent={
                     <>
-                        {isTravelTrack(ctx) && track && <TravelFocusToggleBtn />}
+                        {isTravelTrack(ctx) && track && !track.osmRoute && <TravelFocusToggleBtn />}
                         {showActionsBtn && (
                             <ThreeDotsButton
                                 name={'action_menu_track'}

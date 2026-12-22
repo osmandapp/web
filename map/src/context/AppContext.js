@@ -25,6 +25,7 @@ import { useInitialFilesLoad, applyRefreshedInfoFilesToGpx } from '../util/hooks
 import { loadSmartFolders } from '../manager/SmartFoldersManager';
 import supportedLanguages from '../resources/translations/supportedLanguages.json';
 import { normalizeLang } from '../util/lang';
+import { DEFAULT_ROUTES_STATE } from '../map/util/MvtRoutes';
 
 export const collator = new Intl.Collator(supportedLanguages.map(normalizeLang), { numeric: true });
 
@@ -64,6 +65,7 @@ export const defaultConfigureMapStateValues = {
     pois: [],
     showTracks: true,
     showContourLines: false,
+    routes: DEFAULT_ROUTES_STATE,
     terrain: NO_HEIGHTMAP.key,
     mapStyle: { tileURL: osmandTileURL },
 };

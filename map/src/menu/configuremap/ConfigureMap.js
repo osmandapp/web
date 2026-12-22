@@ -38,8 +38,11 @@ import capitalize from 'lodash-es/capitalize';
 import TerrainConfig, { getCurrentColorScheme } from './TerrainConfig';
 import ButtonMapsPlus from '../../frame/pro/ButtonMapsPlus';
 import DividerWithMargin from '../../frame/components/dividers/DividerWithMargin';
-import SubTitleMenu from '../../frame/components/titles/SubTitleMenu';
+import ConfigureMapCategory from './ConfigureMapCategory';
+import itemStyles from '../../frame/components/items/items.module.css';
 import MvtTweaks from './MvtTweaks';
+import MapRoutesItems from './routes/MapRoutesItems';
+import MapRoutesConfig from './routes/MapRoutesConfig';
 import SimpleItemWithSwitch from '../../frame/components/items/SimpleItemWithSwitch';
 import DefaultItem from '../../frame/components/items/DefaultItem';
 import ActionsMenu from '../actions/ActionsMenu';
@@ -80,6 +83,7 @@ export default function ConfigureMap() {
     const [openedTracks, setOpenedTracks] = useState(null);
     const [openPoiConfig, setOpenPoiConfig] = useState(false);
     const [openTerrainConfig, setOpenTerrainConfig] = useState(false);
+    const [openRoutesAttr, setOpenRoutesAttr] = useState(null);
     const [openVisibleTracks, setOpenVisibleTracks] = useState(false);
     const [openMapStyleMenu, setOpenMapStyleMenu] = useState(false);
     const mapStyleAnchorRef = useRef(null);
@@ -149,14 +153,15 @@ export default function ConfigureMap() {
                 <MenuItem
                     id="se-configure-map-style"
                     ref={mapStyleAnchorRef}
-                    className={styles.item}
+                    className={styles.routeItem}
                     onClick={() => setOpenMapStyleMenu(true)}
                 >
                     <ListItemIcon className={styles.iconEnabled}>
                         <Layers />
                     </ListItemIcon>
-                    <ListItemText>
-                        <Typography variant="inherit" noWrap>
+                    <ListItemText disableTypography>
+                        <Typography noWrap>{t('map_widget_renderer')}</Typography>
+                        <Typography variant="body2" className={itemStyles.addInfo} noWrap>
                             {mapStyleLabel}
                         </Typography>
                     </ListItemText>
@@ -235,160 +240,185 @@ export default function ConfigureMap() {
                     <>
                         {ltx.loginUser && (
                             <>
-                                <SubTitleMenu text={t('shared_string_show')} />
-                                <MenuItem
-                                    id="se-configure-map-menu-poi-categories"
-                                    className={styles.item}
-                                    onClick={() => {
-                                        setOpenPoiConfig(true);
-                                    }}
-                                >
-                                    <ListItemIcon
-                                        className={setIconStyles((ctx.configureMapState.pois?.length ?? 0) > 0)}
+                                <ConfigureMapCategory id="show" title={t('shared_string_show')}>
+                                    <MenuItem
+                                        id="se-configure-map-menu-poi-categories"
+                                        className={styles.item}
+                                        onClick={() => {
+                                            setOpenPoiConfig(true);
+                                        }}
                                     >
-                                        <PoiIcon />
-                                    </ListItemIcon>
-                                    <ListItemText>
-                                        <div
-                                            style={{
-                                                display: 'flex',
-                                                alignItems: 'center',
-                                                justifyContent: 'space-between',
-                                            }}
+                                        <ListItemIcon
+                                            className={setIconStyles((ctx.configureMapState.pois?.length ?? 0) > 0)}
                                         >
-                                            <Typography variant="inherit" noWrap>
-                                                {t('layer_poi')}
-                                            </Typography>
-                                            {(ctx.configureMapState.pois?.length ?? 0) > 0 && (
-                                                <Typography variant="body2" className={styles.poiCategoriesInfo} noWrap>
-                                                    {ctx.configureMapState.pois?.length ?? 0}
+                                            <PoiIcon />
+                                        </ListItemIcon>
+                                        <ListItemText>
+                                            <div
+                                                style={{
+                                                    display: 'flex',
+                                                    alignItems: 'center',
+                                                    justifyContent: 'space-between',
+                                                }}
+                                            >
+                                                <Typography variant="inherit" noWrap>
+                                                    {t('layer_poi')}
                                                 </Typography>
-                                            )}
-                                        </div>
-                                    </ListItemText>
-                                </MenuItem>
-                                <DividerWithMargin margin={'64px'} />
-                                <SimpleItemWithSwitch
-                                    icon={<StarIcon />}
-                                    text={t('shared_string_favorites')}
-                                    checked={ctx.configureMapState.showFavorites}
-                                    onChange={handleSwitchChange('showFavorites')}
-                                    id="se-configure-map-menu-favorite-switch"
-                                    className={styles.item}
-                                    iconClassName={setIconStyles(ctx.configureMapState.showFavorites)}
-                                />
-                                <DividerWithMargin margin={'64px'} />
-                                <MenuItem
-                                    id={'se-configure-map-visible-tracks'}
-                                    className={styles.item}
-                                    onClick={() => {
-                                        setOpenVisibleTracks(true);
-                                        navigate(MAIN_URL_WITH_SLASH + VISIBLE_TRACKS_URL + liveHash());
-                                        ctx.setOpenVisibleMenu((prev) => ({
-                                            ...prev,
-                                            open: true,
-                                            showConfig: true,
-                                        }));
-                                    }}
-                                >
-                                    <ListItemIcon className={styles.iconEnabled}>
-                                        <TracksIcon />
-                                    </ListItemIcon>
-                                    <ListItemText>
-                                        <div
-                                            style={{
-                                                display: 'flex',
-                                                alignItems: 'center',
-                                                justifyContent: 'space-between',
-                                            }}
-                                        >
-                                            <Typography variant="inherit" noWrap>
-                                                {t('shared_string_tracks')}
-                                            </Typography>
-                                            {openedTracks !== 0 && (
-                                                <Typography variant="body2" className={styles.poiCategoriesInfo} noWrap>
-                                                    {openedTracks?.toString()}
-                                                </Typography>
-                                            )}
-                                        </div>
-                                    </ListItemText>
-                                </MenuItem>
-                                <DividerWithMargin margin={'64px'} />
-                                <SimpleItemWithSwitch
-                                    icon={<TransportStopIcon />}
-                                    text={t('web:transport_stops_title')}
-                                    checked={ctx.configureMapState.showTransportStops}
-                                    onChange={handleSwitchChange('showTransportStops')}
-                                    id="se-configure-map-menu-transport_stops"
-                                    className={styles.item}
-                                    iconClassName={setIconStyles(ctx.configureMapState.showTransportStops)}
-                                />
-                                <DividerWithMargin margin={'64px'} />
-                                {(isOsmAndVectorMap || !isMvtTileURL(mtx.tileURL)) && (
-                                    <>
-                                        {renderContourLinesItem()}
-                                        <DividerWithMargin margin={'64px'} />
-                                    </>
-                                )}
-                                <MenuItem
-                                    className={styles.item}
-                                    onClick={() => {
-                                        if (!isMapsPlusLocked) {
-                                            setOpenTerrainConfig(true);
-                                        }
-                                    }}
-                                >
-                                    <ListItemIcon
-                                        className={setIconStyles(
-                                            ltx.hasMapsPlus() && ctx.configureMapState.terrain?.key
-                                        )}
+                                                {(ctx.configureMapState.pois?.length ?? 0) > 0 && (
+                                                    <Typography
+                                                        variant="body2"
+                                                        className={styles.poiCategoriesInfo}
+                                                        noWrap
+                                                    >
+                                                        {ctx.configureMapState.pois?.length ?? 0}
+                                                    </Typography>
+                                                )}
+                                            </div>
+                                        </ListItemText>
+                                    </MenuItem>
+                                    <DividerWithMargin margin={'64px'} />
+                                    <SimpleItemWithSwitch
+                                        icon={<StarIcon />}
+                                        text={t('shared_string_favorites')}
+                                        checked={ctx.configureMapState.showFavorites}
+                                        onChange={handleSwitchChange('showFavorites')}
+                                        id="se-configure-map-menu-favorite-switch"
+                                        className={styles.item}
+                                        iconClassName={setIconStyles(ctx.configureMapState.showFavorites)}
+                                    />
+                                    <DividerWithMargin margin={'64px'} />
+                                    <MenuItem
+                                        id={'se-configure-map-visible-tracks'}
+                                        className={styles.item}
+                                        onClick={() => {
+                                            setOpenVisibleTracks(true);
+                                            navigate(MAIN_URL_WITH_SLASH + VISIBLE_TRACKS_URL + liveHash());
+                                            ctx.setOpenVisibleMenu((prev) => ({
+                                                ...prev,
+                                                open: true,
+                                                showConfig: true,
+                                            }));
+                                        }}
                                     >
-                                        <TerrainIcon />
-                                    </ListItemIcon>
-                                    <ListItemText>
-                                        <div
-                                            style={{
-                                                display: 'flex',
-                                                alignItems: 'center',
-                                                justifyContent: 'space-between',
-                                            }}
-                                        >
-                                            <Typography variant="inherit" noWrap>
-                                                {t('shared_string_terrain')}
-                                            </Typography>
-                                            {isMapsPlusLocked ? (
-                                                <ButtonMapsPlus onClick={openTerrainPricing} />
-                                            ) : (
-                                                <Typography variant="body2" className={styles.poiCategoriesInfo} noWrap>
-                                                    {capitalize(getCurrentColorScheme(t, ctx))}
+                                        <ListItemIcon className={styles.iconEnabled}>
+                                            <TracksIcon />
+                                        </ListItemIcon>
+                                        <ListItemText>
+                                            <div
+                                                style={{
+                                                    display: 'flex',
+                                                    alignItems: 'center',
+                                                    justifyContent: 'space-between',
+                                                }}
+                                            >
+                                                <Typography variant="inherit" noWrap>
+                                                    {t('shared_string_tracks')}
                                                 </Typography>
+                                                {openedTracks !== 0 && (
+                                                    <Typography
+                                                        variant="body2"
+                                                        className={styles.poiCategoriesInfo}
+                                                        noWrap
+                                                    >
+                                                        {openedTracks?.toString()}
+                                                    </Typography>
+                                                )}
+                                            </div>
+                                        </ListItemText>
+                                    </MenuItem>
+                                    <DividerWithMargin margin={'64px'} />
+                                    <SimpleItemWithSwitch
+                                        icon={<TransportStopIcon />}
+                                        text={t('web:transport_stops_title')}
+                                        checked={ctx.configureMapState.showTransportStops}
+                                        onChange={handleSwitchChange('showTransportStops')}
+                                        id="se-configure-map-menu-transport_stops"
+                                        className={styles.item}
+                                        iconClassName={setIconStyles(ctx.configureMapState.showTransportStops)}
+                                    />
+                                    <DividerWithMargin margin={'64px'} />
+                                    {(isOsmAndVectorMap || !isMvtTileURL(mtx.tileURL)) && (
+                                        <>
+                                            {renderContourLinesItem()}
+                                            <DividerWithMargin margin={'64px'} />
+                                        </>
+                                    )}
+                                    <MenuItem
+                                        className={styles.item}
+                                        onClick={() => {
+                                            if (!isMapsPlusLocked) {
+                                                setOpenTerrainConfig(true);
+                                            }
+                                        }}
+                                    >
+                                        <ListItemIcon
+                                            className={setIconStyles(
+                                                ltx.hasMapsPlus() && ctx.configureMapState.terrain?.key
                                             )}
-                                        </div>
-                                    </ListItemText>
-                                </MenuItem>
-                                <DividerWithMargin margin={'64px'} />
-                                {renderMapStyleSelect()}
-                            </>
-                        )}
-                        {ctx.develFeatures && (
-                            <>
-                                {hasRenderingSettings && (
-                                    <Box sx={{ ml: 1, mr: 2, mt: 1 }}>
-                                        <Button variant="outlined" fullWidth onClick={() => setOpenSettings(true)}>
-                                            Rendering Props
-                                        </Button>
-                                    </Box>
-                                )}
-                                <MvtTweaks />
-                                {isMvtTileURL(mtx.tileURL) && (
-                                    <Box sx={{ ml: 1, mr: 2, mt: 1 }}>
-                                        <Button variant="outlined" fullWidth onClick={toggleHybridUnderlayUrl}>
-                                            {hybridUnderlayUrl
-                                                ? 'Deactivate hybrid layer'
-                                                : 'Activate hybrid MVT layer'}
-                                        </Button>
-                                    </Box>
-                                )}
+                                        >
+                                            <TerrainIcon />
+                                        </ListItemIcon>
+                                        <ListItemText>
+                                            <div
+                                                style={{
+                                                    display: 'flex',
+                                                    alignItems: 'center',
+                                                    justifyContent: 'space-between',
+                                                }}
+                                            >
+                                                <Typography variant="inherit" noWrap>
+                                                    {t('shared_string_terrain')}
+                                                </Typography>
+                                                {isMapsPlusLocked ? (
+                                                    <ButtonMapsPlus onClick={openTerrainPricing} />
+                                                ) : (
+                                                    <Typography
+                                                        variant="body2"
+                                                        className={styles.poiCategoriesInfo}
+                                                        noWrap
+                                                    >
+                                                        {capitalize(getCurrentColorScheme(t, ctx))}
+                                                    </Typography>
+                                                )}
+                                            </div>
+                                        </ListItemText>
+                                    </MenuItem>
+                                </ConfigureMapCategory>
+                                {isOsmAndVectorMap && <MapRoutesItems setOpenRoutesAttr={setOpenRoutesAttr} />}
+                                <DividerWithMargin margin={'16px'} />
+                                {/* as Android Configure map > Map rendering: map style first */}
+                                <ConfigureMapCategory id="mapRendering" title={t('map_widget_map_rendering')}>
+                                    {renderMapStyleSelect()}
+                                    {ctx.develFeatures && (
+                                        <>
+                                            {hasRenderingSettings && (
+                                                <Box sx={{ ml: 1, mr: 2, mt: 1 }}>
+                                                    <Button
+                                                        variant="outlined"
+                                                        fullWidth
+                                                        onClick={() => setOpenSettings(true)}
+                                                    >
+                                                        Rendering Props
+                                                    </Button>
+                                                </Box>
+                                            )}
+                                            <MvtTweaks />
+                                            {isMvtTileURL(mtx.tileURL) && (
+                                                <Box sx={{ ml: 1, mr: 2, mt: 1 }}>
+                                                    <Button
+                                                        variant="outlined"
+                                                        fullWidth
+                                                        onClick={toggleHybridUnderlayUrl}
+                                                    >
+                                                        {hybridUnderlayUrl
+                                                            ? 'Deactivate hybrid layer'
+                                                            : 'Activate hybrid MVT layer'}
+                                                    </Button>
+                                                </Box>
+                                            )}
+                                        </>
+                                    )}
+                                </ConfigureMapCategory>
                             </>
                         )}
                     </>
@@ -404,10 +434,11 @@ export default function ConfigureMap() {
 
     return (
         <Box sx={{ height: `${height - HEADER_SIZE}px` }} className={gStyles.scrollMainBlock}>
-            {openPoiConfig || openTerrainConfig ? (
+            {openPoiConfig || openTerrainConfig || openRoutesAttr ? (
                 <>
                     {openPoiConfig && <PoiCategoriesConfig setOpenPoiConfig={setOpenPoiConfig} />}
                     {openTerrainConfig && <TerrainConfig setOpenTerrainConfig={setOpenTerrainConfig} />}
+                    {openRoutesAttr && <MapRoutesConfig attr={openRoutesAttr} setOpenRoutesAttr={setOpenRoutesAttr} />}
                 </>
             ) : (
                 <>

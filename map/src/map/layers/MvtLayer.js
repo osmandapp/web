@@ -33,6 +33,8 @@ import {
     watchMvtZoom,
 } from '../util/MvtMapUtils';
 import { setMapHybridVisibility, setStyleHybridVisibility, useHybridUnderlayUrl } from './MvtHybridDemo';
+import { addRouteShieldImage, findRouteShield, getRouteTileUrl, setMapRoutes } from '../util/MvtRoutes';
+import { openMvtRoute } from './MvtRouteLayer';
 import { ensureLeafletPane } from '../util/LayerUtils';
 import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 
@@ -237,19 +239,32 @@ export default function MvtLayer({ config }) {
             console.warn(errorLabel, event?.error ?? event);
         };
 
-        const getClickableFeatures = (mouseEvent) => {
-            const canvas = glLayer.getCanvas();
-            const rect = canvas.getBoundingClientRect();
+        const handleImageMissing = (event) => addRouteShieldImage(maplibreMap, event.id);
+
+        const getClickBox = (mouseEvent) => {
+            const rect = glLayer.getCanvas().getBoundingClientRect();
             const x = mouseEvent.clientX - rect.left;
             const y = mouseEvent.clientY - rect.top;
-            const box = [
+
+            return [
                 [x - CLICK_TOLERANCE_PX, y - CLICK_TOLERANCE_PX],
                 [x + CLICK_TOLERANCE_PX, y + CLICK_TOLERANCE_PX],
             ];
+        };
+
+        const getClickableFeatures = (mouseEvent) => {
             try {
-                return pickClickableFeatures(maplibreMap.queryRenderedFeatures(box));
+                return pickClickableFeatures(maplibreMap.queryRenderedFeatures(getClickBox(mouseEvent)));
             } catch (error) {
                 return [];
+            }
+        };
+
+        const getRouteShield = (mouseEvent) => {
+            try {
+                return findRouteShield(maplibreMap, getClickBox(mouseEvent));
+            } catch (error) {
+                return null;
             }
         };
 
@@ -258,7 +273,7 @@ export default function MvtLayer({ config }) {
         // DOM listener runs after Leaflet map handlers; its inline pointer wins over the crosshair cursor classes
         const handleMouseMove = (mouseEvent) => {
             const container = map.getContainer();
-            if (!isMapClickTaken() && getClickableFeatures(mouseEvent).length > 0) {
+            if (!isMapClickTaken() && (getClickableFeatures(mouseEvent).length > 0 || getRouteShield(mouseEvent))) {
                 container.style.cursor = POINTER_CURSOR;
             } else {
                 resetPointerCursor(container);
@@ -271,6 +286,12 @@ export default function MvtLayer({ config }) {
             }
             const features = getClickableFeatures(event.originalEvent);
             if (features.length === 0) {
+                // route shield: the route opens as a track (as the route context menu in Android)
+                const shield = getRouteShield(event.originalEvent);
+                const tileUrl = shield && getRouteTileUrl(maplibreMap);
+                if (tileUrl) {
+                    openMvtRoute(ctx, { feature: shield, latlng: event.latlng.wrap(), tileUrl });
+                }
                 return;
             }
             if (deferObjectOpening(ctx, () => handleMapClick(event))) {
@@ -295,6 +316,7 @@ export default function MvtLayer({ config }) {
         maplibreMap.on('dataloading', handleLoading);
         maplibreMap.on('idle', handleIdle);
         maplibreMap.on('error', handleError);
+        maplibreMap.on('styleimagemissing', handleImageMissing);
 
         return () => {
             window.seIsTilesLoaded = true;
@@ -306,6 +328,7 @@ export default function MvtLayer({ config }) {
             maplibreMap.off('dataloading', handleLoading);
             maplibreMap.off('idle', handleIdle);
             maplibreMap.off('error', handleError);
+            maplibreMap.off('styleimagemissing', handleImageMissing);
             stopZoomStats?.();
             if (collectTileStats) {
                 vtx.setMvtTileStats(null);
@@ -358,6 +381,9 @@ export default function MvtLayer({ config }) {
                 ctx.develFeatures && isOsmAnd ? vtx.mvtTweaks.styleDetailShift : 0,
                 vtx.mvtTweaks.minZoomIdFilter
             );
+            if (isOsmAndTileURL(mtx.tileURL)) {
+                setMapRoutes(maplibreMap, ctx.configureMapState.routes);
+            }
             maplibreMap.once('idle', finishStyle);
         };
 
@@ -380,6 +406,7 @@ export default function MvtLayer({ config }) {
         ctx.develFeatures,
         vtx.mvtTweaks.styleDetailShift,
         vtx.mvtTweaks.minZoomIdFilter,
+        ctx.configureMapState.routes,
     ]);
 
     return null;
