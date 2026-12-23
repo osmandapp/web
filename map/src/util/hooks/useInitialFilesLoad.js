@@ -14,7 +14,7 @@ import { loadSmartFolders } from '../../manager/SmartFoldersManager';
 import { addOpenedFavoriteGroups } from '../../manager/FavoritesManager';
 import { getShareWithMe } from '../../manager/ShareManager';
 import { FAVOURITES, GPX } from '../../manager/GlobalManager';
-import { findInfoFile } from '../../manager/track/TrackAppearanceManager';
+import { findInfoFile, loadInfoData } from '../../manager/track/TrackAppearanceManager';
 import Utils from '../Utils';
 import { INIT_LOGIN_STATE } from '../../manager/LoginManager';
 
@@ -248,6 +248,10 @@ async function addOpenedTracks(files, gpxFiles, setGpxFiles, setVisibleTracks, l
         let oneGpxFile = preparedGpxFile({ file });
         oneGpxFile.showOnMap = true;
         newGpxFiles[file.name] = oneGpxFile;
+        const infoFile = findInfoFile({ listFiles }, file.name);
+        const infoLoading = infoFile?.details?.update
+            ? loadInfoData(file.name)
+            : Promise.resolve(infoFile?.details?.data);
         const f = await Utils.getFileData(newGpxFiles[file.name]);
         if (!f) {
             delete newGpxFiles[file.name];
@@ -261,8 +265,7 @@ async function addOpenedTracks(files, gpxFiles, setGpxFiles, setVisibleTracks, l
             TracksManager.getTrackData(gpxfile).then(async (track) => {
                 if (!track) return;
                 track.name = file.name;
-                const infoFile = findInfoFile({ listFiles }, file.name);
-                track.info = infoFile?.details?.data;
+                track.info = await infoLoading;
                 Object.keys(track).forEach((t) => {
                     newGpxFiles[file.name][t] = track[t];
                 });
