@@ -143,13 +143,12 @@ export function parseMinZoomIdFilter(pattern) {
 
 function getMvtTileDataStats(tile, cache) {
     const data = tile.latestRawTileData;
-    const cached = data && cache?.get(data);
+    const cached = data && cache.get(data);
     if (cached) {
         return cached;
     }
     const stats = { bytes: data?.byteLength ?? NaN, features: NaN, vertices: NaN };
-    // Without a stats cache, only the byte size is needed for the map tooltip.
-    const layers = cache && data && tile.latestFeatureIndex?.loadVTLayers();
+    const layers = data && tile.latestFeatureIndex?.loadVTLayers();
     if (!layers) {
         return stats;
     }

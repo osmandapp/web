@@ -247,25 +247,29 @@ export default function MvtLayer({ config }) {
             isUsed: () => maplibreMap.style?.tileManagers?.[source.id]?.used,
         }));
         map[TILE_SOURCES_KEY] = [...(map[TILE_SOURCES_KEY] || []), ...sources];
-        const collectDetailedStats = ctx.develFeatures && isOsmAnd;
-        const stopZoomStats = collectDetailedStats ? watchMvtZoom(map, sources, vtx.setMvtTileStats) : null;
-        const tileStatsCache = collectDetailedStats ? new WeakMap() : null;
+        const collectTileStats = ctx.develFeatures && isOsmAnd;
+        const stopZoomStats = collectTileStats ? watchMvtZoom(map, sources, vtx.setMvtTileStats) : null;
+        const tileStatsCache = collectTileStats ? new WeakMap() : null;
 
         const handleLoading = () => {
             setTilesLoading(true);
-            vtx.setMvtTileStats((stats) =>
-                stats?.count == null && stats?.bytes == null
-                    ? stats
-                    : { ...stats, bytes: null, features: null, vertices: null, count: null }
-            );
+            if (collectTileStats) {
+                vtx.setMvtTileStats((stats) =>
+                    stats?.count == null && stats?.bytes == null
+                        ? stats
+                        : { ...stats, bytes: null, features: null, vertices: null, count: null }
+                );
+            }
         };
 
         const handleIdle = () => {
             // the first idle comes before the tiles of the view are loaded
             if (maplibreMap.loaded() && maplibreMap.areTilesLoaded()) {
                 setTilesLoading(false);
-                const nextStats = getMvtTileStats(maplibreMap, map, tileStatsCache);
-                vtx.setMvtTileStats((stats) => (isEqual(stats, nextStats) ? stats : nextStats));
+                if (collectTileStats) {
+                    const nextStats = getMvtTileStats(maplibreMap, map, tileStatsCache);
+                    vtx.setMvtTileStats((stats) => (isEqual(stats, nextStats) ? stats : nextStats));
+                }
             }
         };
 
@@ -360,8 +364,8 @@ export default function MvtLayer({ config }) {
             maplibreMap.off('idle', handleIdle);
             maplibreMap.off('error', handleError);
             stopZoomStats?.();
-            vtx.setMvtTileStats(null);
-            if (collectDetailedStats) {
+            if (collectTileStats) {
+                vtx.setMvtTileStats(null);
                 vtx.setMvtStyleUpdating(false);
             }
             map[TILE_SOURCES_KEY] = (map[TILE_SOURCES_KEY] || []).filter(

@@ -30,7 +30,8 @@ export default function GeneralPanelButtons({
     const ctx = useContext(AppContext);
     const vtx = useContext(MvtContext);
     const tileBytes = vtx.mvtTileStats?.bytes;
-    const tileSize = Number.isFinite(tileBytes) ? `${(tileBytes / 1024 ** 2).toFixed(2)} MB` : undefined;
+    const tileSize =
+        ctx.develFeatures && Number.isFinite(tileBytes) ? `${(tileBytes / 1024 ** 2).toFixed(2)} MB` : undefined;
     const { t } = useTranslation();
 
     const [width, height] = useWindowSize();
