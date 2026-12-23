@@ -5,7 +5,7 @@ import DialogActions from '@mui/material/DialogActions';
 import { Button, Dialog } from '@mui/material';
 import { useTranslation } from 'react-i18next';
 import { formatString } from '../../manager/SettingsManager';
-import { GPX_FILE_EXT, getGpxFileFromTrackData, validName } from '../../manager/track/TracksManager';
+import { GPX_FILE_EXT, getGpxFileFromTrackData, NFC_FORM, validName } from '../../manager/track/TracksManager';
 import { removeFileExtension, createTrackFreeName, saveTrackToCloud } from '../../manager/track/SaveTrackManager';
 import AppContext from '../../context/AppContext';
 import LoginContext from '../../context/LoginContext';
@@ -21,7 +21,7 @@ export default function ImportAsTrackDialog({ setOpenDialog, track, fileName }) 
 
     async function handleImportAsTrack() {
         if (track && validName(fileName)) {
-            const fileNameWithoutExtension = removeFileExtension(fileName).normalize('NFC');
+            const fileNameWithoutExtension = removeFileExtension(fileName).normalize(NFC_FORM);
             const gpx = await getGpxFileFromTrackData(track, track.routeTypes || null);
             if (gpx?.data) {
                 const trackFileName = createTrackFreeName(fileNameWithoutExtension, ctx.tracksGroups, null, '');

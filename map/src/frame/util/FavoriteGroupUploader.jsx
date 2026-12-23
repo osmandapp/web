@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState } from 'react';
 import AppContext, { OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
 import { cloneTrackObject, useMutator } from '../../util/Utils';
-import TracksManager, { isEmptyTrack, rejectTooLargeFiles } from '../../manager/track/TracksManager';
+import TracksManager, { isEmptyTrack, NFC_FORM, rejectTooLargeFiles } from '../../manager/track/TracksManager';
 import { styled } from '@mui/material/styles';
 import {
     createFavGroupFreeName,
@@ -187,11 +187,11 @@ function setNfcGroupNames(track) {
     const points = [...(track.wpts ?? []), ...Object.values(groups).flatMap((group) => group.points ?? [])];
     points.forEach((point) => {
         if (point.category) {
-            point.category = point.category.normalize('NFC');
+            point.category = point.category.normalize(NFC_FORM);
         }
     });
     for (const [name, group] of Object.entries(groups)) {
-        const nfcName = name.normalize('NFC');
+        const nfcName = name.normalize(NFC_FORM);
         if (nfcName !== name) {
             group.name = nfcName;
             if (group.ext) {
