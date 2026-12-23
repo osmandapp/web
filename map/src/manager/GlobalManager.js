@@ -56,6 +56,7 @@ export const PLANROUTE_URL = 'plan/';
 export const SETTINGS_URL = 'settings/';
 export const TRACK_ANALYZER_URL = 'track-analyzer/';
 export const TRAVEL_URL = 'travel/';
+export const REACHABILITY_URL = 'reachability/';
 export const LOGIN_URL = 'account/';
 export const PURCHASES_URL = 'purchases/';
 export const GARMIN_URL = 'garmin/';
@@ -80,6 +81,7 @@ export const MENU_IDS = {
     settings: 'se-show-menu-settings',
     trackanalyzer: 'se-show-menu-track-analyzer',
     travel: 'se-show-menu-travel',
+    reachability: 'se-show-menu-reachability',
 };
 
 export const isTravelPath = (pathname) => pathname?.includes(TRAVEL_URL);

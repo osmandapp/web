@@ -116,11 +116,15 @@ export function getLargeLengthUnit(ctx) {
     return lengthUnitsMap[ctx.unitsSettings.len].native.large;
 }
 
+export function formatSmallLength(meters, ctx, t) {
+    return `${Math.round(convertMeters(meters, ctx.unitsSettings.len))} ${t(getSmallLengthUnit(ctx))}`;
+}
+
 export function formatLength(meters, ctx, t) {
     const largeUnit = getLargeLengthUnit(ctx);
     const value = convertMeters(meters, ctx.unitsSettings.len, LARGE_UNIT);
     if (value <= MIN_VALUE_IN_LARGE_UNIT[largeUnit]) {
-        return `${Math.round(convertMeters(meters, ctx.unitsSettings.len))} ${t(getSmallLengthUnit(ctx))}`;
+        return formatSmallLength(meters, ctx, t);
     }
     let digits = 2;
     if (value >= 100) {
