@@ -144,7 +144,7 @@ Each track has a menu (⋮) with the following commands:
 - **Download**: Saves the track to your local device.  
 - **Delete**: Removes the track permanently from the list.
 
-When you open a track, a panel with a top action bar is displayed. The bar shows the track name and provides quick access to actions. In addition to the three-dot menu commands, the top bar includes **Edit** and **Appearance**. For tracks from OsmAnd Cloud, Appearance opens a panel where you can change the track color and width (*Thin*, *Medium*, *Bold*, or *Custom* from 1 to 24) and turn *Direction arrows* and *Start/finish icons* on or off. The map shows a preview of the changes. Click **Apply** to save them, or **Reset** to restore the values from the GPX file.
+When you open a track, a panel with a top action bar is displayed. The bar shows the track name and provides quick access to actions. In addition to the three-dot menu commands, the top bar includes **Edit** and **Appearance**. For tracks from OsmAnd Cloud, Appearance opens a panel where you can change the track color and width (*Thin*, *Medium*, *Bold*, or *Custom* from 1 to 24) and turn *Direction arrows* and *Start/finish icons* on or off. The map shows a preview of the changes. Click **Apply** to save them. **Reset to default** returns the values from the GPX file; click **Apply** to save them.
 
 The track panel includes the following tabs:
 
