@@ -13,7 +13,7 @@ export default function useLocalGpxImport() {
     const readFile = useCallback(async (file, { selected }) => {
         const track = await TracksManager.getTrackData(file);
         if (track) {
-            track.name = file.name.substring(0, file.name.lastIndexOf('.')) || file.name;
+            track.name = (file.name.substring(0, file.name.lastIndexOf('.')) || file.name).normalize('NFC');
             return { track, selected, name: file.name };
         }
         ctx.setTrackErrorMsg({

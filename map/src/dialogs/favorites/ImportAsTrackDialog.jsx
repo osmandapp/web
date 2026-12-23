@@ -21,7 +21,7 @@ export default function ImportAsTrackDialog({ setOpenDialog, track, fileName }) 
 
     async function handleImportAsTrack() {
         if (track && validName(fileName)) {
-            const fileNameWithoutExtension = removeFileExtension(fileName);
+            const fileNameWithoutExtension = removeFileExtension(fileName).normalize('NFC');
             const gpx = await getGpxFileFromTrackData(track, track.routeTypes || null);
             if (gpx?.data) {
                 const trackFileName = createTrackFreeName(fileNameWithoutExtension, ctx.tracksGroups, null, '');

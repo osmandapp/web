@@ -27,8 +27,9 @@ export default function useCloudGpxImport() {
                 ctx.trackLoading.filter((lt) => lt.folder === folder).map((lt) => removeFileExtension(lt.name))
             );
             const freeNames = files.map((file) => {
+                // imported names go in NFC like typed ones, so the Cloud gets one form of a name
                 const freeName = createTrackFreeName(
-                    removeFileExtension(file.name),
+                    removeFileExtension(file.name).normalize('NFC'),
                     ctx.tracksGroups,
                     folder,
                     null,
