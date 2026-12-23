@@ -137,13 +137,14 @@ Each track has a menu (⋮) with the following commands:
 
 - **Hide track**: Hides the currently visible track from the map.  
 - **Make track visible**: Displays a track from the Recently Visible list on the map.  
+- **Appearance**: Opens the Appearance panel for a track from OsmAnd Cloud. Below this item, the menu shows recently used colors. Click a color to apply it to the track.
 - **Rename**: Allows you to rename the track for easier identification.  
 - **Duplicate**: Creates a copy of the track.
 - **Share**: Opens the sharing screen (same as for [Favorites](../web/web-favorites.md#share)).
 - **Download**: Saves the track to your local device.  
 - **Delete**: Removes the track permanently from the list.
 
-When you open a track, a panel with a top action bar is displayed. The bar shows the track name and provides quick access to actions. In addition to the three-dot menu commands, the top bar includes **Edit**. **Appearance** is currently not active.
+When you open a track, a panel with a top action bar is displayed. The bar shows the track name and provides quick access to actions. In addition to the three-dot menu commands, the top bar includes **Edit** and **Appearance**. For tracks from OsmAnd Cloud, Appearance opens a panel where you can change the track color and width (*Thin*, *Medium*, *Bold*, or *Custom* from 1 to 24) and turn *Direction arrows* and *Start/finish icons* on or off. The map shows a preview of the changes. Click **Apply** to save them. **Reset to default** returns the values from the GPX file; click **Apply** to save them.
 
 The track panel includes the following tabs:
 
@@ -151,7 +152,7 @@ The track panel includes the following tabs:
 - Track — currently not implemented.
 - Points — shows waypoints and route points grouped by type.
 
-![Configure map menu Tracks](@site/static/img/web/configure_map_track_new.png) ![Configure map menu Tracks](@site/static/img/web/configure_map_track_2_new.png)
+![Configure map menu Tracks](@site/static/img/web/configure_map_track_new.webp) ![Configure map menu Tracks](@site/static/img/web/configure_map_track_2_new.webp)
 
 ### Transport stops {#transport-stops}
 
