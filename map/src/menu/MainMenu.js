@@ -27,10 +27,12 @@ import AppContext, {
     OBJECT_TYPE_NAVIGATION_TRACK,
     OBJECT_TYPE_WEATHER,
     OBJECT_TRACK_ANALYZER,
+    OBJECT_TYPE_REACHABILITY,
     OBJECT_TYPE_NAVIGATION_ALONE,
     FAVORITES_URL_PARAM_FOLDER,
     TRAVEL_ROUTE_ID_PARAM,
 } from '../context/AppContext';
+import ReachabilityContext from '../context/ReachabilityContext';
 import TravelContext from '../context/TravelContext';
 import TracksMenu from './tracks/TracksMenu';
 import VisibleTracks from './visibletracks/VisibleTracks';
@@ -49,6 +51,7 @@ import { ReactComponent as ConfigureMapIcon } from '../assets/icons/ic_map_confi
 import { ReactComponent as SettingsIcon } from '../assets/icons/ic_action_settings_outlined.svg';
 import TrackAnalyzerIcon from '@mui/icons-material/QueryStats';
 import { ReactComponent as TravelIcon } from '../assets/icons/ic_action_activity.svg';
+import { ReactComponent as ReachabilityIcon } from '../assets/icons/ic_action_ruler_circle.svg';
 import { ReactComponent as SearchIcon } from '../assets/icons/ic_action_search_dark.svg';
 import InformationBlock from '../infoblock/components/InformationBlock';
 import Weather, { FORECAST_SOURCE_PARAM, FORECAST_TYPE_PARAM, selectedForecastDetails } from './weather/Weather';
@@ -76,6 +79,7 @@ import {
     TRAVEL_URL,
     isTravelPath,
     SHARE_FILE_MAIN_URL,
+    REACHABILITY_URL,
     TRACK_ANALYZER_URL,
     INFO_MENU_URL,
     SHARE_MENU_URL,
@@ -95,6 +99,7 @@ import { createUrlParams, decodeString } from '../util/Utils';
 import { useWindowSize } from '../util/hooks/useWindowSize';
 import SearchMenu from './search/SearchMenu';
 import LoginButton from '../login/LoginButton';
+import ReachabilityMenu from './reachability/ReachabilityMenu';
 import TravelMenu from './travel/TravelMenu';
 import ProFeatures from '../frame/pro/ProFeatures';
 import { getShareFileInfo, updateUserRequests } from '../manager/ShareManager';
@@ -162,6 +167,7 @@ export default function MainMenu({
 }) {
     const ctx = useContext(AppContext);
     const ttx = useContext(TravelContext);
+    const rtx = useContext(ReachabilityContext);
     const wtx = useContext(WeatherContext);
     const mtx = useContext(MapContext);
     const ltx = useContext(LoginContext);
@@ -523,6 +529,15 @@ export default function MainMenu({
             url: MAIN_URL_WITH_SLASH + TRAVEL_URL,
         },
         {
+            name: t('web:reachability'),
+            icon: ReachabilityIcon,
+            component: <ReachabilityMenu />,
+            type: OBJECT_TYPE_REACHABILITY,
+            show: true,
+            id: MENU_IDS.reachability,
+            url: MAIN_URL_WITH_SLASH + REACHABILITY_URL,
+        },
+        {
             name: t('web:tracks_analyzer'),
             icon: TrackAnalyzerIcon,
             component: <TrackAnalyzerMenu />,
@@ -603,6 +618,7 @@ export default function MainMenu({
 
     useEffect(() => {
         ttx.setOpenTravel(selectedType === OBJECT_TYPE_TRAVEL);
+        rtx.setOpenReachability(selectedType === OBJECT_TYPE_REACHABILITY);
     }, [selectedType]);
 
     useEffect(() => {

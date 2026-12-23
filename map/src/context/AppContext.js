@@ -54,6 +54,7 @@ export const PREVIOUS_ROUTE_STORAGE_KEY = 'previousRoute';
 export const SEARCH_ENGINE_CLASSIC = 'classic';
 export const SEARCH_ENGINE_SPATIAL = 'spatial';
 export const OBJECT_TYPE_TRAVEL = 'travel';
+export const OBJECT_TYPE_REACHABILITY = 'reachability';
 export const OBJECT_TYPE_SHARE_FILE = 'share_file';
 
 export const MAX_RECENT_OBJS = 5;
