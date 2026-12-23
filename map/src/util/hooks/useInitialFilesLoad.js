@@ -250,7 +250,7 @@ async function addOpenedTracks(files, gpxFiles, setGpxFiles, setVisibleTracks, l
         newGpxFiles[file.name] = oneGpxFile;
         const infoFile = findInfoFile({ listFiles }, file.name);
         const infoLoading = infoFile?.details?.update
-            ? loadInfoData(file.name)
+            ? loadInfoData(file.name).catch(() => null)
             : Promise.resolve(infoFile?.details?.data);
         const f = await Utils.getFileData(newGpxFiles[file.name]);
         if (!f) {
