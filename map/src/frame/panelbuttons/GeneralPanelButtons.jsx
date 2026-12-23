@@ -103,21 +103,13 @@ export default function GeneralPanelButtons({
                     <IconButton title={tileSize} onClick={() => guardExit(ctx, openMapStyle)}>
                         <SvgIcon className={styles.customIconPath} component={ConfigureMapIcon} inheritViewBox />
                         <CircularProgress
+                            className={styles.mvtTileProgress}
                             variant="determinate"
                             value={vtx.mvtTilesPendingPercent ?? 0}
                             size={38}
                             thickness={3}
                             aria-label="Map tiles remaining"
                             aria-hidden={vtx.mvtTilesPendingPercent === null}
-                            sx={{
-                                position: 'absolute',
-                                pointerEvents: 'none',
-                                color: '#a6a6a6',
-                                '& .MuiCircularProgress-svg': { transform: 'scaleY(-1)' },
-                                opacity: vtx.mvtTilesPendingPercent === null ? 0 : 1,
-                                transition: 'opacity 180ms ease',
-                                transitionDelay: vtx.mvtTilesPendingPercent === null ? '0ms' : '150ms',
-                            }}
                         />
                     </IconButton>
                 </Paper>
