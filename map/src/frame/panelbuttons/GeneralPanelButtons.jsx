@@ -109,7 +109,6 @@ export default function GeneralPanelButtons({
                             value={vtx.mvtTilesPendingPercent ?? 0}
                             size={38}
                             thickness={3}
-                            aria-label="Map tiles remaining"
                             aria-hidden={vtx.mvtTilesPendingPercent === null}
                         />
                     </IconButton>
