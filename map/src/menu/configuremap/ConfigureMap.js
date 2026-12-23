@@ -124,9 +124,10 @@ export default function ConfigureMap() {
     }
 
     const isMapsPlusLocked = ltx.accountPlan === ACCOUNT_PLAN_FREE;
-    const mapStyleOptions = ctx.develFeatures && ctx.allTileURLs[mvtOsmAndURL.key]
-        ? Object.values(ctx.allTileURLs)
-        : DEFAULT_MAP_STYLE_OPTIONS;
+    const mapStyleOptions =
+        ctx.develFeatures && ctx.allTileURLs[mvtOsmAndURL.key]
+            ? Object.values(ctx.allTileURLs)
+            : DEFAULT_MAP_STYLE_OPTIONS;
     const mapStyleKey = mapStyleOptions.some((item) => item.key === mtx.tileURL.key) ? mtx.tileURL.key : '';
     const mapStyleLabel = mapStyleOptions.find((item) => item.key === mapStyleKey)?.uiname ?? mtx.tileURL?.uiname ?? '';
     const hasRenderingSettings = Boolean(ctx.allTileURLs[mtx.tileURL.key]?.properties?.length);
