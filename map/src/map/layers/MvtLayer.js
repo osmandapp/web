@@ -24,6 +24,7 @@ import { createMvtObject, pickClickableFeatures } from '../util/MvtObjectSelecti
 import {
     getMvtDataTileUrl,
     getMvtTileStats,
+    getMvtTilesPendingPercent,
     getMvtTileZoom,
     hasMvtTiles,
     setMapContourVisibility,
@@ -156,11 +157,36 @@ export default function MvtLayer({ config }) {
             return undefined;
         }
 
+        let progressTimer = null;
+        let loadingStartedAt = 0;
+        let lastZoom = Math.floor(map.getZoom());
+        let lastBounds = map.getBounds();
+        const handleMoveEnd = () => {
+            const zoom = Math.floor(map.getZoom());
+            const bounds = map.getBounds();
+            if (zoom !== lastZoom || !bounds.overlaps(lastBounds)) {
+                loadingStartedAt = performance.now();
+            }
+            lastZoom = zoom;
+            lastBounds = bounds;
+        };
+        const setTilesLoading = (loading) => {
+            window.seIsTilesLoaded = !loading;
+            if (loading && progressTimer === null) {
+                loadingStartedAt = performance.now();
+                vtx.setMvtTilesPendingPercent(0);
+                progressTimer = setInterval(updateTileProgress, 1000);
+            } else if (!loading && progressTimer !== null) {
+                clearInterval(progressTimer);
+                progressTimer = null;
+                vtx.setMvtTilesPendingPercent(null);
+            }
+        };
         window.seIsTilesLoaded = false;
 
-        if (!isWebGLAvailable()) {
-            window.seIsTilesLoaded = true;
-            console.warn(`${errorLabel}: WebGL is not available`);
+        const fallbackToRaster = (error) => {
+            setTilesLoading(false);
+            console.warn(errorLabel, error);
             mtx.setTileURL(osmandTileURL);
             const configureMap = {
                 ...ctx.configureMapState,
@@ -168,7 +194,10 @@ export default function MvtLayer({ config }) {
             };
             updateConfigureMapCache(configureMap);
             ctx.setConfigureMapState(configureMap);
-            return undefined;
+        };
+
+        if (!isWebGLAvailable()) {
+            return fallbackToRaster('WebGL is not available');
         }
 
         if (paneName) {
@@ -191,9 +220,20 @@ export default function MvtLayer({ config }) {
             // Split overzoomed tiles to keep repeated contour ticks below MapLibre's 32768-symbol limit.
             experimentalZoomLevelsToOverscale: 4,
             ...(paneName ? { pane: paneName } : {}),
-        }).addTo(map);
+        });
+        try {
+            glLayer.addTo(map);
+        } catch (error) {
+            // Leaflet registers the layer before MapLibre initializes its WebGL context.
+            if (!glLayer.getMaplibreMap()) {
+                glLayer.onRemove = () => glLayer.getContainer()?.remove();
+            }
+            map.removeLayer(glLayer);
+            return fallbackToRaster(error);
+        }
 
         const maplibreMap = glLayer.getMaplibreMap();
+        setTilesLoading(true);
         maplibreMapRef.current = maplibreMap;
         maplibreMap.showTileBoundaries = SHOW_TILE_BOUNDARIES && ctx.develFeatures === true;
 
@@ -212,7 +252,7 @@ export default function MvtLayer({ config }) {
         const tileStatsCache = collectTileStats ? new WeakMap() : null;
 
         const handleLoading = () => {
-            window.seIsTilesLoaded = false;
+            setTilesLoading(true);
             if (collectTileStats) {
                 vtx.setMvtTileStats((stats) =>
                     stats?.count == null && stats?.bytes == null
@@ -225,13 +265,26 @@ export default function MvtLayer({ config }) {
         const handleIdle = () => {
             // the first idle comes before the tiles of the view are loaded
             if (maplibreMap.loaded() && maplibreMap.areTilesLoaded()) {
-                window.seIsTilesLoaded = true;
+                setTilesLoading(false);
                 if (collectTileStats) {
                     const nextStats = getMvtTileStats(maplibreMap, map, tileStatsCache);
                     vtx.setMvtTileStats((stats) => (isEqual(stats, nextStats) ? stats : nextStats));
                 }
             }
         };
+
+        function updateTileProgress() {
+            if (progressTimer === null) {
+                return;
+            }
+            const remainingPercent = getMvtTilesPendingPercent(maplibreMap);
+            if (!remainingPercent) {
+                vtx.setMvtTilesPendingPercent(0);
+                return;
+            }
+            const elapsedSeconds = Math.floor((performance.now() - loadingStartedAt) / 1000);
+            vtx.setMvtTilesPendingPercent(Math.max(100 / 60, remainingPercent - (elapsedSeconds * 100) / 60));
+        }
 
         const handleError = (event) => {
             console.warn(errorLabel, event?.error ?? event);
@@ -293,17 +346,21 @@ export default function MvtLayer({ config }) {
             L.DomEvent.on(map.getContainer(), 'mousemove', handleMouseMove);
         }
         maplibreMap.on('dataloading', handleLoading);
+        maplibreMap.on('render', updateTileProgress);
+        map.on('moveend', handleMoveEnd);
         maplibreMap.on('idle', handleIdle);
         maplibreMap.on('error', handleError);
 
         return () => {
-            window.seIsTilesLoaded = true;
+            setTilesLoading(false);
             if (clickable) {
                 map.off('click', handleMapClick);
                 L.DomEvent.off(map.getContainer(), 'mousemove', handleMouseMove);
                 resetPointerCursor(map.getContainer());
             }
             maplibreMap.off('dataloading', handleLoading);
+            maplibreMap.off('render', updateTileProgress);
+            map.off('moveend', handleMoveEnd);
             maplibreMap.off('idle', handleIdle);
             maplibreMap.off('error', handleError);
             stopZoomStats?.();

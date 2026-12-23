@@ -74,6 +74,29 @@ export function watchMvtZoom(map, sources, setStats) {
     return () => map.off('zoomend', update);
 }
 
+export function getMvtTilesPendingPercent(maplibreMap) {
+    const zoom = Math.floor(maplibreMap.getZoom());
+    let total = 0;
+    let pending = 0;
+    // Exclude tiles from previous views retained for fallback rendering or symbol fading.
+    for (const manager of Object.values(maplibreMap.style?.tileManagers ?? {})) {
+        if (!manager.used || manager.getSource().type !== 'vector') {
+            continue;
+        }
+        for (const id of manager.getIds()) {
+            const tile = manager.getTileByID(id);
+            if (tile.tileID.overscaledZ !== zoom || tile.holdingForSymbolFade()) {
+                continue;
+            }
+            total++;
+            if (tile.state !== 'loaded' && tile.state !== 'errored') {
+                pending++;
+            }
+        }
+    }
+    return total ? (pending / total) * 100 : 0;
+}
+
 export function getMvtTileStats(maplibreMap, map, tileStatsCache) {
     const viewport = map.getPixelBounds();
     const worldSize = map.options.crs.scale(map.getZoom());

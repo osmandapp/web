@@ -13,6 +13,21 @@
     z-index: 1000 !important;
 }
 
+.button .mvtTileProgress {
+    position: absolute;
+    pointer-events: none;
+    color: #a6a6a6;
+    opacity: 1;
+    transition: opacity 180ms ease 150ms;
+    &[aria-hidden='true'] {
+        opacity: 0;
+        transition-delay: 0ms;
+    }
+    & :global(.MuiCircularProgress-svg) {
+        transform: scaleY(-1);
+    }
+}
+
 .focusToggleWrapper {
     display: flex;
     flex-direction: column;

@@ -1,8 +1,7 @@
 import React, { useState, useContext } from 'react';
 import { useMutator } from '../util/Utils';
 import { MAP_OBJ_URL, POI_URL, STOP_URL } from '../manager/GlobalManager';
-import AppContext, { LOCAL_STORAGE_CONFIGURE_MAP } from './AppContext';
-import { osmandTileURL } from '../map/baseTileURL';
+import AppContext, { defaultConfigureMapStateValues, LOCAL_STORAGE_CONFIGURE_MAP } from './AppContext';
 import { getPinPointFromUrl } from '../map/util/initialMapView';
 
 const MapContext = React.createContext();
@@ -37,7 +36,9 @@ export const MapContextProvider = ({ children }) => {
 
     // map tile — seeded from the single source of truth (configureMap in AppContext)
     const { configureMapState } = useContext(AppContext);
-    const [tileURL, setTileURL] = useState(() => configureMapState.mapStyle?.tileURL ?? osmandTileURL);
+    const [tileURL, setTileURL] = useState(
+        () => configureMapState.mapStyle?.tileURL ?? defaultConfigureMapStateValues.mapStyle.tileURL
+    );
 
     const [heightmap, setHeightmap] = useState(getInitialHeightmap);
     const [processHeightmaps, setProcessHeightmaps] = useState(false);
