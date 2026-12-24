@@ -17,7 +17,7 @@ import {
     MVT_OSMAND_CONTOURS_URL,
 } from './MvtLayerConfig';
 import { isSmallLengthUnitFeet } from '../../menu/settings/units/UnitsConverter';
-import { MENU_INFO_OPEN_SIZE, POI_LAYER_ID } from '../../manager/GlobalManager';
+import { CONTEXT_MENU_ID, MENU_INFO_OPEN_SIZE, POI_LAYER_ID } from '../../manager/GlobalManager';
 import { isTravelSearchOn } from './TravelLayer';
 import { isTrackEditorPicksPoint } from './LocalClientTrackLayer';
 import { createMvtObject, pickClickableFeatures } from '../util/MvtObjectSelection';
@@ -40,7 +40,6 @@ import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 const SHOW_TILE_BOUNDARIES = true;
 const TILE_SOURCES_KEY = '__osmandMvtTileSources';
 const POINTER_CURSOR = 'pointer';
-const CONTEXT_MENU_SELECTOR = '#se-context-menu';
 // as in Android MapSelectionHelper (20 px on touch screens)
 const CLICK_TOLERANCE_PX = 5;
 
@@ -308,7 +307,7 @@ export default function MvtLayer({ config }) {
         };
 
         const isMapClickTaken = ({ target }) =>
-            isTravelSearchOn(map) || isTrackEditorPicksPoint(map) || target.closest(CONTEXT_MENU_SELECTOR);
+            isTravelSearchOn(map) || isTrackEditorPicksPoint(map) || target.closest(`#${CONTEXT_MENU_ID}`);
 
         // DOM listener runs after Leaflet map handlers; its inline pointer wins over the crosshair cursor classes
         const handleMouseMove = (mouseEvent) => {
