@@ -13,7 +13,6 @@ import {
 } from '../../manager/WeatherManager';
 import styles from '../weather/weather.module.css';
 import { useTranslation } from 'react-i18next';
-import i18n from 'i18next';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { MAIN_URL_WITH_SLASH, WEATHER_FORECAST_URL, WEATHER_URL, liveHash } from '../../manager/GlobalManager';
 import { FORECAST_SOURCE_PARAM, FORECAST_TYPE_PARAM } from './Weather';
@@ -51,7 +50,7 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
                 }
 
                 const value = normalizePrecipValue(item.key, res[0][item.key]);
-                const units = item.key === PRECIP_LAYER_KEY ? i18n?.t('web:weather_precip_mmh') : item.units;
+                const units = item.hourlyUnits?.() ?? item.units;
 
                 return `${formatting(value)} ${units}`;
             }
@@ -111,7 +110,9 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
                                 {forecastValue === NOT_AVAILABLE ? '' : forecastValue?.split(' ')[0]}
                             </Typography>
                             <Typography variant="body2" className={styles.forecastUnit}>
-                                {forecastValue === NOT_AVAILABLE ? forecastValue : forecastValue?.split(' ')[1]}
+                                {forecastValue === NOT_AVAILABLE
+                                    ? forecastValue
+                                    : forecastValue?.split(' ').slice(1).join(' ')}
                             </Typography>
                         </div>
                     )}

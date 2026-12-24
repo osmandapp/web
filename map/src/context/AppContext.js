@@ -382,6 +382,7 @@ export const AppContextProvider = (props) => {
         if (saved) {
             return { ...defaults, ...JSON.parse(saved) };
         }
+
         return defaults;
     }
 

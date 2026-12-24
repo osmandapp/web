@@ -48,14 +48,22 @@ export default async function test() {
 
     await clickBy(By.id('se-show-menu-settings'));
     await matchTextBy(By.id('se-unit-temp'), 'Celsius (°C)');
-    await clickBy(By.id('se-unit-temp'));
-    await clickBy(By.id('se-unit-temp-fahrenheit'));
-    await waitByRemoved(By.id('se-unit-temp-fahrenheit'));
-    await matchTextBy(By.id('se-unit-temp'), 'Fahrenheit (°F)');
+    await selectUnit('temp', 'fahrenheit', 'Fahrenheit (°F)');
+    await selectUnit('speed', 'si_mph', 'Miles per hour');
+    await selectUnit('len', 'si_mi_feet', 'Miles/feet');
 
     await clickBy(By.id('se-show-menu-weather'));
     await waitByRemoved(By.id('se-loading-weather-data'));
     await matchTextBy(By.id('se-weather-forecast-Temperature'), '°F');
+    await matchTextBy(By.id('se-weather-forecast-Wind'), 'mph');
+    await matchTextBy(By.id('se-weather-forecast-Precipitation'), 'in/h');
 
     await actionFinish();
+}
+
+async function selectUnit(type, unit, label) {
+    await clickBy(By.id(`se-unit-${type}`));
+    await clickBy(By.id(`se-unit-${type}-${unit}`));
+    await waitByRemoved(By.id(`se-unit-${type}-${unit}`));
+    await matchTextBy(By.id(`se-unit-${type}`), label);
 }

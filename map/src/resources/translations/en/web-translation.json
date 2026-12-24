@@ -14,6 +14,7 @@
     "forecast_details": "7 Day forecast",
     "explore_menu": "Explore",
     "weather_precip_mmh": "mm/h",
+    "weather_precip_inh": "in/h",
     "OsmAnd_account": "OsmAnd Account",
     "empty_login_desc": "Create or log in to your OsmAnd account to manage your tracks and favorites across all your devices.",
     "login_btn": "Log in",

@@ -26,6 +26,15 @@ export const temperatureUnitsMap = {
     [TEMP_FAHRENHEIT]: { symbol: '°F' },
 };
 
+export const windUnitsMap = {
+    si_kmh: { speed: 'si_m_s', native: 'weather_wind_ms' },
+    si_mph: { speed: 'si_mph', native: 'weather_wind_mph' },
+    si_m_s: { speed: 'si_m_s', native: 'weather_wind_ms' },
+    si_min_m: { speed: 'si_mph', native: 'weather_wind_mph' },
+    si_min_km: { speed: 'si_m_s', native: 'weather_wind_ms' },
+    si_nm_h: { speed: 'si_nm_h', native: 'weather_wind_kn' },
+};
+
 export const LARGE_UNIT = 'large';
 export const SMALL_UNIT = 'small';
 
@@ -108,6 +117,10 @@ export function getUnitLabel(unit, key, t) {
 
 export function celsiusToFahrenheit(value) {
     return convert(value).from('C').to('F');
+}
+
+export function mmToInches(value) {
+    return convert(value).from('mm').to('in');
 }
 
 export function graphUnits(unitsSettings) {

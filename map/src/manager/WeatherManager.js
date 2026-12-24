@@ -10,9 +10,13 @@ import { WEATHER_COORDS_DECIMALS } from './GlobalManager';
 import { apiGet } from '../util/HttpApi';
 import {
     celsiusToFahrenheit,
+    convertSpeedMS,
+    lengthUnitsMap,
+    mmToInches,
     TEMP_CELSIUS,
     TEMP_FAHRENHEIT,
     temperatureUnitsMap,
+    windUnitsMap,
 } from '../menu/settings/units/UnitsConverter';
 
 export const GFS_WEATHER_TYPE = 'gfs'; // step 1 hour, after 24 hours after the current time - 3 hours
@@ -73,6 +77,7 @@ export function getWeatherLayers(type) {
             opacity: 0.7,
             icon: <PrecipitationIcon className={styles.icon} />,
             units: i18n?.t('weather_precip_mm'),
+            hourlyUnits: () => i18n?.t('web:weather_precip_mmh'),
             fixed: 2,
             checkValue: (value) => value,
         },
@@ -121,16 +126,33 @@ export function getWeatherLayers(type) {
 }
 
 export function applyLayerUnits(layer, unitsSettings) {
-    if (layer.key !== TEMP_LAYER_KEY || unitsSettings.temp !== TEMP_FAHRENHEIT) {
-        return layer;
+    if (layer.key === TEMP_LAYER_KEY && unitsSettings.temp === TEMP_FAHRENHEIT) {
+        return {
+            ...layer,
+            units: temperatureUnitsMap[TEMP_FAHRENHEIT].symbol,
+            fixed: 0,
+            checkValue: (value) => Math.round(celsiusToFahrenheit(value)),
+        };
+    }
+    if (layer.key === WIND_LAYER_KEY) {
+        const { speed, native } = windUnitsMap[unitsSettings.speed];
+
+        return {
+            ...layer,
+            units: i18n?.t(native),
+            checkValue: (value) => convertSpeedMS(value, speed),
+        };
+    }
+    if (layer.key === PRECIP_LAYER_KEY && lengthUnitsMap[unitsSettings.len].converter.small !== 'm') {
+        return {
+            ...layer,
+            units: i18n?.t('weather_precip_in'),
+            hourlyUnits: () => i18n?.t('web:weather_precip_inh'),
+            checkValue: mmToInches,
+        };
     }
 
-    return {
-        ...layer,
-        units: temperatureUnitsMap[TEMP_FAHRENHEIT].symbol,
-        fixed: 0,
-        checkValue: (value) => Math.round(celsiusToFahrenheit(value)),
-    };
+    return layer;
 }
 
 export function disableLayers(item, wtx) {

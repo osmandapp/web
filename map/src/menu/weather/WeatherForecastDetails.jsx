@@ -65,7 +65,6 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
         () => wtx.weatherLayers?.[wtx.weatherType]?.map((layer) => applyLayerUnits(layer, ctx.unitsSettings)),
         [wtx.weatherLayers, wtx.weatherType, ctx.unitsSettings]
     );
-    const currentWeatherUnits = layers?.find((layer) => layer.key === currentWeatherType)?.units;
 
     const forecastPreparedData = useMemo(() => {
         if (!forecast || !layers) {
@@ -129,14 +128,19 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                 ['day', 'night'].forEach((period) => {
                     if (res[date][period][layer.key] !== undefined) {
                         const entry = res[date][period][layer.key];
-                        entry.max = layer.checkValue(entry.max).toFixed(layer.fixed);
+                        entry.max = layer.checkValue(entry.max)?.toFixed(layer.fixed);
                     }
                 });
+                if (layer.key === PRECIP_LAYER_KEY) {
+                    res[date].totalPrecipitation = layer.checkValue(res[date].totalPrecipitation).toFixed(layer.fixed);
+                }
             });
         });
 
         return res;
     }, [forecast, layers]);
+
+    const currentWeatherUnits = layers?.find((layer) => layer.key === currentWeatherType)?.units;
 
     const ForecastButtonItem = ({ item, index }) => {
         const disabled = wtx.weatherType === ECMWF_WEATHER_TYPE && item.onlyGFS;
@@ -182,7 +186,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                                 {currentWeatherType === PRECIP_LAYER_KEY ? (
                                     <>
                                         <Typography className={styles.weekItemDay}>
-                                            {data?.totalPrecipitation.toFixed(2)}
+                                            {data?.totalPrecipitation}
                                         </Typography>
                                     </>
                                 ) : (
