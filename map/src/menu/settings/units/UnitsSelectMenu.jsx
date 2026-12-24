@@ -12,6 +12,7 @@ import radioStyles from '../../trackfavmenu.module.css';
 import React, { useContext } from 'react';
 import AppContext from '../../../context/AppContext';
 import { useTranslation } from 'react-i18next';
+import { getUnitLabel } from './UnitsConverter';
 
 export default function UnitsSelectMenu({ unit, setOpenList }) {
     const ctx = useContext(AppContext);
@@ -32,6 +33,7 @@ export default function UnitsSelectMenu({ unit, setOpenList }) {
         const dividerIndexes = {
             len: [0, 3],
             speed: [2, 4],
+            temp: [],
         };
 
         if (!dividerIndexes[unit.type]) return null;
@@ -41,10 +43,11 @@ export default function UnitsSelectMenu({ unit, setOpenList }) {
                 {keys.map((key, index) => (
                     <React.Fragment key={key}>
                         <FormControlLabel
+                            id={`se-unit-${unit.type}-${key}`}
                             className={radioStyles.controlLabel}
                             value={key}
                             control={<Radio sx={{ mr: '-12px', ml: '5px' }} />}
-                            label={<UnitRadioItem label={t(unit.list[key])} />}
+                            label={<UnitRadioItem label={getUnitLabel(unit, key, t)} />}
                         />
                         {dividerIndexes[unit.type].includes(index) && (
                             <Divider className={radioStyles.dividerActions} />

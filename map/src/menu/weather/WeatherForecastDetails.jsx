@@ -4,7 +4,12 @@ import React, { useContext, useEffect, useMemo, useState } from 'react';
 import AppContext from '../../context/AppContext';
 import WeatherContext from '../../context/WeatherContext';
 import TopWeatherInfo from './TopWeatherInfo';
-import { openWeatherForecastDetails, ECMWF_WEATHER_TYPE, PRECIP_LAYER_KEY } from '../../manager/WeatherManager';
+import {
+    applyLayerUnits,
+    openWeatherForecastDetails,
+    ECMWF_WEATHER_TYPE,
+    PRECIP_LAYER_KEY,
+} from '../../manager/WeatherManager';
 import styles from '../weather/weather.module.css';
 import i18n from 'i18next';
 import isEmpty from 'lodash-es/isEmpty';
@@ -40,7 +45,6 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
     const DEFAULT_GRAPH_HEIGHT = 328;
 
     const [currentWeatherType, setCurrentWeatherType] = useState(null);
-    const [currentWeatherUnits, setCurrentWeatherUnits] = useState(null);
 
     useEffect(() => {
         const list = wtx.weatherLayers?.[wtx.weatherType];
@@ -48,7 +52,6 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
         const res = list.find((layer) => layer.showDetails);
         const chosen = res ?? list[0];
         setCurrentWeatherType(chosen.key);
-        setCurrentWeatherUnits(chosen.units);
     }, [wtx.weatherLayers, wtx.weatherType]);
 
     useEffect(() => {
@@ -58,14 +61,19 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
         }
     }, [wtx.weatherType, currentWeatherType]);
 
+    const layers = useMemo(
+        () => wtx.weatherLayers?.[wtx.weatherType]?.map((layer) => applyLayerUnits(layer, ctx.unitsSettings)),
+        [wtx.weatherLayers, wtx.weatherType, ctx.unitsSettings]
+    );
+    const currentWeatherUnits = layers?.find((layer) => layer.key === currentWeatherType)?.units;
+
     const forecastPreparedData = useMemo(() => {
-        if (!forecast || !wtx.weatherLayers || !wtx.weatherType) {
+        if (!forecast || !layers) {
             return {};
         }
 
         let res = {};
         const uniqueDates = new Set();
-        const layers = wtx.weatherLayers[wtx.weatherType].map((layer) => ({ ...layer }));
 
         forecast.forEach((item) => {
             const date = new Date(item.ts);
@@ -128,7 +136,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
         });
 
         return res;
-    }, [forecast, wtx.weatherLayers, wtx.weatherType]);
+    }, [forecast, layers]);
 
     const ForecastButtonItem = ({ item, index }) => {
         const disabled = wtx.weatherType === ECMWF_WEATHER_TYPE && item.onlyGFS;
@@ -142,7 +150,6 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                 disabled={disabled}
                 onClick={() => {
                     setCurrentWeatherType(item.key);
-                    setCurrentWeatherUnits(item.units);
                     updateQueryParam({ key: FORECAST_TYPE_PARAM, value: item.key });
                     openWeatherForecastDetails(wtx, item.key, wtx.weatherType);
                 }}

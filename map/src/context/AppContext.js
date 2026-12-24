@@ -373,14 +373,16 @@ export const AppContextProvider = (props) => {
     }
 
     function getUnitsSettings() {
-        const saved = localStorage.getItem(LOCAL_STORAGE_UNITS_SETTINGS);
-        if (saved) {
-            return JSON.parse(saved);
-        }
-        return {
+        const defaults = {
             len: units.len.defaultValue,
             speed: units.speed.defaultValue,
+            temp: units.temp.defaultValue,
         };
+        const saved = localStorage.getItem(LOCAL_STORAGE_UNITS_SETTINGS);
+        if (saved) {
+            return { ...defaults, ...JSON.parse(saved) };
+        }
+        return defaults;
     }
 
     useEffect(() => {

@@ -1,10 +1,12 @@
 import {
+    applyLayerUnits,
     dayFormatter,
     ECMWF_WEATHER_TYPE,
     GFS_WEATHER_TYPE,
     getAlignedStep,
     getBaseStep,
     getSavedWeekForecast,
+    getWeatherLayers,
     LOCAL_STORAGE_WEATHER_FORECAST_WEEK,
     timeFormatter,
 } from '@map/manager/WeatherManager';
@@ -57,6 +59,26 @@ describe('getAlignedStep', () => {
         expect(hourly(0)).toBe(0);
         expect(hourly(+1)).toBe(1);
         expect(hourly(-1)).toBe(-1);
+    });
+});
+
+describe('temperature units', () => {
+    const getLayer = (key) => getWeatherLayers(GFS_WEATHER_TYPE).find((l) => l.key === key);
+    const show = (value, temp) => {
+        const { checkValue, fixed, units } = applyLayerUnits(getLayer('temp'), { temp });
+
+        return `${checkValue(value).toFixed(fixed)} ${units}`;
+    };
+
+    test('only the temperature follows the chosen unit, Fahrenheit is a whole number as on Android', () => {
+        expect(show(15.24, 'celsius')).toBe('15.2 °C');
+        expect(show(15.24, 'fahrenheit')).toBe('59 °F');
+        expect(show(15.5, 'fahrenheit')).toBe('60 °F');
+        expect(show(-40, 'fahrenheit')).toBe('-40 °F');
+        expect(show(-18, 'fahrenheit')).toBe('0 °F');
+
+        const cloud = getLayer('cloud');
+        expect(applyLayerUnits(cloud, { temp: 'fahrenheit' })).toBe(cloud);
     });
 });
 

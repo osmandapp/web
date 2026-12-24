@@ -18,6 +18,14 @@ export const lengthUnitsMap = {
     si_nm_ft: { native: { small: 'foot', large: 'nmi' }, converter: { small: 'ft', large: 'nmi' } },
 };
 
+export const TEMP_CELSIUS = 'celsius';
+export const TEMP_FAHRENHEIT = 'fahrenheit';
+
+export const temperatureUnitsMap = {
+    [TEMP_CELSIUS]: { symbol: '°C' },
+    [TEMP_FAHRENHEIT]: { symbol: '°F' },
+};
+
 export const LARGE_UNIT = 'large';
 export const SMALL_UNIT = 'small';
 
@@ -89,6 +97,17 @@ export function convertMeters(value, toUnit, type = SMALL_UNIT) {
     }
 
     return convert(value).from('m').to(target);
+}
+
+export function getUnitLabel(unit, key, t) {
+    const label = t(unit.list[key]);
+    const symbol = temperatureUnitsMap[key]?.symbol;
+
+    return symbol ? `${label} (${symbol})` : label;
+}
+
+export function celsiusToFahrenheit(value) {
+    return convert(value).from('C').to('F');
 }
 
 export function graphUnits(unitsSettings) {

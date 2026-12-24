@@ -1,6 +1,7 @@
 import actionOpenMap from '../../actions/map/actionOpenMap.mjs';
 import { clickBy, matchTextBy, waitBy, waitByRemoved } from '../../lib.mjs';
 import { By } from 'selenium-webdriver';
+import { driver } from '../../options.mjs';
 import actionFinish from '../../actions/actionFinish.mjs';
 
 const TEMPERATURE = /^-?(50(\.0{1,2})?|[1-4]?[0-9](\.\d{1,2})?|0(\.\d{1,2})?)$/; // -50..50 with optional decimal values
@@ -39,6 +40,22 @@ export default async function test() {
     await matchTextBy(By.id('se-weather-forecast-data-Precipitation'), PRECIPITATION);
     await waitBy(By.id('se-weather-forecast-data-Air pressure'));
     await matchTextBy(By.id('se-weather-forecast-data-Air pressure'), PRESSURE);
+
+    await driver.executeScript(
+        `localStorage.setItem('unitsSettings', JSON.stringify({ len: 'si_km_m', speed: 'si_kmh' }))`
+    );
+    await actionOpenMap();
+
+    await clickBy(By.id('se-show-menu-settings'));
+    await matchTextBy(By.id('se-unit-temp'), 'Celsius (°C)');
+    await clickBy(By.id('se-unit-temp'));
+    await clickBy(By.id('se-unit-temp-fahrenheit'));
+    await waitByRemoved(By.id('se-unit-temp-fahrenheit'));
+    await matchTextBy(By.id('se-unit-temp'), 'Fahrenheit (°F)');
+
+    await clickBy(By.id('se-show-menu-weather'));
+    await waitByRemoved(By.id('se-loading-weather-data'));
+    await matchTextBy(By.id('se-weather-forecast-Temperature'), '°F');
 
     await actionFinish();
 }

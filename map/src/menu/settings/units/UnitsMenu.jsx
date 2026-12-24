@@ -1,7 +1,9 @@
 import React from 'react';
 import { ReactComponent as UnitsLengthIcon } from '../../../assets/icons/ic_action_ruler_unit.svg';
 import { ReactComponent as UnitsSpeedIcon } from '../../../assets/icons/ic_action_speed.svg';
+import { ReactComponent as UnitsTemperatureIcon } from '../../../assets/icons/ic_action_thermometer.svg';
 import UnitsMenuItem from './UnitsMenuItem';
+import { TEMP_CELSIUS, TEMP_FAHRENHEIT } from './UnitsConverter';
 
 export const units = {
     len: {
@@ -32,6 +34,16 @@ export const units = {
         },
         defaultValue: getDefaultSpeed(),
     },
+    temp: {
+        type: 'temp',
+        title: 'map_settings_weather_temp',
+        icon: <UnitsTemperatureIcon />,
+        list: {
+            [TEMP_CELSIUS]: 'weather_temperature_celsius',
+            [TEMP_FAHRENHEIT]: 'weather_temperature_fahrenheit',
+        },
+        defaultValue: getDefaultTemperature(),
+    },
 };
 
 export function getDefaultLength() {
@@ -40,6 +52,10 @@ export function getDefaultLength() {
 
 export function getDefaultSpeed() {
     return 'si_kmh';
+}
+
+export function getDefaultTemperature() {
+    return TEMP_CELSIUS;
 }
 
 export default function UnitsMenu() {

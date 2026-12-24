@@ -1,7 +1,9 @@
 import React, { useContext, useEffect } from 'react';
+import AppContext from '../../context/AppContext';
 import WeatherContext from '../../context/WeatherContext';
 import { CircularProgress, Divider, ListItemIcon, ListItemText, MenuItem, Typography } from '@mui/material';
 import {
+    applyLayerUnits,
     openWeatherForecastDetails,
     dayFormatter,
     timeFormatter,
@@ -17,6 +19,7 @@ import { MAIN_URL_WITH_SLASH, WEATHER_FORECAST_URL, WEATHER_URL, liveHash } from
 import { FORECAST_SOURCE_PARAM, FORECAST_TYPE_PARAM } from './Weather';
 
 export default function ForecastTable({ dayForecast, weekForecast, currentTimeForecast, setHeaderForecast }) {
+    const ctx = useContext(AppContext);
     const wtx = useContext(WeatherContext);
     const { t } = useTranslation();
 
@@ -122,7 +125,11 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
         <>
             <Divider />
             {wtx.weatherLayers?.[wtx.weatherType].map((item, index) => (
-                <ForecastItem item={item} index={index} key={item.id || item.name} />
+                <ForecastItem
+                    item={applyLayerUnits(item, ctx.unitsSettings)}
+                    index={index}
+                    key={item.id || item.name}
+                />
             ))}
             <Divider sx={{ mt: '0px !important' }} />
         </>

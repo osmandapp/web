@@ -5177,6 +5177,8 @@
   "map_settings_weather_precip": "Precipitation",
   "shared_string_loading": "Loading",
   "data_is_not_available": "Data not available",
+  "weather_temperature_celsius": "Celsius",
+  "weather_temperature_fahrenheit": "Fahrenheit",
   "weather_pressure_hpa": "hPa",
   "weather_pressure_inhg": "inHg",
   "weather_pressure_mmhg": "mmHg",

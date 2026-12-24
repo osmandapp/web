@@ -8,6 +8,12 @@ import styles from '../menu/weather/weather.module.css';
 import i18n from '../i18n';
 import { WEATHER_COORDS_DECIMALS } from './GlobalManager';
 import { apiGet } from '../util/HttpApi';
+import {
+    celsiusToFahrenheit,
+    TEMP_CELSIUS,
+    TEMP_FAHRENHEIT,
+    temperatureUnitsMap,
+} from '../menu/settings/units/UnitsConverter';
 
 export const GFS_WEATHER_TYPE = 'gfs'; // step 1 hour, after 24 hours after the current time - 3 hours
 export const ECMWF_WEATHER_TYPE = 'ecmwf'; // step 3 hour, after 5 days after the current day - 6 hours
@@ -56,7 +62,7 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_temp'),
             opacity: 0.5,
             icon: <TemperatureIcon className={styles.icon} />,
-            units: '°C',
+            units: temperatureUnitsMap[TEMP_CELSIUS].symbol,
             fixed: 1,
             checkValue: (value) => value,
         },
@@ -112,6 +118,19 @@ export function getWeatherLayers(type) {
         return item;
     });
     return layers;
+}
+
+export function applyLayerUnits(layer, unitsSettings) {
+    if (layer.key !== TEMP_LAYER_KEY || unitsSettings.temp !== TEMP_FAHRENHEIT) {
+        return layer;
+    }
+
+    return {
+        ...layer,
+        units: temperatureUnitsMap[TEMP_FAHRENHEIT].symbol,
+        fixed: 0,
+        checkValue: (value) => Math.round(celsiusToFahrenheit(value)),
+    };
 }
 
 export function disableLayers(item, wtx) {
