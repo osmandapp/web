@@ -40,6 +40,7 @@ import { deferObjectOpening } from '../../util/hooks/useExitGuard';
 const SHOW_TILE_BOUNDARIES = true;
 const TILE_SOURCES_KEY = '__osmandMvtTileSources';
 const POINTER_CURSOR = 'pointer';
+const CONTEXT_MENU_SELECTOR = '#se-context-menu';
 // as in Android MapSelectionHelper (20 px on touch screens)
 const CLICK_TOLERANCE_PX = 5;
 
@@ -306,12 +307,13 @@ export default function MvtLayer({ config }) {
             }
         };
 
-        const isMapClickTaken = () => isTravelSearchOn(map) || isTrackEditorPicksPoint(map);
+        const isMapClickTaken = ({ target }) =>
+            isTravelSearchOn(map) || isTrackEditorPicksPoint(map) || target.closest(CONTEXT_MENU_SELECTOR);
 
         // DOM listener runs after Leaflet map handlers; its inline pointer wins over the crosshair cursor classes
         const handleMouseMove = (mouseEvent) => {
             const container = map.getContainer();
-            if (!isMapClickTaken() && getClickableFeatures(mouseEvent).length > 0) {
+            if (!isMapClickTaken(mouseEvent) && getClickableFeatures(mouseEvent).length > 0) {
                 container.style.cursor = POINTER_CURSOR;
             } else {
                 resetPointerCursor(container);
@@ -319,7 +321,7 @@ export default function MvtLayer({ config }) {
         };
 
         const handleMapClick = (event) => {
-            if (isMapClickTaken()) {
+            if (isMapClickTaken(event.originalEvent)) {
                 return;
             }
             const features = getClickableFeatures(event.originalEvent);
