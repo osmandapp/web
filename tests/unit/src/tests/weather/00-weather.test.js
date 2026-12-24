@@ -63,7 +63,7 @@ describe('getAlignedStep', () => {
 });
 
 describe('weather units', () => {
-    const DEFAULT_UNITS = { len: 'si_km_m', speed: 'si_kmh', temp: 'celsius' };
+    const DEFAULT_UNITS = { len: 'si_km_m', speed: 'si_kmh', temp: 'celsius', press: 'mmhg' };
     const show = (key, value, unitsSettings) => {
         const layer = getWeatherLayers(GFS_WEATHER_TYPE).find((l) => l.key === key);
         const { checkValue, fixed, units } = applyLayerUnits(layer, { ...DEFAULT_UNITS, ...unitsSettings });
@@ -96,6 +96,13 @@ describe('weather units', () => {
         ['si_km_m', 'si_mi_meters', 'si_nm_mt'].forEach((len) => {
             expect(show('precip', 25.4, { len })).toBe('25.40 weather_precip_mm');
         });
+    });
+
+    test('the pressure comes in hPa and follows its own unit, with the precision of Android', () => {
+        expect(show('press', 1013.25, { press: 'mmhg' })).toBe('760 weather_pressure_mmhg');
+        expect(show('press', 1022, { press: 'mmhg' })).toBe('767 weather_pressure_mmhg');
+        expect(show('press', 1022.6, { press: 'hpa' })).toBe('1023 weather_pressure_hpa');
+        expect(show('press', 1013.25, { press: 'inhg' })).toBe('29.9 weather_pressure_inhg');
     });
 });
 

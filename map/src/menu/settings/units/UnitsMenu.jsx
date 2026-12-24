@@ -2,8 +2,9 @@ import React from 'react';
 import { ReactComponent as UnitsLengthIcon } from '../../../assets/icons/ic_action_ruler_unit.svg';
 import { ReactComponent as UnitsSpeedIcon } from '../../../assets/icons/ic_action_speed.svg';
 import { ReactComponent as UnitsTemperatureIcon } from '../../../assets/icons/ic_action_thermometer.svg';
+import { ReactComponent as UnitsPressureIcon } from '../../../assets/icons/ic_action_air_pressure.svg';
 import UnitsMenuItem from './UnitsMenuItem';
-import { TEMP_CELSIUS, TEMP_FAHRENHEIT } from './UnitsConverter';
+import { PRESS_HPA, PRESS_INHG, PRESS_MMHG, TEMP_CELSIUS, TEMP_FAHRENHEIT } from './UnitsConverter';
 
 export const units = {
     len: {
@@ -44,6 +45,17 @@ export const units = {
         },
         defaultValue: getDefaultTemperature(),
     },
+    press: {
+        type: 'press',
+        title: 'map_settings_weather_air_pressure',
+        icon: <UnitsPressureIcon />,
+        list: {
+            [PRESS_HPA]: 'weather_pressure_hectopascals',
+            [PRESS_MMHG]: 'weather_pressure_millimeters_of_mercury',
+            [PRESS_INHG]: 'weather_pressure_inches_of_mercury',
+        },
+        defaultValue: getDefaultPressure(),
+    },
 };
 
 export function getDefaultLength() {
@@ -56,6 +68,10 @@ export function getDefaultSpeed() {
 
 export function getDefaultTemperature() {
     return TEMP_CELSIUS;
+}
+
+export function getDefaultPressure() {
+    return PRESS_MMHG;
 }
 
 export default function UnitsMenu() {

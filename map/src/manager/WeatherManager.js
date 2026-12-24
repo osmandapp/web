@@ -10,9 +10,11 @@ import { WEATHER_COORDS_DECIMALS } from './GlobalManager';
 import { apiGet } from '../util/HttpApi';
 import {
     celsiusToFahrenheit,
+    convertPressureHPa,
     convertSpeedMS,
     lengthUnitsMap,
     mmToInches,
+    pressureUnitsMap,
     TEMP_CELSIUS,
     TEMP_FAHRENHEIT,
     temperatureUnitsMap,
@@ -98,8 +100,8 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_air_pressure'),
             opacity: 0.6,
             icon: <PressureIcon className={styles.icon} />,
-            units: i18n?.t('weather_pressure_mmhg'),
-            fixed: 2,
+            units: i18n?.t('weather_pressure_hpa'),
+            fixed: 0,
             checkValue: (value) => value,
         },
         {
@@ -149,6 +151,16 @@ export function applyLayerUnits(layer, unitsSettings) {
             units: i18n?.t('weather_precip_in'),
             hourlyUnits: () => i18n?.t('web:weather_precip_inh'),
             checkValue: mmToInches,
+        };
+    }
+    if (layer.key === PRESS_LAYER_KEY) {
+        const { native, fixed } = pressureUnitsMap[unitsSettings.press];
+
+        return {
+            ...layer,
+            units: i18n?.t(native),
+            fixed,
+            checkValue: (value) => convertPressureHPa(value, unitsSettings.press),
         };
     }
 

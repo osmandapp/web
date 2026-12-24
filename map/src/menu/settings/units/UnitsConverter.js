@@ -35,6 +35,16 @@ export const windUnitsMap = {
     si_nm_h: { speed: 'si_nm_h', native: 'weather_wind_kn' },
 };
 
+export const PRESS_HPA = 'hpa';
+export const PRESS_MMHG = 'mmhg';
+export const PRESS_INHG = 'inhg';
+
+export const pressureUnitsMap = {
+    [PRESS_HPA]: { native: 'weather_pressure_hpa', fixed: 0 },
+    [PRESS_MMHG]: { native: 'weather_pressure_mmhg', fixed: 0 },
+    [PRESS_INHG]: { native: 'weather_pressure_inhg', fixed: 1 },
+};
+
 export const LARGE_UNIT = 'large';
 export const SMALL_UNIT = 'small';
 
@@ -108,9 +118,13 @@ export function convertMeters(value, toUnit, type = SMALL_UNIT) {
     return convert(value).from('m').to(target);
 }
 
+export function getUnitSymbol(key, t) {
+    return temperatureUnitsMap[key]?.symbol ?? (pressureUnitsMap[key] && t(pressureUnitsMap[key].native));
+}
+
 export function getUnitLabel(unit, key, t) {
     const label = t(unit.list[key]);
-    const symbol = temperatureUnitsMap[key]?.symbol;
+    const symbol = getUnitSymbol(key, t);
 
     return symbol ? `${label} (${symbol})` : label;
 }
@@ -121,6 +135,15 @@ export function celsiusToFahrenheit(value) {
 
 export function mmToInches(value) {
     return convert(value).from('mm').to('in');
+}
+
+export function convertPressureHPa(value, toUnit) {
+    if (toUnit === PRESS_HPA) {
+        return value;
+    }
+    const mmHg = convert(value).from('hPa').to('torr');
+
+    return toUnit === PRESS_INHG ? mmToInches(mmHg) : mmHg;
 }
 
 export function graphUnits(unitsSettings) {

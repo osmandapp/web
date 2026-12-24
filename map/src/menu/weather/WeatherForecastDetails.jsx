@@ -128,7 +128,9 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                 ['day', 'night'].forEach((period) => {
                     if (res[date][period][layer.key] !== undefined) {
                         const entry = res[date][period][layer.key];
-                        entry.max = layer.checkValue(entry.max)?.toFixed(layer.fixed);
+                        entry.max = Number.isFinite(entry.max)
+                            ? layer.checkValue(entry.max).toFixed(layer.fixed)
+                            : null;
                     }
                 });
                 if (layer.key === PRECIP_LAYER_KEY) {

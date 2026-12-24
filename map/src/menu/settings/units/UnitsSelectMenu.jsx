@@ -34,6 +34,7 @@ export default function UnitsSelectMenu({ unit, setOpenList }) {
             len: [0, 3],
             speed: [2, 4],
             temp: [],
+            press: [],
         };
 
         if (!dividerIndexes[unit.type]) return null;
