@@ -37,7 +37,7 @@ export default function UnitsMenuItem({ unit, isLastItem = false }) {
                             {t(unit.title)}
                         </Typography>
                         <Typography ref={anchorEl} variant="body2" className={styles.lang} noWrap>
-                            {getUnitSymbol(ctx.unitsSettings[unit.type], t) ??
+                            {getUnitSymbol(unit.type, ctx.unitsSettings[unit.type], t) ??
                                 t(unit.list[ctx.unitsSettings[unit.type]])}
                         </Typography>
                     </div>

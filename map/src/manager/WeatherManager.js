@@ -8,18 +8,7 @@ import styles from '../menu/weather/weather.module.css';
 import i18n from '../i18n';
 import { WEATHER_COORDS_DECIMALS } from './GlobalManager';
 import { apiGet } from '../util/HttpApi';
-import {
-    celsiusToFahrenheit,
-    convertPressureHPa,
-    convertSpeedMS,
-    mmToInches,
-    PRECIP_IN,
-    precipUnitsMap,
-    pressureUnitsMap,
-    TEMP_FAHRENHEIT,
-    temperatureUnitsMap,
-    windUnitsMap,
-} from '../menu/settings/units/UnitsConverter';
+import { getUnitSymbol, weatherUnitsMap } from '../menu/settings/units/UnitsConverter';
 
 export const GFS_WEATHER_TYPE = 'gfs'; // step 1 hour, after 24 hours after the current time - 3 hours
 export const ECMWF_WEATHER_TYPE = 'ecmwf'; // step 3 hour, after 5 days after the current day - 6 hours
@@ -115,50 +104,19 @@ export function getWeatherLayers(type) {
 }
 
 export function applyLayerUnits(layer, unitsSettings) {
-    if (layer.key === TEMP_LAYER_KEY) {
-        const { symbol, fixed } = temperatureUnitsMap[unitsSettings.temp];
-
-        return {
-            ...layer,
-            units: symbol,
-            fixed,
-            checkValue: (value) =>
-                unitsSettings.temp === TEMP_FAHRENHEIT ? Math.round(celsiusToFahrenheit(value)) : value,
-        };
-    }
-    if (layer.key === WIND_LAYER_KEY) {
-        const { speed, native } = windUnitsMap[unitsSettings.wind];
-
-        return {
-            ...layer,
-            units: i18n?.t(native),
-            fixed: 0,
-            checkValue: (value) => convertSpeedMS(value, speed),
-        };
-    }
-    if (layer.key === PRECIP_LAYER_KEY) {
-        const { native, hourly, fixed } = precipUnitsMap[unitsSettings.precip];
-
-        return {
-            ...layer,
-            units: i18n?.t(native),
-            hourlyUnits: i18n?.t(hourly),
-            fixed,
-            checkValue: (value) => (unitsSettings.precip === PRECIP_IN ? mmToInches(value) : value),
-        };
-    }
-    if (layer.key === PRESS_LAYER_KEY) {
-        const { native, fixed } = pressureUnitsMap[unitsSettings.press];
-
-        return {
-            ...layer,
-            units: i18n?.t(native),
-            fixed,
-            checkValue: (value) => convertPressureHPa(value, unitsSettings.press),
-        };
+    const key = unitsSettings[layer.key];
+    const unit = weatherUnitsMap[layer.key]?.[key];
+    if (!unit) {
+        return layer;
     }
 
-    return layer;
+    return {
+        ...layer,
+        units: getUnitSymbol(layer.key, key, i18n.t),
+        hourlyUnits: unit.hourly && i18n.t(unit.hourly),
+        fixed: unit.fixed,
+        checkValue: unit.toUnit,
+    };
 }
 
 export function normalizePrecipValue(key, value) {

@@ -9,19 +9,6 @@ import { ReactComponent as UnitsPressureIcon } from '../../../assets/icons/ic_ac
 import UnitsMenuItem from './UnitsMenuItem';
 import SimpleDivider from '../../../frame/components/dividers/SimpleDivider';
 import SubTitleMenu from '../../../frame/components/titles/SubTitleMenu';
-import {
-    PRECIP_IN,
-    PRECIP_MM,
-    PRESS_HPA,
-    PRESS_INHG,
-    PRESS_MMHG,
-    TEMP_CELSIUS,
-    TEMP_FAHRENHEIT,
-    WIND_KMH,
-    WIND_KNOTS,
-    WIND_MPH,
-    WIND_MS,
-} from './UnitsConverter';
 
 export const units = {
     len: {
@@ -57,43 +44,43 @@ export const units = {
         title: 'map_settings_weather_temp',
         icon: <UnitsTemperatureIcon />,
         list: {
-            [TEMP_CELSIUS]: 'weather_temperature_celsius',
-            [TEMP_FAHRENHEIT]: 'weather_temperature_fahrenheit',
+            celsius: 'weather_temperature_celsius',
+            fahrenheit: 'weather_temperature_fahrenheit',
         },
-        defaultValue: TEMP_CELSIUS,
+        defaultValue: 'celsius',
     },
     precip: {
         type: 'precip',
         title: 'map_settings_weather_precip',
         icon: <UnitsPrecipIcon />,
         list: {
-            [PRECIP_MM]: 'weather_precip_milimeters',
-            [PRECIP_IN]: 'weather_precip_inches',
+            mm: 'weather_precip_milimeters',
+            in: 'weather_precip_inches',
         },
-        defaultValue: PRECIP_MM,
+        defaultValue: 'mm',
     },
     wind: {
         type: 'wind',
         title: 'map_settings_weather_wind',
         icon: <UnitsWindIcon />,
         list: {
-            [WIND_MS]: 'weather_wind_meters_per_second',
-            [WIND_KMH]: 'weather_wind_kilimeters_per_hour',
-            [WIND_MPH]: 'weather_wind_miles_per_hour',
-            [WIND_KNOTS]: 'weather_wind_knots',
+            ms: 'weather_wind_meters_per_second',
+            kmh: 'weather_wind_kilimeters_per_hour',
+            mph: 'weather_wind_miles_per_hour',
+            kn: 'weather_wind_knots',
         },
-        defaultValue: WIND_MS,
+        defaultValue: 'ms',
     },
     press: {
         type: 'press',
         title: 'map_settings_weather_air_pressure',
         icon: <UnitsPressureIcon />,
         list: {
-            [PRESS_HPA]: 'weather_pressure_hectopascals',
-            [PRESS_MMHG]: 'weather_pressure_millimeters_of_mercury',
-            [PRESS_INHG]: 'weather_pressure_inches_of_mercury',
+            hpa: 'weather_pressure_hectopascals',
+            mmhg: 'weather_pressure_millimeters_of_mercury',
+            inhg: 'weather_pressure_inches_of_mercury',
         },
-        defaultValue: PRESS_MMHG,
+        defaultValue: 'mmhg',
     },
 };
 

@@ -18,42 +18,26 @@ export const lengthUnitsMap = {
     si_nm_ft: { native: { small: 'foot', large: 'nmi' }, converter: { small: 'ft', large: 'nmi' } },
 };
 
-export const TEMP_CELSIUS = 'celsius';
-export const TEMP_FAHRENHEIT = 'fahrenheit';
-
-export const temperatureUnitsMap = {
-    [TEMP_CELSIUS]: { symbol: '°C', fixed: 1 },
-    [TEMP_FAHRENHEIT]: { symbol: '°F', fixed: 0 },
-};
-
-export const PRECIP_MM = 'mm';
-export const PRECIP_IN = 'in';
-
-export const precipUnitsMap = {
-    [PRECIP_MM]: { native: 'weather_precip_mm', hourly: 'web:weather_precip_mmh', fixed: 2 },
-    [PRECIP_IN]: { native: 'weather_precip_in', hourly: 'web:weather_precip_inh', fixed: 3 },
-};
-
-export const WIND_MS = 'ms';
-export const WIND_KMH = 'kmh';
-export const WIND_MPH = 'mph';
-export const WIND_KNOTS = 'kn';
-
-export const windUnitsMap = {
-    [WIND_MS]: { speed: 'si_m_s', native: 'weather_wind_ms' },
-    [WIND_KMH]: { speed: 'si_kmh', native: 'weather_wind_kmh' },
-    [WIND_MPH]: { speed: 'si_mph', native: 'weather_wind_mph' },
-    [WIND_KNOTS]: { speed: 'si_nm_h', native: 'weather_wind_kn' },
-};
-
-export const PRESS_HPA = 'hpa';
-export const PRESS_MMHG = 'mmhg';
-export const PRESS_INHG = 'inhg';
-
-export const pressureUnitsMap = {
-    [PRESS_HPA]: { native: 'weather_pressure_hpa', fixed: 0 },
-    [PRESS_MMHG]: { native: 'weather_pressure_mmhg', fixed: 0 },
-    [PRESS_INHG]: { native: 'weather_pressure_inhg', fixed: 1 },
+export const weatherUnitsMap = {
+    temp: {
+        celsius: { symbol: '°C', fixed: 1, toUnit: (value) => value },
+        fahrenheit: { symbol: '°F', fixed: 0, toUnit: (value) => Math.round(convert(value).from('C').to('F')) },
+    },
+    precip: {
+        mm: { native: 'weather_precip_mm', hourly: 'web:weather_precip_mmh', fixed: 2, toUnit: (value) => value },
+        in: { native: 'weather_precip_in', hourly: 'web:weather_precip_inh', fixed: 3, toUnit: mmToInches },
+    },
+    wind: {
+        ms: { native: 'weather_wind_ms', fixed: 0, toUnit: (value) => convertSpeedMS(value, 'si_m_s') },
+        kmh: { native: 'weather_wind_kmh', fixed: 0, toUnit: (value) => convertSpeedMS(value, 'si_kmh') },
+        mph: { native: 'weather_wind_mph', fixed: 0, toUnit: (value) => convertSpeedMS(value, 'si_mph') },
+        kn: { native: 'weather_wind_kn', fixed: 0, toUnit: (value) => convertSpeedMS(value, 'si_nm_h') },
+    },
+    press: {
+        hpa: { native: 'weather_pressure_hpa', fixed: 0, toUnit: (value) => value },
+        mmhg: { native: 'weather_pressure_mmhg', fixed: 0, toUnit: hPaToMmHg },
+        inhg: { native: 'weather_pressure_inhg', fixed: 1, toUnit: (value) => mmToInches(hPaToMmHg(value)) },
+    },
 };
 
 export const LARGE_UNIT = 'large';
@@ -129,34 +113,25 @@ export function convertMeters(value, toUnit, type = SMALL_UNIT) {
     return convert(value).from('m').to(target);
 }
 
-export function getUnitSymbol(key, t) {
-    const native = (precipUnitsMap[key] ?? windUnitsMap[key] ?? pressureUnitsMap[key])?.native;
+export function getUnitSymbol(type, key, t) {
+    const unit = weatherUnitsMap[type]?.[key];
 
-    return temperatureUnitsMap[key]?.symbol ?? (native && t(native));
+    return unit?.symbol ?? (unit && t(unit.native));
 }
 
 export function getUnitLabel(unit, key, t) {
     const label = t(unit.list[key]);
-    const symbol = getUnitSymbol(key, t);
+    const symbol = getUnitSymbol(unit.type, key, t);
 
     return symbol ? `${label} (${symbol})` : label;
 }
 
-export function celsiusToFahrenheit(value) {
-    return convert(value).from('C').to('F');
-}
-
-export function mmToInches(value) {
+function mmToInches(value) {
     return convert(value).from('mm').to('in');
 }
 
-export function convertPressureHPa(value, toUnit) {
-    if (toUnit === PRESS_HPA) {
-        return value;
-    }
-    const mmHg = convert(value).from('hPa').to('torr');
-
-    return toUnit === PRESS_INHG ? mmToInches(mmHg) : mmHg;
+function hPaToMmHg(value) {
+    return convert(value).from('hPa').to('torr');
 }
 
 export function graphUnits(unitsSettings) {
