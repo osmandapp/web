@@ -4610,7 +4610,8 @@
   "obd_engine_coolant_temp_desc": "Shows the temperature of the engine’s coolant",
   "obd_fuel_type": "Fuel type",
   "shared_string_other": "Other",
-  "south_abbreviation": "S" 
+  "south_abbreviation": "S",
+  "poi_filter_keep_on_map": "Keep on map"
 
 
 

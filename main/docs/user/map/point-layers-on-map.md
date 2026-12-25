@@ -108,6 +108,8 @@ You can select one or many from standard OsmAnd POI types, or make your own [POI
 
 **Android**. Tap the lower left button to switch between selecting one or more points of interest.
 
+**iOS**. Tap a category to show it on the map. You can select several categories, and they move to the *<Translate ios="true" ids="shared_string_visible_on_map"/>* group at the top of the list. Tap a selected category again to hide it, or tap *<Translate ios="true" ids="shared_string_clear_all"/>* to hide all of them. To find a POI type, enter its name in the search field.
+
 
 ### Map Style POI {#map-style-poi}
 

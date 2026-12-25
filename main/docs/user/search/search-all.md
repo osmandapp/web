@@ -161,15 +161,27 @@ OsmAnd has integrated [**TIGER data**](../../technical/algorithms/trace-address-
 
 ### Spatial Search {#spatial-search}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
 
-![Spatial Search](@site/static/img/search/spatial_search.webp)
+<TabItem value="android" label="Android">
+
+![Spatial Search Android](@site/static/img/search/spatial_search.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Spatial Search iOS](@site/static/img/search/spatial_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 Spatial Search is a search engine that takes into account where objects are located relative to each other, not only how their names match your query. It helps OsmAnd correctly interpret queries that combine several parts, such as a place name and a POI category.
 
-Spatial Search is enabled by default and is used for POI and address queries. To use the standard search engine instead, go to the [OsmAnd Development plugin](../plugins/development.md#internal-algorithms) settings and turn off *<Translate android="true" ids="use_spatial_search"/>*.
+Spatial Search is enabled by default and is used for POI and address queries. To use the standard search engine instead, go to the [OsmAnd Development plugin](../plugins/development.md#internal-algorithms) settings and turn off *<Translate android="true" ids="use_spatial_search"/>*. On iOS, this option is in the *<Translate ios="true" ids="shared_string_search"/>* section.
 
-**Note:** Spatial Search works with maps of the July 2026 edition or newer. If a map of an older edition is downloaded within 100 km of the search location, the standard search engine is used, and a row at the top of the search results offers to update your maps. Tap it to open *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*. After the update, Spatial Search is used from your next query.
+**Note:** Spatial Search works with maps of the July 2026 edition or newer. If you have older maps after updating OsmAnd from a version earlier than 5.5, the *<Translate android="true" ids="outdated_maps_warning_title"/>* message is shown once. Tap *<Translate android="true" ids="shared_string_update"/>* to open the list of map updates. If a map of an older edition is downloaded within 100 km of the search location, the standard search engine is used, and a row at the top of the search results offers to update your maps. Tap it to open *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*. After the update, Spatial Search is used from your next query.
 
 With Spatial Search, you can:
 - Search for a POI in a specific place. Enter a category and a place name in one query, for example, Hotel Berlin. The place name is used as the search area, and the category is searched within it.
@@ -209,7 +221,7 @@ If the place you are looking for is far from the search location, tap *<Translat
 
 </Tabs>
 
-When the map center is more than 50 m from your location and the map does not follow your position, the search runs around the map center. On Android, the search field shows *Search N km away*, and a chip with the search area appears next to the sorting chip when the map center is more than 70 km from your location. On iOS, the chip appears whenever the search runs around the map center. The chip shows the selected option. Tap it and choose one of the following:
+When the map center is more than 50 m from your location and the map does not follow your position, the search runs around the map center, and the search field shows *Search N km away*. A chip with the search area appears next to the sorting chip. On Android, it appears when the map center is more than 70 km from your location. On iOS, it appears whenever the search runs around the map center. The chip shows the selected option. Tap it and choose one of the following:
 - **Map center** — Searches around the current center of the map. This option is selected by default. On iOS, the option shows the distance from the map center to your location.
 - **My location** (*Android*) / **Near me** (*iOS*) — Searches around your current location.
 - **Place name** — Searches around a place you found with [Spatial Search](#spatial-search). For example, enter *Hotel Berlin*, then tap *Hotel near Berlin* at the top of the search results. *Berlin* appears on the chip, and hotels around Berlin are shown. This option is not available when the standard search engine is used. 
@@ -240,6 +252,7 @@ OsmAnd allows you to search for points displayed on a map on your device's scree
 - Tap this button to go to the map. The found places are shown on the map. Tap a place to open its [context menu](../map/map-context-menu.md).
 - You can continue typing your query at the top of the screen.
 - To see the found places as a list, tap the *List* button in the search toolbar. The list opens in a panel over the map.
+- On iOS, tap the *<Translate ios="true" ids="poi_filter_keep_on_map"/>* icon in the search toolbar to keep the found category on the map as a [POI overlay](../map/point-layers-on-map.md#points-of-interest-pois) after you close the search. The icon appears for POI categories and saved custom filters that are not yet in the overlay.
 
 When you return from the map, the previous search screen opens again.
 

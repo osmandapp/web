@@ -93,11 +93,8 @@ Use one of the following paths to open the plugin settings:
 
 ### Internal Algorithms {#internal-algorithms}
 
-:::caution Android only
-:::
-
-- **Safe mode**. Runs OsmAnd without the native C++ library, using Java implementations for map rendering and route calculation instead. The app switches to this mode automatically if the native library fails during startup, allowing it to start and remain usable. Map rendering and route calculation are noticeably slower while safe mode is active. 
-- **<Translate android="true" ids="use_spatial_search"/>**. Uses [Spatial Search](../search/search-all.md#spatial-search) for POI and address queries. This option is enabled by default. Turn it off to use the standard search engine.
+- **Safe mode** (*Android*). Runs OsmAnd without the native C++ library, using Java implementations for map rendering and route calculation instead. The app switches to this mode automatically if the native library fails during startup, allowing it to start and remain usable. Map rendering and route calculation are noticeably slower while safe mode is active.
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). Uses [Spatial Search](../search/search-all.md#spatial-search) for POI and address queries. This option is enabled by default. Turn it off to use the standard search engine. On iOS, this option is in the *<Translate ios="true" ids="shared_string_search"/>* section.
 
 
 ### Memory Settings {#memory-settings}
