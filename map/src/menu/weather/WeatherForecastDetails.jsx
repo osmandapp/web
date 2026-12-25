@@ -4,10 +4,18 @@ import React, { useContext, useEffect, useMemo, useState } from 'react';
 import AppContext from '../../context/AppContext';
 import WeatherContext from '../../context/WeatherContext';
 import TopWeatherInfo from './TopWeatherInfo';
-import { openWeatherForecastDetails, ECMWF_WEATHER_TYPE, PRECIP_LAYER_KEY } from '../../manager/WeatherManager';
+import {
+    applyLayerUnits,
+    getPrecipAmount,
+    openWeatherForecastDetails,
+    ECMWF_WEATHER_TYPE,
+    PRECIP_LAYER_KEY,
+} from '../../manager/WeatherManager';
 import styles from '../weather/weather.module.css';
 import i18n from 'i18next';
 import isEmpty from 'lodash-es/isEmpty';
+import max from 'lodash-es/max';
+import sum from 'lodash-es/sum';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
 import Loading from '../errors/Loading';
 import { useDebouncedHash } from '../../util/hooks/useDebouncedHash';
@@ -40,7 +48,6 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
     const DEFAULT_GRAPH_HEIGHT = 328;
 
     const [currentWeatherType, setCurrentWeatherType] = useState(null);
-    const [currentWeatherUnits, setCurrentWeatherUnits] = useState(null);
 
     useEffect(() => {
         const list = wtx.weatherLayers?.[wtx.weatherType];
@@ -48,7 +55,6 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
         const res = list.find((layer) => layer.showDetails);
         const chosen = res ?? list[0];
         setCurrentWeatherType(chosen.key);
-        setCurrentWeatherUnits(chosen.units);
     }, [wtx.weatherLayers, wtx.weatherType]);
 
     useEffect(() => {
@@ -58,16 +64,20 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
         }
     }, [wtx.weatherType, currentWeatherType]);
 
+    const layers = useMemo(
+        () => wtx.weatherLayers?.[wtx.weatherType]?.map((layer) => applyLayerUnits(layer, ctx.unitsSettings)),
+        [wtx.weatherLayers, wtx.weatherType, ctx.unitsSettings]
+    );
+
     const forecastPreparedData = useMemo(() => {
-        if (!forecast || !wtx.weatherLayers || !wtx.weatherType) {
+        if (!forecast || !layers) {
             return {};
         }
 
         let res = {};
         const uniqueDates = new Set();
-        const layers = wtx.weatherLayers[wtx.weatherType].map((layer) => ({ ...layer }));
 
-        forecast.forEach((item) => {
+        forecast.forEach((item, index) => {
             const date = new Date(item.ts);
             const dateString = date.toISOString().split('T')[0];
 
@@ -81,7 +91,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
             const period = isDay ? 'day' : 'night';
 
             if (!res[dateString]) {
-                res[dateString] = { day: {}, night: {}, totalPrecipitation: 0 };
+                res[dateString] = { day: {}, night: {} };
                 layers.forEach((layer) => {
                     res[dateString][period][layer.key] = { max: item[layer.key], units: layer.units };
                 });
@@ -89,7 +99,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                 layers.forEach((layer) => {
                     let entry = res[dateString][period][layer.key];
                     if (entry) {
-                        entry.max = Math.max(entry.max, item[layer.key]);
+                        entry.max = max([entry.max, item[layer.key]]);
                     } else {
                         res[dateString][period][layer.key] = {
                             max: item[layer.key],
@@ -102,7 +112,10 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
             // Sum the precipitation values
             layers.forEach((layer) => {
                 if (layer.key.includes(PRECIP_LAYER_KEY)) {
-                    res[dateString].totalPrecipitation += item[layer.key];
+                    res[dateString].totalPrecipitation = sum([
+                        res[dateString].totalPrecipitation,
+                        getPrecipAmount(forecast, index),
+                    ]);
                 }
             });
         });
@@ -121,14 +134,24 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                 ['day', 'night'].forEach((period) => {
                     if (res[date][period][layer.key] !== undefined) {
                         const entry = res[date][period][layer.key];
-                        entry.max = layer.checkValue(entry.max).toFixed(layer.fixed);
+                        entry.max = Number.isFinite(entry.max)
+                            ? layer.checkValue(entry.max).toFixed(layer.fixed)
+                            : null;
                     }
                 });
+                if (layer.key === PRECIP_LAYER_KEY) {
+                    const total = res[date].totalPrecipitation;
+                    res[date].totalPrecipitation = Number.isFinite(total)
+                        ? layer.checkValue(total).toFixed(layer.fixed)
+                        : null;
+                }
             });
         });
 
         return res;
-    }, [forecast, wtx.weatherLayers, wtx.weatherType]);
+    }, [forecast, layers]);
+
+    const currentWeatherUnits = layers?.find((layer) => layer.key === currentWeatherType)?.units;
 
     const ForecastButtonItem = ({ item, index }) => {
         const disabled = wtx.weatherType === ECMWF_WEATHER_TYPE && item.onlyGFS;
@@ -136,13 +159,13 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
 
         return (
             <SquareIconBtn
+                id={`se-weather-forecast-type-${item.key}`}
                 index={index}
                 icon={item.icon}
                 selected={selected}
                 disabled={disabled}
                 onClick={() => {
                     setCurrentWeatherType(item.key);
-                    setCurrentWeatherUnits(item.units);
                     updateQueryParam({ key: FORECAST_TYPE_PARAM, value: item.key });
                     openWeatherForecastDetails(wtx, item.key, wtx.weatherType);
                 }}
@@ -175,7 +198,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                                 {currentWeatherType === PRECIP_LAYER_KEY ? (
                                     <>
                                         <Typography className={styles.weekItemDay}>
-                                            {data?.totalPrecipitation.toFixed(2)}
+                                            {data?.totalPrecipitation}
                                         </Typography>
                                     </>
                                 ) : (

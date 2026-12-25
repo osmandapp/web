@@ -6,6 +6,7 @@ import { useWindowSize } from '../../../util/hooks/useWindowSize';
 import DividerWithMargin from '../../../frame/components/dividers/DividerWithMargin';
 import { useTranslation } from 'react-i18next';
 import UnitsSelectMenu from './UnitsSelectMenu';
+import { getUnitSymbol } from './UnitsConverter';
 
 export default function UnitsMenuItem({ unit, isLastItem = false }) {
     const ctx = useContext(AppContext);
@@ -22,7 +23,7 @@ export default function UnitsMenuItem({ unit, isLastItem = false }) {
 
     return (
         <>
-            <MenuItem className={styles.item} onClick={() => setOpenList(true)}>
+            <MenuItem id={`se-unit-${unit.type}`} className={styles.item} onClick={() => setOpenList(true)}>
                 <ListItemIcon className={styles.icon}>{unit.icon}</ListItemIcon>
                 <ListItemText>
                     <div
@@ -36,7 +37,8 @@ export default function UnitsMenuItem({ unit, isLastItem = false }) {
                             {t(unit.title)}
                         </Typography>
                         <Typography ref={anchorEl} variant="body2" className={styles.lang} noWrap>
-                            {t(ctx.unitsSettings[unit.type])}
+                            {getUnitSymbol(unit.type, ctx.unitsSettings[unit.type], t) ??
+                                t(unit.list[ctx.unitsSettings[unit.type]])}
                         </Typography>
                     </div>
                 </ListItemText>

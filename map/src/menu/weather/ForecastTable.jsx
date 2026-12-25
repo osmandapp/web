@@ -1,22 +1,24 @@
 import React, { useContext, useEffect } from 'react';
+import AppContext from '../../context/AppContext';
 import WeatherContext from '../../context/WeatherContext';
 import { CircularProgress, Divider, ListItemIcon, ListItemText, MenuItem, Typography } from '@mui/material';
 import {
+    applyLayerUnits,
+    normalizePrecipValue,
     openWeatherForecastDetails,
     dayFormatter,
     timeFormatter,
-    PRECIP_LAYER_KEY,
     TEMP_LAYER_KEY,
     ECMWF_WEATHER_TYPE,
 } from '../../manager/WeatherManager';
 import styles from '../weather/weather.module.css';
 import { useTranslation } from 'react-i18next';
-import i18n from 'i18next';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { MAIN_URL_WITH_SLASH, WEATHER_FORECAST_URL, WEATHER_URL, liveHash } from '../../manager/GlobalManager';
 import { FORECAST_SOURCE_PARAM, FORECAST_TYPE_PARAM } from './Weather';
 
 export default function ForecastTable({ dayForecast, weekForecast, currentTimeForecast, setHeaderForecast }) {
+    const ctx = useContext(AppContext);
     const wtx = useContext(WeatherContext);
     const { t } = useTranslation();
 
@@ -24,13 +26,6 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
     const location = useLocation();
 
     const NOT_AVAILABLE = t('data_is_not_available');
-
-    function normalizePrecipValue(key, value) {
-        if (key === PRECIP_LAYER_KEY && value < 0) {
-            return Math.abs(value);
-        }
-        return value;
-    }
 
     function getForecastValue(item) {
         function formatting(value) {
@@ -48,7 +43,7 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
                 }
 
                 const value = normalizePrecipValue(item.key, res[0][item.key]);
-                const units = item.key === PRECIP_LAYER_KEY ? i18n?.t('web:weather_precip_mmh') : item.units;
+                const units = item.hourlyUnits ?? item.units;
 
                 return `${formatting(value)} ${units}`;
             }
@@ -62,7 +57,7 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
         useEffect(() => {
             if (forecastValue) {
                 if (item.key === TEMP_LAYER_KEY) {
-                    setHeaderForecast(forecastValue);
+                    setHeaderForecast(forecastValue === NOT_AVAILABLE ? null : forecastValue);
                 }
             }
         }, [forecastValue]);
@@ -108,7 +103,9 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
                                 {forecastValue === NOT_AVAILABLE ? '' : forecastValue?.split(' ')[0]}
                             </Typography>
                             <Typography variant="body2" className={styles.forecastUnit}>
-                                {forecastValue === NOT_AVAILABLE ? forecastValue : forecastValue?.split(' ')[1]}
+                                {forecastValue === NOT_AVAILABLE
+                                    ? forecastValue
+                                    : forecastValue?.split(' ').slice(1).join(' ')}
                             </Typography>
                         </div>
                     )}
@@ -122,7 +119,11 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
         <>
             <Divider />
             {wtx.weatherLayers?.[wtx.weatherType].map((item, index) => (
-                <ForecastItem item={item} index={index} key={item.id || item.name} />
+                <ForecastItem
+                    item={applyLayerUnits(item, ctx.unitsSettings)}
+                    index={index}
+                    key={item.id || item.name}
+                />
             ))}
             <Divider sx={{ mt: '0px !important' }} />
         </>

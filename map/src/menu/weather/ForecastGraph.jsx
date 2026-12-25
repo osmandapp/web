@@ -92,7 +92,7 @@ export default function ForecastGraph({ data, weatherType, weatherUnits }) {
                 beginAtZero: true,
                 ticks: {
                     callback: (val) => {
-                        return `${parseFloat(val.toFixed(2))} ${weatherUnits}`;
+                        return `${parseFloat(val.toFixed(3))} ${weatherUnits}`;
                     },
                     font: {
                         size: 9,
@@ -129,7 +129,7 @@ export default function ForecastGraph({ data, weatherType, weatherUnits }) {
                             label += ': ';
                         }
                         if (context.parsed.y !== null) {
-                            label += `${context.parsed.y.toFixed(0)} ${weatherUnits}`;
+                            label += `${context.parsed.y} ${weatherUnits}`;
                         }
                         return label;
                     },
