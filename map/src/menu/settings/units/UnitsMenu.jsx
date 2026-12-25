@@ -1,10 +1,27 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 import { ReactComponent as UnitsLengthIcon } from '../../../assets/icons/ic_action_ruler_unit.svg';
 import { ReactComponent as UnitsSpeedIcon } from '../../../assets/icons/ic_action_speed.svg';
 import { ReactComponent as UnitsTemperatureIcon } from '../../../assets/icons/ic_action_thermometer.svg';
+import { ReactComponent as UnitsPrecipIcon } from '../../../assets/icons/ic_action_precipitation.svg';
+import { ReactComponent as UnitsWindIcon } from '../../../assets/icons/ic_action_wind.svg';
 import { ReactComponent as UnitsPressureIcon } from '../../../assets/icons/ic_action_air_pressure.svg';
 import UnitsMenuItem from './UnitsMenuItem';
-import { PRESS_HPA, PRESS_INHG, PRESS_MMHG, TEMP_CELSIUS, TEMP_FAHRENHEIT } from './UnitsConverter';
+import SimpleDivider from '../../../frame/components/dividers/SimpleDivider';
+import SubTitleMenu from '../../../frame/components/titles/SubTitleMenu';
+import {
+    PRECIP_IN,
+    PRECIP_MM,
+    PRESS_HPA,
+    PRESS_INHG,
+    PRESS_MMHG,
+    TEMP_CELSIUS,
+    TEMP_FAHRENHEIT,
+    WIND_KMH,
+    WIND_KNOTS,
+    WIND_MPH,
+    WIND_MS,
+} from './UnitsConverter';
 
 export const units = {
     len: {
@@ -43,7 +60,29 @@ export const units = {
             [TEMP_CELSIUS]: 'weather_temperature_celsius',
             [TEMP_FAHRENHEIT]: 'weather_temperature_fahrenheit',
         },
-        defaultValue: getDefaultTemperature(),
+        defaultValue: TEMP_CELSIUS,
+    },
+    precip: {
+        type: 'precip',
+        title: 'map_settings_weather_precip',
+        icon: <UnitsPrecipIcon />,
+        list: {
+            [PRECIP_MM]: 'weather_precip_milimeters',
+            [PRECIP_IN]: 'weather_precip_inches',
+        },
+        defaultValue: PRECIP_MM,
+    },
+    wind: {
+        type: 'wind',
+        title: 'map_settings_weather_wind',
+        icon: <UnitsWindIcon />,
+        list: {
+            [WIND_MS]: 'weather_wind_meters_per_second',
+            [WIND_KMH]: 'weather_wind_kilimeters_per_hour',
+            [WIND_MPH]: 'weather_wind_miles_per_hour',
+            [WIND_KNOTS]: 'weather_wind_knots',
+        },
+        defaultValue: WIND_MS,
     },
     press: {
         type: 'press',
@@ -54,7 +93,7 @@ export const units = {
             [PRESS_MMHG]: 'weather_pressure_millimeters_of_mercury',
             [PRESS_INHG]: 'weather_pressure_inches_of_mercury',
         },
-        defaultValue: getDefaultPressure(),
+        defaultValue: PRESS_MMHG,
     },
 };
 
@@ -66,26 +105,21 @@ export function getDefaultSpeed() {
     return 'si_kmh';
 }
 
-export function getDefaultTemperature() {
-    return TEMP_CELSIUS;
-}
-
-export function getDefaultPressure() {
-    return PRESS_MMHG;
-}
-
 export default function UnitsMenu() {
+    const { t } = useTranslation();
+
     return (
         <>
-            {Object.entries(units).map(([key, value], ind) => {
-                return (
-                    <UnitsMenuItem
-                        key={'unit-item' + key + ind}
-                        unit={value}
-                        isLastItem={ind === Object.entries(units).length - 1}
-                    />
-                );
-            })}
+            <UnitsList list={[units.len, units.speed]} />
+            <SimpleDivider />
+            <SubTitleMenu text={t('shared_string_weather')} />
+            <UnitsList list={[units.temp, units.precip, units.wind, units.press]} />
         </>
     );
+}
+
+function UnitsList({ list }) {
+    return list.map((unit, ind) => (
+        <UnitsMenuItem key={'unit-item' + unit.type} unit={unit} isLastItem={ind === list.length - 1} />
+    ));
 }

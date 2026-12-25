@@ -22,17 +22,28 @@ export const TEMP_CELSIUS = 'celsius';
 export const TEMP_FAHRENHEIT = 'fahrenheit';
 
 export const temperatureUnitsMap = {
-    [TEMP_CELSIUS]: { symbol: '°C' },
-    [TEMP_FAHRENHEIT]: { symbol: '°F' },
+    [TEMP_CELSIUS]: { symbol: '°C', fixed: 1 },
+    [TEMP_FAHRENHEIT]: { symbol: '°F', fixed: 0 },
 };
 
+export const PRECIP_MM = 'mm';
+export const PRECIP_IN = 'in';
+
+export const precipUnitsMap = {
+    [PRECIP_MM]: { native: 'weather_precip_mm', hourly: 'web:weather_precip_mmh', fixed: 2 },
+    [PRECIP_IN]: { native: 'weather_precip_in', hourly: 'web:weather_precip_inh', fixed: 3 },
+};
+
+export const WIND_MS = 'ms';
+export const WIND_KMH = 'kmh';
+export const WIND_MPH = 'mph';
+export const WIND_KNOTS = 'kn';
+
 export const windUnitsMap = {
-    si_kmh: { speed: 'si_m_s', native: 'weather_wind_ms' },
-    si_mph: { speed: 'si_mph', native: 'weather_wind_mph' },
-    si_m_s: { speed: 'si_m_s', native: 'weather_wind_ms' },
-    si_min_m: { speed: 'si_mph', native: 'weather_wind_mph' },
-    si_min_km: { speed: 'si_m_s', native: 'weather_wind_ms' },
-    si_nm_h: { speed: 'si_nm_h', native: 'weather_wind_kn' },
+    [WIND_MS]: { speed: 'si_m_s', native: 'weather_wind_ms' },
+    [WIND_KMH]: { speed: 'si_kmh', native: 'weather_wind_kmh' },
+    [WIND_MPH]: { speed: 'si_mph', native: 'weather_wind_mph' },
+    [WIND_KNOTS]: { speed: 'si_nm_h', native: 'weather_wind_kn' },
 };
 
 export const PRESS_HPA = 'hpa';
@@ -119,7 +130,9 @@ export function convertMeters(value, toUnit, type = SMALL_UNIT) {
 }
 
 export function getUnitSymbol(key, t) {
-    return temperatureUnitsMap[key]?.symbol ?? (pressureUnitsMap[key] && t(pressureUnitsMap[key].native));
+    const native = (precipUnitsMap[key] ?? windUnitsMap[key] ?? pressureUnitsMap[key])?.native;
+
+    return temperatureUnitsMap[key]?.symbol ?? (native && t(native));
 }
 
 export function getUnitLabel(unit, key, t) {

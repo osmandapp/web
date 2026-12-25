@@ -377,6 +377,8 @@ export const AppContextProvider = (props) => {
             len: units.len.defaultValue,
             speed: units.speed.defaultValue,
             temp: units.temp.defaultValue,
+            precip: units.precip.defaultValue,
+            wind: units.wind.defaultValue,
             press: units.press.defaultValue,
         };
         const saved = localStorage.getItem(LOCAL_STORAGE_UNITS_SETTINGS);

@@ -50,7 +50,7 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
                 }
 
                 const value = normalizePrecipValue(item.key, res[0][item.key]);
-                const units = item.hourlyUnits?.() ?? item.units;
+                const units = item.hourlyUnits ?? item.units;
 
                 return `${formatting(value)} ${units}`;
             }

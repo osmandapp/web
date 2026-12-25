@@ -34,6 +34,8 @@ export default function UnitsSelectMenu({ unit, setOpenList }) {
             len: [0, 3],
             speed: [2, 4],
             temp: [],
+            precip: [],
+            wind: [],
             press: [],
         };
 

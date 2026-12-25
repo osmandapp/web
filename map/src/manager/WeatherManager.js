@@ -12,10 +12,10 @@ import {
     celsiusToFahrenheit,
     convertPressureHPa,
     convertSpeedMS,
-    lengthUnitsMap,
     mmToInches,
+    PRECIP_IN,
+    precipUnitsMap,
     pressureUnitsMap,
-    TEMP_CELSIUS,
     TEMP_FAHRENHEIT,
     temperatureUnitsMap,
     windUnitsMap,
@@ -68,9 +68,6 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_temp'),
             opacity: 0.5,
             icon: <TemperatureIcon className={styles.icon} />,
-            units: temperatureUnitsMap[TEMP_CELSIUS].symbol,
-            fixed: 1,
-            checkValue: (value) => value,
         },
         {
             id: 'precip',
@@ -78,10 +75,6 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_precip'),
             opacity: 0.7,
             icon: <PrecipitationIcon className={styles.icon} />,
-            units: i18n?.t('weather_precip_mm'),
-            hourlyUnits: () => i18n?.t('web:weather_precip_mmh'),
-            fixed: 2,
-            checkValue: (value) => value,
         },
         {
             id: 'wind',
@@ -89,10 +82,7 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_wind'),
             opacity: 0.6,
             icon: <WindIcon className={styles.icon} />,
-            units: i18n?.t('weather_wind_ms'),
-            fixed: 2,
             onlyGFS: true,
-            checkValue: (value) => value,
         },
         {
             id: 'pressure',
@@ -100,9 +90,6 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_air_pressure'),
             opacity: 0.6,
             icon: <PressureIcon className={styles.icon} />,
-            units: i18n?.t('weather_pressure_hpa'),
-            fixed: 0,
-            checkValue: (value) => value,
         },
         {
             id: 'cloud',
@@ -128,29 +115,36 @@ export function getWeatherLayers(type) {
 }
 
 export function applyLayerUnits(layer, unitsSettings) {
-    if (layer.key === TEMP_LAYER_KEY && unitsSettings.temp === TEMP_FAHRENHEIT) {
+    if (layer.key === TEMP_LAYER_KEY) {
+        const { symbol, fixed } = temperatureUnitsMap[unitsSettings.temp];
+
         return {
             ...layer,
-            units: temperatureUnitsMap[TEMP_FAHRENHEIT].symbol,
-            fixed: 0,
-            checkValue: (value) => Math.round(celsiusToFahrenheit(value)),
+            units: symbol,
+            fixed,
+            checkValue: (value) =>
+                unitsSettings.temp === TEMP_FAHRENHEIT ? Math.round(celsiusToFahrenheit(value)) : value,
         };
     }
     if (layer.key === WIND_LAYER_KEY) {
-        const { speed, native } = windUnitsMap[unitsSettings.speed];
+        const { speed, native } = windUnitsMap[unitsSettings.wind];
 
         return {
             ...layer,
             units: i18n?.t(native),
+            fixed: 0,
             checkValue: (value) => convertSpeedMS(value, speed),
         };
     }
-    if (layer.key === PRECIP_LAYER_KEY && lengthUnitsMap[unitsSettings.len].converter.small !== 'm') {
+    if (layer.key === PRECIP_LAYER_KEY) {
+        const { native, hourly, fixed } = precipUnitsMap[unitsSettings.precip];
+
         return {
             ...layer,
-            units: i18n?.t('weather_precip_in'),
-            hourlyUnits: () => i18n?.t('web:weather_precip_inh'),
-            checkValue: mmToInches,
+            units: i18n?.t(native),
+            hourlyUnits: i18n?.t(hourly),
+            fixed,
+            checkValue: (value) => (unitsSettings.precip === PRECIP_IN ? mmToInches(value) : value),
         };
     }
     if (layer.key === PRESS_LAYER_KEY) {

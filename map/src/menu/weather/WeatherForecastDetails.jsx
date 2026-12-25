@@ -134,7 +134,10 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                     }
                 });
                 if (layer.key === PRECIP_LAYER_KEY) {
-                    res[date].totalPrecipitation = layer.checkValue(res[date].totalPrecipitation).toFixed(layer.fixed);
+                    const total = res[date].totalPrecipitation;
+                    res[date].totalPrecipitation = Number.isFinite(total)
+                        ? layer.checkValue(total).toFixed(layer.fixed)
+                        : null;
                 }
             });
         });
@@ -150,6 +153,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
 
         return (
             <SquareIconBtn
+                id={`se-weather-forecast-type-${item.key}`}
                 index={index}
                 icon={item.icon}
                 selected={selected}

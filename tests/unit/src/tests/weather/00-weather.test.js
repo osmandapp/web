@@ -63,10 +63,14 @@ describe('getAlignedStep', () => {
 });
 
 describe('weather units', () => {
-    const DEFAULT_UNITS = { len: 'si_km_m', speed: 'si_kmh', temp: 'celsius', press: 'mmhg' };
-    const show = (key, value, unitsSettings) => {
+    const DEFAULT_UNITS = { len: 'si_km_m', speed: 'si_kmh', temp: 'celsius', precip: 'mm', wind: 'ms', press: 'mmhg' };
+    const layerIn = (key, unitsSettings) => {
         const layer = getWeatherLayers(GFS_WEATHER_TYPE).find((l) => l.key === key);
-        const { checkValue, fixed, units } = applyLayerUnits(layer, { ...DEFAULT_UNITS, ...unitsSettings });
+
+        return applyLayerUnits(layer, { ...DEFAULT_UNITS, ...unitsSettings });
+    };
+    const show = (key, value, unitsSettings) => {
+        const { checkValue, fixed, units } = layerIn(key, unitsSettings);
 
         return `${checkValue(value).toFixed(fixed)} ${units}`;
     };
@@ -80,22 +84,19 @@ describe('weather units', () => {
         expect(show('cloud', 50, { temp: 'fahrenheit' })).toBe('50.00 %');
     });
 
-    test('the wind follows the unit of speed, for the metric units it is in m/s as on Android', () => {
-        expect(show('wind', 10, { speed: 'si_m_s' })).toBe('10.00 weather_wind_ms');
-        expect(show('wind', 10, { speed: 'si_kmh' })).toBe('10.00 weather_wind_ms');
-        expect(show('wind', 10, { speed: 'si_min_km' })).toBe('10.00 weather_wind_ms');
-        expect(show('wind', 10, { speed: 'si_mph' })).toBe('22.37 weather_wind_mph');
-        expect(show('wind', 10, { speed: 'si_min_m' })).toBe('22.37 weather_wind_mph');
-        expect(show('wind', 10, { speed: 'si_nm_h' })).toBe('19.44 weather_wind_kn');
+    test('the wind follows its own unit and not the unit of speed, a whole number as on Android', () => {
+        expect(show('wind', 10, { wind: 'ms', speed: 'si_mph' })).toBe('10 weather_wind_ms');
+        expect(show('wind', 10, { wind: 'kmh' })).toBe('36 weather_wind_kmh');
+        expect(show('wind', 10, { wind: 'mph' })).toBe('22 weather_wind_mph');
+        expect(show('wind', 10, { wind: 'kn' })).toBe('19 weather_wind_kn');
     });
 
-    test('the precipitation is in inches when the small unit of length is feet or yards', () => {
-        ['si_mi_feet', 'si_mi_yard', 'si_nm_ft'].forEach((len) => {
-            expect(show('precip', 25.4, { len })).toBe('1.00 weather_precip_in');
-        });
-        ['si_km_m', 'si_mi_meters', 'si_nm_mt'].forEach((len) => {
-            expect(show('precip', 25.4, { len })).toBe('25.40 weather_precip_mm');
-        });
+    test('the precipitation follows its own unit and not the unit of length, a light rain in inches is not zero', () => {
+        expect(show('precip', 25.4, { precip: 'mm', len: 'si_mi_feet' })).toBe('25.40 weather_precip_mm');
+        expect(show('precip', 25.4, { precip: 'in' })).toBe('1.000 weather_precip_in');
+        expect(show('precip', 0.1, { precip: 'in' })).toBe('0.004 weather_precip_in');
+        expect(layerIn('precip', { precip: 'mm' }).hourlyUnits).toBe('web:weather_precip_mmh');
+        expect(layerIn('precip', { precip: 'in' }).hourlyUnits).toBe('web:weather_precip_inh');
     });
 
     test('the pressure comes in hPa and follows its own unit, with the precision of Android', () => {
