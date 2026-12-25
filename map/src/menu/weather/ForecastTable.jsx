@@ -4,10 +4,10 @@ import WeatherContext from '../../context/WeatherContext';
 import { CircularProgress, Divider, ListItemIcon, ListItemText, MenuItem, Typography } from '@mui/material';
 import {
     applyLayerUnits,
+    normalizePrecipValue,
     openWeatherForecastDetails,
     dayFormatter,
     timeFormatter,
-    PRECIP_LAYER_KEY,
     TEMP_LAYER_KEY,
     ECMWF_WEATHER_TYPE,
 } from '../../manager/WeatherManager';
@@ -26,13 +26,6 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
     const location = useLocation();
 
     const NOT_AVAILABLE = t('data_is_not_available');
-
-    function normalizePrecipValue(key, value) {
-        if (key === PRECIP_LAYER_KEY && value < 0) {
-            return Math.abs(value);
-        }
-        return value;
-    }
 
     function getForecastValue(item) {
         function formatting(value) {
@@ -64,7 +57,7 @@ export default function ForecastTable({ dayForecast, weekForecast, currentTimeFo
         useEffect(() => {
             if (forecastValue) {
                 if (item.key === TEMP_LAYER_KEY) {
-                    setHeaderForecast(forecastValue);
+                    setHeaderForecast(forecastValue === NOT_AVAILABLE ? null : forecastValue);
                 }
             }
         }, [forecastValue]);

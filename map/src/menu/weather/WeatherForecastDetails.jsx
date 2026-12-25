@@ -6,6 +6,7 @@ import WeatherContext from '../../context/WeatherContext';
 import TopWeatherInfo from './TopWeatherInfo';
 import {
     applyLayerUnits,
+    getPrecipAmount,
     openWeatherForecastDetails,
     ECMWF_WEATHER_TYPE,
     PRECIP_LAYER_KEY,
@@ -13,6 +14,8 @@ import {
 import styles from '../weather/weather.module.css';
 import i18n from 'i18next';
 import isEmpty from 'lodash-es/isEmpty';
+import max from 'lodash-es/max';
+import sum from 'lodash-es/sum';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
 import Loading from '../errors/Loading';
 import { useDebouncedHash } from '../../util/hooks/useDebouncedHash';
@@ -74,7 +77,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
         let res = {};
         const uniqueDates = new Set();
 
-        forecast.forEach((item) => {
+        forecast.forEach((item, index) => {
             const date = new Date(item.ts);
             const dateString = date.toISOString().split('T')[0];
 
@@ -88,7 +91,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
             const period = isDay ? 'day' : 'night';
 
             if (!res[dateString]) {
-                res[dateString] = { day: {}, night: {}, totalPrecipitation: 0 };
+                res[dateString] = { day: {}, night: {} };
                 layers.forEach((layer) => {
                     res[dateString][period][layer.key] = { max: item[layer.key], units: layer.units };
                 });
@@ -96,7 +99,7 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
                 layers.forEach((layer) => {
                     let entry = res[dateString][period][layer.key];
                     if (entry) {
-                        entry.max = Math.max(entry.max, item[layer.key]);
+                        entry.max = max([entry.max, item[layer.key]]);
                     } else {
                         res[dateString][period][layer.key] = {
                             max: item[layer.key],
@@ -109,7 +112,10 @@ export default function WeatherForecastDetails({ setShowInfoBlock }) {
             // Sum the precipitation values
             layers.forEach((layer) => {
                 if (layer.key.includes(PRECIP_LAYER_KEY)) {
-                    res[dateString].totalPrecipitation += item[layer.key];
+                    res[dateString].totalPrecipitation = sum([
+                        res[dateString].totalPrecipitation,
+                        getPrecipAmount(forecast, index),
+                    ]);
                 }
             });
         });

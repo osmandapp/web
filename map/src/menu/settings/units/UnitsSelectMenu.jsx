@@ -33,13 +33,7 @@ export default function UnitsSelectMenu({ unit, setOpenList }) {
         const dividerIndexes = {
             len: [0, 3],
             speed: [2, 4],
-            temp: [],
-            precip: [],
-            wind: [],
-            press: [],
         };
-
-        if (!dividerIndexes[unit.type]) return null;
 
         return (
             <>
@@ -52,7 +46,7 @@ export default function UnitsSelectMenu({ unit, setOpenList }) {
                             control={<Radio sx={{ mr: '-12px', ml: '5px' }} />}
                             label={<UnitRadioItem label={getUnitLabel(unit, key, t)} />}
                         />
-                        {dividerIndexes[unit.type].includes(index) && (
+                        {dividerIndexes[unit.type]?.includes(index) && (
                             <Divider className={radioStyles.dividerActions} />
                         )}
                     </React.Fragment>

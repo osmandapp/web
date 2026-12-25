@@ -5,6 +5,7 @@ import {
     GFS_WEATHER_TYPE,
     getAlignedStep,
     getBaseStep,
+    getPrecipAmount,
     getSavedWeekForecast,
     getWeatherLayers,
     LOCAL_STORAGE_WEATHER_FORECAST_WEEK,
@@ -105,6 +106,19 @@ describe('weather units', () => {
         expect(show('press', 1022.6, { press: 'hpa' })).toBe('1023 weather_pressure_hpa');
         expect(show('press', 1013.25, { press: 'inhg' })).toBe('29.9 weather_pressure_inhg');
     });
+});
+
+test('the precipitation of a row is its hourly rate for all the hours until the next row', () => {
+    const row = (hoursUTC, precip) => ({ ts: Date.UTC(2026, 8, 10, hoursUTC), precip });
+    const forecast = [row(0, 0.5), row(3), row(6, -0.2), row(9, 1), row(15, 0.5)];
+
+    expect(forecast.map((_, index) => getPrecipAmount(forecast, index))).toEqual([
+        1.5,
+        undefined, // a row without a value does not spoil the total of the day
+        expect.closeTo(0.6), // a negative rate is shown without the sign, as in the forecast table
+        6, // the ecmwf forecast ends with 6-hour steps
+        3, // no next row, the step is taken from the previous one
+    ]);
 });
 
 describe('getSavedWeekForecast', () => {

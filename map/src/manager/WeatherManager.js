@@ -161,6 +161,25 @@ export function applyLayerUnits(layer, unitsSettings) {
     return layer;
 }
 
+export function normalizePrecipValue(key, value) {
+    if (key === PRECIP_LAYER_KEY && value < 0) {
+        return Math.abs(value);
+    }
+
+    return value;
+}
+
+export function getPrecipAmount(forecast, index) {
+    const rate = forecast[index][PRECIP_LAYER_KEY];
+    if (rate === undefined) {
+        return undefined;
+    }
+    const start = Math.min(index, forecast.length - 2);
+    const stepHours = (forecast[start + 1].ts - forecast[start]?.ts) / (3600 * 1000);
+
+    return normalizePrecipValue(PRECIP_LAYER_KEY, rate) * stepHours;
+}
+
 export function disableLayers(item, wtx) {
     return (item.key === 'wind' || item.key === 'cloud') && wtx.weatherType === ECMWF_WEATHER_TYPE;
 }
