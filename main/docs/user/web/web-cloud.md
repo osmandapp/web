@@ -181,7 +181,7 @@ If you do not remember your password, use the **I don’t have or forgot passwor
 To update your email address,  
 Go to *General Menu → Account → Email → ⋮ → Change email*
 
-The Change email dialog appears. A verification code is sent to the current email address. Enter this code in the **Code from Old Email** field, specify the new address in **New Email**, then select **Next**. A second verification code is sent to the new email address. Enter it in the **Code from New Email** field and select **Finish**. When the code is accepted, the *Email changed successfully* message appears. For security reasons, a notification is also sent to your previous email address.
+The Change email dialog appears. A verification code is sent to the current email address. Enter this code in the **Code from Old Email** field, specify the new address in **New Email**, then select **Next**. A second verification code is sent to the new email address. Enter it in the **Code from New Email** field and select **Finish**. When the code is accepted, the *Email changed successfully* message appears and you are logged out of your account. Select **Login using new credentials** to open the login form with your new email address already filled in. For security reasons, a notification is also sent to your previous email address.
 
 ![Web Account](@site/static/img/web/web_email_new.png)
 
