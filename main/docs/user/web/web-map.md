@@ -72,7 +72,7 @@ The selected marker remains visible when zooming the map.
 
 Nearby markers may be hidden to make the selected object easier to see.
 
-When the [OsmAnd vector (beta)](#map-type) map type is enabled, you can select objects directly on the map, including POIs, buildings, house numbers, and public transport stops. When you hover over a selectable object, the pointer changes to a pointing hand. Objects without a name or an icon, such as unnamed roads and footpaths, cannot be selected.
+When the [OsmAnd vector (interactive)](#map-type) map type is enabled, you can select objects directly on the map, including POIs, buildings, house numbers, and public transport stops. When you hover over a selectable object, the pointer changes to a pointing hand. Objects without a name or an icon, such as unnamed roads and footpaths, cannot be selected.
 
 Selecting an object opens its details panel:
 
@@ -88,16 +88,17 @@ If several objects are located at the selected point, the panel shows them one a
 
 ## Configure Map Menu {#configure-map-menu}
 
-The Configure Map menu allows you to manage the display settings for map data, such as POI layers, favorites, tracks, terrain, and map type. This menu is available after you sign in to your OsmAnd account. To open it, click the button in the **top left corner** or access it through the **Menu**.
+The Configure Map menu allows you to manage the display settings for map data, such as POI layers, favorites, tracks, contour lines, terrain, and map type. This menu is available after you sign in to your OsmAnd account. To open it, click the button in the **top left corner** or access it through the **Menu**.
 
 - [POI overlay...](#poi-overlay). Allows you to choose and show needed POI categories on the map.
 - [Favorites](#favorites). Toggle the display of favorites on the map.
 - [Tracks](#tracks). Contains GPX tracks visible on the map.
 - [Transport stops](#transport-stops). Toggle the display of public transport stops on the map. 
+- [Contour lines](#contour-lines). Toggle the display of contour lines on the map.
 - [Terrain](#terrain). Enable or disable the terrain color scheme on the map.
-- [Raster (tiles) / OsmAnd vector (beta)](#map-type). Shows the map type currently in use and lets you switch between the raster and vector map.
+- [OsmAnd vector (interactive) / OsmAnd raster (tiles)](#map-type). Shows the map type currently in use and lets you switch between the vector and raster map.
 
-![POIs menu](@site/static/img/web/configure_map_web_new.webp)
+![Configure map menu](@site/static/img/web/configure_map_web_new_2.webp)
 
 
 ### POI overlay {#poi-overlay}
@@ -182,9 +183,27 @@ The Nearby routes section may display additional routes located close to the sel
 
 ![Transport Stops](@site/static/img/web/configure_map_transport_stops.png)
 
+### Contour lines {#contour-lines}
+
+**Contour lines** show the shape of the terrain and its elevation. This is a paid feature, available with [Maps+ or OsmAnd Pro](https://osmand.net/docs/user/purchases/).
+
+To display them, turn on the **Contour lines** switch in the Configure Map menu. The switch is off by default.
+
+Contour lines are available on the [OsmAnd vector (interactive)](#map-type) map. If the raster map is selected, the item shows the *Available with vector maps* hint. Click it to change the map type to vector, then turn on the switch.
+
+The level of detail depends on the map zoom, which is shown in the page URL after `#`:
+
+- **Zoom 13** — contour lines appear on the map.
+- **Zoom 14** — elevation labels appear, starting at 20 m or 200 ft intervals.
+- **Zoom 15 and higher** — more detailed labels appear, starting at 10 m or 40 ft intervals.
+
+Elevation is shown in feet if the selected [Units of length](#units) option uses feet, and in meters for all other options.
+
+![Configure map menu Contour lines](@site/static/img/web/configure_map_contour_lines.webp)
+
 ### Terrain {#terrain}
 
-The **Terrain** section is a paid feature <ProFeature/>. To use this feature, you must first log in to your OsmAnd Pro account.
+The **Terrain** section is a paid feature, available with [Maps+ or OsmAnd Pro](https://osmand.net/docs/user/purchases/). To use this feature, you must first log in to your OsmAnd account.
 
 In this section, you can:
 
@@ -200,12 +219,14 @@ In this section, you can:
 
 Select the map type item in the Configure Map menu to choose one of the following:
 
-- **Raster (tiles)** — the default map type. On this map type, you can select only markers displayed over the map, such as [Search](web-search.md) results, [POI overlay](#poi-overlay) markers, [favorites](#favorites), and [transport stops](#transport-stops).
-- **OsmAnd vector (beta)** — the vector map. On this map type, you can [select objects directly on the map](#selected-object).
+- **OsmAnd vector (interactive)** — the default map type. It shows detailed map data in a style similar to the OsmAnd app. On this map type, you can [select objects directly on the map](#selected-object).
+- **OsmAnd raster (tiles)** — the map displayed as ready-made images. On this map type, you can select only markers displayed over the map, such as [Search](web-search.md) results, [POI overlay](#poi-overlay) markers, [favorites](#favorites), and [transport stops](#transport-stops).
 
-The selected map type is saved and applied the next time you open the map. **Reset to default** in the Configure Map header switches the map back to **Raster (tiles)**.
+The selected map type is saved and applied the next time you open the map. **Reset to default** in the Configure Map header switches the map back to **OsmAnd vector (interactive)**.
 
-The vector map requires a browser with WebGL support. If WebGL is not available, the map automatically switches to **Raster (tiles)**.
+While the vector map is loading, a progress ring is displayed on the Configure Map button.
+
+The vector map requires a browser with WebGL support. If WebGL is not available, the map automatically switches to **OsmAnd raster (tiles)**.
 
 
 ## Settings {#settings}
