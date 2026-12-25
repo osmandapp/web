@@ -113,8 +113,15 @@ function prepareAnalysis(analysis) {
     return newAnalysis;
 }
 
+function formatTrackNameDate(date) {
+    const month = String(date.getMonth() + 1).padStart(2, '0');
+    const day = String(date.getDate()).padStart(2, '0');
+    const weekday = date.toLocaleDateString('en-US', { weekday: 'short' });
+    return `${date.getFullYear()}-${month}-${day} ${weekday}`;
+}
+
 function createName(ctx) {
-    let date = new Date().toDateString();
+    let date = formatTrackNameDate(new Date());
     let count = 0;
     let name;
     let maxNumber = 0;
