@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 
-import AppleStore from '@site/src/components/buttons/AppleStore.mdx';
+import Apple from '@site/src/components/buttons/Apple.mdx';
 import GPlay from '@site/src/components/buttons/GPlay.mdx';
 import Huawei from '@site/src/components/buttons/Huawei.mdx';
 
@@ -396,7 +396,7 @@ export default function TestMainPage() {
               </div>
 
               <div className={styles.storeItem}>
-                <AppleStore />
+                <Apple />
               </div>
             </div>
           </div>
