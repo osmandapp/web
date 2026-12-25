@@ -85,6 +85,7 @@ export default function Render() {
         'General store' : {poiName:'shop_general', poiName2:null, folderName:'shop/shop_shop_general'},
         'Gifts' : {poiName:'gift', poiName2:null, folderName:'shop/shop_shop_gift'},
         'Glaziery' : {poiName:'glaziery', poiName2:null, folderName:'shop/shop_shop_glaziery'},
+        'Gold buyer' : {poiName:'gold_buyer', poiName2:null, folderName:'shop/shop_shop_gold_buyer'},
         'Hardware' : {poiName:'hardware', poiName2:null, folderName:'shop/shop_shop_hardware'},
         'Hearing aids' : {poiName:'hearing_aids', poiName2:null, folderName:'shop/shop_shop_hearing_aids'},
         'Herbalist' : {poiName:'herbalist', poiName2:null, folderName:'shop/shop_shop_herbalist'},
