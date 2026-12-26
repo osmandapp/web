@@ -18,6 +18,25 @@ Direct links to free OsmAnd versions.
 
 ## Version 5 {#version-5}
 
+### Version 5.5 {#version-55}
+
+Release date 11/2026:
+
+- Free version: all maps of one region.
+- Android Auto: free for everyone, previous route and recent destinations on the dashboard, automatic Free ride, Google Assistant and Gemini, roundabout exits on the car display, and its own map mode.
+- Spatial Search on by default: search around a place, better ranking, synonyms, and suggested corrections.
+- Sun shadows for 3D buildings and terrain.
+- Panoramax plugin: street-level imagery on the map.
+- Media library: all photos, videos, and audio notes in one place.
+- Dashed and dotted track lines.
+- Travel speed settings for routing and arrival time.
+- Quick action to show or hide tracks.
+- Contour line labels face uphill.
+- Intermediate destinations in route details.
+- Support for BLE power meters.
+
+<DownloadRelease blog="osmand-android-5-5-released" release="net.osmand-5.5.4-5504.apk" />
+
 ### Version 5.4 {#version-54}
 
 Release date 09/2026:
