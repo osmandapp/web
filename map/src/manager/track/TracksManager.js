@@ -32,6 +32,7 @@ export const GPX_FILE_TYPE = 'GPX';
 export const GPX_FILE_EXT = '.gpx';
 export const INFO_FILE_EXT = '.info';
 export const KMZ_FILE_EXT = '.kmz';
+export const NFC_FORM = 'NFC';
 
 const MAX_TEXT_TRACK_FILE_MB = 20;
 const MAX_KMZ_FILE_MB = 2;

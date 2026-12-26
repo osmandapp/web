@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState } from 'react';
 import AppContext, { OBJECT_TYPE_FAVORITE } from '../../context/AppContext';
 import { cloneTrackObject, useMutator } from '../../util/Utils';
-import TracksManager, { isEmptyTrack, rejectTooLargeFiles } from '../../manager/track/TracksManager';
+import TracksManager, { isEmptyTrack, NFC_FORM, rejectTooLargeFiles } from '../../manager/track/TracksManager';
 import { styled } from '@mui/material/styles';
 import {
     createFavGroupFreeName,
@@ -118,6 +118,7 @@ export default function FavoriteGroupUploader({ children }) {
 
             return { importAsTrack: true };
         }
+        setNfcGroupNames(track);
         let hasNewGroup = false;
         for (const name of Object.keys(track.pointsGroups)) {
             const groupName = name !== DEFAULT_GROUP_NAME_POINTS_GROUPS ? name : DEFAULT_FAV_GROUP_NAME;
@@ -179,4 +180,25 @@ export default function FavoriteGroupUploader({ children }) {
             )}
         </>
     );
+}
+
+function setNfcGroupNames(track) {
+    const groups = track.pointsGroups ?? {};
+    const points = [...(track.wpts ?? []), ...Object.values(groups).flatMap((group) => group.points ?? [])];
+    points.forEach((point) => {
+        if (point.category) {
+            point.category = point.category.normalize(NFC_FORM);
+        }
+    });
+    for (const [name, group] of Object.entries(groups)) {
+        const nfcName = name.normalize(NFC_FORM);
+        if (nfcName !== name) {
+            group.name = nfcName;
+            if (group.ext) {
+                group.ext.name = nfcName;
+            }
+            delete groups[name];
+            groups[nfcName] = group;
+        }
+    }
 }
