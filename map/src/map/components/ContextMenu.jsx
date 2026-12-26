@@ -26,7 +26,7 @@ import { ReactComponent as ShowRegionsIcon } from '../../assets/icons/ic_action_
 import { ReactComponent as DownloadIcon } from '../../assets/icons/ic_action_gsave_dark.svg';
 import { ReactComponent as CopyIcon } from '../../assets/icons/ic_action_copy.svg';
 import { useTranslation } from 'react-i18next';
-import { GLOBAL_GRAPH_HEIGHT_SIZE, MENU_IDS, POI_URL } from '../../manager/GlobalManager';
+import { CONTEXT_MENU_ID, GLOBAL_GRAPH_HEIGHT_SIZE, MENU_IDS, POI_URL } from '../../manager/GlobalManager';
 import LoginContext from '../../context/LoginContext';
 import { isMvtTileURL } from '../layers/MvtLayerConfig';
 import { getMvtTileDownloads } from '../layers/MvtLayer';
@@ -199,7 +199,7 @@ export default function ContextMenu({ setGeocodingData, setRegionData }) {
                 }}
             />
             <Popover
-                id={'se-context-menu'}
+                id={CONTEXT_MENU_ID}
                 anchorOrigin={{
                     vertical: 'top',
                     horizontal: 'left',
