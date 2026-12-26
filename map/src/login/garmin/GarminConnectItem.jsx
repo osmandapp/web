@@ -55,7 +55,7 @@ export default function GarminConnectItem() {
     const openPricingPage = () => openPricingPageForFeature('external_integrations');
     const openGarminPage = () =>
         navigate(MAIN_URL_WITH_SLASH + LOGIN_URL + GARMIN_URL + location.hash, {
-            state: { linked: garminLinked, syncTimeMs, selectedTypes },
+            state: garminLoading ? null : { linked: garminLinked, syncTimeMs, selectedTypes },
         });
 
     let rightSlot;
