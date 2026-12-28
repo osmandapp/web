@@ -262,7 +262,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
                                 <ToggleButton id={'se-pending-tab'} value={PENDING_ACCESS_TYPE}>
                                     {userAccess[PENDING_ACCESS_TYPE].name}
                                 </ToggleButton>
-                                <ToggleButton value={BLOCKED_ACCESS_TYPE}>
+                                <ToggleButton id={'se-blocked-tab'} value={BLOCKED_ACCESS_TYPE}>
                                     {userAccess[BLOCKED_ACCESS_TYPE].name}
                                 </ToggleButton>
                             </ToggleButtonGroup>

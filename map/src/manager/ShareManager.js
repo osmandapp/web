@@ -75,13 +75,19 @@ export async function updateUserRequests(ctx) {
         const updatedFile = await updateRequests(ctx.updatedRequestList, ctx.shareFile?.sharedObj?.file.id);
         if (updatedFile) {
             ctx.setUpdatedRequestList([]);
-            ctx.setShareFile((prev) => ({
-                ...prev,
-                sharedObj: {
-                    ...prev?.sharedObj,
-                    file: updatedFile,
-                },
-            }));
+            ctx.setShareFile((prev) => {
+                if (prev?.sharedObj?.file?.id !== updatedFile.id) {
+                    return prev;
+                }
+
+                return {
+                    ...prev,
+                    sharedObj: {
+                        ...prev.sharedObj,
+                        file: updatedFile,
+                    },
+                };
+            });
         }
     }
 }

@@ -140,14 +140,22 @@ export default function UserAccessListItem({
                                     >
                                         <ActionDoneIcon />
                                     </IconButton>
-                                    <IconButton className={styles.blockBtn} onClick={blockRequest}>
+                                    <IconButton
+                                        id={'se-block-access'}
+                                        className={styles.blockBtn}
+                                        onClick={blockRequest}
+                                    >
                                         <ActionRemoveIcon />
                                     </IconButton>
                                 </div>
                             )}
                             {type === BLOCKED_ACCESS_TYPE && (
                                 <div>
-                                    <IconButton className={styles.approveBtn} onClick={approveRequest}>
+                                    <IconButton
+                                        id={'se-approve-access'}
+                                        className={styles.approveBtn}
+                                        onClick={approveRequest}
+                                    >
                                         <ActionDoneIcon />
                                     </IconButton>
                                     <IconButton className={styles.blockBtn} disabled={true}>

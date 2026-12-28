@@ -16,7 +16,7 @@ export default function PendingAccessError() {
     const navigate = useNavigate();
 
     return (
-        <Box>
+        <Box id={'se-pending-access-error'}>
             <Box className={styles.block}>
                 <Icon className={styles.icon}>
                     <AccessIcon className={styles.icon} />

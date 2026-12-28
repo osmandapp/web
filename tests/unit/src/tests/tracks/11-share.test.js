@@ -188,6 +188,24 @@ describe('access requests', () => {
         expect(ctx.shareFile.sharedObj.file).toEqual({ id: 7, requests: [] });
     });
 
+    test('a late answer does not reopen a closed menu or change another file', async () => {
+        const other = { mainFile: { name: 'Other.gpx', type: 'GPX', id: 8 }, sharedObj: { file: { id: 8 } } };
+
+        for (const shownLater of [null, other]) {
+            const ctx = shareCtx({ sharedObj: { file: { id: 7 } } });
+            ctx.updatedRequestList = [{ id: 1, type: 'blocked' }];
+            apiPost.mockImplementation(async () => {
+                ctx.shareFile = shownLater;
+
+                return response({ id: 7, requests: [] });
+            });
+
+            await updateUserRequests(ctx);
+
+            expect(ctx.shareFile).toEqual(shownLater);
+        }
+    });
+
     test('an empty list is not sent', async () => {
         await updateUserRequests(shareCtx());
 
