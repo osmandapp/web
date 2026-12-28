@@ -1,5 +1,5 @@
 ---
-source-hash: f1a828f975c96bbfda684d9dc28a964129f8890ae914445426256bb589a6171f
+source-hash: ccab9bdd2bc9b4c60077e206658bdc387e6fab50d6928208a75ca653bceea35a
 sidebar_position: 3
 title:  القائمة الرئيسية
 ---
@@ -42,7 +42,7 @@ import Translate from '@site/src/components/Translate.js';
 ### الميزات {#features}
 
 - [علامات الخريطة](../personal/markers.md) هي أداة تسمح بوضع علامة على مكان ما على الخريطة.
-- [أماكني](../personal/myplaces.md) هي قائمة تتضمن بشكل افتراضي المفضلة والمسارات، وبالإضافة إلى ذلك يمكن أن تشمل [ملاحظات صوتية/مرئية](../plugins/audio-video-notes.md) و[تعديلات OSM](../plugins/osm-editing.md) (إذا كانت هذه الإضافات مفعلة).
+- [أماكني](../personal/myplaces.md) هي قائمة تتضمن بشكل افتراضي المفضلة والمسارات، وبالإضافة إلى ذلك يمكن أن تشمل [الوسائط](../plugins/audio-video-notes.md) و[تعديلات OSM](../plugins/osm-editing.md) (إذا كانت هذه الإضافات مفعلة).
 - [بحث](../search/index.md) (أندرويد) هي أداة تسمح لك بالعثور على المكان أو الكائن الموجود على الخريطة.
 - زر [الاتجاهات](../widgets/map-buttons.md#navigation) يسمح بإنشاء مسار وبدء الملاحة.
 - [تكوين الخريطة](../map/configure-map-menu.md) هي قائمة تسمح بتكوين عرض الخريطة.

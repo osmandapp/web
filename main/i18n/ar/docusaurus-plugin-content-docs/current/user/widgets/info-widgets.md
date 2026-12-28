@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title: الأدوات الإعلامية
 ---
@@ -709,12 +709,12 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 <InfoAndroidOnly />
 
 :::note
-لإضافة أدوات الملاحظات الصوتية/المرئية إلى شاشة الخريطة، قم بتمكين إضافة OsmAnd [الملاحظات الصوتية/المرئية](../plugins/audio-video-notes.md).
+لإضافة أدوات الملاحظات الصوتية/المرئية إلى شاشة الخريطة، قم بتمكين [إضافة الوسائط](../plugins/audio-video-notes.md) في OsmAnd.
 :::
 
 ![أداة الملاحظات الصوتية والمرئية](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-هذه أدوات إضافة الملاحظات الصوتية/المرئية التي توفر وصولاً سريعاً لبدء/إيقاف أخذ الملاحظات الصوتية أو المرئية أو التصوير الفوتوغرافي.  
+هذه أدوات إضافة الوسائط التي توفر وصولاً سريعاً لبدء/إيقاف أخذ الملاحظات الصوتية أو المرئية أو التصوير الفوتوغرافي.  
 
 يمكنك تكوين الإجراء الذي يتم اختياره افتراضياً:
 

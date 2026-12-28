@@ -1,5 +1,5 @@
 ---
-source-hash: 36038585c23bb2f3013d8163abd46b60138b3a6da9250431b659a3e72f6f0695
+source-hash: 96d54aa00905d40b4d121a500a43a858e5dbdf2ca049f677a0ec64b7e61b3592
 sidebar_position: 2
 title: مشتريات iOS
 ---
@@ -36,7 +36,7 @@ import Translate from '@site/src/components/Translate.js';
 
 | الخطة | الوصف | التوفر | ملاحظات |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | **خطة مجانية** تتيح الوصول إلى [سحابة OsmAnd](../personal/osmand-cloud.md#osmand-start) من أجل *المفضلة*، و*الإعدادات*، و*تعديل/ملاحظات OSM*. | متاحة لجميع مستخدمي الإصدار المجاني من OsmAnd. | تقتصر على ميزات السحابة الأساسية ومساحة تخزين **5MB**. |
+| **OsmAnd Start** | **خطة مجانية** تتيح الوصول إلى [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) من أجل *المفضلة*، و*الإعدادات*، و*تعديلات/ملاحظات OSM*، و*سجل البحث والتنقل*، و*العلامات النشطة وسجل العلامات*، و*الإجراءات السريعة*. | متاحة لجميع مستخدمي الإصدار المجاني من OsmAnd. | **5 MB** من مساحة التخزين المشتركة؛ **2 MB** لكل ملف مضغوط. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | **عملية شراء داخل التطبيق** أو **اشتراك** يفتح الميزات المتقدمة لتطبيق OsmAnd المجاني. | متاح على [متجر التطبيقات](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | يمكن إضافته إلى [المشاركة العائلية من Apple](https://support.apple.com/en-us/HT201088). |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | **خطة اشتراك** تفتح ميزات متقدمة إضافية و[ميزات احترافية](#pro-features). | متاح على [متجر التطبيقات](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | يوفر وصولاً كاملاً إلى ميزات سحابة OsmAnd. |
 
@@ -98,10 +98,9 @@ import Translate from '@site/src/components/Translate.js';
 | [الوصول بدون إعلانات](#free-and-paid-features) | بدون إعلانات | بدون إعلانات | بدون إعلانات |
 | [سحابة OsmAnd](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [جميع ميزات Pro](#pro-features) | **-** | **-** | ✔ |
-| [تنزيلات الخرائط](../start-with/download-maps.md) |  <details><summary>**٥ تنزيلات للخرائط** <br /> (يُحتسب تحديث الخريطة كتنزيل):</summary> <br /> - يُقصد بتنزيل الخريطة أو تحديثها فقط تنزيل-تحديث خريطة بلد (منطقة).<br /> - **خريطة العالم العامة**، **تصحيح الارتفاع العالمي**، **خطوط الخرائط** و**التوجيهات الصوتية** لا تُحتسب ضمن إمكانيات التنزيل الخمس.</details> | ✔ | ✔ |
-| [تحديثات الخرائط الشهرية](../personal/maps-resources.md#updates-menu) |  <details><summary>**مرة واحدة شهريًا** <br /> (مع تأخير يومين):</summary> * تقتصر على ٥ تنزيلات (يُحتسب تحديث الخريطة كتنزيل) </details> |  ✔ | ✔ |
+| [تنزيلات الخرائط](../start-with/download-maps.md) | <details><summary>**تنزيلات خرائط محدودة**<br/>(منطقة واحدة مختارة)</summary> - المنطقة هي دولة، أو ولاية في الولايات المتحدة الأمريكية وكندا وروسيا والبرازيل والهند والصين وأستراليا. <br/> - تحدد أول خريطة تنزّلها منطقتك المجانية. <br/> - لا تُحتسب خريطة نظرة عامة على العالم ولا خرائط الإضافات، مثل خطوط الكنتور وويكيبيديا. <br/> - [اقرأ المزيد](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [تحديثات الخرائط الشهرية](../personal/maps-resources.md#updates-menu) | <details><summary>**مرة واحدة شهريًا** <br /> (مع تأخير يومين):</summary> تحديثات الخرائط الموجودة بالفعل على جهازك مجانية.</details> | ✔ | ✔ |
 | [تحديثات الخرائط كل ساعة](../personal/maps-resources.md#live-updates)<br/>تحديثات حية (تأخير ساعة واحدة) - [**](#-map-updates) | **-** | **-**| ✔ |
-| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [تضاريس ثلاثية الأبعاد](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [بيانات التضاريس](../plugins/topography.md#overview)<br/>(خطوط الكنتور والتضاريس) | **-** | ✔ | ✔ |
 | [تخصيص ألوان شبكة الإحداثيات](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -113,7 +112,9 @@ import Translate from '@site/src/components/Translate.js';
 | [ملحق علم الفلك](../plugins/astronomy.md) — [تخطيط المراقبة](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [ملحق علم الفلك](../plugins/astronomy.md) — [وضع الواقع المعزز التفاعلي](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [ملحق علم الفلك](../plugins/astronomy.md) — [خريطة السماء دون اتصال](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
+| [لون خلفية الودجت المخصص](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [الملاحة عبر الإنترنت وغير متصل](../navigation/index.md)<br/>مع توجيهات منعطف بمنعطف | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [بحث فوري دون اتصال](../search/index.md) | ✔ | ✔ | ✔ |
 | [تسجيل الرحلة](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [تصدير مسارات GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

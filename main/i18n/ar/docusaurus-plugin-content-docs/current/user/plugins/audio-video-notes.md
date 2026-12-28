@@ -1,7 +1,7 @@
 ---
-source-hash: 2c0a6908a74d63cbb4449e258729df822d9ac3927942ad52a8271ce7c951c29c
-sidebar_position: 4
-title:  الملاحظات الصوتية / الفيديو
+source-hash: 18ab7cd88e1b301db254b1847eff3a240a537517c7ce80a1a3b0c3940f2efdf4
+sidebar_position: 7
+title:  الوسائط
 ---
 
 import Tabs from '@theme/Tabs';
@@ -18,11 +18,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## نظرة عامة {#overview}
 
-يمكن أن تكون تسجيلاتك الصوتية والفيديو مفيدة في المستقبل، مثل ذكريات للأماكن التي زرتها. وهي متاحة في قائمة [أماكني](../personal/myplaces.md) وتكون مرئية عند تمكين إضافة الملاحظات الصوتية/الفيديو.
+يمكن أن تكون تسجيلاتك الصوتية والفيديو مفيدة في المستقبل، مثل ذكريات للأماكن التي زرتها. وهي متاحة في قائمة [أماكني](../personal/myplaces.md) وتكون مرئية عند تمكين إضافة الوسائط.
 
-توسع إضافة الملاحظات الصوتية/الفيديو من وظائف OsmAnd من خلال السماح لك بإنشاء ملاحظاتك الخاصة بتنسيقات مختلفة، مثل الصور أو الفيديو أو الصوت، وربطها بموقعها الجغرافي أو موقعك الحالي. يمكنك إجراء التسجيلات فقط عند تشغيل الإضافة، باستخدام [ويدجت الملاحظات الصوتية/الفيديو](../widgets/info-widgets.md#audiovideo-notes-widget) و/أو [قائمة سياق الخريطة](../map/map-context-menu.md#-audiovideo-note). يتم حفظ البيانات المستلمة تلقائيًا في [أماكني](../personal/myplaces.md)، حيث يمكن إدارتها ومشاركتها بسهولة.  
+توسع إضافة الوسائط من وظائف OsmAnd من خلال السماح لك بإنشاء ملاحظاتك الخاصة بتنسيقات مختلفة، مثل الصور أو الفيديو أو الصوت، وربطها بموقعها الجغرافي أو موقعك الحالي. يمكنك إجراء التسجيلات فقط عند تشغيل الإضافة، باستخدام [ويدجت الملاحظات الصوتية/الفيديو](../widgets/info-widgets.md#audiovideo-notes-widget) و/أو [قائمة سياق الخريطة](../map/map-context-menu.md#-audiovideo-note). يتم حفظ البيانات المستلمة تلقائيًا في [علامة تبويب الوسائط](../personal/myplaces.md#media) ضمن أماكني، حيث يمكن إدارتها ومشاركتها بسهولة.  
 
-تشكل جميع الملاحظات الصوتية والفيديو التي تم إنشاؤها طبقة التسجيل. عند تمكينها على الخريطة، فإنها تغير عرض البيانات المسجلة وهناك المزيد من الإعدادات لإدارة التسجيلات. في طبقة التسجيل، يتم وضع الملاحظات الصوتية والفيديو كنقاط اهتمام (POIs) على الخريطة، مما ينشئ سردًا للمستخدم لا يراه إلا مالك الجهاز.
+تشكل جميع الملاحظات الصوتية والفيديو التي تم إنشاؤها طبقة الوسائط. عند تمكينها على الخريطة، فإنها تغير عرض البيانات المسجلة وهناك المزيد من الإعدادات لإدارة التسجيلات. في طبقة الوسائط، يتم وضع الملاحظات الصوتية والفيديو كنقاط اهتمام (POIs) على الخريطة، مما ينشئ سردًا للمستخدم لا يراه إلا مالك الجهاز.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -37,9 +37,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## معلمات الإعداد المطلوبة {#required-setup-parameters}
 
-يتم توفير الملاحظات الصوتية/الفيديو مع إضافة الملاحظات الصوتية/الفيديو، وتتطلب الإعداد التالي:
+يتم توفير الملاحظات الصوتية/الفيديو مع إضافة الوسائط، وتتطلب الإعداد التالي:
 
-1. تمكين [إضافة الملاحظات الصوتية/الفيديو](../plugins/index.md#enable--disable) في قسم الإضافات من *القائمة الرئيسية*.  
+1. تمكين [إضافة الوسائط](../plugins/index.md#enable--disable) في قسم الإضافات من *القائمة الرئيسية*.  
 2. إضافة [ويدجت](../widgets/info-widgets.md#audiovideo-notes-widget) إلى شاشة الخريطة للاستخدام الأكثر ملاءمة.
 3. تخصيص [إعدادات التسجيل](#plugin-settings) لكل ملف شخصي، إذا لزم الأمر.  
 
@@ -50,9 +50,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,plugins_menu_group,audionotes_plugin_name,shared_string_settings"/>*  
+*<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_media,shared_string_settings"/>*  
 
-![إعدادات إضافة الصوت والفيديو صورة أندرويد](@site/static/img/plugins/audio-video-notes/settings_av_plugin.png)
+![إعدادات إضافة الصوت والفيديو صورة أندرويد](@site/static/img/plugins/audio-video-notes/settings_av_plugin.webp)
 
 </TabItem>
 
@@ -73,9 +73,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | **<Translate android="true" ids="multimedia_rec_split_title"/>** | إذا تم تمكينه، سيتم إعادة كتابة تسجيلات الفيديو القديمة تلقائيًا واستبدالها بتسجيلات فيديو جديدة إذا وصل حجم التخزين إلى الحد الأقصى للحجم.  |
 | **<Translate android="true" ids="rec_split_clip_length"/>** | يحدد هذا الحد الزمني الأعلى لمقاطع الفيديو المسجلة. هناك خيارات بنطاق من دقيقة واحدة إلى ٣٠ دقيقة.|
 | **<Translate android="true" ids="rec_split_storage_size"/>** | يحدد هذا حجم التخزين المخصص للفيديو المسجل. هناك خيارات بنطاق من ١٠٢٤ ميجابايت إلى ٦٢ جيجابايت. يتم تحديد نطاق معين من الخيارات، والخيار الافتراضي، بواسطة معلمات جهاز معين. ستذكرك رسالة نظام بوصول حجم التخزين إلى الحد المحدد. |
-| **<Translate android="true" ids="notes"/>** | يعيد هذا الخيار توجيهك إلى [الملاحظات الصوتية/الفيديو في أماكني](../personal/myplaces.md) - التخزين المركزي لجميع الملاحظات الصوتية/الفيديو التي تم إنشاؤها في التطبيق. |
-| **<Translate android="true" ids="reset_plugin_to_default"/>** | يمكنك تعيين القيم الافتراضية لجميع إعدادات الملاحظات الصوتية/الفيديو.  |
-| **<Translate android="true" ids="copy_from_other_profile"/>** | يفتح مربع حوار لتحديد ملف شخصي لنسخ تكوين تسجيل الملاحظات الصوتية/الفيديو منه، وتعيينه للملف الشخصي الحالي. |
+| **<Translate android="true" ids="shared_string_media"/>** | يفتح [علامة تبويب الوسائط](../personal/myplaces.md#media) في أماكني، وهي التخزين المركزي لجميع الصور ومقاطع الفيديو والملاحظات الصوتية في التطبيق. |
+| **<Translate android="true" ids="reset_plugin_to_default"/>** | يمكنك تعيين القيم الافتراضية لجميع إعدادات إضافة الوسائط.  |
+| **<Translate android="true" ids="copy_from_other_profile"/>** | يفتح مربع حوار لتحديد ملف شخصي لنسخ إعدادات إضافة الوسائط منه، وتعيينها للملف الشخصي الحالي. |
 
 
 ## إنشاء ملاحظة واحدة {#create-a-single-note}
@@ -147,8 +147,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 من الممكن إيقاف التسجيل بنقرة على ويدجت <Translate android="true" ids="map_widget_av_notes"/>، بغض النظر عما إذا كانت قائمة السياق أو الويدجت هي التي بدأت التسجيل. بالنسبة *لملاحظة الصورة*، تظهر وظيفة الكاميرا، ويمكنك التقاط صورة، وعرض النتيجة، وقبولها وحفظها، أو التقاط صورة جديدة.
 
-:::info note
-تلقائيًا، يتم حفظ جميع سجلات الصور والصوت والفيديو في: علامة تبويب <Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>. يتم حفظ كل ملاحظة أيضًا كمفضلة في مجلد **media**. راجع [ملاحظات الصوت/الفيديو كمفضلات](#av-notes-as-favorites).
+:::info ملاحظة
+تلقائيًا، يتم حفظ جميع سجلات الصور والصوت والفيديو في: علامة تبويب <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>. يتم حفظ كل ملاحظة أيضًا كمفضلة في مجلد **media**. راجع [الملاحظات كمفضلات](#notes-as-favorites).
 :::
 
 
@@ -171,15 +171,15 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![قائمة أماكني لإضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu.png)
+![قائمة أماكني لإضافة الصوت والفيديو](@site/static/img/personal/my_places_media_android.webp)
 
 </TabItem>
 
 </Tabs>
 
-[أماكني](../personal/myplaces.md) هو مستودع مركزي لجميع ملاحظاتك. يسمح لك بعرض جميع ملاحظاتك في قائمة مرتبة، وعرض ملاحظة معينة على الخريطة، وإدارة قائمة ملاحظاتك بأكملها.
+[أماكني](../personal/myplaces.md) هو مستودع مركزي لجميع ملاحظاتك. تسمح لك علامة تبويب الوسائط بعرض جميع ملاحظاتك في قائمة مرتبة أو شبكة، وعرض ملاحظة معينة على الخريطة، وإدارة قائمة ملاحظاتك بأكملها. للحصول على وصف كامل لعلامة التبويب، راجع [أماكني](../personal/myplaces.md#media).
 
 
 ### الإظهار على الخريطة {#show-on-the-map}
@@ -194,7 +194,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>
 
-لإظهار ملاحظة معينة على الخريطة، استخدم قائمة الملاحظات في أماكني، وابحث عن الملاحظة المطلوبة، وانقر عليها. نتيجة لذلك، تظهر الخريطة، وتبرز موقع الملاحظة، وتفتح قائمة السياق. من الممكن التعامل مع الملاحظة عن طريق تحديد الخيارات في قائمة السياق.
+لإظهار ملاحظة معينة على الخريطة، ابحث عنها في علامة تبويب الوسائط ضمن أماكني، وانقر على **⋮** بجانبها، وحدد **<Translate android="true" ids="shared_string_show_on_map"/>**. نتيجة لذلك، تظهر الخريطة، وتبرز موقع الملاحظة، وتفتح قائمة السياق. من الممكن التعامل مع الملاحظة عن طريق تحديد الخيارات في قائمة السياق.
 
 
 ### تشغيل {#play}
@@ -203,17 +203,16 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![قائمة سياق إضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png)  
-![إجراءات قائمة أماكني لإضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![قائمة سياق إضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png) ![إجراءات قائمة أماكني لإضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-لتشغيل ملاحظة، استخدم الخيار المعني في [قائمة السياق](../map/map-context-menu#overview) المفتوحة للملاحظة:
+لتشغيل ملاحظة، استخدم أحد الخيارات التالية:
 
-- على الخريطة؛
-- في أماكني.
+- خيار **<Translate android="true" ids="recording_context_menu_play"/>** في [قائمة السياق](../map/map-context-menu#overview) الخاصة بالملاحظة على الخريطة؛
+- النقر على الملاحظة في علامة تبويب الوسائط ضمن أماكني. تُفتح في عارض بملء الشاشة ويبدأ تشغيلها.
 
 يوفر قسم [التفاصيل](../map/map-context-menu#details) المزيد من البيانات حول الملاحظات، مثل خطوط الطول والعرض، وتاريخ ووقت الملاحظة، والصور.
 
@@ -224,19 +223,21 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![إجراءات قائمة أماكني لإضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![إجراءات قائمة أماكني لإضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-لإدارة ملاحظة في أماكني، انقر على النقاط الثلاث الرأسية للملاحظة في القائمة، وستظهر الخيارات المتاحة، على النحو التالي:
+لإدارة ملاحظة في علامة تبويب الوسائط ضمن أماكني، انقر على **⋮** بجانب الملاحظة في القائمة، وستظهر الخيارات المتاحة، على النحو التالي:
 
-- **<Translate android="true" ids="recording_context_menu_play"/>** / **<Translate android="true" ids="watch"/>**. افتح واعرض الفيديو المحدد أو قم بتشغيل الملاحظة الصوتية.
+- **<Translate android="true" ids="shared_string_view"/>**. يفتح الملاحظة في عارض بملء الشاشة. يبدأ تشغيل الصوت.
 - **<Translate android="true" ids="shared_string_share"/>**. شارك الملاحظة المحددة بسهولة مع الآخرين عبر منصات مختلفة.
 - **<Translate android="true" ids="shared_string_show_on_map"/>**. يعرض الموقع الدقيق وقائمة السياق للملاحظة على الخريطة.
-- **<Translate android="true" ids="shared_string_rename"/>**. غير اسم الملاحظة لتسهيل التعرف عليها.
-- **<Translate android="true" ids="shared_string_delete"/>**. يزيل الملاحظات بشكل دائم من التطبيق.
+- **<Translate android="true" ids="shared_string_rename"/>**. غير اسم الملاحظة لتسهيل التعرف عليها. يُضاف الاسم الجديد قبل الجزء المُنشأ من اسم الملف، بحيث تحتفظ الملاحظة بتاريخها ووقتها وموقعها.
+- **<Translate android="true" ids="shared_string_delete"/>**. يزيل الملاحظات بشكل دائم من الجهاز.
+
+لمعرفة جميع خيارات القائمة، راجع [أماكني](../personal/myplaces.md#media).
 
 
 ## ويدجت التسجيل {#recording-widget}
@@ -245,7 +246,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![الويدجت](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![الويدجت](@site/static/img/plugins/audio-video-notes/widget.png) 
+![الويدجت](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![الويدجت](@site/static/img/plugins/audio-video-notes/widget.webp) 
 
 </TabItem>
 
@@ -292,33 +293,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![ثلاثة إجراءات في قائمة أماكني لإضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.png)
+![ثلاثة إجراءات في قائمة أماكني لإضافة الصوت والفيديو](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-يمكن استخدام الخيارات الموجودة في الشريط السفلي لإدارة قائمة الملاحظات في قائمة [أماكني](../personal/myplaces.md#audiovideo-notes).
-
-
-### المشاركة مع نقاط طريق GPX {#share-with-gpx-waypoints}
-
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
-
-![مشاركة](@site/static/img/plugins/audio-video-notes/my_places_a-v_share_gpx.png)
-
-</TabItem>
-
-</Tabs>
-
-يمكنك مشاركة جميع الملاحظات بما في ذلك [GPX](../plugins/audio-video-notes.md#waypoints-created-from-notes) الذي يحتوي على ملاحظات محددة كنقاط طريق على شاشة [أماكني](../personal/myplaces.md#audiovideo-notes) عن طريق النقر على زر المشاركة في القائمة السفلية. سيظهر مربع اختيار بجوار كل ملاحظة لتحديد ملاحظات معينة. يوجد مربعا اختيار فوق الملاحظات: *ملاحظات صوتية/فيديو حسب التاريخ* لتحديد جميع الملاحظات ومربع اختيار *المواقع*. يسمح لك مربع اختيار *المواقع* بإضافة ملف GPX منفصل مع الإحداثيات والبيانات.  
-
-تحتوي كل ملاحظة على وقت إنشائها، وكمية البيانات، وإذا كانت تسجيلاً، فوقت التسجيل، وبيانات الموقع، ويمكنك إضافة بيانات GPX.  
-تنسيقات الملفات المدعومة: صوت - **3gp**، فيديو - **mp4**، صورة -**jpg**.
+لإدارة عدة ملاحظات دفعة واحدة في علامة تبويب الوسائط ضمن [أماكني](../personal/myplaces.md#media)، انقر نقرًا طويلاً على ملاحظة للدخول في وضع التحديد. حدد الملاحظات أو انقر على **<Translate android="true" ids="shared_string_select_all"/>**، ثم انقر على **⋮** واختر **<Translate android="true" ids="shared_string_share"/>** أو **<Translate android="true" ids="shared_string_delete"/>**.
 
 
 ### إظهار الكل على الخريطة {#show-all-on-the-map}
@@ -327,9 +308,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+*<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
-![إظهار الملاحظات على الخريطة](@site/static/img/plugins/audio-video-notes/recording_layer.png)
+![إظهار الملاحظات على الخريطة](@site/static/img/plugins/audio-video-notes/media_layer.webp)
 
 </TabItem>
 
@@ -337,14 +318,14 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 يمكن للملاحظات المعروضة على الخريطة أن تحكي قصتك، أين رأيت علامات، أي باب كنت بحاجة لفتحه، أين المخرج، المسار الأمثل، والمزيد. يمكنك إظهار الملاحظات [واحدة تلو الأخرى](#show-on-the-map) أو كلها مرة واحدة.
 
-استخدم طبقة خريطة [التسجيل](../map/point-layers-on-map#-audio--video-points-android) لإظهار أو إخفاء جميع الملاحظات. إذا قمت بتشغيلها في قائمة [تكوين الخريطة](../map/configure-map-menu)، فإن طبقة التسجيل تعرض جميع الملاحظات على الخريطة.
+استخدم طبقة خريطة [الوسائط](../map/point-layers-on-map#-media-points-android) لإظهار أو إخفاء جميع الملاحظات. إذا قمت بتشغيلها في قائمة [تكوين الخريطة](../map/configure-map-menu)، فإن طبقة الوسائط تعرض جميع الملاحظات على الخريطة.
 
-![لا توجد ملاحظات على الخريطة](@site/static/img/plugins/audio-video-notes/no_notes_on_map.png) ![الملاحظات على الخريطة](@site/static/img/plugins/audio-video-notes/notes_on_map.png)
+![لا توجد ملاحظات على الخريطة](@site/static/img/plugins/audio-video-notes/no_notes_on_map.webp) ![الملاحظات على الخريطة](@site/static/img/plugins/audio-video-notes/notes_on_map.webp)
 
 
-## ملاحظات الصوت/الفيديو كمفضلات {#av-notes-as-favorites}
+## الملاحظات كمفضلات {#notes-as-favorites}
 
-ترتبط ملاحظات الصوت والفيديو والصور بالمفضلات. تحتوي كل ملاحظة على نقطة مفضلة مطابقة في مجلد **media** ضمن *أماكني → المفضلات*، موضوعة في موقع الملاحظة ومسماة حسب نوع الملاحظة ووقت إنشائها، على سبيل المثال *Photo Oct 1, 2026 09:45*. يتم إرفاق ملف الملاحظة بهذه المفضلة ويظهر في [بطاقة الوسائط](../personal/favorites.md#media) الخاصة بها. تظل الملاحظة نفسها متاحة أيضًا في علامة تبويب *ملاحظات الصوت/الفيديو*.
+ترتبط ملاحظات الصوت والفيديو والصور بالمفضلات. تحتوي كل ملاحظة على نقطة مفضلة مطابقة في مجلد **media** ضمن *أماكني → المفضلات*، موضوعة في موقع الملاحظة ومسماة حسب نوع الملاحظة ووقت إنشائها، على سبيل المثال *Photo Oct 1, 2026 09:45*. يتم إرفاق ملف الملاحظة بهذه المفضلة ويظهر في [بطاقة الوسائط](../personal/favorites.md#media) الخاصة بها. تظل الملاحظة نفسها متاحة أيضًا في علامة تبويب [الوسائط](../personal/myplaces.md#media).
 
 - عند تحديث OsmAnd إلى الإصدار 5.4 من إصدار سابق، يتم إنشاء مفضلة تلقائيًا لكل ملاحظة موجودة.
 - تُضاف الملاحظات الجديدة المسجلة باستخدام الويدجت أو قائمة سياق الخريطة تلقائيًا إلى مجلد **media**.
@@ -356,8 +337,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![الملاحظات ونقاط الطريق على الخريطة](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png)  
-![نقاط الطريق على المسار](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
+![الملاحظات ونقاط الطريق على الخريطة](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png) ![نقاط الطريق على المسار](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
 
 </TabItem>
 
@@ -395,7 +375,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
     - حدد المسار الذي تنوي إضافة نقطة طريق إليه.
     - يفتح مربع حوار *<Translate android="true" ids="quick_action_add_gpx"/>*، ويسمح لك بتعيين بعض الخصائص، مثل اسم نقطة الطريق، وأيقونة، ولون، وغيرها. بمجرد الانتهاء، انقر على **حفظ**.
 
-:::info note
+:::info ملاحظة
 يمكنك تحديد أسماء لكل نقطة طريق تم إنشاؤها يدويًا.
 :::
 
@@ -404,18 +384,18 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 - تتوفر نقطة الطريق للعرض كنقطة طريق على الخريطة وفي قائمة [نقاط الطريق لمسار معين](../map/tracks/track-context-menu.md#points--waypoints). لا يؤدي حذف نقطة الطريق إلى حذف الملاحظة الصوتية/الفيديو/الصورة المقابلة.
 
-- تتوفر ملاحظة صوتية أو فيديو أو صورة للعرض على الخريطة وفي قائمة الملاحظات الصوتية/الفيديو في [أماكني](../plugins/audio-video-notes#view-in-my-places). لا يؤدي حذف الملاحظة الصوتية أو الفيديو أو الصورة إلى حذف نقطة الطريق المقابلة.
+- تتوفر ملاحظة صوتية أو فيديو أو صورة للعرض على الخريطة وفي [علامة تبويب الوسائط](../personal/myplaces.md#media) ضمن أماكني. لا يؤدي حذف الملاحظة الصوتية أو الفيديو أو الصورة إلى حذف نقطة الطريق المقابلة.
 
 - على الخريطة، قد تكون نقطة الطريق والملاحظة الصوتية أو الفيديو أو الصورة مرئية أو غير مرئية على الخريطة. يتم تحديد ذلك من خلال الطبقة التي يتم تبديلها حاليًا للملف الشخصي.
 
-- عندما لا يتم تبديل طبقة المسارات ولا طبقة التسجيل، يمكن عرض كل من نقاط الطريق والملاحظات عن طريق النقر عليها في أماكني. في هذه الحالة، تعرض الخريطة مواقع الملاحظة التي تم النقر عليها، أو على التوالي، مواقع جميع نقاط الطريق للمسار الذي تم النقر عليه.
+- عندما لا يتم تبديل طبقة المسارات ولا طبقة الوسائط، يمكن عرض كل من نقاط الطريق والملاحظات عن طريق النقر عليها في أماكني. في هذه الحالة، تعرض الخريطة مواقع الملاحظة التي تم النقر عليها، أو على التوالي، مواقع جميع نقاط الطريق للمسار الذي تم النقر عليه.
 
 | مرئي | الطبقة المفعلة |
 | --- | --- |
 | نقاط الطريق فقط | طبقة المسارات |
-| نقاط الطريق والملاحظات | طبقة المسارات والتسجيل |
-| الملاحظات فقط | طبقة التسجيل |
-| لا شيء | لا طبقة المسارات ولا طبقة التسجيل. |
+| نقاط الطريق والملاحظات | طبقة المسارات والوسائط |
+| الملاحظات فقط | طبقة الوسائط |
+| لا شيء | لا طبقة المسارات ولا طبقة الوسائط. |
 
 
 ### ملف GPX مع نقاط الطريق {#gpx-file-with-waypoints}
@@ -429,7 +409,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### تفاصيل اسم الملف {#file-name-details}
 
-تنشئ إضافة <Translate android="true" ids="audionotes_plugin_name"/> ملفات صوت/فيديو/صورة باستخدام النمط `Type_YYYY-MM-DD_HH-mm-ss_location.ext`، على سبيل المثال `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. يحتوي جزء `location` على خط العرض وخط الطول للملاحظة، ويتم ترميزه وفقًا لمواصفات [الرابط القصير](https://wiki.openstreetmap.org/wiki/Shortlink).
+تنشئ إضافة <Translate android="true" ids="shared_string_media"/> ملفات صوت/فيديو/صورة باستخدام النمط `Type_YYYY-MM-DD_HH-mm-ss_location.ext`، على سبيل المثال `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. يحتوي جزء `location` على خط العرض وخط الطول للملاحظة، ويتم ترميزه وفقًا لمواصفات [الرابط القصير](https://wiki.openstreetmap.org/wiki/Shortlink).
 
 
 ### التصدير إلى JOSM {#export-to-josm}

@@ -1,5 +1,5 @@
 ---
-source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
+source-hash: e3185cc0dd7a30911f8f99336c4333d0222988a1572d29d70c27254a410a0ffa
 sidebar_position: 4
 ---
 
@@ -39,7 +39,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **إضافة Panoramax** الجديدة مع صور على مستوى الشارع كطبقة خريطة، مع التصفية حسب المساهم والتاريخ والنوع.
 - **[ظلال الشمس](https://osmand.net/docs/user/plugins/topography#sun-position)** الواقعية التي تلقيها المباني ثلاثية الأبعاد والتضاريس، و**[ظلال التضاريس](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** القابلة للتعديل للتضاريس ثلاثية الأبعاد.
 - مكتبة وسائط في **[أماكني](https://osmand.net/docs/user/personal/myplaces)** تجمع صورك ومقاطع الفيديو والملاحظات الصوتية في مكان واحد.
-- خطوط متقطعة ومنقطة في **[مظهر المسار](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**، ومتاحة أيضًا كمظهر افتراضي للمجلد.
+- خطوط متقطعة ومنقطة في **[مظهر المسار](https://osmand.net/docs/user/map/tracks/appearance#line-style)**، ومتاحة أيضًا كمظهر افتراضي للمجلد.
 - إعدادات جديدة لسرعة السفر مع نطاق سرعة لحساب المسار ووقت وصول يعتمد على سرعتك الفعلية في **[معلمات المركبة](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
 - **[إجراء سريع](https://osmand.net/docs/user/widgets/quick-action#my-places)** جديد لإظهار مسار واحد أو عدة مسارات أو إخفائها بنقرة واحدة.
 - يمكن لتسميات **[خطوط الكنتور](https://osmand.net/docs/user/plugins/topography#contour-lines)** أن تتجه نحو الأعلى، كما في الخرائط الطبوغرافية الورقية.

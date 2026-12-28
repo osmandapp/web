@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title:  الفلك
 unlistead: true
@@ -329,7 +329,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. ينتقل بين عرض مسار سماوي (2D)، الذي يعرض السماء كقبة مُسقطة مع مسارات الأجسام، وعرض سماء على شكل كرة أرضية (3D) يمثل الكرة السماوية.
 - **<Translate android="true" ids="shared_string_map"/>**. يمكّن عرض خريطة أرض إضافية تُعرض أسفل خريطة النجوم، مما يسمح لك بربط الأجسام السماوية بمحيطك الجغرافي الحقيقي.
-- **<Translate android="true" ids="red_filter"/>**. يطبق مرشح لون أحمر على الشاشة بأكملها لتقليل التلوث الضوئي والحفاظ على الرؤية الليلية أثناء الملاحظات في السماء المظلمة.
+- **<Translate android="true" ids="red_filter"/>**. يطبق مرشح لون أحمر على الشاشة بأكملها لتقليل التلوث الضوئي والحفاظ على الرؤية الليلية أثناء الملاحظات في السماء المظلمة. على أندرويد، يتم إخفاء شريط الحالة وشريط التنقل أثناء تشغيل المرشح، باستثناء شاشة البحث. اسحب من حافة الشاشة لإظهارهما للحظة.
 
 ### الأجسام المرئية {#visible-objects}
 

@@ -3,7 +3,7 @@ slug: osmand-ios-5-5-released
 title: OsmAnd 5.5 (iOS)
 authors: eugene
 tags: [release, ios]
-unlisted: true
+image: ./img/5-5-preview.webp
 ---
 
 import Tabs from '@theme/Tabs';
@@ -19,22 +19,26 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 OsmAnd 5.5 has reached iPhone, iPad, and CarPlay, and the update is already waiting for you in the App Store.
 
-This update makes CarPlay free for everyone and gives it new settings, and the free version now includes all maps of one region. It also brings EPSG coordinate systems, separate widget layouts for Portrait and Landscape, appearance settings for widget panels, and many other improvements and bug fixes.
+This update makes CarPlay free for everyone and gives it new settings, and the free version now includes all maps of one region. It also brings a redesigned Search, EPSG coordinate systems, separate widget layouts for Portrait and Landscape, appearance settings for widget panels, and many other improvements and bug fixes.
 
 
 [🔄 **Update Now**](https://itunes.apple.com/us/app/osmand-maps-travel-navigate/id934850257)
+
+![OsmAnd 5.5 for iOS](./img/5-5-preview.webp)
 
 {/*truncate*/}
 
 ## What's new
 
 
-- [CarPlay updates](#carplay-updates): free for everyone, map orientation, Home in one tap, and frame rate limit
 - [Free version](#free-version-maps-of-one-region): all maps of one region
+- [Redesigned Search](#redesigned-search): Explore tab, sorting and search area chips, and search results on the map
 - [New coordinate formats](#new-coordinate-formats): EPSG systems, Maidenhead, and Swiss Grid
 - [Separate widget layouts](#separate-widget-layouts-for-portrait-and-landscape) for Portrait and Landscape
 - [Appearance settings for widget panels](#appearance-settings-for-widget-panels)
 - ["Keep screen on" setting](#keep-screen-on) for each profile
+- [Live Activities](#live-activities-on-the-lock-screen) on the Lock Screen and in the Dynamic Island
+- [CarPlay updates](#carplay-updates): free for everyone, map orientation, Home in one tap, and frame rate limit
 - [Contour line labels face uphill](#contour-line-labels-face-uphill)
 - [Full appearance settings](#full-appearance-settings-for-several-favorites) for several Favorites at once
 - [Intermediate destinations in route details](#intermediate-destinations-in-route-details)
@@ -44,20 +48,25 @@ This update makes CarPlay free for everyone and gives it new settings, and the f
 - [Bug fixes](#bug-fixes).
 
 
-## CarPlay updates
-
-[**CarPlay**](https://osmand.net/docs/user/navigation/car-play) is free for everyone, with no purchase or subscription needed. It also gets three practical changes:
-
-* **Map orientation** is now available in [CarPlay Settings](https://osmand.net/docs/user/navigation/car-play#settings). It shares the profile setting with the phone, so a change in one place applies in both.
-* **Home** sits at the top of Favorites in the Navigation menu, and one tap builds the route home.
-* A new option **limits the map frame rate**, which keeps CarPlay responsive on head units that slow down when the map moves constantly.
-
-
 ## Free version: maps of one region
 
 The [**free version**](https://osmand.net/docs/user/purchases/ios#free-and-paid-features) of OsmAnd includes all maps of one region instead of a limited number of downloads. A region is a country, or a state in the USA, Canada, Russia, Brazil, India, China, and Australia. The first map you download sets your free region, and other maps of the same region download without limits. Updates of the maps you already have are always free.
 
 To download a map from another region, you can replace your free region: the maps of the previous region are deleted, while the world map and plugin maps such as contour lines and Wikipedia stay. When a replacement isn't available, OsmAnd asks for your email or offers **Maps+** with maps of all regions. If you already use the free version, your free region is set by your current location or by the region with the most map data, and everything you have downloaded stays.
+
+## Redesigned Search
+
+[**Search**](https://osmand.net/docs/user/search/search-all) has a new look and opens as a side panel, so you can move and zoom the map while you search.
+
+* **Explore tab.** The History tab becomes [**Explore**](https://osmand.net/docs/user/search/search-history) with two sections: **Popular places nearby** and **History**. *Show all* opens the full list of popular places, where you can search by name and sort by relevance or distance. *View all* opens your full history with sorting, a search or navigation filter, and category chips.
+* **Sorting and search area.** Chips above the results sort them by **Relevance** or **Nearest**, let you choose whether to search around the map center or near you, and narrow the list to the POI types you need.
+* **Results on the map.** *Show on map* marks the found places on the map, and the **List** button opens them as a list over the map.
+* **POI filters.** The [filter screen](https://osmand.net/docs/user/search/search-poi#types-of-filters) shows how many places nearby have each value and lists the most common values first.
+* **Address tab.** [Address search](https://osmand.net/docs/user/search/search-address) has a new layout with **Nearest cities**, and **Postcode search** now finds postcodes and lists their streets.
+
+|| |
+|:--------|:---------|
+|![Explore Mode iOS](@site/static/img/search/history_search_new_ios.webp)| ![Popular places nearby iOS](@site/static/img/search/popular_places_ios.webp) |
 
 
 ## New coordinate formats
@@ -108,6 +117,27 @@ The new [**Keep screen on**](https://osmand.net/docs/user/personal/profiles#appe
 ![Keep Screen On](./img/keep-screen-on.webp)
 
 
+## Live Activities on the Lock Screen
+
+OsmAnd now shows **Live Activities** on the Lock Screen and in the Dynamic Island, so you can follow your trip without unlocking the iPhone.
+
+* [**Navigation**](https://osmand.net/docs/user/navigation/guidance/voice-navigation?current-os=ios#text-notifications) shows the next turn and the distance to it, your speed, and the remaining distance, time, and arrival time.
+* [**Trip recording**](https://osmand.net/docs/user/plugins/trip-recording?current-os=ios#notifications) shows the recording status with speed, distance, duration, and uphill and downhill.
+
+The **Live Activity** switch is on by default and is set for each profile in *Navigation settings* and in the [Trip recording settings](https://osmand.net/docs/user/plugins/trip-recording?current-os=ios#recording-settings). Live Activities need iOS 16.2 or later.
+
+![Live Activities on the Lock Screen](./img/live_activities_ios.webp)
+
+
+## CarPlay updates
+
+[**CarPlay**](https://osmand.net/docs/user/navigation/car-play) is free for everyone, with no purchase or subscription needed. It also gets three practical changes:
+
+* **Map orientation** is now available in [CarPlay Settings](https://osmand.net/docs/user/navigation/car-play#settings). It shares the profile setting with the phone, so a change in one place applies in both.
+* **Home** sits at the top of Favorites in the Navigation menu, and one tap builds the route home.
+* CarPlay now **limits the map frame rate**, which keeps it responsive on head units that slow down when the map moves constantly.
+
+
 ## Contour line labels face uphill
 
 [**Contour lines**](https://osmand.net/docs/user/plugins/topography#contour-lines) get a new **Label direction** setting. **Upright** keeps the numbers easy to read, while **Uphill** turns them the way paper topographic maps do: the top of each height number faces higher ground, and the short ticks on the lines point downhill.
@@ -119,7 +149,7 @@ The new [**Keep screen on**](https://osmand.net/docs/user/personal/profiles#appe
 
 ## Full appearance settings for several Favorites
 
-When you select several Favorites and choose [**Change appearance**](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete), you get the same settings as in a folder's default appearance, not only the color.
+When you select several Favorites and choose [**Change appearance**](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete), you get the same settings as in a folder's default appearance, not only the color. The [**Add Favorite and Add Waypoint**](https://osmand.net/docs/user/widgets/quick-action#my-places) quick actions now let you preset color, icon, and shape as well, and these settings take priority over the folder's default appearance.
 
 
 ## Intermediate destinations in route details
@@ -138,7 +168,7 @@ When you select several Favorites and choose [**Change appearance**](https://osm
 
 ## Holidays in opening hours
 
-[**Opening hours**](https://osmand.net/docs/user/map/map-context-menu#object-info) in the object information now show public holidays and school holidays in the app language instead of short OpenStreetMap codes such as *PH* and *SH*. Days when the place doesn't work are marked as *closed*.
+[**Opening hours**](https://osmand.net/docs/user/map/map-context-menu#object-info) in the object information now show public holidays and school holidays in the app language instead of short OpenStreetMap codes such as *PH* and *SH*. Days when the place is closed are marked as *closed*.
 
 
 ## Other updates and improvements

@@ -1,5 +1,5 @@
 ---
-source-hash: 02488ffc13aed2fc0d33253f071c8dbb2d3bc8a182a496a94f4a68885929b5dd
+source-hash: 560896a055e4a174d8a5e70c8e45a29ab6c2fad5c3a5fc094fb0b235b624583e
 sidebar_position: 2
 title:  تنزيل الخرائط
 ---
@@ -161,7 +161,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![وظيفة البحث لتنزيل الخريطة أندرويد](@site/static/img/settings/search_download_map_3_andr.png) ![وظيفة البحث لتنزيل الخريطة أندرويد](@site/static/img/settings/search_download_map_4_andr.png)
+![وظيفة البحث لتنزيل الخريطة أندرويد](@site/static/img/settings/search_download_map_3_andr.webp) ![وظيفة البحث لتنزيل الخريطة أندرويد](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -175,7 +175,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 يجعل البحث العثور على خريطة أو منطقة محددة سهلاً، مما يوفر طريقة مريحة وسريعة لتنزيل البيانات التي تحتاجها. يمكنك العثور على الخريطة وتنزيلها باستخدام [وظيفة البحث](../search/index.md).
 
-- ابدأ البحث بإدخال اسم بلد أو منطقة في حقل البحث. ثم اختر الخريطة المطلوبة من القائمة التي تظهر.
+- ابدأ البحث بإدخال اسم بلد أو منطقة أو مدينة في حقل البحث. ثم اختر الخريطة المطلوبة من القائمة التي تظهر.
+- تُقسَّم النتائج إلى *<Translate android="true" ids="regions"/>* و*<Translate android="true" ids="shared_string_maps"/>*. يعرض السطر الثاني من النتيجة البلد الذي تنتمي إليه.
+- عند البحث عن مدينة، تعرض النتائج الخريطة التي تغطيها. على سبيل المثال، يعثر `Amsterdam` على خريطة *شمال هولندا*. يُعرض اسم المدينة فوق اسم الخريطة.
 - تُعرض الخرائط المتاحة للتنزيل باللون الرمادي مع أيقونة تنزيل، والخرائط المحملة لها لون أخضر وزر قائمة.
-- انقر على اسم النتيجة المطلوبة وسيفتح قائمة خرائط المنطقة بالكامل.
+- انقر على منطقة لفتح قائمة خرائطها.
 - اختر [أنواع الخرائط](../personal/maps-resources.md#map-types): *الخريطة القياسية، الخريطة الطرق فقط، خطوط الارتفاع، ويكيبيديا*.

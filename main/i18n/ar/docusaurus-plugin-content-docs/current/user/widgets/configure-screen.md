@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title: تهيئة الشاشة
 ---
@@ -615,6 +615,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **<Translate ios="true" ids="copy_from_portrait_layout"/>** – متاح في علامة التبويب الأفقي. ينسخ قائمة أدوات اللوحة من التخطيط العمودي.
 
 يتم نسخ قائمة الأدوات فقط، ويتم تطبيق العملية داخل نفس الملف الشخصي.
+
+على iPhone Duo، يحدد الإعداد **<Translate ios="true" ids="unfolded_screen"/>** في *<Translate ios="true" ids="layer_map_appearance"/>* ما إذا كان يتم استخدام تخطيط **<Translate ios="true" ids="map_orientation_portrait"/>** أو **<Translate ios="true" ids="map_orientation_landscape"/>** عندما يكون الجهاز مفتوحًا. يُحفظ هذا الإعداد بشكل منفصل لكل ملف شخصي. عندما يكون الجهاز مطويًا، يتبع التخطيط اتجاه الشاشة كالمعتاد.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – يُستخدم التخطيط العمودي دائمًا على الشاشة المفتوحة.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – يُستخدم التخطيط الأفقي عند حمل الجهاز بشكل قائم، والتخطيط العمودي عند حمله بشكل جانبي.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – يُستخدم التخطيط العمودي عند حمل الجهاز بشكل قائم، والتخطيط الأفقي عند حمله بشكل جانبي.
+- **<Translate ios="true" ids="shared_string_always"/>** – يُستخدم التخطيط الأفقي دائمًا على الشاشة المفتوحة. هذا الخيار محدد افتراضيًا.
 
 </TabItem>
 

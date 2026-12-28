@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -53,6 +53,7 @@ GPX (تنسيق تبادل GPS) هو معيار قائم على XML شائع ا�
 |:----------------------------------------|:---------|
 | `<color>` | - يحدد لون خط المسار على الخريطة. <br/> - *نص:* رمز لون HEX `#RRGGBB` أو `#AARRGGBB` |
 | `<width>` | - يحدد عرض خط المسار. <br/> - *نص:* `“thin”`، `“medium"`، `“bold”` (يتم تعريفه بواسطة السمة `“currentTrackWidth”`)، أو عدد صحيح (١-٢٤) |
+| `<line_style>`                            | - يحدد نمط خط المسار (Android فقط). <br/> - *نص:* `"solid"` (افتراضي)، `"dashed"`، `"dotted"` |
 | `<show_arrows>` | - يمكّن أو يعطّل أسهم الاتجاه على طول المسار. <br/> - *منطقي:* `"true"` / `"false"` |
 | `<show_start_finish>` | - يظهر أو يخفي علامات بداية ونهاية المسار. <br/> - *منطقي:* `"true"` / `"false"` |
 | `<split_type>` | - يحدد نوع تقسيم المسار. <br/> - *نص:* `"no_split"`، `"distance"`، `"time"` |

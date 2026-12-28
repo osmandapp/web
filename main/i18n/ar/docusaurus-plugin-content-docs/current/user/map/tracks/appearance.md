@@ -1,5 +1,5 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
 title: مظهر المسار
 ---
@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## نظرة عامة {#overview}
 
-تتيح ميزة **مظهر المسار** للمستخدمين تخصيص كيفية عرض المسارات على الخريطة. يتضمن ذلك ضبط اللون والعرض ومؤشرات الاتجاه والعناصر المرئية الأخرى. يساعد تخصيص مظهر المسار على التمييز بين المسارات المتعددة، وإبراز مسارات محددة، وتحسين قابلية قراءة الخريطة.
+تتيح ميزة **مظهر المسار** للمستخدمين تخصيص كيفية عرض المسارات على الخريطة. يتضمن ذلك ضبط اللون والعرض ونمط الخط (أندرويد فقط) ومؤشرات الاتجاه والعناصر المرئية الأخرى. يساعد تخصيص مظهر المسار على التمييز بين المسارات المتعددة، وإبراز مسارات محددة، وتحسين قابلية قراءة الخريطة.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -51,7 +51,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### اللون {#color}
 
-:::tip purchases
+:::tip المشتريات
 بعض الإعدادات لا يمكنك استخدامها إلا مع *OsmAnd Pro*. <a href="https://osmand.net/docs/user/purchases/android#free-and-paid-features">Android</a> و <a href="https://osmand.net/docs/user/purchases/ios#free-and-paid-features">iOS</a> المجانية والمدفوعة.
 :::
 
@@ -101,7 +101,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **<Translate android="true" ids="gradient_range_type_relative"/>** — تتوسع الألوان تلقائيًا بناءً على القيم الدنيا والمتوسطة والقصوى للمسار.
 - **<Translate android="true" ids="gradient_range_type_fixed"/>** — يتم تعيين الألوان إلى أرقام مطلقة محددة (على سبيل المثال، ٥٠ كم/ساعة). يمكن تعديل القيم يدويًا. تتبع الوحدات [إعدادات النظام](../../personal/profiles.md#units--formats). لا يعاد توسيع التدرج تلقائيًا عند تطبيقه على مسارات مختلفة.
 
-:::info Pro feature
+:::info ميزة Pro
 إنشاء لوحات مخصصة هو ميزة مدفوعة في [**OsmAnd Pro**](../../purchases/index.md) <ProFeature />.
 :::
 
@@ -137,6 +137,25 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **عرض مخصص**: قابل للتعديل من 1 إلى 24 بكسل باستخدام شريط تمرير.
 
 - **العرض المعتمد على الملف الشخصي**: يمكن ضبطه عبر *إعدادات الملاحة ← [تخصيص خط المسار](../../navigation/guidance/navigation-settings.md#customize-route-line)*.
+
+
+### نمط الخط {#line-style}
+
+<InfoAndroidOnly />
+
+![مظهر المسار نمط الخط أندرويد](@site/static/img/map/line_style_map.webp) ![مظهر المسار نمط الخط أندرويد](@site/static/img/map/line_style_andr.webp)  
+
+يحدد نمط الخط كيفية رسم خط المسار على الخريطة.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — خط متصل. يُستخدم افتراضيًا.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — خط مكوّن من شُرط.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — خط مكوّن من نقاط.
+
+يتكيف طول الشُّرط والنقاط مع عرض المسار المحدد. يُحفظ نمط الخط المحدد في ملف GPX، لذا يحتفظ المسار به بعد مشاركته أو استيراده.
+
+يتوفر *<Translate android="true" ids="gpx_line_style"/>* أيضًا عند [تغيير مظهر مسارات متعددة](#change-appearance-for-multiple-tracks) وفي *<Translate android="true" ids="default_appearance"/>* الخاص بالمجلد.
+
+**ملاحظة:** يتوفر *<Translate android="true" ids="gpx_line_style_dashed"/>* و *<Translate android="true" ids="gpx_line_style_dotted"/>* فقط لمسار بلون صلب وبدون تصور [المسار ثلاثي الأبعاد](#3d-track). عند تلوين المسار حسب البيانات (مثل السرعة أو الارتفاع أو الميل) أو عند تفعيل المسار ثلاثي الأبعاد، يُرسم المسار كخط متصل. بعد العودة إلى لون صلب أو إيقاف المسار ثلاثي الأبعاد، يُطبق نمط الخط المحدد مرة أخرى. أثناء تطبيق *<Translate android="true" ids="gpx_line_style_dashed"/>* أو *<Translate android="true" ids="gpx_line_style_dotted"/>*، تتوفر الألوان الصلبة فقط في قائمة *اللون*.
 
 
 ### الفاصل الزمني للتقسيم {#split-interval}
@@ -182,7 +201,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## مسار ثلاثي الأبعاد {#3d-track}
 
-:::tip Purchase
+:::tip الشراء
 تصور المسار ثلاثي الأبعاد هو [ميزة مدفوعة](../../purchases/index.md).  
 :::
 
@@ -253,7 +272,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![المظهر في أندرويد](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![المظهر في أندرويد](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![المظهر في أندرويد](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![المظهر في أندرويد](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
@@ -287,6 +306,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **اللون** – طبق [تلوينًا](#color) يدويًا أو معتمدًا على البيانات.
 
 - **العرض** – اضبط [عرض خط المسار](#width) باستخدام الإعدادات المسبقة أو يدويًا.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – اضبط [نمط خط](#line-style) المسار (أندرويد فقط).  
+    الحالات: *<Translate android="true" ids="shared_string_unchanged"/>*، &nbsp;*<Translate android="true" ids="shared_string_original"/>*، &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*، &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*، &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **الفاصل الزمني للتقسيم** – [اضبط الفاصل الزمني](#split-interval) لعلامات المسافة / الوقت.  
     الحالات: *لم يتغير*، &nbsp;*أصلي*، &nbsp;*تحديد*: *الوقت* أو *المسافة*.
@@ -352,9 +374,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## مقالات ذات صلة {#related-articles}
 
-- [Map Context menu](../map-context-menu.md)
-- [Configure Map](../configure-map-menu.md)
-- [Points on the map](../point-layers-on-map.md)
-- [Tracks](../tracks/index.md)
-- [Tracks Context menu](../tracks/track-context-menu.md)
-- [Trip Recording](../../plugins/trip-recording.md)
+- [قائمة سياق الخريطة](../map-context-menu.md)
+- [تكوين الخريطة](../configure-map-menu.md)
+- [النقاط على الخريطة](../point-layers-on-map.md)
+- [المسارات](../tracks/index.md)
+- [قائمة سياق المسارات](../tracks/track-context-menu.md)
+- [تسجيل الرحلة](../../plugins/trip-recording.md)
