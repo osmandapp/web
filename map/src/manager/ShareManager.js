@@ -7,7 +7,7 @@ import {
     BLOCKED_ACCESS_TYPE,
     PENDING_ACCESS_TYPE,
 } from '../menu/share/shareConstants';
-import { getShare, getTrackKey, isSameTrack } from './track/TracksManager';
+import { getShare, getShareCacheKey, isSameTrack } from './track/TracksManager';
 
 const SHARE_FILE_INFO_ABORT_KEY = 'share-file-info';
 const sendingFileIds = new Set();
@@ -141,7 +141,7 @@ export async function changeShareTypeFile({ file, shareType, ctx }) {
         },
     });
     if (res.ok) {
-        ctx.setShareFilesCache((prev) => ({ ...prev, [getTrackKey(file)]: shareType }));
+        ctx.setShareFilesCache((prev) => ({ ...prev, [getShareCacheKey(file)]: shareType !== 'private' }));
         const text = await res.text();
         try {
             const updatedFile = JSON.parse(quickNaNfix(text));
@@ -155,6 +155,8 @@ export async function changeShareTypeFile({ file, shareType, ctx }) {
             }
         }
     }
+
+    return res.ok;
 }
 
 export async function getShareWithMe({ type }) {

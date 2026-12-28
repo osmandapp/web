@@ -14,7 +14,6 @@ import ShareType from './ShareType';
 import UserAccessList from './access/UserAccessList';
 import MenuItemWithLines from '../components/MenuItemWithLines';
 import { changeShareTypeFile, generateLink, groupUsersByAccess, updateUserRequests } from '../../manager/ShareManager';
-import { getTrackKey } from '../../manager/track/TracksManager';
 import { MAIN_URL_WITH_SLASH, SHARE_FILE_MAIN_URL } from '../../manager/GlobalManager';
 import PublicAccessList from './access/PublicAccessList';
 import PrivateAccessList from './access/PrivateAccessList';
@@ -99,12 +98,6 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
     }, [ctx.shareFile, generatedUuid]);
 
     useEffect(() => {
-        ctx.setShareFilesCache((prev) => {
-            return {
-                ...prev,
-                [getTrackKey(ctx.shareFile.mainFile)]: selectedShareType.key,
-            };
-        });
         const privateFile = ctx.shareFile && !ctx.shareFile.sharedObj;
         const publicFile = ctx.shareFile?.sharedObj?.file.publicAccess;
         const newShareType = selectedShareType.key;
@@ -112,7 +105,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
         const shouldChangeShareType =
             (privateFile && newShareType !== shareTypes.private.key) ||
             (publicFile && newShareType === shareTypes.request.key) ||
-            (!privateFile && newShareType === shareTypes.public.key);
+            (!privateFile && !publicFile && newShareType === shareTypes.public.key);
 
         if (shouldChangeShareType) {
             changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: newShareType, ctx }).then();

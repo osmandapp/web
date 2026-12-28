@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import isEmpty from 'lodash-es/isEmpty';
 import { apiGet } from '../HttpApi';
 import TracksManager, {
+    createShareFilesCache,
     getGpxFiles,
     GPX_FILE_EXT,
     INFO_FILE_EXT,
@@ -113,6 +114,7 @@ export function useInitialFilesLoad({
     setProcessingGroups,
     setVisibleTracks,
     setShareWithMeFiles,
+    setShareFilesCache,
     setTracksGroups,
     setSmartFoldersCache,
     setUpdateFiles,
@@ -145,6 +147,7 @@ export function useInitialFilesLoad({
                                 });
                                 const hasUpdateFiles = getFilesForUpdateDetails(res.uniqueFiles, setUpdateFiles);
                                 setListFiles(res);
+                                setShareFilesCache(createShareFilesCache(res));
                                 if (!hasUpdateFiles) {
                                     setSmartFoldersLoading(true);
                                     loadSmartFolders(setTracksGroups, setSmartFoldersCache)

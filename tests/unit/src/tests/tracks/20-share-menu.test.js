@@ -2,14 +2,14 @@ import { act, createElement, useState } from 'react';
 import AppContext from '@map/context/AppContext';
 import LoginContext from '@map/context/LoginContext';
 import ShareFileMenu from '@map/menu/share/ShareFileMenu';
-import { getShare } from '@map/manager/track/TracksManager';
-import { apiPost } from '@map/util/HttpApi';
+import { apiGet, apiPost } from '@map/util/HttpApi';
 import { mountRoot } from '../../util/reactRoot';
 
 const UUID = 'generated-uuid';
 const TRACK = { name: 'Shared.gpx', type: 'GPX' };
 
 const shownLink = () => document.getElementById('se-generated-link').textContent;
+const shownShareType = () => document.querySelector('[id^=se-selected-share-type]').textContent;
 
 describe('the Share menu of a track opened from the info panel', () => {
     let view;
@@ -41,11 +41,22 @@ describe('the Share menu of a track opened from the info panel', () => {
 
     afterEach(() => view.unmount());
 
-    test('the share type is remembered for a track without an id', async () => {
+    test('a track is shown as private only when the server has made it private', async () => {
+        const makePrivate = async () => {
+            await act(async () => document.getElementById('se-share-type').click());
+            await act(async () => document.getElementById('se-share-type-web:share_type_private').click());
+            const buttons = [...document.querySelectorAll('[role=dialog] button')];
+            await act(async () => buttons.find((button) => button.textContent === 'shared_string_apply').click());
+        };
         await act(async () => view.root.render(createElement(Menu)));
 
-        expect(getShare(TRACK, ctx)).toBe(true);
-        expect(getShare({ name: 'Other.gpx', type: 'GPX' }, ctx)).toBeFalsy();
+        apiGet.mockResolvedValue({ ok: false });
+        await makePrivate();
+        expect(shownShareType()).toBe('web:share_type_request_only');
+
+        apiGet.mockResolvedValue({ ok: true, text: async () => 'file was deleted' });
+        await makePrivate();
+        expect(shownShareType()).toBe('web:share_type_private');
     });
 
     test('a generated link disappears when the file becomes private and does not come back with a new share', async () => {

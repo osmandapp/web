@@ -496,6 +496,7 @@ export const AppContextProvider = (props) => {
         setProcessingGroups,
         setVisibleTracks,
         setShareWithMeFiles,
+        setShareFilesCache,
         setTracksGroups,
         setSmartFoldersCache,
         setUpdateFiles,

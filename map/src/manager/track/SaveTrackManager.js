@@ -22,6 +22,7 @@ import TracksManager, {
     takePointsFromTracks,
     withClosePrev,
     isSameTrack,
+    createShareFilesCache,
 } from './TracksManager';
 import {
     syncCloudTrackInfo,
@@ -485,6 +486,7 @@ export async function refreshGlobalFiles({
         if (resJson && resJson.uniqueFiles) {
             getFilesForUpdateDetails(resJson.uniqueFiles, ctx.setUpdateFiles);
             ctx.setListFiles(resJson);
+            ctx.setShareFilesCache(createShareFilesCache(resJson));
         }
         if (type === OBJECT_TYPE_FAVORITE) {
             return await updateFavGroups(resJson, ctx, updateMarkers);

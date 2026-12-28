@@ -1549,12 +1549,16 @@ export function getWptPoints(file) {
     return f?.wptPoints ? f?.wptPoints : null;
 }
 
+export function getShareCacheKey(file) {
+    return `${file.type}_${getTrackKey(file)}`;
+}
+
+export function createShareFilesCache(listFiles) {
+    return Object.fromEntries(listFiles.uniqueFiles.map((file) => [getShareCacheKey(file), !!file.details?.share]));
+}
+
 export function getShare(file, ctx) {
-    const shareType = ctx.shareFilesCache[getTrackKey(file)];
-    if (shareType) {
-        return shareType !== 'private';
-    }
-    return file?.details?.share;
+    return ctx.shareFilesCache[getShareCacheKey(file)] ?? file.details?.share;
 }
 
 export async function openTrackOnMap({

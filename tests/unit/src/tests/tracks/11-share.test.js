@@ -1,3 +1,4 @@
+import { act, createElement } from 'react';
 import {
     changeShareTypeFile,
     deleteSharedWithMe,
@@ -7,9 +8,11 @@ import {
     updateRequests,
     updateUserRequests,
 } from '@map/manager/ShareManager';
-import { loadShareFiles } from '@map/util/hooks/useInitialFilesLoad';
-import { getShare } from '@map/manager/track/TracksManager';
+import { loadShareFiles, useInitialFilesLoad } from '@map/util/hooks/useInitialFilesLoad';
+import { getShare, TRACK_VISIBLE_FLAG } from '@map/manager/track/TracksManager';
 import { apiGet, apiPost } from '@map/util/HttpApi';
+import { createCtx, LOGGED_IN } from '../../util/fixtures/tracks';
+import { mountRoot } from '../../util/reactRoot';
 import { findRequest } from '../../util/requests';
 
 const TRACK = { name: 'Folder/Shared.gpx', type: 'GPX', id: 7 };
@@ -118,6 +121,30 @@ describe('loadShareFiles', () => {
     });
 });
 
+describe('useInitialFilesLoad', () => {
+    test('a recent track without details is shared as in the file list', async () => {
+        localStorage.setItem(TRACK_VISIBLE_FLAG, JSON.stringify({ old: [TRACK.name], new: [], open: [] }));
+        const uniqueFiles = [{ ...TRACK, details: { share: true } }];
+        apiGet.mockImplementation(async (url) =>
+            response(url.endsWith('/mapapi/list-files') ? { uniqueFiles } : { uniqueFiles: [] })
+        );
+        const ctx = createCtx();
+        function Loader() {
+            useInitialFilesLoad({ ...ctx, ...LOGGED_IN });
+
+            return null;
+        }
+        const view = mountRoot();
+
+        await act(async () => view.root.render(createElement(Loader)));
+        view.unmount();
+
+        const [recentTrack] = ctx.setVisibleTracks.mock.calls[0][0].old;
+        expect(recentTrack.name).toBe(TRACK.name);
+        expect(getShare(recentTrack, ctx)).toBe(true);
+    });
+});
+
 describe('getShareFileInfo', () => {
     test('a file that is not shared is not requested', async () => {
         const ctx = shareCtx();
@@ -187,25 +214,31 @@ describe('changeShareTypeFile', () => {
         }
     });
 
-    test('a file made private is not shared again after the menu is closed', async () => {
-        const ctx = shareCtx({ sharedObj: { file: { id: 7 } } });
-        ctx.shareFilesCache = { [TRACK.name]: 'request' };
-        apiGet.mockImplementation(async () => {
-            ctx.shareFile = null;
+    test('the share state follows the answer, not the request, even if the menu is closed', async () => {
+        const ctx = shareCtx();
+        const change = async (shareType, ok) => {
+            apiGet.mockImplementation(async () => {
+                ctx.shareFile = null;
 
-            return { ok: true, text: async () => 'file was deleted' };
-        });
+                return { ok, text: async () => 'file was deleted' };
+            });
+            await changeShareTypeFile({ file: TRACK, shareType, ctx });
 
-        await changeShareTypeFile({ file: TRACK, shareType: 'private', ctx });
+            return !!getShare(TRACK, ctx);
+        };
 
-        expect(getShare(TRACK, ctx)).toBe(false);
+        expect(await change('request', false)).toBe(false);
+        expect(await change('request', true)).toBe(true);
+        expect(await change('private', false)).toBe(true);
+        expect(await change('private', true)).toBe(false);
     });
 
-    test('a private track opened from the info panel does not hide the share of other tracks', async () => {
+    test('a private track opened from the info panel does not hide the share of other files', async () => {
         // preparedGpxFile builds the tracks of the info panel without an id
-        const opened = { name: 'Private.gpx', type: 'GPX' };
+        const opened = { name: 'favorites.gpx', type: 'GPX' };
         const ownShared = { name: 'Shared.gpx', type: 'GPX', details: { share: true } };
         const sameNameFromOther = { ...opened, sharedWithMe: true, details: { share: true } };
+        const sameNameGroup = { ...opened, type: 'FAVOURITES', details: { share: true } };
         const ctx = shareCtx({ file: opened });
         apiGet.mockResolvedValue({ ok: true, text: async () => 'file was deleted' });
 
@@ -214,6 +247,7 @@ describe('changeShareTypeFile', () => {
         expect(getShare({ ...opened, id: 7, details: { share: true } }, ctx)).toBe(false);
         expect(getShare(ownShared, ctx)).toBe(true);
         expect(getShare(sameNameFromOther, ctx)).toBe(true);
+        expect(getShare(sameNameGroup, ctx)).toBe(true);
     });
 });
 

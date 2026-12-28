@@ -20,8 +20,10 @@ export default function DeleteShareFileDialog({
     const { t } = useTranslation();
 
     const handleChangeType = async (type) => {
-        await changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: type, ctx });
-        setSelectedShareType(shareTypes[type]);
+        const changed = await changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: type, ctx });
+        if (changed) {
+            setSelectedShareType(shareTypes[type]);
+        }
         setDialogOpen(false);
     };
 
