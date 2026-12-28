@@ -187,7 +187,7 @@ Wenn Daten vorhanden sind, können Sie einen der folgenden Typen auswählen:
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_details"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_details"/>*
 
 ![Navigationsroute Android](@site/static/img/navigation/route/route_details_attributes_andr.png)
 
@@ -195,7 +195,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_naviga
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,shared_string_navigation,shared_string_details,shared_string_analysis"/> tab*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_navigation,shared_string_details,shared_string_analysis"/> tab*
 
 ![Navigationsroute iOS](@site/static/img/navigation/route/route_details_attributes_ios.png)
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title:  Astronomie
 unlistead: true
@@ -330,7 +330,7 @@ Dieser Abschnitt steuert die Hauptanzeigemodi der Sternenkarte.
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Schaltet zwischen einer Himmelsbahn-Ansicht (2D), die den Himmel als projizierte Kuppel mit Objektbahnen zeigt, und einer kugelförmigen Himmelsansicht (3D), die die Himmelskugel darstellt.
 - **<Translate android="true" ids="shared_string_map"/>**. Aktiviert eine zusätzliche Erdkartenansicht unter der Sternenkarte, die es Ihnen ermöglicht, Himmelskörper mit Ihrer realen geografischen Umgebung in Beziehung zu setzen.
-- **<Translate android="true" ids="red_filter"/>**. Wendet einen roten Farbfilter auf den gesamten Bildschirm an, um Lichtverschmutzung zu reduzieren und die Nachtsicht während Dark-Sky-Beobachtungen zu erhalten.
+- **<Translate android="true" ids="red_filter"/>**. Wendet einen roten Farbfilter auf den gesamten Bildschirm an, um Lichtverschmutzung zu reduzieren und die Nachtsicht während Dark-Sky-Beobachtungen zu erhalten. Unter Android werden die Statusleiste und die Navigationsleiste ausgeblendet, solange der Filter eingeschaltet ist, außer in der Suche. Wischen Sie vom Bildschirmrand, um sie kurz anzuzeigen.
 
 ### Sichtbare Objekte {#visible-objects}
 

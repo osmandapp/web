@@ -1,5 +1,5 @@
 ---
-source-hash: 470447687509454a83c4d6eeaff5fbef4b59e351e6fffa6397d47509009df4d8
+source-hash: b15adefd24d5c04a6341462fee233e784df5efd7f8664b9335c53a0661d5a594
 sidebar_position: 8
 title:  Ansicht Nautische Karte
 ---
@@ -31,13 +31,13 @@ Seekarten sind wichtig für professionelle Segler und Amateure, die ein Boot mie
 
 <TabItem value="android" label="Android">
 
-![Nautical maps](@site/static/img/plugins/nautical-charts/nautical_pl_3.png)
+![Seekarten](@site/static/img/plugins/nautical-charts/nautical_pl_3.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Nautical maps](@site/static/img/plugins/nautical-charts/nautical_pl_4.png)
+![Seekarten](@site/static/img/plugins/nautical-charts/nautical_pl_4.png)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ Die folgende Einrichtung sorgt dafür, dass die nautische Karte auf dem Bildschi
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_widget_renderer,nautical_renderer"/>*  
 
-![Nautical Map Type in Android](@site/static/img/plugins/nautical-charts/and_map_style1.png)
+![Nautischer Kartentyp Android](@site/static/img/plugins/nautical-charts/and_map_style1.png)
 
 </TabItem>
 
@@ -76,7 +76,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,m
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_type,map_settings_offline"/>*  
 
-![Nautical Map Type in iOS](@site/static/img/plugins/nautical-charts/ios_nautical_map_type1.png)
+![Nautischer Kartentyp iOS](@site/static/img/plugins/nautical-charts/ios_nautical_map_type1.png)
 
 </TabItem>
 
@@ -99,7 +99,7 @@ Um den aktuellen Kartenstil auf Nautisch zu ändern, müssen Sie die folgenden E
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,nautical_maps"/>*  
 
-![Nautical plugin maps view Android](@site/static/img/plugins/nautical-charts/plugin_nautical_view_android.png)
+![Karten des Nautik-Plugins Android](@site/static/img/plugins/nautical-charts/plugin_nautical_view_android.png)
 
 </TabItem>
 
@@ -107,7 +107,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,maps_and_resour
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres,nautical_maps"/>*  
 
-![Nautical plugin maps view iOS](@site/static/img/plugins/nautical-charts/plugin_nautical_view_ios.png)
+![Karten des Nautik-Plugins iOS](@site/static/img/plugins/nautical-charts/plugin_nautical_view_ios.png)
 
 </TabItem>
 
@@ -127,7 +127,7 @@ Wenn Sie eine nautische Karte [herunterladen](../start-with/download-maps.md), e
     Tiefenlinien-Pakete ermöglichen es Ihnen, Bereiche gleicher Tiefe zu definieren.  Sie dienen dazu, Reliefveränderungen unter der Wasseroberfläche zu visualisieren. Tiefenlinien können für bestimmte Gebiete heruntergeladen und bei Nichtgebrauch wieder ausgeschaltet werden.
 
 :::info Tiefenangaben
-All depth numbers on the Nautical Maps are indicated in meters.
+Alle Tiefenangaben auf den nautischen Karten sind in Metern angegeben.
 :::
 
 
@@ -151,7 +151,7 @@ Das Deaktivieren des Nautik-Plugins entfernt keine geladenen nautischen Daten, s
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*  
 
-![Nautical depth contours in Android](@site/static/img/plugins/nautical-charts/and_boat_profile-2.png)
+![Nautische Tiefenlinien Android](@site/static/img/plugins/nautical-charts/and_boat_profile-2.png)
 
 </TabItem>
 
@@ -159,7 +159,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_s
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,app_profiles"/>*
 
-![Depth contours in iOS](@site/static/img/plugins/nautical-charts/ios_boat_profile-2.png)
+![Tiefenlinien iOS](@site/static/img/plugins/nautical-charts/ios_boat_profile-2.png)
 
 </TabItem>
 
@@ -170,10 +170,10 @@ Die nautische Karte kann in jedes Profil aufgenommen werden. Sie ist jedoch am w
 
 ## Nautischer Kartenstil {#nautical-map-style}
 
-Das Nautik-Plugin in OsmAnd erweitert die Kartenstile der Vektorebene um den nautischen Kartenstil. Er ermöglicht es Ihnen, Kartendaten nach den Regeln der nautischen Karte darzustellen, zum Beispiel: gelbe Bereiche für Land und Untiefen, hellblaue Bereiche für seichte Gewässer, usw. Weitere Informationen finden Sie in der [Kartenlegende](../../user/map-legend/nautical-map.md).  
+Das Nautik-Plugin in OsmAnd erweitert die Kartenstile der Vektorebene um den nautischen Kartenstil. Er ermöglicht es Ihnen, Kartendaten nach den Regeln der nautischen Karte darzustellen, zum Beispiel: gelbe Bereiche für Land und Untiefen, hellblaue Bereiche für seichte Gewässer, hellgrüne Bereiche mit dem Muster „NR“ für [Naturschutzgebiete](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve) usw. Weitere Informationen finden Sie in der [Kartenlegende](../../user/map-legend/nautical-map.md).  
 
 
-### Meeresbodendetails {#seabed-detail}
+### Meeresbodendetail {#seabed-detail}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -181,15 +181,15 @@ Das Nautik-Plugin in OsmAnd erweitert die Kartenstile der Vektorebene um den nau
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_others,rendering_attr_seabedDetail_name"/>*  
 
-![Seabed details](@site/static/img/plugins/nautical-charts/and_seabed_details1.png)
+![Meeresbodendetails](@site/static/img/plugins/nautical-charts/and_seabed_details1.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Go to: *Menu → Configure map → Map style → Details → Seabed detail*
+Gehen Sie zu: *Menü → Karte konfigurieren → Kartenstil → Details → Meeresbodendetail*
 
-![Seabed details](@site/static/img/plugins/nautical-charts/ios_seabed_details.png)
+![Meeresbodendetails](@site/static/img/plugins/nautical-charts/ios_seabed_details.png)
 
 </TabItem>
 
@@ -198,19 +198,19 @@ Go to: *Menu → Configure map → Map style → Details → Seabed detail*
 Meeresbodendaten enthalten Informationen über Vegetation und allgemeines Oberflächenmaterial wie felsige Felsen, Muscheln, Kies, Korallen, Schlick usw. Aufgrund der internationalen Klassifizierung von Meeresbodendaten gibt es Optionen zur Anzeige solcher Details auf einer Karte: *einfach*, *Kategorie*, *alle* oder *weglassen*. Verwenden Sie die [Kartenlegende für Meeresbodengebiete](../map-legend/nautical-map.md#seabed-area) für weitere Informationen.
 
 - **Einfach** (*für Android-Version*) – zeigt die Seezeichen-Symbole gemäß INT-1 Ref an, die die Beschaffenheit der Meeresbodenoberfläche angeben.  
-- **Kategorie** – zusätzlich zum Seezeichen-Symbol auch das entsprechende Seezeichen-Tag, das das natürliche Material oder die Kategorie Seetang und Seegras angibt.
-- **Alle** – zusätzlich zum Seezeichen-Symbol, Tag oder der Kategorie auch Qualifikationen wie fein, klebrig, grob usw. an. Für Seegras und Seetang werden Daten angezeigt, die mit den Tags *taxon* und *genus* gekennzeichnet sind.  
+- **Kategorie** – zeigt zusätzlich zum Seezeichen-Symbol auch das entsprechende Seezeichen-Tag an, das das natürliche Material oder die Kategorie von Seetang und Seegras angibt.
+- **Alle** – zeigt zusätzlich zum Seezeichen-Symbol, Tag oder zur Kategorie auch Qualifikationen wie fein, klebrig, grob usw. an. Für Seegras und Seetang werden Daten angezeigt, die mit den Tags *taxon* und *genus* gekennzeichnet sind.  
 - **Weglassen** – zeigt keine Details des Meeresbodens an.  
 
 :::info HINWEIS
 Weitere Einzelheiten zur Klassifizierung der Oberflächendetails und den Darstellungsoptionen finden Sie im [Seamark-Wiki von OSM](https://wiki.openstreetmap.org/wiki/Seamarks/INT-1_Section_J).
 :::
 
-### Lichthinderdetails {#light-detail}
+### Lichtdetail {#light-detail}
 
-Android Gehen Sie zu: *Menu → Configure map → Map style Nautical → Other map attributes → Light detail*
+Android Gehen Sie zu: *Menü → Karte konfigurieren → Kartenstil Nautisch → Andere Kartenattribute → Lichtdetail*
 
-iOS Gehen Sie zu: *Menu → Configure map → Map type Nautical → Details → Light detail*
+iOS Gehen Sie zu: *Menü → Karte konfigurieren → Kartentyp Nautisch → Details → Lichtdetail*
 
 Diese Option zeigt das Informationsniveau für Navigationslichter an. Sie können wählen, wie detailliert die Lichtmerkmale in der Nähe jedes Leuchtturms oder jeder Bake angezeigt werden.
 
@@ -228,7 +228,7 @@ Diese Option zeigt das Informationsniveau für Navigationslichter an. Sie könne
 
 <TabItem value="android" label="Android">  
 
-![Marine Android](@site/static/img/plugins/nautical-charts/marine_android.png)
+![Marine-Stil Android](@site/static/img/plugins/nautical-charts/marine_android.png)
 
 Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartenstil* → *Marine*
 
@@ -236,7 +236,7 @@ Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartenstil* → *Marine*
 
 <TabItem value="ios" label="iOS">
 
-![Marine iOS](@site/static/img/plugins/nautical-charts/marine_ios.png)
+![Marine-Stil iOS](@site/static/img/plugins/nautical-charts/marine_ios.png)
 
 Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartentyp* → *Marine*
 
@@ -249,7 +249,7 @@ Dieser Stil fügt visuelle Elemente für die maritime Navigation hinzu, einschli
 Im Marine-Stil werden Lichtsektoren um Leuchttürme und Baken angezeigt: weiß (auf der Karte in Gelb dargestellt) zeigt die sichere Richtung für die Navigation an, rot markiert gefährliche oder eingeschränkte Bereiche, und grün zeigt Hilfs- oder seitliche Richtungen an.
 
 :::info
-Um diese Informationen anzuzeigen, muss das Nautik-Plugin aktiviert sein und die World Seamarks-Karte (or World_seamarks_2.obf) heruntergeladen werden. Die Informationen sind nicht für die offizielle Navigation geeignet.
+Um diese Informationen anzuzeigen, muss das Nautik-Plugin aktiviert sein und die World Seamarks-Karte (oder World_seamarks_2.obf) heruntergeladen werden. Die Informationen sind nicht für die offizielle Navigation geeignet.
 :::
 
 
@@ -258,7 +258,7 @@ Um diese Informationen anzuzeigen, muss das Nautik-Plugin aktiviert sein und die
 
 <TabItem value="android" label="Android">  
 
-![Attributes Android](@site/static/img/plugins/nautical-charts/marine_details_android.png)
+![Kartenattribute Android](@site/static/img/plugins/nautical-charts/marine_details_android.png)
 
 Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartenstil Marine* → *Andere Kartenattribute*
 
@@ -266,9 +266,9 @@ Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartenstil Marine* → *And
 
 <TabItem value="ios" label="iOS">
 
-![Attributes iOS](@site/static/img/plugins/nautical-charts/marine_details_ios.png)
+![Kartenattribute iOS](@site/static/img/plugins/nautical-charts/marine_details_ios.png)
 
-Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartentyp Marine* → *Details* → *Light detail/Seabed detail*
+Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartentyp Marine* → *Details* → *Lichtdetail/Meeresbodendetail*
 
 Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartentyp Marine* → Wählen Sie andere Optionen
 
@@ -278,7 +278,7 @@ Gehen Sie zu: *Menü* → *Karte konfigurieren* → *Kartentyp Marine* → Wähl
 
 Nach der Aktivierung des Marine-Kartenstils können Sie zusätzliche visuelle Elemente fein einstellen. Diese Optionen ermöglichen es Ihnen, zu steuern, wie Navigationshilfen, Tiefenlinien, Meeresbodendetails und Farben auf der Karte erscheinen.
 
-- **[Lichthinderdetail](../plugins/nautical-charts/#light-detail)**. Legt fest, wie Seezeichen-Lichtinformationen angezeigt werden. Optionen: **Standard** (voller Name mit Lichtmerkmalen), *Klein* (kompaktes Format), *Nur Name* (nur Lichtname) oder *Weglassen* (Etiketten ausblenden).
+- **[Lichtdetail](../plugins/nautical-charts/#light-detail)**. Legt fest, wie Seezeichen-Lichtinformationen angezeigt werden. Optionen: **Standard** (voller Name mit Lichtmerkmalen), *Klein* (kompaktes Format), *Nur Name* (nur Lichtname) oder *Weglassen* (Etiketten ausblenden).
 - **[Meeresbodendetail](../plugins/nautical-charts/#seabed-detail)**. Steuert das Niveau der Textinformationen über den Meeresboden. Optionen: Einfach (Grundinfo), Kategorie (Oberflächentyp), Alle (vollständige Daten) oder Weglassen (kein Text).
 - **Wasserfarbe**. Legt die Basisfarbe für Wasserbereiche fest. Optionen: *Standard, Blau, Weiß* oder *Grau* – nützlich zur Anpassung der Sichtbarkeit und des Kontrasts unter verschiedenen Beleuchtungsmodi.
 - **Fahrwasserfarbe**. Ändert die Farbe von Navigationsfahrwassern und Kanälen. Optionen: *Weiß, Helleres Weiß, Grau, Grün* oder *Gelb*, um die Lesbarkeit je nach Kartenhintergrund zu verbessern.
@@ -300,13 +300,13 @@ Nach der Aktivierung des Marine-Kartenstils können Sie zusätzliche visuelle El
 
 <TabItem value="android" label="Android">
 
-![Nautical maps](@site/static/img/plugins/nautical-charts/and_depth_points.png)
+![Seekarten](@site/static/img/plugins/nautical-charts/and_depth_points.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Nautical maps](@site/static/img/plugins/nautical-charts/ios_depth_points.png)
+![Seekarten](@site/static/img/plugins/nautical-charts/ios_depth_points.png)
 
 </TabItem>
 
@@ -323,7 +323,7 @@ Tiefenpunkt-[Pakete](../start-with/download-maps.md#overview) sind für Europa, 
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,nautical_depth"/>*  
 
-![Nautical depth contours in Android](@site/static/img/plugins/nautical-charts/and_depth_contours-3.png)
+![Nautische Tiefenlinien Android](@site/static/img/plugins/nautical-charts/and_depth_contours-3.png)
 
 </TabItem>
 
@@ -331,7 +331,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,s
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_style,nautical_depth"/>*
 
-![Depth contours in iOS](@site/static/img/plugins/nautical-charts/ios_depth_contours-2.png)
+![Tiefenlinien iOS](@site/static/img/plugins/nautical-charts/ios_depth_contours-2.png)
 
 </TabItem>
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title:  Bildschirm konfigurieren
 ---
@@ -615,6 +615,13 @@ Wenn **<Translate ios="true" ids="screen_elements"/>** auf **<Translate ios="tru
 - **<Translate ios="true" ids="copy_from_portrait_layout"/>** – verfügbar auf der Registerkarte Querformat. Kopiert die Widget-Liste der Leiste aus dem Hochformat-Layout.
 
 Nur die Widget-Liste wird kopiert, und die Operation gilt innerhalb desselben Profils.
+
+Auf dem iPhone Duo legt die Einstellung **<Translate ios="true" ids="unfolded_screen"/>** unter *<Translate ios="true" ids="layer_map_appearance"/>* fest, ob bei aufgeklapptem Gerät das Layout **<Translate ios="true" ids="map_orientation_portrait"/>** oder **<Translate ios="true" ids="map_orientation_landscape"/>** verwendet wird. Die Einstellung wird für jedes Profil separat gespeichert. Ist das Gerät zugeklappt, folgt das Layout wie gewohnt der Bildschirmausrichtung.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – auf dem aufgeklappten Bildschirm wird immer das Hochformat-Layout verwendet.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – das Querformat-Layout wird verwendet, wenn das Gerät aufrecht gehalten wird, und das Hochformat-Layout, wenn es seitlich gehalten wird.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – das Hochformat-Layout wird verwendet, wenn das Gerät aufrecht gehalten wird, und das Querformat-Layout, wenn es seitlich gehalten wird.
+- **<Translate ios="true" ids="shared_string_always"/>** – auf dem aufgeklappten Bildschirm wird immer das Querformat-Layout verwendet. Diese Option ist standardmäßig ausgewählt.
 
 </TabItem>
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 29bdd243541ba71672a98f665c28b4b283eea00e13f6b91be2c4dfc1d4a6bfd3
+source-hash: 95d7b481780f235f84194554d56792e2297df65897a0882939589fe8832a02d5
 sidebar_position: 7
 title:  Schnellaktion (Benutzerdefinierte Schaltflächen)
 ---
@@ -30,7 +30,7 @@ Das Schnellaktions-Widget ist ein interaktives Benutzeroberflächenelement, das 
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
 
 ![Schnellaktions-Widget_Android](@site/static/img/widgets/quick_action_widget_android.png)
 
@@ -38,7 +38,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
 
 ![Schnellaktions-Widget_iOS](@site/static/img/widgets/quick_action_widget_ios.png)
 
@@ -59,7 +59,7 @@ Um die Schnellaktions-Schaltfläche zu verwenden, müssen Sie dieses Widget zuer
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/> → Tippen Sie auf Löschen (Mülleimer-Symbol in der oberen rechten Ecke) → Aktionen auswählen*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/> → Tippen Sie auf Löschen (Mülleimer-Symbol in der oberen rechten Ecke) → Aktionen auswählen*
 
 ![Schnellaktions-Widget_Android_Hinzufügen](@site/static/img/widgets/quick_action_widget_andr.png)  ![Benutzerdefinierte Schaltfläche Android](@site/static/img/widgets/add_action_screen_andr.png)
 
@@ -67,7 +67,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>  → Tippen Sie auf Bearbeiten (Stift-Symbol in der oberen rechten Ecke) → Aktionen auswählen*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>  → Tippen Sie auf Bearbeiten (Stift-Symbol in der oberen rechten Ecke) → Aktionen auswählen*
 
 ![Schnellaktions-Widget_iOS_Hinzufügen](@site/static/img/widgets/quick_action_widget_2_ios.png) ![Benutzerdefinierte Schaltfläche iOS](@site/static/img/widgets/add_action_screen_ios.png)
 
@@ -115,7 +115,7 @@ Die einer Schnellaktions-Schaltfläche zugewiesenen Aktionen sind in Bildschirme
 
 1. Über den Konfigurationsbildschirm:
 
-    - Gehe zu *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*.
+    - Gehen Sie zu *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*.
     - Verwenden Sie *Halten & Ziehen* am Symbol mit den zwei vertikalen Linien, um Aktionen neu anzuordnen.
 
 2. Über das Schnellaktionsmenü:
@@ -128,7 +128,7 @@ Die einer Schnellaktions-Schaltfläche zugewiesenen Aktionen sind in Bildschirme
 - Navigieren Sie zu *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>*.
 - Tippen Sie auf *Bearbeiten* (Stiftsymbol) und verwenden Sie dann *Halten & Ziehen* am Symbol mit den drei vertikalen Linien, um Aktionen neu anzuordnen.
 
-:::info note
+:::info Hinweis
 Einige Aktionen wie *Kartenquelle*, *Kartenstil*, *Overlay*, *Underlay*, *Geländefarbschema* und *Profil hinzufügen* können als Schleife zugewiesen werden. Jeder Tippen auf die Schaltfläche wechselt zyklisch durch die ausgewählten Ebenen. Ein Zwischendialog kann angezeigt werden, um manuell aus der Liste auszuwählen, oder ausgeblendet, um in der definierten Reihenfolge zu wechseln.
 :::
 
@@ -141,7 +141,7 @@ Einige Aktionen wie *Kartenquelle*, *Kartenstil*, *Overlay*, *Underlay*, *Gelän
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate android="true" ids="add_button"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate android="true" ids="add_button"/>*  
 
 ![Benutzerdefinierte Schaltfläche Android](@site/static/img/widgets/custom_button_andr.png)  
 
@@ -149,7 +149,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,layer_map_appearance
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate ios="true" ids="add_button"/>*  
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate ios="true" ids="add_button"/>*  
 
 ![Benutzerdefinierte Schaltfläche iOS](@site/static/img/widgets/custom_button_ios.png)  
 
@@ -234,7 +234,8 @@ Das Gitter passt sich der umgebenden Oberfläche an und positioniert die Schaltf
 | Ein-/Ausblenden <br/> [**Wetter-Ebenen**](../plugins/weather.md#weather-layers) | Alle Wetterdaten werden als separate Kartenebenen dargestellt. Mit der Schnellaktion erhalten Sie schnellen Zugriff, um die Sichtbarkeit dieser Ebenen auf der Karte umzuschalten. <br/> - ***Niederschlagsebene*** <br/> - ***Wolkenebene*** <br/> - ***Druckebene*** <br/> - ***Windebene*** <br/> - ***Wind-Animations-Ebene*** <br/> - ***Temperaturebene*** <br/> Es gibt auch **Wetter-Ebenen** – einen Hauptschalter für alle aktiven Wetter-Ebenen. Schaltet alle derzeit aktivierten Wetter-Ebenen auf einmal aus. Wenn wieder eingeschaltet, stellt es genau denselben Satz von Ebenen wieder her, die zuvor aktiv waren. |
 | Öffnen <br/> [**Wetterbildschirm**](../plugins/weather.md) | Öffnet den [*Wetter*-Vorhersagebildschirm](../plugins/weather.md#weather-forecast-screen) mit detaillierten Informationen. |
 | Ein-/Ausblenden <br/> [**Favoriten**](../map/point-layers-on-map.md#favorites) | Zeigt die Favoritenpunkte auf der Karte an oder blendet sie aus. |
-| Ein-/Ausblenden <br/> [**Tracks**](../personal/tracks/manage-tracks.md#track-menu) | Zeigt die zuletzt sichtbaren Tracks auf der Karte an oder blendet sie aus. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="quick_action_all_tracks"/>**](../personal/tracks/manage-tracks.md#track-menu) | Zeigt die zuletzt sichtbaren Tracks auf der Karte an oder blendet sie aus. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="shared_string_tracks"/>**](../personal/tracks/manage-tracks.md#track-menu) | Zeigt einen oder mehrere Tracks auf der Karte an oder blendet sie aus. <br/> - *<Translate android="true" ids="confirm_every_run"/>*. Beim Antippen der Aktion öffnet sich die Liste der Tracks, in der Sie einen oder mehrere davon ein- oder ausblenden können. <br/> - *<Translate android="true" ids="shared_string_select"/>*. Tippen Sie auf *<Translate android="true" ids="select_tracks"/>* und wählen Sie einen oder mehrere Tracks aus, einschließlich des aktuell aufzeichnenden Tracks. Einmaliges Antippen zeigt die ausgewählten Tracks auf der Karte an, das nächste Antippen blendet sie aus. Wenn keiner der ausgewählten Tracks mehr vorhanden ist, öffnet sich beim Antippen der Aktion die Liste der Tracks. <br/> - Der Name der Aktion wird aus dem Namen des ersten ausgewählten Tracks und der Anzahl der weiteren Tracks erzeugt, zum Beispiel *Trackname +2*. Sie können ihn ändern. <br/> - Gelöschte Tracks werden automatisch aus der Aktion entfernt. |
 | Ein-/Ausblenden <br/> [**POI**](../map/point-layers-on-map.md#points-of-interest-pois) | Aktiviert oder deaktiviert die Anzeige von POI-Ebenen mit ausgewählten Kategorien auf der Karte.<br/>Sie können mehrere POI-Kategorien auswählen. Die Aktion ersetzt die POI-Kategorien, die in "Karte konfigurieren" ohne Verwendung von Schnellaktionen ausgewählt wurden.  |
 | Ändern <br/> [**Kartenmodus**](../map/vector-maps.md#map-mode) | Schneller Zugriff zum Umschalten zwischen Tag- und Nachtmodus. |
 | Ändern <br/> [**<Translate ios="true" ids="quick_action_map_source_title"/>**](../map/raster-maps.md) | Die Schaltfläche ermöglicht es Ihnen, eine einzelne Kartenquelle oder eine Liste von Quellen zuzuweisen, die bei Antippen zyklisch oder mit einem Zwischendialog wechseln. <br/> - *Zwischendialog anzeigen*. Zeigt einen Dialog mit einer Liste von Karten an. <br/> - *Keinen Zwischendialog anzeigen*. Die Kartenquellen wechseln in einer festgelegten Reihenfolge. <br/> - *Angezeigter Name* - *Kartenquelle* >. ">" nach dem Kartennamen zeigt an, welche Kartenquelle aktuell ausgewählt ist. <br/> - *Angezeigter Name* - > *Nächste Kartenquelle*. ">" vor dem Kartennamen zeigt an, was die nächste ausgewählte Kartenquelle sein wird, wenn die Aktion ausgeführt wird. <br/> - *Hinweis*. Um Kartenquellen in OsmAnd zu ändern, können Sie entweder eine einzelne Schnellaktion einrichten, mit der Sie zwischen mehreren Kartenquellen wechseln können, oder mehrere separate Schnellaktionen erstellen, jede für eine bestimmte Kartenquelle. |
@@ -243,6 +244,7 @@ Das Gitter passt sich der umgebenden Oberfläche an und positioniert die Schaltf
 | Ändern <br/> [**<Translate ios="true" ids="map_settings_under"/>**](../map/raster-maps.md) | Erstellen Sie eine Liste von Kartenquellen als Karten-Underlay und wechseln Sie zyklisch durch sie. <br /> - *Hinweis*. Um Karten-Overlays in OsmAnd zu ändern, können Sie entweder eine einzelne Schnellaktion einrichten, mit der Sie zwischen mehreren Karten-Underlays wechseln können, oder mehrere separate Schnellaktionen erstellen, jede für ein bestimmtes Karten-Underlay.  |
 | Ändern <br/> [**<Translate android="true" ids="quick_action_map_style"/>**](../map/map-styles.md#default-map-styles) | Erstellen Sie eine Liste von Kartenstilen für Vektorkarten und wechseln Sie zyklisch durch sie. Sie können den Auswahldialog anzeigen oder ausblenden: <br /> - *Wenn der Dialog angezeigt wird*, können Sie jeden Stil aus der Liste auswählen. <br /> - *Wenn der Dialog ausgeblendet ist*, funktioniert die Aktion als Ein-Tipp-Umschalter (nur Zyklus). <br /> Beim Zyklus zeigt das Etikett der Schnellaktion mit einem Pfeil (z. B. > Nautisch) den nächsten Kartenstil an, der beim nächsten Antippen angewendet wird, nicht den derzeit aktiven. <br /> - *Hinweis*. Um Kartenstile in OsmAnd zu ändern, können Sie entweder eine einzelne Schnellaktion einrichten, mit der Sie zwischen mehreren Karten-Overlays wechseln können, oder mehrere separate Schnellaktionen erstellen, jede für einen bestimmten Kartenstil. |
 | Ein-/Ausblenden <br/> [**Mapillary-Ebene**](../plugins/mapillary.md) | Ermöglicht die Anzeige von Kartenebenen mit Straßenbildern von Mapillary. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="panoramax"/>**](../plugins/panoramax.md#quick-action) | Blendet die Panoramax-Ebene mit Bildern auf Straßenebene auf der Karte ein oder aus (nur Android). |
 | Ein-/Ausblenden <br/> [**<Translate android="true" ids="osm_notes"/>**](../plugins/osm-editing.md) | Sie können mit einem einzigen Tastendruck alle OSM-Notizen auf der Karte ein- oder ausblenden. |
 
 
@@ -279,8 +281,8 @@ Das Gitter passt sich der umgebenden Oberfläche an und positioniert die Schaltf
 | Starten <br/> [**Neues Routensegment**](../plugins/trip-recording.md#overview-screen) | Starten Sie ein neues Segment der Fahrt, ohne die gesamte Aufzeichnung zu stoppen. |
 | Speichern <br/> [**Aufgezeichnete Route & Fortsetzen**](../plugins/trip-recording.md#current-track-recording) | Speichern Sie die aktuelle Routenaufzeichnung und setzen Sie die Aufzeichnung ohne Unterbrechung fort. |
 | Beenden <br/> [**Routenaufzeichnung**](../plugins/trip-recording.md#current-track-recording) | Beenden Sie die aktuelle Routenaufzeichnungssitzung. |
-| Hinzufügen <br/> [**Favorit**](../map/configure-map-menu.md#map-layers) | Fügt einen Favoriten am ausgewählten (zentralen) Kartenstandort hinzu. <br /> - *Zwischendialog anzeigen*. Zeigt einen Bestätigungsdialog an. <br /> - *Gruppe*. Fügt einen Favoriten zur ausgewählten Gruppe hinzu. <br /> - *Farbe*. Fügt einen Favoriten mit einer vorgewählten Farbe hinzu <br /> - *Name*. Fügt einen Favoriten mit dem angegebenen Namenspräfix hinzu.  |
-| Hinzufügen <br/> [**Track-Wegpunkt**](../map/point-layers-on-map.md#track-waypoints) | Fügt einen neuen Track-Wegpunkt zum [aktuell aufzeichnenden Track](../plugins/trip-recording.md) oder [jedem Track in Meine Orte](../personal/tracks/manage-tracks.md) hinzu. <br /> - *Zwischendialog anzeigen*. Zeigt einen Bestätigungsdialog an. <br /> - *Gruppe*. Fügt einen Favoriten zur ausgewählten Gruppe hinzu. <br /> - *Farbe*. Fügt einen Favoriten mit einer vorgewählten Farbe hinzu <br /> - *Name*. Fügt einen Favoriten mit dem angegebenen Namenspräfix hinzu.  |
+| Hinzufügen <br/> [**Favorit**](../map/configure-map-menu.md#map-layers) | Fügt einen Favoriten am ausgewählten (zentralen) Kartenstandort hinzu. <br /> - *Zwischendialog anzeigen*. Zeigt einen Bestätigungsdialog an. <br /> - *Gruppe*. Fügt einen Favoriten zur ausgewählten Gruppe hinzu. <br /> - *Erscheinungsbild*. Fügt einen Favoriten mit vorgewählter Farbe, vorgewähltem Symbol und vorgewählter Form hinzu. Diese Einstellungen haben Vorrang vor dem Standard-Erscheinungsbild des Ordners. <br /> - *Name*. Fügt einen Favoriten mit dem angegebenen Namenspräfix hinzu.  |
+| Hinzufügen <br/> [**Track-Wegpunkt**](../map/point-layers-on-map.md#track-waypoints) | Fügt einen neuen Track-Wegpunkt zum [aktuell aufzeichnenden Track](../plugins/trip-recording.md) oder [jedem Track in Meine Orte](../personal/tracks/manage-tracks.md) hinzu. <br /> - *Zwischendialog anzeigen*. Zeigt einen Bestätigungsdialog an. <br /> - *Gruppe*. Fügt einen Favoriten zur ausgewählten Gruppe hinzu. <br /> - *Erscheinungsbild*. Fügt einen Wegpunkt mit vorgewählter Farbe, vorgewähltem Symbol und vorgewählter Form hinzu. <br /> - *Name*. Fügt einen Favoriten mit dem angegebenen Namenspräfix hinzu.  |
 | Hinzufügen <br/> [**Kartenmarkierung**](../map/configure-map-menu.md#map-layers) | Fügt eine Markierung an einem ausgewählten (zentralen) Kartenstandort hinzu. |
 | Hinzufügen <br/> [**Parkplatz**](../plugins/parking.md) | Fügt einen Parkplatz an einem ausgewählten (zentralen) Kartenstandort hinzu. Die alte Parkposition wird gelöscht. |
 | Hinzufügen <br/> [**POI**](../map/point-layers-on-map.md#points-of-interest-pois) | Fügt einen POI an einem ausgewählten (zentralen) Kartenstandort hinzu (gleiche Aktion wie im Kontextmenü). <br /> - *Zwischendialog anzeigen*. Zeigt einen Bestätigungsdialog an. <br /> - *POI-Typ* (optional). Wählt den OSM-POI-Typ vor. <br /> - *Tag/Wert* (mehrere). Fügt [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features)-Tags/Werte hinzu |

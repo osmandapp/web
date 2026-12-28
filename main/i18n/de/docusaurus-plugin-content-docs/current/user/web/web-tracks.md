@@ -1,5 +1,5 @@
 ---
-source-hash: 0c19d193401abb84484ff5570c24cad44445840c466f64041a7446ed6afebfa6
+source-hash: 691acdae756813975ca88fcb3e5fbca82e793e2046cb84c4dd634c1119a51b49
 sidebar_position: 5
 sidebar_label: Tracks
 title: Tracks
@@ -90,13 +90,13 @@ Klicken Sie auf den Drei-Punkte-Button (⋮), um das *Track-Ordner*-Menü zu öf
 ### Intelligente Ordner {#smart-folders}
 
 **Intelligente Ordner**, die auf Mobilgeräten erstellt wurden, können über OsmAnd Cloud synchronisiert und in der Webversion angezeigt werden. Damit sie im Web erscheinen, muss die Synchronisierung von [OsmAnd-Einstellungen](../personal/osmand-cloud.md#select-data-to-back-up) in den Cloud-Einstellungen aktiviert sein.  
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_cloud,shared_string_settings,backup_data"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_cloud,shared_string_settings,backup_data"/>*
 
 Intelligente Ordner werden derzeit als Teil der globalen Einstellungen gespeichert, daher werden sie nur dann in die Cloud hochgeladen, wenn die Einstellungssynchronisierung aktiv ist. Nach dem Erstellen oder Bearbeiten eines intelligenten Ordners wird empfohlen, eine manuelle Synchronisierung durchzuführen, um die Daten zu aktualisieren.
 
 Im Web werden intelligente Ordner in der Track-Liste mit einem Sternsymbol angezeigt, wodurch sie sich leicht von regulären Ordnern unterscheiden lassen. Der Ordnername wird zuerst synchronisiert, während die Track-Liste davon abhängt, wie der Ordner auf dem Gerät konfiguriert ist.
 
-Tracks werden nur angezeigt, wenn die Smart-Folder-Konfiguration im Web unterstützt wird. Dazu gehören sowohl [Filtereinstellungen](../personal/tracks/smart-folder.md#search-filter) als auch [Gruppierungsoptionen](../personal/tracks/smart-folder.md#managing-smart-folders). Bei nicht unterstützten Parametern (z. B. nächstgelegene Stadt) kann der Ordner ohne Tracks erscheinen. Für beste Kompatibilität verwenden Sie gängige Parameter wie Aktivität, Datum, Entfernung oder Dauer.
+Tracks werden nur angezeigt, wenn die Konfiguration des intelligenten Ordners im Web unterstützt wird. Dazu gehören sowohl [Filtereinstellungen](../personal/tracks/smart-folder.md#search-filter) als auch [Gruppierungsoptionen](../personal/tracks/smart-folder.md#managing-smart-folders). Bei nicht unterstützten Parametern (z. B. nächstgelegene Stadt) kann der Ordner ohne Tracks erscheinen. Für beste Kompatibilität verwenden Sie gängige Parameter wie Aktivität, Datum, Entfernung oder Dauer.
 
 Die Synchronisierung intelligenter Ordner kann je nach Plattform und Sync-Konfiguration variieren. Für konsistente Ergebnisse stellen Sie sicher, dass die Cloud-Synchronisierung auf allen Geräten aktiviert und auf dem neuesten Stand ist.
 
@@ -111,7 +111,9 @@ GPX-Tracks, die Sie in [OsmAnd Cloud](../personal/osmand-cloud.md) haben, sind n
 
 Wenn Sie einen Track auswählen, zentriert die Karte automatisch und passt die Zoomstufe an, um den gesamten Track im sichtbaren Kartenbereich anzuzeigen.
 
-Sie können auch die Schaltfläche **Fokus** verwenden, um alle anderen Favoriten und Tracks auf der Karte auszublenden, sodass Sie den ausgewählten Track leichter überprüfen können. Deaktivieren Sie den Fokus-Modus, um die Sichtbarkeit anderer Kartenobjekte wiederherzustellen.
+Sie können einen sichtbaren Track auch direkt von der Karte aus öffnen. Bewegen Sie den Mauszeiger über die Track-Linie, um den Track-Namen zu sehen, und klicken Sie dann auf die Linie oder direkt daneben, um das Track-Panel zu öffnen. Der angeklickte Punkt wird sowohl auf der Track-Linie als auch im Diagramm markiert. Bewegen Sie den Zeiger über das Diagramm, um andere Punkte des Tracks zu sehen, oder klicken Sie an eine andere Stelle der Karte, um die Markierung zu entfernen.
+
+Verwenden Sie die Schaltfläche **Fokus**, um alle anderen Favoriten und Tracks auf der Karte auszublenden, sodass Sie den ausgewählten Track leichter überprüfen können. Deaktivieren Sie den Fokusmodus, um die Sichtbarkeit anderer Kartenobjekte wiederherzustellen.
 
 Die folgenden Funktionen sind verfügbar, nachdem Sie einen Cloud-Track ausgewählt haben:
 - *Information* - Anzeige der Track-Daten.
@@ -129,5 +131,5 @@ Die folgenden Funktionen sind verfügbar, nachdem Sie einen Cloud-Track ausgewä
 ## Verwandte Artikel {#related-articles}
 
 - [Tracks verwalten](../personal/tracks/manage-tracks.md)
-- [Tracks-Analyzer](../web/web-tracks-analyzer.md)
+- [Tracks-Analyse](../web/web-tracks-analyzer.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)

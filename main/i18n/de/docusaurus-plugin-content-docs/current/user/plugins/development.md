@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  OsmAnd-Entwicklung
 ---
@@ -47,7 +47,7 @@ Verwenden Sie einen der folgenden Pfade, um die Plugin-Einstellungen zu öffnen:
 
 <TabItem value="android" label="Android">  
 
-![Entwicklungseinstellungen Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Entwicklungseinstellungen 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Entwicklungseinstellungen Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Entwicklungseinstellungen 2 Android](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ Verwenden Sie einen der folgenden Pfade, um die Plugin-Einstellungen zu öffnen:
 ### Fehlerbehebung {#troubleshooting}
 
 - **Ihre Position simulieren** (*Android* / *iOS*). [Simulieren](#gpx-track-simulation) Sie den Standort und die Bewegung mithilfe eines GPX-Tracks.
-- **Energiesparmodus** (*Android* / *iOS*). Diese Einstellung reduziert [die Bildschirmaktualisierungsrate](#map-rendering-fps-widget) um 20 Bilder pro Sekunde, um die Akkulaufzeit bei der Verwendung von Anwendungen zu verlängern. Außerdem wird das sanfte Ein- und Ausblenden von Kartensymbolen und Beschriftungen deaktiviert.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). Diese Einstellung begrenzt [die Aktualisierungsrate der Karte](#map-rendering-fps-widget) auf 20 Bilder pro Sekunde, um den Akkuverbrauch und die Erwärmung des Geräts zu verringern. Die Kartenbewegung wird dadurch weniger flüssig. Außerdem wird das sanfte Ein- und Ausblenden von Kartensymbolen und Beschriftungen deaktiviert. Unter Android befindet sich diese Einstellung in den [Globalen Einstellungen](../personal/global-settings.md#battery-saving-mode).
 - **3D-Standortsymbole verwenden** (*iOS*). Ermöglicht die Auswahl eines 3D-Symbols für das [Symbol "Mein Standort"](../personal/profiles.md#my-location-appearance).
 - **OBD-Daten simulieren** (*Android* / *iOS*). Ermöglicht die Simulation der Verwendung eines [OBD-Scanners](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Zeigt die Rendering- und Navigationsleistung an.
@@ -94,11 +94,8 @@ Verwenden Sie einen der folgenden Pfade, um die Plugin-Einstellungen zu öffnen:
 
 ### Interne Algorithmen {#internal-algorithms}
 
-:::caution Nur Android
-:::
-
-- **Sicherer Modus**. Führt OsmAnd ohne die native C++-Bibliothek aus und verwendet stattdessen Java-Implementierungen für das Karten-Rendering und die Routenberechnung. Die App wechselt automatisch in diesen Modus, wenn die native Bibliothek beim Start fehlschlägt, sodass sie gestartet werden und nutzbar bleiben kann. Das Karten-Rendering und die Routenberechnung sind im sicheren Modus deutlich langsamer. 
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **Sicherer Modus** (*Android*). Führt OsmAnd ohne die native C++-Bibliothek aus und verwendet stattdessen Java-Implementierungen für das Karten-Rendering und die Routenberechnung. Die App wechselt automatisch in diesen Modus, wenn die native Bibliothek beim Start fehlschlägt, sodass sie gestartet werden und nutzbar bleiben kann. Das Karten-Rendering und die Routenberechnung sind im sicheren Modus deutlich langsamer.
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). Verwendet die [Räumliche Suche](../search/search-all.md#spatial-search) für POI- und Adressanfragen. Diese Option ist standardmäßig aktiviert. Deaktivieren Sie sie, um die Standardsuchmaschine zu verwenden. Unter iOS befindet sich diese Option im Abschnitt *<Translate ios="true" ids="shared_string_search"/>*.
 
 
 ### Speichereinstellungen {#memory-settings}

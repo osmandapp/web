@@ -1,5 +1,5 @@
 ---
-source-hash: b2b4863468543cee690b0a3568b81ee3415698752aaf50fecc63c1797c031476
+source-hash: 77d22ffefb6b8805dd03443fcc0f77d07f7dc5e276b1798f0f3b1e0d70fdff20
 sidebar_position: 4
 title:  Karten & Daten
 ---
@@ -215,7 +215,7 @@ Sie können Notizen hinterlassen und Orte auf der Karte in verschiedenen Formen 
 
 - *[Wegpunkte](../map/tracks/index.md#types-of-tracks)*. Wegpunkte werden entlang der von Ihnen erstellten Routen platziert und helfen Ihnen, bestimmte Haltepunkte oder Orte auf Ihrer Reise zu markieren. Sie können diesen Punkten auch Beschreibungen hinzufügen. Um einen Wegpunkt hinzuzufügen, machen Sie ein *langes Tippen auf die Karte → Routen → als Zwischenwegpunkt hinzufügen*.
 
-- *[Audio-/Videonotizen](../plugins/audio-video-notes.md)*. Mit diesen Notizen können Sie Audio-, Video- oder Fotodateien an bestimmten Orten auf der Karte anhängen. Um dies zu aktivieren, aktivieren Sie das Audio-/Videonotizen-Plugin im *OsmAnd-Menü → Plugins*. Um eine hinzuzufügen, machen Sie ein *langes Tippen → Aktionen → gewünschte Datei zum Anhängen auswählen*.
+- *[Audio-/Videonotizen](../plugins/audio-video-notes.md)*. Mit diesen Notizen können Sie Audio-, Video- oder Fotodateien an bestimmten Orten auf der Karte anhängen. Um dies zu aktivieren, aktivieren Sie das Medien-Plugin im *OsmAnd-Menü → Plugins*. Um eine hinzuzufügen, machen Sie ein *langes Tippen → Aktionen → Audionotiz aufnehmen, Videonotiz aufnehmen oder Foto aufnehmen*.
 
 - *[OSM-Notizen](../plugins/osm-editing.md#create--modify-osm-note)*. Dies sind Berichte, die Sie erstellen können, um Fehler oder fehlende Informationen auf OpenStreetMap hervorzuheben. Aktivieren Sie das OSM-Bearbeitungs-Plugin im *OsmAnd-Menü → Plugins*. Um eine OSM-Notiz hinzuzufügen, machen Sie ein *langes Tippen → Aktionen → OSM-Notiz hinzufügen*.
 

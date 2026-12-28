@@ -1,5 +1,5 @@
 ---
-source-hash: e98c351cba570a3605d5821b0bfecb95cb14ab0ee196bea305605c28b70da756
+source-hash: 5f0c40dafc071f723cf3e409a25e2160e91c3a7a655a401e44f1a51a32852653
 sidebar_position: 7
 title:  Favoriten
 ---
@@ -24,13 +24,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Favorites introduction android](@site/static/img/personal/favorites_intro_android.png)
+![Einführung in Favoriten Android](@site/static/img/personal/favorites_intro_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Favorites introduction ios](@site/static/img/personal/favorites_intro_ios.png)
+![Einführung in Favoriten iOS](@site/static/img/personal/favorites_intro_ios.png)
 
 </TabItem>
 
@@ -43,13 +43,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Favotires layer Android](@site/static/img/map/favorites_layer.png)
+![Favoritenebene Android](@site/static/img/map/favorites_layer.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Favotires layer iOS](@site/static/img/map/favorites_layer_ios.png)
+![Favoritenebene iOS](@site/static/img/map/favorites_layer_ios.png)
 
 </TabItem>
 
@@ -64,13 +64,13 @@ Favoriten sind Teil einer speziellen Kartenebene, und Sie können sie zusammen m
 
 <TabItem value="android" label="Android">
 
-![Favorite add description Android](@site/static/img/personal/favorite_add_descr_android.png)  ![Favorite group Android](@site/static/img/personal/favorite_group_android.png)
+![Beschreibung zum Favoriten hinzufügen Android](@site/static/img/personal/favorite_add_descr_android.png)  ![Favoritengruppe Android](@site/static/img/personal/favorite_group_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Favorite add description iOS](@site/static/img/personal/favorite_add_descr_ios.png)  ![Favorite group iOS](@site/static/img/personal/favorite_group_ios.png)
+![Beschreibung zum Favoriten hinzufügen iOS](@site/static/img/personal/favorite_add_descr_ios.png)  ![Favoritengruppe iOS](@site/static/img/personal/favorite_group_ios.png)
 
 </TabItem>
 
@@ -101,13 +101,13 @@ Wenn ein Punkt aus OSM-Daten hinzugefügt wird, werden die relevanten POI-Inform
 
 <TabItem value="android" label="Android">
 
-![Favorite edit Android](@site/static/img/personal/favorite_edit_android.webp)
+![Favorit bearbeiten Android](@site/static/img/personal/favorite_edit_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Favorite edit iOS](@site/static/img/personal/favorite_edit_ios.png)
+![Favorit bearbeiten iOS](@site/static/img/personal/favorite_edit_ios.png)
 
 </TabItem>
 
@@ -133,7 +133,7 @@ So ändern Sie einen Favoritenpunkt:
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>* → *Favorit auswählen* → *<Translate android="true" ids="favourites_context_menu_edit,select_icon_profile_dialog_title"/>*
 
-![My places favorites android](@site/static/img/personal/favorite_icon_andr.png)
+![Meine Orte Favoriten Android](@site/static/img/personal/favorite_icon_andr.png)
 
 </TabItem>
 
@@ -141,7 +141,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>* → *Favorit auswählen* → *<Translate ios="true" ids="ctx_mnu_edit_fav,select_icon_profile_dialog_title"/>*
 
-![my_places_ios](@site/static/img/personal/favorite_icon_3_ios.png)
+![Meine Orte iOS](@site/static/img/personal/favorite_icon_3_ios.png)
 
 </TabItem>
 
@@ -160,20 +160,34 @@ Der *Persönliche Ordner* enthält spezielle Punkte wie **<Translate android="tr
 
 ### Medien (Nur Android) {#media}
 
-![Media](@site/static/img/personal/media_actions.webp) ![Media](@site/static/img/personal/media_menu.webp)
+![Medien](@site/static/img/personal/media_actions.webp) ![Medien](@site/static/img/personal/media_menu.webp)
 
-Der Medienbereich ermöglicht das Anhängen von Fotos, Videos, Audioaufnahmen und Bildern an einen Favoritenpunkt. Medien können beim Erstellen eines Favoriten oder später über den Bildschirm „Favorit bearbeiten“ hinzugefügt werden. Um Medien anzuhängen, tippen Sie in der Medien-Sektion auf *Hinzufügen* und wählen Sie eine der verfügbaren Optionen:
+Der Medienbereich ermöglicht das Anhängen von Fotos, Videos, Audioaufnahmen und Bildern an einen Favoritenpunkt. Medien können beim Erstellen eines Favoriten, später über den Bildschirm „Favorit bearbeiten“ oder direkt über das Kontextmenü des Favoriten hinzugefügt werden. Um Medien anzuhängen, tippen Sie auf dem Bildschirm „Favorit bearbeiten“ auf die Schaltfläche *+* oder im Kontextmenü auf *Hinzufügen* und wählen Sie eine der verfügbaren Optionen:
 - **Foto aufnehmen** — Nehmen Sie ein neues Foto mit der Gerätekamera auf.
 - **Videoaufnahme erstellen** — Nehmen Sie ein neues Video auf.
-- **Audioaufnahme erstellen** — Nehmen Sie eine Audioaufnahme auf.
+- **Audioaufnahme erstellen** — Nehmen Sie eine Audioaufnahme auf. Wenn OsmAnd keine Berechtigung zur Audioaufnahme hat, fordert Ihr Gerät Sie auf, diese zu erteilen.
 - **Aus Galerie auswählen** — Wählen Sie ein vorhandenes Bild von Ihrem Gerät aus.
 - **Aus Dateien auswählen** — Wählen Sie ein Bild aus dem Dateisystem aus.
 
-Nach dem Anhängen von Medien erscheinen diese in der Medien-Karte im Kontextmenü des Favoriten. Die gleiche Medien-Karte ist auch für [Wegpunkte](../map/tracks/track-context-menu.md#points--waypoints) verfügbar.
+Nach dem Anhängen von Medien erscheinen diese in der Medien-Karte im Kontextmenü des Favoriten. Wenn keine Medien angehängt sind, zeigt die Karte *Keine Medien* und eine Schaltfläche *Hinzufügen*. Die gleiche Medien-Karte ist auch für [Wegpunkte](../map/tracks/track-context-menu.md#points--waypoints) verfügbar.
+
+Mit dem [Medien-Plugin](../plugins/audio-video-notes.md) erstellte Audio-, Video- und Fotonotizen werden ebenfalls als Favoriten mit angehängten Medien gespeichert. Alle an Favoriten angehängten Medien sind auch im [Tab *Medien*](../personal/myplaces.md#media) von Meine Orte verfügbar.
 
 Die Medien-Karte zeigt Vorschauen der angehängten Elemente an. Die angezeigten Elemente folgen der ausgewählten Sortierreihenfolge. Tippen Sie auf *Alle anzeigen*, um die vollständige Galerie zu öffnen. Die Galerie zeigt alle Medien an, die an den ausgewählten Favoriten angehängt sind.
 
 Tippen Sie auf ein beliebiges Element, um es in der Vollbildansicht zu öffnen. Fotos und Videos können direkt angezeigt werden, während Audioaufnahmen Wiedergabesteuerungen enthalten.
+
+Die Galerie bietet folgende Optionen:
+- **Sortierung** — Tippen Sie auf die Sortierleiste oben, um die Reihenfolge zu wählen: Nächste, Zuletzt geändert, Name A - Z, Name Z - A, Neueste zuerst, Älteste zuerst, Längste Dauer zuerst oder Kürzeste Dauer zuerst.
+- **Zusammenfassung** — Unter den Elementen zeigt die Galerie die Anzahl der Fotos, Videos und Audionotizen sowie deren Gesamtgröße.
+- **Schaltfläche +** — Neue Medien hinzufügen.
+- **Bearbeiten** (Stiftsymbol) — Öffnet den Auswahlmodus. Sie können auch lange auf ein beliebiges Element tippen.
+
+Tippen Sie im Auswahlmodus auf Elemente, um sie auszuwählen, oder verwenden Sie *Alle auswählen*. Das Drei-Punkte-Menü bietet:
+- **Exportieren** — Exportiert die ausgewählten Mediendateien.
+- **Löschen** — Entfernt die ausgewählten Medien aus dem Favoriten. Von OsmAnd gespeicherte Medien, die an kein anderes Element angehängt sind, werden auch vom Gerät gelöscht.
+
+In OsmAnd aufgenommene Medien werden nach dem Muster `Type_YYYY-MM-DD_HH-mm-ss_location.ext` benannt, zum Beispiel `Photo_2026-10-01_09-36-45_0hZTCM5Q--.jpg`. Der Name enthält den Medientyp, Datum und Uhrzeit der Erstellung sowie den Aufnahmeort, kodiert als [OSM-Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
 
 
 ## Favoriten verwalten {#manage-favorites}
@@ -184,7 +198,7 @@ Tippen Sie auf ein beliebiges Element, um es in der Vollbildansicht zu öffnen. 
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
 
-![My places favorites android](@site/static/img/personal/my_places_android_new.png)
+![Meine Orte Favoriten Android](@site/static/img/personal/my_places_android_new.png)
 
 </TabItem>
 
@@ -192,7 +206,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
 
-![my_places_ios](@site/static/img/personal/my_places_ios_new.png)
+![Meine Orte iOS](@site/static/img/personal/my_places_ios_new.png)
 
 </TabItem>
 
@@ -209,13 +223,13 @@ Der Bereich **Favoriten** ermöglicht Ihnen:
 
 <TabItem value="android" label="Android">
 
-![Favorites android](@site/static/img/personal/favorites_points_sorting.webp) ![Favorites android](@site/static/img/personal/favorites_folders_sorting.png)
+![Favoriten Android](@site/static/img/personal/favorites_points_sorting.webp) ![Favoriten Android](@site/static/img/personal/favorites_folders_sorting.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Favorites iOS](@site/static/img/personal/favorites_points_sorting_ios.webp) ![Favorites iOS](@site/static/img/personal/favorites_folders_sorting.webp)
+![Favoriten iOS](@site/static/img/personal/favorites_points_sorting_ios.webp) ![Favoriten iOS](@site/static/img/personal/favorites_folders_sorting.webp)
 </TabItem>
 
 </Tabs>
@@ -230,7 +244,7 @@ Der Bereich **Favoriten** ermöglicht Ihnen:
 
 <TabItem value="android" label="Android">
 
-![Favorites actions android](@site/static/img/personal/favorites_group_actions.png) ![Favorites action delete android](@site/static/img/personal/favorites_actions.png)
+![Aktionen für Favoriten Android](@site/static/img/personal/favorites_group_actions.png) ![Aktion Favoriten löschen Android](@site/static/img/personal/favorites_actions.png)
 
 Um mehrere Favoriten oder Ordner zu verwalten, aktivieren Sie den *Auswahlmodus*. Sie können den Auswahlmodus auf zwei Arten öffnen:
 - Tippen Sie auf das *Drei-Punkte-Menü* in der oberen rechten Ecke und wählen Sie *Auswählen*.
@@ -253,7 +267,7 @@ Wenn Favoritenpunkte ausgewählt sind, sind die folgenden Aktionen verfügbar:
 
 <TabItem value="ios" label="iOS">
 
-![Favorites actions ios](@site/static/img/personal/favorites_actions_folders.webp) ![Favorites actions ios](@site/static/img/personal/favorites_actions_points.webp)
+![Aktionen für Favoriten iOS](@site/static/img/personal/favorites_actions_folders.webp) ![Aktionen für Favoriten iOS](@site/static/img/personal/favorites_actions_points.webp)
 
 Um mehrere Favoritenpunkte oder Ordner zu verwalten, aktivieren Sie den *Auswahlmodus*, indem Sie auf das *Drei-Punkte-Menü* in der oberen rechten Ecke tippen und *Auswählen* wählen. Wenn der Auswahlmodus aktiviert ist, erscheinen Kontrollkästchen neben den Elementen in der Liste. Wählen Sie die gewünschten Favoritenpunkte oder Ordner aus, indem Sie auf die Kontrollkästchen tippen. Um alle Elemente in der Liste auszuwählen, tippen Sie auf das Symbol *Alle auswählen* in der oberen rechten Ecke.
 
@@ -261,7 +275,7 @@ Die verfügbaren Aktionen für ausgewählte Favoritenpunkte sind wie folgt:
 
 - **Teilen** — Exportieren Sie ausgewählte Punkte als Favorites.gpx-Datei.
 - **Verschieben** — Verschieben Sie ausgewählte Favoritenpunkte in einen anderen Ordner.
-- **Erscheinungsbild ändern** — Ändern Sie das Erscheinungsbild ausgewählter Favoritenpunkte.
+- **Erscheinungsbild ändern** — Ändern Sie Farbe, Symbol und Form ausgewählter Favoritenpunkte. Wählen Sie *<Translate ios="true" ids="shared_string_unchanged"/>*, um den individuellen Stil jedes Punktes beizubehalten.
 - **Zu Kartenmarkierungen hinzufügen** — Fügen Sie ausgewählte Punkte zur Liste der Kartenmarkierungen hinzu.
 - **Zu Track hinzufügen** — Fügen Sie ausgewählte Punkte zu einem Track hinzu.
 - **Zur Navigation hinzufügen** — Fügen Sie ausgewählte Punkte zur Navigation hinzu.
@@ -283,13 +297,13 @@ Für ausgewählte Ordner stehen dieselben Aktionen zur Verfügung, mit folgenden
 
 <TabItem value="android" label="Android">
 
-![Favorites folder functions android](@site/static/img/personal/favorites_folder_functions.webp)
+![Funktionen für Favoritenordner Android](@site/static/img/personal/favorites_folder_functions.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Favorites actions ios](@site/static/img/personal/favorite_add_new_group_2_ios.webp)
+![Aktionen für Favoriten iOS](@site/static/img/personal/favorite_add_new_group_2_ios.webp)
 
 </TabItem>
 
@@ -305,7 +319,7 @@ Verwenden Sie auf Android das ***Drei-Punkte-Menü*** neben jedem Ordner, um Gru
 - **<Translate android="true" ids="shared_string_move"/>** — Verschieben Sie den ausgewählten Ordner einschließlich aller Favoritenpunkte und verschachtelter Unterordner in einen anderen Ordner. Der aktuelle Ordner und seine Unterordner können nicht als Ziel ausgewählt werden.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Von Kartenmarkierungen entfernen** — Fügen Sie alle Favoritenpunkte aus dem Ordner zur *Liste der Kartenmarkierungen* hinzu oder entfernen Sie sie bei Bedarf zur einfachen Referenz.
 - **<Translate android="true" ids="add_to_a_track"/>** — Fügen Sie alle Favoritenpunkte aus dem ausgewählten Ordner zu einem Track hinzu. Dies öffnet den Track-Auswahlbildschirm, in dem Sie einen Track auswählen oder erstellen können.
-- **Zur Navigation hinzufügen** (*Nur iOS*) — Fügen Sie alle Favoritenpunkte aus dem ausgewählten Ordner zur Navigation hinzu.
+- **<Translate android="true" ids="add_to_navigation"/>** — Fügen Sie alle Favoritenpunkte aus dem ausgewählten Ordner, einschließlich der Unterordner, zur Navigation hinzu.
 - **<Translate android="true" ids="shared_string_delete"/>** — Löschen Sie den ausgewählten Favoritenordner und alle darin enthaltenen Punkte dauerhaft.
 
 ### Erscheinungsbild der Gruppe ändern {#change-group-appearance}
@@ -316,7 +330,7 @@ Verwenden Sie auf Android das ***Drei-Punkte-Menü*** neben jedem Ordner, um Gru
 
 Gehen Sie zu: *Drei-Punkte-Menü → Standard-Erscheinungsbild ändern*
 
-![Favorites folder functions android](@site/static/img/personal/favorite_change_appearance_new.png)
+![Funktionen für Favoritenordner Android](@site/static/img/personal/favorite_change_appearance_new.png)
 
 </TabItem>
 
@@ -324,7 +338,7 @@ Gehen Sie zu: *Drei-Punkte-Menü → Standard-Erscheinungsbild ändern*
 
 Gehen Sie zu: *Langes Antippen Ordner → Standard-Erscheinungsbild*
 
-![Favorites actions ios](@site/static/img/personal/favorite_add_new_group_3_ios.webp)
+![Aktionen für Favoriten iOS](@site/static/img/personal/favorite_add_new_group_3_ios.webp)
 
 </TabItem>
 
@@ -339,8 +353,10 @@ Die Option **Erscheinungsbild der Gruppe ändern** ermöglicht es Ihnen, einen S
 Wenn die Favoriten in einem Ordner bereits unterschiedliche Symbole, Farben oder Formen haben, wird der *Originalzustand* angezeigt. Das bedeutet, dass jeder Favorit seinen aktuellen Stil beibehält, es sei denn, Sie wählen einen neuen aus. Beim Speichern werden Sie auch aufgefordert, auszuwählen, wie die Änderungen angewendet werden sollen:
 
 - **Nur auf neue Punkte anwenden** — Bestehende Favoriten bleiben unverändert; neue Favoriten übernehmen das Standard-Erscheinungsbild.
-- **Auf bestehende Punkte anwenden** — Aktualisieren Sie nur die Favoriten, die bereits im Ordner sind.
+- **<Translate android="true" ids="apply_to_existing"/>** (*Nur Android*) — Aktualisieren Sie nur die Favoriten, die bereits im Ordner sind.
 - **Auf alle Punkte anwenden** — Wenden Sie den neuen Stil auf bestehende und zukünftige Favoriten an.
+
+Um unter iOS nur die bereits im Ordner befindlichen Favoriten zu aktualisieren, tippen Sie auf *<Translate ios="true" ids="apply_to_existing"/>* unten auf dem Bildschirm *<Translate ios="true" ids="default_appearance"/>*. Die Änderungen werden sofort angewendet.
 
 Diese Flexibilität ermöglicht es Ihnen, das Erscheinungsbild eines Ordners zu standardisieren oder einzigartige Anpassungen beizubehalten, während Sie Standardwerte für neue Punkte festlegen.
 
@@ -362,7 +378,7 @@ OsmAnd bietet mehrere Methoden zum [Sichern](./import-export.md) und [Wiederhers
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
 
-![Favorites folder functions android](@site/static/img/personal/favorites_free_backup_andr.png)
+![Funktionen für Favoritenordner Android](@site/static/img/personal/favorites_free_backup_andr.png)
 
 </TabItem>
 
@@ -370,7 +386,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
 
-![Favorites actions ios](@site/static/img/personal/favorites_free_backup_2_ios.webp)
+![Aktionen für Favoriten iOS](@site/static/img/personal/favorites_free_backup_2_ios.webp)
 
 </TabItem>
 
@@ -393,7 +409,7 @@ Das [kostenlose Favoriten-Backup](../personal/osmand-cloud.md#osmand-start) ist 
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
 
-![Favorites folder functions android](@site/static/img/personal/favorites_free_backup_purch_andr.png)
+![Funktionen für Favoritenordner Android](@site/static/img/personal/favorites_free_backup_purch_andr.png)
 
 </TabItem>
 
@@ -401,7 +417,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
 
-![Favorites actions ios](@site/static/img/personal/favorites_free_backup_purch_ios.png)
+![Aktionen für Favoriten iOS](@site/static/img/personal/favorites_free_backup_purch_ios.png)
 
 </TabItem>
 
@@ -422,13 +438,13 @@ Sie benötigen ein OsmAnd Cloud-Konto, um die Funktion *Kostenloses Favoriten-Ba
 
 <TabItem value="android" label="Android">
 
-![Favorites folder functions android](@site/static/img/personal/favorites_folder_functions_2_andr.webp)
+![Funktionen für Favoritenordner Android](@site/static/img/personal/favorites_folder_functions_2_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Favorites actions ios](@site/static/img/personal/favorites_actions_1_ios.webp) 
+![Aktionen für Favoriten iOS](@site/static/img/personal/favorites_actions_1_ios.webp) 
 </TabItem>
 
 </Tabs>
@@ -447,7 +463,7 @@ Sie benötigen ein OsmAnd Cloud-Konto, um die Funktion *Kostenloses Favoriten-Ba
 
 Gehen Sie zu: *Android → data → net.osmand → files → backup*
 
-![Favorites backup export Android](@site/static/img/personal/favorites_backup_export_andr.png)  ![Favorites autobackup android](@site/static/img/personal/favorites_autobackup_andr.png)  
+![Export der Favoritensicherung Android](@site/static/img/personal/favorites_backup_export_andr.png)  ![Automatische Favoritensicherung Android](@site/static/img/personal/favorites_autobackup_andr.png)  
 
 </TabItem>
 
@@ -455,7 +471,7 @@ Gehen Sie zu: *Android → data → net.osmand → files → backup*
 
 Gehen Sie zu: *Dateien → Auf meinem iPhone → OsmAnd Maps → favourites_backup*
 
-![Favorites autobackup ios](@site/static/img/personal/favorites_autobackup.png)  
+![Automatische Favoritensicherung iOS](@site/static/img/personal/favorites_autobackup.png)  
 
 </TabItem>
 

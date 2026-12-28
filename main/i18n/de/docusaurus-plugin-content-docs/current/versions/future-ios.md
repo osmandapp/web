@@ -1,5 +1,5 @@
 ---
-source-hash: 767578704635d01030c776c1a29804d758e70785b56523fd818befdf7a58df10
+source-hash: 5817f269d9e628fcc7b7d03378650cc9a52f08177b4b21ca5f933a03a0e887bd
 sidebar_position: 5
 ---
 
@@ -30,12 +30,13 @@ iOS-Beta-Builds (TestFlight) werden in der Regel wöchentlich (nach einer Team-S
 
 - **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** ist für alle Nutzer kostenlos und erhält neue [Einstellungen](https://osmand.net/docs/user/navigation/car-play#settings) für Kartenausrichtung und Bildrate, wobei Zuhause mit einem Tippen aus dem Navigationsmenü erreichbar ist.
 - Die **[kostenlose Version](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** enthält alle Karten einer Region.
+- Neu gestaltete **[Suche](https://osmand.net/docs/user/search/search-all)**, die sich als Seitenleiste über der Karte öffnet, mit Chips für Sortierung, Suchbereich und POI-Typen, sowie ein neuer Tab **[Erkunden](https://osmand.net/docs/user/search/search-history)** mit beliebten Orten in der Nähe und Ihrem Verlauf.
 - Neue **[Koordinatenformate](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, darunter EPSG-Systeme, Maidenhead-Locator und Schweizer Gitter, mit einem Primärformat und einer Liste bevorzugter Formate.
 - Getrennte **[Widget-Layouts](https://osmand.net/docs/user/widgets/configure-screen#single-and-separate-layouts)** für Hoch- und Querformat sowie **[breite oder kompakte](https://osmand.net/docs/user/widgets/configure-screen#panels-layout)** obere und untere Leisten.
 - Anpassbares **[Erscheinungsbild der Widget-Leiste](https://osmand.net/docs/user/widgets/configure-screen#widget-panel-appearance)** mit Widget-Größe, Symbolen sowie Text- und Hintergrundfarben.
 - Neue Einstellung **[Bildschirm anlassen](https://osmand.net/docs/user/personal/profiles#appearance)** für jedes Profil: dem System-Timeout folgen, den Bildschirm nur während der Navigation anlassen oder immer anlassen.
 - Beschriftungen der **[Höhenlinien](https://osmand.net/docs/user/plugins/topography#contour-lines)** können bergauf ausgerichtet werden, wie auf topografischen Papierkarten.
-- Vollständige Erscheinungseinstellungen, wenn Sie **[mehrere Favoriten gleichzeitig ändern](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)**.
+- Vollständige Erscheinungseinstellungen, wenn Sie **[mehrere Favoriten gleichzeitig ändern](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** und in den Schnellaktionen **[Favorit hinzufügen und Wegpunkt hinzufügen](https://osmand.net/docs/user/widgets/quick-action#my-places)**.
 - **[Zwischenziele](https://osmand.net/docs/user/navigation/setup/route-details#turn-by-turn-information)** erscheinen in den Routendetails mit Nummer, Name sowie Entfernung und Zeit ab dem Start.
 
 ## Fehlerbehebungen {#bug-fixes}

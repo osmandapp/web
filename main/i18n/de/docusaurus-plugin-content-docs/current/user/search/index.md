@@ -1,5 +1,5 @@
 ---
-source-hash: bf407399cdc5546133d08abd4e5c9fb3226abf61b6a07f922fcb5088bb047056
+source-hash: 557d0786f6663c4a73be356408d625cbb541a0370db4fc2c555f15942e184055
 sidebar_position: 5
 title: Suche
 ---
@@ -29,7 +29,7 @@ Die Adresssuche hilft Ihnen, eine genaue Adresse zu finden, indem Sie sie vollst
 
 ### [Erkunden](./search-history.md) {#search-explore}
 
-Der Erkunden-Tab hilft Ihnen, beliebte Orte in Ihrer Umgebung zu entdecken und zu Orten aus Ihrem Verlauf zurückzukehren. Auf Android hat der Tab zwei Abschnitte. Beliebte Orte in der Nähe zeigt bekannte Sehenswürdigkeiten und Attraktionen in der Nähe Ihres Standorts an, und Verlauf listet Ihre vorherigen Suchen und Navigationsziele auf. Auf iOS ist nur der Suchverlauf auf dem Verlauf-Tab verfügbar.
+Der Erkunden-Tab hilft Ihnen, beliebte Orte in Ihrer Umgebung zu entdecken und zu Orten aus Ihrem Verlauf zurückzukehren. Der Tab hat zwei Abschnitte. Beliebte Orte in der Nähe zeigt bekannte Sehenswürdigkeiten und Attraktionen in der Nähe Ihres Standorts an, und Verlauf listet Ihre vorherigen Suchen und Navigationsziele auf.
 
 
 ### [POI suchen](./search-poi.md) {#search-poi}

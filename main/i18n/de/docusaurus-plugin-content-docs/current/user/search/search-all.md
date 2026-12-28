@@ -1,5 +1,5 @@
 ---
-source-hash: 83c6b3cc35441b3510683f9cda657be179761027b2c6e5d5aac6777b74251f2f
+source-hash: d87b1741585c35fa39f8bc1e8d1cc99637b5755bd9068e0f5c28a2f2409f8270
 sidebar_position: 1
 title:  Alles durchsuchen
 ---
@@ -35,7 +35,7 @@ Die **Suche** ist ein nützliches Werkzeug, um Orte schnell zu finden. Sie könn
 
 <TabItem value="ios" label="iOS">
 
-![POI-Suchliste iOS](@site/static/img/search/poi_list_1_ios.png)  
+![POI-Suchliste iOS](@site/static/img/search/poi_list_1_ios.webp)  
 
 </TabItem>
 
@@ -97,6 +97,16 @@ To avoid confusion, sometimes the key or value is surrounded by quotation marks:
 
 ![POI-Suchliste Android](@site/static/img/search/search_sort_by.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![POI-Suchliste iOS](@site/static/img/search/search_sort_by_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
 OsmAnd sortiert die Suchergebnisse automatisch nach mehreren Kriterien:
 
 1. **Übereinstimmende Abfragen** — Ergebnisse, die exakte oder teilweise Übereinstimmungen mit den von Ihnen eingegebenen Wörtern enthalten, werden höher angezeigt.
@@ -113,34 +123,6 @@ Sie können die Sortierreihenfolge der Suchergebnisse auch manuell über den Chi
 - **Relevanz** — Sortiert die Suchergebnisse nach Relevanz für die Suchanfrage.
 - **Nächste** — Sortiert die Suchergebnisse nach Entfernung, wobei die nächstgelegenen Ergebnisse zuerst angezeigt werden.
 
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-OsmAnd sortiert die Suchergebnisse automatisch nach mehreren Kriterien:
-
-1. **Übereinstimmende Abfragen** — Ergebnisse, die exakte oder teilweise Übereinstimmungen mit den von Ihnen eingegebenen Wörtern enthalten, werden höher angezeigt.
-
-2. **Relevanz** — Objekte, deren Namen eng mit der Suchanfrage übereinstimmen, werden in der Regel höher in den Ergebnissen angezeigt.
-
-3. **Objekttyp** — Je nach Abfrage können die Ergebnisse verschiedene Objekttypen wie Städte, Straßen, Adressen oder POIs umfassen.
-
-4. **Entfernung** — Wenn Ergebnisse ähnliche Übereinstimmungskriterien und Objekttypen aufweisen, werden die Ergebnisse, die dem aktuellen Standort des Benutzers am nächsten liegen, zuerst angezeigt.
-
-5. **Wichtigkeit** — Bekannte Wahrzeichen oder häufig referenzierte Orte können in den Ergebnissen höher erscheinen, wenn sie eng mit der Suchanfrage übereinstimmen.
-
-***Zum Beispiel*** wird eine Suchanfrage *Postamt* zuerst die nächstgelegenen Postämter anzeigen, auch wenn es andere Elemente mit ähnlichen Namen in größerer Entfernung gibt.  
-
-***Aktuelle Einschränkungen:***
-
-- Es gibt keine manuelle Einstellung, um die Sortierreihenfolge der Suchergebnisse zu ändern.
-- Der Sortierprozess wird von OsmAnd **automatisch verwaltet**, basierend auf den oben aufgeführten Kriterien.
-- In Fällen, in denen die Suchergebnisse zu breit gefächert sind, kann OsmAnd **die angezeigten Ergebnisse auf diejenigen mit der höchsten Wortübereinstimmungsgenauigkeit beschränken**.
-
-</TabItem>
-
-</Tabs>
-
 
 ### Volltextsuche {#full-text-search}
 
@@ -154,7 +136,7 @@ OsmAnd sortiert die Suchergebnisse automatisch nach mehreren Kriterien:
 
 <TabItem value="ios" label="iOS">
 
-![Favoritensuche iOS](@site/static/img/search/favorite_search_ios.png)  
+![Favoritensuche iOS](@site/static/img/search/favorite_search_ios.webp)  
 
 </TabItem>
 
@@ -166,11 +148,13 @@ Sie können den gewünschten Ort auf der Karte aus der Liste der Punkte finden, 
 
 2. Während Sie tippen, zeigt die Liste die Ergebnisse an, die mit Ihrer Anfrage übereinstimmen. Die Ergebnisse werden wie im Abschnitt [Sortieren der Suchergebnisse](#sorting-search-results) beschrieben sortiert.
 
-3. Bei der Suche nach Namen auf Android zeigt OsmAnd Chips für POI-Typen basierend auf den in den Suchergebnissen vertretenen Typen an. Tippen Sie auf einen Chip, um die Ergebnisse nach dem ausgewählten POI-Typ zu filtern. Sie können mehrere POI-Typen auswählen. Sobald ein Chip ausgewählt ist, wird er an die erste Position in der Liste verschoben. Tippen Sie erneut auf einen ausgewählten Chip, um die Auswahl aufzuheben und zu den vollständigen Suchergebnissen zurückzukehren.
+3. Bei der Suche nach Namen zeigt OsmAnd Chips für POI-Typen basierend auf den in den Suchergebnissen vertretenen Typen an. Tippen Sie auf einen Chip, um die Ergebnisse nach dem ausgewählten POI-Typ zu filtern. Sie können mehrere POI-Typen auswählen. Sobald ein Chip ausgewählt ist, wird er an die erste Position in der Liste verschoben. Tippen Sie erneut auf einen ausgewählten Chip, um die Auswahl aufzuheben und zu den vollständigen Suchergebnissen zurückzukehren.
 
 4. Wenn Sie einen [Markennamen](../search/search-poi.md#how-to-use) eingeben, beginnt die Liste mit Ergebnissen unter diesem Namen, sortiert nach der geringsten Entfernung.
 
 5. Die Suchergebnisse können auch einen [Reiseführer-Artikel](../plan-route/travel-guides.md#travel-article) enthalten. Durch Tippen darauf wird der Artikel direkt geöffnet, anstatt einen Standort auf der Karte anzuzeigen.
+
+Wenn nichts gefunden wird, zeigen die Suchergebnisse die Meldung *Keine Ergebnisse für* mit Ihrer Anfrage und dem Suchradius an. Tippen Sie auf *Radius vergrößern*, um in einem größeren Gebiet zu suchen. Wenn Filter auf eine POI-Kategorie angewendet sind, tippen Sie auf *Filter löschen*, um sie zurückzusetzen.
 
 :::note Einschränkungen der TIGER-Daten bei der Adresssuche
 OsmAnd hat [**TIGER-Daten**](../../technical/algorithms/trace-address-search-issues.md#us-address-search-and-tiger-data) in die US-Karten integriert, um Informationen über US-Adressen bereitzustellen. Der TIGER-Datensatz ist **bereichsbasiert** und enthält keine genauen Hausnummern, sodass einige Adressen fehlen oder ungenau sein können.
@@ -178,13 +162,27 @@ OsmAnd hat [**TIGER-Daten**](../../technical/algorithms/trace-address-search-iss
 
 ### Räumliche Suche {#spatial-search}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
 
-![Räumliche Suche](@site/static/img/search/spatial_search.webp)
+<TabItem value="android" label="Android">
 
-Die räumliche Suche ist eine experimentelle Suchmaschine, die berücksichtigt, wo sich Objekte relativ zueinander befinden, und nicht nur, wie ihre Namen mit Ihrer Anfrage übereinstimmen. Sie hilft OsmAnd, Abfragen, die aus mehreren Teilen bestehen, wie z. B. einem Ortsnamen und einer POI-Kategorie, korrekt zu interpretieren.
+![Räumliche Suche Android](@site/static/img/search/spatial_search.webp)
 
-Die räumliche Suche ist standardmäßig deaktiviert. Um sie zu aktivieren, gehen Sie zu den Einstellungen des [OsmAnd-Entwicklungs-Plugins](../plugins/development.md#internal-algorithms) und aktivieren Sie *Räumliche Textsuche verwenden*. Wenn aktiviert, ersetzt die räumliche Suche die Standardsuchmaschine für POI- und Adressabfragen.
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Räumliche Suche iOS](@site/static/img/search/spatial_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Die räumliche Suche ist eine Suchmaschine, die berücksichtigt, wo sich Objekte relativ zueinander befinden, und nicht nur, wie ihre Namen mit Ihrer Anfrage übereinstimmen. Sie hilft OsmAnd, Abfragen, die aus mehreren Teilen bestehen, wie z. B. einem Ortsnamen und einer POI-Kategorie, korrekt zu interpretieren.
+
+Die räumliche Suche ist standardmäßig aktiviert und wird für POI- und Adressabfragen verwendet. Um stattdessen die Standardsuchmaschine zu verwenden, gehen Sie zu den Einstellungen des [OsmAnd-Entwicklungs-Plugins](../plugins/development.md#internal-algorithms) und deaktivieren Sie *<Translate android="true" ids="use_spatial_search"/>*. Auf iOS befindet sich diese Option im Abschnitt *<Translate ios="true" ids="shared_string_search"/>*.
+
+**Hinweis:** Die räumliche Suche funktioniert mit Karten der Ausgabe vom Juli 2026 oder neuer. Wenn Sie nach der Aktualisierung von OsmAnd von einer Version vor 5.5 noch ältere Karten haben, wird die Meldung *<Translate android="true" ids="outdated_maps_warning_title"/>* einmal angezeigt. Tippen Sie auf *<Translate android="true" ids="shared_string_update"/>*, um die Liste der Kartenaktualisierungen zu öffnen. Wenn eine Karte einer älteren Ausgabe im Umkreis von 100 km um den Suchstandort heruntergeladen ist, wird die Standardsuchmaschine verwendet, und eine Zeile oben in den Suchergebnissen bietet an, Ihre Karten zu aktualisieren. Tippen Sie darauf, um *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>* zu öffnen. Nach der Aktualisierung wird die räumliche Suche ab Ihrer nächsten Anfrage verwendet.
 
 Mit der räumlichen Suche können Sie:
 - Nach einem POI an einem bestimmten Ort suchen. Geben Sie eine Kategorie und einen Ortsnamen in einer Abfrage ein, z. B. Hotel Berlin. Der Ortsname wird als Suchbereich verwendet, und die Kategorie wird darin gesucht.
@@ -193,21 +191,41 @@ Mit der räumlichen Suche können Sie:
 - Verwenden Sie verschiedene Formate von Straßennamen und übersetzte Kategorienamen in Ihren Abfragen. Kategorien werden anhand ihrer Namen in der App-Sprache, auf Englisch, in der [Kartensprache](../map/vector-maps.md#map-language) und in der Hauptsprache der Region gefunden, in der Sie suchen. Wenn die App zum Beispiel auf Ukrainisch eingestellt ist, findet `schule` in Leipzig die Kategorie Schule.
 - Finden Sie eine Kategorie anhand anderer Wörter, die Menschen häufig dafür verwenden. Zum Beispiel findet `RV park` die Kategorie Wohnmobilstellplatz.
 - Erhalten Sie schnellere Ergebnisse bei der Suche nach beliebten POI-Kategorien wie Apotheke, Parkplatz oder Restaurant.
+- Sehen Sie Adressergebnisse in zwei Zeilen. Die erste Zeile zeigt Hausnummer und Straße, die zweite Zeile die Stadt. Tippen Sie in den Ergebnissen auf eine Straße, um eine Liste ihrer Gebäude zu sehen.
+- Finden Sie Gebiete, wie z. B. Verwaltungsgrenzen. Sie erscheinen in den Ergebnissen mit dem Typ *<Translate android="true" ids="city_type_boundary"/>*.
+- Sehen Sie Wikipedia-Artikel und Adressen mit demselben Namen als separate Ergebnisse.
+- Finden Sie Orte anhand einer Eigenschaft, die mehrere POI-Typen gemeinsam haben, wie z. B. eine medizinische Fachrichtung. Zum Beispiel listet die Zeile `Paediatrics` die Typen auf, die diese Fachrichtung haben (*Krankenhaus, Ärzte…*). Tippen Sie darauf, um alle Orte mit dieser Fachrichtung zu sehen, einschließlich Ärzte, Kliniken und Krankenhäuser.
+- Finden Sie Geschäfte, die Postdienste anbieten. Geben Sie `Post partner` ein, um sie in den Ergebnissen zu sehen. Die Kategorie `Post office` zeigt nur Postämter.
+- Erhalten Sie eine korrigierte Anfrage, wenn ein Wort einen Tippfehler enthält. Wenn in einem Wort mit vier oder mehr Buchstaben ein Buchstabe fehlt, zu viel, falsch oder vertauscht ist, erscheint in den Ergebnissen eine Zeile mit der korrigierten Anfrage und einem orangefarbenen Suchsymbol. Tippen Sie darauf, um nach der korrigierten Anfrage zu suchen. Zum Beispiel schlägt `dersden` `dresden` vor.
 
 Während Sie ein Wort eingeben, zeigen die Suchergebnisse passende POI-Kategorien als Zeilen sowie Orte mit passenden Namen an. Orte einer Kategorie erscheinen in den Ergebnissen, nachdem Sie ein Wort des Kategorienamens vollständig eingegeben haben. Zum Beispiel zeigt `ca` Kategoriezeilen und passende Namen an, und `cafe` listet Cafés auf.
+
+Wenn der gesuchte Ort weit vom Suchstandort entfernt ist, tippen Sie auf *<Translate android="true" ids="show_more"/>*, bis alle Ergebnisse angezeigt werden, und tippen Sie dann unter der Liste auf *<Translate android="true" ids="increase_search_radius"/>*. Sie können den Radius zweimal vergrößern, bis auf 700 km. Danach wird die Schaltfläche nicht mehr angezeigt.
 
 **Hinweis:** Wenn ein kurzes Wort auf sehr viele Objekte in Ihren heruntergeladenen Karten passt, wird es nur als ganzes Wort abgeglichen. Geben Sie mehr Buchstaben ein, um Ergebnisse zu sehen, die damit beginnen.
 
 ### Umgebungssuche {#search-around}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Umgebungssuche](@site/static/img/search/search_around_berlin.webp)
 
-Wenn die Kartenmitte mehr als 50 m von Ihrem Standort entfernt ist und die Karte Ihrer Position nicht folgt, wird die Suche um die Kartenmitte durchgeführt, und das Suchfeld zeigt *Suche N km entfernt*. Wenn die Kartenmitte mehr als 70 km von Ihrem Standort entfernt ist, erscheint neben dem Sortier-Chip ein Chip mit dem Suchbereich. Der Chip zeigt die ausgewählte Option an. Tippen Sie darauf und wählen Sie eine der folgenden Optionen im Menü *Umgebungssuche*:
-- **Kartenmitte** — Sucht um die aktuelle Mitte der Karte. Diese Option ist standardmäßig ausgewählt.
-- **Mein Standort** — Sucht um Ihren aktuellen Standort.
-- **Ortsname** — Sucht um einen Ort, den Sie mit der [räumlichen Suche](#spatial-search) gefunden haben. Geben Sie z. B. *Hotel Berlin* ein und tippen Sie dann oben in den Suchergebnissen auf *Hotel in der Nähe von Berlin*. *Berlin* erscheint auf dem Chip, und Hotels um Berlin werden angezeigt. Diese Option ist nur verfügbar, wenn die räumliche Suche aktiviert ist.
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Favoritensuche iOS](@site/static/img/search/search_around_ios.webp)  
+
+</TabItem>
+
+</Tabs>
+
+Wenn die Kartenmitte mehr als 50 m von Ihrem Standort entfernt ist und die Karte Ihrer Position nicht folgt, wird die Suche um die Kartenmitte durchgeführt, und das Suchfeld zeigt *Suche N km entfernt*. Neben dem Sortier-Chip erscheint ein Chip mit dem Suchbereich. Auf Android erscheint er, wenn die Kartenmitte mehr als 70 km von Ihrem Standort entfernt ist. Auf iOS erscheint er immer dann, wenn die Suche um die Kartenmitte durchgeführt wird. Der Chip zeigt die ausgewählte Option an. Tippen Sie darauf und wählen Sie eine der folgenden Optionen:
+- **Kartenmitte** — Sucht um die aktuelle Mitte der Karte. Diese Option ist standardmäßig ausgewählt. Auf iOS zeigt die Option die Entfernung von der Kartenmitte zu Ihrem Standort an.
+- **Mein Standort** (*Android*) / **In meiner Nähe** (*iOS*) — Sucht um Ihren aktuellen Standort.
+- **Ortsname** — Sucht um einen Ort, den Sie mit der [räumlichen Suche](#spatial-search) gefunden haben. Geben Sie z. B. *Hotel Berlin* ein und tippen Sie dann oben in den Suchergebnissen auf *Hotel in der Nähe von Berlin*. *Berlin* erscheint auf dem Chip, und Hotels um Berlin werden angezeigt. Diese Option ist nicht verfügbar, wenn die Standardsuchmaschine verwendet wird.
 
 ### Auf der Karte suchen {#search-on-the-map}
 
@@ -229,11 +247,15 @@ Wenn die Kartenmitte mehr als 50 m von Ihrem Standort entfernt ist und die Karte
 
 OsmAnd ermöglicht es Ihnen, nach Punkten zu suchen, die auf einer Karte auf dem Bildschirm Ihres Geräts angezeigt werden. Um dies zu tun:
 
-- Nutzen Sie [einen der Wege](#how-to-use), um zum Suchwerkzeug zu gelangen.
+- Nutzen Sie [einen der Wege](#how-to-use), um zum Suchwerkzeug zu gelangen. Auf iOS öffnet sich die Suche als Seitenpanel, und Sie können die Karte verschieben und zoomen, während es geöffnet ist.
 - Beginnen Sie, den Namen oder die Adresse in das Suchfeld einzugeben.
-- Unter dem Sucheingabefeld erscheint ein Feld mit der Schaltfläche *Auf Karte anzeigen*. Auf Android erscheint die schwebende Aktionsschaltfläche (FAB) *Auf Karte anzeigen* unten auf dem Bildschirm mit den Suchergebnissen.
-- Tippen Sie auf diese Schaltfläche, um zur Karte zu gelangen.
+- Die Schaltfläche *Auf Karte anzeigen* erscheint, wenn die Ergebnisse mindestens eine Straße, einen POI oder ein anderes Kartenobjekt enthalten. Sie ist eine schwebende Aktionsschaltfläche (FAB) unten auf dem Bildschirm mit den Suchergebnissen. Wenn die Ergebnisse nur Kategorien, Koordinaten, Favoriten oder Suchvorschläge enthalten, ist die Schaltfläche ausgeblendet.
+- Tippen Sie auf diese Schaltfläche, um zur Karte zu gelangen. Die gefundenen Orte werden auf der Karte angezeigt. Tippen Sie auf einen Ort, um sein [Kontextmenü](../map/map-context-menu.md) zu öffnen.
 - Sie können Ihre Anfrage weiterhin oben auf dem Bildschirm eingeben.
+- Um die gefundenen Orte als Liste zu sehen, tippen Sie in der Such-Symbolleiste auf die Schaltfläche *Liste*. Die Liste öffnet sich in einem Panel über der Karte.
+- Auf iOS tippen Sie in der Such-Symbolleiste auf das Symbol *<Translate ios="true" ids="poi_filter_keep_on_map"/>*, um die gefundene Kategorie nach dem Schließen der Suche als [POI-Overlay](../map/point-layers-on-map.md#points-of-interest-pois) auf der Karte zu behalten. Das Symbol erscheint bei POI-Kategorien und gespeicherten benutzerdefinierten Filtern, die noch nicht im Overlay sind.
+
+Wenn Sie von der Karte zurückkehren, öffnet sich wieder der vorherige Suchbildschirm.
 
 
 ### In der Nähe suchen {#search-nearby}
@@ -255,7 +277,7 @@ Sie können die Suche in der Nähe eines bestimmten Ortes verwenden. Wählen Sie
 
 <TabItem value="ios" label="iOS">
 
-![Suche iOS](@site/static/img/search/street_search_ios.png)  
+![Suche iOS](@site/static/img/search/street_search_ios_2.webp)  
 
 </TabItem>
 
@@ -276,13 +298,13 @@ Die **Adresssuche** verwendet OpenStreetMap-Daten. Diese Art der Suche ermöglic
 
 <TabItem value="ios" label="iOS">
 
-![Verlaufssuche](@site/static/img/search/history_search_ios.png)
+![Verlaufssuche](@site/static/img/search/history_search_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-Auf Android hilft Ihnen der Reiter **Erkunden** im Suchwerkzeug, Orte in der Nähe Ihres aktuellen Standorts schnell zu entdecken und auf Ihren Verlauf zuzugreifen. Auf iOS ermöglicht Ihnen der Reiter **Verlauf**, erneut nach zuvor gefundenen Orten, Adressen oder häufig besuchten Orten zu suchen, ohne die Anfrage erneut einzugeben. Weitere Informationen finden Sie im Artikel [Erkunden-Suche](./search-history.md).
+Der Reiter **Erkunden** im Suchwerkzeug hilft Ihnen, Orte in der Nähe Ihres aktuellen Standorts schnell zu entdecken und auf Ihren Verlauf zuzugreifen. Weitere Informationen finden Sie im Artikel [Erkunden-Suche](./search-history.md).
 
 
 ## POI-Suche {#search-poi}
@@ -297,7 +319,7 @@ Auf Android hilft Ihnen der Reiter **Erkunden** im Suchwerkzeug, Orte in der Nä
 
 <TabItem value="ios" label="iOS">
 
-![POI-Suche iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![POI-Suche iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 

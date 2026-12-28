@@ -1,5 +1,5 @@
 ---
-source-hash: 9b261b980d55ca844b224f16fdc5201ded60242c62cc91adffc973d4d27faf3e
+source-hash: ed330ffc569502a22f9747533dd2b3c8e28eb7b16a8d715df513445d7f8620d0
 title: Web-Planer
 ---
 
@@ -38,7 +38,7 @@ Dieser Abschnitt behandelt die Arbeit mit persönlichen GPX-Tracks im Web, einsc
 
 Gespeicherte Orte, die auf der Karte angezeigt werden, mit Optionen zur Organisation in Ordner, Verwaltung des Zugriffs und Wiederverwendung für Navigation oder Routenplanung.
 
-### [Track-Analyzer](./web-tracks-analyzer.md) {#tracks-analyzer}
+### [Tracks-Analyse](./web-tracks-analyzer.md) {#tracks-analyzer}
 
 Dieser Abschnitt konzentriert sich auf die Analyse von Track-Segmenten zwischen ausgewählten Punkten auf der Karte und den Vergleich wichtiger Parameter über mehrere Tracks hinweg.
 
@@ -53,3 +53,7 @@ Dieser Abschnitt enthält Informationen zur Planung von Routen oder zur Erstellu
 ### [Suche](./web-search.md) {#search}
 
 Dieser Abschnitt erklärt, wie man Punkte von Interesse (POIs) aus verschiedenen Kategorien auf der Karte findet, eine klassische Suche durchführt und Kategoriesymbole auf der Karte anzeigt.
+
+### [Reisen](./web-travel.md) {#travel}
+
+Dieser Abschnitt erklärt, wie Sie die Heatmap der öffentlichen GPS-Spuren aus OpenStreetMap erkunden, die Tracks finden, die durch einen beliebigen Punkt auf der Karte verlaufen, und Fehler darin melden.

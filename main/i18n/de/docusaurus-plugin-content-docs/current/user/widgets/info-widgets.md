@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title: Informations-Widgets
 ---
@@ -709,12 +709,12 @@ Dies ist ein Mapillary-Plugin-Widget, das schnellen Zugriff auf die Mapillary-An
 <InfoAndroidOnly />
 
 :::note
-Um Audio-/Videonotizen-Widgets zum Kartenbildschirm hinzuzufügen, aktivieren Sie das OsmAnd [Audio-/Videonotizen-Plugin](../plugins/audio-video-notes.md).
+Um Audio-/Videonotizen-Widgets zum Kartenbildschirm hinzuzufügen, aktivieren Sie das OsmAnd [Medien-Plugin](../plugins/audio-video-notes.md).
 :::
 
 ![Audio-Videonotizen-Widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-Dies sind Widgets des Audio-/Videonotizen-Plugins, die einen schnellen Zugriff zum Starten/Stoppen der Aufnahme von Audio-, Video- oder Fotonotizen ermöglichen.  
+Dies sind Widgets des Medien-Plugins, die einen schnellen Zugriff zum Starten/Stoppen der Aufnahme von Audio-, Video- oder Fotonotizen ermöglichen.  
 
 Sie können konfigurieren, welche Aktion standardmäßig ausgewählt ist:
 

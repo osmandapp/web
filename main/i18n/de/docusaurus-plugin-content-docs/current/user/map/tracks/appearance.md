@@ -1,7 +1,7 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
-title:  Track Appearance
+title:  Track-Erscheinungsbild
 ---
 
 import Tabs from '@theme/Tabs';
@@ -18,19 +18,19 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Übersicht {#overview}
 
-Die Funktion **Track Appearance** ermöglicht es Benutzern, anzupassen, wie Tracks auf der Karte angezeigt werden. Dies umfasst die Anpassung von Farbe, Breite, Richtungspfeilen und anderen visuellen Elementen. Die Anpassung der Track-Darstellung hilft dabei, mehrere Tracks zu unterscheiden, bestimmte Routen hervorzuheben und die Lesbarkeit der Karte zu verbessern.
+Die Funktion **Track-Erscheinungsbild** ermöglicht es Benutzern, anzupassen, wie Tracks auf der Karte angezeigt werden. Dies umfasst die Anpassung von Farbe, Breite, Linienstil (nur Android), Richtungspfeilen und anderen visuellen Elementen. Die Anpassung der Track-Darstellung hilft dabei, mehrere Tracks zu unterscheiden, bestimmte Routen hervorzuheben und die Lesbarkeit der Karte zu verbessern.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-![Track Appearance overview Android](@site/static/img/map/track-appear-and-1.png)  ![Track menu Appearance Android](@site/static/img/map/track_appearence_1_andr.png)  
+![Track-Erscheinungsbild Übersicht Android](@site/static/img/map/track-appear-and-1.png)  ![Track-Menü Erscheinungsbild Android](@site/static/img/map/track_appearence_1_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance iOS](@site/static/img/map/track_appearence_1_ios.png) ![Track menu Appearance iOS](@site/static/img/map/track_appearence_2_ios.png)  
+![Track-Menü Erscheinungsbild iOS](@site/static/img/map/track_appearence_1_ios.png) ![Track-Menü Erscheinungsbild iOS](@site/static/img/map/track_appearence_2_ios.png)  
 
 </TabItem>
 
@@ -51,11 +51,11 @@ Sie können die Track-Darstellung mit einer der folgenden Methoden ändern:
 
 ### Farbe {#color}
 
-:::tip purchases
+:::tip Kauf
 Einige Einstellungen können nur mit *OsmAnd Pro* verwendet werden. <a href="https://osmand.net/docs/user/purchases/android#free-and-paid-features">Android</a> und <a href="https://osmand.net/docs/user/purchases/ios#free-and-paid-features">iOS</a> Kostenlose und kostenpflichtige Funktionen.
 :::
 
-![Appearance](@site/static/img/map/appearance_color_andr.png) ![Coloring Context Menu IOS](@site/static/img/map/colorisation_ios.png)
+![Erscheinungsbild](@site/static/img/map/appearance_color_andr.png) ![Kontextmenü Färbung iOS](@site/static/img/map/colorisation_ios.png)
 
 Sie können die Track-Farbe manuell einstellen oder eine **farbbasierte Datenvisualisierung** verwenden (z. B. nach Geschwindigkeit, Höhe, Steigung). Wenn einem Track bestimmte Daten fehlen, zeigt OsmAnd die fehlenden Abschnitte in Grau an.
 
@@ -77,13 +77,13 @@ Weitere Details zur Anpassung der Routenliniendarstellung finden Sie unter [Kart
 
 <TabItem value="android" label="Android"> 
 
-![Color Palettes Editor](@site/static/img/map/gradient_palettes_1.png) ![Color Palettes Editor ](@site/static/img/map/gradient_palettes_2.png) 
+![Editor für Farbpaletten](@site/static/img/map/gradient_palettes_1.png) ![Editor für Farbpaletten ](@site/static/img/map/gradient_palettes_2.png) 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Color Palettes Editor](@site/static/img/map/gradient_palettes_1_ios.png) ![Color Palettes Editor ](@site/static/img/map/gradient_palettes_2_ios.png)  
+![Editor für Farbpaletten](@site/static/img/map/gradient_palettes_1_ios.png) ![Editor für Farbpaletten ](@site/static/img/map/gradient_palettes_2_ios.png)  
 
 </TabItem>
 
@@ -101,7 +101,7 @@ Tippen Sie auf die + Schaltfläche auf dem Bildschirm *Alle Farben*. Zwei Arten 
 - **<Translate android="true" ids="gradient_range_type_relative"/>** — Farben skalieren automatisch basierend auf den Mindest- und Höchstwerten des Tracks.
 - **<Translate android="true" ids="gradient_range_type_fixed"/>** — Farben werden spezifischen absoluten Zahlen zugewiesen (z. B. 50 km/h). Werte können manuell bearbeitet werden. Die Einheiten folgen den [Systemeinstellungen](../../personal/profiles.md#units--formats). Der Verlauf skaliert nicht automatisch, wenn er auf verschiedene Tracks angewendet wird.
 
-:::info Pro feature
+:::info Pro-Funktion
 Das Erstellen benutzerdefinierter Paletten ist eine [**OsmAnd Pro**](../../purchases/index.md) kostenpflichtige Funktion <ProFeature />.
 :::
 
@@ -121,7 +121,7 @@ Verwenden Sie das Rückgängig-Symbol in der App-Leiste, um die letzte Aktion r�
 
 ### Breite {#width}
 
-![Track menu Appearance Track Thickness Android](@site/static/img/map/track_appearance_menu_track_thickness_android.png)   ![Track Appearance](@site/static/img/map/track_appearance_width_andr.png)  
+![Track-Menü Erscheinungsbild Track-Stärke Android](@site/static/img/map/track_appearance_menu_track_thickness_android.png)   ![Track-Erscheinungsbild](@site/static/img/map/track_appearance_width_andr.png)  
 
 Sie können die Darstellung des Tracks in mehreren Menüs der Anwendung anpassen:
 
@@ -138,18 +138,37 @@ Passen Sie die Track-Breite an, um die Sichtbarkeit auf der Karte zu verbessern.
 - **Profilbasierte Breite**: Kann über *Navigationseinstellungen → [Routenlinie anpassen](../../navigation/guidance/navigation-settings.md#customize-route-line)* eingestellt werden.
 
 
+### Linienstil {#line-style}
+
+<InfoAndroidOnly />
+
+![Track-Erscheinungsbild Linienstil Android](@site/static/img/map/line_style_map.webp) ![Track-Erscheinungsbild Linienstil Android](@site/static/img/map/line_style_andr.webp)  
+
+Der Linienstil legt fest, wie die Track-Linie auf der Karte gezeichnet wird.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — eine durchgehende Linie. Wird standardmäßig verwendet.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — eine Linie aus Strichen.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — eine Linie aus Punkten.
+
+Die Länge der Striche und Punkte passt sich der ausgewählten Track-Breite an. Der ausgewählte Linienstil wird in der GPX-Datei gespeichert, sodass der Track ihn nach dem Teilen oder Importieren beibehält.
+
+*<Translate android="true" ids="gpx_line_style"/>* ist auch verfügbar, wenn Sie [die Darstellung mehrerer Tracks ändern](#change-appearance-for-multiple-tracks), sowie in *<Translate android="true" ids="default_appearance"/>* des Ordners.
+
+**Hinweis:** *<Translate android="true" ids="gpx_line_style_dashed"/>* und *<Translate android="true" ids="gpx_line_style_dotted"/>* sind nur für einen Track mit einer einheitlichen Farbe und ohne [3D-Track](#3d-track)-Visualisierung verfügbar. Wenn der Track nach Daten eingefärbt ist (z. B. Geschwindigkeit, Höhe oder Steigung) oder 3D-Track aktiviert ist, wird der Track als durchgezogene Linie gezeichnet. Nachdem Sie wieder zu einer einheitlichen Farbe gewechselt oder 3D-Track ausgeschaltet haben, wird der ausgewählte Linienstil erneut angewendet. Solange *<Translate android="true" ids="gpx_line_style_dashed"/>* oder *<Translate android="true" ids="gpx_line_style_dotted"/>* angewendet ist, sind in der Liste *Farbe* nur einheitliche Farben verfügbar.
+
+
 ### Teilungsintervall {#split-interval}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Track menu Appearance Split interval Android](@site/static/img/map/split_interval_android.png)  ![Split interval Android](@site/static/img/map/split_interval_2_android.png)
+![Track-Menü Erscheinungsbild Teilungsintervall Android](@site/static/img/map/split_interval_android.png)  ![Teilungsintervall Android](@site/static/img/map/split_interval_2_android.png)
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance Split interval](@site/static/img/map/track_appearance_menu_split_interval_android.png)  ![Split interval](@site/static/img/map/track_appearance_menu_split_interval_ios.png)
+![Track-Menü Erscheinungsbild Teilungsintervall](@site/static/img/map/track_appearance_menu_split_interval_android.png)  ![Teilungsintervall](@site/static/img/map/track_appearance_menu_split_interval_ios.png)
 
 </TabItem>
 
@@ -160,13 +179,13 @@ Wählen Sie, ob das Intervall auf dem Track **nach Entfernung**, **nach Zeit** o
 
 ### Richtungspfeile {#direction-arrows}
 
-![Track menu Appearance direction arrows Android](@site/static/img/map/track_appearance_menu_direction_arrows_android.png)  
+![Track-Menü Erscheinungsbild Richtungspfeile Android](@site/static/img/map/track_appearance_menu_direction_arrows_android.png)  
 
 Fügt **Pfeilmarkierungen** entlang des Tracks hinzu, um die Bewegungsrichtung anzuzeigen.
 
 ### Start- und Ziel-Symbole {#start-and-finish-icons}
 
-![Track menu Appearance start and finish icons Android](@site/static/img/map/track_appearance_menu_sf_icons_android.png)  
+![Track-Menü Erscheinungsbild Start- und Ziel-Symbole Android](@site/static/img/map/track_appearance_menu_sf_icons_android.png)  
 
 Ermöglicht die Auswahl, ob die **Start- und Ziel-Symbole** für Track-Segmente angezeigt werden sollen. Bei Tracks mit einer großen Anzahl von Segmenten können diese Symbole automatisch deaktiviert werden, um die Kartenrendering-Leistung zu verbessern. In diesem Fall können Sie sie manuell aktivieren, falls erforderlich.
 
@@ -181,7 +200,7 @@ Stellt alle **Einstellungen zur Track-Darstellung** auf ihre Standardwerte zurü
 
 ## 3D-Track {#3d-track}
 
-:::tip Purchase
+:::tip Kauf
 3D-Track-Visualisierung ist eine [bezahlte Funktion](../../purchases/index.md).  
 :::
 
@@ -189,13 +208,13 @@ Stellt alle **Einstellungen zur Track-Darstellung** auf ihre Standardwerte zurü
 
 <TabItem value="android" label="Android">
 
-![Track menu Appearance 3D visualisation](@site/static/img/map/3d_track_appearance_android.png)
+![Track-Menü Erscheinungsbild 3D-Visualisierung](@site/static/img/map/3d_track_appearance_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance 3D visualisation](@site/static/img/map/3d_track_appearance_ios.png)
+![Track-Menü Erscheinungsbild 3D-Visualisierung](@site/static/img/map/3d_track_appearance_ios.png)
 
 </TabItem>
 
@@ -252,13 +271,13 @@ Die 3D-Track-Funktion ist besonders nützlich für Aktivitäten wie Paragliding,
 
 <TabItem value="android" label="Android">
 
-![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Erscheinungsbild Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Erscheinungsbild Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Change Appearance](@site/static/img/map/tracks_change_appear_3_ios_new.png)  ![Change Appearance](@site/static/img/map/tracks_change_appear_default.png)
+![Erscheinungsbild ändern](@site/static/img/map/tracks_change_appear_3_ios_new.png)  ![Erscheinungsbild ändern](@site/static/img/map/tracks_change_appear_default.png)
 
 </TabItem>
 
@@ -286,6 +305,9 @@ Optionen zur Massenanpassung der Darstellung:
 - **Farbe** – Manuelle oder datenbasierte [Färbung](#color) anwenden.
 
 - **Breite** – Passen Sie die [Breite der Track-Linie](#width) über Voreinstellungen oder manuell an.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – Den [Linienstil](#line-style) des Tracks festlegen (nur Android).  
+    Zustände: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Teilungsintervall** – [Intervall](#split-interval) für Entfernungs-/Zeitmarkierungen festlegen.  
     Zustände: *Unverändert*, &nbsp;*Original*, &nbsp;*Auswählen*: *Zeit* oder *Entfernung*.

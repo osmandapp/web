@@ -19,23 +19,23 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Übersicht {#overview}
 
-**Tracks Analyzer** ist ein Web-Tool, das hilft, wiederkehrende Track-Segmente zwischen ausgewählten Punkten auf der Karte zu analysieren. Zum Beispiel können Sie es nutzen, um Ihre Fahrten auf demselben Anstieg oder Ihre täglichen Arbeitswege zu vergleichen. Um diese Funktion mit Ihren eigenen Daten zu nutzen, benötigen Sie ein OsmAnd Pro-Konto mit Tracks, die mit OsmAnd Cloud synchronisiert sind – andernfalls sind Ihre Tracks im Web Planner nicht verfügbar. Es scannt Ihre Tracks und findet alle Segmente, die durch die gewählten Ort(e) verlaufen, sodass Sie Geschwindigkeit, Höhe, Distanz und Zeit über mehrere Aktivitäten hinweg vergleichen können.
+**Tracks-Analyse** ist ein Web-Tool, das hilft, wiederkehrende Track-Segmente zwischen ausgewählten Punkten auf der Karte zu analysieren. Zum Beispiel können Sie es nutzen, um Ihre Fahrten auf demselben Anstieg oder Ihre täglichen Arbeitswege zu vergleichen. Um diese Funktion mit Ihren eigenen Daten zu nutzen, benötigen Sie ein OsmAnd Pro-Konto mit Tracks, die mit OsmAnd Cloud synchronisiert sind – andernfalls sind Ihre Tracks im Web-Planer nicht verfügbar. Es scannt Ihre Tracks und findet alle Segmente, die durch die gewählten Ort(e) verlaufen, sodass Sie Geschwindigkeit, Höhe, Distanz und Zeit über mehrere Aktivitäten hinweg vergleichen können.
 
 ## Verwendung {#how-to-use}
 
-1. [Melden Sie sich](./web-cloud.md#login) mit Ihrem OsmAnd Pro-Konto beim Web Map Portal an. Ihre Tracks müssen mit [OsmAnd Cloud](./web-cloud.md#cloud-sync) synchronisiert sein.
+1. [Melden Sie sich](./web-cloud.md#login) mit Ihrem OsmAnd Pro-Konto beim Web-Kartenportal an. Ihre Tracks müssen mit [OsmAnd Cloud](./web-cloud.md#cloud-sync) synchronisiert sein.
 2. Öffnen Sie *Menü → Tracks-Analyse* (Symbol mit Diagramm und Lupe).
 3. Wählen Sie im Panel **Tracks auswählen** entweder **Alle Tracks** oder nur die benötigten Ordner aus.
 4. Klicken Sie mit der rechten Maustaste auf die Karte und wählen Sie **Punkt A**. Um ein Segment zwischen zwei Punkten zu analysieren, legen Sie auch **Punkt B** fest.
 5. Überprüfen Sie die Liste der gefundenen Segmente, [sortieren Sie sie und wählen Sie aus, welche Parameter angezeigt werden sollen](#sorting-and-visible-parameters).
 
-Bei einem Punkt findet der Analyzer Track-Segmente, die durch den ausgewählten Ort verlaufen. Bei zwei Punkten findet und analysiert er Segmente zwischen Punkt A und Punkt B.
+Bei einem Punkt findet die Tracks-Analyse Track-Segmente, die durch den ausgewählten Ort verlaufen. Bei zwei Punkten findet und analysiert sie Segmente zwischen Punkt A und Punkt B.
 
 ![Tracks-Analyse](@site/static/img/web/web_analyzer_select.png) ![Tracks-Analyse](@site/static/img/web/web_analyzer_points_new.png)
 
 
 ## Sortierung und sichtbare Parameter {#sorting-and-visible-parameters}
-Nachdem der Analyzer passende Segmente gefunden hat, werden die Ergebnisse als Liste angezeigt. Die Liste kann mit der Option **Sortieren** neu geordnet werden, was die Reihenfolge der Segmente ändert. Zusätzlich öffnet der Button **Felder** das Panel Sichtbare Parameter, in dem Sie steuern können, welche Analyseparameter für jedes Segment angezeigt werden. Sie können alle verfügbaren Parameter anzeigen oder nur die für Ihre Analyse relevanten auswählen.
+Nachdem die Tracks-Analyse passende Segmente gefunden hat, werden die Ergebnisse als Liste angezeigt. Die Liste kann mit der Option **Sortieren** neu geordnet werden, was die Reihenfolge der Segmente ändert. Zusätzlich öffnet der Button **Felder** das Panel Sichtbare Parameter, in dem Sie steuern können, welche Analyseparameter für jedes Segment angezeigt werden. Sie können alle verfügbaren Parameter anzeigen oder nur die für Ihre Analyse relevanten auswählen.
 
 Die verfügbaren Parameter umfassen:
 
@@ -43,7 +43,7 @@ Die verfügbaren Parameter umfassen:
 - Max. Höhe, Durchschn. Höhe und Min. Höhe.
 - Bergauf und Bergab.
 - Datum.
-- Zeitraum, Startzeit, Endzeit, Dauer und Zeit in Bewegung.
+- Zeitspanne, Startzeit, Endzeit, Dauer und Bewegungszeit.
 - Länge.
 
 ![Tracks-Analyse](@site/static/img/web/web_analyzer_sort.png) ![Tracks-Analyse](@site/static/img/web/web_analyzer_fields.png)
@@ -61,7 +61,7 @@ Jedes Segment hat auch ein Menü mit drei Punkten (⋮) mit den folgenden Aktion
 
 ### Diagramme {#graphs}
 
-Unter der Karte zeigt der Analyzer ein Diagramm an, das die ausgewählten Segmente visualisiert. Das Diagramm stellt Daten nur für die Segmente dar, die zwischen den ausgewählten Punkten gefunden wurden, nicht für die gesamten Tracks.
+Unter der Karte zeigt die Tracks-Analyse ein Diagramm an, das die ausgewählten Segmente visualisiert. Das Diagramm stellt Daten nur für die Segmente dar, die zwischen den ausgewählten Punkten gefunden wurden, nicht für die gesamten Tracks.
 
 Das Diagramm unterstützt den Wechsel zwischen verschiedenen Datentypen:
 - Höhe.

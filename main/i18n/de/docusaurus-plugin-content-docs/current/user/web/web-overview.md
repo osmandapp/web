@@ -1,5 +1,5 @@
 ---
-source-hash: 1176bc70f0db3fedccaa5992751e310f41f9966db20541d5d42567f84fffd660
+source-hash: 66ff3ca9baff5df8c309c17dc828d896145c55452c6057b4ab0492ba928ec74a
 sidebar_position: 1
 sidebar_label: Einführung
 title: Einführung in den Web-Planer
@@ -38,8 +38,8 @@ Das Web-Portal bietet die folgenden Hauptfunktionen zur Arbeit mit Karten und pe
 - [Suche](./web-search.md) und [Erkundung](./web-search.md#explore) beliebter Orte in der Nähe.
 - Anzeige von [Favoriten](./web-map.md#favorites), [Tracks](./web-map.md#tracks) und [POIs](./web-map.md#poi-overlay) auf der Karte.
 - [Wetter-Overlays](./web-weather.md): Wind, Temperatur und Luftdruck.
-- [Geländeschichten](./web-map.md#terrain): Schummerung, Hänge und Höhenansicht.
-- [Track-Analysator](./web-tracks-analyzer.md) für Höhen- und Geschwindigkeitsprofile.
+- [Geländeschichten](./web-map.md#terrain): Schummerung, Neigung und Höhenansicht.
+- [Tracks-Analyse](./web-tracks-analyzer.md) für Höhen- und Geschwindigkeitsprofile.
 - Voller Zugriff auf synchronisierte Daten über [OsmAnd Cloud](./web-cloud#cloud-sync).
 - Unterstützung für Dateiimport/-export (GPX: Tracks, Favoriten).
 - Nahtlose Integration mit **OsmAnd Pro** und **OsmAnd Start**.
@@ -56,9 +56,9 @@ Das Web-Kartenportal unterstützt mehrere Zugriffsebenen: ohne Anmeldung, mit Os
 | [Routenplaner](./planner.md) | Ohne Anmeldung |
 | [Wetter-Overlays](./web-weather.md) | Ohne Anmeldung |
 | [Einstellungen](./web-map.md#settings) | Ohne Anmeldung |
-| [Kartenmenü konfigurieren](./web-map.md#configure-map-menu) ([POIs](./web-map.md#poi-overlay), [Favoriten](./web-map.md#favorites), [Tracks](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) oder [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [Kartenmenü konfigurieren](./web-map.md#configure-map-menu) ([Gelände](./web-map.md#terrain))| [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [OsmAnd Cloud Sync](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) oder [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menü "Karte konfigurieren"](./web-map.md#configure-map-menu) ([POIs](./web-map.md#poi-overlay), [Favoriten](./web-map.md#favorites), [Tracks](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) oder [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menü "Karte konfigurieren"](./web-map.md#configure-map-menu) ([Höhenlinien](./web-map.md#contour-lines), [Gelände](./web-map.md#terrain))| [Maps+ oder OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [OsmAnd Cloud-Synchronisierung](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) oder [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Websuche, Beliebte Orte](./web-search.md) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) oder [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Track-Ordner und -Ebene](./web-tracks.md) | [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 

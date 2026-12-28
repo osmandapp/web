@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title:  Karten & Ressourcen
 ---
@@ -26,7 +26,7 @@ OsmAnd arbeitet mit zwei Arten von Karten: [Vektorkarten](../map/vector-maps.md)
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*
 
 ![Kartenmenü Android](@site/static/img/personal/maps/maps_overview_1_andr.png)
 
@@ -34,7 +34,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources"/
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
 
 ![Kartenmenü iOS](@site/static/img/personal/maps/maps_overview_ios.png)
 
@@ -92,7 +92,7 @@ Ohne ein aktives Abonnement zeigen diese Kartentypen anstelle von Herunterladen 
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,downloads"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,downloads"/>*
 
 ![Allgemeines Karten-Download-Menü Android](@site/static/img/personal/maps/download_menu_andr.png)
 
@@ -100,7 +100,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,d
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
 
 ![Allgemeines Karten-Download-Menü iOS](@site/static/img/personal/maps/download_menu_ios.png)
 
@@ -127,7 +127,7 @@ Der Reiter **Download** ermöglicht es Ihnen, verschiedene Kartentypen von den O
 ***Der Downloads-Reiter besteht aus Kartengruppen:***
 
 - **Gerätespeicherinfo**. Visualisiert den belegten und freien Speicherplatz auf Ihrem Gerät.
-- **Kartenzähler** (***Kostenlose Version***). Zeigt an, wie viele Karten Sie noch herunterladen können.
+- **Banner <Translate android="true" ids="free_version_title"/>** (*nur kostenlose Version*). Zeigt Ihre kostenlose Region und die Schaltfläche *<Translate android="true" ids="get_unlimited_downloads"/>*. [Mehr erfahren](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Zusätzliche Karten](#extra-maps). Zeigt die Kartendaten für das [Benutzerdefinierte Paket](../plugins/custom.md) an.
 - **Regionen**. Liste nach Kontinent und Weltregion: *Afrika, Antarktis, Asien, Australien und Ozeanien, Mittelamerika, Europa, Nordamerika, Russland und Südamerika.*
 - [Weltkarten](#world-maps). Eine Liste von Karten der ganzen Welt: *Welt-Höhenkorrektur (nur Android)*, *Weltübersichtskarte*, *Welt (Wettervorhersage)*
@@ -136,7 +136,7 @@ Der Reiter **Download** ermöglicht es Ihnen, verschiedene Kartentypen von den O
 - **Andere Karten**. Karten, die nicht der aktuellen Kartenhierarchie zugeordnet werden können, weil sie nicht unterstützt werden oder in zukünftigen Versionen verfügbar sein werden.
 - [Sprachansagen](../navigation/guidance/voice-navigation.md) (*Nur Android*). Sprachpakete für die Sprachausgabe von Navigationsanweisungen.
 - [Kartenschriftarten](../map/vector-maps.md#map-fonts-android) (*Nur Android*). Zusätzliche Schriftartdateien zur Anzeige von Text auf der Karte.
-- **Stadt oder Region suchen** (*Nur Android*). Ein Schnellsuche-Werkzeug oben im Downloads-Reiter (Lupensymbol), um die benötigte Stadt oder Region zu finden.
+- **Stadt oder Region suchen**. Ein Schnellsuche-Werkzeug im Downloads-Reiter, um die benötigte Stadt oder Region zu finden.
 
 ### Weltkarten {#world-maps}
 
@@ -190,7 +190,7 @@ Wenn ein gruppiertes Landelement geöffnet wird, wird ein Bottom-Sheet mit der v
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_local"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_local"/>*
 
 ![Lokaler Reiter Android 1](@site/static/img/settings/new_map_and_resourses_andr_1.png) ![Lokaler Reiter Android 2](@site/static/img/settings/new_map_and_resourses_andr_2.png)
 
@@ -209,7 +209,7 @@ Der Reiter 'Lokal' bietet eine Übersicht über die Speichernutzung aller OsmAnd
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_local"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_local"/>*
 
 ![Lokaler Reiter Menü iOS](@site/static/img/personal/maps/local_tab_ios.png)
 
@@ -325,7 +325,7 @@ Verfügbare **Aktionen** hängen vom Datentyp ab:
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_updates"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_updates"/>*
 
 ![Kartenmenü Karten aktualisieren Android](@site/static/img/personal/maps/maps_update_andr.webp) ![Kartenmenü Aktualisierungsreiter Android](@site/static/img/personal/maps/maps_update_tab_andr.webp)
 
@@ -349,7 +349,7 @@ Wenn eine Karte deaktiviert ist, kann sie vorübergehend aus dem Lokal-Reiter ve
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates"/>*
 
 ![Kartenmenü Karten aktualisieren iOS](@site/static/img/personal/maps/maps_update_ios_new.png) ![Wettervorhersage Karten aktualisieren iOS](@site/static/img/personal/maps/maps_update_2_ios.png)
 
@@ -379,7 +379,7 @@ Live-Updates sind eine [**OsmAnd Pro**](../purchases/index.md) kostenpflichtige 
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_updates,live_updates"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_updates,live_updates"/>*  
 
 ![Kartenmenü OsmAnd live Android](@site/static/img/personal/maps/maps_menu_osmand_live_android.png) ![Kartenmenü OsmAnd live bearbeiten Android](@site/static/img/personal/maps/maps_menu_osmand_live_edit_android.png)
 
@@ -387,7 +387,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,maps_and_resources,d
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates,live_updates"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates,live_updates"/>*
 
 ![Kartenmenü OsmAnd live iOS](@site/static/img/personal/maps/maps_menu_live_updates_ios.png) ![Kartenmenü OsmAnd live bearbeiten iOS](@site/static/img/personal/maps/maps_menu_live_updates_edit_ios.png)
 

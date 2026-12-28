@@ -1,5 +1,5 @@
 ---
-source-hash: f790174db079e7201b2947913d3a0d224ce27c6741666d1a3964ee54c47c6f3e
+source-hash: f736fa6f9a132ad30c83656b385f838fd6b8a151376ed7d03b7db6b93f111c79
 sidebar_position: 3
 title:  Suchen Erkunden
 ---
@@ -16,10 +16,6 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Übersicht {#overview}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 Der Tab **Erkunden** im Suchwerkzeug hilft Ihnen, beliebte Orte in Ihrer Nähe zu entdecken und schnell zu Orten zurückzukehren, die Sie zuvor gesucht oder zu denen Sie navigiert haben. Er enthält zwei Abschnitte: [Beliebte Orte in der Nähe](#popular-places-nearby) und [Verlauf](#history-items).
 
 *Verlauf* ist eine Aufzeichnung aller Suchen und Navigationsziele, die Sie während der Nutzungsdauer in der App eingegeben oder gesucht haben. Dieses Werkzeug ermöglicht es Ihnen, zuvor gesuchte Orte einfach zu finden und darauf zuzugreifen, was die Navigation erleichtert und Ihre Zeit spart.
@@ -27,27 +23,10 @@ Der Tab **Erkunden** im Suchwerkzeug hilft Ihnen, beliebte Orte in Ihrer Nähe z
 OsmAnd bietet mehrere Möglichkeiten, Ihren Verlauf anzuzeigen.
 
 - Die [Suchschaltfläche](../widgets/map-buttons.md#search) wird immer auf der Karte angezeigt. Ein Tippen darauf führt Sie zum [allgemeinen Bildschirm](#how-to-use) des Werkzeugs.
-- Gehen Sie zum Hauptmenü *Menü → Suchen → Tab Erkunden*.
+- Gehen Sie auf Android zum Hauptmenü *Menü → Suchen → Tab Erkunden*.
 - Wenn Sie eine Route starten möchten, tippen Sie auf *Navigation → Ziel festlegen → Suchfeld*.
 - Der Informationsblock im Navigationsmenü der [Routenvorbereitung](../navigation/setup/route-navigation.md#navigation-menu) zeigt eine Liste der letzten Zielpunkte an, die ebenfalls Teil des Suchverlaufs sind.
-- Der Suchverlauf ist in [Android Auto](../navigation/auto-car.md#search) verfügbar.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-*Suchverlauf* ist eine Aufzeichnung aller Suchen und Orte, die Sie während der Nutzungsdauer in der App eingegeben oder gesucht haben. Dieses Werkzeug ermöglicht es Ihnen, zuvor gesuchte Orte einfach zu finden und darauf zuzugreifen, was die Navigation erleichtert und Ihre Zeit spart.
-
-OsmAnd bietet mehrere Möglichkeiten, Ihren Suchverlauf anzuzeigen.
-
-- Die [Suchschaltfläche](../widgets/map-buttons.md#search) wird immer auf der Karte angezeigt. Tippen Sie darauf, um den [allgemeinen Bildschirm](#how-to-use) des Werkzeugs zu öffnen, und wählen Sie dann den Tab *Verlauf*.
-- Wenn Sie eine Route starten möchten, tippen Sie auf *Navigation → Ziel festlegen → Suchfeld*.
-- Der Informationsblock im Navigationsmenü der [Routenvorbereitung](../navigation/setup/route-navigation.md#navigation-menu) zeigt eine Liste der letzten Zielpunkte an, die ebenfalls Teil des Suchverlaufs sind.
-- Der Suchverlauf ist in [CarPlay](../navigation/car-play.md#search) verfügbar.
-
-</TabItem>
-
-</Tabs>
+- Der Suchverlauf ist in [Android Auto](../navigation/auto-car.md#search) und [CarPlay](../navigation/car-play.md#search) verfügbar.
 
 
 ## Anwendung {#how-to-use}
@@ -58,41 +37,50 @@ OsmAnd bietet mehrere Möglichkeiten, Ihren Suchverlauf anzuzeigen.
 
 ![Erkunden suchen](@site/static/img/search/explore_search_android.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Suchverlauf](@site/static/img/search/history_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
 Der Tab **Erkunden** wird geöffnet, wenn Sie das Suchwerkzeug öffnen. Der Tab Erkunden dient dazu, relevante Informationen über Orte in Ihrer Nähe und Ihre vorherigen Aktionen bereitzustellen.
 
 - *Orte in der Nähe entdecken*. Der Abschnitt [Beliebte Orte in der Nähe](#popular-places-nearby) zeigt bekannte Sehenswürdigkeiten und Attraktionen in Ihrer Umgebung an, sodass Sie interessante Orte finden können, ohne eine Suchanfrage einzugeben.
 - *Erneute Suche*. Sie können den Suchverlauf verwenden, um erneut nach zuvor gesuchten Orten oder Adressen zu suchen, ohne die Anfrage erneut eingeben zu müssen.
 - *Schneller Zugriff auf häufig besuchte Orte*. Wenn Sie bestimmte Orte häufig besuchen, wie Ihr Zuhause, Ihre Arbeit oder Ihre Lieblingsorte, speichert der Suchverlauf diese Orte und bietet schnellen Zugriff darauf.
 - *Verfolgen früherer Fahrten*. Der Suchverlauf kann nützlich sein, um frühere Fahrten und Routen zu verfolgen. Sie können Routen nachverfolgen, die Sie zuvor gefahren sind, oder [Ihre nächste Route planen](../plan-route/create-route.md), basierend auf früheren.
-- *Suche nach Orten über einen bestimmten Zeitraum*. Auf dem Verlaufsbildschirm werden nach *Neueste* sortierte Einträge nach Zeitraum gruppiert: *Heute*, *Gestern*, *Letzte Woche* und dann nach Monat. Um einen bestimmten Eintrag zu finden, tippen Sie oben auf dem Bildschirm auf den Titel *Verlauf* und geben Sie dessen Namen ein.
+- *Suche nach Orten über einen bestimmten Zeitraum*. Auf dem Verlaufsbildschirm werden nach *Neueste* sortierte Einträge nach Zeitraum gruppiert: *Heute*, *Gestern*, *Letzte Woche* und dann nach Monat. Um einen bestimmten Eintrag zu finden, tippen Sie auf Android oben auf dem Bildschirm auf den Titel *Verlauf* und geben Sie dessen Namen ein. Auf iOS geben Sie den Namen, den Typ oder die Kategorie des Eintrags in das Suchfeld oben auf dem Bildschirm ein.
 - *Einträge löschen*. Der Suchverlauf bietet die Möglichkeit, frühere Einträge zu [löschen](#delete), was aus Datenschutzgründen oder zur Organisation Ihres Verlaufs nützlich sein kann.
+
+
+## Beliebte Orte in der Nähe {#popular-places-nearby}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Beliebte Orte in der Nähe](@site/static/img/search/popular_places_nearby.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Suchverlauf](@site/static/img/search/history_search_ios.png)
-
-Der Suchverlauf dient dazu, relevante Informationen über Ihre früheren Aktionen bereitzustellen.
-
-- *Erneute Suche*. Sie können den Suchverlauf verwenden, um erneut nach zuvor gesuchten Orten oder Adressen zu suchen, ohne die Anfrage erneut eingeben zu müssen.
-- *Schneller Zugriff auf häufig besuchte Orte*. Wenn Sie bestimmte Orte wie Ihr Zuhause, Ihre Arbeit oder Ihre Lieblingsorte häufig besuchen, speichert der Suchverlauf diese Orte und bietet schnellen Zugriff darauf.
-- *Verfolgen früherer Fahrten*. Der Suchverlauf kann nützlich sein, um frühere Fahrten und Routen zu verfolgen. Sie können Routen nachverfolgen, die Sie zuvor gefahren sind, oder [Ihre nächste Route planen](../plan-route/create-route.md), basierend auf früheren.
-- *Suche nach Orten über einen bestimmten Zeitraum*. Die Suchverlaufsliste ist bereits in Blöcke nach Monat unterteilt.
-- *Einträge löschen*. Der Suchverlauf bietet die Möglichkeit, frühere Einträge zu [löschen](#delete), was aus Datenschutzgründen oder zur Organisation Ihres Verlaufs nützlich sein kann.
+![Suchverlauf](@site/static/img/search/popular_places_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
+Der Abschnitt **Beliebte Orte in der Nähe** zeigt bekannte Sehenswürdigkeiten und Attraktionen in Ihrer Nähe an. Jedes Element kann den Namen des Ortes, seine Kategorie, Entfernung und Richtung sowie bei Verfügbarkeit ein Vorschaubild enthalten.
 
-## Beliebte Orte in der Nähe {#popular-places-nearby}
+- Auf Android zeigt der Abschnitt eine scrollbare Liste an. Tippen Sie auf *Alle anzeigen*, um die vollständige Liste zu öffnen, oder auf *Auf Karte anzeigen*, um diese Orte auf der Karte anzuzeigen.
+- Auf iOS zeigt der Abschnitt 3 Orte an. Der Abschnitt ist standardmäßig erweitert. Tippen Sie auf den Abschnittstitel, um ihn ein- oder auszuklappen; OsmAnd merkt sich Ihre Auswahl. Tippen Sie auf *Alle anzeigen*, um den Bildschirm *Beliebte Orte* zu öffnen, auf dem Sie die Liste nach Namen durchsuchen, Orte nach *Relevanz* oder *Nächste* sortieren und auf *Auf Karte anzeigen* tippen können, um diese Orte auf der Karte anzuzeigen.
 
-<InfoAndroidOnly/>
-
-![Beliebte Orte in der Nähe](@site/static/img/search/popular_places_nearby.webp)
-
-Der Abschnitt **Beliebte Orte in der Nähe** zeigt eine scrollbare Liste bekannter Sehenswürdigkeiten und Attraktionen in Ihrer Nähe an. Jedes Element kann den Namen des Ortes, seine Kategorie, Entfernung und Richtung sowie bei Verfügbarkeit ein Vorschaubild enthalten. Tippen Sie auf *Alle anzeigen*, um die vollständige Liste zu öffnen, oder auf *Auf Karte anzeigen*, um diese Orte auf der Karte anzuzeigen.
+Wenn keine Internetverbindung besteht, zeigt der Abschnitt die Infokarte *Keine Internetverbindung* an. Tippen Sie auf *Erneut versuchen*, um die Liste neu zu laden. Wenn es keine Orte zum Anzeigen gibt, zeigt der Abschnitt die Liste der zum Download verfügbaren [Wikipedia-Karten](../plugins/wikipedia.md) oder die Meldung *Keine Orte verfügbar* an.
 
 Weitere Details finden Sie im Artikel [Beliebte Orte](../map/popular_places.md#explore-in-search).
 
@@ -105,30 +93,25 @@ Weitere Details finden Sie im Artikel [Beliebte Orte](../map/popular_places.md#e
 
 ![Verlaufsabschnitt](@site/static/img/search/history_section_list.webp)
 
-Der Abschnitt **Verlauf** des Tabs Erkunden zeigt bis zu 25 der neuesten Einträge an. Der Abschnitt ist standardmäßig erweitert. Tippen Sie auf den Abschnittstitel, um ihn ein- oder auszublenden; OsmAnd merkt sich Ihre Auswahl. Tippen Sie auf *Alle anzeigen*, um den vollständigen *Verlaufs*bildschirm zu öffnen.
+</TabItem>
 
-Wenn sowohl *Suchverlauf* als auch *Navigationsverlauf* deaktiviert sind, zeigt der Abschnitt die Karte *Verlauf ist deaktiviert* an. Tippen Sie auf *Verlaufseinstellungen öffnen*, um sie zu aktivieren.
+<TabItem value="ios" label="iOS">
+
+![Suchverlauf](@site/static/img/search/history_search.webp)
+
+</TabItem>
+
+</Tabs>
+
+Der Abschnitt **Verlauf** des Tabs Erkunden zeigt bis zu 25 der neuesten Einträge an. Der Abschnitt ist standardmäßig erweitert. Tippen Sie auf den Abschnittstitel, um ihn ein- oder auszuklappen; OsmAnd merkt sich Ihre Auswahl. Tippen Sie auf *Alle anzeigen*, um den vollständigen Bildschirm *Verlauf* zu öffnen.
+
+Wenn sowohl *Suchverlauf* als auch *Navigationsverlauf* deaktiviert sind, zeigt der Abschnitt die Infokarte *Verlauf ist deaktiviert* an. Tippen Sie auf *Verlaufseinstellungen öffnen*, um sie zu aktivieren.
 
 Jedes Feld in der Verlaufsliste enthält einige der für die Anwendung verfügbaren **Informationen**.
 
 - Ein Symbol, das den Typ oder die Kategorie des gefundenen Objekts identifiziert.
 - Der Objektname, der Ort, die Adresse oder die Typanfrage. Bei Tracks werden Informationen über die Entfernung, die Anzahl der Wegpunkte und die Zeit angezeigt.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![Suchverlauf](@site/static/img/search/history_search_ios.png)
-
-Jedes Feld in der Suchverlaufsliste enthält einige der für die Anwendung verfügbaren **Informationen**.
-
-- Ein Symbol, das den Typ oder die Kategorie des gefundenen Objekts identifiziert.
-- Der Objektname, der Ort, die Adresse oder die Typanfrage. Bei Tracks werden Informationen über die Entfernung, die Anzahl der Wegpunkte und die Zeit angezeigt.
 - Entfernung von Ihrem aktuellen Standort zum Punkt und Richtung per Kompass.
-
-</TabItem>
-
-</Tabs>
 
 
 ### Sortieren und Filtern {#sort-and-filter}
@@ -138,6 +121,16 @@ Jedes Feld in der Suchverlaufsliste enthält einige der für die Anwendung verf�
 <TabItem value="android" label="Android">
 
 ![Verlaufsabschnitt](@site/static/img/search/history_section_android.webp) ![Verlaufsabschnitt](@site/static/img/search/history_section_2_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Verlaufsabschnitt](@site/static/img/search/history_section_ios.webp) ![Verlaufsabschnitt](@site/static/img/search/history_section_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 Auf dem vollständigen *Verlaufs*bildschirm können Sie Ihre Verlaufseinträge mit den folgenden Optionen sortieren und filtern:
 
@@ -151,56 +144,28 @@ Auf dem vollständigen *Verlaufs*bildschirm können Sie Ihre Verlaufseinträge m
     - *Suchen* — zeigt Einträge aus Ihrem Suchverlauf an.
     - *Navigation* — zeigt Einträge aus Ihrem Navigationsverlauf an.
 
-Wenn *Suchverlauf* oder *Navigationsverlauf* in den Verlaufseinstellungen deaktiviert ist, ist der Filter *Typ* nicht verfügbar.
+    Wenn *Suchverlauf* oder *Navigationsverlauf* in den Verlaufseinstellungen deaktiviert ist, ist der Filter *Typ* nicht verfügbar.
 
 3. **Kategoriefilter** — filtert Verlaufseinträge nach Kategorie. Die verfügbaren Kategoriefilter hängen von den Typen der in Ihrem Verlauf verfügbaren Einträge ab. Sie können beispielsweise Kategorien wie POI, Track, Standort, Favorit oder Adresse sehen. Sie können mehrere Kategorien gleichzeitig auswählen.
 
-4. **Einstellungen** — tippen Sie auf das Zahnradsymbol in der oberen rechten Ecke, um die Verlaufseinstellungen zu öffnen, in denen Sie *Suchverlauf*, *Navigationsverlauf* und *Kartenmarkierungsverlauf* aktivieren oder deaktivieren, den Verlauf als Datei sichern oder den gesamten Verlauf löschen können.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-- **Neueste Einträge**. Die neuesten Anfragen oder Orte werden oben in der Liste angezeigt. Dies ermöglicht einen schnellen Zugriff auf kürzlich verwendete Einträge.
-- **Chronologische Reihenfolge**. Die Einträge in der Suchverlaufsliste sind in chronologischer Reihenfolge angeordnet, beginnend mit den ältesten oder frühesten Einträgen und endend mit den neuesten oder letzten. Alte Einträge rutschen allmählich in der Liste nach unten, wenn neue Einträge hinzugefügt werden, es sei denn, alte Einträge im Suchverlauf wurden verwendet. In diesem Fall werden sie an den Anfang der Liste verschoben.
-- Die Liste ist nach Monaten sortiert.
-
-</TabItem>
-
-</Tabs>
+4. **Einstellungen** — tippen Sie auf das Zahnradsymbol in der oberen rechten Ecke, um die Verlaufseinstellungen zu öffnen, in denen Sie *Suchverlauf*, *Navigationsverlauf* und *Kartenmarkierungsverlauf* aktivieren oder deaktivieren, den Verlauf als Datei sichern (*Android*) oder exportieren (*iOS*) und den gesamten Verlauf löschen können.
 
 ### Objekttypen {#type-of-objects}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 Die folgenden **Objekttypen** gelangen in die Suchverlaufsliste:
 
 - **Orte**. Dies kann eine Adresse, ein Firmenname, eine Routennummer, Koordinaten, Markierungen, Sonderziele, OSM-Notizen oder Orte sein, auf die Sie auf der Karte getippt haben.
-- **Tracks und Wegpunkte**. Die Liste enthält Tracks, die Sie erstellt, aufgezeichnet oder heruntergeladen und in früheren Routen verwendet haben, sowie Wegpunkte, wenn Sie separat zu ihnen navigiert sind.
-- **Favoriten und Fotos**. Favoritenpunkte und Fotnotizen, die Sie geöffnet haben.
+- **Tracks und Wegpunkte**. Die Liste enthält Tracks, die Sie erstellt, aufgezeichnet oder heruntergeladen und in früheren Routen verwendet haben, Tracks, die Sie über die Suche geöffnet haben, sowie Wegpunkte, wenn Sie separat zu ihnen navigiert sind.
+- **Favoriten und Fotos**. Favoritenpunkte und Fotonotizen (*Android*), die Sie geöffnet haben.
 - **Ziele**. Punkte, zu denen Sie navigiert haben.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-Die folgenden **Objekttypen** gelangen in die Suchverlaufsliste:
-
-- **Orte**. Dies kann eine Adresse, ein Firmenname, eine Routennummer, Koordinaten, Markierungen, Sonderziele, OSM-Notizen oder Orte sein, auf die Sie auf der Karte getippt haben.
-- **Tracks und Wegpunkte**. Die Liste enthält Tracks, die Sie erstellt, aufgezeichnet oder heruntergeladen und in früheren Routen verwendet haben, sowie Wegpunkte, wenn Sie separat zu ihnen navigiert sind.
-
-</TabItem>
-
-</Tabs>
+- **POI-Kategorien und Filter**. Kategorien und [benutzerdefinierte Filter](./search-poi.md#custom-poi-filter), die Sie über die Suche geöffnet haben.
 
 
 ## Aktionen {#actions}
 
 Im Suchverlauf-Werkzeug können Sie unnötige Anfragen [löschen](#delete), alle auf einmal oder einzelne Einträge. Sie können den Verlauf [exportieren](#export-and-share). Die Android-App bietet eine zusätzliche Aktion zum [Teilen](#share-android) von Sucheinträgen als [GPX](../../technical/osmand-file-formats/osmand-gpx.md)-Datei.
 
-Sie können die Anzeige des gesamten Suchverlaufs **deaktivieren oder aktivieren**. In diesem Fall werden die Anfragen nicht vom Gerät gelöscht. Bei Android befindet sich der Schalter oben auf dem [Löschbildschirm](#delete) und in den Verlaufseinstellungen, die Sie über das Zahnradsymbol auf dem [Verlaufsbildschirm](#sort-and-filter) öffnen können. Bei iOS befindet er sich unter *Menü → Einstellungen → OsmAnd-Einstellungen → Verlauf → Suchverlauf*.
+Sie können die Anzeige des gesamten Suchverlaufs **deaktivieren oder aktivieren**. In diesem Fall werden die Anfragen nicht vom Gerät gelöscht. Der Schalter befindet sich in den Verlaufseinstellungen, die Sie über das Zahnradsymbol auf dem [Verlaufsbildschirm](#sort-and-filter) oder unter *Menü → Einstellungen → OsmAnd-Einstellungen → Verlauf* öffnen können. Auf Android befindet sich der Schalter auch oben auf dem [Löschbildschirm](#delete).
 
 
 ### Löschen {#delete}
@@ -237,7 +202,7 @@ Sie müssen **lange auf einen der Anfrageeinträge in der Liste tippen**, um den
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
 
 ![Allgemeine Einstellungen Verlauf Android](@site/static/img/personal/profiles/general_settings_history_android.png)
 
@@ -245,7 +210,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settin
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
 
 ![Allgemeine Einstellungen Verlauf iOS](@site/static/img/personal/profiles/history_settings_ios.png)
 

@@ -1,5 +1,5 @@
 ---
-source-hash: e36caad58f36cfd88f8d8bd575e69fdf2d3e8f63a1d4a934dba6e473f1b95388
+source-hash: dce48129e9401bf13572038c4c9b6fc296eef8e75071154a1b42ef3022e5e1ed
 sidebar_position: 2
 title:  Adresssuche
 ---
@@ -19,13 +19,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Die Adresssuche funktioniert offline mit heruntergeladenen Karten. Stellen Sie sicher, dass die Karte für die Region, in der Sie suchen, installiert ist. Die Ergebnisse hängen von den in OpenStreetMap verfügbaren Adressdaten ab.
 
-OsmAnd sortiert Suchergebnisse automatisch, sodass nahegelegene und relevantere Ergebnisse höher in der Liste erscheinen. Auf Android können Sie die Reihenfolge mit dem Sortierchip oben in der Ergebnisliste ändern. Der Chip zeigt die ausgewählte Option an. Tippen Sie darauf und wählen Sie im Menü *Sortieren nach* eine der folgenden Optionen:
+OsmAnd sortiert Suchergebnisse automatisch, sodass nahegelegene und relevantere Ergebnisse höher in der Liste erscheinen. Sie können die Reihenfolge mit dem Sortierchip oben in der Ergebnisliste ändern. Der Chip zeigt die ausgewählte Option an. Tippen Sie darauf und wählen Sie im Menü *Sortieren nach* eine der folgenden Optionen:
 - *Relevanz* — Sortiert die Ergebnisse danach, wie gut sie mit Ihrer Abfrage übereinstimmen.
 - *Nächste* — Sortiert die Ergebnisse nach Entfernung, wobei die nächstgelegenen Ergebnisse zuerst angezeigt werden.
 
-Auch auf Android erscheinen Chips mit Objekttypen wie *Ort*, *Stadt*, *Straße* oder *Postleitzahl* über den Ergebnissen. Tippen Sie auf einen Chip, um nur Ergebnisse dieses Typs anzuzeigen. Weitere Informationen finden Sie unter [Suchergebnisse sortieren](./search-all.md#sorting-search-results).
+Chips mit Objekttypen wie *Ort*, *Stadt*, *Straße* oder *Postleitzahl* erscheinen über den Ergebnissen. Tippen Sie auf einen Chip, um nur Ergebnisse dieses Typs anzuzeigen. Weitere Informationen finden Sie unter [Suchergebnisse sortieren](./search-all.md#sorting-search-results).
 
-Auf Android wird die Suche um das Kartenzentrum durchgeführt, wenn das Kartenzentrum mehr als 50 m von Ihrem Standort entfernt ist und die Karte Ihrer Position nicht folgt, und das Suchfeld zeigt *Suche N km entfernt* an. Wenn das Kartenzentrum mehr als 70 km von Ihrem Standort entfernt ist, erscheint neben dem Sortierchip ein Chip mit dem Suchbereich *Kartenmitte* oder *Mein Standort*. Tippen Sie darauf, um auszuwählen, wo gesucht werden soll. Weitere Informationen finden Sie unter [Suche um](./search-all.md#search-around).
+Wenn die Kartenmitte mehr als 50 m von Ihrem Standort entfernt ist und die Karte Ihrer Position nicht folgt, wird die Suche um die Kartenmitte durchgeführt. In diesem Fall kann neben dem Sortierchip ein Chip mit dem Suchbereich erscheinen. Tippen Sie darauf, um auszuwählen, wo gesucht werden soll: *Kartenmitte*, *Mein Standort* (*Android*) oder *In meiner Nähe* (*iOS*). Weitere Informationen finden Sie unter [Umgebungssuche](./search-all.md#search-around).
 
 OsmAnd bietet mehrere Möglichkeiten, zum *Suchwerkzeug* zu gelangen, wo sich der Abschnitt **Adresssuche** befindet.
 
@@ -59,7 +59,11 @@ Der Reiter *Adresse* enthält Schaltflächen für verschiedene Arten der Adresss
 - [**Postleitzahlsuche**](#postcode-search) — Immer verfügbar. Wechselt das Suchfeld zur Postleitzahleingabe. Die Liste bleibt leer, bis Sie mindestens ein Zeichen eingeben, dann erscheinen passende Ergebnisse.
 - [**Koordinatensuche**](#coordinates-search) — Immer verfügbar. Öffnet den Bildschirm zur Koordinateneingabe.
 
-Die Liste **Nächstgelegene Städte** wird unter den Schaltflächen angezeigt und zeigt bis zu 15 Städte und Orte um den Suchort, Ihren Standort oder das Kartenzentrum herum an. Jedes Element zeigt den Namen, seinen Typ *Stadt* oder *Ort* sowie die Entfernung und Richtung vom Suchort an. Auf Android wird auch die Region angezeigt.
+Auf iOS sind die Schaltflächen in zwei Gruppen angeordnet: *Straße in &lt;Stadt&gt; auswählen* und *Stadt auswählen* in der ersten Gruppe, *Postleitzahlsuche* und *Koordinatensuche* in der zweiten.
+
+Auf Android zeigt der Reiter *Adresse* nur Adressergebnisse an: Städte, Orte, Dörfer, Straßen, Gebäude und Postleitzahlen. POIs und Wikipedia-Artikel erscheinen nicht in seinen Listen.
+
+Die Liste **Nächstgelegene Städte** wird unter den Schaltflächen angezeigt und zeigt bis zu 15 Städte und Orte um den Suchstandort (Ihre Position oder die Kartenmitte) an. Jedes Element zeigt den Namen, seinen Typ *Stadt* oder *Ort*, die Entfernung und Richtung vom Suchstandort sowie die Region an. Tippen Sie auf eine Stadt, um die Liste ihrer Straßen zu öffnen.
 
 ## Volltextsuche {#full-text-search}
 
@@ -143,7 +147,7 @@ Die Suchmaschine toleriert auch gängige Variationen in der Adressformatierung, 
 
 <TabItem value="ios" label="iOS">
 
-![Stadtsuche iOS](@site/static/img/search/town_search_ios.png)
+![Stadtsuche iOS](@site/static/img/search/town_search_ios.webp)
 
 </TabItem>
 
@@ -153,8 +157,8 @@ Diese Art der Suche erleichtert das Auffinden bestimmter Orte innerhalb einer au
 
 - Tippen Sie dazu auf **Zuerst Stadt/Ort/Lokalität angeben** (Android) oder **Stadt auswählen** (iOS).
 - Wählen Sie in der sich öffnenden Liste die gewünschte Örtlichkeit aus. [Hier](#full-text-search) wird die Reihenfolge beschrieben, in der die Suchanfragen angezeigt werden und welche Informationen zu jedem Element verfügbar sind.
-- Auf Android tippen Sie auf den Sortierchip, um *Relevanz* oder *Nächste* auszuwählen. Wenn das Kartenzentrum mehr als 70 km von Ihrem Standort entfernt ist, verwenden Sie den Suchbereichs-Chip, um zwischen *Kartenmitte* und *Mein Standort* zu wählen. Chips mit in den Ergebnissen gefundenen Örtlichkeitstypen wie *Stadt*, *Ort* oder *Dorf* erscheinen über der Liste. Tippen Sie auf einen Chip, um nur Ergebnisse dieses Typs anzuzeigen.
-- Auf dem nächsten Bildschirm können Sie entweder die Adresse weiter verfeinern oder den Ort auf der Karte anzeigen. Tippen Sie auf iOS auf *Auf der Karte anzeigen* unter dem Sucheingabefeld. Tippen Sie auf Android auf die Schaltfläche *Auf der Karte anzeigen*, die schwebende Schaltfläche in der unteren rechten Ecke.
+- Tippen Sie auf den Sortierchip, um *Relevanz* oder *Nächste* auszuwählen. Verwenden Sie den Suchbereichs-Chip, um auszuwählen, wo gesucht werden soll. Chips mit in den Ergebnissen gefundenen Örtlichkeitstypen wie *Stadt*, *Ort* oder *Dorf* erscheinen über der Liste. Tippen Sie auf einen Chip, um nur Ergebnisse dieses Typs anzuzeigen.
+- Auf dem nächsten Bildschirm können Sie entweder die Adresse weiter verfeinern oder den Ort auf der Karte anzeigen. Tippen Sie auf die Schaltfläche *Auf Karte anzeigen* unten auf dem Bildschirm.
 - Um Ihre Suche zu spezifizieren, können Sie den ganzen oder nur einen Teil des Namens der Stadt, des Ortes oder des Dorfes eingeben, in dem sich die gesuchte Adresse befindet. Dies ermöglicht es Ihnen, Ihre Suche einzugrenzen und eine genauere Liste zu erhalten.
 - Ein Tippen auf das letzte Element in der Adresse, die Hausnummer oder den Namen der Kreuzung, öffnet das [Kartenkontextmenü](../map/map-context-menu.md#select-an-object-single-tap) des Objekts.  
 
@@ -176,7 +180,7 @@ Diese Art der Suche erleichtert das Auffinden bestimmter Orte innerhalb einer au
 
 <TabItem value="ios" label="iOS">
 
-![Straßensuche iOS](@site/static/img/search/address_street_search_3_ios.png) ![Straßensuche Android](@site/static/img/search/address_street_search_4_ios.png)
+![Straßensuche iOS](@site/static/img/search/address_street_search_ios.webp) ![Straßensuche iOS](@site/static/img/search/address_street_search_4_ios.png)
 
 </TabItem>
 
@@ -186,7 +190,7 @@ Die Straßensuche wird in der zuletzt gesuchten Stadt durchgeführt. Ihr Name wi
 
 - Um diese Art der Suche zu verwenden, tippen Sie auf **Straße in &lt;Stadt&gt; suchen** (*Android*) oder **Straße in &lt;Stadt&gt; auswählen** (*iOS*).
 - Der Stadtname ist bereits im Suchfeld eingetragen, und die Liste der Straßen der Stadt öffnet sich sofort. Im Suchfeld neben dem Stadtnamen können Sie mit der Eingabe des Straßennamens beginnen und die Liste wird verfeinert, um Ihnen die am besten passenden Ergebnisse zu liefern.
-- Auf Android tippen Sie auf den Sortierchip, um *Relevanz* oder *Nächste* auszuwählen. Wenn das Kartenzentrum mehr als 70 km von Ihrem Standort entfernt ist, verwenden Sie den Suchbereichs-Chip, um zwischen *Kartenmitte* und *Mein Standort* zu wählen. Chips mit in den Ergebnissen gefundenen Objekttypen wie *Straße* oder *Gebäude* erscheinen über der Liste. Tippen Sie auf einen Chip, um nur Ergebnisse dieses Typs anzuzeigen.
+- Tippen Sie auf den Sortierchip, um *Relevanz* oder *Nächste* auszuwählen. Verwenden Sie den Suchbereichs-Chip, um auszuwählen, wo gesucht werden soll. Chips mit in den Ergebnissen gefundenen Objekttypen wie *Straße* oder *Gebäude* erscheinen über der Liste. Tippen Sie auf einen Chip, um nur Ergebnisse dieses Typs anzuzeigen.
 - Wählen Sie eine Straße aus, um die Liste ihrer Gebäude zu öffnen. Wählen Sie die gewünschte Hausnummer aus, um das [Kartenkontextmenü](../map/map-context-menu.md#select-an-object-single-tap) der Adresse zu öffnen.
 - In anderen Punkten ist die Straßensuche die gleiche wie bei [Stadt auswählen](#select-city).
 
@@ -204,28 +208,22 @@ Die Straßensuche wird in der zuletzt gesuchten Stadt durchgeführt. Ihr Name wi
 
 ![Postleitzahlsuche Android](@site/static/img/search/postcode_android.webp)
 
-Tippen Sie auf der Registerkarte *Adresse* auf **Postleitzahlsuche**. Die Liste bleibt leer, bis Sie mit der Eingabe beginnen. Geben Sie die Postleitzahl ein, auch nur eine einzelne Ziffer, und die App bietet eine Liste passender Postleitzahlen an.
-
-- Tippen Sie auf den Sortierchip, um *Relevanz* oder *Nächste* auszuwählen. Wenn das Kartenzentrum mehr als 70 km von Ihrem Standort entfernt ist, verwenden Sie den Suchbereichs-Chip, um zwischen *Kartenmitte* und *Mein Standort* zu wählen. Tippen Sie auf den Chip *Postleitzahl*, um nur Postleitzahlen in der Liste anzuzeigen.
-- Wählen Sie die gewünschte Postleitzahl aus. Die Liste der Straßen mit dieser Postleitzahl öffnet sich, und die Postleitzahl bleibt im Suchfeld.
-- Um die Adresse zu verfeinern, wählen Sie eine Straße und dann die Hausnummer aus. Dadurch wird das [Kartenkontextmenü](../map/map-context-menu.md#select-an-object-single-tap) der Adresse geöffnet.
-- Um die Postleitzahl selbst auf der Karte anzuzeigen, tippen Sie auf die Schaltfläche *Auf der Karte anzeigen*, die schwebende Schaltfläche in der unteren rechten Ecke. Die Karte öffnet sich mit dem [Kontextmenü](../map/map-context-menu.md#select-an-object-single-tap) der Postleitzahl.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Postleitzahlsuche iOS](@site/static/img/search/postcode_ios.png)
-
-**Um die *Postleitzahlsuche* zu verwenden, müssen Sie nur die Nummer eingeben**, die sogar aus einer einzigen Ziffer bestehen kann, und die Anwendung bietet eine Liste der verfügbaren relevanten Postleitzahlen an.
-
-- Wählen Sie den gewünschten Code aus und tippen Sie darauf.
-- Sie können die Funktion *Postleitzahl *Nummer* auf der Karte anzeigen* verwenden. Dies öffnet ein [Kartenkontextmenü](../map/map-context-menu.md#select-an-object-single-tap) mit der ausgewählten Postleitzahl ohne zusätzliche Informationen über den Standort.
-- Sie können Ihre Suche nach diesem Code verfeinern, indem Sie zuerst die gewünschte Straße aus der Liste und dann die Nummer auswählen.
+![Postleitzahlsuche iOS](@site/static/img/search/postcode_ios.webp)
 
 </TabItem>
 
 </Tabs>
+
+Tippen Sie auf der Registerkarte *Adresse* auf **Postleitzahlsuche**. Die Liste bleibt leer, bis Sie mit der Eingabe beginnen. Geben Sie die Postleitzahl ein, auch nur eine einzelne Ziffer, und die App bietet eine Liste passender Postleitzahlen an.
+
+- Tippen Sie auf den Sortierchip, um *Relevanz* oder *Nächste* auszuwählen. Verwenden Sie den Suchbereichs-Chip, um auszuwählen, wo gesucht werden soll. Tippen Sie auf den Chip *Postleitzahl*, um nur Postleitzahlen in der Liste anzuzeigen.
+- Wählen Sie die gewünschte Postleitzahl aus. Die Liste der Straßen mit dieser Postleitzahl öffnet sich, und die Postleitzahl bleibt im Suchfeld.
+- Um die Adresse zu verfeinern, wählen Sie eine Straße und dann die Hausnummer aus. Dadurch wird das [Kartenkontextmenü](../map/map-context-menu.md#select-an-object-single-tap) der Adresse geöffnet.
+- Um die Postleitzahl selbst auf der Karte anzuzeigen, tippen Sie auf die Schaltfläche *Auf Karte anzeigen* unten auf dem Bildschirm. Die Karte öffnet sich mit dem [Kontextmenü](../map/map-context-menu.md#select-an-object-single-tap) der Postleitzahl.
 
 **Die Suche nach Postleitzahl kann in den folgenden Fällen nützlich sein:**
 
@@ -249,7 +247,7 @@ Weitere Informationen finden Sie unter **[Postleitzahldaten des Vereinigten Kön
 
 <TabItem value="ios" label="iOS">
 
-![Koordinatensuche iOS](@site/static/img/search/coordinates_search_ios.png)
+![Koordinatensuche iOS](@site/static/img/search/coordinates_search_ios.webp)
 
 </TabItem>
 

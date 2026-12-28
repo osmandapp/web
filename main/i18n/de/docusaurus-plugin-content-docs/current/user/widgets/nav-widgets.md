@@ -1,5 +1,5 @@
 ---
-source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
+source-hash: 5ced15c202a2b4b1678a5e9c475f278d528858203cab1dd6193ed3488faf88ec
 sidebar_position: 4
 title:  Navigations-Widgets
 ---
@@ -30,7 +30,7 @@ Navigations-Widgets in OsmAnd sind so konzipiert, dass sie sowohl den **aktiven*
 
 - **Anforderungen:**  
   - Ein **Ziel** festlegen.  
-  - Die **Route** mit der Funktion *Directions* berechnen.  
+  - Die **Route** mit der Funktion *Navigation* berechnen.  
   - Navigation **starten** (Sprachführung ist optional).
   - Nur verfügbar, wenn man sich entlang der Route bewegt.
 
@@ -45,7 +45,7 @@ Navigations-Widgets in OsmAnd sind so konzipiert, dass sie sowohl den **aktiven*
 
 - **So funktioniert es:**  
   - Es wird kein Ziel benötigt.  
-  - Funktioniert automatisch, wenn Sie ein **Navigationsprofil** auswählen (z. B. *Driving*, *Cycling*).  
+  - Funktioniert automatisch, wenn Sie ein **Navigationsprofil** auswählen (z. B. *Autofahren*, *Radfahren*).  
 
 - **Funktionalität:**  
   - Versucht, die Straße, der Sie folgen, anhand von GPS-Daten zu bestimmen.  
@@ -332,7 +332,7 @@ Die *Routenführungs*-Widgets enthalten Informationen über:
 
 Das **Fahrspur**-Widget hebt die aktuelle Fahrspur bei aktiver Navigation hervor und zeigt das Fahrspurlayout für die tatsächliche Straße bei passiver Navigation an. Unter dem Fahrspurdiagramm wird auch ein Entfernungsindikator angezeigt, der angibt, wie weit es noch bis zum Manöver ist, auf das sich die Fahrspurführung bezieht. Dieses Widget ist nur für die oberen und unteren Leisten verfügbar. Die Daten stammen aus dem [OpenStreetMap-Projekt](https://wiki.openstreetmap.org/wiki/Key:turn). Wenn die Kartendaten keine Richtung für jede Fahrspur angeben, ergänzt OsmAnd die fehlenden Richtungen basierend auf dem Layout der Kreuzung.
 
-Auf Android enthält die Widget-Einstellung die Option *Anzeige an kleineren Kreuzungen bei Geradeausfahrt*, die standardmäßig aktiviert ist. Mit dieser Option zeigt das Widget Fahrspuren an jeder Kreuzung an, die Sie bei Geradeausfahrt passieren, auch wenn es für diese Kreuzung keine Sprachansage gibt.
+Die Widget-Einstellung enthält die Option *Anzeige an kleineren Kreuzungen bei Geradeausfahrt*, die standardmäßig aktiviert ist. Mit dieser Option zeigt das Widget Fahrspuren an jeder Kreuzung an, die Sie bei Geradeausfahrt passieren, auch wenn es für diese Kreuzung keine Sprachansage gibt.
 
 
 ### Nächste Abbiegung {#next-turn}

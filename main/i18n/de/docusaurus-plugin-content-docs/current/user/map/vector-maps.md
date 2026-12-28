@@ -49,7 +49,7 @@ Für eine detaillierte Beschreibung der verfügbaren Stile und Anleitungen zum E
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_mode"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_mode"/>*  
 
 ![Kartenmodus](@site/static/img/map/map_mode_andr.png)
 
@@ -57,7 +57,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_wi
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,map_mode"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,map_mode"/>*
 
 ![Kartenmodus](@site/static/img/map/map_mode_4-9_ios.png)
 
@@ -83,13 +83,13 @@ Die Karte kann je nach ausgewähltem Modus aus einer Liste von Optionen in einem
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,rendering_attr_roadStyle_name"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,rendering_attr_roadStyle_name"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_attr_roadStyle_name"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_attr_roadStyle_name"/>*
 
 </TabItem>
 
@@ -120,7 +120,7 @@ Spezielle Einstellungen für Straßen, bei denen Sie die Farben an den Straßena
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,rendering_category_details"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,rendering_category_details"/>*
 
 </TabItem>
 
@@ -171,13 +171,13 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_wi
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,shared_string_hide"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,shared_string_hide"/>*  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_category_hide"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_category_hide"/>*
 
 </TabItem>
 
@@ -202,13 +202,13 @@ Um die Sichtbarkeit der Karte zu verbessern, müssen Sie möglicherweise bestimm
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,icon_group_transport"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,icon_group_transport"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_category_transport"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_category_transport"/>*
 
 </TabItem>
 
@@ -265,13 +265,13 @@ Diese Einstellung hilft, die Vergrößerung der Karte zu ändern. Sie ist für R
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,text_size"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,text_size"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,text_size"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,text_size"/>*
 
 </TabItem>
 
@@ -293,7 +293,7 @@ Wenn die Namen auf der Karte von der OSM-Community nicht in die gewünschte Spra
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_locale"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_locale"/>*
 
 - **Lokale Namen**   
     ![Kartensprache lokale Namen](@site/static/img/map/map-language-local-names_2.png)
@@ -308,7 +308,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,map_wi
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_language,map_locale"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_language,map_locale"/>*
 
 - **Lokale Namen**    
     ![Kartensprache lokale Namen](@site/static/img/map/map-language-local-names_2.png)
@@ -345,13 +345,13 @@ Einige verwandte Schriftartenprobleme wurden auf GitHub dokumentiert: [3911](htt
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/>*  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/>*
 
 </TabItem>
 
@@ -365,7 +365,7 @@ Höhenlinien sind mit allen Kartenstilen kompatibel und können über das [Höhe
 
 ### Gelände {#terrain}
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,shared_string_terrain"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,shared_string_terrain"/>*
 
 Die Gelände-Option ermöglicht es Ihnen, drei Funktionen wie Hillshade, Steigung und Höhe anzupassen. Für weitere Details siehe den [Topographie](../plugins/topography.md#terrain) Artikel.
 
@@ -375,7 +375,7 @@ Die Gelände-Option ermöglicht es Ihnen, drei Funktionen wie Hillshade, Steigun
 
 <TabItem value="android" label="Android"> 
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*  
 
 ![3D-Gebäude](@site/static/img/map/3d_buildings_1_new.png) ![3D-Gebäude](@site/static/img/map/3d_buildings_2.png)
 
@@ -383,7 +383,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_p
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*
 
 ![3D-Gebäude](@site/static/img/map/3d_buildings_1_ios_new.png) ![3D-Gebäude](@site/static/img/map/3d_buildings_2_ios.png)
 
@@ -397,7 +397,7 @@ Unter Android ist diese Option nur verfügbar, wenn das Topographie-Plugin aktiv
 
 ### 3D-Relief {#3d-relief}
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d"/>*
 
 Die 3D-Relief-Funktion erzeugt ein erhöhtes Relief und bietet eine dreidimensionale Darstellung der Landschaft. 3D Relief funktioniert offline und kann mit [OsmAnd Vektorkarten](../map/vector-maps.md) oder beliebigen [Rasterkarten](../map/raster-maps.md#layers) als [Kartenquelle](../map/raster-maps.md#main) oder als [Unterlage/Überlagerung](../map/raster-maps.md#overlay) verwendet werden. Detailliertere Informationen finden Sie [hier](../plugins/topography.md#3d-relief).
 
@@ -407,7 +407,7 @@ Die 3D-Relief-Funktion erzeugt ein erhöhtes Relief und bietet eine dreidimensio
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
 ![Nautische Tiefe Linienbreite Android](@site/static/img/map/nautical_depth_width_and.png)  ![Nautische Tiefe Farbe Android](@site/static/img/map/nautical_depth_color_and.png)
 
@@ -415,7 +415,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_p
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
 ![Nautische Tiefe Linienbreite iOS](@site/static/img/map/nautical_depth_width_ios.png)  ![Nautische Tiefe Farbe iOS](@site/static/img/map/nautical_depth_color_ios.png)
 
@@ -433,7 +433,7 @@ Weitere Details zur nautischen Kartenansicht finden Sie auf der [Seite des Nauti
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
 ![Globusansicht](@site/static/img/map/globe_view_1.png) ![Globusansicht](@site/static/img/map/globe_view_2.png)
 
@@ -441,7 +441,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_p
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
 ![Globusansicht](@site/static/img/map/globe_view_1_ios.png) ![Globusansicht](@site/static/img/map/globe_view_2_ios_new.png)
 
@@ -460,7 +460,7 @@ Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugi
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
 ![Grenzen anzeigen Android](@site/static/img/map/show-borders-andr.png)  
 
@@ -468,7 +468,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,show_b
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
 ![Grenzen anzeigen iOS](@site/static/img/map/show-borders-ios.png)
 
@@ -492,7 +492,7 @@ Unter Android werden archivierte Karten in **Orange** angezeigt. Unter iOS werde
 Die Farbanpassung des Koordinatengitters ist eine [kostenpflichtige Funktion](../purchases/index.md).  
 :::
 
-Gehe zu: *Menü → Karte konfigurieren → Anzeigen → Koordinatengitter*  
+Gehen Sie zu: *Menü → Karte konfigurieren → Anzeigen → Koordinatengitter*  
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -544,13 +544,13 @@ Standardmäßig verwendet das Gitter das Format DDD.DDDDD. Das in diesem Menü a
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
 </TabItem>
 

@@ -1,5 +1,5 @@
 ---
-source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
+source-hash: b51b1a5cdf74e4faf7fc1d4da9898bf7f5e51b592186c1a5a9a33df08a2cb51f
 sidebar_position: 3
 title:  Globale Einstellungen
 ---
@@ -25,15 +25,15 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
-![Profile Allgemeine Einstellungen Android](@site/static/img/personal/profiles/global_sett_1_andr.png)  ![Profile Allgemeine Einstellungen Android](@site/static/img/personal/profiles/global_sett_2_andr.png)
+![Profile Allgemeine Einstellungen Android](@site/static/img/personal/profiles/global_sett_1_andr.webp)  ![Profile Allgemeine Einstellungen Android](@site/static/img/personal/profiles/global_sett_2_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
 ![Profile Allgemeine Einstellungen iOS](@site/static/img/personal/profiles/general_settings_1_ios.png)
 
@@ -92,7 +92,7 @@ Das [**<Translate ios="true" ids="carplay_profile"/>**](../navigation/car-play.m
 
 ![Profile Speichereinstellungen Android](@site/static/img/personal/profiles/main_storage.webp) ![Profile Speichereinstellungen Android](@site/static/img/personal/profiles/media_storage.webp)
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,data_storage,main_storage"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,data_storage,main_storage"/>*
 
 1. **Gerätespeicher** zeigt an, wie viel freier Speicherplatz auf Ihrem Gerät verbleibt. Tippen Sie auf ein Feld, um zum Menü [*Karten und Ressourcen*](../personal/maps-resources.md#local-menu) zu gelangen, wo Sie detaillierte Informationen zu Ihren OsmAnd-Daten anzeigen und verwalten können.
 
@@ -109,7 +109,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settin
 In den Android-Versionen 11-12 wurden neue Richtlinien für den Speicherzugriff implementiert. Details finden Sie im Abschnitt [**Fehlerbehebung**](../troubleshooting/maps-data.md#maps-slowly-loading-on-android-11-12-sd-card).
 :::
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,data_storage,media_storage"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,data_storage,media_storage"/>*
 
 Die Einstellung **Medienspeicher** bestimmt, wo Fotos, Videos und Audiodateien gespeichert werden, die mit Favoriten, Tracks und anderen OsmAnd-Elementen verknüpft sind. Sie können einen Speicherort wählen, je nachdem, ob die Dateien privat bleiben oder von anderen Apps zugänglich sein sollen.
 - **Hauptspeicher** — <Translate android="true" ids="media_storage_main_storage_descr"/>
@@ -128,13 +128,13 @@ Es gibt auch den Schalter *Immer eine lokale Kopie behalten*. Wenn er aktiviert 
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *iOS-Gerät → Einstellungen → Allgemein → iPhone-Speicher → OsmAnd Maps*  
+Gehen Sie zu: *iOS-Gerät → Einstellungen → Allgemein → iPhone-Speicher → OsmAnd Maps*  
 
 ![Allgemeine Einstellungen Speicher iOS](@site/static/img/personal/profiles/general_settings_storage_ios.png)  
 
 OsmAnd-Dateien sind in der Anwendung [*Dateien*](https://apps.apple.com/us/app/files/id1232058109) sichtbar. Sie können auf alle OsmAnd-Dateien zugreifen: [Tracks](../personal/tracks/manage-tracks.md), [Favoriten](../personal/favorites.md), [Karten](../personal/maps-resources.md), [rendering.xml](../../technical/build-osmand/rendering.md), [routing.xmlustom](../../technical/build-osmand/routing.md). Folgen Sie dazu dem folgenden Pfad:  
 
-Gehe zu: *Dateien → Auf meinem iPhone → OsmAnd Maps*
+Gehen Sie zu: *Dateien → Auf meinem iPhone → OsmAnd Maps*
 
 ![Allgemeine Einstellungen Speicher iOS](@site/static/img/personal/profiles/files-1.png) ![Allgemeine Einstellungen Speicher iOS](@site/static/img/personal/profiles/files-2.png)
 
@@ -178,6 +178,17 @@ Das Bild für die 3D-Ansicht der Karte wird Kachel für Kachel geladen, dann all
 </table>
 
 
+### Energiesparmodus {#battery-saving-mode}
+
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,battery_saving_mode"/> (nur Android)*
+
+![Allgemeine Einstellungen Energiesparmodus](@site/static/img/personal/global-settings/battery_saving_mode_andr.webp)
+
+**<Translate android="true" ids="battery_saving_mode"/>** begrenzt die Karte auf 20 Bilder pro Sekunde, um den Akkuverbrauch und die Erwärmung des Geräts zu verringern. Die Kartenbewegung wird dadurch weniger flüssig. Diese Einstellung deaktiviert außerdem das sanfte Ein- und Ausblenden von Kartensymbolen und Beschriftungen.
+
+Die Einstellung ist nur verfügbar, wenn [Version 2 (OpenGL)](#map-rendering-engine) als Karten-Rendering-Engine ausgewählt ist. Unter iOS befindet sich der Energiesparmodus in den Einstellungen des [Entwicklungs-Plugins](../plugins/development.md#troubleshooting).
+
+
 ## Datenschutz und Sicherheit {#privacy-and-security}
 
 OsmAnd ermöglicht es Ihnen zu wählen, ob Sie Ihre *[In-App-Aktivitäten](#analytics)* und [Identifikatoren](#identifiers) (*nur Android*) in der App teilen, Ihren *[Verlauf](#history)* bearbeiten und einen *[Proxy](#proxy)* (*nur Android*) Ihrer Wahl verwenden möchten.  
@@ -192,7 +203,7 @@ Weitere Informationen finden Sie in der [*OsmAnd Datenschutz- und Sicherheitsric
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,analytics_pref_title"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,analytics_pref_title"/>*  
 
 ![Allgemeine Einstellungen Analytik Android](@site/static/img/personal/profiles/general_settings_analitics_andr.png)  
 
@@ -200,7 +211,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settin
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,send_anonymous_data"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,send_anonymous_data"/>*
 
 ![Allgemeine Einstellungen Anonyme Daten senden iOS](@site/static/img/personal/profiles/general_settings_send_anonymous_data_ios.png)
 
@@ -208,7 +219,7 @@ Gehe zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,o
 
 </Tabs>
 
-Die Einstellung **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) oder **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) ermöglicht es Ihnen zu wählen, ob Sie anonyme Daten über *Heruntergeladene Karten* und *Besuchte Bildschirme* (*Android*) bereitstellen möchten. Unter iOS steuert diese Einstellung außerdem, ob die App Informationen über die Apple-Ads-Kampagne sendet, die zur Installation der App geführt hat.  
+Die Einstellung **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) oder **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) ermöglicht es Ihnen zu wählen, ob Sie anonyme Daten über *Heruntergeladene Karten* und *Besuchte Bildschirme* (*Android*) bereitstellen möchten. Unter iOS steuert diese Einstellung außerdem, ob die App Informationen über die Apple-Ads-Kampagne sendet, die zur Installation der App geführt hat (Kampagne, Anzeigengruppe, Keyword und ob die Installation von einem Anzeigenklick stammt), mit Anfragen für In-App-Nachrichten und Kaufanfragen. Wenn die Einstellung deaktiviert ist, werden diese Informationen weder gelesen noch gesendet.  
 
 :::note
 Daten über Ihren Standort oder die Orte, die Sie auf der Karte ansehen, werden nicht erfasst.
@@ -227,7 +238,7 @@ Eine **UUID** (*Unique User Identifier* - Eindeutige Benutzerkennung) wird für 
 - Eine zufällige UUID wird verwendet, um Offline-Karten von OsmAnd-Servern herunterzuladen, um die rationelle Nutzung von Serverressourcen zu steuern, die Verkehrsnutzung vorherzusagen und allgemeine monatliche Berichte über Karten-Downloads bereitzustellen.
 - Die UUID ändert sich alle 3 Monate.  
 - Ab der OsmAnd-Version 4.3 können Sie die Erfassung von Benutzerdaten bei der Nutzung der OsmAnd-App deaktivieren. Dann wird die UUID bei keiner Download-Anfrage gesendet.
-- Bei Installationen aus Google Play sendet die App außerdem die Werbekampagne, die zur Installation geführt hat (Kampagnenquelle, Medium und Name sowie ob die Installation von einem Werbeklick stammt), mit Anfragen zur Update-Prüfung und zu Käufen. Wenn das Senden der UUID deaktiviert ist, werden diese Informationen weder gelesen noch gesendet.
+- Bei Installationen aus Google Play sendet die App außerdem die Werbekampagne, die zur Installation geführt hat (Kampagnenquelle, Medium und Name sowie ob die Installation von einem Werbeklick stammt), mit Anfragen für In-App-Nachrichten und Kaufanfragen. Wenn das Senden der UUID deaktiviert ist, werden diese Informationen weder gelesen noch gesendet.
 - Weitere Informationen finden Sie in den [Nutzungsbedingungen (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier).
 
 
@@ -237,7 +248,7 @@ Eine **UUID** (*Unique User Identifier* - Eindeutige Benutzerkennung) wird für 
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
 
 ![Allgemeine Einstellungen Verlauf Android](@site/static/img/personal/profiles/general_settings_history_android.png) ![Allgemeine Einstellungen Verlauf Android](@site/static/img/personal/profiles/general_settings_history_android_new_2.png)
 
@@ -245,7 +256,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settin
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
 
 ![Allgemeine Einstellungen Verlauf iOS](@site/static/img/personal/profiles/history_settings_ios.png) ![Allgemeine Einstellungen Verlauf iOS](@site/static/img/personal/profiles/history_settings_ios_4.png)  
 
@@ -371,7 +382,7 @@ OsmAnd kann Sie [vor Radarkameras warnen](../navigation/guidance/navigation-sett
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  
 
 ![Allgemeine Einstellungen Kameras Android](@site/static/img/personal/profiles/uninstall_speed_camera_1_andr.png)   ![Allgemeine Einstellungen Kameras Android](@site/static/img/personal/profiles/uninstall_speed_camera_2_andr.png)
 
@@ -379,7 +390,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,shared_string_settin
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  
 
 ![Allgemeine Einstellungen Kameras iOS](@site/static/img/personal/profiles/uninstall_speed_camera_1_ios.png)   ![Allgemeine Einstellungen Kameras iOS](@site/static/img/personal/profiles/uninstall_speed_camera_2_ios.png)
 

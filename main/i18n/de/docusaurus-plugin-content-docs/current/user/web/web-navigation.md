@@ -19,7 +19,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Übersicht {#overview}
 
-Verwenden Sie **Navigation im Web**, um eine Route auf der Karte zu erstellen und die Abbiege-für-Abbiege-Anleitung vorab anzusehen. Sie berechnet eine Route für den ausgewählten Fortbewegungsmodus, zeigt die erwartete Distanz und Zeit an und ermöglicht es Ihnen, Höhenänderungen und bevorstehende Abbiege zu überprüfen. Sie können die Route in den Navigations-Einstellungen (z. B. durch Erlauben oder Vermeiden bestimmter Straßentypen oder die Verwendung von Fahrzeugparametern) feinabstimmen und bei Bedarf mehrere Routenpunkte verwenden.
+Verwenden Sie **Navigation im Web**, um eine Route auf der Karte zu erstellen und die Turn-by-Turn-Anleitung vorab anzusehen. Sie berechnet eine Route für den ausgewählten Fortbewegungsmodus, zeigt die erwartete Distanz und Zeit an und ermöglicht es Ihnen, Höhenänderungen und bevorstehende Abbiegehinweise zu überprüfen. Sie können die Route in den Navigations-Einstellungen (z. B. durch Erlauben oder Vermeiden bestimmter Straßentypen oder die Verwendung von Fahrzeugparametern) feinabstimmen und bei Bedarf mehrere Routenpunkte verwenden.
 
 
 ## Route starten {#start-a-route}
@@ -70,7 +70,7 @@ Typische Abschnitte umfassen:
 
 ## Track anhängen {#attaching-track}
 
-Der **[An Straßen anheften](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)**-Block ermöglicht es Ihnen, einen vorhandenen GPX-Track als Basis für die Navigation zu verwenden. OsmAnd Web passt den Track an nahegelegene Straßen an, um Abbiege-für-Abbiege-Anleitungen bereitzustellen.
+Der **[An Straßen anpassen](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)**-Block ermöglicht es Ihnen, einen vorhandenen GPX-Track als Basis für die Navigation zu verwenden. OsmAnd Web passt den Track an nahegelegene Straßen an, um Turn-by-Turn-Anleitungen bereitzustellen.
 
 Wenn Sie Track auswählen anklicken, öffnet der Browser einen Dateiauswahldialog, in dem Sie eine .gpx-Datei von Ihrem Computer auswählen können. Nach der Auswahl eines Tracks:
 - Der Track wird auf der Karte angezeigt und zur Routenberechnung verwendet.
@@ -83,18 +83,18 @@ Wenn Sie Track auswählen anklicken, öffnet der Browser einen Dateiauswahldialo
 
 ![Web-Navigation](@site/static/img/web/navigation_overview.png) ![Web-Navigation](@site/static/img/web/navigation_turns_new.png)
 
-Wenn eine Route berechnet wird, zeigt das Panel eine grundlegende Zusammenfassung (Distanz, Zeit, Anstieg/Abstieg) und eine Schaltfläche **Details**. Verwenden Sie Details, um die Routenansicht mit mehreren Tabs zu öffnen. Die Haupttabs umfassen Übersicht, Track und Punkte. Der Abbiege-Tab ist über den Pfeil (›) in der Tab-Leiste verfügbar.
+Wenn eine Route berechnet wird, zeigt das Panel eine grundlegende Zusammenfassung (Distanz, Zeit, bergauf/bergab) und eine Schaltfläche **Details**. Verwenden Sie Details, um die Routenansicht mit mehreren Tabs zu öffnen. Die Haupttabs umfassen Übersicht, Track und Punkte. Der Tab Abbiegehinweise ist über den Pfeil (›) in der Tab-Leiste verfügbar.
 
 Übersicht fasst die Route und Höhenangaben zusammen:
 - **Punkte** — die Anzahl der Routenpunkte, die zur Erstellung der Route verwendet werden.
 - **Route** — Distanz und Zeit.
-- **Anstieg/Abstieg** — Gesamtaufstieg und -abstieg.
+- **Bergauf/Bergab** — Gesamtaufstieg und -abstieg.
 - **Höhe (min/durchschn/max)** — Höhenstatistiken für die Route.
 - **Höhe (Satellit)** — berechnet die Höhenangaben des Tracks neu unter Verwendung von Geländedaten (DEM) und aktualisiert das Höhen-diagramm.
 
 Unter der Zusammenfassung hilft das Höhenprofil-Diagramm Ihnen, das Routenprofil zu untersuchen. Sie können Höhe und Steigung umschalten und den Schieberegler unter dem Diagramm verwenden, um sich auf einen bestimmten Teil der Route zu konzentrieren.
 
-Verwenden Sie Abbiege für Abbiege-für-Abbiege-Anleitungen. Die Route ist auch mit orangen Kreisen entlang der Linie markiert. Klicken Sie auf einen Kreis, um ein Pop-up mit der entsprechenden Navigationsanweisung zu öffnen. Das Pop-up kann auch enthalten:
+Verwenden Sie Abbiegehinweise für Turn-by-Turn-Anleitungen. Die Route ist auch mit orangen Kreisen entlang der Linie markiert. Klicken Sie auf einen Kreis, um ein Pop-up mit der entsprechenden Navigationsanweisung zu öffnen. Das Pop-up kann auch enthalten:
 - Vermeiden — vermeidet diesen spezifischen Abschnitt.
 - Way-ID — ein Link zum zugrunde liegenden OSM-Way für diesen Teil der Route.
 
@@ -118,7 +118,7 @@ Unterschiede:
 - Vollständige Track-Daten können Routing-/Navigationsinformationen zusätzlich zur Track-Geometrie enthalten (nützlich, wenn Sie Navigationsanweisungen beibehalten oder die Route in OsmAnd neu bearbeiten möchten).
 - Vereinfachter Track exportiert eine sauberere GPX für andere Apps, indem Routing-/Navigationsdaten entfernt und nur die Track-Form belassen werden. Wegpunkte werden beim Exportieren eines vereinfachten Tracks erhalten.
 
-Sie können die Route als Track speichern, indem Sie *In die Cloud speichern / In OsmAnd Cloud hochladen* verwenden. Dies öffnet einen Dialog, in dem Sie das Speichern in Cloud-Tracks bestätigen, den Namen bearbeiten, optional einen Ordner wählen und dann Speichern oder Abbrechen können. Wenn Sie nicht angemeldet sind, öffnet *In die Cloud speichern / In OsmAnd Cloud hochladen* die Preisseite.
+Sie können die Route als Track speichern, indem Sie *In Cloud speichern / In OsmAnd Cloud hochladen* verwenden. Dies öffnet einen Dialog, in dem Sie das Speichern in Cloud-Tracks bestätigen, den Namen bearbeiten, optional einen Ordner wählen und dann Speichern oder Abbrechen können. Wenn Sie nicht angemeldet sind, öffnet *In Cloud speichern / In OsmAnd Cloud hochladen* die Preisseite.
 
 ![Web-Navigation](@site/static/img/web/download_options.png)
 

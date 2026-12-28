@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -47,6 +47,8 @@ Während Ihr Gerät mit *CarPlay* verbunden ist, ist die Karte auf dem App-Bilds
 
 - [Mein Standort](../widgets/map-buttons.md#my-position-and-zoom). Verschiebt den sichtbaren Teil der Karte so, dass Ihr aktueller Standort in der Mitte des Bildschirms liegt.
 - [Zoom](../widgets/map-buttons.md#my-position-and-zoom). Ermöglicht das Vergrößern und Verkleinern des sichtbaren Teils der Karte.
+
+Damit die Karte bei langen Fahrten flüssig und reaktionsschnell bleibt, begrenzt OsmAnd die Bildrate der Karte in *CarPlay* automatisch auf 20 FPS (15 FPS auf Fahrzeugbildschirmen mit einer Bildwiederholrate von 30 Hz). Dies gilt auch für das [Multifunktions-Dashboard](#multifunction-dashboard).
 
 
 ## Erforderliche Einrichtungsparameter {#required-setup-parameters}
@@ -148,13 +150,15 @@ Um eine Route zu einem *POI* in *CarPlay* zu erstellen, gehen Sie wie folgt vor:
 
 ### Favoriten {#favorites}
 
-![CarPlay-Bildschirm](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![CarPlay-Bildschirm](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **Favoriten** ist eine der Funktionen von OsmAnd, mit der Sie eine Art Notizen auf der Karte machen können.
 
 - Während der Nutzung von **CarPlay** können Sie keine *Favoriten* hinzufügen oder ändern, sondern nur vorhandene verwenden.
 - Die Liste der [Favoriten](../personal/favorites.md#manage-favorites) finden Sie in der OsmAnd-App unter *Menü → Meine Orte → Favoriten*.
 - Wenn Sie sie für die Navigation verwenden möchten, konfigurieren Sie alles Notwendige, bevor Sie das Gerät mit dem Multimediasystem Ihres Fahrzeugs verbinden.  
+
+Die Liste *Favoriten* in *CarPlay* beginnt mit dem Punkt [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal), sofern dieser festgelegt ist. Tippen Sie darauf, um in einem Schritt eine Route nach Hause zu erstellen. Darunter folgen der Ordner [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified), der Ordner *<Translate ios="true" ids="personal_category_name"/>* und dann alle anderen Ordner in alphabetischer Reihenfolge.
 
 
 ### Kartenmarkierungen {#map-markers}

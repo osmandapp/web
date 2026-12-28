@@ -106,7 +106,7 @@ Die Kompass-Schaltfläche bietet mehrere Aktionen zur Steuerung der Kartenausric
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_widget_compass"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_widget_compass"/>*
 
 ![Kompass-Widget](@site/static/img/widgets/map_butt_compass_widg_andr.png)
 
@@ -114,7 +114,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,map_widget_config,sh
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons,map_widget_compass"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons,map_widget_compass"/>*
 
 ![Kompass-Widget](@site/static/img/widgets/map_butt_compass_widg_ios.png)
 
@@ -135,7 +135,7 @@ Das Kompasssymbol auf der Schaltfläche zeigt immer nach Norden. Sie können aus
 
 <TabItem value="android" label="Android">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_3d_mode_action"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_3d_mode_action"/>*  
 
 ![3D-Modus](@site/static/img/widgets/map_butt_3D_mode_andr.png)
 
@@ -143,7 +143,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,map_widget_config,sh
 
 <TabItem value="ios" label="iOS">  
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_3d_mode_action"/>*  
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_3d_mode_action"/>*  
 
 ![3D-Modus](@site/static/img/widgets/map_butt_3D_mode_ios.png)
 
@@ -183,9 +183,9 @@ Das [Schnellaktions-Widget](./quick-action.md) ist eine konfigurierbare Schaltfl
 | :--- | :--- |
 | ![Erscheinungsbild der Kartenschaltfläche](@site/static/img/widgets/map_butt_appearance_default_andr.png) | ![Erscheinungsbild der Kartenschaltfläche](@site/static/img/widgets/map_butt_appearance_custom_andr.png) |
 
-**Gehe zu** (für benutzerdefinierte Schaltflächen): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,quick_action_item"/>* → Drei-Punkte-Menü → *<Translate android="true" ids="shared_string_appearance"/>*  
-**Gehe zu** (für alle Standardschaltflächen): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → Drei-Punkte-Menü → *<Translate android="true" ids="shared_string_appearance"/>*  
-**Gehe zu** (für eine spezifische Standardschaltfläche): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → Schaltfläche auswählen → *<Translate android="true" ids="shared_string_appearance"/>*  
+**Gehen Sie zu** (für benutzerdefinierte Schaltflächen): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,quick_action_item"/>* → Drei-Punkte-Menü → *<Translate android="true" ids="shared_string_appearance"/>*  
+**Gehen Sie zu** (für alle Standardschaltflächen): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → Drei-Punkte-Menü → *<Translate android="true" ids="shared_string_appearance"/>*  
+**Gehen Sie zu** (für eine spezifische Standardschaltfläche): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → Schaltfläche auswählen → *<Translate android="true" ids="shared_string_appearance"/>*  
 
 </TabItem>
 
@@ -195,8 +195,8 @@ Das [Schnellaktions-Widget](./quick-action.md) ist eine konfigurierbare Schaltfl
 | :--- | :--- |
 | ![Erscheinungsbild der Kartenschaltfläche](@site/static/img/widgets/map_butt_appearance_default_ios.png) | ![Erscheinungsbild der Kartenschaltfläche](@site/static/img/widgets/map_butt_appearance_custom_ios.png) |
 
-**Gehe zu** (für benutzerdefinierte Schaltflächen): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,shared_string_quick_actions"/>* → Drei-Punkte-Menü → *<Translate ios="true" ids="shared_string_appearance"/>*
-**Gehe zu** (für eine spezifische Standardschaltfläche): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → Schaltfläche auswählen → *<Translate ios="true" ids="shared_string_appearance"/>*
+**Gehen Sie zu** (für benutzerdefinierte Schaltflächen): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,shared_string_quick_actions"/>* → Drei-Punkte-Menü → *<Translate ios="true" ids="shared_string_appearance"/>*
+**Gehen Sie zu** (für eine spezifische Standardschaltfläche): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → Schaltfläche auswählen → *<Translate ios="true" ids="shared_string_appearance"/>*
 
 </TabItem>
 

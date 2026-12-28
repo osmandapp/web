@@ -1,5 +1,5 @@
 ---
-source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
+source-hash: 0dfa29c7ba867f4cb085a934550cb6dd23523943d48ba27f0b2d339caa631757
 sidebar_position: 17
 title:  Reiseaufzeichnung
 ---
@@ -274,7 +274,7 @@ Bevor Sie mit der Aufzeichnung Ihrer Reisen beginnen, müssen Sie das **Reiseauf
 
 <TabItem value="ios" label="iOS">
 
-![Konfiguration der Reiseaufzeichnung in iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.png)  ![Konfiguration der Reiseaufzeichnung in iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.png)
+![Konfiguration der Reiseaufzeichnung in iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.webp)  ![Konfiguration der Reiseaufzeichnung in iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.webp)
 
 </TabItem>
 
@@ -297,6 +297,7 @@ Bevor Sie mit der Aufzeichnung Ihrer Reisen beginnen, müssen Sie das **Reiseauf
 | **Fahrzeugmetriken** <br/> *Plugin muss aktiviert sein* | Daten von einem [OBD-II-Scanner](../plugins/vehicle-metrics.md#trip-recording) werden in der GPX-Datei protokolliert. Wird nur angezeigt, wenn das [Plugin für Fahrzeugmetriken](../plugins/vehicle-metrics.md) aktiviert ist.<br />*Hinweis*: Sie können aus der Liste auswählen, welche Metriken in der GPX-Datei aufgezeichnet werden sollen: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Speicherordner für Tracks** (*Android*) | Definiert, wo im Tab *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* aufgezeichnete Tracks gespeichert werden. Optionen umfassen das Speichern aller Tracks im Ordner "Rec" oder die Organisation nach Monat, wie z. B. "Rec/yyyyy-mm". |
 | **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Steuert die Anzeige einer Systembenachrichtigung zur [Reiseaufzeichnung](#notifications) im Benachrichtigungsbereich des Geräts, mit der Sie die Aufzeichnung von Reisen starten können. Standardmäßig deaktiviert. |
+| **Live-Aktivität** (*iOS*) | Zeigt den Aufzeichnungsstatus in einer [*Live-Aktivität*](#notifications) auf dem Sperrbildschirm und in der Dynamic Island an. Standardmäßig aktiviert. |
 | **Online-Tracking** (*Android*) | Ermöglicht die Echtzeitverfolgung Ihres Standorts durch Senden aufgezeichneter Punkte an eine angegebene URL. Das Tracking-Intervall bestimmt, wie oft Punkte gesendet werden, und der Zeitpuffer speichert Punkte, wenn keine Internetverbindung besteht.<details><summary>*Anmerkung*</summary>Wenn diese Option aktiviert ist und die Track-Aufzeichnung läuft, wird das Distanz/Start-Stopp (REC)-Widget **grün** statt **rot**, was anzeigt, dass jeder aufgezeichnete Punkt an eine angegebene URL übertragen wird. Das Feld **Webadresse** ermöglicht die Eingabe der URL im folgenden Parameterformat:<ul><li>`lat={0}`: Breitengrad</li><li>`lon={1}`: Längengrad</li><li>`timestamp={2}`: Zeitstempel (Unix-Zeit)</li><li>`hdop={3}`: Horizontale Genauigkeitsverdünnung</li><li>`altitude={4}`: Höhe</li><li>`speed={5}`: Geschwindigkeit</li><li>`bearing={6}`: Peilung (Bewegungsrichtung)</li><li>`eta={7}`: Geschätzte Ankunftszeit (Unix-Zeit)</li><li>`etfa={8}`: Geschätzte Zeit bis zum ersten Zwischenpunkt oder Zielpunkt (Unix-Zeit)</li><li>`eda={9}`: Geschätzte Entfernung bis zur Ankunft oder einer Markierung (in Metern)</li><li>`edfa={10}`: Geschätzte Entfernung bis zum ersten Zwischenpunkt oder Zielpunkt (in Metern)</li><li>`batproc={11}`: Geräte-Akkustand (Prozentsatz)</li></ul>Sie können das **Tracking-Intervall** festlegen, um anzugeben, wie oft Standortpunkte gesendet werden, mit Optionen von 0 Sekunden bis 5 Minuten. Zusätzlich bestimmt der Parameter **Zeitpuffer**, wie lange Standortpunkte gespeichert werden, wenn keine Internetverbindung besteht, um sicherzustellen, dass die Daten gespeichert und übertragen werden, wenn die Verbindung wiederhergestellt ist.<br />OsmAnd speichert die nicht gesendeten Standortpunkte nur im temporären Speicher der App, solange die Anwendung läuft. Das bedeutet, dass der Puffer nicht auf permanenten Speicher geschrieben wird. Wenn die App geschlossen, zwangsbeendet oder das Gerät neu gestartet wird, gehen alle gepufferten Punkte verloren.<br />Die Einstellung Zeitpuffer definiert nicht, wie lange Punkte im Speicher gehalten werden – sie wirkt nur als Filter zum Zeitpunkt des Hochladens. Wenn OsmAnd versucht, gepufferte Punkte zu senden, wird jeder Punkt gegen die Grenze des Zeitpuffers geprüft. Punkte, die älter als die ausgewählte Grenze (z. B. 24 Stunden) sind, werden entfernt, anstatt hochgeladen zu werden. Infolgedessen kann der Puffer vorübergehend Punkte älter als der gewählte Zeitpufferwert enthalten, aber diese Punkte werden während des Upload-Prozesses verworfen.</details> |
 | **Tracks** | Ein schneller Verweis auf den Ordner, in dem Tracks im Tab *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* gespeichert werden. |
 | **Plugin-Einstellungen auf Standard zurücksetzen** | Setzt alle Einstellungen für die Reiseaufzeichnung für das aktuelle Profil auf die Standardwerte zurück. |
@@ -317,6 +318,12 @@ Diese Funktion ermöglicht es Ihnen, die Akkuoptimierungseinstellungen für OsmA
 
 
 ### Benachrichtigungen {#notifications}
+
+Während eine Aufzeichnung aktiv ist, zeigt OsmAnd deren Status außerhalb der App an: unter Android in einer Systembenachrichtigung und unter iOS in einer *Live-Aktivität*.
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Reiseaufzeichnungs-Benachrichtigung](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
@@ -352,6 +359,21 @@ Das App-Symbol-Badge erscheint neben dem OsmAnd-Symbol, wenn die Track-Aufzeichn
 - Dieses Symbol verschwindet, wenn die Track-Aufzeichnung abgeschlossen ist. Um zu überprüfen, ob eine Aufzeichnung aktiv ist, können Sie zu *Menü → Meine Orte → Tracks-Tab* gehen oder auf das Widget tippen, um die Aufzeichnung zu verwalten.  
 - Wenn keine Aufzeichnung läuft und das Badge immer noch angezeigt wird, kann dies bedeuten, dass eine Nachricht von OsmAnd im Benachrichtigungsfeld des Geräts verblieben ist.  
 - Um Badges in den Android-Einstellungen zu deaktivieren, gehen Sie zu den Geräte-*Einstellungen → Apps → OsmAnd → Benachrichtigungen* und deaktivieren Sie die Option zur Anzeige von Badges für diese App.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Reiseaufzeichnung Live-Aktivität iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
+
+Der Aufzeichnungsstatus wird in einer *Live-Aktivität* auf dem Sperrbildschirm und in der [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios) angezeigt. Sie zeigt die aktuelle Geschwindigkeit, die Distanz, die Dauer sowie Bergauf/Bergab des aufgezeichneten Tracks.
+
+- Die *Live-Aktivität* ist standardmäßig aktiviert. Um sie für das ausgewählte Profil auszuschalten, deaktivieren Sie *Live-Aktivität* in den [Plugin-Einstellungen](#recording-settings). Die Aufzeichnung wird dadurch nicht beendet.
+- Wenn *Live-Aktivitäten* für OsmAnd in den [iOS-Einstellungen](https://support.apple.com/en-us/120684) (*Einstellungen → Apps → OsmAnd → Live-Aktivitäten*) ausgeschaltet sind, ist der Schalter inaktiv, und darunter erscheint die Zeile *Einstellungen öffnen*.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Widgets {#widgets}
@@ -465,11 +487,6 @@ In addition to the *Distance/Start-Stop* widget, the **Trip Recording plugin** i
 | **Distanz/Start-Stopp**. Dieses Widget zeigt die Distanz Ihrer laufenden Reiseaufzeichnung an. Es wird automatisch hinzugefügt, wenn das Reiseaufzeichnungs-Plugin aktiviert ist, kann aber über das Menü "Bildschirm konfigurieren" ausgeblendet werden. Das Widget hat drei verschiedene Zustände: *Aufzeichnung*, *Pausiert* und *Inaktiv*, die jeweils den aktuellen Status Ihrer Reiseaufzeichnung anzeigen. |
 | ![Reiseaufzeichnungs (REC) Widget](@site/static/img/widgets/tr_rec_wid_rec.png) |
 | Um den [Reiseaufzeichnungsdialog](#start-a-dialog) zu öffnen, wenn Sie auf ein inaktives Widget tippen, aktivieren Sie die Option *Startdialog anzeigen* in den Einstellungen des Reiseaufzeichnungs-Plugins. Wenn die Option deaktiviert ist, startet die Aufzeichnung sofort nach dem Tippen auf das Widget, ohne den Dialog zu öffnen.| 
-
-Unter Android unterstützt das Distanz-Widget mehrere Anzeigemodi:
-- **Gesamtdistanz** – Gesamtdistanz der aktuellen Aufzeichnung (Standard).
-- **Letzter Bergauf** – Distanz des zuletzt aufgenommenen Anstiegsabschnitts.
-- **Letzter Bergab** – Distanz des zuletzt aufgenommenen Abstiegsabschnitts.
 
 
 ### Zusätzliche Widgets {#additional-widgets}
