@@ -1,5 +1,5 @@
 ---
-source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
+source-hash: a7447cd8882de6d02aef7b67d1f8447bdfcc0bbf3bbd7e3ff86e48b6391b7e96
 sidebar_position: 4
 title:  POI-Suche
 ---
@@ -53,7 +53,7 @@ OsmAnd bietet mehrere Wege, um zum Suchwerkzeug zu gelangen, wo sich der Abschni
 
 </Tabs>
 
-*Alle POI-Typen in OsmAnd finden Sie hier:* [github link](https://github.com/osmandapp/OsmAnd-resources/blob/dd575efb5aa4ec7e359bb50e8dc6de7c358ff258/poi/poi_types.xml).
+*Alle POI-Typen in OsmAnd finden Sie hier:* [GitHub-Link](https://github.com/osmandapp/OsmAnd-resources/blob/dd575efb5aa4ec7e359bb50e8dc6de7c358ff258/poi/poi_types.xml).
 
 - **Suche nach Points of Interest (POI) nach Typ und Name**:
     - Ermöglicht die Suche:
@@ -144,7 +144,7 @@ Dieser Ort kann erscheinen, wenn Sie nach folgendem suchen:
 
 <TabItem value="ios" label="iOS">
 
-![POI-Suche iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![POI-Suche iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -162,6 +162,8 @@ So funktioniert es:
 - *Merkmalsfilter* - Nach der Auswahl einer Kategorie zeigt die Anwendung zusätzliche Merkmale an, die zur Verfeinerung der Suche verwendet werden können. Zum Beispiel können Sie für die Kategorie Restaurants Filter wie Küchentyp (italienisch, chinesisch usw.), Preisspanne, Bewertung und Parkmöglichkeiten auswählen.
 - *Filter anwenden* - Sie wählen die erforderlichen Werte in den Filtern aus, und die Anwendung wendet diese Filter dann auf die Suchergebnisse an, um nur die Eigenschaften anzuzeigen, die den angegebenen Merkmalen entsprechen.
 - *Ergebnisse anzeigen* - Nach dem Anwenden der Filter zeigt OsmAnd eine Liste mit kurzen Informationen an, die der eingestellten Kategorie und den Merkmalen entsprechen.
+
+Auf iOS befinden sich die Aktionen *Benutzerdefinierte Kategorie hinzufügen*, *Kategorien neu anordnen* und *Benutzerdefinierte Kategorien löschen* am Ende der Kategorienliste. *Benutzerdefinierte Kategorien löschen* erscheint nur, wenn Sie benutzerdefinierte Kategorien erstellt haben.
 
 <!--
 Benefits:
@@ -198,8 +200,9 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 Mit der **Filter**-Funktion können Sie die notwendigen Merkmale auswählen und erhalten als Ergebnis eine Liste, die nur relevante Objekte enthält. Um den Filter zu verwenden:
 
 - Wählen Sie die gewünschte Kategorie aus der Kategorienliste aus.
-- Tippen Sie auf dem sich öffnenden Bildschirm auf das Symbol, das den Filter anzeigt. Es befindet sich unter dem Eingabefeld, neben dem Chip *Sortieren nach* auf Android und neben *Auf der Karte anzeigen* auf iOS.
+- Tippen Sie auf dem sich öffnenden Bildschirm auf den Filter-Chip unter dem Eingabefeld, neben dem Chip *Sortieren nach*. Auf iOS heißt der Chip *Filter* und zeigt die Anzahl der angewendeten Filter an.
 - Wählen Sie im Filter die Art der Merkmale aus.
+- Um die Ergebnisse anzuzeigen, tippen Sie auf Android unten im Filterbildschirm auf *<Translate android="true" ids="apply_filters"/>* oder auf iOS auf die Häkchen-Schaltfläche in der oberen rechten Ecke.
 
 ![POI-Suche Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -207,6 +210,8 @@ Merkmale werden im Filter auf zwei Arten angezeigt:
 
 - *Merkmal mit einem Wert* — ein Schalter, zum Beispiel *Fahrrad*. Schalten Sie ihn ein, um nur die Orte anzuzeigen, die dieses Merkmal haben.
 - *Merkmal mit mehreren Werten* — eine Gruppe mit dem Merkmalsnamen als Überschrift. Erweitern Sie sie und wählen Sie die benötigten Werte aus, zum Beispiel *Zugang für Wohnmobile* → *Ausgewiesen*, *Ja*.
+
+Jedes Merkmal zeigt die Anzahl der Orte mit diesem Merkmal um den Suchstandort an, und Gruppen und Werte sind nach dieser Anzahl sortiert. Eine Gruppe zeigt bis zu 5 Werte mit Orten an; tippen Sie auf *Alle anzeigen*, um die übrigen zu sehen. Gruppen, für die es keine Orte in der Nähe gibt, sind unter *Sonstiges* eingeklappt.
 
 Ein Filter kann aus einer ganzen Reihe von Elementen bestehen, deren Vorhandensein von der ausgewählten Kategorie abhängt. Jede Kategorie hat eine Reihe von spezifischen Filtern, die in Ordnern nach Typ geordnet sind. Es gibt insgesamt *21 Standardkategorien*. Sie sind hier aufgeführt:
 
@@ -486,7 +491,7 @@ Eine andere Möglichkeit zum **Speichern**:
 
 <TabItem value="ios" label="iOS">
 
-![Benutzerdefinierten POI löschen iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Benutzerdefinierten POI löschen iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -497,7 +502,7 @@ Vom Hauptbildschirm aus:
 - Tippen Sie auf die Schaltfläche *Lupe* in der oberen linken Ecke des Gerätebildschirms, um das *Suchen*-Menü zu öffnen.
 - Wählen Sie den Reiter *Kategorien*.
 - Wählen Sie eine gespeicherte benutzerdefinierte Kategorie aus, und der Bildschirm mit den Suchergebnissen wird angezeigt.
-- Tippen Sie auf das *Filter*-Symbol neben *Auf der Karte anzeigen*, um den *Filter*-Bildschirm zu öffnen.
+- Tippen Sie auf den Filter-Chip neben dem Chip *Sortieren nach*, um den *Filter*-Bildschirm zu öffnen.
 - Tippen Sie auf das *Drei-Punkte-Menü*.
 - Wählen Sie im Dropdown-Menü **Filter bearbeiten**.
 - Um eine benutzerdefinierte POI-Suche nach der Bearbeitung zu speichern:  
@@ -516,7 +521,7 @@ Vom Hauptbildschirm aus:
 
 <TabItem value="ios" label="iOS">
 
-![Benutzerdefinierten POI löschen iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Benutzerdefinierten POI löschen iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -525,7 +530,7 @@ Vom Hauptbildschirm aus:
 Sie können nur Kategorien löschen, die mit Filtern oder benutzerdefinierter Suche erstellt wurden.
 
 - Gehen Sie zum Reiter [Kategorien](#poi-search-by-categories) und wählen Sie die gewünschte aus.
-- Tippen Sie im Feld neben *Auf der Karte anzeigen* auf das Symbol, das den *Filter* darstellt.
+- Tippen Sie auf den Filter-Chip neben dem Chip *Sortieren nach*.
 - Tippen Sie im *Filter*-Menü auf das *Drei-Punkte-Menü* ( &#8285; ), das sich in der oberen rechten Ecke des Bildschirms befindet.
 - Wählen Sie **Filter löschen**.
 - ***Sie können das Löschen nicht rückgängig machen.***

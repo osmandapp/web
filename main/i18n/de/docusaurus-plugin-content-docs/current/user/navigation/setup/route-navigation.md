@@ -1,7 +1,7 @@
 ---
-source-hash: a0e664d9019f9bb0ffdaf6b9ff9e93af1d9adfce16dee1876bc0696803ea64e7
+source-hash: 29ca47c0ccbaec7eec527d0e7bf1352685a825a985d82026501a94b92bfb66d2
 sidebar_position: 1
-title:  Route Preparation
+title:  Routenvorbereitung
 ---
 
 import Tabs from '@theme/Tabs';
@@ -477,6 +477,8 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_navigation,shared_st
 </Tabs>
 
 Um eine Route zu erstellen, müssen alle **notwendigen Karten** heruntergeladen sein und dasselbe Veröffentlichungsdatum haben. Auf Android kann OsmAnd bei unterschiedlichen Veröffentlichungsdaten der erforderlichen Karten auf das Standard-Routing umschalten, wenn die [Routenberechnungsmethode](../routing/car-based-routing.md#route-parameters---car) auf Automatisch eingestellt ist.
+
+Wenn aus solchen Karten dennoch eine schnelle Route erstellt wird, kann sie unvollständig sein und vor dem Ziel enden. In diesem Fall zeigt OsmAnd für Android eine Meldung mit den Namen der zu aktualisierenden Karten an. Aktualisieren Sie diese unter *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>* und erstellen Sie die Route dann erneut.
 
 Bitte beachten Sie, dass in einigen Situationen die Meldung über fehlende Karten im Routenvorbereitungsmenü ausgeblendet sein kann. Wenn Sie das Navigationsmenü nach oben ziehen, sehen Sie mögliche Gründe, warum Ihre Route nicht berechnet werden konnte.
 

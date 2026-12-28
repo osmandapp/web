@@ -1,5 +1,5 @@
 ---
-source-hash: f1a828f975c96bbfda684d9dc28a964129f8890ae914445426256bb589a6171f
+source-hash: ccab9bdd2bc9b4c60077e206658bdc387e6fab50d6928208a75ca653bceea35a
 sidebar_position: 3
 title:  Hauptmenü
 ---
@@ -42,7 +42,7 @@ Das [Hauptmenü](../widgets/map-buttons.md#main-menu)-Symbol '&#8801;' befindet 
 ### Funktionen {#features}
 
 - [Kartenmarkierungen](../personal/markers.md) ist ein Werkzeug, mit dem Sie einen Ort auf der Karte markieren können.
-- [Meine Orte](../personal/myplaces.md) ist ein Menü, das standardmäßig Favoriten und Tracks enthält und zusätzlich [A/V-Notizen](../plugins/audio-video-notes.md) und [OSM-Bearbeitungen](../plugins/osm-editing.md) enthalten kann (wenn solche Plugins aktiviert sind).
+- [Meine Orte](../personal/myplaces.md) ist ein Menü, das standardmäßig Favoriten und Tracks enthält und zusätzlich [Medien](../plugins/audio-video-notes.md) und [OSM-Bearbeitungen](../plugins/osm-editing.md) enthalten kann (wenn solche Plugins aktiviert sind).
 - [Suche](../search/index.md) (Android) ist ein Werkzeug, mit dem Sie den Ort oder das Objekt finden können, das auf der Karte vorhanden ist.
 - Die Schaltfläche [Richtungen](../widgets/map-buttons.md#navigation) ermöglicht es, eine Route zu erstellen und die Navigation zu starten.
 - [Karte konfigurieren](../map/configure-map-menu.md) ist ein Menü, mit dem Sie die Kartenansicht konfigurieren können.

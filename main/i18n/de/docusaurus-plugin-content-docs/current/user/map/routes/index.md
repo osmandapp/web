@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title: Routen
 sidebar_position: 11
 ---
@@ -26,7 +26,7 @@ OsmAnd verfügt über viele leistungsstarke Funktionen zur Anzeige verschiedener
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
 ![Routen-Abschnitt „Karte konfigurieren“](@site/static/img/map/configure_map_routes_android.png) ![Routenklassen](@site/static/img/map/routes_classes_android.webp)
 
@@ -44,7 +44,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,render
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
 ![Track-Menü iOS](@site/static/img/map/configure_map_routes_ios.png)
 
@@ -130,6 +130,35 @@ Sie können auch die Registerkarte *Track* öffnen und zur Ansicht *Höhe* wechs
 
 **Hinweis:** Höhenangaben werden automatisch generiert und können je nach verfügbaren Daten geringfügig abweichen.
 
+### Superrouten {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Abschnitt einer Superroute auf der Karte Android](@site/static/img/map/super_route_map_andr.webp) ![Kontextmenü einer Superroute Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Abschnitt einer Superroute auf der Karte iOS](@site/static/img/map/super_route_map_ios.webp) ![Kontextmenü einer Superroute iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Einige lange Routen, wie *EuroVelo 11* oder *Tatranská magistrála*, sind Superrouten: Sie bestehen aus mehreren separaten Routen. Eine Superroute hat keinen eigenen Track, daher wird sie mit einem normalen [Kartenkontextmenü](../../map/map-context-menu.md) anstelle einer Track-Ansicht geöffnet.
+
+Im Kontextmenü einer Superroute oder eines ihrer Abschnitte verknüpfen die folgenden Zeilen die Routen miteinander:
+
+- **<Translate android="true" ids="route_members"/>**. Die Abschnitte, aus denen die Superroute besteht. Bei jedem Abschnitt wird die Entfernung vom geöffneten Punkt zu ihm angezeigt.
+- **<Translate android="true" ids="route_part_of"/>**. Die Superroute, zu der die ausgewählte Route gehört.
+- **<Translate android="true" ids="multipoligon_related"/>**. Andere Routen, die mit der ausgewählten verbunden sind.
+
+Tippen Sie auf einen Abschnitt, um ihn als Track zu öffnen, mit derselben [Routeninfo](#route-info-and-elevation) und denselben Aktionen wie bei jeder anderen Route. Wenn ein Abschnitt keinen Track in den Kartendaten hat, wird stattdessen sein normales Kontextmenü geöffnet.
+
+
 ### Als Track speichern {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -199,6 +228,8 @@ Suchen Sie Routen mithilfe der [Suchfunktion](../../search/index.md) nach Namen 
 Um zu suchen, gehen Sie zum Menü *<Translate android="true" ids="search_button"/>* oder *<Translate android="true" ids="search_button,search_categories"/>* und geben Sie Ihre Aktivität ein.
 
 Navigieren Sie zu *<Translate android="true" ids="search_button,search_categories,poi_routes"/>*, um die gewünschten Routen zu finden. Die Suchergebnisse für Routen zeigen den Routennamen, den Aktivitätstyp, die Länge, den Standort, Aufstieg/Abstieg (auf Android) und die Entfernung zum nächsten Punkt an.
+
+Ein Ergebnis, das die Länge einer Route anzeigt, öffnet diese Route als Track, auch wenn die Route denselben Namen wie eine [Superroute](#super-routes) trägt.
 
 ### Routenfilter {#routes-filters}
 

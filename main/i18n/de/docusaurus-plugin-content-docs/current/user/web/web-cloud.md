@@ -1,5 +1,5 @@
 ---
-source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
+source-hash: d42f7501a0b6bab8d26355d55d1445bb8085360cd004088dfb22a56389cce3b0
 sidebar_position: 2
 sidebar_label:  Konto
 title: OsmAnd-Konto
@@ -19,7 +19,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Übersicht {#overview}
 
-Die Anmeldung mit einem OsmAnd-Konto verwandelt den [OsmAnd Web Planner](https://osmand.net/map) von einem einfachen Kartenviewer in Ihren persönlichen Arbeitsbereich. Dasselbe Konto, das Sie in der mobilen App verwenden, verbindet die Website mit Ihren **OsmAnd Cloud**-Daten und Käufen, sodass Sie Ihren gespeicherten Inhalt und Abonnements an einem einzigen Ort im Web zugreifen können.
+Die Anmeldung mit einem OsmAnd-Konto verwandelt den [OsmAnd Web-Planer](https://osmand.net/map) von einem einfachen Kartenviewer in Ihren persönlichen Arbeitsbereich. Dasselbe Konto, das Sie in der mobilen App verwenden, verbindet die Website mit Ihren **OsmAnd Cloud**-Daten und Käufen, sodass Sie Ihren gespeicherten Inhalt und Abonnements an einem einzigen Ort im Web zugreifen können.
 
 
 ## Autorisierung {#authorization}
@@ -32,8 +32,8 @@ Um auf OsmAnd Web-Funktionen zugreifen zu können, müssen Sie ein Konto erstell
 - Öffnen Sie das **Konto**-Menü.
 - Wählen Sie **Neues Konto erstellen**. Das Dialogfeld „Neues Konto erstellen“ öffnet sich.
 - Geben Sie im Feld **E-Mail** die E-Mail-Adresse ein, die Sie für Ihr OsmAnd-Konto verwenden möchten, und klicken Sie auf **Weiter**.
-- Ein Verifizierungscode wird an diese E-Mail-Adresse gesendet. Überprüfen Sie Ihren Posteingang (und den Spam-Ordner, falls nötig).
-- Im nächsten Dialog geben Sie den Verifizierungscode ein und klicken Sie auf **Weiter**, um Ihre E-Mail zu bestätigen. Wenn Sie den Code nicht erhalten haben, verwenden Sie den Link **Ich habe keinen Bestätigungscode erhalten** und folgen Sie den Anweisungen.
+- Ein Bestätigungscode wird an diese E-Mail-Adresse gesendet. Überprüfen Sie Ihren Posteingang (und den Spam-Ordner, falls nötig).
+- Im nächsten Dialog geben Sie den Bestätigungscode ein und klicken Sie auf **Weiter**, um Ihre E-Mail zu bestätigen. Wenn Sie den Code nicht erhalten haben, verwenden Sie den Link **Ich habe keinen Bestätigungscode erhalten** und folgen Sie den Anweisungen.
 
 Nach der Verifizierung des Codes wird Ihr Web-Konto erstellt und Sie werden automatisch angemeldet.
 
@@ -80,6 +80,8 @@ Hier können Sie eine Liste aller mit Ihrer E-Mail-Adresse verknüpften Käufe s
 - Einmalige Produkte (z. B. Maps+ oder Sondereditionen).
 - Abonnements, die monatlich oder jährlich erneuert werden.
 
+Nicht mehr gültige Einmalprodukte, zum Beispiel erstattete Käufe, und Abonnements, die vor mehr als einem Monat abgelaufen sind, werden in der Liste nicht angezeigt.
+
 Für jeden Eintrag in der Liste werden angezeigt:
 - Produktname und Symbol.
 - Typ – monatliches Abonnement, jährliches Abonnement oder Einmalzahlung.
@@ -101,7 +103,7 @@ Die Cloud-Synchronisierung ermöglicht es Ihnen, die Daten, die Sie zu **OsmAnd 
 Diese Elemente werden direkt nach der Anmeldung auf der Website im Menü sichtbar. Um diese Informationen zu aktualisieren, müssen Sie Ihre Daten von Ihren Geräten aus synchronisieren, indem Sie die Aktion [Jetzt synchronisieren](https://osmand.net/docs/user/personal/osmand-cloud#last-sync) in der mobilen App verwenden.
 
 Die Verfügbarkeit der Cloud-Synchronisierung hängt von Ihrem Kontotyp ab:
-- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchronisiert [Favoriten](../web/web-favorites.md) und zeigt sie im Web an.
+- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchronisiert [Favoriten](../web/web-favorites.md) und zeigt sie im Web an. Backups der anderen [unterstützten Datentypen](../personal/osmand-cloud.md#osmand-start), einschließlich Verlauf, Kartenmarkierungen, Reiseroutengruppen (Android) und Schnellaktionen, können über [Meine Daten](#my-data) heruntergeladen werden.
 - OsmAnd Pro – synchronisiert [Tracks](../web/web-tracks.md), Favoriten und [Backups](#my-data) und entsperrt vollen Web-Zugang zu Cloud-Daten.
 
 ![Web-Track](@site/static/img/web/web_track_start.png) ![Web-Track](@site/static/img/web/web_track_pro.png)
@@ -116,9 +118,9 @@ Die Option **Papierkorb** enthält Dateien, die aus **OsmAnd Cloud** gelöscht w
 
 ![Web-Cloud](@site/static/img/web/web_changes.png) ![Web-Cloud](@site/static/img/web/web_trash.png)
 
-### Verbundene Apps {#connected-apps}
+### Verbundene Apps — Garmin Connect {#connected-apps}
 
-Der Abschnitt **Verbundene Apps** ermöglicht es Ihnen, externe Dienste mit Ihrem OsmAnd-Konto zu verknüpfen. Derzeit unterstützt er die Integration mit [Garmin Connect™](https://connect.garmin.com/app/), die eine automatische Synchronisierung von Garmin-Aktivitäten ermöglicht. Um ihn zu öffnen, gehen Sie zu: *OsmAnd Web Map → Konto → Verbundene Apps*.
+Der Abschnitt **Verbundene Apps** ermöglicht es Ihnen, externe Dienste mit Ihrem OsmAnd-Konto zu verknüpfen. Die Integration mit [Garmin Connect™](https://connect.garmin.com/app/) ermöglicht eine automatische Synchronisierung von Garmin-Aktivitäten. Um ihn zu öffnen, gehen Sie zu: *OsmAnd-Webkarte → Konto → Verbundene Apps*.
 
 Die Garmin Connect-Integration ist nur für [OsmAnd Pro](https://osmand.net/docs/user/purchases/) Benutzer verfügbar. Wenn Sie kein aktives Pro-Abonnement haben, öffnet die Auswahl des Garmin Connect-Elements die Preisseite.
 
@@ -132,14 +134,46 @@ Aktivitäten sind in Kategorien wie Radfahren, Gehen & Laufen, Wassersport und W
 
 Um Ihr Garmin Connect™-Konto zu trennen, gehen Sie zu *Einstellungen → Trennen* und bestätigen Sie die Aktion. Zuvor importierte Tracks bleiben im Garmin Connect-Ordner, aber neue Aktivitäten werden nicht mehr synchronisiert.
 
-![Garmin Connect](@site/static/img/web/garmin_connect_new.png) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+
+
+### Verbundene Apps — KI-Assistenten {#ai-assistants}
+
+KI-Assistenten, wie Claude, können auf Anfrage mit Ihren OsmAnd Cloud-Daten arbeiten. Zum Beispiel kann ein Assistent einen Favoriten finden, einen aufgezeichneten Track analysieren, eine Route zwischen Punkten erstellen oder einen neuen Track in OsmAnd Cloud speichern. Der Assistent erhält niemals Ihr OsmAnd-Passwort.
+
+KI-Assistenten sind nur für [OsmAnd Pro](https://osmand.net/docs/user/purchases/)-Benutzer verfügbar. Wenn Sie kein aktives Pro-Abonnement haben, zeigt der Eintrag **KI-Assistenten** die Pro-Schaltfläche an.
+
+Der Zugriff ist standardmäßig deaktiviert. Um ihn zu erlauben, gehen Sie zu *OsmAnd-Webkarte → Konto → Verbundene Apps* und aktivieren Sie den Schalter **KI-Assistenten**.
+
+So verbinden Sie einen Assistenten:
+
+1. Fügen Sie im Assistenten einen benutzerdefinierten Connector mit der Server-URL `https://osmand.net/mcp` hinzu.
+2. Melden Sie sich bei Ihrem OsmAnd-Konto an, wenn der Assistent die OsmAnd-Seite öffnet.
+3. Wählen Sie auf der Berechtigungsseite für jede Datengruppe **Ansehen** oder **Bearbeiten** und genehmigen Sie den Zugriff. Bearbeiten schließt Ansehen ein und ist anfangs immer deaktiviert.
+
+Datengruppen:
+
+- **Konto** — E-Mail und OsmAnd Pro-Status (nur Ansehen).
+- **Favoriten** — gespeicherte Orte und ihre Gruppen.
+- **Tracks** — GPX-Tracks und Track-Ordner.
+- **Kartenmarkierungen** — Markierungen und Reiserouten.
+- **OSM-Bearbeitungen** — Ihre OpenStreetMap-Bearbeitungen und Hinweise.
+- **Verlauf** — Such- und Navigationsverlauf.
+- **Einstellungen** — Profile, Plugins, Schnellaktionen, Kartenquellen.
+- **Andere Dateien** — Kartenstile, Routing-Dateien, Mediennotizen, Karten.
+
+Von einem Assistenten gespeicherte Tracks und andere Dateien erscheinen in OsmAnd Cloud und werden mit den OsmAnd-Mobil-Apps synchronisiert.
+
+Verbundene Assistenten werden unter dem Schalter **KI-Assistenten** aufgelistet, jeweils mit einer Zusammenfassung ihrer Berechtigungen. Wählen Sie einen Assistenten aus, um den Dialog **Berechtigungen** zu öffnen, in dem Sie Ansehen und Bearbeiten für jede Gruppe ändern und **Speichern** wählen können. Änderungen gelten ab der nächsten Anfrage des Assistenten. Um den Zugriff eines Assistenten zu entfernen, wählen Sie **Trennen**. Wenn Sie den Schalter **KI-Assistenten** ausschalten, werden alle Assistenten getrennt.
+
+![Berechtigungen der KI-Assistenten](@site/static/img/web/ai_assistants_permissions.webp)
 
 
 ## Fehlerbehebung {#troubleshooting}
 
 ### Passwort zurücksetzen {#reset-password}
 
-Wenn Sie Ihr Passwort nicht erinnern, verwenden Sie den Link **Ich habe kein Passwort oder habe es vergessen** im Anmelde-Dialog. Dies öffnet das Panel **Passwort ändern oder zurücksetzen**. Geben Sie die E-Mail-Adresse ein, die Sie zur Kontoerstellung verwendet haben, und klicken Sie auf **Weiter**. Eine Nachricht mit einem Verifizierungscode wird an diese E-Mail gesendet. Auf dem nächsten Bildschirm geben Sie den Verifizierungscode und Ihr neues Passwort ein, dann wählen Sie **Weiter**, um zu bestätigen. Wenn der Code akzeptiert wird, wird Ihr Passwort aktualisiert und Sie können sich mit den neuen Anmeldedaten bei OsmAnd Web anmelden.
+Wenn Sie Ihr Passwort nicht erinnern, verwenden Sie den Link **Ich habe kein Passwort oder habe es vergessen** im Anmelde-Dialog. Dies öffnet das Panel **Passwort ändern oder zurücksetzen**. Geben Sie die E-Mail-Adresse ein, die Sie zur Kontoerstellung verwendet haben, und klicken Sie auf **Weiter**. Eine Nachricht mit einem Bestätigungscode wird an diese E-Mail gesendet. Auf dem nächsten Bildschirm geben Sie den Bestätigungscode und Ihr neues Passwort ein, dann wählen Sie **Weiter**, um zu bestätigen. Wenn der Code akzeptiert wird, wird Ihr Passwort aktualisiert und Sie können sich mit den neuen Anmeldedaten bei OsmAnd Web anmelden.
 
 ![Web-Konto](@site/static/img/web/web_password.png)
 
@@ -148,7 +182,7 @@ Wenn Sie Ihr Passwort nicht erinnern, verwenden Sie den Link **Ich habe kein Pas
 Um Ihre E-Mail-Adresse zu aktualisieren,  
 gehen Sie zu *Hauptmenü → Konto → E-Mail → ⋮ → E-Mail-Adresse ändern*
 
-Das Dialogfeld „E-Mail-Adresse ändern“ erscheint. Ein Verifizierungscode wird an die aktuelle E-Mail-Adresse gesendet. Geben Sie diesen Code im Feld **Code aus der alten E-Mail** ein, geben Sie die neue Adresse in **Neue E-Mail-Adresse** an, dann wählen Sie **Weiter**. Ein zweiter Verifizierungscode wird an die neue E-Mail-Adresse gesendet. Geben Sie ihn im Feld **Code aus der neuen E-Mail** ein und wählen Sie **Fertigstellen**. Wenn der Code akzeptiert wird, erscheint die Meldung *E-Mail-Adresse erfolgreich geändert*. Aus Sicherheitsgründen wird zusätzlich eine Benachrichtigung an Ihre bisherige E-Mail-Adresse gesendet.
+Das Dialogfeld „E-Mail-Adresse ändern“ erscheint. Ein Bestätigungscode wird an die aktuelle E-Mail-Adresse gesendet. Geben Sie diesen Code im Feld **Code aus der alten E-Mail** ein, geben Sie die neue Adresse in **Neue E-Mail-Adresse** an, dann wählen Sie **Weiter**. Ein zweiter Bestätigungscode wird an die neue E-Mail-Adresse gesendet. Geben Sie ihn im Feld **Code aus der neuen E-Mail** ein und wählen Sie **Fertigstellen**. Wenn der Code akzeptiert wird, erscheint die Meldung *E-Mail-Adresse erfolgreich geändert*. Aus Sicherheitsgründen wird zusätzlich eine Benachrichtigung an Ihre bisherige E-Mail-Adresse gesendet.
 
 ![Web-Konto](@site/static/img/web/web_email_new.png)
 
@@ -160,7 +194,7 @@ Das OsmAnd-Konto-Panel enthält Steuerelemente zum Beenden der aktuellen Web-Sit
 
 Um sich abzumelden, öffnen Sie OsmAnd Konto und verwenden Sie den Button **Abmelden** in der oberen rechten Ecke des Panels (Symbol mit einem Pfeil, der ein Quadrat verlässt). Die Auswahl von Abmelden schließt das Konto-Panel und beendet die aktive Sitzung auf der Website.
 
-Um ein Konto zu löschen, wählen Sie **Konto löschen** am unteren Rand des OsmAnd-Konto-Panels. Ein Bestätigungs-Dialog erscheint mit der Meldung *„Möchten Sie das wirklich tun?“* und einer kurzen Erklärung, dass alle Daten und Kontodetails aus **OsmAnd Cloud** entfernt werden und sekundäre Geräte den Zugriff auf kostenpflichtige Funktionen verlieren. Ein Verifizierungscode wird an die Konto-E-Mail-Adresse gesendet. Geben Sie die E-Mail-Adresse Ihres Kontos im Feld **Ihre E-Mail-Adresse** ein. Wenn das Feld leer ist oder die Adresse nicht zu dem Konto passt, mit dem Sie angemeldet sind, erscheint unter dem Feld ein Fehler und es wird nichts gesendet. Geben Sie den Code im Feld **Code aus der E-Mail** ein. Wenn der Code falsch ist, erscheint unter diesem Feld ein Fehler. Wählen Sie **KONTO LÖSCHEN**, um den Vorgang abzuschließen. Diese Operation ist dauerhaft und kann nicht rückgängig gemacht werden.
+Um ein Konto zu löschen, wählen Sie **Konto löschen** am unteren Rand des OsmAnd-Konto-Panels. Ein Bestätigungs-Dialog erscheint mit der Meldung *„Möchten Sie das wirklich tun?“* und einer kurzen Erklärung, dass alle Daten und Kontodetails aus **OsmAnd Cloud** entfernt werden und sekundäre Geräte den Zugriff auf kostenpflichtige Funktionen verlieren. Ein Bestätigungscode wird an die Konto-E-Mail-Adresse gesendet. Geben Sie die E-Mail-Adresse Ihres Kontos im Feld **Ihre E-Mail-Adresse** ein. Wenn das Feld leer ist oder die Adresse nicht zu dem Konto passt, mit dem Sie angemeldet sind, erscheint unter dem Feld ein Fehler und es wird nichts gesendet. Geben Sie den Code im Feld **Code aus der E-Mail** ein. Wenn der Code falsch ist, erscheint unter diesem Feld ein Fehler. Wählen Sie **KONTO LÖSCHEN**, um den Vorgang abzuschließen. Diese Operation ist dauerhaft und kann nicht rückgängig gemacht werden.
 
 ![Web-Konto](@site/static/img/web/web_delete.webp)
 

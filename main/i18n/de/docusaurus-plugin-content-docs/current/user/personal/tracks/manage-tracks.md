@@ -74,7 +74,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 ![Meine Orte mit Tracks in Android](@site/static/img/personal/tracks/view_all_tracks_andr.png)
 
-Alle jemals aufgezeichneten, erstellten oder importierten Tracks werden automatisch im Ordner [My Places](../../personal/myplaces.md) im Tab *Tracks* angezeigt. Sie sind nach Ordnern geordnet oder werden in einer Liste darunter angezeigt.
+Alle jemals aufgezeichneten, erstellten oder importierten Tracks werden automatisch im Ordner [Meine Orte](../../personal/myplaces.md) im Tab *Tracks* angezeigt. Sie sind nach Ordnern geordnet oder werden in einer Liste darunter angezeigt.
 
 Jeder Track in der Liste zeigt im zweiten Eintrag den Namen des übergeordneten Ordners an, getrennt durch `|` (z. B. `Hiking | Tracks`). Dadurch lässt sich leichter erkennen, wo ein Track gespeichert ist. Dies gilt in [Suche](#search), [Intelligente Ordner](../../personal/tracks/smart-folder.md) und [Karte konfigurieren → Tracks](../../map/tracks/index.md#configure-map).
 
@@ -86,7 +86,7 @@ Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_pl
 
 ![Meine Orte mit Tracks in iOS](@site/static/img/personal/tracks/my_places_tracks_menu_1_ios.webp)
 
-Alle jemals aufgezeichneten, erstellten oder importierten Tracks werden automatisch im Ordner [My Places](../../personal/myplaces.md) im Tab *Tracks* angezeigt. Sie sind nach Ordnern geordnet oder werden in einer Liste darunter angezeigt.
+Alle jemals aufgezeichneten, erstellten oder importierten Tracks werden automatisch im Ordner [Meine Orte](../../personal/myplaces.md) im Tab *Tracks* angezeigt. Sie sind nach Ordnern geordnet oder werden in einer Liste darunter angezeigt.
 
 Jeder Track in der Liste zeigt im zweiten Eintrag den Namen des übergeordneten Ordners an, getrennt durch `|` (z. B. `Hiking | Tracks`). Dadurch lässt sich leichter erkennen, wo ein Track gespeichert ist. Dies gilt in [Suche](#search), [Intelligente Ordner](../../personal/tracks/smart-folder.md) und [Karte konfigurieren → Tracks](../../map/tracks/index.md#configure-map).
 
@@ -420,12 +420,12 @@ Das Import-Werkzeug ermöglicht es Ihnen, Tracks aus externen Dateien für die O
 
     - Tippen Sie auf eine GPX-, KML- oder KMZ-Datei aus Messaging-Apps, E-Mail, Google Drive oder Dateimanagern.
     - Wählen Sie "In OsmAnd öffnen", wenn Sie dazu aufgefordert werden.
-    - Der importierte Track wird im Ordner **Import** in *My Places* gespeichert.
+    - Der importierte Track wird im Ordner **Import** in *Meine Orte* gespeichert.
     - Schritte: Tippen Sie auf die GPX-Datei → In OsmAnd öffnen.
 
-2. **Import über das Menü *My Places*:**
+2. **Import über das Menü *Meine Orte*:**
 
-    - Öffnen Sie das Menü *My Places → Tracks*.
+    - Öffnen Sie das Menü *Meine Orte → Tracks*.
     - Wählen Sie die zu importierende GPX-Datei aus.
 
     *Zusätzliche Optionen:*
@@ -477,7 +477,7 @@ Es gibt mehrere Möglichkeiten, eine oder mehrere Track-Dateien in einen beliebi
 
 1. Über [*Track-Kontextmenü → Teilen*](../../map/tracks/track-context-menu.md#options).
 
-2. Über *My Places-Menü → Tracks → Ordner- / Track-Menü*:
+2. Über *Menü „Meine Orte“ → Tracks → Ordner- / Track-Menü*:
 
     - Um einen [**einzelnen Track zu exportieren**](#track-menu), wählen Sie das Menü des Tracks.
     - Für den [**Export mehrerer Tracks**](#track-folder), wählen Sie das Menü des gewünschten Ordners.

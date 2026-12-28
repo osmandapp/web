@@ -1,5 +1,5 @@
 ---
-source-hash: 09518f7c9f30ff95cf4ee3c22d11fc8d1867a10a1fa6a3ea3d7b5c046dd047c7
+source-hash: d43da7ec67660145b04965d60d0c3de99861b40e2580df01e41f994efe7f173f
 sidebar_position: 9
 title: Ressourcen und Anpassungen
 ---
@@ -94,6 +94,7 @@ Das Folgende ist eine Liste von [benutzerdefinierten Plugins](../plugins/custom.
 | 🇺🇸US Lands & Trails | Eine Sammlung spezialisierter US-Karten, konvertiert in das OsmAnd-OBF-Format, mit<ul><li>[USGS Public lands and protected areas (PAD-US 3.0), by state](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview),</li><li>[USFS Trails and Roads, nationwide](https://www.fs.usda.gov/visit/maps),</li><li>[BLM Roads and Trails, nationwide](https://www.blm.gov/maps),</li><li>[BLM Receation Activity POIs, nationwide](https://www.blm.gov/maps),</li><li>[Private lands (parcel data), for some states](https://www.usgs.gov/core-science-systems/ngp/tnm-corps/authoritative-source-parcel-viewer)</li></ul>Weitere Informationen auf [Reddit](https://www.reddit.com/r/OsmAnd/comments/19erp5z/padus_usgs_topo_usgs_national_map_arcgis_world/). | [🇺🇸US Lands & Trails](https://osmand.net/uploads/plugins/us.maps/2/us.maps-2.osf)  |
 | 🇵🇱Poland UMP Map | [UMP](https://ump.waw.pl/) deckt den größten Teil Polens ab und wird kontinuierlich weiterentwickelt. Lange Zeit wurde der Name UMP-pcPL (mapą prawie całej Polski) verwendet. | [🇵🇱Poland UMP Map](https://osmand.net/uploads/plugins/UMP_map.plugin/1/UMP_map.plugin-1.osf)  |
 | Outdoor Explorer  |  Dieses Plugin enthält einen leichtgewichtigen Kartenstil, der die Sichtbarkeit von unbefestigten Straßen und Wegen in OsmAnd verbessert.  | [Outdoor Explorer](https://osmand.net/uploads/plugins/outdoor-explorer.plugin/1/outdoor-explorer.plugin-1.osf)  |
+| 🇺🇸GeOsm Colorado Geology | Eine Offline-Geologiekarte von Colorado: antippbare Gesteinseinheiten mit Beschreibungen, Verwerfungen, Fossilienübersichten, Bergwerken und Streich- und Fallzeichen, mit dem Kartenstil "GeOsm geology" und optionalen Referenzpunkten mit Bildern. Daten von [Macrostrat](https://macrostrat.org), USGS, dem National Park Service und der Paleobiology Database. [Installationshinweise und Quellcode](https://github.com/Ogrueb/GeOsmAnd). | [🇺🇸GeOsm Colorado Geology](https://github.com/Ogrueb/GeOsmAnd/releases/latest/download/GeOsm_Colorado.osf) |
 
 
 ### Kartenstile {#map-styles}
@@ -110,8 +111,10 @@ Die Standarddatei [render.xml](https://github.com/osmandapp/OsmAnd-resources/blo
 | Highlighted Admin Boundaries | Der Karten-Rendering-Stil basiert auf dem OsmAnd-Standard, mit stärker hervorgehobenen Verwaltungsgrenzen für eine bessere Sichtbarkeit. |[Highlighted Admin Boundaries](https://github.com/Max1234-Ita/GuidaOsmand/blob/main/risorse/rendering/en_highlighted_boundaries.md)|
 | Open Fiets map | [Die Openfietsmap](https://sites.google.com/site/openfietsmap/home?authuser=0) ist ein auf Radfahren ausgerichteter Kartenstil, der Radwege (in rot), Radrouten (blau gestrichelt), Radpfade (rot gestrichelt) und Straßen mit begrenztem Fahrzeugverkehr, wie z. B. Fahrradstraßen (durchgezogene rote Ränder), hervorhebt.  |[OpenFietsMap-style GitHub](https://github.com/ligfietser/OFM_Osmand)|
 | Selection Map Style | ["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA) ist ein Kartenstil von Holder Tamm, der es Ihnen ermöglicht, auszuwählen, ob bestimmte Objekte ausgeblendet werden sollen oder nicht.  |["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
+| Slate coast | Ein neu eingefärbter Standardstil im Geiste von Open-World-Spielkarten: tagsüber graue Häuserblöcke und blaugrünes Wasser, nachts eine Neonpalette. Erstellt vom OsmAnd-Team, beschrieben im [Blogartikel](https://osmand.net/blog/slate-coast-style). |[slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=docs&utm_medium=website&utm_campaign=slate_coast_style)|
 | ExplorerRS | [Der ExplorerRS-Rendering-Stil](https://github.com/sykoram/OsmAnd-ExplorerRS) basiert hauptsächlich auf UniMap und routes.addon.render.xml  |["ExplorerRS" Map Style](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
 | Storm Chasing | [Dies ist ein OsmAnd-Rendering-Stil, der für Storm Chasing optimiert ist](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing rendering style](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Forest and Wildlife Sanctuaries | Hebt die Wald- und Wildschutzgebiete in den Bayerischen Alpen entweder durch farbige Grenzen oder schattierte Polygone hervor. | [ProtectedAreasRendering](https://github.com/Chefche/OsmandProtectedAreasRendering) |
 
 
 ### Routing

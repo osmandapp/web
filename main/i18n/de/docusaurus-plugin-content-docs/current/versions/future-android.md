@@ -1,5 +1,5 @@
 ---
-source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
+source-hash: e3185cc0dd7a30911f8f99336c4333d0222988a1572d29d70c27254a410a0ffa
 sidebar_position: 4
 ---
 
@@ -39,7 +39,7 @@ OsmAnd veröffentlicht täglich mehrere gebrauchsfertige Builds, die es Ihnen er
 - Neues **Panoramax-Plugin** mit Straßenansichten als Kartenebene, filterbar nach Beitragendem, Datum und Typ.
 - Realistische **[Sonnenschatten](https://osmand.net/docs/user/plugins/topography#sun-position)** von 3D-Gebäuden und Gelände sowie einstellbare **[Geländeschatten](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** für 3D-Relief.
 - Medienbibliothek in **[Meine Orte](https://osmand.net/docs/user/personal/myplaces)**, die Ihre Fotos, Videos und Audio-Notizen an einem Ort sammelt.
-- Gestrichelte und gepunktete Linien im **[Track-Erscheinungsbild](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**, auch als Standarderscheinungsbild eines Ordners verfügbar.
+- Gestrichelte und gepunktete Linien im **[Track-Erscheinungsbild](https://osmand.net/docs/user/map/tracks/appearance#line-style)**, auch als Standarderscheinungsbild eines Ordners verfügbar.
 - Neue Einstellungen für die Reisegeschwindigkeit mit einem Geschwindigkeitsbereich für die Routenberechnung und einer Ankunftszeit, die auf Ihrer tatsächlichen Geschwindigkeit basiert, in den **[Fahrzeugparametern](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
 - Neue **[Schnellaktion](https://osmand.net/docs/user/widgets/quick-action#my-places)**, um einen oder mehrere Tracks mit einem Tippen ein- oder auszublenden.
 - Beschriftungen der **[Höhenlinien](https://osmand.net/docs/user/plugins/topography#contour-lines)** können bergauf ausgerichtet werden, wie auf topografischen Papierkarten.

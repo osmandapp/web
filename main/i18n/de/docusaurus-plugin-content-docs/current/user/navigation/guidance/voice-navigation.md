@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title:  Sprachansagen / Benachrichtigungen
 ---
@@ -128,7 +128,7 @@ In einigen Ländern oder Regionen ist die Verwendung von Anwendungen zur Warnung
 
 <TabItem value="ios" label="iOS">
 
-![Sprachnavigation](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Sprachnavigation](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -137,7 +137,9 @@ In einigen Ländern oder Regionen ist die Verwendung von Anwendungen zur Warnung
 Die Option **Geschwindigkeitsbegrenzung** ermöglicht es OsmAnd, Sie zu informieren, wenn Ihre aktuelle Geschwindigkeit einen bestimmten Schwellenwert überschreitet. Daten zu den gesetzlichen Höchstgeschwindigkeiten stammen aus OpenStreetMap.
 
 **Bei Überschreitung ansagen**  
-*Toleranz der Geschwindigkeitsbegrenzung* ermöglicht es Ihnen, eine zulässige Abweichung (z. B. -10 km/h bis +20 km/h) von der [gesetzlichen Höchstgeschwindigkeit](https://wiki.openstreetmap.org/wiki/Key:maxspeed) auf der aktuellen Straße auszuwählen. Wenn Ihre Geschwindigkeit diese Toleranz überschreitet, gibt OsmAnd eine Sprachansage aus.  
+*Toleranz der Geschwindigkeitsbegrenzung* ermöglicht es Ihnen, mit einem Schieberegler eine zulässige Abweichung von der [gesetzlichen Höchstgeschwindigkeit](https://wiki.openstreetmap.org/wiki/Key:maxspeed) auf der aktuellen Straße auszuwählen. Wenn Ihre Geschwindigkeit diese Toleranz überschreitet, gibt OsmAnd eine Sprachansage aus.  
+
+Der Bereich des Schiebereglers hängt von der [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) des Profils ab und beträgt höchstens -10 km/h bis +20 km/h. Bei langsameren Profilen, wie *<Translate android="true" ids="app_mode_pedestrian" />*, ist der Bereich kleiner und der Wert ändert sich in Schritten von 0,1. Der Wert wird in den für das Profil ausgewählten Geschwindigkeitseinheiten angezeigt.  
 
 *Regeln für die Aktivierung von Sprachansagen* bei Überschreitung der Geschwindigkeitsbegrenzung:
 
@@ -359,9 +361,13 @@ Sie können ein OsmAnd-Profil so konfigurieren, dass es anstelle von Sprechen pi
 
 ## Textbenachrichtigungen {#text-notifications}
 
-<InfoAndroidOnly />
+Sobald Sie eine Route starten, können Sie ihr folgen, ohne die App zu öffnen. OsmAnd zeigt die Navigationsinformationen unter Android in einer Systembenachrichtigung und unter iOS in einer *Live-Aktivität* an.
 
-Sobald Sie eine Route starten, können Sie die Informationen im Dropdown-Systemmenü in der Benachrichtigungsliste anzeigen. Die stillen Benachrichtigungen von OsmAnd enthalten Informationen wie Abbiegehinweise, Abbiegepfeile, Ankunftszeit und verbleibende Zeit, aktuelle Geschwindigkeit und Entfernung zum Ziel.  
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Sie können die Informationen im Dropdown-Systemmenü in der Benachrichtigungsliste anzeigen. Die stillen Benachrichtigungen von OsmAnd enthalten Informationen wie Abbiegehinweise, Abbiegepfeile, Ankunftszeit und verbleibende Zeit, aktuelle Geschwindigkeit und Entfernung zum Ziel.  
 
 ![Navigationsrouten-Benachrichtigung Android](@site/static/img/navigation/route/navigation_notifications_android.png)
 
@@ -370,6 +376,20 @@ Aktive Schaltflächen im Dropdown-Systemmenü für Ihre Navigation:
 - *<Translate android="true" ids="stop_navigation_service"/>*. Ermöglicht das Stoppen Ihrer Navigation.
 - *<Translate android="true" ids="shared_string_pause"/>*. Ermöglicht das Pausieren Ihrer Navigation.
 - *<Translate android="true" ids="shared_string_resume"/>*. Ermöglicht das Fortsetzen Ihrer Navigation.  
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Die *Live-Aktivität* wird auf dem Sperrbildschirm und in der [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios) angezeigt. Sie zeigt die nächste Abbiegung mit dem Straßennamen und der Entfernung dorthin sowie die verbleibende Entfernung und Zeit bis zum Ziel.
+
+![Navigations-Live-Aktivität iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+Die *Live-Aktivität* ist standardmäßig aktiviert. Um sie für das ausgewählte Profil auszuschalten, gehen Sie zu *Menü → Einstellungen*, wählen Sie das gewünschte *Profil*, tippen Sie auf *Navigationseinstellungen* und deaktivieren Sie *Live-Aktivität*. Wenn *Live-Aktivitäten* für OsmAnd in den [iOS-Einstellungen](https://support.apple.com/en-us/120684) (*Einstellungen → Apps → OsmAnd → Live-Aktivitäten*) ausgeschaltet sind, ist der Schalter inaktiv, und darunter erscheint die Zeile *Einstellungen öffnen*.
+
+</TabItem>
+
+</Tabs>
 
 ### Benachrichtigungen konfigurieren {#configure-notifications}
 

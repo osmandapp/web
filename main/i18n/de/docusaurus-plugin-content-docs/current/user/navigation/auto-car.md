@@ -1,5 +1,5 @@
 ---
-source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
+source-hash: aa2df187c6dd39cf02f3e15f514a0294bb46ae718ca466032c89d18b0501ab53
 sidebar_position: 9
 title:  Android Auto
 ios: false
@@ -387,7 +387,9 @@ OsmAnd verfügt in *Android Auto* über eine eigene Kartenmodus-Einstellung, die
 
 ![Android Auto Kartenvergrößerung](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-*Kartenvergrößerung* ändert die Vergrößerung der Karte auf dem *Android Auto*-Bildschirm. Um sie zu ändern, gehen Sie zu *Android Auto (OsmAnd) → Einstellungsschaltfläche → Kartenvergrößerung*, wählen Sie einen Wert und tippen Sie auf *Übernehmen*. Der aktuelle Wert wird unter *Kartenvergrößerung* in der Einstellungsliste angezeigt.  
+*Kartenvergrößerung* ändert die Vergrößerung der Karte auf dem *Android Auto*-Bildschirm. Um sie zu ändern, gehen Sie zu *Android Auto (OsmAnd) → Einstellungsschaltfläche → Kartenvergrößerung*, wählen Sie einen Wert und tippen Sie auf *Übernehmen*. Während der Navigation wird der ausgewählte Wert sofort angewendet, und die Einstellungsliste öffnet sich wieder. Der aktuelle Wert wird unter *Kartenvergrößerung* in der Einstellungsliste angezeigt. 
+
+Bis Sie den Wert in *Android Auto* ändern, verwendet die Karte den in der OsmAnd-App auf Ihrem Gerät eingestellten Wert für *Kartenvergrößerung*. Nachdem Sie einen Wert auf dem Fahrzeugbildschirm angewendet haben, wird er separat gespeichert, und Änderungen auf Ihrem Gerät wirken sich nicht darauf aus.
 
 Informationen dazu, wie sich die Vergrößerung auf die Kartendarstellung auswirkt, finden Sie unter [Kartenvergrößerung](../map/vector-maps.md#map-magnifier).
 

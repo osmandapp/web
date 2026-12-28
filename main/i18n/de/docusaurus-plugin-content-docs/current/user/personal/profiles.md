@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  Profile (Einstellungen)
 ---
@@ -21,7 +21,7 @@ OsmAnd bietet eine Vielzahl von Standardprofilen, die auf verschiedene Aktivitä
 
 - Bestimmte Profile, wie *Skifahren* und *Boot*, verfügen über **zusätzliche Funktionen**, die erst verfügbar werden, wenn die entsprechenden Plugins aktiviert sind.
 
-     - Plugins können durch Navigation zu *Menü → Plugins → Ski map view* oder *Nautical map view* aktiviert werden.
+     - Plugins können durch Navigation zu *Menü → Plugins → Skikartenansicht* oder *Seekartenansicht* aktiviert werden.
      - Die Aktivierung der Plugins stattet die Profile mit den wesentlichen Funktionen aus, um den spezifischen Anforderungen dieser Aktivitäten gerecht zu werden.
 
 - Es ist wichtig zu beachten, dass einige Profile, wie **LKW**, **Motorrad**, **Moped**, **Zug**, **Flugzeug**, **Boot** und **Reiten**, standardmäßig nicht aktiviert sind.
@@ -292,7 +292,7 @@ Der Abschnitt **Sonstiges** bietet zusätzliche Profileinstellungen zur Anpassun
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Nur Android*) – Tippen Sie auf einen leeren Bereich auf der Karte, um Steuerungsschaltflächen und Widgets auszublenden und die Kartensichtbarkeit zu maximieren.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Nur Android*) – Tippen Sie auf einen leeren Bereich auf der Karte, um Steuerungsschaltflächen und Widgets auszublenden und die Kartensichtbarkeit zu maximieren. Tippen Sie auf die Zeile der Einstellung, um auszuwählen, welche Systemleisten ebenfalls ausgeblendet werden: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; standardmäßig deaktiviert) und *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; standardmäßig aktiviert). Wischen Sie vom Bildschirmrand, um ausgeblendete Leisten kurz anzuzeigen, und tippen Sie erneut auf die Karte, um alles wieder einzublenden. Wenn die Statusleiste auf einem Gerät mit Kameraausschnitt ausgeblendet ist, füllt die Karte den Bereich des Ausschnitts aus. Die Einstellungen gelten für das aktuelle Profil, und nach dem Schließen können Sie *<Translate android="true" ids="apply_to_all_profiles"/>* auswählen.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*Nur Android*) – Deaktivieren Sie Animationen im Navigationsmodus für schnellere Bildschirmübergänge.
 
@@ -370,7 +370,7 @@ Das Menü [<Translate android="true" ids="configure_map"/>](../map/configure-map
 
 Mit diesem Menü können Sie:
 
-- **Wichtige Kartenelemente hervorheben**, einschließlich [Favoritenpunkte](../personal/favorites.md), [Navigationsmarker](../personal/markers.md) oder spezielle [Points of Interests](../map/point-layers-on-map.md#points-of-interest-pois) auf der Karte.
+- **Wichtige Kartenelemente hervorheben**, einschließlich [Favoritenpunkte](../personal/favorites.md), [Navigationsmarker](../personal/markers.md) oder spezielle [Points of Interest](../map/point-layers-on-map.md#points-of-interest-pois) auf der Karte.
 
 - **Spezifische Routen und GPX-Dateien anzeigen**, einschließlich Tracks von Drittanbietern zur Navigation oder Analyse.
 

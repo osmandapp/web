@@ -1,7 +1,7 @@
 ---
-source-hash: 941d8e8096800d75da224d6bdd577697326daf17319375cb9b22749166c80554
+source-hash: d133c22a33fd4d63a08daa811ecf1bf62fb966db490fca41322c51c064862c8f
 sidebar_position: 6
-title:  My Places
+title:  Meine Orte
 ---
 
 import Tabs from '@theme/Tabs';
@@ -17,7 +17,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Übersicht {#overview}
 
-**My Places** ist die zentrale Anlaufstelle in der OsmAnd-App zur Verwaltung und Anpassung aller persönlichen Daten. In diesem Bereich können Sie [Favoritenpunkte](#favorites) organisieren, die als wichtig oder häufig besucht markiert sind. Der Tab [Tracks](#tracks) ermöglicht es Ihnen, GPX-Dateien anzuzeigen, zu importieren, aufzuzeichnen und zu erstellen, um eine detaillierte Historie Ihrer Routen und Reisen zu führen. Sie können auch Ihre [OpenStreetMap-Bearbeitungen](#openstreetmap-edits) verwalten, was es einfach macht, zu Kartenverbesserungen und -aktualisierungen beizutragen. Das [Audio-/Videonotizen](#audiovideo-notes)-Plugin und die Widgets ermöglichen es Android-Nutzern, Multimedianotizen zu erstellen und zu speichern, die sich auf bestimmte Orte beziehen und so ihren Reisen Kontext verleihen. Auf iOS bietet My Places außerdem Zugriff auf gespeicherte [Reiseführer](#travel-guides), mit denen Sie gespeicherte Reiseinhalte organisieren und schnell öffnen können.
+**Meine Orte** ist die zentrale Anlaufstelle in der OsmAnd-App zur Verwaltung und Anpassung aller persönlichen Daten. In diesem Bereich können Sie [Favoritenpunkte](#favorites) organisieren, die als wichtig oder häufig besucht markiert sind. Der Tab [Tracks](#tracks) ermöglicht es Ihnen, GPX-Dateien anzuzeigen, zu importieren, aufzuzeichnen und zu erstellen, um eine detaillierte Historie Ihrer Routen und Reisen zu führen. Sie können auch Ihre [OpenStreetMap-Bearbeitungen](#openstreetmap-edits) verwalten, was es einfach macht, zu Kartenverbesserungen und -aktualisierungen beizutragen. Unter Android sammelt der Tab [Medien](#media) alle Ihre Fotos, Videos und Audionotizen an einem Ort, einschließlich auf der Karte aufgezeichneter Medien und an Favoriten angehängter Dateien. Auf iOS bietet Meine Orte außerdem Zugriff auf gespeicherte [Reiseführer](#travel-guides), mit denen Sie gespeicherte Reiseinhalte organisieren und schnell öffnen können.
 
 ## Meine Orte Menü {#my-places-menu}
 
@@ -27,7 +27,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places"/>*  
 
-![My Places android](@site/static/img/personal/my_places_android_new.png) ![My places menu Android](@site/static/img/personal/my_places_menu_android_new.png)
+![Meine Orte Android](@site/static/img/personal/my_places_android_new.png) ![Menü Meine Orte Android](@site/static/img/personal/my_places_menu_android_new.webp)
 
 </TabItem>
 
@@ -35,7 +35,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places"/>*  
 
-![My Places ios](@site/static/img/personal/my_places_ios_2.png)  ![My places menu iOS](@site/static/img/personal/my_places_menu_ios.webp)
+![Meine Orte iOS](@site/static/img/personal/my_places_ios_2.png)  ![Menü Meine Orte iOS](@site/static/img/personal/my_places_menu_ios.webp)
 
 </TabItem>
 
@@ -53,7 +53,7 @@ Meine Orte ist nach Kategorien organisiert. Wählen Sie einen Tab aus, um die en
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favorites_item"/>*
 
-![Favorites menu android](@site/static/img/personal/favorites_menu_android.png)
+![Favoritenmenü Android](@site/static/img/personal/favorites_menu_android.webp)
 
 </TabItem>
 
@@ -61,7 +61,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,favorites_item"/>*
 
-![Favorites menu iOS](@site/static/img/personal/favorites_menu_tab_ios.webp)
+![Favoritenmenü iOS](@site/static/img/personal/favorites_menu_tab_ios.webp)
 
 </TabItem>
 
@@ -79,7 +79,7 @@ Detailliertere Anweisungen finden Sie im Artikel [Favoriten](../personal/favorit
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*
 
-![My Places with tracks in Android](@site/static/img/personal/tracks/view_all_tracks_andr.png)
+![Meine Orte mit Tracks in Android](@site/static/img/personal/tracks/view_all_tracks_andr.webp)
 
 </TabItem>
 
@@ -87,7 +87,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
 
-![My Places with tracks in iOS](@site/static/img/personal/tracks/my_places_tracks_menu_ios.webp)
+![Meine Orte mit Tracks in iOS](@site/static/img/personal/tracks/my_places_tracks_menu_ios.webp)
 
 </TabItem>
 
@@ -105,7 +105,7 @@ Eine umfassende Anleitung finden Sie im Artikel [Tracks verwalten](../personal/t
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,osm_edits"/>*
 
-![Share](@site/static/img/plugins/osm-editing/my_places_osm.png)
+![Teilen](@site/static/img/plugins/osm-editing/my_places_osm.webp)
 
 </TabItem>
 
@@ -113,7 +113,7 @@ Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_m
 
 Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,osm_edits"/>*
 
-![Share](@site/static/img/plugins/osm-editing/my_places_osm_ios.webp)
+![Teilen](@site/static/img/plugins/osm-editing/my_places_osm_ios.webp)
 
 </TabItem>
 
@@ -123,23 +123,46 @@ Die Funktion **OpenStreetMap-Bearbeitungen** von OsmAnd ermöglicht es Ihnen, zu
 
 Schritt-für-Schritt-Anleitungen finden Sie im Artikel zum [OSM-Bearbeitungs-Plugin](../plugins/osm-editing.md).
 
-### Audio-/Videonotizen {#audiovideo-notes}
+### Medien {#media}
 
 <InfoAndroidOnly />
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Audio-Video-Plugin Menü Meine Orte Drei Aktionen](@site/static/img/plugins/audio-video-notes/my_places_a-v_notes.png)  
+![Meine Orte Tab Medien](@site/static/img/personal/my_places_media_android.webp)
 
-Das **Audio-/Videonotizen-Plugin** ermöglicht es Ihnen, Multimedianotizen zu erstellen, die mit bestimmten Kartenstandorten verknüpft sind. Diese Notizen werden in **Meine Orte** unter dem **A/V-Notizen-Tab** gespeichert. Jede Notiz wird außerdem als Favorit im Ordner **Medien** im Tab [Favoriten](#favorites) gespeichert.
+Der Tab **Medien** zeigt alle Fotos, Videos und Audionotizen in OsmAnd an: mit dem [Medien-Plugin](../plugins/audio-video-notes.md) auf der Karte aufgezeichnete Notizen, an [Favoriten](../personal/favorites.md#media) angehängte Dateien und Medien, die an Wegpunkte der auf der Karte angezeigten Tracks angehängt sind.
 
-Weitere Informationen finden Sie auf der Seite des [Audio-/Videonotizen-Plugins](../plugins/audio-video-notes.md).
+**Sortierung und Ansicht.** Mit den Chips über der Liste ändern Sie die Darstellung der Medien:
+
+- **Sortierung** — <Translate android="true" ids="gallery_sort_nearest"/>, <Translate android="true" ids="gallery_sort_last_modified"/>, <Translate android="true" ids="gallery_sort_name_a_z"/>, <Translate android="true" ids="gallery_sort_name_z_a"/>, <Translate android="true" ids="gallery_sort_newest_first"/>, <Translate android="true" ids="gallery_sort_oldest_first"/>, <Translate android="true" ids="gallery_sort_size_large_small"/>, <Translate android="true" ids="gallery_sort_size_small_large"/>, <Translate android="true" ids="gallery_sort_duration_long_short"/>, <Translate android="true" ids="gallery_sort_duration_short_long"/>.
+- **<Translate android="true" ids="shared_string_grid"/>** — Wechselt zwischen Listen- und Rasteransicht.
+- **<Translate android="true" ids="shared_string_group"/>** — Gruppiert die Medien nach Typ: <Translate android="true" ids="shared_string_photo"/>, <Translate android="true" ids="shared_string_video"/> und <Translate android="true" ids="shared_string_audio"/>.
+
+Jedes Listenelement zeigt eine Vorschau, den Dateinamen sowie Datum, Größe und Dauer. Die Reihenfolge dieser Angaben folgt der ausgewählten Sortierung. Die Dauer wird nur für Audio und Video angezeigt. Wenn das Medium an einen Favoriten oder einen Track angehängt ist, wird dessen Name in der dritten Zeile angezeigt. Unter der Liste zeigt eine Zusammenfassung die Anzahl der Fotos, Videos und Audionotizen sowie deren Gesamtgröße.
+
+**Menü eines Elements.** Tippen Sie neben einem Medienelement auf **⋮**, um sein Menü zu öffnen:
+
+- **<Translate android="true" ids="shared_string_view"/>** — Öffnet das Medium in einer Vollbildansicht. Audio wird abgespielt.
+- **<Translate android="true" ids="shared_string_show_on_map"/>** — Zentriert die Karte auf den Standort des Mediums. Nur für Medien mit Koordinaten verfügbar.
+- **<Translate android="true" ids="shared_string_details"/>** — Öffnet die [Details](#media) des Mediums.
+- **<Translate android="true" ids="shared_string_rename"/>** — Ändert den Dateinamen. Bei in OsmAnd aufgenommenen Medien wird der neue Name vor dem generierten Teil eingefügt, sodass die Datei ihr Datum, ihre Uhrzeit und ihren Standort behält, zum Beispiel `Beach Photo_2026-10-06_13-19-50_0jfaIJpQ--.jpg`. Siehe das [Muster der Dateibenennung](../personal/favorites.md#media).
+- **<Translate android="true" ids="attach_to_favorite"/>** — Öffnet die Liste der Favoriten, an die das Medium angehängt werden kann.
+- **<Translate android="true" ids="shared_string_share"/>** — Öffnet das Teilen-Menü des Systems mit der Datei.
+- **<Translate android="true" ids="shared_string_delete"/>** — Löscht die Datei dauerhaft vom Gerät und entfernt sie aus allen Favoriten, an die sie angehängt ist.
+
+**Details.** Der Bildschirm <Translate android="true" ids="shared_string_details"/> zeigt eine Vorschau des Mediums und die folgenden Abschnitte:
+
+- **<Translate android="true" ids="shared_string_file"/>** — Name, Format, Erstellungsdatum und -uhrzeit, Größe, Auflösung (Fotos und Videos), Dauer (Audio und Video) und Standort im ausgewählten Koordinatenformat. Tippen Sie auf das Standortsymbol, um den Standort auf der Karte zu öffnen.
+- **<Translate android="true" ids="shared_string_attached_to"/>** — Favoriten, an die das Medium angehängt ist. Tippen Sie neben einem Favoriten auf **⋮** und wählen Sie *<Translate android="true" ids="shared_string_detach"/>*, um das Medium von diesem Favoriten zu entfernen, oder *<Translate android="true" ids="shared_string_show"/>*, um das Kontextmenü des Favoriten zu öffnen.
+
+Weitere Informationen finden Sie auf der Seite des [Medien-Plugins](../plugins/audio-video-notes.md).
 
 ### Reiseführer (iOS) {#travel-guides}
 
 Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_travel_guides"/>*
 
-![Travel Guides iOS](@site/static/img/plan-route/travel_guides_ios.webp)
+![Reiseführer iOS](@site/static/img/plan-route/travel_guides_ios.webp)
 
 Der Abschnitt **Reisen** enthält gespeicherte Reiseführer und Artikel, die für den Offline-Zugriff gespeichert wurden. Sie können Ihre gespeicherten Reiseinhalte über Meine Orte schnell öffnen, organisieren und verwalten. Der Abschnitt Reisen wird nur angezeigt, wenn mehr als ein Reiseführer gespeichert wurde.
 
@@ -150,7 +173,7 @@ Detaillierte Informationen finden Sie im Artikel [Reiseführer](../plan-route/tr
 - [Tracks verwalten](../personal/tracks/manage-tracks.md#import--export-track)
 - [Favoriten](../personal/favorites.md)
 - [OpenStreetMap-Bearbeitung](../plugins/osm-editing.md)
-- [Audio-/Videonotizen](../plugins/audio-video-notes.md)
+- [Medien](../plugins/audio-video-notes.md)
 - [Reiseführer](../plan-route/travel-guides.md)
 - [Suchverlauf](../search/search-history.md#export-and-share)
 - [Farbpaletten-Schemata](../personal/color-palette-schemes.md)

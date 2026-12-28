@@ -1,5 +1,5 @@
 ---
-source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
+source-hash: a69cc08b99dc5935c08ddf5bd346ccab023569d739e32c7b3c65e03f28947187
 sidebar_position: 4
 title:  Fahrzeugparameter
 ---
@@ -228,7 +228,7 @@ Der *Geschwindigkeitsbereich* ist für Profile mit Luftlinien-Routing, zum Beisp
 
 Die Einstellungen für die *Voraussichtliche Ankunftszeit* legen fest, wie OsmAnd die Ankunftszeit während der Navigation berechnet.
 
-- **An meine Geschwindigkeit anpassen** — standardmäßig deaktiviert. Ist die Einstellung deaktiviert, ergibt sich die Ankunftszeit aus der erwarteten Geschwindigkeit auf jeder Straße der Route. Ist sie aktiviert, teilt OsmAnd die verbleibende Entfernung durch Ihre Durchschnittsgeschwindigkeit über das gewählte *Intervall*. Es wird nur die Bewegung während der Navigation berücksichtigt, Stopps werden übersprungen. Unmittelbar nach dem Start der Navigation kombiniert die Ankunftszeit die Routenschätzung mit Ihrer Durchschnittsgeschwindigkeit, bis Sie sich über das gesamte *Intervall* bewegt haben.
+- **An meine Geschwindigkeit anpassen** — standardmäßig deaktiviert. Ist die Einstellung deaktiviert, ergibt sich die Ankunftszeit aus der erwarteten Geschwindigkeit auf jeder Straße der Route. Ist sie aktiviert, teilt OsmAnd die verbleibende Entfernung durch Ihre Durchschnittsgeschwindigkeit über das gewählte *Intervall*. Es wird nur die Bewegung während der Navigation berücksichtigt, Stopps werden übersprungen. Unmittelbar nach dem Start der Navigation kombiniert die Ankunftszeit die Routenschätzung mit Ihrer Durchschnittsgeschwindigkeit, bis Sie sich über das gesamte *Intervall* oder 15 Minuten lang bewegt haben, je nachdem, was kürzer ist.
 - **Intervall** — der Zeitraum, über den Ihre Durchschnittsgeschwindigkeit gemessen wird, von 15 Sekunden bis 60 Minuten. Der Standardwert beträgt 15 Minuten. Die Einstellung ist verfügbar, wenn *An meine Geschwindigkeit anpassen* aktiviert ist.
 
 Die angepasste Ankunftszeit wird in den Widgets [*Zeit bis zum Ziel*](../../widgets/nav-widgets.md#time-to-destination) und [*Zeit bis zum Zwischenziel*](../../widgets/nav-widgets.md#time-to-intermediate), in der Navigationsbenachrichtigung und in [Android Auto](../auto-car.md) angezeigt. Die Zeit bis zur nächsten Abbiegung und die Sprachansagen sind nicht betroffen.

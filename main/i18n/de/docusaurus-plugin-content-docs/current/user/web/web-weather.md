@@ -19,17 +19,17 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Übersicht {#overview}
 
-Die Wetter-Funktion auf der OsmAnd Web-Karte zeigt aktuelle Wetterbedingungen und Prognosedaten direkt auf der Karte an. Sie bietet Zugriff auf Wetterinformationen aus mehreren Prognosequellen, unterstützt die Zeitanpassung und ermöglicht das Anzeigen von Wetterschichten wie Temperatur, Wind, Druck, Wolkenbedeckung und Niederschlag.
+Die Wetter-Funktion auf der OsmAnd Web-Karte zeigt aktuelle Wetterbedingungen und Prognosedaten direkt auf der Karte an. Sie bietet Zugriff auf Wetterinformationen aus mehreren Vorhersagequellen, unterstützt die Zeitanpassung und ermöglicht das Anzeigen von Wetterschichten wie Temperatur, Wind, Druck, Wolkenbedeckung und Niederschlag.
 
 Wetterdaten sind verfügbar, ohne sich anzumelden. Die Wetteransicht kann direkt von der Kartenoberfläche aus geöffnet werden, entweder durch Klicken auf das Regenschirm-Symbol im Menüpanel oder durch Rechtsklick auf die Karte und Auswählen von Wetter öffnen aus dem Kontextmenü.
 
 
 ## Datenquelle {#data-source}
 
-Die OsmAnd Web stellt Wetterinformationen aus zwei Prognosequellen bereit:
+OsmAnd Web stellt Wetterinformationen aus zwei Vorhersagequellen bereit:
 
 - [**GFS**](https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast) **(Global Forecast System)** – die Standardquelle, betrieben von NOAA/NWS. Bietet vollständige Wetterdaten, einschließlich Temperatur, Druck, Feuchtigkeit, Wind- und Wolken-Schichten.  
-- [**ECMWF**](https://www.ecmwf.int/) **(European Centre for Medium-Range Weather Forecasts)** – eine alternative Prognosequelle. Bietet hochwertige Temperatur-, Niederschlags- und Druckdaten, liefert jedoch keine Wind- oder Wolkeninformationen.  
+- [**ECMWF**](https://www.ecmwf.int/) **(European Centre for Medium-Range Weather Forecasts)** – eine alternative Vorhersagequelle. Bietet hochwertige Temperatur-, Niederschlags- und Druckdaten, liefert jedoch keine Wind- oder Wolkeninformationen.  
 
 Um zwischen ihnen zu wechseln, klicken Sie auf die **Regenschirm-Schaltfläche** im Wettermenü.
 
@@ -80,7 +80,7 @@ Alle Wetterschichten sind mit dem ausgewählten Datum und der Uhrzeit im Wetterm
 
 Wetterprognosen sind für bis zu 7 Tage im Voraus verfügbar. Prognosewerte werden in 3-Stunden-Intervallen berechnet, was es ermöglicht, kurzfristige Änderungen während eines jeden Tags zu untersuchen.
 
-Die 7-Tage-Prognose wird mit zwei ergänzenden Formaten angezeigt:
+Die 7-Tage-Vorhersage wird mit zwei ergänzenden Formaten angezeigt:
 - **Graph-Ansicht**. Zeigt Prognosetrends im Laufe der Zeit für den ausgewählten Wetterparameter. 
 - **Listen-Ansicht**. Zeigt tägliche Prognosewerte in einem strukturierten Listenformat an. 
 

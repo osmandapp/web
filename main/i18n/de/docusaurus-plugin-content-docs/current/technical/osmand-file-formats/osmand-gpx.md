@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -53,6 +53,7 @@ Dieser Abschnitt beschreibt, wie OsmAnd Tracks auf der Karte anzeigt und welche 
 |:----------------------------------------|:---------|
 | `<color>`                                 | - Definiert die Farbe der Track-Linie auf der Karte.  <br/>  - *String:* HEX-Farbcode `#RRGGBB` oder `#AARRGGBB` |
 | `<width>`                                 | - Gibt die Breite der Track-Linie an. <br/>  - *String:* `“thin”`, `“medium"`, `“bold”` (definiert durch das Attribut `“currentTrackWidth”`), oder eine ganze Zahl (1-24) |
+| `<line_style>`                            | - Definiert den Stil der Track-Linie (nur Android). <br/> - *String:* `"solid"` (Standard), `"dashed"`, `"dotted"` |
 | `<show_arrows>`                           | - Aktiviert oder deaktiviert Richtungspfeile entlang des Tracks. <br/> - *Bool:* `"true"` / `"false"` |
 | `<show_start_finish>`                     | - Zeigt oder verbirgt Markierungen für den Start und das Ende des Tracks. <br/> - *Bool:* `"true"` / `"false"` |
 | `<split_type>`                            | - Gibt den Segmentierungstyp für den Track an. <br/> - *String:* `"no_split"`, `"distance"`, `"time"` |

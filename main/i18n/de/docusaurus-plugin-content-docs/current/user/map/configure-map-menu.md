@@ -1,5 +1,5 @@
 ---
-source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
+source-hash: 510f93e06d6ab11973aa140ebc913985289cb17222d781b3246763be07d21bf9
 sidebar_position: 4
 title:  Karte konfigurieren
 ---
@@ -23,7 +23,8 @@ Das Menü **Karte konfigurieren** ist ein wichtiger Punkt im OsmAnd *Hauptmenü*
 
 Abschnitt **Anzeigen**:  
 
-![Karte konfigurieren Android](@site/static/img/map/configure_map_show1_new_andr.png)  ![Karte konfigurieren Android](@site/static/img/map/configure_map_show2_new_andr.png)  
+![Karte konfigurieren Android](@site/static/img/map/configure_map_show1_new_andr.png)  
+![Karte konfigurieren Android](@site/static/img/map/configure_map_show2_new_andr.webp)  
 
 Abschnitt **Topografie**:  
 
@@ -99,6 +100,7 @@ Das Menü **<Translate android="true" ids="configure_map"/>** ist in zwei Katego
    - [Verkehrsmittel](../map/vector-maps.md#transport) - zeigt Haltestellen des öffentlichen Nahverkehrs an.
    - [Tracks](../map/tracks/index.md) - zeigt importierte, geplante oder aufgezeichnete Tracks über der Karte an.
    - [Bilder auf Straßenebene](../plugins/mapillary.md#map-layer) - zeigt Punkte mit verfügbaren Bildern auf Straßenebene an.
+   - [Panoramax](../plugins/panoramax.md#map-layer) - zeigt Bilder auf Straßenebene von Panoramax auf der Karte an (nur Android).
    - [Reiseführer](../plan-route/travel-guides.md) - zeigt Reiseführer auf der Karte an.
    - [Beliebte Orte](../map/popular_places.md) - hebt beliebte Orte basierend auf Wikipedia-Artikeln hervor und zeigt sie auf der Karte an.
    - [OSM-Bearbeitung](../plugins/osm-editing.md#osm-editing-layer) - zeigt OpenStreetMap-Bearbeitungen, Notizen und zu Kartenerstellung gehörende Hilfsebenen an.

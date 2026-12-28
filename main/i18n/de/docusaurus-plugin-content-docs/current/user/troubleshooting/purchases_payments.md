@@ -1,5 +1,5 @@
 ---
-source-hash: 3e8ac9992e039c617c093a24702772bc6cdb0c520e1dcadb77013d26c7264441
+source-hash: 2de1a95647b95326adc6ad32c4251c7cca63455f50e494ea96cde19fdee60782
 sidebar_position: 2
 title:  Käufe & Zahlungen
 ---
@@ -52,11 +52,11 @@ import Translate from '@site/src/components/Translate.js';
 ### Kaufzuordnung bei mehreren OsmAnd Cloud-Konten {#purchase-association-with-multiple-osmand-cloud-accounts}
 
 
-Ein plattformübergreifender Kauf, wie _Maps+_ und _Pro_, ist mit dem OsmAnd Cloud-Konto verknüpft, das zuletzt auf dem Gerät aktiviert wurde, auf dem sich der ursprüngliche Kaufbeleg (aus dem App Store oder von Google Play) befindet. Wenn sich ein Benutzer auf diesem Gerät von seinem Hauptkonto (`OsmAnd Cloud-Konto A`) abmeldet und sich bei einem neuen Konto (`OsmAnd Cloud-Konto B`) anmeldet, überträgt das OsmAnd-System die Lizenz automatisch auf das neue `OsmAnd Cloud-Konto B`. Infolgedessen verliert Ihr ursprüngliches OsmAnd Cloud-Konto seinen Kaufstatus auf anderen Plattformen, da die Lizenz immer nur auf einem OsmAnd Cloud-Konto aktiv sein kann.
+Ein plattformübergreifender Kauf, wie _Maps+_ und _Pro_, ist mit dem OsmAnd Cloud-Konto verknüpft, das zuletzt auf dem Gerät aktiviert wurde, auf dem sich der ursprüngliche Kaufbeleg (aus dem App Store oder von Google Play) befindet. Wenn sich ein Benutzer auf diesem Gerät von seinem Hauptkonto (`OsmAnd Cloud account A`) abmeldet und sich bei einem neuen Konto (`OsmAnd Cloud account B`) anmeldet, überträgt das OsmAnd-System die Lizenz automatisch auf das neue `OsmAnd Cloud account B`. Infolgedessen verliert Ihr ursprüngliches OsmAnd Cloud-Konto seinen Kaufstatus auf anderen Plattformen, da die Lizenz immer nur auf einem OsmAnd Cloud-Konto aktiv sein kann.
 
 Technisch funktioniert das so: Der Kauf selbst gehört zu Ihrer Apple-ID oder Ihrem Google-Konto, nicht zu einem OsmAnd-Konto. Die OsmAnd-App auf dem Gerät mit dem Kauf informiert unseren Server lediglich darüber, welches OsmAnd Cloud-Konto gerade aktiv ist. Der Server wiederum gewährt diesem Konto plattformübergreifenden Zugriff. Daher wird immer das Konto, das sich zuletzt auf dem „Hauptgerät“ anmeldet, zum Inhaber der Lizenz.
 
-Um den Kauf auf das richtige Konto (`OsmAnd Cloud-Konto A`) wiederherzustellen, müssen Sie die umgekehrte Aktion durchführen. Auf demselben Gerät, auf dem der Kauf getätigt wurde, müssen Sie sich vom falschen `OsmAnd Cloud-Konto B` abmelden und wieder beim `OsmAnd Cloud-Konto A` anmelden. Dieser Vorgang zwingt das System, den Kaufbeleg erneut zu überprüfen und die Lizenz wieder mit dem richtigen `OsmAnd Cloud-Konto A` zu verknüpfen, wodurch dessen plattformübergreifender Status wiederhergestellt wird.
+Um den Kauf auf das richtige Konto (`OsmAnd Cloud account A`) wiederherzustellen, müssen Sie die umgekehrte Aktion durchführen. Auf demselben Gerät, auf dem der Kauf getätigt wurde, müssen Sie sich vom falschen `OsmAnd Cloud account B` abmelden und wieder beim `OsmAnd Cloud account A` anmelden. Dieser Vorgang zwingt das System, den Kaufbeleg erneut zu überprüfen und die Lizenz wieder mit dem richtigen `OsmAnd Cloud account A` zu verknüpfen, wodurch dessen plattformübergreifender Status wiederhergestellt wird.
 
 > Weitere Informationen finden Sie im Artikel [Plattformübergreifende Käufe](../purchases/cross.md).
 
@@ -106,7 +106,7 @@ Um das [Topografie-Plugin](https://play.google.com/store/apps/details?id=net.osm
 
 ## Wie erkenne ich, ob OsmAnd Unlimited aktiv ist? {#how-to-identify-if-osmand-unlimited-is-active}
 
-Navigieren Sie zu *Menü → Karten herunterladen* und tippen Sie auf den Kartenzähler (das Feld mit der Aufschrift *Kostenlose Version. X Downloads übrig*). Wenn OsmAnd Unlimited aktiv ist, wird anstelle der Anzahl der kostenlosen Downloads der verbleibende Gerätespeicher angezeigt.
+Navigieren Sie zu *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*. In der kostenlosen Version zeigt das Banner **<Translate android="true" ids="free_version_title"/>** Ihre kostenlose Region an. Wird das Banner nicht angezeigt, sind unbegrenzte Kartendownloads aktiv.
 
 
 ## Kann ich die Vollversion von OsmAnd als separate App für iOS erhalten? {#can-i-get-the-full-version-of-osmand-as-a-separate-app-for-ios}
@@ -114,14 +114,26 @@ Navigieren Sie zu *Menü → Karten herunterladen* und tippen Sie auf den Karten
 Für iOS gibt es nur eine Version von OsmAnd. Um auf die Vollversion zuzugreifen, müssen Sie zusätzliche Funktionen durch In-App-Käufe freischalten.
 
 
-## Was bedeuten 5 oder 7 kostenlose Downloads? {#what-do-5-or-7-free-downloads-mean}
+## Welche Karten sind in der kostenlosen Version enthalten? {#what-maps-are-included-in-the-free-version}
 
-Sie haben 5 kostenlose Downloads auf iOS oder 7 auf Android. Jeder Download, sei es eine Karte, ein Update (Kartenupdates zählen als Downloads), Sprachpakete oder andere Elemente, verringert die verfügbare Anzahl. Bitte beachten Sie, dass das Entfernen von Elementen aus Ihren Downloads die Anzahl der kostenlosen Downloads nicht wiederherstellt.
+Die kostenlose Version von OsmAnd enthält alle Karten einer Region. Eine Region ist ein Land oder ein Bundesstaat in den USA, Kanada, Russland, Brasilien, Indien, China und Australien.
+
+- Die erste Karte, die Sie herunterladen, legt Ihre kostenlose Region fest. Weitere Karten dieser Region können Sie ohne Einschränkungen herunterladen.
+- Aktualisierungen von Karten, die sich bereits auf Ihrem Gerät befinden, sind kostenlos.
+- Die Weltübersichtskarte und Plugin-Karten wie Höhenlinien und Wikipedia zählen nicht zur kostenlosen Region.
+- Wenn Sie die kostenlose Version vor OsmAnd 5.5 verwendet haben, wird Ihre kostenlose Region anhand Ihres aktuellen Standorts oder anhand der Region mit den meisten heruntergeladenen Kartendaten festgelegt. Alle zuvor heruntergeladenen Karten bleiben auf Ihrem Gerät und werden weiterhin aktualisiert.
+
+**Hinweis:** In OsmAnd-Versionen vor 5.5 umfasst die kostenlose Version 5 Kartendownloads auf iOS und 7 auf Android. Jedes Kartenupdate zählt genauso als Download wie das Herunterladen einer neuen Karte, sodass auch die Aktualisierung von Karten, die sich bereits auf Ihrem Gerät befinden, die Anzahl der kostenlosen Downloads verringert.
 
 
-## Wie kann ich zusätzliche Kartendownloads in OsmAnd Free erhalten? {#how-can-i-get-additional-map-downloads-in-osmand-free}
+## Wie kann ich in der kostenlosen Version Karten einer anderen Region herunterladen? {#how-can-i-download-maps-of-another-region-in-the-free-version}
 
-Wenn Sie alle 5 (iOS) oder 7 (Android) kostenlosen Downloads verbraucht haben, können Sie 3 zusätzliche Downloads erhalten, indem Sie sich *für die Mailingliste anmelden*. Ein Banner mit der Abonnementoption erscheint, sobald alle kostenlosen Downloads verbraucht sind.
+Wenn Sie eine Karte außerhalb Ihrer kostenlosen Region herunterladen, bietet OsmAnd zwei Optionen an:
+
+- **<Translate android="true" ids="free_region_delete_and_download"/>** — die Region der neuen Karte wird zu Ihrer kostenlosen Region. Die Karten der bisherigen Region werden gelöscht, während die Weltübersichtskarte und die Plugin-Karten auf Ihrem Gerät bleiben.
+- **<Translate android="true" ids="get_unlimited_downloads"/>** — öffnet den Kauf von [Maps+](../purchases/index.md) mit Karten aller Regionen.
+
+Das Ersetzen Ihrer kostenlosen Region ist möglich, die Anzahl der Wechsel kann jedoch begrenzt sein.
 
 
 ## Bestätigungscode für OsmAnd Cloud nicht erhalten {#verification-code-for-osmand-cloud-not-received}

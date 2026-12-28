@@ -1,5 +1,5 @@
 ---
-source-hash: cd041547a7f80045d462bbc7c5a375476089c6105d35475b185588517c4f7162
+source-hash: c606018725eb2cb8492e31cbe6759f997b7fc8e5917f570de5823c64da72feee
 sidebar_position: 2
 ---
 
@@ -19,6 +19,25 @@ Sie können die neueste Version von OsmAnd kostenlos in den aufgeführten App-St
 Direkte Links zu kostenlosen OsmAnd-Versionen.
 
 ## Version 5 {#version-5}
+
+### Version 5.5 {#version-55}
+
+Veröffentlichungsdatum 11/2026:
+
+- Kostenlose Version: alle Karten einer Region.
+- Android Auto: kostenlos für alle, vorherige Route und letzte Ziele im Dashboard, automatische Freie Fahrt, Google Assistant und Gemini, Kreisverkehrsausfahrten auf dem Fahrzeugdisplay und ein eigener Kartenmodus.
+- Räumliche Suche standardmäßig aktiviert: Suche im Umkreis eines Ortes, bessere Rangfolge, Synonyme und Korrekturvorschläge.
+- Sonnenschatten für 3D-Gebäude und Gelände.
+- Panoramax-Plugin: Bilder auf Straßenebene auf der Karte.
+- Medienbibliothek: alle Fotos, Videos und Audionotizen an einem Ort.
+- Gestrichelte und gepunktete Track-Linien.
+- Einstellungen für die Reisegeschwindigkeit für Routenberechnung und Ankunftszeit.
+- Schnellaktion zum Anzeigen oder Ausblenden von Tracks.
+- Beschriftungen der Höhenlinien sind bergauf ausgerichtet.
+- Zwischenziele in den Routendetails.
+- Unterstützung für BLE-Leistungsmesser.
+
+<DownloadRelease blog="osmand-android-5-5-released" release="net.osmand-5.5.4-5504.apk" />
 
 ### Version 5.4 {#version-54}
 
@@ -56,7 +75,7 @@ Veröffentlichungsdatum 11/2025:
 
 - Neuer „Marine“-Kartenstil für nautische Karten mit umfangreichen Anpassungsoptionen.
 - Straßen- und Stadtinformationen zu Suchergebnissen hinzugefügt.
-- Neue Widgets für die Fahrtprotokollierung: Höchstgeschwindigkeit, Durchschnittliche Steigung und verbesserte Uphill/Downhill.
+- Neue Widgets für die Fahrtprotokollierung: Höchstgeschwindigkeit, Durchschnittliche Steigung und verbesserte Bergauf/Bergab.
 - Verbesserte Kartenrendering-Geschwindigkeit.
 - Basisautomatische Synchronisation mit OsmAnd Cloud.
 - Verbesserte OBDII-BLE-Konnektivität.
@@ -459,7 +478,7 @@ Veröffentlichungsdatum: 05/2018
   
 - Neues Reise-Menü: WikiVoyage-Artikel ohne Internetzugang anzeigen
 - Wikipedia: neues Aussehen, aktive Links, Bilder
-- Open Track UI: Wegpunktgruppen anzeigen
+- Oberfläche „Track öffnen“: Wegpunktgruppen anzeigen
 - Kartenmarkierungen: Import ausgewählter Gruppen aus GPX-Dateien, neue Ansicht der Koordinateneingabe
 - OsmAnd Live-Abonnement beinhaltet jetzt alle OsmAnd-Funktionen
 

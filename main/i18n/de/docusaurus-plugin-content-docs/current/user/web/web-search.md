@@ -1,5 +1,5 @@
 ---
-source-hash: 67e24e2d76639e1ba3e1dbe3fc8cff417ee3ff06770c41d09f400cac219c9cdf
+source-hash: 49218729ce88664e35e76195c919dbc5fc8f3c67e025fbb2cf049843c2190bc8
 sidebar_position: 10
 sidebar_label:  Suche
 title: Suche auf der Webseite
@@ -65,7 +65,8 @@ Das **POI-Kontextmenü** zeigt wichtige Informationen über den ausgewählten Or
 - **Name und Symbol** — zeigt den POI-Namen und sein Symbol an.
 - **Entfernung und Richtung** — zeigt die Entfernung und Richtung zum POI an.
 - **Standort** — zeigt die POI-Koordinaten an.
-- **Öffnungszeiten** — zeigt die geparsten Öffnungszeiten aus [OSM-Daten](https://wiki.openstreetmap.org/wiki/Key:opening_hours). Der aktuelle Status wird dynamisch je nach aktueller Zeit angezeigt (z. B. *Jetzt geöffnet*, *Geschlossen* oder *Öffnet um 10:00*), und der vollständige Zeitplan wird darunter angezeigt.
+- **Öffnungszeiten** — zeigt die geparsten Öffnungszeiten aus [OSM-Daten](https://wiki.openstreetmap.org/wiki/Key:opening_hours). Der aktuelle Status und alle Zeiten werden in der Ortszeit des Ortes angezeigt, unabhängig von der Zeitzone Ihres Browsers. Der Status wird bei jedem Öffnen des POI-Kontextmenüs aktualisiert (z. B. `Open until 19:00`, `Opens at 14:00` oder `Opens tomorrow at 08:30`), und der vollständige Zeitplan wird darunter angezeigt.
+- **Weihnachten: Öffnungszeiten** — zeigt die Öffnungszeiten einer Weihnachtsveranstaltung, wie eines Weihnachtsmarkts, mit dem Veranstaltungszeitraum in der nächsten Zeile. Wenn die Zeiten nicht vollständig erkannt werden können, werden sie so angezeigt, wie sie in [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:xmas:opening_hours) gespeichert sind. Diese Zeiten haben keinen Einfluss darauf, ob der Ort als geöffnet oder geschlossen gilt.
 - **Beschreibung** — bietet zusätzliche Informationen über den POI, falls verfügbar (z. B. aus Wikipedia).
 - **Online-Fotos** — zeigt Wikimedia-Fotos im Zusammenhang mit dem POI an, falls verfügbar. Wählen Sie Alle anzeigen aus, um die Fotogalerie zu öffnen. Wählen Sie ein Foto aus, um es in der Galerie zu öffnen (Foto-Öffnungsmodus).
 - **Objektdaten** — zusätzliche POI-Informationen, einschließlich OSM-Tags und anderer Details wie Kontakte, Social-Links, Wikipedia- und Wikivoyage-Links, Beschreibungen und Inschriften (falls verfügbar).
@@ -79,7 +80,7 @@ Das **POI-Kontextmenü** zeigt wichtige Informationen über den ausgewählten Or
 Das **POI-Kontextmenü** enthält Aktionsschaltflächen für gängige Aufgaben. Verwenden Sie diese Schnellaktionen, um einen Ort zu speichern, ihn zu teilen oder die Routenplanung und Navigation zu starten:
 - **Zu Favoriten hinzufügen** — speichert den POI in Ihren [Favoriten](../web/web-favorites.md#favorites-actions).
 - **Teilen** — erzeugt einen teilbaren Link, der den POI direkt in OsmAnd Web öffnet. Der Link enthält den POI-Namen, Typ und Koordinaten (Pin).
-- **Richtungen von** — setzt den ausgewählten POI als Startpunkt und öffnet das Routenpanel, damit Sie ein Ziel und Profil wählen können.
+- **Route von hier** — setzt den ausgewählten POI als Startpunkt und öffnet das Routenpanel, damit Sie ein Ziel und Profil wählen können.
 - **Navigation** — setzt den ausgewählten POI als Zielpunkt für die [Navigation](../web/web-navigation.md#start-a-route).
 
 ### Fotogalerie {#photo-gallery}

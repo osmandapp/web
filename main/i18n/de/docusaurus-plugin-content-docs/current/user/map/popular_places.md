@@ -1,5 +1,5 @@
 ---
-source-hash: ff258064d779b26129f3ed54a6c4982b439d96449a0d7c6d702aefdfb1ea57ae
+source-hash: f068bb5dc323d7b7970101a3c90698cfceebd7d73937c5a17768ba1d34afd5bf
 sidebar_position: 8
 title: Beliebte Orte
 ---
@@ -39,6 +39,12 @@ Derzeit umfasst die kuratierte Datenbank weltweit etwa **50.000 bis 150.000 am b
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+![Beliebte Orte](@site/static/img/map/popular_places/popular_places.webp) ![Beliebte Orte](@site/static/img/map/popular_places/popular_places_1.webp)
+
+</TabItem>
+
 </Tabs>
 
 
@@ -63,13 +69,13 @@ Es gibt zwei Hauptwege, um auf diese Funktion zuzugreifen:
 
 - **Kostenlose Version**  
   Zugriff über die [Suche](#explore-in-search), um Orte in der Nähe in einer Listenansicht zu erkunden.  
-  *<Translate android="true" ids="android_button_seq"/> only*. Gehe zu: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
+  Gehen Sie zu: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>* 
   
-  Diese Erkundungsliste zeigt popularitätsbasierte Wikipedia/Wikidata-Orte in Ihrer Nähe an und funktioniert online. Sie zeigt bis zu 50 Orte an. Da Erkundungs-/Wikipedia-Ergebnisse nach Bewertungen sortiert sind, kann die Reihenfolge in diesen Ergebnissen von der regulären POI-Suche abweichen.
+  Diese Erkundungsliste zeigt popularitätsbasierte Wikipedia/Wikidata-Orte in Ihrer Nähe an und funktioniert online. Unter Android zeigt sie bis zu 50 Orte an. Da Erkundungs-/Wikipedia-Ergebnisse nach Bewertungen sortiert sind, kann die Reihenfolge in diesen Ergebnissen von der regulären POI-Suche abweichen.
 
 - **Bezahlversionen** *(Maps+ und OsmAnd Pro)*  
   Aktivieren Sie die visuelle Überlagerung unter [Karte konfigurieren](#enable-layer).  
-  *<Translate android="true" ids="android_button_seq"/> & IOS*. Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
+  Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
 
   In diesem Modus erscheinen beliebte POIs direkt auf der Karte mit Miniaturvorschauen und Wikipedia-Inhalten.
 
@@ -78,21 +84,27 @@ Es gibt zwei Hauptwege, um auf diese Funktion zuzugreifen:
 
 ## In der Suche erkunden {#explore-in-search}
 
-<InfoAndroidOnly/>
-
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
+Gehen Sie zu: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
 
 ![Erkundungsmodus](@site/static/img/map/popular_places/popular_places_search.webp) ![Erkundungsmodus](@site/static/img/map/popular_places/popular_places_search_2.webp)
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_search,shared_string_explore,popular_places_nearby"/>*
+
+![Erkundungsmodus iOS](@site/static/img/search/history_search_new_ios.webp) ![Erkundungsmodus iOS](@site/static/img/search/popular_places_ios.webp)
+
+</TabItem>
+
 </Tabs>
 
-Der Abschnitt **<Translate android="true" ids="popular_places_nearby"/>** zeigt eine scrollbare Liste der am besten bewerteten Sehenswürdigkeiten in der Nähe Ihres aktuellen Standorts an. Jeder Eintrag enthält:
+Der Abschnitt **<Translate android="true" ids="popular_places_nearby"/>** zeigt die am besten bewerteten Sehenswürdigkeiten in der Nähe Ihres aktuellen Standorts an. Jeder Eintrag enthält:
 
 - Name des Ortes.
 - Kurzbeschreibung.
@@ -100,13 +112,15 @@ Der Abschnitt **<Translate android="true" ids="popular_places_nearby"/>** zeigt 
 - Entfernung und Richtung.
 - Vorschaubild (falls verfügbar).
 
-Tippen Sie auf **Alle anzeigen**, um die vollständige Liste anzuzeigen, oder auf **Auf Karte anzeigen**, um alle aufgelisteten POIs auf der Karte darzustellen.
+Unter Android zeigt der Abschnitt eine scrollbare Liste an. Tippen Sie auf **Alle anzeigen**, um die vollständige Liste anzuzeigen, oder auf **Auf Karte anzeigen**, um alle aufgelisteten POIs auf der Karte darzustellen.
+
+Auf iOS zeigt der Abschnitt 3 Orte an. Tippen Sie auf *Alle anzeigen*, um den Bildschirm *Beliebte Orte* zu öffnen. Dort können Sie die Liste nach Namen durchsuchen, die Orte nach *Relevanz* oder *Nächste* sortieren und auf *Auf Karte anzeigen* tippen, um die Orte auf der Karte darzustellen. Die Infokarten auf diesem Bildschirm zeigen außerdem die Adresse, die Öffnungszeiten und eine Beschreibung an.
 
 Durch Tippen auf einen beliebigen Ort wird das [POI-Kontextmenü](./map-context-menu.md) geöffnet, in dem Sie Fotos in der Vorschau ansehen und auf zugehörige [Wikipedia-Inhalte](../plugins/wikipedia.md) zugreifen können.
 
 :::tip
 Der suchbasierte Erkundungsmodus funktioniert in der kostenlosen Version **nur online**.  
-Um ihn **offline** zu nutzen, benötigen Sie ein [Maps+ oder OsmAnd Pro](../purchases/android.md)-Abonnement und heruntergeladene [Wikipedia-Karten](../plugins/wikipedia.md).
+Um ihn **offline** zu nutzen, benötigen Sie ein [Maps+ oder OsmAnd Pro](../purchases/index.md)-Abonnement und heruntergeladene [Wikipedia-Karten](../plugins/wikipedia.md).
 :::
 
 
@@ -116,7 +130,7 @@ Um ihn **offline** zu nutzen, benötigen Sie ein [Maps+ oder OsmAnd Pro](../purc
 
 <TabItem value="android" label="Android">
 
-Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
+Gehen Sie zu: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
 
 ![Menü Beliebte Orte](@site/static/img/map/popular_places/popular_places_menu.png)
 
@@ -124,7 +138,7 @@ Gehe zu: *<Translate android="true" ids="shared_string_menu,configure_map,poi_os
 
 <TabItem value="ios" label="iOS">
 
-Gehe zu: *<Translate ios="true" ids="shared_string_menu,configure_map"/> → Beliebte Orte (Wikipedia)*
+Gehen Sie zu: *<Translate ios="true" ids="shared_string_menu,configure_map"/> → Beliebte Orte (Wikipedia)*
 
 ![Menü Beliebte Orte](@site/static/img/map/popular_places/popular_places_menu_ios.png)
 
@@ -176,7 +190,7 @@ Durch Tippen auf einen POI auf der Karte wird das [POI-Kontextmenü](./map-conte
 
 </Tabs>
 
-Dies ist ein Abschnitt im [POI-Kontextmenü](./map-context-menu.md), der eine Fotovorschau des ausgewählten beliebten Ortes (Wikipedia) und mit dem POI in OpenStreetMap verknüpfte Fotos anzeigt. Ein Foto aus dem Tag [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) des POI wird zuerst angezeigt, auch wenn das [Mapillary-Plugin](../plugins/mapillary.md) deaktiviert ist. Unter Android folgen Fotos aus dem Tag [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax), die Reihenfolge lautet also Mapillary, Panoramax, Wikimedia. Sie können horizontal scrollen, um die verfügbaren Fotos zu durchsuchen, oder auf ein beliebiges Bild tippen, um es im [Vollbildmodus](#gallery) zu öffnen.
+Dies ist ein Abschnitt im [POI-Kontextmenü](./map-context-menu.md), der eine Fotovorschau des ausgewählten beliebten Ortes (Wikipedia) und mit dem POI in OpenStreetMap verknüpfte Fotos anzeigt. Ein Foto aus dem Tag [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) des POI wird zuerst angezeigt, auch wenn das [Mapillary-Plugin](../plugins/mapillary.md) deaktiviert ist. Unter Android folgen Fotos aus dem Tag [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax), die Reihenfolge lautet also Mapillary, Panoramax, Wikimedia. Wenn das Tag `panoramax` mehrere Fotos aufführt, wird jedes davon angezeigt. Sie können horizontal scrollen, um die verfügbaren Fotos zu durchsuchen, oder auf ein beliebiges Bild tippen, um es im [Vollbildmodus](#gallery) zu öffnen.
 
 Online angesehene Bilder werden automatisch für den Offline-Zugriff zwischengespeichert. Zwischengespeicherte Fotos zeigen ein kleines Offline-Abzeichen in der Ecke an. Das Vorschauraster passt sich der Bildschirmgröße auf iPadOS und macOS an und gewährleistet eine bequeme Bildanordnung auf größeren Displays. OsmAnd vermeidet auch wiederholte Netzwerkanfragen, wenn der Abschnitt Online-Fotos geschlossen wird, und bricht vorherige Anfragen ab, wenn schnell zwischen verschiedenen POIs gewechselt wird.
 
@@ -210,12 +224,12 @@ Sie können auch die folgenden Aktionen für jedes Foto durchführen:
   Teilen Sie das ausgewählte Bild über eine beliebige kompatible App, die auf Ihrem Gerät installiert ist (z. B. Messaging, E-Mail oder soziale Medien). Der geteilte Inhalt enthält das Bild und seinen Quelllink (falls verfügbar).
 
 - **Details**  
-  Öffnet eine detaillierte Ansicht mit Metadaten zum Bild, einschließlich: *Beschreibung (vollständiger Text)*, *Name*, *Hinzugefügt am*, *Autor*, *Lizenz*, *Quelle* und *Direkter Link*. Unter Android zeigen Mapillary-Fotos *Autor*, *Hinzugefügt* (das Aufnahmedatum), *Quelle*, *Lizenz* und einen *Link* zur Fotoseite auf [Mapillary](https://www.mapillary.com/) an.
+  Öffnet eine detaillierte Ansicht mit Metadaten zum Bild, einschließlich: *Beschreibung (vollständiger Text)*, *Name*, *Hinzugefügt am*, *Autor*, *Lizenz*, *Quelle* und *Direkter Link*. Unter Android zeigen Mapillary- und Panoramax-Fotos *Autor*, *Hinzugefügt* (das Aufnahmedatum), *Quelle*, *Lizenz* und einen *Link* zur Fotoseite auf [Mapillary](https://www.mapillary.com/) oder [Panoramax](https://panoramax.xyz/) an. Panoramax-360°-Fotos werden in OsmAnd flach dargestellt. Um sie zu drehen, öffnen Sie die Fotoseite über den *Link*.
 
   **Hinweis:** Die Sprache der Beschreibung hängt von der Anzeigesprache der Anwendung ab. Wenn die Beschreibung in der ausgewählten Sprache nicht verfügbar ist, zeigt OsmAnd die englische Version oder die erste verfügbare Übersetzung an.
 
 - **Im Browser öffnen**  
-  Startet die Quellseite des Bildes (normalerweise auf [Wikimedia Commons](https://commons.wikimedia.org/) oder die Foto-Viewer-Seite bei Mapillary-Fotos) in Ihrem Standardbrowser. Dies ermöglicht es Ihnen, das vollständige Bild, Lizenzinformationen und verwandte Inhalte anzuzeigen.
+  Startet die Quellseite des Bildes (normalerweise auf [Wikimedia Commons](https://commons.wikimedia.org/) oder die Foto-Viewer-Seite bei Mapillary- und Panoramax-Fotos) in Ihrem Standardbrowser. Dies ermöglicht es Ihnen, das vollständige Bild, Lizenzinformationen und verwandte Inhalte anzuzeigen.
 
 - **Herunterladen**  
   Speichert das Bild im Speicher Ihres Geräts. Das heruntergeladene Bild befindet sich im Standard-Download-Ordner Ihres Geräts und kann offline aufgerufen werden.

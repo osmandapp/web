@@ -1,7 +1,7 @@
 ---
 source-hash: c1c1afc7811895af9e71536013e3383959e9d3f216f1acb7f58c72daa1c74224
 sidebar_position: 10
-title:  OpenStreetMap Editing
+title:  OpenStreetMap-Bearbeitung
 ---
 
 import Tabs from '@theme/Tabs';

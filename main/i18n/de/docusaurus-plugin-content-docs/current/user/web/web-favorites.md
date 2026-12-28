@@ -1,5 +1,5 @@
 ---
-source-hash: d8e3ac6bca80bf8500f62a33f57fa32a0ee54679443c3fba0d0abe6058494828
+source-hash: 569be238e877b1459090e0a4874d670d25d04a368d9fc2b71e876222031379d9
 sidebar_position: 6
 sidebar_label: Favoriten
 title: Favoriten
@@ -38,20 +38,36 @@ Die folgenden Aktionen sind verfügbar:
 
 Wenn Sie einen Favoritenordner auswählen, zentriert die Karte automatisch und passt die Zoomstufe an, um alle Favoritenpunkte aus diesem Ordner im sichtbaren Kartenbereich anzuzeigen.
 
-Sie können auch die Schaltfläche **Fokus** verwenden, um alle anderen Favoriten und Tracks auf der Karte auszublenden und so die Überprüfung des ausgewählten Ordners zu erleichtern. Deaktivieren Sie den Fokus-Modus, um die Sichtbarkeit anderer Kartenobjekte wiederherzustellen.
+Sie können auch die Schaltfläche **Fokus** verwenden, um alle anderen Favoriten und Tracks auf der Karte auszublenden und so die Überprüfung des ausgewählten Ordners zu erleichtern. Deaktivieren Sie den Fokusmodus, um die Sichtbarkeit anderer Kartenobjekte wiederherzustellen.
+
+### Favoriten sortieren {#sort-favorites}
+
+Verwenden Sie die Schaltfläche Sortieren, um die Reihenfolge der Favoritenordner in der Favoritenliste und der Favoritenpunkte innerhalb eines Ordners zu ändern. Die ausgewählte Sortierung wird für die Favoritenliste und für jeden Ordner separat gespeichert.
+
+- *Favoritenordner* — Zuletzt geändert, Name: A – Z, Name: Z – A, Neuestes Datum zuerst, Ältestes Datum zuerst.
+- *Favoritenpunkte* — Nächste zum aktuellen Standort, Nächste zur Kartenmitte, Zuletzt geändert, Name: A – Z, Name: Z – A.
+
+Jeder Favoritenpunkt in der Liste zeigt die Entfernung und einen Richtungspfeil. Sie sind blau, wenn sie von Ihrem aktuellen Standort aus gemessen werden, und orange, wenn sie von der Mitte des sichtbaren Kartenbereichs aus gemessen werden.
+
+- *Nächste zum aktuellen Standort* — sortiert die Punkte nach der Entfernung zu Ihrem aktuellen Standort. Wenn Ihr Standort nicht verfügbar ist, zum Beispiel weil der Standortzugriff im Browser blockiert ist, wird die Kartenmitte verwendet.
+- *Nächste zur Kartenmitte* — sortiert die Punkte nach der Entfernung zur Mitte des sichtbaren Kartenbereichs.
+
+Die Reihenfolge wird berechnet, wenn Sie einen Ordner öffnen oder eine Sortieroption auswählen. Wenn Sie die Karte verschieben oder sich Ihr Standort ändert, werden die Entfernungen und Pfeile aktualisiert, aber die Reihenfolge bleibt gleich. Um die Punkte von der neuen Position aus erneut zu sortieren, wählen Sie dieselbe Option noch einmal aus.
+
+![Favoriten sortieren](@site/static/img/web/favorites_sort.webp) ![Favoriten sortieren](@site/static/img/web/favorites_sort_map_center.webp)
 
 ### Teilen {#share}
 
 Das Auswählen von **Teilen** öffnet den Teilenbildschirm, auf dem der Zugriff auf einen Favoritenordner konfiguriert werden kann. Einer der folgenden Zugriffsmodi kann ausgewählt werden:
 - *Privat*. Nur Sie können den Ordner anzeigen. Das Umschalten auf Privat hebt den Zugriff für alle zuvor genehmigten Benutzer auf. Vor der Anwendung der Änderung wird ein Bestätigungsdialog angezeigt.
-- *Nur Anfragen*. Jeder mit dem Link kann Zugriff anfragen. Anfragen erscheinen in der Warteliste, wo sie genehmigt, abgelehnt oder blockiert werden können.
+- *Nur auf Anfrage*. Jeder mit dem Link kann Zugriff anfragen. Anfragen erscheinen in der Liste „Ausstehend“, wo sie genehmigt, abgelehnt oder blockiert werden können.
 - *Jeder*. Jeder mit dem Link kann den Ordner sofort anzeigen, ohne Genehmigung.  
 Je nach ausgewähltem Zugriffsmodus wird der Button **Link kopieren** verfügbar. Der Link kann geteilt werden, um das Anzeigen zu ermöglichen oder Zugriff anzufordern.
 
 Der Teilenbildschirm umfasst drei Benutzerlisten:
 - Genehmigt — Benutzer, die derzeit Zugriff auf den Ordner haben.
 - Ausstehend — Benutzer, die Zugriff angefragt haben und auf Genehmigung oder Ablehnung warten.
-- Geblockt — Benutzer, die keinen Zugriff oder Anfragen erlaubt sind.  
+- Blockiert — Benutzer, die keinen Zugriff oder Anfragen erlaubt sind.  
 Jeder Benutzereintrag umfasst ein Menü, das das Ändern ihres Status oder das Entfernen des Zugriffs ermöglicht.
 
 Während der Zugriffskonfiguration können die folgenden Dialoge erscheinen:
@@ -76,7 +92,7 @@ Die Detailansicht bietet Informationen, die mit dem ausgewählten Ort verbunden 
 
 Um einen bestehenden Favoriten zu bearbeiten, klicken Sie auf den Favoritenpunkt entweder direkt auf der Karte oder wählen Sie ihn aus einem Favoritenordner aus. Dies öffnet das Details-Panel, in dem die Bearbeitungsaktion verfügbar ist. Die Bearbeitung kann auch aus dem Drei-Punkte-Menü (⋮) neben dem Favoriten in der Favoritenliste gestartet werden.
 
-Das Bearbeitungsfavoriten-Panel ermöglicht es Ihnen, die Haupteigenschaften eines Favoriten zu ändern, einschließlich seines Namens, seiner Adresse, Beschreibung, Ordner, Symbol, Farbe und Form. Die ausgewählte Darstellung wird sowohl im Bearbeitungspanel als auch direkt auf der Karte in der Vorschau angezeigt.
+Das Panel „Favorit bearbeiten“ ermöglicht es Ihnen, die Haupteigenschaften eines Favoriten zu ändern, einschließlich seines Namens, seiner Adresse, Beschreibung, Ordner, Symbol, Farbe und Form. Das ausgewählte Erscheinungsbild wird sowohl im Bearbeitungspanel als auch direkt auf der Karte in der Vorschau angezeigt.
 
 ### Favoriten bearbeiten {#edit-favorites}
 
@@ -94,13 +110,13 @@ Favoriten können zur einfacheren Verwaltung und schnellen Zugriff in Ordnern or
 
 Neue Ordner können direkt aus dem Ordnerauswahlpanel erstellt werden. Durch Auswahl der Schaltfläche Ordner hinzufügen wird ein Dialog geöffnet, in dem Sie den Ordnernamen eingeben und seinen Standort in der Favoritenliste auswählen können.
 
-Der Dialog enthält auch einen Erweitert-Abschnitt, in dem Standarddarstellungseinstellungen für den Ordner konfiguriert werden können. Diese Einstellungen umfassen die Standardfarbe, das Symbol und die Form, die automatisch auf Favoritenpunkte angewendet werden, die diesem Ordner hinzugefügt werden.
+Der Dialog enthält auch einen Erweitert-Abschnitt, in dem Standardeinstellungen für das Erscheinungsbild des Ordners konfiguriert werden können. Diese Einstellungen umfassen die Standardfarbe, das Symbol und die Form, die automatisch auf Favoritenpunkte angewendet werden, die diesem Ordner hinzugefügt werden.
 
 ![Web Ordner bearbeiten](@site/static/img/web/edit_folder.png)
 
-### Darstellung {#appearance}
+### Erscheinungsbild {#appearance}
 
-Der Abschnitt **Darstellung** ermöglicht die Anpassung der Anzeige des Favoriten auf der Karte. Die folgenden Eigenschaften sind verfügbar: Symbol, Farbe und Form. 
+Der Abschnitt **Erscheinungsbild** ermöglicht die Anpassung der Anzeige des Favoriten auf der Karte. Die folgenden Eigenschaften sind verfügbar: Symbol, Farbe und Form. 
 
 Durch Auswahl von **Symbol** wird ein sekundäres Panel mit kategorisierten Symbolgruppen geöffnet.
 
@@ -118,7 +134,7 @@ Durch Auswahl von **Farbe** wird das Farbpaletten-Panel geöffnet.
 
 Die Option **Form** definiert die Hintergrundform, die für die Favoritenmarkierung verwendet wird. Die folgenden Formen sind verfügbar: Kreis, Quadrat und Achteck.
 
-Die Darstellungsvorschau wird sofort sowohl im Bearbeitungspanel als auch auf der Karte aktualisiert, wenn Sie das Symbol, die Farbe oder die Form ändern.
+Die Vorschau des Erscheinungsbilds wird sofort sowohl im Bearbeitungspanel als auch auf der Karte aktualisiert, wenn Sie das Symbol, die Farbe oder die Form ändern.
 
 ![Web Erscheinungsbild bearbeiten](@site/static/img/web/edit_icon.png)
 
@@ -127,7 +143,7 @@ Die Darstellungsvorschau wird sofort sowohl im Bearbeitungspanel als auch auf de
 Zusätzlich zur Bearbeitung bietet jeder Favorit mehrere andere Aktionen, die aus dem Details-Panel oder aus dem Drei-Punkte-Menü (⋮) in der Favoritenliste zugänglich sind:
 - *Löschen* - Entfernt den ausgewählten Favoriten dauerhaft. Diese Aktion ist sowohl aus dem Details-Panel als auch aus dem Drei-Punkte-Menü verfügbar. Die Löschung wirkt sich auf den Favoriten über alle Geräte nach der Synchronisation aus.
 - *Teilen* - Diese Aktion ermöglicht es Ihnen, einen direkten Link zum Ort zu teilen.
-- *Richtungen von* - Setzt den ausgewählten Favoriten als Startpunkt für die Routenplanung. Das Routen-Panel öffnet sich automatisch und ermöglicht es Ihnen, ein Ziel und ein Navigationsprofil auszuwählen.
+- *Route von hier* - Setzt den ausgewählten Favoriten als Startpunkt für die Routenplanung. Das Routen-Panel öffnet sich automatisch und ermöglicht es Ihnen, ein Ziel und ein Navigationsprofil auszuwählen.
 - *Navigation* - Setzt den ausgewählten Favoriten als Zielpunkt. 
 
 

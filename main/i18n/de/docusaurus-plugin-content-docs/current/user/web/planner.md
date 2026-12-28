@@ -1,5 +1,5 @@
 ---
-source-hash: fe4113db0ceca0de38082d9504ed29de109b51547823235ea2036e5b59e91998
+source-hash: 262c9b3c37c9ae20469d501e59f631d954932ce86abb6ee05d9ff3fad6b73d1e
 sidebar_position: 9
 sidebar_label:  Route planen
 title: Route auf der Webseite planen
@@ -86,11 +86,26 @@ Wenn Sie eine Route in Route planen erstellen oder importieren, öffnet sich ein
 
 Klicken Sie auf die Profil-Steuerung, um den Dialog **Profil ändern** zu öffnen. Wählen Sie das benötigte Profil aus (z. B. Auto, Fahrrad oder Fußgänger) und wählen Sie aus, wie es angewendet werden soll: *Nächste Segmente* wendet das Profil nur auf neue Teile an, die ab diesem Punkt hinzugefügt werden, während *Alle Segmente* die gesamte Route mit dem ausgewählten Profil neu berechnet.
 
-Aus dem Track-Panel können Sie den Track auch aus Ihrer lokalen Liste **löschen**.
+Aus dem Track-Panel können Sie den Track auch aus Ihrer lokalen Liste **löschen**. Verwenden Sie **Rückgängig**, um die letzte Änderung am Track rückgängig zu machen, wie das Hinzufügen von Punkten, das Löschen von Punkten oder Wegpunkten, das Zuschneiden oder das Aufteilen, und **Wiederholen**, um sie erneut auszuführen. Das Übersichts-Panel zeigt die Werte des vorherigen Schritts an. Verwenden Sie nach *Rückgängig* oder *Wiederholen* erneut *Höhe (Satellit) → neu berechnen*, um die Satelliten-Höhendaten zu aktualisieren.
 
 Im [Übersichts-Panel](#overview-panel) können Sie **In Cloud speichern**, um die Route für späteren Gebrauch zu behalten, und sie als GPX-Datei **herunterladen**.
 
 ![OsmAnd Web Track verwalten](@site/static/img/web/manage_track_2_new.png) ![OsmAnd Web Track verwalten](@site/static/img/web/change_profile.png)
+
+
+### Track-Punkte bearbeiten {#edit-track-points}
+
+Um einen einzelnen Punkt zu bearbeiten, klicken Sie mit der rechten Maustaste auf der Karte darauf. Das Menü zeigt nur die Aktionen, die für diesen Punkt verfügbar sind:
+
+- **Punkt löschen** — entfernt den Punkt aus dem Track.
+- **Davor zuschneiden / Danach zuschneiden** — entfernt alle Punkte vor oder nach dem ausgewählten Punkt.
+- **Davor aufteilen / Danach aufteilen** — teilt den Track am ausgewählten Punkt in separate Teile auf. Die Verbindung zwischen den Teilen wird entfernt.
+- **Davor verbinden / Danach verbinden** — verbindet die aufgeteilten Teile wieder. Verfügbar an den Enden der aufgeteilten Teile.
+- **Profil davor / Profil danach** — öffnet den Dialog *Profil ändern* für die Segmente vor oder nach dem Punkt. *Vorheriges Segment* oder *Nächstes Segment* ändert nur das nächstliegende Segment, während *Alle vorherigen Segmente* oder *Alle nächsten Segmente* jedes Segment auf dieser Seite des Punktes ändert.
+
+Wenn Sie einem importierten aufgezeichneten Track einen Punkt mit einem Routing-Profil hinzufügen, erscheint der Dialog *Segment mit Routing hinzufügen*. Nachdem Sie bestätigt haben, werden die aufgezeichneten Punkte zu einem Segment, dessen Geometrie nicht bearbeitet werden kann. *Aufteilen* und *Profil davor / Profil danach* sind für dieses Segment nicht verfügbar.
+
+![OsmAnd Web Track-Punkte bearbeiten](@site/static/img/web/edit_track_points.webp)
 
 
 ## Track-Detailpanels {#track-details-panels}
@@ -122,7 +137,7 @@ Sie können die folgenden Optionen aktivieren oder deaktivieren:
 
 Für zusätzliche Track-Details öffnen Sie die Analyseabschnitte:
 
-- Straßenart — unterteilt den Track in Segmente nach Straßeneinstufung.
+- Straßentyp — unterteilt den Track in Segmente nach Straßeneinstufung.
 - Oberfläche — zeigt Oberflächentypen entlang der Route basierend auf OSM-Daten.
 - Glätte — zeigt die Segmentglätte basierend auf OSM-Tags.
 
@@ -138,7 +153,7 @@ Das Track-Panel zeigt die Liste der Routenpunkte, die zur Erstellung des Tracks 
 
 Das Punkte-Panel wird verwendet, um Wegpunkte für den ausgewählten Track anzuzeigen und zu verwalten. Wegpunkte können aus dem Kartenkontextmenü hinzugefügt werden — klicken Sie mit der rechten Maustaste auf die Karte und wählen Sie die Option **Wegpunkt hinzufügen**, füllen Sie dann die Wegpunkt-Details aus (wie Name, Symbol und Farbe) und speichern Sie ihn.
 
-Die Wegpunkt-Bearbeitung verwendet dieselbe Oberfläche wie die [Favoriten-Bearbeitung](../web/web-favorites.md#edit-favorites). Sie können Wegpunkteigenschaften wie Name, Adresse, Beschreibung, Symbol, Farbe und Form über das einheitliche Bearbeitungspanel ändern. Die ausgewählte Darstellung wird sowohl im Bearbeitungspanel als auch direkt auf der Karte als Vorschau angezeigt.
+Die Wegpunkt-Bearbeitung verwendet dieselbe Oberfläche wie die [Favoriten-Bearbeitung](../web/web-favorites.md#edit-favorites). Sie können Wegpunkteigenschaften wie Name, Adresse, Beschreibung, Symbol, Farbe und Form über das einheitliche Bearbeitungspanel ändern. Das ausgewählte Erscheinungsbild wird sowohl im Bearbeitungspanel als auch direkt auf der Karte als Vorschau angezeigt.
 
 In der Wegpunkte-Liste können Sie steuern, ob Wegpunkte auf der Karte angezeigt werden, und einzelne Wegpunkte bei Bedarf entfernen. Um alle Wegpunkte vom Track auf einmal zu entfernen, verwenden Sie *Alle Wegpunkte löschen*.
 

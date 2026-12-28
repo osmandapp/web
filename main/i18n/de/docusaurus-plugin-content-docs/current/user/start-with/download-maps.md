@@ -1,5 +1,5 @@
 ---
-source-hash: 02488ffc13aed2fc0d33253f071c8dbb2d3bc8a182a496a94f4a68885929b5dd
+source-hash: 560896a055e4a174d8a5e70c8e45a29ab6c2fad5c3a5fc094fb0b235b624583e
 sidebar_position: 2
 title:  Karten herunterladen
 ---
@@ -161,7 +161,7 @@ Auf dem kleinen Bildschirm wird die zum Herunterladen ausgewählte Karte gelb he
 
 <TabItem value="android" label="Android">
 
-![Suchfunktion zum Herunterladen der Karte Android](@site/static/img/settings/search_download_map_3_andr.png) ![Suchfunktion zum Herunterladen der Karte Android](@site/static/img/settings/search_download_map_4_andr.png)
+![Suchfunktion zum Herunterladen der Karte Android](@site/static/img/settings/search_download_map_3_andr.webp) ![Suchfunktion zum Herunterladen der Karte Android](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -175,7 +175,9 @@ Auf dem kleinen Bildschirm wird die zum Herunterladen ausgewählte Karte gelb he
 
 Die Suche erleichtert das Finden einer bestimmten Karte oder Region und bietet eine bequeme und schnelle Möglichkeit, die benötigten Daten herunterzuladen. Sie können die Karte über die [Suchfunktion](../search/index.md) finden und herunterladen.
 
-- Starten Sie eine Suche, indem Sie den Namen eines Landes oder einer Region in das Suchfeld eingeben. Wählen Sie dann die gewünschte Karte aus der erscheinenden Liste aus.
+- Starten Sie eine Suche, indem Sie den Namen eines Landes, einer Region oder einer Stadt in das Suchfeld eingeben. Wählen Sie dann die gewünschte Karte aus der erscheinenden Liste aus.
+- Die Ergebnisse sind in *<Translate android="true" ids="regions"/>* und *<Translate android="true" ids="shared_string_maps"/>* unterteilt. Die zweite Zeile eines Ergebnisses zeigt das Land an, zu dem es gehört.
+- Wenn Sie nach einer Stadt suchen, zeigen die Ergebnisse die Karte, die diese abdeckt. Beispielsweise findet `Amsterdam` die Karte *North Holland*. Der Name der Stadt wird über dem Kartennamen angezeigt.
 - Zum Download verfügbare Karten werden grau mit einem Download-Symbol angezeigt, heruntergeladene Karten haben eine grüne Farbe und eine Menüschaltfläche.
-- Tippen Sie auf den Namen des gewünschten Ergebnisses und die regionsweite Kartenliste wird geöffnet.
+- Tippen Sie auf eine Region, um die Liste ihrer Karten zu öffnen.
 - Wählen Sie [Kartentypen](../personal/maps-resources.md#map-types): *Standardkarte, Nur-Straßen-Karte, Höhenlinien, Wikipedia*.
