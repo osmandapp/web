@@ -8,6 +8,7 @@ import styles from '../menu/weather/weather.module.css';
 import i18n from '../i18n';
 import { WEATHER_COORDS_DECIMALS } from './GlobalManager';
 import { apiGet } from '../util/HttpApi';
+import { getUnitSymbol, weatherUnitsMap } from '../menu/settings/units/UnitsConverter';
 
 export const GFS_WEATHER_TYPE = 'gfs'; // step 1 hour, after 24 hours after the current time - 3 hours
 export const ECMWF_WEATHER_TYPE = 'ecmwf'; // step 3 hour, after 5 days after the current day - 6 hours
@@ -56,9 +57,6 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_temp'),
             opacity: 0.5,
             icon: <TemperatureIcon className={styles.icon} />,
-            units: '°C',
-            fixed: 1,
-            checkValue: (value) => value,
         },
         {
             id: 'precip',
@@ -66,9 +64,6 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_precip'),
             opacity: 0.7,
             icon: <PrecipitationIcon className={styles.icon} />,
-            units: i18n?.t('weather_precip_mm'),
-            fixed: 2,
-            checkValue: (value) => value,
         },
         {
             id: 'wind',
@@ -76,10 +71,7 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_wind'),
             opacity: 0.6,
             icon: <WindIcon className={styles.icon} />,
-            units: i18n?.t('weather_wind_ms'),
-            fixed: 2,
             onlyGFS: true,
-            checkValue: (value) => value,
         },
         {
             id: 'pressure',
@@ -87,9 +79,6 @@ export function getWeatherLayers(type) {
             name: () => i18n?.t('map_settings_weather_air_pressure'),
             opacity: 0.6,
             icon: <PressureIcon className={styles.icon} />,
-            units: i18n?.t('weather_pressure_mmhg'),
-            fixed: 2,
-            checkValue: (value) => value,
         },
         {
             id: 'cloud',
@@ -112,6 +101,41 @@ export function getWeatherLayers(type) {
         return item;
     });
     return layers;
+}
+
+export function applyLayerUnits(layer, unitsSettings) {
+    const key = unitsSettings[layer.key];
+    const unit = weatherUnitsMap[layer.key]?.[key];
+    if (!unit) {
+        return layer;
+    }
+
+    return {
+        ...layer,
+        units: getUnitSymbol(layer.key, key, i18n.t),
+        hourlyUnits: unit.hourly && i18n.t(unit.hourly),
+        fixed: unit.fixed,
+        checkValue: unit.toUnit,
+    };
+}
+
+export function normalizePrecipValue(key, value) {
+    if (key === PRECIP_LAYER_KEY && value < 0) {
+        return Math.abs(value);
+    }
+
+    return value;
+}
+
+export function getPrecipAmount(forecast, index) {
+    const rate = forecast[index][PRECIP_LAYER_KEY];
+    if (rate === undefined) {
+        return undefined;
+    }
+    const start = Math.min(index, forecast.length - 2);
+    const stepHours = (forecast[start + 1].ts - forecast[start]?.ts) / (3600 * 1000);
+
+    return normalizePrecipValue(PRECIP_LAYER_KEY, rate) * stepHours;
 }
 
 export function disableLayers(item, wtx) {

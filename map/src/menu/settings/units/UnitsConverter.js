@@ -18,6 +18,28 @@ export const lengthUnitsMap = {
     si_nm_ft: { native: { small: 'foot', large: 'nmi' }, converter: { small: 'ft', large: 'nmi' } },
 };
 
+export const weatherUnitsMap = {
+    temp: {
+        celsius: { symbol: '°C', fixed: 1, toUnit: (value) => value },
+        fahrenheit: { symbol: '°F', fixed: 0, toUnit: (value) => Math.round(convert(value).from('C').to('F')) },
+    },
+    precip: {
+        mm: { native: 'weather_precip_mm', hourly: 'web:weather_precip_mmh', fixed: 2, toUnit: (value) => value },
+        in: { native: 'weather_precip_in', hourly: 'web:weather_precip_inh', fixed: 3, toUnit: mmToInches },
+    },
+    wind: {
+        ms: { native: 'weather_wind_ms', fixed: 0, toUnit: (value) => convertSpeedMS(value, 'si_m_s') },
+        kmh: { native: 'weather_wind_kmh', fixed: 0, toUnit: (value) => convertSpeedMS(value, 'si_kmh') },
+        mph: { native: 'weather_wind_mph', fixed: 0, toUnit: (value) => convertSpeedMS(value, 'si_mph') },
+        kn: { native: 'weather_wind_kn', fixed: 0, toUnit: (value) => convertSpeedMS(value, 'si_nm_h') },
+    },
+    press: {
+        hpa: { native: 'weather_pressure_hpa', fixed: 0, toUnit: (value) => value },
+        mmhg: { native: 'weather_pressure_mmhg', fixed: 0, toUnit: hPaToMmHg },
+        inhg: { native: 'weather_pressure_inhg', fixed: 1, toUnit: (value) => mmToInches(hPaToMmHg(value)) },
+    },
+};
+
 export const LARGE_UNIT = 'large';
 export const SMALL_UNIT = 'small';
 
@@ -89,6 +111,27 @@ export function convertMeters(value, toUnit, type = SMALL_UNIT) {
     }
 
     return convert(value).from('m').to(target);
+}
+
+export function getUnitSymbol(type, key, t) {
+    const unit = weatherUnitsMap[type]?.[key];
+
+    return unit?.symbol ?? (unit && t(unit.native));
+}
+
+export function getUnitLabel(unit, key, t) {
+    const label = t(unit.list[key]);
+    const symbol = getUnitSymbol(unit.type, key, t);
+
+    return symbol ? `${label} (${symbol})` : label;
+}
+
+function mmToInches(value) {
+    return convert(value).from('mm').to('in');
+}
+
+function hPaToMmHg(value) {
+    return convert(value).from('hPa').to('torr');
 }
 
 export function graphUnits(unitsSettings) {
