@@ -97,10 +97,10 @@ import SearchMenu from './search/SearchMenu';
 import LoginButton from '../login/LoginButton';
 import TravelMenu from './travel/TravelMenu';
 import ProFeatures from '../frame/pro/ProFeatures';
-import { getShareFileInfo, updateUserRequests } from '../manager/ShareManager';
+import { countPendingRequests, getShareFileInfo, updateUserRequests } from '../manager/ShareManager';
 import { debouncer } from '../context/TracksRoutingCache';
 import TrackAnalyzerMenu from './analyzer/TrackAnalyzerMenu';
-import { processDisplayTrack, resetCloudTracksMenu } from '../manager/track/TracksManager';
+import { getGpxFiles, processDisplayTrack, resetCloudTracksMenu } from '../manager/track/TracksManager';
 import { guardExit, hasUnsavedChanges } from '../util/hooks/useExitGuard';
 import { getLoginRedirect, openLoginMenu } from '../manager/LoginManager';
 import { saveSortToDB } from '../context/FavoriteStorage';
@@ -199,6 +199,11 @@ export default function MainMenu({
     const [trackUrlOpenLoading, setTrackUrlOpenLoading] = useState(false);
 
     const menuDots = useMenuDots(ctx);
+    const ownFavoriteFiles = (ctx.favorites?.groups ?? []).filter((g) => !g.sharedWithMe && g.file).map((g) => g.file);
+    const pendingDots = {
+        [OBJECT_TYPE_CLOUD_TRACK]: countPendingRequests(getGpxFiles(ctx.listFiles), ctx) > 0,
+        [OBJECT_TYPE_FAVORITE]: countPendingRequests(ownFavoriteFiles, ctx) > 0,
+    };
     const recentSaver = useRecentDataSaver();
     const openVisibleTracks = location.pathname === MAIN_URL_WITH_SLASH + VISIBLE_TRACKS_URL;
     const aloneVisibleTracks = openVisibleTracks && !ctx.openVisibleMenu.showTracks && !ctx.openVisibleMenu.showConfig;
@@ -1080,7 +1085,11 @@ export default function MainMenu({
                                                     component={item.icon}
                                                     inheritViewBox
                                                 />
-                                                {menuDots[item.type] && <span className={styles.dotMenu} />}
+                                                {(pendingDots[item.type] || menuDots[item.type]) && (
+                                                    <span
+                                                        className={`${styles.dotMenu} ${pendingDots[item.type] ? styles.dotMenuPending : ''}`}
+                                                    />
+                                                )}
                                             </ListItemIcon>
                                             <ListItemText
                                                 primary={item.name}

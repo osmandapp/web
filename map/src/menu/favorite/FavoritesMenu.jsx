@@ -19,6 +19,10 @@ import isEmpty from 'lodash-es/isEmpty';
 import Loading from '../errors/Loading';
 import { byTime, doSort, migrateFavoriteSortKeys } from '../actions/SortActions';
 import SharedFolder from '../components/SharedFolder';
+import SharedByMeItem from '../share/SharedByMeItem';
+import SharedByMeFolder from '../share/SharedByMeFolder';
+import { countPendingRequests, getShareFileInfo, sortByPendingRequests } from '../../manager/ShareManager';
+import { getShare } from '../../manager/track/TracksManager';
 import LoginContext from '../../context/LoginContext';
 import { useTranslation } from 'react-i18next';
 import FavoriteGroupFolder from './FavoriteGroupFolder';
@@ -48,6 +52,17 @@ export default function FavoritesMenu() {
         () => ({ files: ctx.favorites?.groups?.filter((g) => g.sharedWithMe), type: SHARE_TYPE }),
         [ctx.favorites?.groups]
     );
+
+    const sharedByMe = useMemo(() => {
+        const groups = (ctx.favorites?.groups ?? []).filter((g) => !g.sharedWithMe && g.file && getShare(g.file, ctx));
+        return {
+            groups: sortByPendingRequests(groups, (g) => g.file, ctx),
+            pendingCount: countPendingRequests(
+                groups.map((g) => g.file),
+                ctx
+            ),
+        };
+    }, [ctx.favorites?.groups, ctx.shareFilesCache, ctx.sharePendingCache]);
 
     const { pinnedGroups, unpinnedGroups } = useMemo(() => {
         let groups = null;
@@ -188,6 +203,21 @@ export default function FavoritesMenu() {
         return <FavoriteGroupFolder smartf={sharedFolder} onClose={() => setOpenSharedFolder(false)} />;
     }
 
+    if (ctx.openSharedByMe === 'favorite' && sharedByMe.groups.length > 0) {
+        return (
+            <SharedByMeFolder
+                rows={sharedByMe.groups.map((g, index) => (
+                    <FavoriteGroup
+                        key={'shared-by-me-' + g.id}
+                        index={index}
+                        group={g}
+                        onOpen={() => getShareFileInfo({ file: g.file, ctx })}
+                    />
+                ))}
+            />
+        );
+    }
+
     if (!showListReady) {
         return (
             <Box minWidth={ctx.infoBlockWidth} maxWidth={ctx.infoBlockWidth} sx={{ overflow: 'hidden' }}>
@@ -224,6 +254,14 @@ export default function FavoritesMenu() {
                         subtype={'favorite'}
                         files={sharedFolder.files}
                         onOpenFolder={() => setOpenSharedFolder(true)}
+                    />
+                )}
+                {sharedByMe.groups.length > 0 && (
+                    <SharedByMeItem
+                        subtype={'favorite'}
+                        size={sharedByMe.groups.length}
+                        pendingCount={sharedByMe.pendingCount}
+                        onOpen={() => ctx.setOpenSharedByMe('favorite')}
                     />
                 )}
                 {ctx.gpxLoading || ctx.processingGroups ? (

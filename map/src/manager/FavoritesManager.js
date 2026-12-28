@@ -991,6 +991,7 @@ const FavoritesManager = {
 export default FavoritesManager;
 
 export function resetFavoritesMenu(ctx) {
+    ctx.setOpenSharedByMe(null);
     ctx.setSelectedFavoriteObj(null);
     ctx.setPageParams((prev) => {
         const params = new URLSearchParams(prev[OBJECT_TYPE_FAVORITE]);

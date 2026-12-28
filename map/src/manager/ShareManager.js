@@ -3,6 +3,28 @@ import { quickNaNfix } from '../util/Utils';
 import { FILE_WAS_DELETED } from './GlobalManager';
 import { getShare } from './track/TracksManager';
 
+export function getPendingRequestsCount(file, ctx) {
+    if (!getShare(file, ctx)) {
+        return 0;
+    }
+    return ctx.sharePendingCache[file.id] ?? file.details?.sharePending ?? 0;
+}
+
+export function countPendingRequests(files, ctx) {
+    return files.reduce((sum, file) => sum + getPendingRequestsCount(file, ctx), 0);
+}
+
+export function sortByPendingRequests(items, getFile, ctx) {
+    return [...items].sort((a, b) => {
+        const fileA = getFile(a);
+        const fileB = getFile(b);
+        return (
+            getPendingRequestsCount(fileB, ctx) - getPendingRequestsCount(fileA, ctx) ||
+            Number(fileB.clienttimems) - Number(fileA.clienttimems)
+        );
+    });
+}
+
 export async function getShareFileInfo({ file, ctx }) {
     //get share file info only if file is shared
     if (!getShare(file, ctx)) {

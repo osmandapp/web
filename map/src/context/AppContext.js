@@ -173,6 +173,8 @@ export const AppContextProvider = (props) => {
     const [updatedRequestList, setUpdatedRequestList] = useState([]);
     const [shareFileMarkers, setShareFileMarkers] = useState(null);
     const [shareFilesCache, setShareFilesCache] = useState({});
+    const [sharePendingCache, setSharePendingCache] = useState({});
+    const [openSharedByMe, setOpenSharedByMe] = useState(null);
     const [shareWithMeFiles, setShareWithMeFiles] = useState(null);
     const [fitBoundsShareTracks, setFitBoundsShareTracks] = useState(null);
 
@@ -680,6 +682,10 @@ export const AppContextProvider = (props) => {
                 setShareFileMarkers,
                 shareFilesCache,
                 setShareFilesCache,
+                sharePendingCache,
+                setSharePendingCache,
+                openSharedByMe,
+                setOpenSharedByMe,
                 shareWithMeFiles,
                 setShareWithMeFiles,
                 fitBoundsShareTracks,

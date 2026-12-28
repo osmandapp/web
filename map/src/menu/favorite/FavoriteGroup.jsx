@@ -16,6 +16,8 @@ import FavoriteGroupActions from '../actions/FavoriteGroupActions';
 import MenuItemWithLines from '../components/MenuItemWithLines';
 import { useTranslation } from 'react-i18next';
 import FileShareIcon from '../share/FileShareIcon.jsx';
+import PendingRequestsBadge from '../share/PendingRequestsBadge';
+import { getPendingRequestsCount } from '../../manager/ShareManager';
 import { getShare } from '../../manager/track/TracksManager';
 import DividerWithMargin from '../../frame/components/dividers/DividerWithMargin';
 import ThreeDotsButton from '../../frame/components/btns/ThreeDotsButton';
@@ -26,7 +28,7 @@ import { FAVORITES_URL, getShareKey, liveHash, MAIN_URL_WITH_SLASH } from '../..
 import { useZoomToFit } from '../../util/hooks/map/useZoomToFit';
 import { useProcessDownload } from '../../util/hooks/menu/useProcessDownload';
 
-export default function FavoriteGroup({ index, group, smartf = null, showDivider = true }) {
+export default function FavoriteGroup({ index, group, smartf = null, showDivider = true, onOpen = null }) {
     const ctx = useContext(AppContext);
     const { t } = useTranslation();
     const navigate = useNavigate();
@@ -63,6 +65,10 @@ export default function FavoriteGroup({ index, group, smartf = null, showDivider
                 key={'group' + group.id + index}
                 id={'se-menu-fav-' + group.name}
                 onClick={(e) => {
+                    if (onOpen) {
+                        onOpen();
+                        return;
+                    }
                     if (e.target !== 'path') {
                         // an open point card keeps the favorites sub-route, so the folder is opened by its own address
                         navigate(
@@ -96,6 +102,7 @@ export default function FavoriteGroup({ index, group, smartf = null, showDivider
                         {`${fmt.monthShortDay(Number(group.clienttimems))}, ${groupSize}`}
                     </Typography>
                 </ListItemText>
+                {onOpen && <PendingRequestsBadge count={getPendingRequestsCount(group.file, ctx)} />}
                 <ThreeDotsButton
                     name={'action_menu_group'}
                     tip={'shared_string_menu'}

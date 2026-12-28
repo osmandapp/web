@@ -13,7 +13,12 @@ import ShareFileItem from './ShareFileItem';
 import ShareType from './ShareType';
 import UserAccessList from './access/UserAccessList';
 import MenuItemWithLines from '../components/MenuItemWithLines';
-import { changeShareTypeFile, generateLink, updateUserRequests } from '../../manager/ShareManager';
+import {
+    changeShareTypeFile,
+    generateLink,
+    getPendingRequestsCount,
+    updateUserRequests,
+} from '../../manager/ShareManager';
 import { MAIN_URL_WITH_SLASH, SHARE_FILE_MAIN_URL } from '../../manager/GlobalManager';
 import PublicAccessList from './access/PublicAccessList';
 import PrivateAccessList from './access/PrivateAccessList';
@@ -55,7 +60,9 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
         },
     };
 
-    const [selectedAccessTab, setSelectedAccessTab] = useState(APPROVED_ACCESS_TYPE);
+    const [selectedAccessTab, setSelectedAccessTab] = useState(
+        getPendingRequestsCount(ctx.shareFile?.mainFile, ctx) > 0 ? PENDING_ACCESS_TYPE : APPROVED_ACCESS_TYPE
+    );
     const [userGroups, setUserGroups] = useState({});
     const [link, setLink] = useState(null);
     const [generatedUuid, setGeneratedUuid] = useState(null);
@@ -100,6 +107,12 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
                 }
             });
             setUserGroups(groupedUsers);
+            ctx.setSharePendingCache((prev) => ({
+                ...prev,
+                [ctx.shareFile.mainFile.id]: ctx.shareFile.sharedObj.file.publicAccess
+                    ? 0
+                    : groupedUsers[PENDING_ACCESS_TYPE].length,
+            }));
         }
     }, [ctx.shareFile]);
 

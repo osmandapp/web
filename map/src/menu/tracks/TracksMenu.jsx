@@ -8,7 +8,13 @@ import { useWindowSize } from '../../util/hooks/useWindowSize';
 import { useElementHeight } from '../../util/hooks/useElementHeight';
 import VirtualizedList from '../../frame/components/VirtualizedList';
 import CloudTrackItem from './CloudTrackItem';
-import { DEFAULT_GROUP_NAME, updateLoadingTracks } from '../../manager/track/TracksManager';
+import {
+    DEFAULT_GROUP_NAME,
+    EMPTY_FILE_NAME,
+    getGpxFiles,
+    getShare,
+    updateLoadingTracks,
+} from '../../manager/track/TracksManager';
 import Empty from '../errors/Empty';
 import Loading from '../errors/Loading';
 import GroupHeader from '../actions/GroupHeader';
@@ -22,6 +28,9 @@ import { ReactComponent as VisibleIcon } from '../../assets/icons/ic_show_on_map
 import VisibleTracks, { getCountVisibleTracks } from '../visibletracks/VisibleTracks';
 import { useTranslation } from 'react-i18next';
 import SharedFolder from '../components/SharedFolder';
+import SharedByMeItem from '../share/SharedByMeItem';
+import SharedByMeFolder from '../share/SharedByMeFolder';
+import { countPendingRequests, getShareFileInfo, sortByPendingRequests } from '../../manager/ShareManager';
 import LoginContext from '../../context/LoginContext';
 import { SHARE_TYPE } from '../share/shareConstants';
 import TrackGroupFolder from './TrackGroupFolder';
@@ -110,6 +119,14 @@ export default function TracksMenu() {
 
     const isRootDropActive = ctx.gpxFileDrag?.active && ctx.gpxFileDrag?.hoverFolder === '';
 
+    const sharedByMe = useMemo(() => {
+        const files = getGpxFiles(ctx.listFiles).filter((f) => !f.name.endsWith(EMPTY_FILE_NAME) && getShare(f, ctx));
+        return {
+            files: sortByPendingRequests(files, (f) => f, ctx),
+            pendingCount: countPendingRequests(files, ctx),
+        };
+    }, [ctx.listFiles, ctx.shareFilesCache, ctx.sharePendingCache]);
+
     const trackMenuRows = useMemo(() => {
         const rows = [
             <MenuItem
@@ -144,6 +161,17 @@ export default function TracksMenu() {
         if (!isEmpty(ctx.shareWithMeFiles?.tracks)) {
             rows.push(<SharedFolder key={'shared-folder'} subtype={'track'} files={ctx.shareWithMeFiles?.tracks} />);
         }
+        if (sharedByMe.files.length > 0) {
+            rows.push(
+                <SharedByMeItem
+                    key={'shared-by-me'}
+                    subtype={'track'}
+                    size={sharedByMe.files.length}
+                    pendingCount={sharedByMe.pendingCount}
+                    onOpen={() => ctx.setOpenSharedByMe('track')}
+                />
+            );
+        }
         if (ctx.tracksGroups) {
             (sortGroups?.length > 0 ? sortGroups : ctx.tracksGroups)
                 .filter((g) => g.name !== DEFAULT_GROUP_NAME)
@@ -169,6 +197,7 @@ export default function TracksMenu() {
         ctx.tracksGroups,
         ctx.trackLoading,
         ctx.shareWithMeFiles,
+        sharedByMe,
         ctx.visibleTracks,
         clearGpxDragTarget,
         t,
@@ -183,6 +212,20 @@ export default function TracksMenu() {
 
     if (openVisibleTracks) {
         return <VisibleTracks source={MENU_IDS.tracks} open={setOpenVisibleTracks} />;
+    }
+
+    if (ctx.openSharedByMe === 'track' && sharedByMe.files.length > 0) {
+        return (
+            <SharedByMeFolder
+                rows={sharedByMe.files.map((file) => (
+                    <CloudTrackItem
+                        key={'shared-by-me-' + file.name}
+                        file={file}
+                        onOpen={() => getShareFileInfo({ file, ctx })}
+                    />
+                ))}
+            />
+        );
     }
 
     // open folders

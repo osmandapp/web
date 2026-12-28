@@ -84,3 +84,8 @@
     border-radius: 50%;
     background-color: #f8931d;
 }
+.dotMenuPending {
+    width: 8px;
+    height: 8px;
+    background-color: var(--selected-color);
+}
