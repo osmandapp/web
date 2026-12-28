@@ -1,9 +1,16 @@
 import { abortApiRequest, apiGet, apiPost } from '../util/HttpApi';
 import { quickNaNfix } from '../util/Utils';
 import { FILE_WAS_DELETED } from './GlobalManager';
+import {
+    APPROVED_ACCESS_TYPE,
+    APPROVED_ACCESS_TYPE_SERVER,
+    BLOCKED_ACCESS_TYPE,
+    PENDING_ACCESS_TYPE,
+} from '../menu/share/shareConstants';
 import { getShare, getTrackKey, isSameTrack } from './track/TracksManager';
 
 const SHARE_FILE_INFO_ABORT_KEY = 'share-file-info';
+const sendingFileIds = new Set();
 
 export async function getShareFileInfo({ file, ctx }) {
     //get share file info only if file is shared
@@ -75,18 +82,49 @@ export async function updateRequests(list, fileId) {
 }
 
 export async function updateUserRequests(ctx) {
-    const { updatedRequestList } = ctx;
-    const fileIds = new Set(updatedRequestList.map((request) => request.fileId));
-    for (const fileId of fileIds) {
-        const requests = updatedRequestList.filter((request) => request.fileId === fileId);
-        const updatedFile = await updateRequests(requests, fileId);
-        if (updatedFile) {
-            ctx.setUpdatedRequestList((prev) => prev.filter((request) => !requests.includes(request)));
-            ctx.setShareFile((prev) =>
-                prev?.sharedObj?.file?.id === updatedFile.id ? withSharedFile(prev, updatedFile) : prev
-            );
-        }
+    const fileIds = [...new Set(ctx.updatedRequestList.map((request) => request.fileId))];
+    await Promise.all(
+        fileIds.filter((fileId) => !sendingFileIds.has(fileId)).map((fileId) => sendFileRequests(fileId, ctx))
+    );
+}
+
+async function sendFileRequests(fileId, ctx) {
+    const requests = ctx.updatedRequestList.filter((request) => request.fileId === fileId);
+    let updatedFile = null;
+    sendingFileIds.add(fileId);
+    try {
+        updatedFile = await updateRequests(requests, fileId);
+    } finally {
+        sendingFileIds.delete(fileId);
     }
+    if (updatedFile) {
+        ctx.setUpdatedRequestList((prev) => prev.filter((request) => !requests.includes(request)));
+        ctx.setShareFile((prev) =>
+            prev?.sharedObj?.file?.id === updatedFile.id ? withSharedFile(prev, updatedFile) : prev
+        );
+    } else {
+        ctx.setUpdatedRequestList((prev) =>
+            prev.some((request) => request.fileId === fileId && !requests.includes(request)) ? [...prev] : prev
+        );
+    }
+}
+
+export function groupUsersByAccess({ id, accessRecords }, updatedRequestList) {
+    const decisions = Object.fromEntries(
+        updatedRequestList.filter((request) => request.fileId === id).map((request) => [request.id, request.type])
+    );
+    const groupedUsers = {
+        [APPROVED_ACCESS_TYPE]: [],
+        [PENDING_ACCESS_TYPE]: [],
+        [BLOCKED_ACCESS_TYPE]: [],
+    };
+    accessRecords.forEach((user) => {
+        const userAccess = user.access.toLowerCase();
+        const serverType = APPROVED_ACCESS_TYPE_SERVER.includes(userAccess) ? APPROVED_ACCESS_TYPE : userAccess;
+        groupedUsers[decisions[user.id] ?? serverType]?.push(user);
+    });
+
+    return groupedUsers;
 }
 
 function withSharedFile(shareFile, file) {

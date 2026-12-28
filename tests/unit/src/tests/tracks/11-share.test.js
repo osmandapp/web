@@ -2,6 +2,7 @@ import {
     changeShareTypeFile,
     deleteSharedWithMe,
     getShareFileInfo,
+    groupUsersByAccess,
     saveSharedFileToCloud,
     updateRequests,
     updateUserRequests,
@@ -292,6 +293,66 @@ describe('access requests', () => {
             [8, { 2: 'blocked' }],
         ]);
         expect(ctx.updatedRequestList).toEqual([]);
+    });
+
+    test('decisions are not sent twice while the request is running, a failed request can be repeated', async () => {
+        const ctx = shareCtx();
+        ctx.updatedRequestList = [
+            { id: 1, fileId: 7, type: 'approved' },
+            { id: 2, fileId: 8, type: 'blocked' },
+        ];
+        apiPost.mockResolvedValue({ ok: false });
+
+        await Promise.all([updateUserRequests(ctx), updateUserRequests(ctx)]);
+        expect(apiPost).toHaveBeenCalledTimes(2);
+        expect(ctx.updatedRequestList).toHaveLength(2);
+
+        await updateUserRequests(ctx);
+        expect(apiPost).toHaveBeenCalledTimes(4);
+    });
+
+    test('a decision skipped during a failed request gets a new list, so it is sent later', async () => {
+        const ctx = shareCtx();
+        const sent = { id: 1, fileId: 7, type: 'blocked' };
+        const listWithSkipped = [sent, { id: 2, fileId: 7, type: 'approved' }];
+        ctx.updatedRequestList = [sent];
+        apiPost.mockImplementation(async () => {
+            ctx.updatedRequestList = listWithSkipped;
+
+            return { ok: false };
+        });
+
+        await updateUserRequests(ctx);
+
+        expect(ctx.updatedRequestList).toEqual(listWithSkipped);
+        expect(ctx.updatedRequestList).not.toBe(listWithSkipped);
+    });
+
+    test('a user approved while another one is being blocked does not come back to pending', async () => {
+        const first = { id: 1, name: 'first', access: 'PENDING' };
+        const second = { id: 2, name: 'second', access: 'PENDING' };
+        const reader = { id: 3, name: 'reader', access: 'READ' };
+        const ctx = shareCtx({ sharedObj: { file: { id: 7, accessRecords: [first, second, reader] } } });
+        const users = () => groupUsersByAccess(ctx.shareFile.sharedObj.file, ctx.updatedRequestList);
+        const decided = { approved: [second, reader], pending: [], blocked: [first] };
+        ctx.updatedRequestList = [
+            { id: 1, fileId: 7, type: 'blocked' },
+            { id: 2, fileId: 8, type: 'blocked' },
+        ];
+        expect(users()).toEqual({ approved: [reader], pending: [second], blocked: [first] });
+
+        ctx.updatedRequestList = [{ id: 1, fileId: 7, type: 'blocked' }];
+        const blockedFirst = { ...first, access: 'BLOCKED' };
+        apiPost.mockImplementation(async () => {
+            ctx.updatedRequestList = [...ctx.updatedRequestList, { id: 2, fileId: 7, type: 'approved' }];
+            expect(users()).toEqual(decided);
+
+            return response({ id: 7, accessRecords: [blockedFirst, second, reader] });
+        });
+
+        await updateUserRequests(ctx);
+
+        expect(users()).toEqual({ ...decided, blocked: [blockedFirst] });
     });
 
     test('an empty list is not sent', async () => {

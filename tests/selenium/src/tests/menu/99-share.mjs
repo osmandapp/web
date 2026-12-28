@@ -251,5 +251,6 @@ async function changeAccess({
     await waitByRemoved(By.id(`se-user-access-item-${userName}`));
     await clickBy(By.id(to));
     await waitBy(By.id(`se-user-access-item-${userName}`));
+    await actionIdleWait();
     await clickBy(By.id('se-close-share-menu'));
 }

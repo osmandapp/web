@@ -70,7 +70,6 @@ export default function UserAccessListItem({
         if (!user || !fileId) {
             return;
         }
-        userList.splice(userList.indexOf(user), 1);
         if (accessType === BLOCKED_ACCESS_TYPE && emptyBlockedTab) {
             setForcedUpdate(true);
         }
@@ -158,6 +157,6 @@ export default function UserAccessListItem({
                 )}
             </div>
         ),
-        [inView, hoverIconInfo, type, name, userInfo]
+        [inView, hoverIconInfo, type, user, name, userInfo]
     );
 }
