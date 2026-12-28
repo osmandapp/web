@@ -12,7 +12,7 @@ export const lats = (points) => points.map((point) => point.lat);
 
 /** The moment a new track is created at in the tests, and the date name it gets. */
 export const NOW = new Date('2026-11-17T12:00:00Z');
-export const TODAY = 'Tue Nov 17 2026';
+export const TODAY = '2026-11-17 Tue';
 
 const METERS_IN_DEGREE = 111226.29;
 

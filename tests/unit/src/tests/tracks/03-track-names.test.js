@@ -60,8 +60,10 @@ describe('prepareName', () => {
     });
 
     test('an empty name is generated from the date', () => {
-        expect(prepareName('')).toBe(new Date().toDateString());
-        expect(prepareName('.gpx')).toBe(new Date().toDateString());
+        jest.useFakeTimers({ now: NOW });
+        expect(prepareName('')).toBe(TODAY);
+        expect(prepareName('.gpx')).toBe(TODAY);
+        jest.useRealTimers();
     });
 });
 
@@ -75,7 +77,7 @@ describe('createName', () => {
         expect(createName()).toBe(TODAY);
         expect(createName(TODAY)).toBe(`${TODAY} - 2`);
         expect(createName(TODAY, `${TODAY} - 2`)).toBe(`${TODAY} - 3`);
-        expect(createName('Mon Nov 16 2026')).toBe(TODAY);
+        expect(createName('2026-11-16 Mon')).toBe(TODAY);
 
         // a deleted track leaves a gap in the numbers
         const left = [TODAY, `${TODAY} - 3`];
