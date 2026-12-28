@@ -24,6 +24,8 @@ import SquareIconBtn from '../../frame/components/btns/SquareIconBtn';
 import ProfilesMenu from './ProfilesMenu';
 import ActionIconBtn from '../../frame/components/btns/ActionIconBtn';
 import NavigationPointsManager from './NavigationPointsManager';
+import CurvyRoadsControl from './CurvyRoadsControl';
+import RouteCurvatureCard from './RouteCurvatureCard';
 import RouteSummaryCard from './RouteSummaryCard';
 import TextLeftIconBtn from '../../frame/components/other/TextLeftIconBtn';
 import { abortApiRequest } from '../../util/HttpApi';
@@ -193,6 +195,9 @@ export default function NavigationMenu() {
         ctx.setNavigationRoutingInProgress(false);
     }
 
+    // results of the curvy modes tried for the same points; the card itself is unmounted during a calculation
+    const [triedCurvature, setTriedCurvature] = useState({ key: null, modes: {} });
+
     const routeTrack = navObject.getTrack();
     const hasRouteTrack = routeTrack && !isEmptyTrack(routeTrack);
 
@@ -348,6 +353,7 @@ export default function NavigationMenu() {
                     </Tooltip>
                 </Box>
                 <NavigationPointsManager />
+                <CurvyRoadsControl />
                 {ctx.routingErrorMsg &&
                     navObject.getOption(ROUTE_POINTS_START) &&
                     navObject.getOption(ROUTE_POINTS_FINISH) && (
@@ -394,6 +400,12 @@ export default function NavigationMenu() {
                             key={navObject.getProfile()?.profile}
                             routeProps={navObject.getRouteProps()}
                             onDetails={openInfoBlock}
+                        />
+                        <ThickDivider />
+                        <RouteCurvatureCard
+                            routeProps={navObject.getRouteProps()}
+                            tried={triedCurvature}
+                            setTried={setTriedCurvature}
                         />
                         <ThickDivider />
                     </>

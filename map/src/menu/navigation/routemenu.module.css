@@ -269,3 +269,81 @@
 .navigationSettingsItem {
     max-height: 48px !important;
 }
+.curvyRoads {
+    padding: 12px 16px 4px;
+}
+.curvyRoadsMode {
+    text-transform: none !important;
+}
+.curvatureTitle {
+    font-size: 16px !important;
+}
+.curvature {
+    padding: 12px 16px;
+}
+.curvatureHeader {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+.curvatureValue {
+    font-size: 20px !important;
+    font-weight: 500 !important;
+}
+.curvatureLabel {
+    color: var(--text-secondary);
+    font-size: 13px !important;
+}
+.curvatureBar {
+    display: flex;
+    height: 10px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.curvatureClass {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    line-height: 22px;
+}
+.curvatureDot {
+    width: 10px;
+    height: 10px;
+    margin-right: 8px;
+    border-radius: 50%;
+}
+.curvatureLength {
+    margin-left: auto;
+    font-variant-numeric: tabular-nums;
+}
+.curvaturePercent {
+    display: inline-block;
+    width: 44px;
+    color: var(--text-secondary);
+    text-align: right;
+}
+.curvatureBends {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 12px;
+}
+.curvatureCompare {
+    width: 100%;
+    margin-top: 16px;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+.curvatureCompare th {
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+.curvatureCompare th:first-child,
+.curvatureCompare td:first-child {
+    text-align: left;
+}
+.curvatureCompareCurrent {
+    font-weight: 600;
+}
