@@ -1,4 +1,5 @@
 import L from 'leaflet';
+import { CONTEXT_MENU_ID } from '../../manager/GlobalManager';
 
 export const TRACK_HIT_LINE_PANE = 'trackHitLinePane';
 
@@ -22,4 +23,8 @@ export function ensureLeafletPane(map, paneName, zIndex) {
 export function disablePointerEventsIfHidden(el, opacity) {
     if (!el) return;
     el.style.pointerEvents = opacity === 0 ? 'none' : '';
+}
+
+export function isContextMenuEvent({ target }) {
+    return Boolean(target.closest(`#${CONTEXT_MENU_ID}`));
 }

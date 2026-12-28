@@ -24,7 +24,7 @@ import MarkerOptions from '../markers/MarkerOptions';
 import { getActivityColor } from '../util/activities';
 import isEmpty from 'lodash-es/isEmpty';
 import { GPX } from '../../manager/GlobalManager';
-import { ensureLeafletPane } from '../util/LayerUtils';
+import { ensureLeafletPane, isContextMenuEvent } from '../util/LayerUtils';
 import { TRAVEL_SEARCH_PANE_Z_INDEX } from '../util/ZIndexes';
 import { formatActivity } from '../../menu/travel/TravelRoutesResult';
 import styles from '../map.module.css';
@@ -324,7 +324,10 @@ export default function TravelLayer() {
             return;
         }
         const container = map.getContainer();
-        const searchHere = (e) => setSearchPoint(e.latlng);
+        const searchHere = (e) => {
+            if (isContextMenuEvent(e.originalEvent)) return;
+            setSearchPoint(e.latlng);
+        };
         L.DomUtil.addClass(container, SEARCH_CURSOR_CLASS);
         map.on('click', searchHere);
 
@@ -394,6 +397,7 @@ export default function TravelLayer() {
             }
         };
         const onDown = (e) => {
+            if (isContextMenuEvent(e.originalEvent)) return;
             if (!isInside(e.latlng) || handle.getElement()?.contains(e.originalEvent.target)) {
                 return;
             }

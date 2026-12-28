@@ -17,10 +17,11 @@ import {
     MVT_OSMAND_CONTOURS_URL,
 } from './MvtLayerConfig';
 import { isSmallLengthUnitFeet } from '../../menu/settings/units/UnitsConverter';
-import { CONTEXT_MENU_ID, MENU_INFO_OPEN_SIZE, POI_LAYER_ID } from '../../manager/GlobalManager';
+import { MENU_INFO_OPEN_SIZE, POI_LAYER_ID } from '../../manager/GlobalManager';
 import { isTravelSearchOn } from './TravelLayer';
 import { isTrackEditorPicksPoint } from './LocalClientTrackLayer';
 import { createMvtObject, pickClickableFeatures } from '../util/MvtObjectSelection';
+import { isContextMenuEvent } from '../util/LayerUtils';
 import {
     getMvtDataTileUrl,
     getMvtTileStats,
@@ -306,8 +307,8 @@ export default function MvtLayer({ config }) {
             }
         };
 
-        const isMapClickTaken = ({ target }) =>
-            isTravelSearchOn(map) || isTrackEditorPicksPoint(map) || target.closest(`#${CONTEXT_MENU_ID}`);
+        const isMapClickTaken = (mouseEvent) =>
+            isTravelSearchOn(map) || isTrackEditorPicksPoint(map) || isContextMenuEvent(mouseEvent);
 
         // DOM listener runs after Leaflet map handlers; its inline pointer wins over the crosshair cursor classes
         const handleMouseMove = (mouseEvent) => {

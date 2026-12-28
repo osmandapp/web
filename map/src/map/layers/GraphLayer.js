@@ -7,6 +7,7 @@ import isEmpty from 'lodash-es/isEmpty';
 import { checkShowPoints } from '../util/TrackLayerProvider';
 import MarkerOptions from '../markers/MarkerOptions';
 import GraphManager from '../../graph/GraphManager';
+import { isContextMenuEvent } from '../util/LayerUtils';
 
 export default function GraphLayer() {
     const ctx = useContext(AppContext);
@@ -55,7 +56,10 @@ export default function GraphLayer() {
             icon: MarkerOptions.options.pointerGraph,
             interactive: false,
         }).addTo(map);
-        const clearClickPoint = () => GraphManager.clearClickPoint(ctx);
+        const clearClickPoint = (e) => {
+            if (isContextMenuEvent(e.originalEvent)) return;
+            GraphManager.clearClickPoint(ctx);
+        };
         map.on('preclick', clearClickPoint);
 
         return () => {
