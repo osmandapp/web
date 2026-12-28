@@ -1,7 +1,7 @@
 import { abortApiRequest, apiGet, apiPost } from '../util/HttpApi';
 import { quickNaNfix } from '../util/Utils';
 import { FILE_WAS_DELETED } from './GlobalManager';
-import { getShare, isSameTrack } from './track/TracksManager';
+import { getShare, getTrackKey, isSameTrack } from './track/TracksManager';
 
 const SHARE_FILE_INFO_ABORT_KEY = 'share-file-info';
 
@@ -103,7 +103,7 @@ export async function changeShareTypeFile({ file, shareType, ctx }) {
         },
     });
     if (res.ok) {
-        ctx.setShareFilesCache((prev) => ({ ...prev, [file.id]: shareType }));
+        ctx.setShareFilesCache((prev) => ({ ...prev, [getTrackKey(file)]: shareType }));
         const text = await res.text();
         try {
             const updatedFile = JSON.parse(quickNaNfix(text));

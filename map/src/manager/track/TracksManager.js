@@ -1550,8 +1550,9 @@ export function getWptPoints(file) {
 }
 
 export function getShare(file, ctx) {
-    if (ctx.shareFilesCache[file.id]) {
-        return ctx.shareFilesCache[file.id] !== 'private';
+    const shareType = ctx.shareFilesCache[getTrackKey(file)];
+    if (shareType) {
+        return shareType !== 'private';
     }
     return file?.details?.share;
 }

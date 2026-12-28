@@ -14,6 +14,7 @@ import ShareType from './ShareType';
 import UserAccessList from './access/UserAccessList';
 import MenuItemWithLines from '../components/MenuItemWithLines';
 import { changeShareTypeFile, generateLink, updateUserRequests } from '../../manager/ShareManager';
+import { getTrackKey } from '../../manager/track/TracksManager';
 import { MAIN_URL_WITH_SLASH, SHARE_FILE_MAIN_URL } from '../../manager/GlobalManager';
 import PublicAccessList from './access/PublicAccessList';
 import PrivateAccessList from './access/PrivateAccessList';
@@ -81,6 +82,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
         if (ctx.shareFile && !ctx.shareFile.sharedObj) {
             // private file without users
             setUserGroups({});
+            setGeneratedUuid(null);
             return;
         }
         if (ctx.shareFile?.sharedObj?.file?.accessRecords) {
@@ -121,7 +123,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
         ctx.setShareFilesCache((prev) => {
             return {
                 ...prev,
-                [ctx.shareFile.mainFile.id]: selectedShareType.key,
+                [getTrackKey(ctx.shareFile.mainFile)]: selectedShareType.key,
             };
         });
         const privateFile = ctx.shareFile && !ctx.shareFile.sharedObj;

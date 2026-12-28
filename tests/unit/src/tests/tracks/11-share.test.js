@@ -188,7 +188,7 @@ describe('changeShareTypeFile', () => {
 
     test('a file made private is not shared again after the menu is closed', async () => {
         const ctx = shareCtx({ sharedObj: { file: { id: 7 } } });
-        ctx.shareFilesCache = { [TRACK.id]: 'request' };
+        ctx.shareFilesCache = { [TRACK.name]: 'request' };
         apiGet.mockImplementation(async () => {
             ctx.shareFile = null;
 
@@ -198,6 +198,21 @@ describe('changeShareTypeFile', () => {
         await changeShareTypeFile({ file: TRACK, shareType: 'private', ctx });
 
         expect(getShare(TRACK, ctx)).toBe(false);
+    });
+
+    test('a private track opened from the info panel does not hide the share of other tracks', async () => {
+        // preparedGpxFile builds the tracks of the info panel without an id
+        const opened = { name: 'Private.gpx', type: 'GPX' };
+        const ownShared = { name: 'Shared.gpx', type: 'GPX', details: { share: true } };
+        const sameNameFromOther = { ...opened, sharedWithMe: true, details: { share: true } };
+        const ctx = shareCtx({ file: opened });
+        apiGet.mockResolvedValue({ ok: true, text: async () => 'file was deleted' });
+
+        await changeShareTypeFile({ file: opened, shareType: 'private', ctx });
+
+        expect(getShare({ ...opened, id: 7, details: { share: true } }, ctx)).toBe(false);
+        expect(getShare(ownShared, ctx)).toBe(true);
+        expect(getShare(sameNameFromOther, ctx)).toBe(true);
     });
 });
 

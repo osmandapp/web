@@ -116,10 +116,7 @@ export default async function test() {
         await clickBy(By.id('se-close-share-file'));
 
         // check blocked track is not in shared with me
-        await clickBy(By.id('se-show-menu-tracks'));
-        await waitBy(By.id('se-shared-folder-track'));
-        await clickBy(By.id('se-shared-folder-track'));
-        await waitBy(By.id('se-tracks-folder'));
+        await openSharedTracks();
         await waitBy(By.id('se-cloud-track-' + trackName));
         await waitByRemoved(By.id('se-cloud-track-' + trackName2));
 
@@ -140,10 +137,7 @@ export default async function test() {
         await clickBy(By.id('se-close-share-file'));
 
         // check shared track
-        await clickBy(By.id('se-show-menu-tracks'));
-        await waitBy(By.id('se-shared-folder-track'));
-        await clickBy(By.id('se-shared-folder-track'));
-        await waitBy(By.id('se-tracks-folder'));
+        await openSharedTracks();
         await waitBy(By.id('se-cloud-track-' + trackName));
         await waitBy(By.id('se-cloud-track-' + trackName2));
 
@@ -190,6 +184,13 @@ async function requestAccess(link) {
     await waitBy(By.id('se-request-access-error'));
     await clickBy(By.id('se-request-access-btn'));
     await waitBy(By.id('se-pending-access-error'));
+}
+
+async function openSharedTracks() {
+    await clickBy(By.id('se-show-menu-tracks'));
+    await waitBy(By.id('se-shared-folder-track'));
+    await clickBy(By.id('se-shared-folder-track'));
+    await waitBy(By.id('se-tracks-folder'));
 }
 
 async function createShareFile(name) {
