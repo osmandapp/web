@@ -1,5 +1,5 @@
 ---
-source-hash: 09518f7c9f30ff95cf4ee3c22d11fc8d1867a10a1fa6a3ea3d7b5c046dd047c7
+source-hash: d43da7ec67660145b04965d60d0c3de99861b40e2580df01e41f994efe7f173f
 sidebar_position: 9
 title: الموارد والتخصيصات
 ---
@@ -55,7 +55,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 | Topo map into printable| هذه [أداة](https://github.com/acui/osmand_topo_map_generator) لإنشاء خريطة طبوغرافية قابلة للطباعة باستخدام لقطات شاشة من OsmAnd (https://osmand.net). تستخدم الخريطة شبكة UTM وتتضمن معلومات الانحراف المغناطيسي. وهي مخصصة للاستخدام مع بوصلة أو جهاز GPS يدعم إحداثيات UTM.| [GitHub](https://github.com/acui/osmand_topo_map_generator)|
 | GPX Solar | يُسقط GPXsolar شعاعًا باتجاه الشمس من كل نقطة في مسار GPX ويختبره مقابل التضاريس والغطاء النباتي (LiDAR عالي الدقة 0.5 م / IGN)، لتاريخ ووقت محددين. ويخبرك، مترًا بمتر، ما إذا كان الموضع مشمسًا أم مظللًا. | [GPX Solar](https://github.com/nico579/gpxsolar)|
 | lidar2map | أداة مستقلة تنزّل بيانات LiDAR العامة من البوابات الوطنية في ٢٢ دولة| [lidar2map](https://github.com/nico579/lidar2map)|
-| GPX slope colours | يلوّن مسار GPX بحسب الانحدار: تتحول المقاطع الصاعدة والهابطة والمستوية إلى مسارات منفصلة لكل منها لونه الخاص، ويُكتب ذلك داخل الملف ليعرضه OsmAnd. الانحدار موقّع الإشارة، لذا فهو يتبع اتجاه الحركة. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
+| GPX slope colors | يلوّن مسار GPX بحسب الانحدار: تتحول المقاطع الصاعدة والهابطة والمستوية إلى مسارات منفصلة لكل منها لونه الخاص، ويُكتب ذلك داخل الملف ليعرضه OsmAnd. الانحدار موقّع الإشارة، لذا فهو يتبع اتجاه الحركة. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
 
 ## الموارد المخصصة {#custom-resources}
 
@@ -88,19 +88,20 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 |--|--|--|
 | Advanced Profiles & Maps  | بيانات من [OsmAnd Rendering Github](https://github.com/OsmAnd-Rendering). تضيف الإضافة أنماط الخرائط Enduro وCycloRoute وHiking (مزيد من المعلومات [هنا](../map/map-styles.md#default-map-styles)) و٥ [ملفات تعريف](https://osmand.net/docs/user/personal/profiles) جديدة (مشاة، ودراجة هوائية، وثلاثة ملفات للدراجات النارية). كما توفر خرائط عبر الإنترنت لإسبانيا وفرنسا والنرويج وسويسرا والنمسا وبلجيكا والأرجنتين عبر قائمة [الخرائط والموارد](../personal/maps-resources.md#extra-maps) في مجلد *Advanced Online Maps*. | [Advanced Profiles & Maps](https://osmand.net/uploads/plugins/osmand.rendering.plugin/1/osmand.rendering.plugin-1.osf)  |
 | Saudi Arabia Desert Maps by Rahal Team  | خريطة احترافية غير متصلة بالإنترنت للمملكة العربية السعودية، تتضمن المعالم الطبوغرافية والطرق والمدن والقرى ومصادر المياه. مثالية لرحلات الصحراء. زر [Rahal Maps](https://rahalteam.com) لمزيد من المعلومات. | [🇸🇦 Saudi Arabia Desert Maps by Rahal Team](https://osmand.net/uploads/plugins/desert.saudi.plugin/1/desert.saudi.plugin-1.osf)  |
-| 3D Position Icons  | تضيف هذه الحزمة خيار نموذج ثلاثي الأبعاد لملفات التعريف (وهي مثال على كيفية إضافة أيقونة ثلاثية الأبعاد خاصة بك إلى OsmAnd). خصّص المظهر عبر القائمة: [*OsmAnd menu → Settings → Profile → Profile appearance → choose 4th-5th icons of Position icon*](../personal/profiles.md#profile-appearance). | [3D Position Icons](https://osmand.net/uploads/plugins/model.plugin/1/model.plugin-1.osf)  |
+| 3D Position Icons  | تضيف هذه الحزمة خيار نموذج ثلاثي الأبعاد لملفات التعريف (وهي مثال على كيفية إضافة أيقونة ثلاثية الأبعاد خاصة بك إلى OsmAnd). خصّص المظهر عبر القائمة: [*قائمة OsmAnd → الإعدادات → الملف الشخصي → مظهر الملف الشخصي → اختر الأيقونة الرابعة أو الخامسة من أيقونة الموقع*](../personal/profiles.md#profile-appearance). | [3D Position Icons](https://osmand.net/uploads/plugins/model.plugin/1/model.plugin-1.osf)  |
 | AnyGIS Online Maps Collection | بيانات من [صفحة AnyGIS](https://anygis.ru/index_en). مجموعة من مصادر الخرائط المتنوعة عبر الإنترنت، تشمل الخرائط الفضائية والسياحية والتاريخية وغيرها.  | [AnyGIS Online Maps Collection](https://osmand.net/uploads/plugins/ru.anygis.plugin/2/ru.anygis.plugin-2.osf)  |
-| Offline Map Legend | تضيف هذه الحزمة مفتاح خريطة غير متصل بالإنترنت (الإصدار 1.01؛ 03-04-2024)، يمكن الوصول إليه عبر *Menu → My Places → Favorites → Map legend*. مفتاح الخريطة متاح أيضًا في [هذا الموقع](https://osmand.net/map/?pin=45.738777,36.493324#12/45.7340/36.5059)  | [Offline Map Legend](https://osmand.net/uploads/plugins/legend.plugin/1/legend.plugin-1.osf)  |
+| Offline Map Legend | تضيف هذه الحزمة مفتاح خريطة غير متصل بالإنترنت (الإصدار 1.01؛ 03-04-2024)، يمكن الوصول إليه عبر *القائمة → أماكني → المفضلة → مفتاح الخريطة*. مفتاح الخريطة متاح أيضًا في [هذا الموقع](https://osmand.net/map/?pin=45.738777,36.493324#12/45.7340/36.5059)  | [Offline Map Legend](https://osmand.net/uploads/plugins/legend.plugin/1/legend.plugin-1.osf)  |
 | 🇺🇸US Lands & Trails | مجموعة من الخرائط الأمريكية المتخصصة، محوّلة إلى تنسيق OsmAnd OBF، وتتضمن<ul><li>[USGS Public lands and protected areas (PAD-US 3.0), by state](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview),</li><li>[USFS Trails and Roads, nationwide](https://www.fs.usda.gov/visit/maps),</li><li>[BLM Roads and Trails, nationwide](https://www.blm.gov/maps),</li><li>[BLM Receation Activity POIs, nationwide](https://www.blm.gov/maps),</li><li>[Private lands (parcel data), for some states](https://www.usgs.gov/core-science-systems/ngp/tnm-corps/authoritative-source-parcel-viewer)</li></ul>مزيد من المعلومات على [Reddit](https://www.reddit.com/r/OsmAnd/comments/19erp5z/padus_usgs_topo_usgs_national_map_arcgis_world/). | [🇺🇸US Lands & Trails](https://osmand.net/uploads/plugins/us.maps/2/us.maps-2.osf)  |
 | 🇵🇱Poland UMP Map | [UMP](https://ump.waw.pl/) تغطي معظم أنحاء بولندا مع استمرار جهود التطوير. ولفترة طويلة استُخدم الاسم UMP-pcPL (mapą prawie całej Polski). | [🇵🇱Poland UMP Map](https://osmand.net/uploads/plugins/UMP_map.plugin/1/UMP_map.plugin-1.osf)  |
 | Outdoor Explorer  |  تتضمن هذه الإضافة نمط خريطة خفيفًا يحسّن وضوح الطرق غير المعبدة والمسارات في OsmAnd.  | [Outdoor Explorer](https://osmand.net/uploads/plugins/outdoor-explorer.plugin/1/outdoor-explorer.plugin-1.osf)  |
+| 🇺🇸GeOsm Colorado Geology | خريطة جيولوجية غير متصلة بالإنترنت لولاية Colorado: وحدات صخرية يمكن النقر عليها مع أوصافها، والصدوع، وملخصات الأحافير، والمناجم، ورموز المضرب والميل، مع نمط خريطة "GeOsm geology" ونقاط مرجعية اختيارية مع صور. البيانات من [Macrostrat](https://macrostrat.org) وUSGS وNational Park Service وPaleobiology Database. [ملاحظات التثبيت والمصدر](https://github.com/Ogrueb/GeOsmAnd). | [🇺🇸GeOsm Colorado Geology](https://github.com/Ogrueb/GeOsmAnd/releases/latest/download/GeOsm_Colorado.osf) |
 
 
 ### أنماط الخرائط {#map-styles}
 
 يمكن [تعديل](../../technical/osmand-file-formats/osmand-rendering-style.md) ملف [render.xml](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml) (نمط الخريطة) الافتراضي ليناسب التفضيلات الفردية. فيما يلي جدول بأنماط الخرائط التي اقترحها المستخدمون.
 
-| Source Name | الوصف | الرابط |
+| اسم المصدر | الوصف | الرابط |
 | -- | -- | --|
 | Gravel Roads Seeker | نمط خريطة يوفر عرضًا أفضل لسطح الطريق، ويميّز بين الطرق المعبدة وغير المعبدة (صفحة ويب *بالفرنسية*). | [Gravel Roads Seeker](https://sites.google.com/view/gravel-roads-seeker/planification-navigation/osmand) |
 | OsmAnd Rendering GitHUB | مجموعة روابط للوصول إلى الخرائط عبر الإنترنت والخرائط الطبوغرافية والصور الجوية المصححة وغيرها من الموارد الجغرافية المتاحة من بعض المؤسسات الجغرافية الرئيسية في دول مختلفة. التحديثات مستمرة، ولكن إذا كانت أي ملفات قديمة، فيُرجى من المستخدمين إبلاغنا. | [Online Maps: ARG, AT, BE, CH, ES, FR, NO](https://github.com/OsmAnd-Rendering/Online-Maps) |
@@ -110,15 +111,17 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 | Highlighted Admin Boundaries | نمط عرض الخريطة مبني على النمط الافتراضي في OsmAnd، مع إبراز أكبر للحدود الإدارية لتحسين الوضوح. |[Highlighted Admin Boundaries](https://github.com/Max1234-Ita/GuidaOsmand/blob/main/risorse/rendering/en_highlighted_boundaries.md)|
 | Open Fiets map | [The Openfietsmap](https://sites.google.com/site/openfietsmap/home?authuser=0) هو نمط خريطة موجّه لركوب الدراجات، يبرز مسارات الدراجات (باللون الأحمر)، وطرق الدراجات (خطوط زرقاء متقطعة)، ومسارات الدراجات (خطوط حمراء متقطعة)، والطرق ذات حركة المركبات المحدودة مثل شوارع الدراجات (حدود حمراء متصلة).  |[OpenFietsMap-style GitHub](https://github.com/ligfietser/OFM_Osmand)|
 | Selection Map Style | ["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA) هو نمط خريطة من Holder Tamm يتيح لك اختيار إخفاء كائنات معينة أو عدم إخفائها.  |["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
+| Slate coast | نمط افتراضي أعيد تلوينه بروح خرائط ألعاب العالم المفتوح: مبانٍ سكنية رمادية ومياه بلون أزرق مخضر نهارًا، وألوان نيون ليلًا. أعده فريق OsmAnd، وهو موصوف في [مقال المدونة](https://osmand.net/blog/slate-coast-style). |[slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=docs&utm_medium=website&utm_campaign=slate_coast_style)|
 | ExplorerRS | [The ExplorerRS rendering style](https://github.com/sykoram/OsmAnd-ExplorerRS) مبني بشكل أساسي على UniMap وroutes.addon.render.xml  |["ExplorerRS" Map Style](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
-| Storm Chasing | [This is an OsmAnd rendering style optimized for storm chasing](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing rendering style](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Storm Chasing | [هذا نمط عرض لـ OsmAnd مُحسَّن لمطاردة العواصف](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing rendering style](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Forest and Wildlife Sanctuaries | يُبرز مناطق محميات الغابات والحياة البرية في جبال الألب البافارية إما بحدود ملونة أو بمضلعات مظللة. | [ProtectedAreasRendering](https://github.com/Chefche/OsmandProtectedAreasRendering) |
 
 
 ### التوجيه {#routing}
 
 يمكن تخصيص ملف `routing.xml` الافتراضي لضبط خوارزميات ومعاملات التوجيه لظروف محددة.
 
-| Source Name | الوصف | الرابط |
+| اسم المصدر | الوصف | الرابط |
 | -- | -- | --|
 | Weather-aware Routing (Gh0stz0x) | تعديل مخصص لملف `routing.xml` يضبط حساب المسار في الظروف الماطرة، مع مراعاة نوع السطح (مثل الصخور العارية)، والانحدار، وتصنيفات صعوبة المسارات الرسمية (مقاييس CAI/SAC)، بالإضافة إلى منطق محسّن لخيار "تجنب الأنفاق". | [Gh0stz0x/OsmAnd-resources](https://github.com/Gh0stz0x/OsmAnd-resources) |
 
@@ -127,10 +130,10 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 خرائط متجهية مخصصة (ملفات OBF) أنشأها المستخدمون.
 
-| Source Name | الوصف | الرابط|
+| اسم المصدر | الوصف | الرابط|
 | -- | -- | --|
 | OpenSuperMaps | خرائط أنشأها [pnoll1](https://github.com/pnoll1)، وتوفر خرائط متجهية مفصلة. |[OpenSuperMap](https://opensupermaps.com/)|
-| UMP PL | [UMP-pcPL](https://ump.waw.pl/) - an alternative map of Poland. |[UMP-PL plugin](https://github.com/mariush444/Osmand-tools/blob/main/UMP-PL-OsmAnd_v4_plugin.osf)|
+| UMP PL | [UMP-pcPL](https://ump.waw.pl/) - خريطة بديلة لبولندا. |[UMP-PL plugin](https://github.com/mariush444/Osmand-tools/blob/main/UMP-PL-OsmAnd_v4_plugin.osf)|
 
 
 ### مجموعة الخرائط عبر الإنترنت {#online-maps-collection}
@@ -141,7 +144,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 | -- | -- | --|
 | Gravel Roads Seeker | خريطة الطرق الحصوية (صفحة ويب *بالفرنسية*). خريطة عبر الإنترنت تُنشأ في الوقت الفعلي من خوادم البلاطات، مثل WMTS (Web Map Tile Service) أو WMS (Web Map Service). | [Gravel Roads Seeker](https://sites.google.com/view/gravel-roads-seeker/cartes-hors-route/cartes-online?authuser=0) |
 | OsmAnd Rendering GitHUB | مجموعة من الخرائط عبر الإنترنت، تشمل الطبوغرافية والصور الجوية المصححة وغيرها، متاحة من بعض المعاهد الجغرافية الرئيسية في دول مختلفة. | [OsmAnd Rendering GitHub](https://osmand-rendering.github.io/Online-Maps/index_EN.html) |
-| RainViewer | [RainViewer](https://www.rainviewer.com/api/weather-maps-api.html) map with various [color schema](https://www.rainviewer.com/api/color-schemes.html) |[RainViewer-osf data](https://github.com/mariush444/Osmand-tools/raw/main/RainViewer.osf) |
+| RainViewer | خريطة [RainViewer](https://www.rainviewer.com/api/weather-maps-api.html) مع [مخططات ألوان](https://www.rainviewer.com/api/color-schemes.html) متنوعة |[RainViewer-osf data](https://github.com/mariush444/Osmand-tools/raw/main/RainViewer.osf) |
 | Basemap AT WMTS | مجموعة خرائط النمسا المبنية على [basemap.at WMTS](https://basemap.at/en/) من إعداد mariush444 |[Austria-basemap.osf](https://github.com/mariush444/Osmand-tools/raw/main/%F0%9F%87%A6%F0%9F%87%B9%20Austria-basemap.osf)|
 | OsmAnd maps IGN (FR) | مجموعة الخرائط المقدمة من المعهد الجغرافي الفرنسي IGN. | [OsmAnd maps IGN (FR) - GitHub](https://github.com/OSM-Plein-Air/OsmAnd-maps-IGN/releases)|
 | AnyGis maps collection | يوفر الموقع مجموعة خرائط لعطلات الريف، تشمل الخرائط السياحية والجبلية والبحرية وغيرها الكثير. | [AnyGis](http://anygis.ru/Web/Html/Osmand_en)|

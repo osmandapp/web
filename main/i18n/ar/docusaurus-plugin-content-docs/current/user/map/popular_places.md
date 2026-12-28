@@ -1,5 +1,5 @@
 ---
-source-hash: ff258064d779b26129f3ed54a6c4982b439d96449a0d7c6d702aefdfb1ea57ae
+source-hash: f068bb5dc323d7b7970101a3c90698cfceebd7d73937c5a17768ba1d34afd5bf
 sidebar_position: 8
 title: الأماكن المشهورة
 ---
@@ -39,6 +39,12 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+![الأماكن المشهورة](@site/static/img/map/popular_places/popular_places.webp) ![الأماكن المشهورة](@site/static/img/map/popular_places/popular_places_1.webp)
+
+</TabItem>
+
 </Tabs>
 
 
@@ -63,13 +69,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 - **النسخة المجانية**  
   يمكنك الوصول إليها عبر [البحث](#explore-in-search) لاستكشاف الأماكن القريبة في عرض القائمة.  
-  *<Translate android="true" ids="android_button_seq"/> فقط*. اذهب إلى: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*  
+  اذهب إلى: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*  
   
-  تعرض قائمة الاستكشاف هذه أماكن ويكيبيديا/ويكيداتا المرتبة حسب الشعبية بالقرب من موقعك وتعمل عبر الإنترنت. تعرض ما يصل إلى ٥٠ مكانًا. بما أن نتائج الاستكشاف/ويكيبيديا مرتبة حسب التقييم، فقد تختلف الترتيب في هذه النتائج عن بحث نقاط الاهتمام العادي.
+  تعرض قائمة الاستكشاف هذه أماكن ويكيبيديا/ويكيداتا المرتبة حسب الشعبية بالقرب من موقعك وتعمل عبر الإنترنت. على أندرويد، تعرض ما يصل إلى ٥٠ مكانًا. بما أن نتائج الاستكشاف/ويكيبيديا مرتبة حسب التقييم، فقد تختلف الترتيب في هذه النتائج عن بحث نقاط الاهتمام العادي.
 
 - **النسخ المدفوعة** *(Maps+ و OsmAnd Pro)*  
   قم بتمكين الطبقة المرئية في [تخصيص الخريطة](#enable-layer).  
-  *<Translate android="true" ids="android_button_seq"/> و iOS*. اذهب إلى: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
+  اذهب إلى: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
 
   في هذا الوضع، تظهر نقاط الاهتمام المشهورة مباشرة على الخريطة مع معاينات مصغرة ومحتوى من ويكيبيديا.
 
@@ -77,8 +83,6 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 
 ## الاستكشاف في البحث {#explore-in-search}
-
-<InfoAndroidOnly/>
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -90,9 +94,17 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+اذهب إلى: *<Translate ios="true" ids="shared_string_search,shared_string_explore,popular_places_nearby"/>*
+
+![وضع الاستكشاف iOS](@site/static/img/search/history_search_new_ios.webp) ![وضع الاستكشاف iOS](@site/static/img/search/popular_places_ios.webp)
+
+</TabItem>
+
 </Tabs>
 
-يعرض قسم **<Translate android="true" ids="popular_places_nearby"/>** قائمة قابلة للتمرير لأبرز المعالم الأعلى تقييمًا بالقرب من موقعك الحالي. يتضمن كل عنصر:
+يعرض قسم **<Translate android="true" ids="popular_places_nearby"/>** أبرز المعالم الأعلى تقييمًا بالقرب من موقعك الحالي. يتضمن كل عنصر:
 
 - اسم المكان.
 - وصف قصير.
@@ -100,13 +112,15 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - المسافة والاتجاه.
 - صورة مصغرة (إن وجدت).
 
-انقر على **عرض الكل** لعرض القائمة الكاملة، أو **عرض على الخريطة** لعرض جميع نقاط الاهتمام المدرجة على الخريطة.
+على أندرويد، يعرض القسم قائمة قابلة للتمرير. انقر على **عرض الكل** لعرض القائمة الكاملة، أو **عرض على الخريطة** لعرض جميع نقاط الاهتمام المدرجة على الخريطة.
+
+على iOS، يعرض القسم ٣ أماكن. انقر على *عرض الكل* لفتح شاشة *الأماكن المشهورة*. هناك يمكنك البحث في القائمة بالاسم، وترتيب الأماكن حسب *الصلة* أو *الأقرب*، والنقر على *عرض على الخريطة* لعرض الأماكن على الخريطة. تعرض البطاقات في هذه الشاشة أيضًا العنوان وساعات العمل ووصفًا.
 
 يؤدي النقر على أي مكان إلى فتح [قائمة سياق نقطة الاهتمام](./map-context-menu.md)، حيث يمكنك معاينة الصور والوصول إلى [محتوى ويكيبيديا](../plugins/wikipedia.md) ذي الصلة.
 
 :::tip
 يعمل وضع الاستكشاف القائم على البحث **عبر الإنترنت فقط** في النسخة المجانية.  
-لاستخدامه **دون اتصال**، تحتاج إلى اشتراك [Maps+ أو OsmAnd Pro](../purchases/android.md) وتنزيل [خرائط ويكيبيديا](../plugins/wikipedia.md).
+لاستخدامه **دون اتصال**، تحتاج إلى اشتراك [Maps+ أو OsmAnd Pro](../purchases/index.md) وتنزيل [خرائط ويكيبيديا](../plugins/wikipedia.md).
 :::
 
 
@@ -176,7 +190,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>
 
-هذا قسم داخل [قائمة سياق نقطة الاهتمام](./map-context-menu.md) يعرض معاينة للصور للمكان المشهور المحدد (ويكيبيديا) والصور المرتبطة بنقطة الاهتمام في OpenStreetMap. تُعرض أولاً صورة من وسم [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) الخاص بنقطة الاهتمام، حتى عندما يكون [ملحق Mapillary](../plugins/mapillary.md) معطلاً. على أندرويد، تأتي بعدها الصور من وسم [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax)، فيكون الترتيب: Mapillary ثم Panoramax ثم Wikimedia. يمكنك التمرير أفقيًا لتصفح الصور المتاحة، أو النقر على أي صورة لفتحها في [وضع ملء الشاشة](#gallery).
+هذا قسم داخل [قائمة سياق نقطة الاهتمام](./map-context-menu.md) يعرض معاينة للصور للمكان المشهور المحدد (ويكيبيديا) والصور المرتبطة بنقطة الاهتمام في OpenStreetMap. تُعرض أولاً صورة من وسم [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) الخاص بنقطة الاهتمام، حتى عندما يكون [ملحق Mapillary](../plugins/mapillary.md) معطلاً. على أندرويد، تأتي بعدها الصور من وسم [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax)، فيكون الترتيب: Mapillary ثم Panoramax ثم Wikimedia. إذا كان وسم `panoramax` يسرد عدة صور، فسيتم عرض كل منها. يمكنك التمرير أفقيًا لتصفح الصور المتاحة، أو النقر على أي صورة لفتحها في [وضع ملء الشاشة](#gallery).
 
 يتم تخزين الصور المعروضة عبر الإنترنت تلقائيًا في التخزين المؤقت للوصول إليها دون اتصال. تعرض الصور المخزنة في التخزين المؤقت شارة صغيرة تشير إلى عدم الاتصال في الزاوية. يتكيف شبكة المعاينة مع حجم الشاشة على iPadOS وmacOS، مما يضمن تخطيطًا مريحًا للصور على الشاشات الأكبر. كما يتجنب OsmAnd إطلاق طلبات شبكة متكررة عند إغلاق قسم الصور عبر الإنترنت، ويلغي الطلبات السابقة عند التبديل بسرعة بين نقاط الاهتمام المختلفة.
 
@@ -210,12 +224,12 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
   شارك الصورة المحددة باستخدام أي تطبيق متوافق مثبت على جهازك (مثل تطبيقات المراسلة أو البريد الإلكتروني أو وسائل التواصل الاجتماعي). يتضمن المحتوى المشترك الصورة ورابط مصدرها (إن وجد).
 
 - **تفاصيل**  
-    افتح عرضًا تفصيليًا يعرض البيانات الوصفية حول الصورة، بما في ذلك: *الوصف (النص الكامل)*، *الاسم*، *تاريخ الإضافة*، *المؤلف*، *الترخيص*، *المصدر*، و*الرابط المباشر*. على أندرويد، تعرض صور Mapillary *المؤلف* و*تاريخ الإضافة* (تاريخ الالتقاط) و*المصدر* و*الترخيص* و*رابطًا* لصفحة الصورة على [Mapillary](https://www.mapillary.com/).
+  افتح عرضًا تفصيليًا يعرض البيانات الوصفية حول الصورة، بما في ذلك: *الوصف (النص الكامل)*، *الاسم*، *تاريخ الإضافة*، *المؤلف*، *الترخيص*، *المصدر*، و*الرابط المباشر*. على أندرويد، تعرض صور Mapillary وPanoramax *المؤلف* و*تاريخ الإضافة* (تاريخ الالتقاط) و*المصدر* و*الترخيص* و*رابطًا* لصفحة الصورة على [Mapillary](https://www.mapillary.com/) أو [Panoramax](https://panoramax.xyz/). تُعرض صور Panoramax بزاوية 360° بشكل مسطح في OsmAnd. لتدويرها، افتح صفحة الصورة عبر *الرابط*.
 
   **ملاحظة:** يعتمد لغة الوصف على لغة عرض التطبيق. إذا لم يكن الوصف باللغة المحددة متاحًا، يعرض OsmAnd النسخة الإنجليزية أو الترجمة المتاحة الأولى.
 
 - **فتح في المتصفح**  
-  شغّل صفحة مصدر الصورة (عادةً على [ويكيميديا كومنز](https://commons.wikimedia.org/)، أو صفحة عارض الصور لصور Mapillary) في متصفحك الافتراضي. يتيح لك هذا عرض الصورة الكاملة ومعلومات الترخيص والمحتوى ذي الصلة.
+  شغّل صفحة مصدر الصورة (عادةً على [ويكيميديا كومنز](https://commons.wikimedia.org/)، أو صفحة عارض الصور لصور Mapillary وPanoramax) في متصفحك الافتراضي. يتيح لك هذا عرض الصورة الكاملة ومعلومات الترخيص والمحتوى ذي الصلة.
 
 - **تنزيل**  
   احفظ الصورة في مساحة تخزين جهازك. يمكن العثور على الصورة التي تم تنزيلها في مجلد التنزيلات الافتراضي بجهازك والوصول إليها دون اتصال بالإنترنت.

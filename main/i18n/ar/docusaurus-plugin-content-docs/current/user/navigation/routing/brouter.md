@@ -174,7 +174,7 @@ Brouter[fastbike] "fastbike" profile will be used file: fastbike.brf
 
 ### إعدادات التوجيه الأخرى {#other-routing-settings}
 
-- ***<Translate android="true" ids="calculate_osmand_route_without_internet"/>*** (*الملاحة ← الإعدادات*، [صورة](../routing/online-routing.md#online-routing-setting)). إذا تم تمكين هذا الخيار، يضيف OsmAnd جزأين إلى مسار Brouter المحسوب: أحدهما من *[موقعي](../../map/interact-with-map.md#my-location-and-zoom)* إلى نقطة بداية المسار والآخر من نهاية المسار إلى نقطة نهاية مسارك. يكون هذا الخيار نشطًا إذا تجاوزت المسافة إلى المسار أو منه ٦٠ مترًا.
+- ***<Translate android="true" ids="calculate_osmand_route_without_internet"/>*** (*الملاحة ← الإعدادات*، [صورة](../routing/online-routing.md#online-routing-setting)). إذا تم تمكين هذا الخيار، يضيف OsmAnd جزأين إلى مسار Brouter المحسوب: أحدهما من *[موقعي](../../map/interact-with-map.md#my-position-and-zoom)* إلى نقطة بداية المسار والآخر من نهاية المسار إلى نقطة نهاية مسارك. يكون هذا الخيار نشطًا إذا تجاوزت المسافة إلى المسار أو منه ٦٠ مترًا.
 
 - في قسم [*إعادة حساب المسار*](../../navigation/guidance/navigation-settings.md#recalculate-route) من *معلمات المسار*، يمكنك تمكين وضبط خيارات إعادة حساب المسار.
 

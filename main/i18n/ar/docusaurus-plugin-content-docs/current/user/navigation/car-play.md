@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -47,6 +47,8 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 - [موضعي](../widgets/map-buttons.md#my-position-and-zoom). ينقل الجزء المرئي من الخريطة بحيث يكون موقعك الحالي في وسط الشاشة.
 - [تكبير](../widgets/map-buttons.md#my-position-and-zoom). يسمح لك بتكبير وتصغير الجزء المرئي من الخريطة.
+
+للحفاظ على سلاسة الخريطة واستجابتها أثناء الرحلات الطويلة، يحدّ OsmAnd تلقائيًا من معدل إطارات الخريطة في *CarPlay* إلى 20 إطارًا في الثانية (15 إطارًا في الثانية على شاشات المركبات بمعدل تحديث 30 هرتز). ينطبق هذا أيضًا على [لوحة القيادة متعددة الوظائف](#multifunction-dashboard).
 
 
 ## معلمات الإعداد المطلوبة {#required-setup-parameters}
@@ -148,13 +150,15 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 ### المفضلة {#favorites}
 
-![شاشة CarPlay](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![شاشة CarPlay](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **المفضلة** هي إحدى ميزات OsmAnd التي تتيح لك عمل نوع من الملاحظات على الخريطة.
 
 - أثناء استخدام **CarPlay**، لا يمكنك إضافة أو تعديل *المفضلة*، بل استخدام الموجودة فقط.
 - يمكن العثور على قائمة [المفضلة](../personal/favorites.md#manage-favorites) في تطبيق OsmAnd *القائمة ← أماكني ← المفضلة*.
 - إذا كنت ترغب في استخدامها للملاحة، فقم بتكوين كل ما تحتاجه قبل توصيل الجهاز بنظام الوسائط المتعددة في مركبتك.  
+
+تبدأ قائمة *المفضلة* في *CarPlay* بنقطة [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal)، إذا كانت محددة. اضغط عليها لإنشاء مسار إلى المنزل بخطوة واحدة. يأتي أسفلها مجلد [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified)، ثم مجلد *<Translate ios="true" ids="personal_category_name"/>*، ثم جميع المجلدات الأخرى بالترتيب الأبجدي.
 
 
 ### علامات الخريطة {#map-markers}

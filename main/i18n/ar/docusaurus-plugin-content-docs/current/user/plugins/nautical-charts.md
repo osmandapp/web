@@ -1,7 +1,7 @@
 ---
-source-hash: 470447687509454a83c4d6eeaff5fbef4b59e351e6fffa6397d47509009df4d8
+source-hash: b15adefd24d5c04a6341462fee233e784df5efd7f8664b9335c53a0661d5a594
 sidebar_position: 8
-title:  Nautical Map View
+title:  عرض الخرائط البحرية
 ---
 
 import Tabs from '@theme/Tabs';
@@ -170,7 +170,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 ## نمط الخريطة البحرية {#nautical-map-style}
 
-يوسع ملحق الخرائط البحرية في OsmAnd أنماط خرائط الطبقات المتجهة بنمط الخريطة البحرية. يسمح لك بعرض بيانات الخريطة وفقًا لقواعد الخرائط البحرية، على سبيل المثال: مناطق صفراء للأرض والمياه الضحلة، ومناطق زرقاء فاتحة للمياه الضحلة، إلخ. لمزيد من المعلومات، راجع [مفتاح الخريطة](../../user/map-legend/nautical-map.md).  
+يوسع ملحق الخرائط البحرية في OsmAnd أنماط خرائط الطبقات المتجهة بنمط الخريطة البحرية. يسمح لك بعرض بيانات الخريطة وفقًا لقواعد الخرائط البحرية، على سبيل المثال: مناطق صفراء للأرض والمياه الضحلة، ومناطق زرقاء فاتحة للمياه الضحلة، ومناطق خضراء فاتحة بنمط "NR" لـ[المحميات الطبيعية](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve)، إلخ. لمزيد من المعلومات، راجع [مفتاح الخريطة](../../user/map-legend/nautical-map.md).  
 
 
 ### تفاصيل قاع البحر {#seabed-detail}
@@ -187,7 +187,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 <TabItem value="ios" label="iOS">  
 
-اذهب إلى: *Menu → Configure map → Map style → Details → Seabed detail*
+اذهب إلى: *القائمة → تكوين الخريطة → نمط الخريطة → التفاصيل → تفاصيل قاع البحر*
 
 ![تفاصيل قاع البحر](@site/static/img/plugins/nautical-charts/ios_seabed_details.png)
 
@@ -208,9 +208,9 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 ### تفاصيل الضوء {#light-detail}
 
-أندرويد اذهب إلى: *Menu → Configure map → Map style Nautical → Other map attributes → Light detail*
+أندرويد اذهب إلى: *القائمة → تكوين الخريطة → نمط الخريطة البحري → خصائص الخريطة الأخرى → تفاصيل الضوء*
 
-iOS اذهب إلى: *Menu → Configure map → Map type Nautical → Details → Light detail*
+iOS اذهب إلى: *القائمة → تكوين الخريطة → نوع الخريطة البحري → التفاصيل → تفاصيل الضوء*
 
 هذا الخيار يعرض مستوى المعلومات لأضواء الملاحة. يمكنك اختيار مدى تفصيل خصائص الضوء بالقرب من كل منارة أو علامة إشارة.
 
@@ -230,7 +230,7 @@ iOS اذهب إلى: *Menu → Configure map → Map type Nautical → Details �
 
 ![بحري أندرويد](@site/static/img/plugins/nautical-charts/marine_android.png)
 
-اذهب إلى: *Menu* → *Configure map* → *Map style* → *Marine*
+اذهب إلى: *القائمة* → *تكوين الخريطة* → *نمط الخريطة* → *البحري*
 
 </TabItem>
 
@@ -238,7 +238,7 @@ iOS اذهب إلى: *Menu → Configure map → Map type Nautical → Details �
 
 ![بحري iOS](@site/static/img/plugins/nautical-charts/marine_ios.png)
 
-اذهب إلى: *Menu* → *Configure map* → *Map type* → *Marine*
+اذهب إلى: *القائمة* → *تكوين الخريطة* → *نوع الخريطة* → *البحري*
 
 </TabItem>
 
@@ -260,7 +260,7 @@ iOS اذهب إلى: *Menu → Configure map → Map type Nautical → Details �
 
 ![سمات أندرويد](@site/static/img/plugins/nautical-charts/marine_details_android.png)
 
-اذهب إلى: *Menu* → *Configure map* → *Map style Marine* → *Other map attributes*
+اذهب إلى: *القائمة* → *تكوين الخريطة* → *نمط الخريطة البحري* → *خصائص الخريطة الأخرى*
 
 </TabItem>
 
@@ -268,9 +268,9 @@ iOS اذهب إلى: *Menu → Configure map → Map type Nautical → Details �
 
 ![سمات iOS](@site/static/img/plugins/nautical-charts/marine_details_ios.png)
 
-اذهب إلى: *Menu* → *Configure map* → *Map type Marine* → *Details* → *Light detail/Seabed detail*
+اذهب إلى: *القائمة* → *تكوين الخريطة* → *نوع الخريطة البحري* → *التفاصيل* → *تفاصيل الضوء/تفاصيل قاع البحر*
 
-اذهب إلى: *Menu* → *Configure map* → *Map type Marine* → Choose other options
+اذهب إلى: *القائمة* → *تكوين الخريطة* → *نوع الخريطة البحري* → اختر خيارات أخرى
 
 </TabItem>
 

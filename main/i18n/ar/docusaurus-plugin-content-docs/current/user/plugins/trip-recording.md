@@ -1,5 +1,5 @@
 ---
-source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
+source-hash: 0dfa29c7ba867f4cb085a934550cb6dd23523943d48ba27f0b2d339caa631757
 sidebar_position: 17
 title:  تسجيل الرحلة
 ---
@@ -273,7 +273,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-![تكوين تسجيل الرحلة في iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.png)  ![تكوين تسجيل الرحلة في iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.png)
+![تكوين تسجيل الرحلة في iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.webp)  ![تكوين تسجيل الرحلة في iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.webp)
 
 </TabItem>
 
@@ -296,6 +296,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | **مقاييس المركبة** <br/> *تحتاج إلى تفعيل الملحق* | يتم تسجيل البيانات من [ماسح OBD-II](../plugins/vehicle-metrics.md#trip-recording) في ملف GPX. يتم عرضه فقط عند تمكين [ملحق مقاييس المركبة](../plugins/vehicle-metrics.md).<br />*ملاحظة*: يمكنك إضافة المقاييس التي سيتم تسجيلها في ملف GPX من القائمة: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **مجلد تخزين المسارات** (*أندرويد*) | يحدد مكان تخزين المسارات المسجلة في تبويب *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. تشمل الخيارات تخزين جميع المسارات في مجلد Rec أو تنظيمها حسب الشهر، مثل Rec/yyyyy-mm. |
 | **<Translate android="true" ids="trip_rec_start_from_notification"/>** | يتحكم في عرض إشعار نظام [تسجيل الرحلة](#notifications) في منطقة الإشعارات بالجهاز والذي يسمح لك ببدء تسجيل الرحلات. معطّل افتراضيًا. |
+| **Live Activity** (*iOS*) | يعرض حالة التسجيل في [*Live Activity*](#notifications) على شاشة القفل وفي Dynamic Island. مفعّل افتراضيًا. |
 | **التتبع عبر الإنترنت** (*أندرويد*) | يسمح بتتبع موقعك في الوقت الفعلي عن طريق إرسال النقاط المسجلة إلى عنوان URL محدد. يحدد الفاصل الزمني للتتبع عدد المرات التي يتم فيها إرسال النقاط، ويخزن المخزن المؤقت للوقت النقاط عند عدم وجود اتصال بالإنترنت.<details><summary>*ملاحظة*</summary>إذا تم تمكين هذا الخيار، وكان تسجيل المسار قيد التقدم، تتحول ودجة المسافة/بدء-إيقاف (REC) إلى اللون **الأخضر** بدلاً من **الأحمر**، مما يشير إلى أن كل نقطة مسجلة يتم إرسالها إلى عنوان URL محدد. يسمح لك حقل **عنوان الويب** بإدخال عنوان URL باستخدام تنسيق المعلمات التالي:<ul><li>`lat={0}`: خط العرض</li><li>`lon={1}`: خط الطول</li><li>`timestamp={2}`: الطابع الزمني (وقت يونكس)</li><li>`hdop={3}`: التخفيف الأفقي للدقة</li><li>`altitude={4}`: الارتفاع</li><li>`speed={5}`: السرعة</li><li>`bearing={6}`: الاتجاه (اتجاه الحركة)</li><li>`eta={7}`: الوقت المقدر للوصول (وقت يونكس)</li><li>`etfa={8}`: الوقت المقدر للوصول إلى النقطة المتوسطة الأولى أو نقطة النهاية (وقت يونكس)</li><li>`eda={9}`: المسافة المقدرة للوصول أو علامة (بالأمتار)</li><li>`edfa={10}`: المسافة المقدرة إلى النقطة المتوسطة الأولى أو نقطة النهاية (بالأمتار)</li><li>`batproc={11}`: مستوى بطارية الجهاز (بالنسبة المئوية)</li></ul>يمكنك ضبط **الفاصل الزمني للتتبع** لتحديد عدد المرات التي يتم فيها إرسال نقاط الموقع، مع خيارات تتراوح من 0 ثانية إلى 5 دقائق. بالإضافة إلى ذلك، يحدد معلم **المخزن المؤقت للوقت** المدة التي يتم فيها تخزين نقاط الموقع إذا لم يكن هناك اتصال بالإنترنت، مما يضمن حفظ البيانات وإرسالها عند استعادة الاتصال.</details><br />يخزن OsmAnd النقاط غير المرسلة فقط في الذاكرة المؤقتة للتطبيق أثناء تشغيل التطبيق. هذا يعني أن المخزن المؤقت لا يتم كتابته إلى التخزين الدائم. إذا تم إغلاق التطبيق، أو إيقافه قسرًا، أو إعادة تشغيل الجهاز، فسيتم فقدان جميع النقاط المخزنة مؤقتًا.<br />إعداد المخزن المؤقت للوقت لا يحدد مدة الاحتفاظ بالنقاط في الذاكرة — إنه يعمل فقط كمرشح في لحظة الرفع. عندما يحاول OsmAnd إرسال النقاط المخزنة، يتم فحص كل نقطة مقابل حد المخزن المؤقت للوقت. يتم إزالة النقاط الأقدم من الحد المحدد (مثل 24 ساعة) بدلاً من رفعها. ونتيجة لذلك، قد يحتوي المخزن المؤقت مؤقتًا على نقاط أقدم من قيمة المخزن المؤقت للوقت المختارة، لكن هذه النقاط سيتم التخلص منها أثناء عملية الرفع. |
 | **المسارات** | مرجع سريع إلى المجلد حيث يتم حفظ المسارات في تبويب *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. |
 | **إعادة تعيين إعدادات الملحق إلى الافتراضي** | يعيد تعيين جميع إعدادات تسجيل الرحلة للملف الشخصي الحالي إلى قيمها الافتراضية. |
@@ -316,6 +317,12 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 
 ### الإشعارات {#notifications}
+
+أثناء تنشيط التسجيل، يعرض OsmAnd حالته خارج التطبيق: في إشعار نظام على أندرويد وفي *Live Activity* على iOS.
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![إشعار تسجيل الرحلة](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
@@ -351,6 +358,21 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - تختفي هذه الأيقونة عند اكتمال تسجيل المسار. للتحقق مما إذا كان التسجيل نشطًا، يمكنك الانتقال إلى *القائمة ← أماكني ← تبويب المسارات* أو النقر على الودجة لإدارة التسجيل.  
 - إذا لم يكن هناك تسجيل قيد التقدم وكانت الشارة لا تزال معروضة، فقد يعني ذلك أن رسالة من OsmAnd قد تركت في لوحة إشعارات الجهاز.  
 - لتعطيل الشارات في إعدادات أندرويد، انتقل إلى *إعدادات الجهاز ← التطبيقات ← OsmAnd ← الإشعارات* وقم بتعطيل خيار عرض الشارة لهذا التطبيق.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Live Activity لتسجيل الرحلة في iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
+
+تُعرض حالة التسجيل في *Live Activity* على شاشة القفل وفي [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). وهي تُظهر السرعة الحالية والمسافة والمدة والصعود/النزول للمسار المسجل.
+
+- تكون *Live Activity* مفعّلة افتراضيًا. لإيقاف تشغيلها للملف الشخصي المحدد، عطّل *Live Activity* في [إعدادات الملحق](#recording-settings). لا يؤدي هذا إلى إيقاف التسجيل.
+- إذا كانت *Live Activities* متوقفة لتطبيق OsmAnd في [إعدادات iOS](https://support.apple.com/en-us/120684) (*الإعدادات → التطبيقات → OsmAnd → Live Activities*)، فسيكون مفتاح التبديل غير نشط، ويظهر صف *فتح الإعدادات* أسفله.
+
+</TabItem>
+
+</Tabs>
 
 
 ## الودجات {#widgets}

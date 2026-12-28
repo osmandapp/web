@@ -1,5 +1,5 @@
 ---
-source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
+source-hash: 510f93e06d6ab11973aa140ebc913985289cb17222d781b3246763be07d21bf9
 sidebar_position: 4
 title:  تهيئة الخريطة
 ---
@@ -23,7 +23,8 @@ import Translate from '@site/src/components/Translate.js';
 
 قسم **إظهار**:  
 
-![تهيئة الخريطة أندرويد](@site/static/img/map/configure_map_show1_new_andr.png)  ![تهيئة الخريطة أندرويد](@site/static/img/map/configure_map_show2_new_andr.png)  
+![تهيئة الخريطة أندرويد](@site/static/img/map/configure_map_show1_new_andr.png)  
+![تهيئة الخريطة أندرويد](@site/static/img/map/configure_map_show2_new_andr.webp)  
 
 قسم **التضاريس**:  
 
@@ -99,6 +100,7 @@ import Translate from '@site/src/components/Translate.js';
    - [النقل](../map/vector-maps.md#transport) - تظهر محطات النقل العام.
    - [المسارات](../map/tracks/index.md) - تعرض المسارات المستوردة أو المخططة أو المسجلة فوق الخريطة.
    - [صور مستوى الشارع](../plugins/mapillary.md#map-layer) - تعرض النقاط التي تتوفر بها صور على مستوى الشارع.
+   - [Panoramax](../plugins/panoramax.md#map-layer) - يعرض صورًا على مستوى الشارع من Panoramax على الخريطة (أندرويد فقط).
    - [أدلة السفر](../plan-route/travel-guides.md) - تعرض أدلة السفر على الخريطة.
    - [الأماكن الشائعة](../map/popular_places.md) - تبرز الأماكن الشائعة بناءً على مقالات ويكيبيديا وعرضها على الخريطة.
    - [تحرير OSM](../plugins/osm-editing.md#osm-editing-layer) - يعرض تعديلات OpenStreetMap، والملاحظات، وطبقات المساعدة المتعلقة بالرسم على الخرائط.

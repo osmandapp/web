@@ -1,5 +1,5 @@
 ---
-source-hash: 5047fdb7a1e6795622974b9d6310cd105a7f39826c050a85f0c7f44d060772ce
+source-hash: a6cd3dbcbd312d43d13d99d876349a26864ac70f12cc789f0364cfba67d67459
 sidebar_position: 3
 title: قائمة سياق الخريطة
 ---
@@ -152,7 +152,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 - [الموقع الإلكتروني](https://wiki.openstreetmap.org/wiki/Key:website)
 - [رقم الهاتف](https://wiki.openstreetmap.org/wiki/Key:contact) — تُقسَّم الأرقام التي تتضمن [رمز الدولة](https://wiki.openstreetmap.org/wiki/Key:phone) إلى مجموعات من الأرقام لتسهيل قراءتها، على سبيل المثال `+33 6 12 34 56 78`. عند الاتصال برقم أو نسخه، يستخدم OsmAnd القيمة المخزنة في [OpenStreetMap](https://www.openstreetmap.org/).
-- [ساعات العمل](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — تُعرض بلغة التطبيق، بما في ذلك أيام الأسبوع والأشهر والعطل الرسمية والعطل المدرسية. تُعلَّم الأيام التي لا يعمل فيها المكان بأنها *مغلق*. إذا كانت OpenStreetMap تحتوي على تاريخ آخر تحقق من ساعات العمل ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date))، فانقر على الصف لتوسيعه. يظهر *<Translate android="true" ids="poi_check_date"/>* أسفل الساعات بصيغة التاريخ المختصرة للغة التطبيق.
+- [ساعات العمل](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — تُعرض بلغة التطبيق، بما في ذلك أيام الأسبوع والأشهر والعطل الرسمية والعطل المدرسية. تُعلَّم الأيام التي لا يعمل فيها المكان بأنها *مغلق*. إذا كانت OpenStreetMap تحتوي على تاريخ آخر تحقق من ساعات العمل ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date))، فانقر على الصف لتوسيعه. يظهر *<Translate android="true" ids="poi_check_date"/>* أسفل الساعات بصيغة التاريخ المختصرة للغة التطبيق (أندرويد) أو لإعدادات المنطقة في الجهاز (iOS).
+- **<Translate android="true" ids="poi_xmas_opening_hours"/>** — ساعات عمل فعالية عيد الميلاد، مثل سوق عيد الميلاد، مع فترة الفعالية في السطر التالي. إذا تعذر التعرف على الساعات بالكامل، تُعرض كما هي مخزنة في OpenStreetMap. لا تؤثر هذه الساعات على حالة المكان (مفتوح أو مغلق).
 - [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — تاريخ آخر تحقق من بيانات الكائن في OpenStreetMap.
 - [الرسوم](https://wiki.openstreetmap.org/wiki/Key:fee)
 - [<Translate android="true" ids="poi_zone"/>](https://wiki.openstreetmap.org/wiki/Key:zone) — منطقة وقوف السيارات ضمن نظام مواقف المدينة، على سبيل المثال *M*. تظهر لمواقف السيارات.
@@ -184,7 +185,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 يحتوي هذا الجزء على جزء من الوصف من [مقالة ويكيبيديا](../plugins/wikipedia.md#wikipedia-article)، أو وصف [المفضلة](../personal/favorites.md) أو نقطة الطريق، وبالنقر يمكنك فتح الوصف الكامل.
 
-إذا كان المكان المحدد يحتوي على مقالة ويكيبيديا، يتم عرض معاينة قصيرة في هذا القسم. عندما لا تكون المقالة الكاملة متاحة دون اتصال، يظهر زر *قراءة على ويكيبيديا*. النقر عليه يفتح نافذة حوار مع خيارات تعتمد على وصول المستخدم: يمكن للمستخدمين ذوي الخطة المشتراة تنزيل بيانات ويكيبيديا الإقليمية أو فتح المقالة في المتصفح، بينما يمكن للمستخدمين المجانيين فتح المقالة عبر الإنترنت أو الانتقال إلى الشاشة التي تقدم الوصول دون اتصال.
+إذا كان المكان المحدد يحتوي على مقالة ويكيبيديا، يتم عرض معاينة قصيرة في هذا القسم. عندما لا تكون المقالة الكاملة متاحة دون اتصال، يظهر زر *قراءة على ويكيبيديا*. النقر عليه يفتح نافذة حوار مع خيارات تعتمد على وصول المستخدم: يمكن للمستخدمين ذوي الخطة المشتراة تنزيل بيانات ويكيبيديا الإقليمية أو فتح المقالة في المتصفح، بينما يمكن للمستخدمين المجانيين فتح المقالة عبر الإنترنت أو الانتقال إلى الشاشة التي تقدم الوصول دون اتصال. على أندرويد، إذا كان للمكان أيضًا وصفه الخاص في OpenStreetMap، فإنه يظهر أسفل مقالة ويكيبيديا. يُعرض الوصف القصير كاملاً، ولا يظهر زر *<Translate android="true" ids="context_menu_read_full"/>* إلا عندما لا يتسع المكان للنص. انقر نقرًا طويلاً على الوصف لنسخ نصه.
 
 
 ### الأسماء البديلة {#alternative-names}
@@ -406,7 +407,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>
 
-عندما تنقر على مكان شهير على الخريطة، يعرض قسم **الصور عبر الإنترنت** في *قائمة سياق نقاط الاهتمام* معاينات للصور مأخوذة من [ويكيبيديا](https://www.wikipedia.org/) و [ويكيميديا كومنز](https://www.wikimedia.org/). إذا كانت لنقطة الاهتمام صورة [Mapillary](../plugins/mapillary.md) مرتبطة في OpenStreetMap (الوسم `mapillary`)، فتُعرض هذه الصورة أولاً في قسم **الصور عبر الإنترنت**. لا يلزم تمكين ملحق Mapillary.
+عندما تنقر على مكان شهير على الخريطة، يعرض قسم **الصور عبر الإنترنت** في *قائمة سياق نقاط الاهتمام* معاينات للصور مأخوذة من [ويكيبيديا](https://www.wikipedia.org/) و [ويكيميديا كومنز](https://www.wikimedia.org/). إذا كانت لنقطة الاهتمام صورة [Mapillary](../plugins/mapillary.md) مرتبطة في OpenStreetMap (الوسم `mapillary`)، فتُعرض هذه الصورة أولاً في قسم **الصور عبر الإنترنت**. لا يلزم تمكين ملحق Mapillary. على أندرويد، تأتي بعدها الصور المرتبطة بالوسم [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax)، قبل صور Wikimedia. ولا يلزم تمكين [ملحق Panoramax](../plugins/panoramax.md) أيضًا.
 
 يؤدي النقر على صورة إلى فتح عرض **المعرض**، حيث يمكنك:
 
@@ -447,6 +448,10 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - النقر على زر **إضافة صور** للمساهمة بصورك الخاصة في منصة Mapillary.
 
 > *تعرف على المزيد حول كيفية تنشيط واستخدام هذه الميزة في [دليل ملحق Mapillary](../plugins/mapillary.md).*
+
+على أندرويد، يمكنك أيضًا عرض الصور على مستوى الشارع من [Panoramax](https://panoramax.xyz/)، وهي منصة صور ذات ترخيص مفتوح. تظهر تسلسلات صورها على الخريطة كطبقة منفصلة، ويؤدي النقر على نقطة صورة إلى فتح الصورة فوق الخريطة.
+
+> *تعرف على المزيد في [دليل ملحق Panoramax](../plugins/panoramax.md).*
 
 
 ### * ملاحظة صوتية/فيديو {#-audiovideo-note}
@@ -891,16 +896,16 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 <InfoAndroidOnly />
 
 :::note
-لتسجيل ملاحظات صوتية/مرئية، قم بتمكين [**ملحق ملاحظات الصوت/الفيديو**](../plugins/audio-video-notes.md) في OsmAnd.
+لتسجيل ملاحظات صوتية/مرئية، قم بتمكين [**إضافة الوسائط**](../plugins/audio-video-notes.md) في OsmAnd.
 :::
 
 ![إجراء الصوت-الفيديو أندرويد](@site/static/img/map/action_av_note_android.png)
 
 يسجل أو يلتقط ملاحظة وسائط في نقطة محددة على الخريطة.
 
-- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - يقوم بعمل [ملاحظة صوتية](../map/point-layers-on-map.md#-audio--video-points-android) عند النقطة المحددة (ينشئ نقطة جديدة على الطبقة مع أيقونة صوت).
-- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - يقوم بعمل [ملاحظة فيديو](../map/point-layers-on-map.md#-audio--video-points-android) عند النقطة المحددة (ينشئ نقطة جديدة على الطبقة مع أيقونة فيديو).
-- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - يقوم بعمل [نقطة صورة](../map/point-layers-on-map.md#-audio--video-points-android) على الخريطة.
+- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - يقوم بعمل [ملاحظة صوتية](../map/point-layers-on-map.md#-media-points-android) عند النقطة المحددة (ينشئ نقطة جديدة على الطبقة مع أيقونة صوت).
+- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - يقوم بعمل [ملاحظة فيديو](../map/point-layers-on-map.md#-media-points-android) عند النقطة المحددة (ينشئ نقطة جديدة على الطبقة مع أيقونة فيديو).
+- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - يقوم بعمل [نقطة صورة](../map/point-layers-on-map.md#-media-points-android) على الخريطة.
 
 
 ## تخصيص {#customize}

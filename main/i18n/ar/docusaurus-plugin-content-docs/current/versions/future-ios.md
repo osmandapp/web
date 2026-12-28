@@ -1,5 +1,5 @@
 ---
-source-hash: 767578704635d01030c776c1a29804d758e70785b56523fd818befdf7a58df10
+source-hash: 5817f269d9e628fcc7b7d03378650cc9a52f08177b4b21ca5f933a03a0e887bd
 sidebar_position: 5
 ---
 
@@ -30,12 +30,13 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 - **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** مجاني لجميع المستخدمين ويحصل على [إعدادات](https://osmand.net/docs/user/navigation/car-play#settings) جديدة لاتجاه الخريطة ومعدل الإطارات، مع إمكانية الوصول إلى الصفحة الرئيسية بنقرة واحدة من قائمة التنقل.
 - تتضمن **[النسخة المجانية](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** جميع خرائط منطقة واحدة.
+- **[البحث](https://osmand.net/docs/user/search/search-all)** بتصميم جديد يُفتح كلوحة جانبية فوق الخريطة، مع شرائح للترتيب ومنطقة البحث وأنواع POI، وعلامة تبويب **[استكشاف](https://osmand.net/docs/user/search/search-history)** جديدة تتضمن الأماكن الشائعة القريبة وسجلك.
 - **[تنسيقات إحداثيات](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)** جديدة، بما في ذلك أنظمة EPSG ومحدد Maidenhead وشبكة Swiss Grid، مع تنسيق أساسي وقائمة بالتنسيقات المفضلة.
 - **[تخطيطات أدوات](https://osmand.net/docs/user/widgets/configure-screen#single-and-separate-layouts)** منفصلة للوضع الرأسي والأفقي، بالإضافة إلى لوحات علوية وسفلية **[عريضة أو مدمجة](https://osmand.net/docs/user/widgets/configure-screen#panels-layout)**.
 - **[مظهر لوحة الأدوات](https://osmand.net/docs/user/widgets/configure-screen#widget-panel-appearance)** القابل للتخصيص مع حجم الأداة والرموز وألوان النص والخلفية.
 - إعداد **[إبقاء الشاشة قيد التشغيل](https://osmand.net/docs/user/personal/profiles#appearance)** الجديد لكل ملف تعريف: اتباع مهلة النظام، أو إبقاء الشاشة قيد التشغيل أثناء الملاحة فقط، أو إبقاؤها قيد التشغيل دائمًا.
 - يمكن لتسميات **[خطوط الكنتور](https://osmand.net/docs/user/plugins/topography#contour-lines)** أن تتجه نحو الأعلى، كما في الخرائط الطبوغرافية الورقية.
-- إعدادات مظهر كاملة عند **[تغيير عدة مفضلات](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** دفعة واحدة.
+- إعدادات مظهر كاملة عند **[تغيير عدة مفضلات](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** دفعة واحدة، وفي الإجراءين السريعين **[إضافة مفضلة وإضافة نقطة طريق](https://osmand.net/docs/user/widgets/quick-action#my-places)**.
 - تظهر **[الوجهات الوسيطة](https://osmand.net/docs/user/navigation/setup/route-details#turn-by-turn-information)** في تفاصيل المسار مع رقمها واسمها والمسافة والوقت من نقطة البداية.
 
 ## إصلاحات الأخطاء {#bug-fixes}

@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title:  التوجيهات الصوتية / الإشعارات
 ---
@@ -128,7 +128,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-![الملاحة الصوتية](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![الملاحة الصوتية](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -137,7 +137,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 يسمح خيار **حد السرعة** لـ OsmAnd بإعلامك عندما تتجاوز سرعتك الحالية عتبة محددة. يتم الحصول على بيانات حدود السرعة القصوى القانونية من OpenStreetMap.
 
 **الإعلان عند التجاوز**  
-يسمح لك *هامش تحمل حد السرعة* تحديد انحراف مسموح به (على سبيل المثال، من -10 كم/ساعة إلى +20 كم/ساعة) عن [حد السرعة الأقصى القانوني](https://wiki.openstreetmap.org/wiki/Key:maxspeed) على الطريق الحالي. عندما تتجاوز سرعتك هذا الهامش، يصدر OsmAnd توجيهًا صوتيًا.  
+يسمح لك *هامش تحمل حد السرعة* بتحديد انحراف مسموح به عن [حد السرعة الأقصى القانوني](https://wiki.openstreetmap.org/wiki/Key:maxspeed) على الطريق الحالي باستخدام شريط تمرير. عندما تتجاوز سرعتك هذا الهامش، يصدر OsmAnd توجيهًا صوتيًا.  
+
+يعتمد نطاق شريط التمرير على [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) الخاصة بالملف الشخصي، ويتراوح على الأكثر من -10 كم/ساعة إلى +20 كم/ساعة. بالنسبة للملفات الشخصية الأبطأ، مثل *<Translate android="true" ids="app_mode_pedestrian" />*، يكون النطاق أضيق وتتغير القيمة بخطوات مقدارها 0.1. تُعرض القيمة بوحدات السرعة المحددة للملف الشخصي.  
 
 *قواعد تفعيل التوجيهات الصوتية* عند تجاوز حد السرعة:
 
@@ -359,9 +361,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## الإشعارات النصية {#text-notifications}
 
-<InfoAndroidOnly />
+بمجرد بدء المسار، يمكنك متابعته دون فتح التطبيق. يعرض OsmAnd معلومات الملاحة في إشعار نظام على أندرويد وفي *Live Activity* على iOS.
 
-بمجرد بدء المسار، يمكن عرض المعلومات في قائمة النظام المنسدلة في قائمة الإشعارات. تحتوي إشعارات OsmAnd الصامتة على معلومات مثل التعليمات خطوة بخطوة، وأسهم اتجاهات المنعطفات، ووقت الوصول والوقت المتبقي، والسرعة الحالية والمسافة إلى الوجهة.  
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="أندرويد">
+
+يمكنك عرض المعلومات في قائمة النظام المنسدلة في قائمة الإشعارات. تحتوي إشعارات OsmAnd الصامتة على معلومات مثل التعليمات خطوة بخطوة، وأسهم اتجاهات المنعطفات، ووقت الوصول والوقت المتبقي، والسرعة الحالية والمسافة إلى الوجهة.  
 
 ![إشعار مسار الملاحة في أندرويد](@site/static/img/navigation/route/navigation_notifications_android.png)
 
@@ -369,7 +375,21 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 - *<Translate android="true" ids="stop_navigation_service"/>*. يسمح بإيقاف الملاحة.
 - *<Translate android="true" ids="shared_string_pause"/>*. يسمح بإيقاف الملاحة مؤقتًا.
-- *<Translate android="true" ids="shared_string_resume"/>*. يسمح باستئناف الملاحة.  
+- *<Translate android="true" ids="shared_string_resume"/>*. يسمح باستئناف الملاحة.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+تُعرض *Live Activity* على شاشة القفل وفي [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). وهي تُظهر المنعطف التالي مع اسم الشارع والمسافة إليه، بالإضافة إلى المسافة والوقت المتبقيين للوصول إلى الوجهة.
+
+![Live Activity للملاحة في iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+تكون *Live Activity* مفعّلة افتراضيًا. لإيقاف تشغيلها للملف الشخصي المحدد، انتقل إلى *القائمة → الإعدادات*، وحدد *الملف الشخصي* المطلوب، وانقر على *إعدادات الملاحة*، ثم عطّل *Live Activity*. إذا كانت *Live Activities* متوقفة لتطبيق OsmAnd في [إعدادات iOS](https://support.apple.com/en-us/120684) (*الإعدادات → التطبيقات → OsmAnd → Live Activities*)، فسيكون مفتاح التبديل غير نشط، ويظهر صف *فتح الإعدادات* أسفله.
+
+</TabItem>
+
+</Tabs>  
 
 ### تكوين الإشعارات {#configure-notifications}
 

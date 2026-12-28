@@ -1,5 +1,5 @@
 ---
-source-hash: e0c18098e22e7ff020fd15511b7790d4f4a1c00cd0da7eb0148c8a01309bf2bc
+source-hash: 1722ba60e05f0a533f19dfdeba26ff4047ac14bb547b7536fd1c06118a5087db
 sidebar_position: 1
 title:  عمليات الشراء في أندرويد
 ---
@@ -56,7 +56,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 | الخطة | الوصف | التوفر | ملاحظات |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | خطة **مجانية** توفر الوصول إلى [سحابة OsmAnd](../personal/osmand-cloud.md#osmand-start) من أجل *المفضلة*، و*الإعدادات*، و*تعديلات/ملاحظات OSM*. | متاحة لجميع مستخدمي إصدار OsmAnd المجاني. | محدودة بميزات السحابة الأساسية وسعة تخزين **5MB**. |
+| **OsmAnd Start** | خطة **مجانية** توفر الوصول إلى [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) من أجل *المفضلة*، و*الإعدادات*، و*تعديلات/ملاحظات OSM*، و*سجل البحث والتنقل*، و*العلامات النشطة وسجل العلامات*، و*مجموعات مسار الرحلة*، و*الإجراءات السريعة*. | متاحة لجميع مستخدمي إصدار OsmAnd المجاني. | **5 MB** من مساحة التخزين المشتركة؛ **2 MB** لكل ملف مضغوط. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **OsmAnd+** | تطبيق **مدفوع منفصل** يتضمن ميزات متقدمة. | متوفر على [Google Play](https://play.google.com/store/apps/details?id=net.osmand.plus). | يمكن إضافته إلى [مكتبة العائلة في Google Play](https://support.google.com/googleplay/answer/7007852?hl=en). |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | **عملية شراء داخل التطبيق** أو **اشتراك** لتطبيق OsmAnd المجاني، مما يفتح نفس ميزات OsmAnd+. | متوفر على [Google Play](https://play.google.com/store/apps/details?id=net.osmand) و [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | مطابق في الميزات والتسعير لـ OsmAnd+. |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | خطة **اشتراك** تفتح ميزات متقدمة و[احترافية](#pro-features) إضافية. | متوفر على [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) و [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | يوفر وصولاً كاملاً لميزات سحابة OsmAnd. |
@@ -123,10 +123,9 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 | [سحابة OsmAnd](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [جميع ميزات Pro](#pro-features) | **-** | **-** | ✔ |
 | [تضاريس ثلاثية الأبعاد](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
-| [تنزيلات خرائط غير محدودة](../start-with/download-maps.md) | <details><summary>**٧ تنزيلات للخرائط**</summary>  - تنزيل الخريطة أو تحديثها يعني فقط تنزيل-تحديث خريطة بلد (منطقة). <br/> - **خريطة العالم العامة**، و**تصحيح الارتفاع العالمي**، و**خطوط الخرائط** و**التوجيهات الصوتية** لا تُحتسب ضمن إمكانيات التنزيل السبع. </details> | ✔ | ✔ |
-| [تحديثات الخرائط الشهرية](../personal/maps-resources.md#updates-menu)<br/>مرة في الشهر (مع تأخير يومين) | <details><summary>**٧ تنزيلات للخرائط**</summary> يُحتسب تحديث الخريطة كتنزيل.</details> | ✔ | ✔ |
+| [تنزيلات خرائط غير محدودة](../start-with/download-maps.md) | <details><summary>**تنزيلات خرائط محدودة**<br/>(منطقة واحدة مختارة)</summary> - المنطقة هي دولة، أو ولاية في الولايات المتحدة الأمريكية وكندا وروسيا والبرازيل والهند والصين وأستراليا. <br/> - تحدد أول خريطة تنزّلها منطقتك المجانية. <br/> - لا تُحتسب خريطة نظرة عامة على العالم ولا خرائط الإضافات، مثل خطوط الكنتور وويكيبيديا. <br/> - [اقرأ المزيد](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [تحديثات الخرائط الشهرية](../personal/maps-resources.md#updates-menu)<br/>مرة في الشهر (مع تأخير يومين) | <details><summary>**✔**</summary> تحديثات الخرائط الموجودة بالفعل على جهازك مجانية.</details> | ✔ | ✔ |
 | [تحديثات الخرائط كل ساعة](../personal/maps-resources.md#live-updates)<br/>تحديثات حية (تأخير ساعة واحدة) - [**](#-map-updates) | **-** | **-** | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | **-** | ✔ | ✔ |
 | [دعم المستشعرات الخارجية](../plugins/external-sensors.md) | **-** | ✔ | ✔ |
 | [بيانات التضاريس](../plugins/topography.md#overview)<br/>(خطوط الكنتور والتضاريس) | **-** | ✔ | ✔ |
 | [تخصيص ألوان شبكة الإحداثيات](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -139,8 +138,9 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 | [ملحق علم الفلك](../plugins/astronomy.md) — [وضع الواقع المعزز التفاعلي](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [ملحق علم الفلك](../plugins/astronomy.md) — [خريطة السماء بدون اتصال](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [ملحق علم الفلك](../plugins/astronomy.md) — [مستكشف الكسوف](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
-| [ألوان الودجت المخصصة](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
+| [لون خلفية الودجت المخصص](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [الملاحة بدون اتصال وبالاتصال بالإنترنت](../navigation/index.md)<br/>مع توجيهات منعطف بمنعطف | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
 | [بحث فوري بدون اتصال](../search/index.md) | ✔ | ✔ | ✔ |
 | [تسجيل الرحلة](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [تصدير مسارات GPX](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |

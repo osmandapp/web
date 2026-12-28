@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  تطوير OsmAnd
 ---
@@ -47,7 +47,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="أندرويد">  
 
-![إعدادات التطوير أندرويد](@site/static/img/plugins/development/development_settings_1_andr.png) ![إعدادات التطوير ٢ أندرويد](@site/static/img/plugins/development/development_settings_2_andr.png)
+![إعدادات التطوير أندرويد](@site/static/img/plugins/development/development_settings_1_andr.webp) ![إعدادات التطوير ٢ أندرويد](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ### استكشاف الأخطاء وإصلاحها {#troubleshooting}
 
 - **محاكاة موقعك** (*أندرويد* / *iOS*). [محاكاة](#gpx-track-simulation) الموقع والحركة باستخدام مسار GPX.
-- **وضع توفير البطارية** (*أندرويد* / *iOS*). يقلل هذا الإعداد من [معدل تحديث الشاشة](#map-rendering-fps-widget) بمقدار ٢٠ إطارًا في الثانية للمساعدة في توفير طاقة البطارية أثناء استخدام التطبيقات. كما يعطّل الظهور والاختفاء التدريجي السلس لأيقونات الخريطة وتسمياتها.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). يحدّ هذا الإعداد [معدل تحديث الخريطة](#map-rendering-fps-widget) إلى 20 إطارًا في الثانية لتقليل استنزاف البطارية وسخونة الجهاز. تصبح حركة الخريطة أقل سلاسة. كما يعطّل الظهور والاختفاء التدريجي السلس لأيقونات الخريطة وتسمياتها. على أندرويد، يوجد هذا الإعداد في [الإعدادات العامة](../personal/global-settings.md#battery-saving-mode).
 - **استخدام أيقونات موقع ثلاثية الأبعاد** (*iOS*). يسمح لك بتحديد أيقونة ثلاثية الأبعاد لـ[أيقونة موقعي](../personal/profiles.md#my-location-appearance).
 - **محاكاة بيانات OBD** (*أندرويد* / *iOS*). يسمح بمحاكاة استخدام [ماسح OBD](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*أندرويد* / *iOS*). يعرض أداء العرض والملاحة.
@@ -94,11 +94,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### الخوارزميات الداخلية {#internal-algorithms}
 
-:::caution أندرويد فقط
-:::
-
-- **الوضع الآمن**. يشغّل OsmAnd بدون مكتبة C++ الأصلية، باستخدام تطبيقات Java لعرض الخريطة وحساب المسارات بدلاً من ذلك. ينتقل التطبيق إلى هذا الوضع تلقائيًا إذا فشلت المكتبة الأصلية أثناء بدء التشغيل، مما يسمح له بالبدء والبقاء قابلاً للاستخدام. يصبح عرض الخريطة وحساب المسارات أبطأ بشكل ملحوظ أثناء تفعيل الوضع الآمن. 
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **الوضع الآمن** (*أندرويد*). يشغّل OsmAnd بدون مكتبة C++ الأصلية، باستخدام تطبيقات Java لعرض الخريطة وحساب المسارات بدلاً من ذلك. ينتقل التطبيق إلى هذا الوضع تلقائيًا إذا فشلت المكتبة الأصلية أثناء بدء التشغيل، مما يسمح له بالبدء والبقاء قابلاً للاستخدام. يصبح عرض الخريطة وحساب المسارات أبطأ بشكل ملحوظ أثناء تفعيل الوضع الآمن.
+- **<Translate android="true" ids="use_spatial_search"/>** (*أندرويد* / *iOS*). يستخدم [البحث المكاني](../search/search-all.md#spatial-search) لاستعلامات نقاط الاهتمام (POI) والعناوين. هذا الخيار مفعّل افتراضيًا. أوقف تشغيله لاستخدام محرك البحث القياسي. على iOS، يوجد هذا الخيار في قسم *<Translate ios="true" ids="shared_string_search"/>*.
 
 
 ### إعدادات الذاكرة {#memory-settings}

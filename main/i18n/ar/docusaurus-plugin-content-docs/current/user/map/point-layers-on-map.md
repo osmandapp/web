@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  النقاط على الخريطة
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## نظرة عامة {#overview}
 
-يمكن للخريطة عرض نقاط مثل [المفضلة](#favorites)، و[نقاط الاهتمام](#points-of-interest-pois)، و[العلامات](#markers)، و[ويكيبيديا](#-wikipedia)، و[نتائج البحث](#search-results-poi)، و[الملاحظات الصوتية والمرئية](#-audio--video-points-android)، و[تعديل OSM](#-osm-edit-points).
+يمكن للخريطة عرض نقاط مثل [المفضلة](#favorites)، و[نقاط الاهتمام](#points-of-interest-pois)، و[العلامات](#markers)، و[ويكيبيديا](#-wikipedia)، و[نتائج البحث](#search-results-poi)، و[ملاحظات الوسائط](#-media-points-android)، و[تعديل OSM](#-osm-edit-points).
 
 
 ## المفضلة {#favorites}
@@ -108,6 +108,8 @@ import Translate from '@site/src/components/Translate.js';
 يمكنك تحديد نوع واحد أو أكثر من أنواع نقاط الاهتمام القياسية في OsmAnd، أو إنشاء [مرشح نقاط اهتمام](../search/search-poi.md) خاص بك وتحديده لعرض نقاط الاهتمام على الخريطة.
 
 **أندرويد**. انقر على الزر الأيسر السفلي للتبديل بين تحديد نقطة اهتمام واحدة أو أكثر.
+
+**iOS**. انقر على فئة لعرضها على الخريطة. يمكنك تحديد عدة فئات، وتنتقل إلى مجموعة *<Translate ios="true" ids="shared_string_visible_on_map"/>* في أعلى القائمة. انقر على فئة محددة مرة أخرى لإخفائها، أو انقر على *<Translate ios="true" ids="shared_string_clear_all"/>* لإخفائها جميعًا. للعثور على نوع نقطة اهتمام، أدخل اسمه في حقل البحث.
 
 
 ### نقاط الاهتمام حسب نمط الخريطة {#map-style-poi}
@@ -212,6 +214,12 @@ import Translate from '@site/src/components/Translate.js';
 
 يتطلب [إضافة Mapillary](../plugins/mapillary.md).
 
+على أندرويد، تُعرض الصور على مستوى الشارع من [Panoramax](../plugins/panoramax.md) كخطوط ونقاط صور أرجوانية. يمكنك [تصفية](../plugins/panoramax.md#data-filtering) الصور حسب المساهم أو التاريخ أو النوع. لفتح صورة، انقر على نقطة صورة.
+
+اذهب إلى: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+يتطلب [إضافة Panoramax](../plugins/panoramax.md).
+
 
 ## * نقطة وقوف السيارات {#-parking-point}
 
@@ -249,13 +257,13 @@ import Translate from '@site/src/components/Translate.js';
 [اقرأ المزيد](../plugins/wikipedia.md) عن كيفية تنزيل واستخدام ميزة ويكيبيديا في OsmAnd.
 
 
-## * نقاط الصوت / الفيديو (أندرويد) {#-audio--video-points-android}
+## * نقاط الوسائط (أندرويد) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="أندرويد">  
 
-اذهب إلى: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+اذهب إلى: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![نقاط اهتمام صوتية/مرئية](@site/static/img/map/av_poi.png)
 
@@ -263,9 +271,9 @@ import Translate from '@site/src/components/Translate.js';
 
 </Tabs>
 
-ملاحظات الصوت / الفيديو هي نقاط تحتوي على بيانات صوتية وصور وفيديو على الخريطة أنشأها المستخدمون.  
+نقاط الوسائط هي ملاحظات صوتية وفيديو وصور ينشئها المستخدمون وتظهر على الخريطة.  
 
-يتطلب [إضافة ملاحظات الصوت / الفيديو](../plugins/audio-video-notes.md).
+يتطلب [إضافة الوسائط](../plugins/audio-video-notes.md).
 
 
 ## * نقاط تعديل OSM {#-osm-edit-points}
@@ -332,7 +340,7 @@ import Translate from '@site/src/components/Translate.js';
 
 [النقاط المفضلة](#favorites) هي أماكن يجدها المستخدمون مهمة أو مثيرة للاهتمام بشكل خاص ويحفظونها في قائمة الأماكن المفضلة لديهم. يمكن أن تشمل الأماكن أي موقع قد ترغب في العثور عليه والعودة إليه لاحقًا.
 
-[الملاحظات الصوتية/المرئية](#-audio--video-points-android). بتنسيق GPX، يمكنك حفظ التسجيلات الصوتية والمرئية كنقاط مرجعية. يسمح لك هذا بربط ملفات الوسائط بمواقع محددة على الخريطة أو المسار.  
+[ملاحظات الوسائط](#-media-points-android). بتنسيق GPX، يمكنك حفظ التسجيلات الصوتية والمرئية كنقاط مرجعية. يسمح لك هذا بربط ملفات الوسائط بمواقع محددة على الخريطة أو المسار.  
 
 يمكن حفظ كل أنواع هذه النقاط بتنسيق GPX لتزويدك بمعلومات الموقع والمساعدة في التنقل وتخطيط المسار. إنها تخدم أغراضًا مختلفة، لكن الفكرة العامة هي تخزين ونقل المعلومات الجغرافية حتى تتمكن من استخدامها في مهام الملاحة الخاصة بك.
 

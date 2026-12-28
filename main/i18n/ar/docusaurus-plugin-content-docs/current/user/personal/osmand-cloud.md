@@ -1,5 +1,5 @@
 ---
-source-hash: 7ab1b7c975524abc4cbcb3957975026e9c46aff353e0f442c1228dc360748218
+source-hash: 0bc81eafff7150743637316f7738ae435973dfc6235d1a4c588fd8797364a379
 sidebar_position: 11
 title:  سحابة OsmAnd
 ---
@@ -19,11 +19,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## نظرة عامة {#overview}
 
-:::info Pro feature
-سحابة OsmAnd هي ميزة مدفوعة لـ[**OsmAnd Pro**](../purchases/index.md) <ProFeature />.
+:::info ميزة Pro
+يتوفر الوصول الكامل إلى OsmAnd Cloud مع [**OsmAnd Pro**](../purchases/index.md) <ProFeature />. تتوفر النسخ الاحتياطية المجانية لأنواع البيانات المدعومة مع [OsmAnd Start](#osmand-start).
 :::
 
-:::note cross-platform  
+:::note عبر المنصات  
 سحابة OsmAnd هي خدمة تخزين سحابي مستقلة و*ليست مرتبطة* بإصدار معين لمنصة أندرويد أو iOS أو الويب.  
 :::  
 
@@ -41,7 +41,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
     1.1 **اشترك في OsmAnd Pro للوصول الكامل إلى السحابة.**  
    تعرف على المزيد حول الشراء لنظام [أندرويد](../purchases/android.md#how-to-buy) أو [iOS](../purchases/ios.md#how-to-buy).
 
-    2.1 **استخدم خطة OsmAnd Start المجانية** للنسخ الاحتياطي السحابي للمفضلة والإعدادات وتعديلات/ملاحظات OSM.  
+    2.1 **استخدم خطة OsmAnd Start المجانية** للنسخ الاحتياطي السحابي للمفضلة والإعدادات وتعديلات/ملاحظات OSM وسجل البحث والتنقل والعلامات النشطة وسجل العلامات ومجموعات مسار الرحلة (Android) والإجراءات السريعة.
    حد التخزين المجاني هو **٥ ميجابايت**.
 
 2. **استخدم البريد الإلكتروني المسجل** كمعلومات تسجيل الدخول لتفعيل [OsmAnd Pro](../purchases/cross.md) أو [OsmAnd Maps+](../purchases/cross.md) أو OsmAnd Start على المنصات الأخرى.
@@ -119,13 +119,19 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>  
 
-توفر خطة **OsmAnd Start** وصولاً مجانيًا إلى **سحابة OsmAnd** بميزات أساسية محدودة ومساحة تخزين ٥ ميجابايت لتخزين ومزامنة **المفضلة والإعدادات وتعديلات وملاحظات OpenStreetMap (OSM)**. هذه الخطة متاحة لمستخدمي [OsmAnd Free أو Maps+](../purchases/index.md).  
+توفر خطة **OsmAnd Start** وصولاً مجانيًا إلى **OsmAnd Cloud** مع مساحة تخزين قدرها **5 MB** مشتركة بين جميع أنواع النسخ الاحتياطي المدعومة المدرجة أدناه. هذه الخطة متاحة لمستخدمي [OsmAnd Free أو Maps+](../purchases/index.md).
 
 الميزات المضمنة في OsmAnd Start:
 
 - [نسخ احتياطي مجاني للمفضلة](../personal/favorites.md#free-cloud-backup) – قم بتخزين المواقع والمسارات المهمة في المفضلة والوصول إليها من أي جهاز متصل بسحابة OsmAnd.  
 - [نسخ احتياطي مجاني للإعدادات](../personal/profiles.md#free-cloud-backup) – احفظ إعدادات تطبيق OsmAnd في سحابة OsmAnd واستعدها على الأجهزة الأخرى لتجربة سلسة.  
 - [تعديلات/ملاحظات OSM](../plugins/osm-editing.md) – ساهم في OpenStreetMap عن طريق إنشاء وتحرير بيانات الخريطة وإضافة الملاحظات وحفظ التغييرات مباشرة في سحابة OsmAnd.
+- [سجل البحث والتنقل](../search/search-history.md) – احتفظ بنسخة احتياطية من سجل البحث ووجهات التنقل المستخدمة سابقًا.
+- [علامات الخريطة](../personal/markers.md) – احتفظ بنسخة احتياطية من العلامات النشطة وسجل العلامات.
+- [مجموعات مسار الرحلة](../personal/markers.md) – احتفظ بنسخة احتياطية من مجموعات العلامات ونقاطها (Android فقط).
+- [الإجراءات السريعة](../widgets/quick-action.md) – احتفظ بنسخة احتياطية من أزرار الإجراء السريع والإجراءات المهيأة لها.
+
+يمكن أن يصل حجم كل ملف مضغوط إلى **2 MB**، ضمن حد التخزين المشترك البالغ **5 MB**.
 
 ### كيفية تفعيل OsmAnd Start {#how-to-activate-osmand-start}
 
@@ -193,6 +199,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - *مزامنة الآن*. حدد هذا الخيار لمزامنة جميع أقسام البيانات المحددة في قائمة [الإعدادات](#settings) التي غيرتها على هذا الجهاز وفي السحابة.  
 
 **مزامنة الآن** يجمع بين زري *تحميل الكل* و*تنزيل الكل* في قائمة التغييرات، في قسمي [المحلي والسحابي](#local-and-cloud). لا تتم مزامنة **التعارضات** بهذه الطريقة.
+
+**ملاحظة:** إذا كان اسم ملف في OsmAnd Cloud طويلًا جدًا بالنسبة إلى جهازك، فلن يُنزَّل هذا الملف، وتتم مزامنة بقية بياناتك كالمعتاد. عند المزامنة يدويًا، يعرض OsmAnd الرسالة *<Translate android="true" ids="cloud_file_name_too_long"/>*. لتنزيل الملف، غيّر اسمه في OsmAnd Cloud، على سبيل المثال، على [موقع OsmAnd](../web/web-tracks.md).
 
 <!--
 #### Syncing GPX Collections {#syncing-gpx-collections}

@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title: الخرائط والموارد
 ---
@@ -126,7 +126,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ***يتكون تبويب التنزيلات من مجموعات خرائط:***
 
 - **معلومات ذاكرة الجهاز**. تصور كمية المساحة المشغولة والحرة على جهازك.
-- **عداد الخرائط** (***الإصدار المجاني***). يعرض كمية الخرائط المتبقية للتنزيل.
+- **شعار <Translate android="true" ids="free_version_title"/>** (*الإصدار المجاني فقط*). يعرض منطقتك المجانية وزر *<Translate android="true" ids="get_unlimited_downloads"/>*. [اقرأ المزيد](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [الخرائط الإضافية](#extra-maps). يعرض بيانات الخريطة للحزمة [المخصصة](../plugins/custom.md).
 - **المناطق**. قائمة حسب القارة والمنطقة العالمية: *أفريقيا، أنتاركتيكا، آسيا، أستراليا وأوقيانوسيا، أمريكا الوسطى، أوروبا، أمريكا الشمالية، روسيا، وأمريكا الجنوبية.*
 - [الخرائط العالمية](#world-maps). قائمة بالخرائط للعالم بأكمله: *تصحيح الارتفاع العالمي (أندرويد فقط)*، *خريطة نظرة عامة على العالم*، *كل العالم (توقعات الطقس)*
@@ -135,7 +135,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - **خرائط أخرى**. خرائط لا يمكن تخصيصها للهيكل الحالي للخرائط لأنها غير مدعومة أو ستكون متاحة في إصدارات مستقبلية.
 - [تعليمات الصوت](../navigation/guidance/voice-navigation.md) (*أندرويد فقط*). حزم صوتية لنطق تعليمات الملاحة.
 - [خطوط الخريطة](../map/vector-maps.md#map-fonts-android) (*أندرويد فقط*). ملفات خط إضافية لعرض النص على الخريطة.
-- **البحث عن مدينة أو منطقة** (*أندرويد فقط*). أداة بحث سريع في أعلى تبويب التنزيلات (أيقونة عدسة مكبرة) للعثور على المدينة أو المنطقة المطلوبة.
+- **البحث عن مدينة أو منطقة**. أداة بحث سريع في تبويب التنزيلات للعثور على المدينة أو المنطقة المطلوبة.
 
 ### الخرائط العالمية {#world-maps}
 
@@ -345,7 +345,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </TabItem>
 
-<TabItem value="iOS" label="iOS">
+<TabItem value="ios" label="iOS">
 
 انتقل إلى: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates"/>*
 

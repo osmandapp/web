@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title:  الإضافات
 ---
@@ -36,7 +36,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 اذهب إلى: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> ← &#65049; ← تفعيل*
 
-![تفعيل الملحقات في أندرويد](@site/static/img/settings/plugins_enable_android.png) ![مثال على ملحق في أندرويد](@site/static/img/settings/plugin_example_android.png)
+![تفعيل الملحقات في أندرويد](@site/static/img/settings/plugins_enable_android.webp) ![مثال على ملحق في أندرويد](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -78,10 +78,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | [الطقس](../plugins/weather.md) | [طبقة الخريطة](../plugins/weather.md#display-weather-on-the-map)، [أداة مصغرة (Widget)](../plugins/weather#weather-widgets)، [شاشة](../plugins/weather.md#weather-forecast-screen) |
 | [عرض الخرائط البحرية](#nautical-map-view) | [نمط الخريطة](../plugins/nautical-charts.md#nautical-map-style)، [الملف الشخصي](../plugins/nautical-charts.md#nautical-profile)  |
 | [عرض خرائط التزلج](#ski-map-view) | [نمط الخريطة](../plugins/ski-maps.md#set-winter-and-ski-map-style)، [الملف الشخصي](../plugins/ski-maps.md#skiing-profile) |
-|[الملاحظات الصوتية/المرئية](#audiovideo-notes) 🤖  | [طبقة الخريطة](../plugins/audio-video-notes.md#show-all-on-the-map)، [قائمة السياق](../plugins/audio-video-notes.md#create-a-single-note)، [أداة مصغرة (Widget)](../plugins/audio-video-notes.md#recording-widget) |
+|[الوسائط](#media) 🤖  | [طبقة الخريطة](../plugins/audio-video-notes.md#show-all-on-the-map)، [قائمة السياق](../plugins/audio-video-notes.md#create-a-single-note)، [أداة مصغرة (Widget)](../plugins/audio-video-notes.md#recording-widget) |
 |[موقف السيارة](#parking-position) | [قائمة السياق](../plugins/parking.md#set-a-spot)، [أداة مصغرة (Widget)](../plugins/parking.md#parking-widget) |
 |[تعديل OpenStreetMap](#openstreetmap-editing)| [طبقة الخريطة](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [طبقة الخريطة](../plugins/mapillary.md#map-layer)، [قائمة السياق](../plugins/mapillary.md#map-context-menu) ، [أداة مصغرة (Widget)](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [طبقة الخريطة](../plugins/panoramax.md#map-layer) |
 |[المستشعرات الخارجية](#external-sensors) | [أداة مصغرة (Widget)](../plugins/external-sensors.md#widgets) |
 |[مقاييس المركبة](#vehicle-metrics)  | [إعدادات مخصصة](../plugins/vehicle-metrics#scanner-settings)، [أداة مصغرة (Widget)](../plugins/vehicle-metrics#widgets) |
 |[الفلك](#astronomy)  | [شاشة](../plugins/astronomy.md#star-map-screen)، [قائمة السياق](../plugins/astronomy.md#context-menu) |
@@ -106,7 +107,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![إعدادات الملحق في أندرويد 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![إعدادات الملحق في أندرويد 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![إعدادات الملحق في أندرويد 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![إعدادات الملحق في أندرويد 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -126,7 +127,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 |:------------|:-------|
 | [تسجيل الرحلة](#trip-recording) | تهيئة [أوضاع التشغيل](../plugins/trip-recording.md#required-setup-parameters) تسجيل الرحلة |
 | [الطقس](#weather) | تهيئة وحدات القياس لعرض أحداث الطقس |
-|[الملاحظات الصوتية/المرئية](#audiovideo-notes) 🤖  | حدد [تنسيق الفيديو، ومدة التخزين، إلخ.](../plugins/audio-video-notes.md#plugin-settings) |
+|[الوسائط](#media) 🤖  | حدد [تنسيق الفيديو، ومدة التخزين، إلخ.](../plugins/audio-video-notes.md#plugin-settings) |
 |[تعديل OpenStreetMap](#openstreetmap-editing)| حدد [تسجيل دخول](../plugins/osm-editing.md#settings) المستخدم |
 |  [المستشعرات الخارجية](#external-sensors) 🤖  | اتصل بالجهاز الخارجي [الإعدادات](../plugins/external-sensors.md#required-setup-parameters) |
 |  [إمكانية الوصول](#accessibility) 🤖  | تسمح لك [الإعدادات](../plugins/accessibility.md#plugin-settings) باستخدام [ميزات إمكانية الوصول في أندرويد](https://www.android.com/accessibility/) داخل OsmAnd. |
@@ -170,9 +171,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 يعرض عرض خرائط التزلج ألوان الشتاء ومسارات التزلج على المنحدرات أو عبر البلاد، بالإضافة إلى التلفريك، ومصاعد الكراسي، والمرافق والخدمات القريبة، وهو أمر مفيد للتنقل في وجهات مثل مناطق الترفيه ومنتجعات التزلج والحدائق التضاريسية.
 
-### [الملاحظات الصوتية/المرئية](./audio-video-notes.md) {#audiovideo-notes}
+### [الوسائط](./audio-video-notes.md) {#media}
 
-أنشئ ملاحظات صوتية/مرئية للرجوع إليها في المستقبل، على سبيل المثال لتذكر حدث أو مشهد أو تفاعل. تتوفر الملاحظات الصوتية/المرئية التي تم إنشاؤها من *أماكني* وكذلك على الخريطة كطبقة فردية من القصص والأفكار التي أنشأها المستخدم مرتبطة بموقع جغرافي. لنظام أندرويد فقط.
+أنشئ ملاحظات صوتية وفيديو وصور للرجوع إليها في المستقبل، على سبيل المثال لتذكر حدث أو مشهد أو تفاعل. تتوفر الملاحظات التي تم إنشاؤها من [علامة تبويب الوسائط](../personal/myplaces.md#media) في *أماكني* وكذلك على الخريطة كطبقة فردية من القصص والأفكار التي أنشأها المستخدم مرتبطة بموقع جغرافي. لنظام أندرويد فقط.  
 
 ### [موقف السيارة](./parking.md) {#parking-position}
 
@@ -185,6 +186,10 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 شاهد عروضًا على مستوى الشارع لمساراتك أو الأماكن التي تهمك، مقدمة من [Mapillary](https://www.mapillary.com/) (يلزم الاتصال بالإنترنت).
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+استكشف صورًا على مستوى الشارع من [Panoramax](https://panoramax.xyz/)، وهي منصة اتحادية للصور ذات الترخيص المفتوح، واطّلع على الأماكن التي التُقطت فيها صور بالفعل (يلزم الاتصال بالإنترنت).  
 
 ### [المستشعرات الخارجية](./external-sensors.md) {#external-sensors}
 

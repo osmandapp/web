@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title: المسارات
 sidebar_position: 11
 ---
@@ -131,6 +131,35 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 **ملاحظة:** تُنشأ بيانات الارتفاع تلقائيًا وقد تختلف قليلاً حسب البيانات المتاحة.
 
+### المسارات الفائقة {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![مقطع من مسار فائق على الخريطة أندرويد](@site/static/img/map/super_route_map_andr.webp) ![قائمة سياق المسار الفائق أندرويد](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![مقطع من مسار فائق على الخريطة iOS](@site/static/img/map/super_route_map_ios.webp) ![قائمة سياق المسار الفائق iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+بعض المسارات الطويلة، مثل *EuroVelo 11* أو *Tatranská magistrála*، هي مسارات فائقة: فهي تتكون من عدة مسارات منفصلة. ليس للمسار الفائق مسار GPX خاص به، لذلك يُفتح كـ [قائمة سياق خريطة](../../map/map-context-menu.md) عادية بدلاً من عرض مسار GPX.
+
+في قائمة سياق المسار الفائق أو أحد مقاطعه، تربط الصفوف التالية المسارات ببعضها:
+
+- **<Translate android="true" ids="route_members"/>**. المقاطع التي يتكون منها المسار الفائق. يعرض كل مقطع المسافة إليه من النقطة المفتوحة.
+- **<Translate android="true" ids="route_part_of"/>**. المسار الفائق الذي ينتمي إليه المسار المحدد.
+- **<Translate android="true" ids="multipoligon_related"/>**. مسارات أخرى مرتبطة بالمسار المحدد.
+
+انقر على مقطع لفتحه كمسار GPX، مع [معلومات المسار](#route-info-and-elevation) والإجراءات نفسها كما في أي مسار آخر. إذا لم يكن للمقطع مسار GPX في بيانات الخريطة، فستُفتح قائمة السياق العادية الخاصة به بدلاً من ذلك.
+
+
 ### حفظ كمسار {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -202,6 +231,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 للبحث، انتقل إلى قائمة *<Translate android="true" ids="search_button"/>* أو *<Translate android="true" ids="search_button,search_categories"/>* وأدخل نشاطك.
 
 انتقل إلى *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* للعثور على المسارات المطلوبة. تعرض نتائج البحث عن المسارات اسم المسار ونوع النشاط والطول والموقع والصعود/الهبوط (على Android) والمسافة إلى أقرب نقطة. 
+
+النتيجة التي تعرض طول المسار تفتح هذا المسار كمسار GPX، حتى عندما يشترك المسار في الاسم مع [مسار فائق](#super-routes).
 
 ### عوامل تصفية المسارات {#routes-filters}
 

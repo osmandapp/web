@@ -1,5 +1,5 @@
 ---
-source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
+source-hash: b51b1a5cdf74e4faf7fc1d4da9898bf7f5e51b592186c1a5a9a33df08a2cb51f
 sidebar_position: 3
 title: الإعدادات العامة
 ---
@@ -25,7 +25,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 اذهب إلى: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
-![إعدادات الملفات الشخصية العامة أندرويد](@site/static/img/personal/profiles/global_sett_1_andr.png)  ![إعدادات الملفات الشخصية العامة أندرويد](@site/static/img/personal/profiles/global_sett_2_andr.png)
+![إعدادات الملفات الشخصية العامة أندرويد](@site/static/img/personal/profiles/global_sett_1_andr.webp)  ![إعدادات الملفات الشخصية العامة أندرويد](@site/static/img/personal/profiles/global_sett_2_andr.webp)
 
 </TabItem>
 
@@ -176,6 +176,17 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 </table>
 
 
+### وضع توفير البطارية {#battery-saving-mode}
+
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,battery_saving_mode"/> (أندرويد فقط)*
+
+![وضع توفير البطارية في الإعدادات العامة](@site/static/img/personal/global-settings/battery_saving_mode_andr.webp)
+
+يحدّ **<Translate android="true" ids="battery_saving_mode"/>** الخريطة إلى 20 إطارًا في الثانية لتقليل استنزاف البطارية وسخونة الجهاز. تصبح حركة الخريطة أقل سلاسة. كما يعطّل هذا الإعداد الظهور والاختفاء التدريجي السلس لأيقونات الخريطة وتسمياتها.
+
+لا يتوفر هذا الإعداد إلا عند تحديد [الإصدار 2 (OpenGL)](#map-rendering-engine) كمحرك عرض الخريطة. على iOS، يوجد وضع توفير البطارية في إعدادات [ملحق التطوير](../plugins/development.md#troubleshooting).
+
+
 ## الخصوصية والأمان {#privacy-and-security}
 
 يسمح OsmAnd لك باختيار ما إذا كنت تريد *[مشاركة نشاطك داخل التطبيق](#analytics)* و[معرفات](#identifiers) (*أندرويد فقط*) في التطبيق، والقدرة على تحرير *[سجلك](#history)* واستخدام *[وكيل](#proxy)* (*أندرويد فقط*) من اختيارك.  
@@ -206,7 +217,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>
 
-إعداد **<Translate android="true" ids="analytics_pref_title"/>** (*أندرويد*) أو **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) يسمح لك باختيار ما إذا كنت تريد تقديم بيانات مجهولة حول *الخرائط المحملة* و*الشاشات المزارة* (*أندرويد*). على iOS، يتحكم هذا الإعداد أيضًا في ما إذا كان التطبيق يرسل معلومات عن حملة Apple Ads التي أدت إلى تثبيت التطبيق.  
+إعداد **<Translate android="true" ids="analytics_pref_title"/>** (*أندرويد*) أو **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) يسمح لك باختيار ما إذا كنت تريد تقديم بيانات مجهولة حول *الخرائط المحملة* و*الشاشات المزارة* (*أندرويد*). على iOS، يتحكم هذا الإعداد أيضًا في ما إذا كان التطبيق يرسل معلومات عن حملة Apple Ads التي أدت إلى تثبيت التطبيق (الحملة والمجموعة الإعلانية والكلمة المفتاحية، وما إذا كان التثبيت قد جاء من نقرة على إعلان) مع طلبات الرسائل داخل التطبيق وطلبات الشراء. عند تعطيل الإعداد، لا تتم قراءة هذه المعلومات ولا إرسالها.  
 
 :::note
 لا يتم جمع بيانات حول موقعك أو الأماكن التي تتصفحها على الخريطة.
@@ -225,7 +236,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - يُستخدم UUID عشوائي لتحميل الخرائط دون اتصال من خوادم OsmAnd للتحكم في الاستخدام الرشيد لموارد الخادم، وتوقع استخدام الحركة المرورية، وتقديم تقارير شهرية عامة حول تحميل الخرائط.
 - يتغير UUID كل 3 أشهر.  
 - بدءًا من إصدار OsmAnd 4.3، يمكنك تعطيل جمع بيانات المستخدم عند استخدام تطبيق OsmAnd. ثم لن يتم إرسال UUID مع أي طلب تحميل.
-- بالنسبة إلى عمليات التثبيت من Google Play، يرسل التطبيق أيضًا الحملة الإعلانية التي أدت إلى التثبيت (مصدر الحملة ووسيلتها واسمها، وما إذا كان التثبيت قد جاء من نقرة على إعلان) مع طلبات التحقق من التحديثات وطلبات الشراء. عند تعطيل إرسال UUID، لا تتم قراءة هذه المعلومات ولا إرسالها.
+- بالنسبة إلى عمليات التثبيت من Google Play، يرسل التطبيق أيضًا الحملة الإعلانية التي أدت إلى التثبيت (مصدر الحملة ووسيلتها واسمها، وما إذا كان التثبيت قد جاء من نقرة على إعلان) مع طلبات الرسائل داخل التطبيق وطلبات الشراء. عند تعطيل إرسال UUID، لا تتم قراءة هذه المعلومات ولا إرسالها.
 - يمكنك قراءة مزيد من المعلومات في [شروط الاستخدام (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier).
 
 

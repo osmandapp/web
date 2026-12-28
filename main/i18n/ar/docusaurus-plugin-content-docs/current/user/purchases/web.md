@@ -1,5 +1,5 @@
 ---
-source-hash: 7dd018034f91c3c379a76d03258772b0e506136d147238424b5ac05df4862680
+source-hash: 3dd460c0ff2cf264505fc05cca65426be37e9cb91422e0861249d1f83ffb653b
 sidebar_position: 3
 title: عمليات الشراء عبر الويب
 ---
@@ -26,8 +26,8 @@ import Translate from '@site/src/components/Translate.js';
 
 | الخطة | الوصف | ملاحظات |
 |------------|------------|------------|
-| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **خرائط+** | **عملية شراء داخل التطبيق** أو **اشتراك** يفتح الميزات المتقدمة لتطبيق OsmAnd المجاني. | يدعم **الوصول عبر المنصات** access |
-| ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | **خطة اشتراك** تفتح جميع [الميزات الاحترافية](#free-and-paid-features)، بما في ذلك CarPlay و 3D Relief. | يدعم **الوصول عبر المنصات** access |
+| ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | **عملية شراء داخل التطبيق** أو **اشتراك** يفتح الميزات المتقدمة لتطبيق OsmAnd المجاني. | يدعم **الوصول عبر المنصات** |
+| ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | **خطة اشتراك** تفتح جميع [الميزات الاحترافية](#free-and-paid-features)، بما في ذلك CarPlay و 3D Relief. | يدعم **الوصول عبر المنصات** |
 
 :::note  
 **الوصول عبر المنصات** يعني أنه يمكنك شراء OsmAnd في موقعنا أو من متجر واحد (على سبيل المثال، *App Store، Google Play، أو osmand.net*) واستخدامه على منصة أخرى عن طريق [ربط عملية الشراء بحساب OsmAnd Cloud](../personal/osmand-cloud.md#cross-platform).
@@ -95,7 +95,7 @@ import Translate from '@site/src/components/Translate.js';
    [مزيد من المعلومات هنا](../personal/osmand-cloud.md#login)
 4. لاستعادة المشتريات:  
    اذهب إلى **القائمة ← الإعدادات ← المشتريات ← استعادة المشتريات**  
-   ستؤكد الشاشة أن **خرائط+**، **Pro**، أو **Live** قد تم تفعيله.
+   ستؤكد الشاشة أن **Maps+**، **Pro**، أو **Live** قد تم تفعيله.
 
 **إذا لم تنجح عملية الاستعادة:**
 

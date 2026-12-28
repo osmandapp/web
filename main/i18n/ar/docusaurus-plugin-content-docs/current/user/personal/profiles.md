@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  الملفات الشخصية (الإعدادات)
 ---
@@ -292,7 +292,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*أندرويد فقط*) – انقر على مساحة فارغة على الخريطة لإخفاء أزرار التحكم والأدوات، مما يزيد من رؤية الخريطة.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*أندرويد فقط*) – انقر على مساحة فارغة على الخريطة لإخفاء أزرار التحكم والأدوات، مما يزيد من رؤية الخريطة. انقر على صف الإعداد لاختيار أشرطة النظام التي يتم إخفاؤها أيضًا: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>؛ متوقف افتراضيًا) و*<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>؛ مفعّل افتراضيًا). اسحب من حافة الشاشة لإظهار الأشرطة المخفية للحظة، وانقر على الخريطة مرة أخرى لإعادة كل شيء. عند إخفاء شريط الحالة على جهاز به فتحة للكاميرا، تملأ الخريطة منطقة الفتحة. تنطبق الإعدادات على الملف الشخصي الحالي، وبعد إغلاقها يمكنك تحديد *<Translate android="true" ids="apply_to_all_profiles"/>*.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*أندرويد فقط*) – تعطيل الرسوم المتحركة في وضع الملاحة لانتقالات أسرع للشاشة.
 
