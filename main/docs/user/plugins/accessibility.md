@@ -71,6 +71,7 @@ The iOS version of OsmAnd uses the system’s **built-in accessibility tools**.
 
 2. **Supported features**:
    - **Screen reader support** for map interactions.
+   - **Color palettes**. VoiceOver reads the color name, its transparency (if the color is semi-transparent), and whether the color is selected. In palettes with editable colors, the *<Translate ios="true" ids="shared_string_edit_color"/>*, *<Translate ios="true" ids="shared_string_duplicate_color"/>*, and *<Translate ios="true" ids="shared_string_delete_color"/>* options are available as VoiceOver actions.
    - **Customizable gestures** through iOS settings.
    - All standard [OsmAnd gestures](../map/interact-with-map.md#gestures) are available.
 
