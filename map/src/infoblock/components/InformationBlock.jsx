@@ -513,8 +513,9 @@ export default function InformationBlock({
                     ) : (
                         <WptDetails setOpenWptTab={setOpenWptTab} setShowInfoBlock={setShowInfoBlock} />
                     )
-                ) : openShareFileMenu ? (
+                ) : openShareFileMenu && ctx.shareFile ? (
                     <ShareFileMenu
+                        key={ctx.shareFile.mainFile.name}
                         setShowInfoBlock={setShowInfoBlock}
                         setCloseShareMenu={setCloseShareMenu}
                         returnToTrack={showTrackContextMenu}

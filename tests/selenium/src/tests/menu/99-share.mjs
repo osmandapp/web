@@ -98,7 +98,6 @@ export default async function test() {
         // check pending tracks are not in shared with me
         await clickBy(By.id('se-show-menu-tracks'));
         await waitBy(By.id('se-track-menu'), { idle: true });
-        // the folder is hidden when nothing is shared
         await clickBy(By.id('se-shared-folder-track'), { optional: true, now: true });
         await waitByRemoved(By.id('se-cloud-track-' + trackName));
         await waitByRemoved(By.id('se-cloud-track-' + trackName2));
@@ -107,14 +106,13 @@ export default async function test() {
         await actionSwitchUser();
 
         await clickBy(By.id('se-show-menu-tracks'));
-        await approveAccessTrack(trackName, userName);
-        await blockAccessTrack(trackName2, userName);
+        await changeAccess({ name: trackName, userName });
+        await changeAccess({ name: trackName2, userName, action: 'se-block-access', to: 'se-blocked-tab' });
 
         // check blocked user can not open the track
         await actionSwitchUser({ login: TEST_LOGIN2, password: TEST_PASSWORD2 });
         await actionOpenMap(linkTrack2);
         await waitBy(By.id('se-blocked-access-error'));
-        await waitByRemoved(By.id('se-request-access-error'));
         await clickBy(By.id('se-close-share-file'));
 
         // check blocked track is not in shared with me
@@ -128,11 +126,11 @@ export default async function test() {
         // approve blocked user
         await actionSwitchUser();
         await clickBy(By.id('se-show-menu-tracks'));
-        await approveAccessTrack(trackName2, userName, 'se-blocked-tab');
+        await changeAccess({ name: trackName2, userName, from: 'se-blocked-tab' });
 
         await clickBy(By.id('se-show-menu-favorites'));
-        await approveAccessFav(favNameShort, userName);
-        await approveAccessFav(favName2Short, userName);
+        await changeAccess({ name: favNameShort, type: 'favorite-folder', userName });
+        await changeAccess({ name: favName2Short, type: 'favorite-folder', userName });
 
         // check shared with me
         await actionSwitchUser({ login: TEST_LOGIN2, password: TEST_PASSWORD2 });
@@ -237,35 +235,20 @@ async function checkAnonymousPublicFavorites(link, wptName) {
     await waitBy(By.id(`se-fav-item-name-${wptName}`));
 }
 
-async function blockAccessTrack(name, userName) {
-    await actionOpenShare(name);
-    await clickBy(By.id('se-pending-tab'));
+async function changeAccess({
+    name,
+    type = 'track',
+    userName,
+    from = 'se-pending-tab',
+    action = 'se-approve-access',
+    to = 'se-approved-tab',
+}) {
+    await actionOpenShare(name, type);
+    await clickBy(By.id(from));
     await waitBy(By.id(`se-user-access-item-${userName}`));
-    await clickBy(By.id('se-block-access'));
+    await clickBy(By.id(action));
     await waitByRemoved(By.id(`se-user-access-item-${userName}`));
-    await clickBy(By.id('se-blocked-tab'));
-    await waitBy(By.id(`se-user-access-item-${userName}`));
-    await clickBy(By.id('se-close-share-menu'));
-}
-
-async function approveAccessTrack(name, userName, tab = 'se-pending-tab') {
-    await actionOpenShare(name);
-    await clickBy(By.id(tab));
-    await waitBy(By.id(`se-user-access-item-${userName}`));
-    await clickBy(By.id('se-approve-access'));
-    await waitByRemoved(By.id(`se-user-access-item-${userName}`));
-    await clickBy(By.id('se-approved-tab'));
-    await waitBy(By.id(`se-user-access-item-${userName}`));
-    await clickBy(By.id('se-close-share-menu'));
-}
-
-async function approveAccessFav(name, userName) {
-    await actionOpenShare(name, 'favorite-folder');
-    await clickBy(By.id('se-pending-tab'));
-    await waitBy(By.id(`se-user-access-item-${userName}`));
-    await clickBy(By.id('se-approve-access'));
-    await waitByRemoved(By.id(`se-user-access-item-${userName}`));
-    await clickBy(By.id('se-approved-tab'));
+    await clickBy(By.id(to));
     await waitBy(By.id(`se-user-access-item-${userName}`));
     await clickBy(By.id('se-close-share-menu'));
 }

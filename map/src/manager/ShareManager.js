@@ -1,11 +1,14 @@
-import { apiGet, apiPost } from '../util/HttpApi';
+import { abortApiRequest, apiGet, apiPost } from '../util/HttpApi';
 import { quickNaNfix } from '../util/Utils';
 import { FILE_WAS_DELETED } from './GlobalManager';
-import { getShare } from './track/TracksManager';
+import { getShare, isSameTrack } from './track/TracksManager';
+
+const SHARE_FILE_INFO_ABORT_KEY = 'share-file-info';
 
 export async function getShareFileInfo({ file, ctx }) {
     //get share file info only if file is shared
     if (!getShare(file, ctx)) {
+        abortApiRequest(SHARE_FILE_INFO_ABORT_KEY);
         ctx.setShareFile({
             mainFile: file,
             sharedObj: null,
@@ -13,6 +16,7 @@ export async function getShareFileInfo({ file, ctx }) {
         return;
     }
     const res = await apiGet(`${process.env.REACT_APP_USER_API_SITE}/share/get-share-file-info`, {
+        abortControllerKey: SHARE_FILE_INFO_ABORT_KEY,
         params: {
             fileName: file.name,
             fileType: file.type,
@@ -71,25 +75,22 @@ export async function updateRequests(list, fileId) {
 }
 
 export async function updateUserRequests(ctx) {
-    if (ctx.updatedRequestList.length > 0) {
-        const updatedFile = await updateRequests(ctx.updatedRequestList, ctx.shareFile?.sharedObj?.file.id);
+    const { updatedRequestList } = ctx;
+    const fileIds = new Set(updatedRequestList.map((request) => request.fileId));
+    for (const fileId of fileIds) {
+        const requests = updatedRequestList.filter((request) => request.fileId === fileId);
+        const updatedFile = await updateRequests(requests, fileId);
         if (updatedFile) {
-            ctx.setUpdatedRequestList([]);
-            ctx.setShareFile((prev) => {
-                if (prev?.sharedObj?.file?.id !== updatedFile.id) {
-                    return prev;
-                }
-
-                return {
-                    ...prev,
-                    sharedObj: {
-                        ...prev.sharedObj,
-                        file: updatedFile,
-                    },
-                };
-            });
+            ctx.setUpdatedRequestList((prev) => prev.filter((request) => !requests.includes(request)));
+            ctx.setShareFile((prev) =>
+                prev?.sharedObj?.file?.id === updatedFile.id ? withSharedFile(prev, updatedFile) : prev
+            );
         }
     }
+}
+
+function withSharedFile(shareFile, file) {
+    return { ...shareFile, sharedObj: { ...shareFile.sharedObj, file } };
 }
 
 export async function changeShareTypeFile({ file, shareType, ctx }) {
@@ -102,23 +103,15 @@ export async function changeShareTypeFile({ file, shareType, ctx }) {
         },
     });
     if (res.ok) {
+        ctx.setShareFilesCache((prev) => ({ ...prev, [file.id]: shareType }));
         const text = await res.text();
         try {
             const updatedFile = JSON.parse(quickNaNfix(text));
-            ctx.setShareFile((prev) => ({
-                ...prev,
-                sharedObj: {
-                    ...prev.sharedObj,
-                    file: updatedFile,
-                },
-            }));
+            ctx.setShareFile((prev) => (isSameTrack(prev?.mainFile, file) ? withSharedFile(prev, updatedFile) : prev));
         } catch (error) {
             const textLower = text.toLowerCase();
             if (textLower === FILE_WAS_DELETED) {
-                ctx.setShareFile({
-                    mainFile: file,
-                    sharedObj: null,
-                });
+                ctx.setShareFile((prev) => (isSameTrack(prev?.mainFile, file) ? { ...prev, sharedObj: null } : prev));
             } else {
                 console.log('Error parsing share file:', text);
             }

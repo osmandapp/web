@@ -80,6 +80,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
     useEffect(() => {
         if (ctx.shareFile && !ctx.shareFile.sharedObj) {
             // private file without users
+            setUserGroups({});
             return;
         }
         if (ctx.shareFile?.sharedObj?.file?.accessRecords) {

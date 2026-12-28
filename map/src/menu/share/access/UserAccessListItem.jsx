@@ -66,7 +66,8 @@ export default function UserAccessListItem({
     }
 
     function approveRequest() {
-        if (!user) {
+        const fileId = ctx.shareFile?.sharedObj?.file?.id;
+        if (!user || !fileId) {
             return;
         }
         userList.splice(userList.indexOf(user), 1);
@@ -74,13 +75,15 @@ export default function UserAccessListItem({
             ...prev,
             {
                 id: user.id,
+                fileId,
                 type: APPROVED_ACCESS_TYPE,
             },
         ]);
     }
 
     function blockRequest() {
-        if (!user) {
+        const fileId = ctx.shareFile?.sharedObj?.file?.id;
+        if (!user || !fileId) {
             return;
         }
         userList.splice(userList.indexOf(user), 1);
@@ -91,6 +94,7 @@ export default function UserAccessListItem({
             ...prev,
             {
                 id: user.id,
+                fileId,
                 type: BLOCKED_ACCESS_TYPE,
             },
         ]);
