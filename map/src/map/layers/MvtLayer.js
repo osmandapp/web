@@ -21,6 +21,7 @@ import { MENU_INFO_OPEN_SIZE, POI_LAYER_ID } from '../../manager/GlobalManager';
 import { isTravelSearchOn } from './TravelLayer';
 import { isTrackEditorPicksPoint } from './LocalClientTrackLayer';
 import { createMvtObject, pickClickableFeatures } from '../util/MvtObjectSelection';
+import { isContextMenuEvent } from '../util/LayerUtils';
 import {
     getMvtDataTileUrl,
     getMvtTileStats,
@@ -306,12 +307,13 @@ export default function MvtLayer({ config }) {
             }
         };
 
-        const isMapClickTaken = () => isTravelSearchOn(map) || isTrackEditorPicksPoint(map);
+        const isMapClickTaken = (mouseEvent) =>
+            isTravelSearchOn(map) || isTrackEditorPicksPoint(map) || isContextMenuEvent(mouseEvent);
 
         // DOM listener runs after Leaflet map handlers; its inline pointer wins over the crosshair cursor classes
         const handleMouseMove = (mouseEvent) => {
             const container = map.getContainer();
-            if (!isMapClickTaken() && getClickableFeatures(mouseEvent).length > 0) {
+            if (!isMapClickTaken(mouseEvent) && getClickableFeatures(mouseEvent).length > 0) {
                 container.style.cursor = POINTER_CURSOR;
             } else {
                 resetPointerCursor(container);
@@ -319,7 +321,7 @@ export default function MvtLayer({ config }) {
         };
 
         const handleMapClick = (event) => {
-            if (isMapClickTaken()) {
+            if (isMapClickTaken(event.originalEvent)) {
                 return;
             }
             const features = getClickableFeatures(event.originalEvent);

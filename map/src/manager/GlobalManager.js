@@ -17,6 +17,8 @@ export const POI_LAYER_ID = 'poi-layer';
 export const SEARCH_LAYER_ID = 'search-layer';
 export const EXPLORE_LAYER_ID = 'explore-layer';
 
+export const CONTEXT_MENU_ID = 'se-context-menu';
+
 export const GPX = 'GPX';
 export const FAVOURITES = 'FAVOURITES';
 
