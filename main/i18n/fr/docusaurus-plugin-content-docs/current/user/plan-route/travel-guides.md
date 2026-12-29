@@ -352,7 +352,7 @@ Dans certains cas, l'*[onglet Favoris](#explore-and-bookmark)* d'OsmAnd vous inv
 
 ![Téléchargement Wikipédia pour les guides de voyage](@site/static/img/guides/travel_guides_wikipedia_download.png)
 
-:::info NOTE
+:::info REMARQUE
 Le [plugin Wikipédia](../plugins/wikipedia.md) est une [fonctionnalité payante](../purchases/index.md) de l'application OsmAnd.
 :::
 

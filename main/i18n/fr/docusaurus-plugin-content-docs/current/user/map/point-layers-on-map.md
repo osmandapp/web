@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  Points sur la carte
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Aperçu {#overview}
 
-La carte peut afficher des points tels que les [Favoris](#favorites), les [Points d'intérêt](#points-of-interest-pois), les [Marqueurs](#markers), [Wikipédia](#-wikipedia), les [Résultats de recherche](#search-results-poi), les [Notes audio et vidéo](#-audio--video-points-android) et les [Modifications OSM](#-osm-edit-points).
+La carte peut afficher des points tels que les [Favoris](#favorites), les [Points d'intérêt](#points-of-interest-pois), les [Marqueurs](#markers), [Wikipédia](#-wikipedia), les [Résultats de recherche](#search-results-poi), les [Notes média](#-media-points-android) et les [Modifications OSM](#-osm-edit-points).
 
 
 ## Favoris {#favorites}
@@ -108,6 +108,8 @@ Des informations détaillées sur un point d'intérêt peuvent être trouvées d
 Vous pouvez sélectionner un ou plusieurs types de POI OsmAnd standard, ou créer votre propre [filtre de POI](../search/search-poi.md) et le sélectionner pour afficher les POI sur la carte.
 
 **Android**. Appuyez sur le bouton en bas à gauche pour basculer entre la sélection d'un ou de plusieurs points d'intérêt.
+
+**iOS**. Appuyez sur une catégorie pour l'afficher sur la carte. Vous pouvez sélectionner plusieurs catégories, et elles sont déplacées vers le groupe *<Translate ios="true" ids="shared_string_visible_on_map"/>* en haut de la liste. Appuyez à nouveau sur une catégorie sélectionnée pour la masquer, ou appuyez sur *<Translate ios="true" ids="shared_string_clear_all"/>* pour toutes les masquer. Pour trouver un type de POI, saisissez son nom dans le champ de recherche.
 
 
 ### POI du style de carte {#map-style-poi}
@@ -212,6 +214,12 @@ L'[imagerie au niveau de la rue (Mapillary)](../plugins/mapillary.md) est affich
 
 Nécessite le [plugin Mapillary](../plugins/mapillary.md).
 
+Sur Android, l'imagerie au niveau de la rue de [Panoramax](../plugins/panoramax.md) est affichée sous forme de lignes violettes et de points photo. Vous pouvez [filtrer](../plugins/panoramax.md#data-filtering) les photos par contributeur, date ou type. Pour ouvrir une photo, appuyez sur un point photo.
+
+Allez à : *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+Nécessite le [plugin Panoramax](../plugins/panoramax.md).
+
 
 ## * Point de stationnement {#-parking-point}
 
@@ -249,13 +257,13 @@ OsmAnd a des points d'intérêt spéciaux marqués d'un logo "W" et liés à des
 [En savoir plus](../plugins/wikipedia.md) sur la façon de télécharger et d'utiliser la fonctionnalité Wikipédia dans OsmAnd.
 
 
-## * Points audio / vidéo (Android) {#-audio--video-points-android}
+## * Points média (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Allez à : *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Allez à : *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![POI AV](@site/static/img/map/av_poi.png)
 
@@ -263,9 +271,9 @@ Allez à : *<Translate android="true" ids="shared_string_menu,configure_map,laye
 
 </Tabs>
 
-Les notes audio/vidéo sont des points avec des données audio, photo et vidéo sur la carte créées par les utilisateurs.  
+Les points média sont des notes audio, vidéo et photo créées par les utilisateurs et affichées sur la carte.  
 
-Nécessite le [plugin Notes audio/vidéo](../plugins/audio-video-notes.md).
+Nécessite le [plugin Médias](../plugins/audio-video-notes.md).
 
 
 ## * Points de modification OSM {#-osm-edit-points}
@@ -332,7 +340,7 @@ Les [points d'intérêt (POI)](#points-of-interest-pois) sont des lieux d'un int
 
 Les [points favoris](#favorites) sont des lieux que les utilisateurs trouvent particulièrement importants ou intéressants et qu'ils enregistrent dans leur liste de lieux favoris. Les lieux peuvent inclure n'importe quel emplacement que vous pourriez vouloir retrouver et auquel vous pourriez vouloir retourner plus tard.
 
-Les [notes audio/vidéo](#-audio--video-points-android). Au format GPX, vous pouvez enregistrer des enregistrements audio et vidéo en tant que points de cheminement. Cela vous permet d'associer des fichiers multimédias à des emplacements spécifiques sur la carte ou l'itinéraire.  
+Les [notes média](#-media-points-android). Au format GPX, vous pouvez enregistrer des enregistrements audio et vidéo en tant que points de cheminement. Cela vous permet d'associer des fichiers multimédias à des emplacements spécifiques sur la carte ou l'itinéraire.  
 
 Tous ces types de points peuvent être enregistrés au format GPX pour vous fournir des informations de localisation et vous aider dans la navigation et la planification d'itinéraires. Ils servent à des fins différentes, mais l'idée générale est de stocker et de transmettre des informations géographiques afin que vous puissiez les utiliser dans leurs tâches de navigation.
 

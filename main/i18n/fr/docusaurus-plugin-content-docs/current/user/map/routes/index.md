@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title:  Itinéraires
 sidebar_position: 11
 ---
@@ -132,6 +132,35 @@ Vous pouvez également ouvrir l'onglet *Trace* et passer à la vue *Altitude* po
 
 **Remarque :** Les données d'altitude sont générées automatiquement et peuvent légèrement varier selon les données disponibles.
 
+### Super-itinéraires {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Tronçon d'un super-itinéraire sur la carte Android](@site/static/img/map/super_route_map_andr.webp) ![Menu contextuel d'un super-itinéraire Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Tronçon d'un super-itinéraire sur la carte iOS](@site/static/img/map/super_route_map_ios.webp) ![Menu contextuel d'un super-itinéraire iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Certains longs itinéraires, comme *EuroVelo 11* ou *Tatranská magistrála*, sont des super-itinéraires : ils sont composés de plusieurs itinéraires distincts. Un super-itinéraire n'a pas de trace propre ; il s'ouvre donc comme un [menu contextuel de la carte](../../map/map-context-menu.md) ordinaire au lieu d'une vue de trace.
+
+Dans le menu contextuel d'un super-itinéraire ou de l'un de ses tronçons, les lignes suivantes relient les itinéraires entre eux :
+
+- **<Translate android="true" ids="route_members"/>**. Les tronçons qui composent le super-itinéraire. Chaque tronçon indique la distance qui le sépare du point ouvert.
+- **<Translate android="true" ids="route_part_of"/>**. Le super-itinéraire auquel appartient l'itinéraire sélectionné.
+- **<Translate android="true" ids="multipoligon_related"/>**. Les autres itinéraires liés à celui sélectionné.
+
+Appuyez sur un tronçon pour l'ouvrir en tant que trace, avec les mêmes [infos sur l'itinéraire](#route-info-and-elevation) et les mêmes actions que pour tout autre itinéraire. Si un tronçon n'a pas de trace dans les données cartographiques, son menu contextuel ordinaire s'ouvre à la place.
+
+
 ### Enregistrer comme une trace {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -203,6 +232,8 @@ Recherchez des itinéraires à l'aide de la [fonction Recherche](../../search/in
 Pour rechercher, allez dans le menu *<Translate android="true" ids="search_button"/>* ou *<Translate android="true" ids="search_button,search_categories"/>* et saisissez votre activité.
 
 Naviguez vers *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* pour trouver les itinéraires souhaités. Les résultats de recherche d'itinéraires affichent le nom de l'itinéraire, le type d'activité, la longueur, la localisation, la montée/descente (sur Android) et la distance jusqu'au point le plus proche. 
+
+Un résultat qui affiche la longueur d'un itinéraire ouvre cet itinéraire en tant que trace, même lorsque l'itinéraire porte le même nom qu'un [super-itinéraire](#super-routes).
 
 ### Filtres d'itinéraires {#routes-filters}
 

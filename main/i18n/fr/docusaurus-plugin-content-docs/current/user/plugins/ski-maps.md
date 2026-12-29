@@ -76,7 +76,7 @@ Le style de carte Hiver et ski met en évidence les pistes, les itinéraires de 
 2. Ouvrez [Configurer la carte](../map/configure-map-menu.md).  
 3. Faites défiler jusqu'à Style de carte/Type de carte, ouvrez-le et cochez **Hiver et ski**.
 
-:::tip configurations
+:::tip Configurations
 Le profil Ski est conçu pour être utilisé en combinaison avec les styles Hiver et ski. Cependant, le type de navigation pour chaque profil spécifique peut être modifié et défini individuellement, de sorte que la configuration finale du profil, du style de carte et de la navigation dépend entièrement de vos paramètres.
 :::
 
@@ -111,7 +111,7 @@ Si vous préférez supprimer les pistes et les couleurs d'hiver de la carte, ou 
 - Désactivez le [plugin Vue Carte des pistes de ski](../plugins/index.md#enable--disable).
 
 
-:::info uninstall plugin
+:::info Désinstaller le plugin
 Le plugin Vue Carte des pistes de ski est une application distincte, et la désactivation de son affichage ne le supprime pas. Si vous devez le désinstaller, allez dans les paramètres d'Android en utilisant *Ouvrir les paramètres* dans le menu du plugin.  
 :::
 
@@ -150,7 +150,7 @@ En lisant la carte, vous pouvez découvrir les détails qui sont importants pour
 Les options décrites ici sont disponibles dans la [navigation à ski](../navigation/setup/route-navigation.md). La **navigation à ski** définit les options d'itinéraire individuelles, qui ne s'appliquent qu'au ski.
 
 
-:::info rendering style
+:::info Style de rendu
 La carte de ski d'OsmAnd est construite comme l'un des styles de rendu, qui détermine quels objets afficher sur la carte et leur apparence. Tous les styles de rendu sont décrits dans le fichier [Rendering.xml](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/skimap.render.xml). Pour les règles qui définissent la structure interne du fichier XML, consultez la [documentation sur le rendu](../../technical/osmand-file-formats/osmand-rendering-style.md).
 :::
 
@@ -167,7 +167,7 @@ La carte de ski d'OsmAnd est construite comme l'un des styles de rendu, qui dét
 
 La difficulté des traces est généralement indiquée par des couleurs spécifiques. Les couleurs peuvent être différentes selon les pays et les stations. Vous trouverez ci-dessous quelques indications pratiques.
 
-:::tip guidance
+:::tip Conseils
 Pour des indications plus spécifiques pour chaque type de difficulté de piste, consultez la [référence de difficulté des pistes OSM](https://wiki.openstreetmap.org/wiki/Key:piste:difficulty) ou toute autre source qui prend également en compte les pentes, les obstacles et les dangers. Dans le style de carte Hiver et ski, certains dangers cartographiés (par exemple, les zones sujettes aux avalanches étiquetées comme hazard=avalanche) peuvent être affichés comme POI de danger sur la carte et doivent être pris en compte avec la difficulté de la piste. 
 :::
 

@@ -1,5 +1,5 @@
 ---
-source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
+source-hash: a6cd3dbcbd312d43d13d99d876349a26864ac70f12cc789f0364cfba67d67459
 sidebar_position: 3
 title: Menu contextuel de la carte
 ---
@@ -152,7 +152,7 @@ De plus, le panneau peut inclure des [Détails OpenStreetMap](https://wiki.opens
 
 - [Site web](https://wiki.openstreetmap.org/wiki/Key:website)
 - [Numéro de téléphone](https://wiki.openstreetmap.org/wiki/Key:contact) — les numéros qui comportent un [indicatif de pays](https://wiki.openstreetmap.org/wiki/Key:phone) sont séparés en groupes de chiffres pour faciliter la lecture, par exemple `+33 6 12 34 56 78`. Lorsque vous appelez ou copiez un numéro, OsmAnd utilise la valeur enregistrée dans [OpenStreetMap](https://www.openstreetmap.org/).
-- [Heures d'ouverture](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — affichées dans la langue de l'application, avec les jours de la semaine, les mois, les jours fériés et les vacances scolaires. Les jours où le lieu est fermé sont marqués comme *fermé*. Si OpenStreetMap contient la date de dernière vérification des heures d'ouverture ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), appuyez sur la ligne pour la développer. La mention *<Translate android="true" ids="poi_check_date"/>* est affichée sous les heures, au format de date court de la langue de l'application.
+- [Heures d'ouverture](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — affichées dans la langue de l'application, avec les jours de la semaine, les mois, les jours fériés et les vacances scolaires. Les jours où le lieu est fermé sont marqués comme *fermé*. Si OpenStreetMap contient la date de dernière vérification des heures d'ouverture ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), appuyez sur la ligne pour la développer. La mention *<Translate android="true" ids="poi_check_date"/>* est affichée sous les heures, au format de date court de la langue de l'application (Android) ou des réglages régionaux de l'appareil (iOS).
 - **<Translate android="true" ids="poi_xmas_opening_hours"/>** — les heures d'ouverture d'un événement de Noël, tel qu'un marché de Noël, avec la période de l'événement sur la ligne suivante. Si les heures ne peuvent pas être entièrement reconnues, elles sont affichées telles qu'elles sont enregistrées dans OpenStreetMap. Ces heures n'affectent pas le statut ouvert ou fermé du lieu.
 - [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — la date de dernière vérification des données de l'objet dans OpenStreetMap.
 - [Frais](https://wiki.openstreetmap.org/wiki/Key:fee)
@@ -185,7 +185,7 @@ Au-delà des champs listés ci-dessus, OsmAnd peut également afficher des infor
 
 Cette partie contient un extrait de la description d'un [article Wikipedia](../plugins/wikipedia.md#wikipedia-article), d'un [Favori](../personal/favorites.md) ou d'un point de cheminement. En appuyant, vous pouvez ouvrir la description complète.
 
-Si le lieu sélectionné possède un article Wikipedia, un aperçu court est affiché dans cette section. Lorsque l'article complet n'est pas disponible hors ligne, le bouton *Lire sur Wikipedia* apparaît. En l'appuyant, une boîte de dialogue s'ouvre avec des options en fonction de l'accès de l'utilisateur : les utilisateurs avec un abonnement payant peuvent télécharger les données régionales Wikipedia ou ouvrir l'article dans un navigateur, tandis que les utilisateurs gratuits peuvent ouvrir l'article en ligne ou passer à l'écran qui propose un accès hors ligne.
+Si le lieu sélectionné possède un article Wikipedia, un aperçu court est affiché dans cette section. Lorsque l'article complet n'est pas disponible hors ligne, le bouton *Lire sur Wikipedia* apparaît. En l'appuyant, une boîte de dialogue s'ouvre avec des options en fonction de l'accès de l'utilisateur : les utilisateurs avec un abonnement payant peuvent télécharger les données régionales Wikipedia ou ouvrir l'article dans un navigateur, tandis que les utilisateurs gratuits peuvent ouvrir l'article en ligne ou passer à l'écran qui propose un accès hors ligne. Sur Android, si le lieu possède également sa propre description dans OpenStreetMap, elle est affichée sous l'article Wikipedia. Une description courte est affichée en entier, et le bouton *<Translate android="true" ids="context_menu_read_full"/>* n'apparaît que lorsque le texte ne tient pas. Appuyez longuement sur la description pour copier son texte.
 
 
 
@@ -266,7 +266,7 @@ La fonction **Dans la zone** répertorie les **zones** dans lesquelles un objet 
 
 |Format des coordonnées| |
 |:------|:------|
-| <ul><li>DDD.DDDDD (Degrés décimaux simples)</li><li>DDD.DDDDD (N/S, E/O virgule)</li><li>DDD MM.MMM</li><li> DDD MM SS.S</li><li>[UTM Standard](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)</li><li>[Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code)</li><li>[MGRS](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)</li><li>[Grille suisse CH1903 et CH1903+](https://en.wikipedia.org/wiki/Swiss_coordinate_system)</li><li>[Maidenhead](https://en.wikipedia.org/wiki/Maidenhead_Locator_System)</li><li>[Formats EPSG](../search/search-coordinates.md#customize-coordinate-format)</li><li>[Lien Web OsmAnd](https://osmand.net/map)</li><li>[Lien Web OpenStreetMap](../map/map-context-menu.md#openstreetmap-link)</li></ul> | ![Coordinates](@site/static/img/map/map_context_menu_Coordinates.png) |
+| <ul><li>DDD.DDDDD (Degrés décimaux simples)</li><li>DDD.DDDDD (N/S, E/O virgule)</li><li>DDD MM.MMM</li><li> DDD MM SS.S</li><li>[UTM Standard](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system)</li><li>[Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code)</li><li>[MGRS](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)</li><li>[Grille suisse CH1903 et CH1903+](https://en.wikipedia.org/wiki/Swiss_coordinate_system)</li><li>[Maidenhead](https://en.wikipedia.org/wiki/Maidenhead_Locator_System)</li><li>[Formats EPSG](../search/search-coordinates.md#customize-coordinate-format)</li><li>[Lien Web OsmAnd](https://osmand.net/map)</li><li>[Lien Web OpenStreetMap](../map/map-context-menu.md#openstreetmap-link)</li></ul> | ![Coordonnées](@site/static/img/map/map_context_menu_Coordinates.png) |
 
 Dans le menu contextuel, vous pouvez trouver les [coordonnées géographiques](../search/search-coordinates.md#coordinate-format) d'un point dans les formats de la [liste des formats de coordonnées](../search/search-coordinates.md#customize-coordinate-format) du profil, avec le format principal en premier, ainsi que des liens partageables OsmAnd et [OpenStreetMap](../map/map-context-menu.md#openstreetmap-link) (cette dernière option n'est disponible que si le [plugin d'édition OpenStreetMap](../plugins/osm-editing.md) est activé). Si vous développez la section des coordonnées et que vous appuyez longuement sur une ligne de la liste, ses valeurs seront automatiquement copiées dans le presse-papiers (**Android**) ou l'option *Copier* deviendra disponible dans le message contextuel (**iOS**).  
 
@@ -407,7 +407,7 @@ Le lien OpenStreetMap fournit un lien direct vers l'objet OpenStreetMap où vous
 
 </Tabs>
 
-Lorsque vous appuyez sur un Lieu populaire sur la carte, la section **Photos en ligne** du *menu contextuel des POI* affiche des aperçus d'images provenant de [Wikipedia](https://www.wikipedia.org/) et de [Wikimedia Commons](https://www.wikimedia.org/). Si un POI a une image [Mapillary](../plugins/mapillary.md) liée dans OpenStreetMap (la balise `mapillary`), cette image est affichée en premier dans la section **Photos en ligne**. Le plugin Mapillary n'a pas besoin d'être activé.
+Lorsque vous appuyez sur un Lieu populaire sur la carte, la section **Photos en ligne** du *menu contextuel des POI* affiche des aperçus d'images provenant de [Wikipedia](https://www.wikipedia.org/) et de [Wikimedia Commons](https://www.wikimedia.org/). Si un POI a une image [Mapillary](../plugins/mapillary.md) liée dans OpenStreetMap (la balise `mapillary`), cette image est affichée en premier dans la section **Photos en ligne**. Le plugin Mapillary n'a pas besoin d'être activé. Sur Android, les photos liées avec la balise [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) viennent ensuite, avant les photos Wikimedia. Le [plugin Panoramax](../plugins/panoramax.md) n'a pas non plus besoin d'être activé.
 
 Appuyer sur une photo ouvre la vue **Galerie**, où vous pouvez :
 
@@ -448,6 +448,10 @@ Vous pouvez :
 - Appuyez sur le bouton **Ajouter des photos** pour contribuer avec vos propres photos à la plateforme Mapillary.
 
 > *Apprenez-en plus sur la manière d'activer et d'utiliser cette fonctionnalité dans le [guide du plugin Mapillary](../plugins/mapillary.md).*
+
+Sur Android, vous pouvez également afficher l'imagerie au niveau de la rue de [Panoramax](https://panoramax.xyz/), une plateforme de photos sous licence libre. Ses séquences de photos apparaissent sur la carte sous forme de couche séparée, et un appui sur un point photo ouvre la photo au-dessus de la carte.
+
+> *Apprenez-en plus dans le [guide du plugin Panoramax](../plugins/panoramax.md).*
 
 
 ### * Note audio/vidéo {#-audiovideo-note}
@@ -892,16 +896,16 @@ Si vous utilisez le *mode hors ligne* pour ajouter / modifier un POI ou une note
 <InfoAndroidOnly />
 
 :::note
-Pour enregistrer des notes audio/vidéo, activez le [**plugin Notes audio/vidéo**](../plugins/audio-video-notes.md) d'OsmAnd.
+Pour enregistrer des notes audio/vidéo, activez le [**plugin Médias**](../plugins/audio-video-notes.md) d'OsmAnd.
 :::
 
 ![Action Audio-Vidéo Android](@site/static/img/map/action_av_note_android.png)
 
 Enregistre ou prend une note multimédia à un point sélectionné sur la carte.
 
-- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - crée une [note audio](../map/point-layers-on-map.md#-audio--video-points-android) sur le point sélectionné (crée un nouveau point sur la couche avec une icône audio).
-- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - crée une [note vidéo](../map/point-layers-on-map.md#-audio--video-points-android) sur le point sélectionné (crée un nouveau point sur la couche avec une icône vidéo).
-- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - crée un [point photo](../map/point-layers-on-map.md#-audio--video-points-android) sur la carte.
+- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - crée une [note audio](../map/point-layers-on-map.md#-media-points-android) sur le point sélectionné (crée un nouveau point sur la couche avec une icône audio).
+- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - crée une [note vidéo](../map/point-layers-on-map.md#-media-points-android) sur le point sélectionné (crée un nouveau point sur la couche avec une icône vidéo).
+- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - crée un [point photo](../map/point-layers-on-map.md#-media-points-android) sur la carte.
 
 
 ## Personnaliser {#customize}

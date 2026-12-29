@@ -1,5 +1,5 @@
 ---
-source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
+source-hash: 510f93e06d6ab11973aa140ebc913985289cb17222d781b3246763be07d21bf9
 sidebar_position: 4
 title:  Configurer la carte
 ---
@@ -23,7 +23,8 @@ Le menu **Configurer la carte** est un élément important du *Menu principal* d
 
 Section **Afficher** :  
 
-![Configurer la carte android](@site/static/img/map/configure_map_show1_new_andr.png)  ![Configurer la carte android](@site/static/img/map/configure_map_show2_new_andr.png)  
+![Configurer la carte android](@site/static/img/map/configure_map_show1_new_andr.png)  
+![Configurer la carte android](@site/static/img/map/configure_map_show2_new_andr.webp)  
 
 Section **Topographie** :  
 
@@ -99,6 +100,7 @@ Le menu **<Translate android="true" ids="configure_map"/>** est divisé en deux 
    - [Transport](../map/vector-maps.md#transport) - affiche les arrêts de transport en commun.
    - [Traces](../map/tracks/index.md) - affiche les traces importées, planifiées ou enregistrées sur la carte.
    - [Images au niveau de la rue](../plugins/mapillary.md#map-layer) - affiche les points avec des images disponibles au niveau de la rue.
+   - [Panoramax](../plugins/panoramax.md#map-layer) - affiche sur la carte l'imagerie au niveau de la rue de Panoramax (Android uniquement).
    - [Guides de voyage](../plan-route/travel-guides.md) - affiche les guides de voyage sur la carte.
    - [Lieux populaires](../map/popular_places.md) - met en évidence les lieux populaires en se basant sur les articles Wikipedia et les affiche sur la carte.
    - [Édition OSM](../plugins/osm-editing.md#osm-editing-layer) - affiche les modifications OpenStreetMap, les notes et les couches d'aide liées à la cartographie.

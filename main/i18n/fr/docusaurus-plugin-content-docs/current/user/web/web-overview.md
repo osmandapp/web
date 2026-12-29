@@ -1,5 +1,5 @@
 ---
-source-hash: 1176bc70f0db3fedccaa5992751e310f41f9966db20541d5d42567f84fffd660
+source-hash: 66ff3ca9baff5df8c309c17dc828d896145c55452c6057b4ab0492ba928ec74a
 sidebar_position: 1
 sidebar_label: Introduction
 title: Introduction au Planificateur Web
@@ -57,7 +57,7 @@ Le Portail de Carte Web prend en charge plusieurs niveaux d'accès : sans connex
 | [Superpositions météo](./web-weather.md) | Sans connexion |
 | [Paramètres](./web-map.md#settings) | Sans connexion |
 | [Menu Configurer la carte](./web-map.md#configure-map-menu) ([POI](./web-map.md#poi-overlay), [Favoris](./web-map.md#favorites), [Traces](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) ou [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [Menu Configurer la carte](./web-map.md#configure-map-menu) ([Terrain](./web-map.md#terrain))| [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menu Configurer la carte](./web-map.md#configure-map-menu) ([Courbes de niveau](./web-map.md#contour-lines), [Terrain](./web-map.md#terrain))| [Maps+ ou OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Synchronisation OsmAnd Cloud](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) ou [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Recherche web, lieux populaires](./web-search.md) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) ou [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Dossiers de traces et couche](./web-tracks.md) | [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |

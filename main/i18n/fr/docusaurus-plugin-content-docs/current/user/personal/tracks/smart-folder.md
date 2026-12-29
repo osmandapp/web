@@ -164,7 +164,7 @@ Le **Dossier intelligent** nouvellement créé mettra automatiquement à jour so
 
 <TabItem value="android" label="Android">
 
-![My places Managing Smart Folders Android](@site/static/img/personal/tracks/smart_folder_1_andr.png) ![My places Managing Smart Folders Android](@site/static/img/personal/tracks/smart_folder_2_andr.png)
+![Mes lieux, gestion des dossiers intelligents Android](@site/static/img/personal/tracks/smart_folder_1_andr.png) ![Mes lieux, gestion des dossiers intelligents Android](@site/static/img/personal/tracks/smart_folder_2_andr.png)
 
 Le **Dossier intelligent** est affiché avec une icône unique dans la liste des dossiers de l'onglet Traces. Pour gérer le dossier, appuyez sur le *menu à trois points* à côté de celui-ci pour accéder aux actions disponibles :
 
@@ -195,7 +195,7 @@ Une fois qu'un paramètre de regroupement est sélectionné, les traces sont aff
 
 <TabItem value="ios" label="iOS">
 
-![My places Managing Smart Folders iOS](@site/static/img/personal/tracks/smart_folder_new_ios.png) ![My places Managing Smart Foldersn iOS](@site/static/img/personal/tracks/smart_folder_new1_ios.png)
+![Mes lieux, gestion des dossiers intelligents iOS](@site/static/img/personal/tracks/smart_folder_new_ios.png) ![Mes lieux, gestion des dossiers intelligents iOS](@site/static/img/personal/tracks/smart_folder_new1_ios.png)
 
 Le **Dossier intelligent** est affiché avec une icône unique dans la liste des dossiers de l'onglet Traces. Pour gérer le dossier, effectuez un *appui long* sur le nom du dossier pour accéder aux actions disponibles :
 

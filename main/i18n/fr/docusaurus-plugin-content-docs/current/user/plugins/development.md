@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  Développement OsmAnd
 ---
@@ -47,7 +47,7 @@ Utilisez l'un des chemins suivants pour ouvrir les paramètres du plugin :
 
 <TabItem value="android" label="Android">  
 
-![Paramètres de développement Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Paramètres de développement 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Paramètres de développement Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Paramètres de développement 2 Android](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ Utilisez l'un des chemins suivants pour ouvrir les paramètres du plugin :
 ### Dépannage {#troubleshooting}
 
 - **Simuler votre position** (*Android* / *iOS*). [Simuler](#gpx-track-simulation) la position et le mouvement à l'aide d'une trace GPX.
-- **Mode d'économie de batterie** (*Android* / *iOS*). Ce paramètre réduit [le taux de rafraîchissement de l'écran](#map-rendering-fps-widget) de 20 images par seconde pour aider à économiser la batterie lors de l'utilisation des applications. Il désactive également le fondu progressif à l'apparition et à la disparition des icônes et des étiquettes de la carte.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). Ce paramètre limite [le taux de rafraîchissement de la carte](#map-rendering-fps-widget) à 20 images par seconde pour réduire la consommation de la batterie et l'échauffement de l'appareil. Les mouvements de la carte deviennent moins fluides. Il désactive également le fondu progressif à l'apparition et à la disparition des icônes et des étiquettes de la carte. Sur Android, ce paramètre se trouve dans les [paramètres globaux](../personal/global-settings.md#battery-saving-mode).
 - **Utiliser des icônes de position 3D** (*iOS*). Permet de sélectionner une icône 3D pour l'[icône Ma position](../personal/profiles.md#my-location-appearance).
 - **Simuler les données OBD** (*Android* / *iOS*). Permet de simuler l'utilisation du [scanner OBD](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Affiche les performances de rendu et de navigation.
@@ -94,11 +94,8 @@ Utilisez l'un des chemins suivants pour ouvrir les paramètres du plugin :
 
 ### Algorithmes internes {#internal-algorithms}
 
-:::caution Android uniquement
-:::
-
-- **Mode sans échec**. Exécute OsmAnd sans la bibliothèque C++ native, en utilisant des implémentations Java pour le rendu de la carte et le calcul d'itinéraire à la place. L'application passe automatiquement en mode sans échec si la bibliothèque native échoue au démarrage, ce qui lui permet de démarrer et de rester utilisable. Le rendu de la carte et le calcul d'itinéraire sont nettement plus lents lorsque le mode sans échec est actif. 
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **Mode sans échec** (*Android*). Exécute OsmAnd sans la bibliothèque C++ native, en utilisant des implémentations Java pour le rendu de la carte et le calcul d'itinéraire à la place. L'application passe automatiquement en mode sans échec si la bibliothèque native échoue au démarrage, ce qui lui permet de démarrer et de rester utilisable. Le rendu de la carte et le calcul d'itinéraire sont nettement plus lents lorsque le mode sans échec est actif. 
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). Utilise la [Recherche spatiale](../search/search-all.md#spatial-search) pour les requêtes de POI et d'adresses. Cette option est activée par défaut. Désactivez-la pour utiliser le moteur de recherche standard. Sur iOS, cette option se trouve dans la section *<Translate ios="true" ids="shared_string_search"/>*.
 
 
 ### Paramètres de mémoire {#memory-settings}

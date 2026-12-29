@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title:  Widgets d'information
 ---
@@ -709,12 +709,12 @@ Il s'agit d'un widget de l'extension Mapillary qui offre un accès rapide à l'a
 <InfoAndroidOnly />
 
 :::note
-Pour ajouter des widgets de notes audio/vidéo à l'écran de la carte, activez l'extension [Notes audio/vidéo](../plugins/audio-video-notes.md) d'OsmAnd.
+Pour ajouter des widgets de notes audio/vidéo à l'écran de la carte, activez le [plugin Médias](../plugins/audio-video-notes.md) d'OsmAnd.
 :::
 
 ![Widget de notes audio-vidéo](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-Ce sont des widgets de l'extension Notes audio/vidéo qui permettent un accès rapide pour démarrer/arrêter la prise de notes audio, vidéo ou photo.  
+Ce sont des widgets du plugin Médias qui permettent un accès rapide pour démarrer/arrêter la prise de notes audio, vidéo ou photo.  
 
 Vous pouvez configurer quelle action est sélectionnée par défaut :
 

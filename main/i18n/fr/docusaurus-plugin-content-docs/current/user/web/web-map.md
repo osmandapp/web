@@ -1,5 +1,5 @@
 ---
-source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
+source-hash: 08b7dc41984ceb8233706355b4691209c15d17a0430de1562a11cb1adcc40045
 sidebar_position: 3
 sidebar_label: Carte
 title: Carte globale sur le site web
@@ -73,7 +73,7 @@ Le marqueur sélectionné reste visible lors du zoom sur la carte.
 
 Les marqueurs à proximité peuvent être masqués pour rendre l'objet sélectionné plus facile à voir.
 
-Lorsque le type de carte [OsmAnd vector (beta)](#map-type) est activé, vous pouvez sélectionner des objets directement sur la carte, y compris les POI, les bâtiments, les numéros de maison et les arrêts de transport public. Lorsque vous passez la souris sur un objet sélectionnable, le pointeur se transforme en main pointée. Les objets sans nom ni icône, tels que les routes et les sentiers sans nom, ne peuvent pas être sélectionnés.
+Lorsque le type de carte [OsmAnd vector (interactif)](#map-type) est activé, vous pouvez sélectionner des objets directement sur la carte, y compris les POI, les bâtiments, les numéros de maison et les arrêts de transport public. Lorsque vous passez la souris sur un objet sélectionnable, le pointeur se transforme en main pointée. Les objets sans nom ni icône, tels que les routes et les sentiers sans nom, ne peuvent pas être sélectionnés.
 
 La sélection d'un objet ouvre son panneau de détails :
 
@@ -89,16 +89,17 @@ Si plusieurs objets sont situés au point sélectionné, le panneau les affiche 
 
 ## Menu Configurer la carte {#configure-map-menu}
 
-Le menu Configurer la carte vous permet de gérer les paramètres d'affichage des données cartographiques, telles que les couches de POI, les favoris, les traces, le terrain et le type de carte. Ce menu est disponible après vous être connecté à votre compte OsmAnd. Pour l'ouvrir, cliquez sur le bouton dans le **coin supérieur gauche** ou accédez-y via le **Menu**.
+Le menu Configurer la carte vous permet de gérer les paramètres d'affichage des données cartographiques, telles que les couches de POI, les favoris, les traces, les courbes de niveau, le terrain et le type de carte. Ce menu est disponible après vous être connecté à votre compte OsmAnd. Pour l'ouvrir, cliquez sur le bouton dans le **coin supérieur gauche** ou accédez-y via le **Menu**.
 
 - [Superposition de POI...](#poi-overlay). Permet de choisir et d'afficher les catégories de POI nécessaires sur la carte.
 - [Favoris](#favorites). Active ou désactive l'affichage des favoris sur la carte.
 - [Traces](#tracks). Contient les traces GPX visibles sur la carte.
 - [Arrêts de transport](#transport-stops). Active ou désactive l'affichage des arrêts de transport public sur la carte. 
+- [Courbes de niveau](#contour-lines). Active ou désactive l'affichage des courbes de niveau sur la carte.
 - [Terrain](#terrain). Active ou désactive le schéma de couleurs du terrain sur la carte.
-- [Raster (tuiles) / OsmAnd vector (beta)](#map-type). Affiche le type de carte actuellement utilisé et permet de basculer entre la carte raster et vectorielle.
+- [OsmAnd vector (interactif) / OsmAnd raster (tuiles)](#map-type). Affiche le type de carte actuellement utilisé et permet de basculer entre la carte vectorielle et raster.
 
-![Menu des POI](@site/static/img/web/configure_map_web_new.webp)
+![Menu Configurer la carte](@site/static/img/web/configure_map_web_new_2.webp)
 
 
 ### Superposition de POI {#poi-overlay}
@@ -138,13 +139,14 @@ Chaque trace a un menu (⋮) avec les commandes suivantes :
 
 - **Masquer la trace** : Masque la trace actuellement visible de la carte.  
 - **Rendre la trace visible** : Affiche une trace de la liste Récemment visible sur la carte.  
+- **Apparence** : Ouvre le panneau Apparence pour une trace d'OsmAnd Cloud. Sous cet élément, le menu affiche les couleurs récemment utilisées. Cliquez sur une couleur pour l'appliquer à la trace.
 - **Renommer** : Vous permet de renommer la trace pour une identification plus facile.  
 - **Dupliquer** : Crée une copie de la trace.
 - **Partager** : Ouvre l'écran de partage (identique à celui pour les [Favoris](../web/web-favorites.md#share)).
 - **Télécharger** : Enregistre la trace sur votre appareil local.  
 - **Supprimer** : Supprime définitivement la trace de la liste.
 
-Lorsque vous ouvrez une trace, un panneau avec une barre d'actions supérieure est affichée. La barre montre le nom de la trace et fournit un accès rapide aux actions. En plus des commandes du menu à trois points, la barre supérieure inclut **Modifier**. **Apparence** n'est actuellement pas active.
+Lorsque vous ouvrez une trace, un panneau avec une barre d'actions supérieure est affichée. La barre montre le nom de la trace et fournit un accès rapide aux actions. En plus des commandes du menu à trois points, la barre supérieure inclut **Modifier** et **Apparence**. Pour les traces d'OsmAnd Cloud, Apparence ouvre un panneau où vous pouvez modifier la couleur et la largeur de la trace (*Fine*, *Moyenne*, *Épaisse* ou *Personnalisée* de 1 à 24) et activer ou désactiver les *Flèches de direction* et les *Icônes de départ et d'arrivée*. La carte affiche un aperçu des changements. Cliquez sur **Appliquer** pour les enregistrer. **Réinitialiser par défaut** rétablit les valeurs du fichier GPX ; cliquez sur **Appliquer** pour les enregistrer.
 
 Le panneau de la trace inclut les onglets suivants :
 
@@ -152,7 +154,7 @@ Le panneau de la trace inclut les onglets suivants :
 - Trace — actuellement non implémenté.
 - Points — affiche les points de passage et les points de route regroupés par type.
 
-![Menu Configurer la carte, Traces](@site/static/img/web/configure_map_track_new.png) ![Menu Configurer la carte, Traces](@site/static/img/web/configure_map_track_2_new.png)
+![Menu Configurer la carte, Traces](@site/static/img/web/configure_map_track_new.webp) ![Menu Configurer la carte, Traces](@site/static/img/web/configure_map_track_2_new.webp)
 
 ### Arrêts de transport {#transport-stops}
 
@@ -182,16 +184,34 @@ La section Itinéraires à proximité peut afficher des itinéraires supplément
 
 ![Arrêts de transport](@site/static/img/web/configure_map_transport_stops.png)
 
+### Courbes de niveau {#contour-lines}
+
+Les **courbes de niveau** montrent la forme du relief et son altitude. Il s'agit d'une fonctionnalité payante, disponible avec [Maps+ ou OsmAnd Pro](https://osmand.net/docs/user/purchases/).
+
+Pour les afficher, activez l'interrupteur **Courbes de niveau** dans le menu Configurer la carte. L'interrupteur est désactivé par défaut.
+
+Les courbes de niveau sont disponibles sur la carte [OsmAnd vector (interactif)](#map-type). Si la carte raster est sélectionnée, l'élément affiche l'indication *Disponible avec les cartes vectorielles*. Cliquez dessus pour passer au type de carte vectoriel, puis activez l'interrupteur.
+
+Le niveau de détail dépend du zoom de la carte, qui est indiqué dans l'URL de la page après `#` :
+
+- **Zoom 13** — les courbes de niveau apparaissent sur la carte.
+- **Zoom 14** — les étiquettes d'altitude apparaissent, à partir d'intervalles de 20 m ou 200 ft.
+- **Zoom 15 et plus** — des étiquettes plus détaillées apparaissent, à partir d'intervalles de 10 m ou 40 ft.
+
+L'altitude est affichée en pieds si l'option [Unités de longueur](#units) sélectionnée utilise les pieds, et en mètres pour toutes les autres options.
+
+![Menu Configurer la carte, Courbes de niveau](@site/static/img/web/configure_map_contour_lines.webp)
+
 ### Terrain {#terrain}
 
-La section **Terrain** est une fonctionnalité payante <ProFeature/>. Pour utiliser cette fonctionnalité, vous devez d'abord vous connecter à votre compte OsmAnd Pro.
+La section **Terrain** est une fonctionnalité payante, disponible avec [Maps+ ou OsmAnd Pro](https://osmand.net/docs/user/purchases/). Pour utiliser cette fonctionnalité, vous devez d'abord vous connecter à votre compte OsmAnd.
 
 Dans cette section, vous pouvez :
 
 - Choisir un **schéma de couleurs** pour le terrain :
-  - **Relief ombré**
+  - **Ombrage**
   - **Pente**
-  - **Hauteur**
+  - **Altitude**
 - Ajuster la visibilité de la couche de terrain sélectionnée de **0 % à 100 %**.
 
 ![Menu Configurer la carte, Relief](@site/static/img/web/configure_map_terrain.png)
@@ -200,12 +220,14 @@ Dans cette section, vous pouvez :
 
 Sélectionnez l'élément Type de carte dans le menu Configurer la carte pour choisir l'une des options suivantes :
 
-- **Raster (tuiles)** — le type de carte par défaut. Sur ce type de carte, vous ne pouvez sélectionner que les marqueurs affichés sur la carte, tels que les résultats de [Recherche](web-search.md), les marqueurs de [superposition de POI](#poi-overlay), les [favoris](#favorites) et les [arrêts de transport](#transport-stops).
-- **OsmAnd vector (beta)** — la carte vectorielle. Sur ce type de carte, vous pouvez [sélectionner des objets directement sur la carte](#selected-object).
+- **OsmAnd vector (interactif)** — le type de carte par défaut. Il affiche des données cartographiques détaillées dans un style similaire à celui de l'application OsmAnd. Sur ce type de carte, vous pouvez [sélectionner des objets directement sur la carte](#selected-object).
+- **OsmAnd raster (tuiles)** — la carte affichée sous forme d'images prêtes à l'emploi. Sur ce type de carte, vous ne pouvez sélectionner que les marqueurs affichés sur la carte, tels que les résultats de [Recherche](web-search.md), les marqueurs de [superposition de POI](#poi-overlay), les [favoris](#favorites) et les [arrêts de transport](#transport-stops).
 
-Le type de carte sélectionné est enregistré et appliqué la prochaine fois que vous ouvrez la carte. **Réinitialiser par défaut** dans l'en-tête Configurer la carte ramène la carte à **Raster (tuiles)**.
+Le type de carte sélectionné est enregistré et appliqué la prochaine fois que vous ouvrez la carte. **Réinitialiser par défaut** dans l'en-tête Configurer la carte ramène la carte à **OsmAnd vector (interactif)**.
 
-La carte vectorielle nécessite un navigateur prenant en charge WebGL. Si WebGL n'est pas disponible, la carte passe automatiquement à **Raster (tuiles)**.
+Pendant le chargement de la carte vectorielle, un anneau de progression s'affiche sur le bouton Configurer la carte.
+
+La carte vectorielle nécessite un navigateur prenant en charge WebGL. Si WebGL n'est pas disponible, la carte passe automatiquement à **OsmAnd raster (tuiles)**.
 
 
 ## Paramètres {#settings}

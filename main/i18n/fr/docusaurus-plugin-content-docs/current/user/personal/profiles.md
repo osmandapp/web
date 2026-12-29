@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  Profils (Paramètres)
 ---
@@ -292,7 +292,7 @@ La section **Autres** fournit des paramètres de profil supplémentaires pour pe
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Android uniquement*) – Appuyez sur un espace vide de la carte pour masquer les boutons de contrôle et les widgets, afin de maximiser la visibilité de la carte.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Android uniquement*) – Appuyez sur un espace vide de la carte pour masquer les boutons de contrôle et les widgets, afin de maximiser la visibilité de la carte. Appuyez sur la ligne du paramètre pour choisir quelles barres système sont également masquées : *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/> ; désactivé par défaut) et *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/> ; activé par défaut). Balayez depuis le bord de l'écran pour afficher un instant les barres masquées, puis appuyez de nouveau sur la carte pour tout faire réapparaître. Lorsque la barre d'état est masquée sur un appareil doté d'une découpe pour la caméra, la carte remplit la zone de la découpe. Les paramètres s'appliquent au profil actuel et, après les avoir fermés, vous pouvez sélectionner *<Translate android="true" ids="apply_to_all_profiles"/>*.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*Android uniquement*) – Désactivez les animations en mode navigation pour des transitions d'écran plus rapides.
 

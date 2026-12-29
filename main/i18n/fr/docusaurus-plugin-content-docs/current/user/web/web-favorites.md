@@ -1,5 +1,5 @@
 ---
-source-hash: d8e3ac6bca80bf8500f62a33f57fa32a0ee54679443c3fba0d0abe6058494828
+source-hash: 569be238e877b1459090e0a4874d670d25d04a368d9fc2b71e876222031379d9
 sidebar_position: 6
 sidebar_label: Favoris
 title: Favoris
@@ -40,6 +40,22 @@ Lorsque vous sélectionnez un dossier de favoris, la carte se centre automatique
 
 Vous pouvez également utiliser le bouton **Focus** pour masquer tous les autres favoris et traces sur la carte, facilitant ainsi la consultation du dossier sélectionné. Désactivez le mode Focus pour restaurer la visibilité des autres objets de la carte.
 
+### Trier les favoris {#sort-favorites}
+
+Utilisez le bouton Trier pour modifier l'ordre des dossiers de favoris dans la liste des Favoris et des points favoris à l'intérieur d'un dossier. Le tri sélectionné est enregistré séparément pour la liste des Favoris et pour chaque dossier.
+
+- *Dossiers de favoris* — Dernière modification, Nom : A – Z, Nom : Z – A, Date la plus récente en premier, Date la plus ancienne en premier.
+- *Points favoris* — Le plus proche de l'emplacement actuel, Le plus proche du centre de la carte, Dernière modification, Nom : A – Z, Nom : Z – A.
+
+Chaque point favori de la liste affiche la distance et une flèche de direction. Elles sont bleues lorsqu'elles sont mesurées depuis votre position actuelle et orange lorsqu'elles sont mesurées depuis le centre de la zone visible de la carte.
+
+- *Le plus proche de l'emplacement actuel* — trie les points selon leur distance par rapport à votre position actuelle. Si votre position n'est pas disponible, par exemple lorsque l'accès à la localisation est bloqué dans le navigateur, le centre de la carte est utilisé.
+- *Le plus proche du centre de la carte* — trie les points selon leur distance par rapport au centre de la zone visible de la carte.
+
+L'ordre est calculé lorsque vous ouvrez un dossier ou sélectionnez une option de tri. Lorsque vous déplacez la carte ou que votre position change, les distances et les flèches sont mises à jour, mais l'ordre reste le même. Pour trier à nouveau les points à partir de la nouvelle position, sélectionnez à nouveau la même option.
+
+![Tri des favoris](@site/static/img/web/favorites_sort.webp) ![Tri des favoris](@site/static/img/web/favorites_sort_map_center.webp)
+
 ### Partager {#share}
 
 La sélection de **Partager** ouvre l'écran de partage, où l'accès à un dossier de Favoris peut être configuré. L'un des modes d'accès suivants peut être sélectionné :
@@ -55,7 +71,7 @@ L'écran de partage inclut trois listes d'utilisateurs :
 Chaque entrée d'utilisateur inclut un menu qui permet de modifier leur statut ou de supprimer l'accès.
 
 Lors de la configuration d'accès, les boîtes de dialogue suivantes peuvent apparaître :
-- *Changer l'accès*. Affichée lors du passage du dossier en mode Privé. La boîte de dialogue avertit que tous les accès utilisateur existants seront révoqués avant de confirmer le changement.
+- *Modifier l'accès*. Affichée lors du passage du dossier en mode Privé. La boîte de dialogue avertit que tous les accès utilisateur existants seront révoqués avant de confirmer le changement.
 - *Demandes d'accès*. Affichée lors de la gestion des utilisateurs dans la liste En attente, permettant d'approuver ou de refuser les demandes d'accès.
 
 ![Modification des Favoris dans OsmAnd Web Cloud](@site/static/img/web/favorites_share.png) ![Modification des Favoris dans OsmAnd Web Cloud](@site/static/img/web/favorites_share_2.png)

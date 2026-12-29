@@ -95,7 +95,7 @@ Si l'option Éviter est désactivée, ces routes restent autorisées mais peuven
 
 Allez à : *Bouton Navigation → Paramètres → Éviter les routes...*
 
-![Avoid road menu Android](@site/static/img/navigation/routing/avoid_roads_menu_andr_2.png)
+![Menu Éviter des routes Android](@site/static/img/navigation/routing/avoid_roads_menu_andr_2.png)
 
 </TabItem>
 
@@ -103,7 +103,7 @@ Allez à : *Bouton Navigation → Paramètres → Éviter les routes...*
 
 Allez à : *Bouton Navigation → Paramètres → Éviter les routes*
 
-![Avoid road menu iOS](@site/static/img/navigation/routing/avoid_roads_menu_ios_2.png)
+![Menu Éviter des routes iOS](@site/static/img/navigation/routing/avoid_roads_menu_ios_2.png)
 
 </TabItem>
 
@@ -119,13 +119,13 @@ Lorsque vous sélectionnez une route à éviter en utilisant le *menu contextuel
 
 <TabItem value="android" label="Android">  
 
-![Avoid road on the map list Android](@site/static/img/navigation/routing/action_avoid_roads_list_android.png)
+![Liste des routes évitées sur la carte Android](@site/static/img/navigation/routing/action_avoid_roads_list_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Avoid road on the map list iOS](@site/static/img/navigation/routing/avoid_route_ios_2.png)
+![Liste des routes évitées sur la carte iOS](@site/static/img/navigation/routing/avoid_route_ios_2.png)
 
 </TabItem>
 
@@ -140,7 +140,7 @@ Lorsque vous sélectionnez une route à éviter en utilisant le *menu contextuel
 
 Allez à : *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_actions,shared_string_export"/>*  
 
-![Avoid road on the map export Android 1](@site/static/img/navigation/routing/avoid_roads_export_andr_1.png) ![Avoid road on the map export Android 2](@site/static/img/navigation/routing/avoid_roads_export_andr_2.png)
+![Exportation des routes évitées sur la carte Android 1](@site/static/img/navigation/routing/avoid_roads_export_andr_1.png) ![Exportation des routes évitées sur la carte Android 2](@site/static/img/navigation/routing/avoid_roads_export_andr_2.png)
 
 </TabItem>
 
@@ -148,7 +148,7 @@ Allez à : *<Translate android="true" ids="shared_string_menu,shared_string_sett
 
 Allez à : *<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_actions,shared_string_export"/>*  
 
-![Avoid road on the map export iOS 1](@site/static/img/navigation/routing/avoid_roads_export_ios_1.png) ![Avoid road on the map export iOS 2](@site/static/img/navigation/routing/avoid_roads_export_ios_2.png)
+![Exportation des routes évitées sur la carte iOS 1](@site/static/img/navigation/routing/avoid_roads_export_ios_1.png) ![Exportation des routes évitées sur la carte iOS 2](@site/static/img/navigation/routing/avoid_roads_export_ios_2.png)
 
 </TabItem>
 
@@ -162,13 +162,13 @@ Vous pouvez [importer](../../personal/import-export.md#import) des routes à év
 
 <TabItem value="android" label="Android">  
 
-![Avoid road on the map import Android](@site/static/img/navigation/routing/avoid_roads_import_andr_1.png)
+![Importation des routes évitées sur la carte Android](@site/static/img/navigation/routing/avoid_roads_import_andr_1.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Avoid road on the map import iOS](@site/static/img/navigation/routing/avoid_roads_import_ios_1.png)
+![Importation des routes évitées sur la carte iOS](@site/static/img/navigation/routing/avoid_roads_import_ios_1.png)
 
 </TabItem>
 

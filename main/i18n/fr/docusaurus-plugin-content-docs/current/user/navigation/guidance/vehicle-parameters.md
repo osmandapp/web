@@ -1,5 +1,5 @@
 ---
-source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
+source-hash: a69cc08b99dc5935c08ddf5bd346ccab023569d739e32c7b3c65e03f28947187
 sidebar_position: 4
 title:  Paramètres du véhicule
 ---
@@ -228,7 +228,7 @@ La *Plage de vitesse* n'est pas disponible pour les profils avec routage en lign
 
 Les paramètres de l'*Heure d'arrivée estimée* définissent comment OsmAnd calcule l'heure d'arrivée pendant la navigation.
 
-- **S'adapter à ma vitesse** — désactivé par défaut. Lorsque ce paramètre est désactivé, l'heure d'arrivée est calculée à partir de la vitesse prévue sur chaque route de l'itinéraire. Lorsqu'il est activé, OsmAnd divise la distance restante par votre vitesse moyenne sur l'*Intervalle* sélectionné. Seul le déplacement pendant la navigation est pris en compte, les arrêts sont ignorés. Juste après le début de la navigation, l'heure d'arrivée combine l'estimation de l'itinéraire avec votre vitesse moyenne jusqu'à ce que vous vous déplaciez depuis la durée complète de l'*Intervalle*.
+- **S'adapter à ma vitesse** — désactivé par défaut. Lorsque ce paramètre est désactivé, l'heure d'arrivée est calculée à partir de la vitesse prévue sur chaque route de l'itinéraire. Lorsqu'il est activé, OsmAnd divise la distance restante par votre vitesse moyenne sur l'*Intervalle* sélectionné. Seul le déplacement pendant la navigation est pris en compte, les arrêts sont ignorés. Juste après le début de la navigation, l'heure d'arrivée combine l'estimation de l'itinéraire avec votre vitesse moyenne jusqu'à ce que vous vous déplaciez depuis la durée complète de l'*Intervalle* ou depuis 15 minutes, selon la durée la plus courte.
 - **Intervalle** — la période sur laquelle votre vitesse moyenne est mesurée, de 15 secondes à 60 minutes. La valeur par défaut est de 15 minutes. Le paramètre est disponible lorsque *S'adapter à ma vitesse* est activé.
 
 L'heure d'arrivée adaptée est affichée dans les widgets [*Temps jusqu'à la destination*](../../widgets/nav-widgets.md#time-to-destination) et [*Temps jusqu'à l'intermédiaire*](../../widgets/nav-widgets.md#time-to-intermediate), dans la notification de navigation et dans [Android Auto](../auto-car.md). Le temps jusqu'au prochain virage et les instructions vocales ne sont pas affectés.

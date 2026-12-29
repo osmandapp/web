@@ -1,5 +1,5 @@
 ---
-source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
+source-hash: a7447cd8882de6d02aef7b67d1f8447bdfcc0bbf3bbd7e3ff86e48b6391b7e96
 sidebar_position: 4
 title:  Recherche de POI
 ---
@@ -144,7 +144,7 @@ Ce lieu peut apparaître lors de la recherche de :
 
 <TabItem value="ios" label="iOS">
 
-![Recherche POI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Recherche POI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -162,6 +162,8 @@ Comment ça marche :
 - *Filtres de caractéristiques* - Après avoir sélectionné une catégorie, l'application affiche des caractéristiques supplémentaires qui peuvent être utilisées pour affiner la recherche. Par exemple, pour la catégorie Restaurants, vous pouvez sélectionner des filtres tels que le type de cuisine (italienne, chinoise, etc.), la gamme de prix, l'évaluation et la disponibilité du parking.
 - *Application des filtres* - Vous sélectionnez les valeurs requises dans les filtres, puis l'application applique ces filtres aux résultats de la recherche pour n'afficher que les propriétés qui correspondent aux caractéristiques spécifiées.
 - *Affichage des résultats* - Après l'application des filtres, OsmAnd affiche une liste avec des informations brèves correspondant à la catégorie et aux caractéristiques définies.
+
+Sur iOS, les actions *Ajouter une catégorie personnalisée*, *Réorganiser les catégories* et *Supprimer les catégories personnalisées* se trouvent à la fin de la liste des catégories. *Supprimer les catégories personnalisées* n'apparaît que si vous avez créé des catégories personnalisées.
 
 <!--
 Benefits:
@@ -198,8 +200,9 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 Avec la fonction **Filtre**, vous pouvez sélectionner les caractéristiques nécessaires et obtenir en résultat une liste ne contenant que des objets pertinents. Pour utiliser le filtre :
 
 - Sélectionnez la catégorie qui vous intéresse dans la liste des catégories.
-- Sur l'écran qui s'ouvre, appuyez sur l'icône qui affiche le filtre. Elle est située sous le champ de saisie, à côté de la puce *Trier par* sur Android et à côté de *Afficher sur la carte* sur iOS.
+- Sur l'écran qui s'ouvre, appuyez sur la puce de filtre située sous le champ de saisie, à côté de la puce *Trier par*. Sur iOS, la puce s'appelle *Filtres* et affiche le nombre de filtres appliqués.
 - Dans le filtre, sélectionnez le type de caractéristiques.
+- Pour afficher les résultats, appuyez sur *<Translate android="true" ids="apply_filters"/>* en bas de l'écran des filtres sur Android, ou sur le bouton avec la coche dans le coin supérieur droit sur iOS.
 
 ![Recherche POI Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -207,6 +210,8 @@ Les caractéristiques sont présentées dans le filtre de deux façons :
 
 - *Caractéristique à une seule valeur* — un interrupteur, par exemple, *Vélo*. Activez-le pour n'afficher que les lieux qui possèdent cette caractéristique.
 - *Caractéristique à plusieurs valeurs* — un groupe dont l'en-tête est le nom de la caractéristique. Développez-le et sélectionnez les valeurs dont vous avez besoin, par exemple, *Accès caravane* → *Désigné*, *Oui*.
+
+Chaque caractéristique indique le nombre de lieux qui la possèdent autour de l'emplacement de recherche, et les groupes et les valeurs sont triés selon ce nombre. Un groupe affiche jusqu'à 5 valeurs ayant des lieux ; appuyez sur *Afficher tout* pour voir le reste. Les groupes qui n'ont aucun lieu à proximité sont repliés sous *Autre*.
 
 Un filtre peut comporter un grand nombre d'éléments, dont la présence dépend de la catégorie sélectionnée. Chaque catégorie dispose d'un certain nombre de filtres qui lui sont propres, organisés en dossiers par type. Il y a un total de *21 catégories par défaut*. Elles sont listées ici :
 
@@ -486,7 +491,7 @@ Autre façon d'**enregistrer** :
 
 <TabItem value="ios" label="iOS">
 
-![Suppression POI personnalisé iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Suppression POI personnalisé iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -497,7 +502,7 @@ Depuis l'écran principal :
 - Appuyez sur le bouton *Loupe* dans le coin supérieur gauche de l'écran de l'appareil pour ouvrir le menu *Recherche*.
 - Sélectionnez l'onglet *Catégories*.
 - Sélectionnez une catégorie personnalisée enregistrée, et l'écran des résultats de recherche apparaît.
-- Appuyez sur l'icône *Filtre* à côté de *Afficher sur la carte* pour ouvrir l'écran *Filtres*.
+- Appuyez sur la puce de filtre à côté de la puce *Trier par* pour ouvrir l'écran *Filtres*.
 - Appuyez sur le *menu à trois points*.
 - Dans le menu déroulant, sélectionnez **Modifier le filtre**.
 - Pour enregistrer une recherche de POI personnalisée après modification :  
@@ -516,7 +521,7 @@ Depuis l'écran principal :
 
 <TabItem value="ios" label="iOS">
 
-![Suppression POI personnalisé iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Suppression POI personnalisé iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -525,7 +530,7 @@ Depuis l'écran principal :
 Vous ne pouvez supprimer que les catégories qui ont été créées à l'aide de filtres ou de la recherche personnalisée.
 
 - Allez dans l'onglet [Catégories](#poi-search-by-categories) et sélectionnez celle requise.
-- Dans le champ à côté de *Afficher sur la carte*, appuyez sur l'icône représentant le *filtre*.
+- Appuyez sur la puce de filtre à côté de la puce *Trier par*.
 - Dans le menu *Filtres*, appuyez sur le *menu à trois points* ( &#8285; ) situé dans le coin supérieur droit de l'écran.
 - Sélectionnez **Supprimer le filtre**.
 - ***Vous ne pouvez pas annuler la suppression.***

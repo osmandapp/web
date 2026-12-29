@@ -1,5 +1,5 @@
 ---
-source-hash: cd041547a7f80045d462bbc7c5a375476089c6105d35475b185588517c4f7162
+source-hash: c606018725eb2cb8492e31cbe6759f997b7fc8e5917f570de5823c64da72feee
 sidebar_position: 2
 ---
 
@@ -18,6 +18,25 @@ Vous pouvez obtenir la dernière version d'OsmAnd gratuitement dans les boutique
 Liens directs vers les versions gratuites d'OsmAnd.
 
 ## Version 5 {#version-5}
+
+### Version 5.5 {#version-55}
+
+Date de publication 11/2026 :
+
+- Version gratuite : toutes les cartes d'une région.
+- Android Auto : gratuit pour tous, itinéraire précédent et destinations récentes sur le tableau de bord, trajet libre automatique, Google Assistant et Gemini, sorties de rond-point sur l'écran de la voiture et son propre mode de carte.
+- Recherche spatiale activée par défaut : recherche autour d'un lieu, meilleur classement, synonymes et suggestions de correction.
+- Ombres du soleil pour les bâtiments 3D et le relief.
+- Plugin Panoramax : imagerie au niveau de la rue sur la carte.
+- Médiathèque : toutes les photos, vidéos et notes audio au même endroit.
+- Lignes de trace en tirets et en pointillés.
+- Paramètres de vitesse de déplacement pour le calcul d'itinéraire et l'heure d'arrivée.
+- Action rapide pour afficher ou masquer des traces.
+- Les étiquettes des courbes de niveau sont orientées vers le haut de la pente.
+- Destinations intermédiaires dans les détails de l'itinéraire.
+- Prise en charge des capteurs de puissance BLE.
+
+<DownloadRelease blog="osmand-android-5-5-released" release="net.osmand-5.5.4-5504.apk" />
 
 ### Version 5.4 {#version-54}
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 02488ffc13aed2fc0d33253f071c8dbb2d3bc8a182a496a94f4a68885929b5dd
+source-hash: 560896a055e4a174d8a5e70c8e45a29ab6c2fad5c3a5fc094fb0b235b624583e
 sidebar_position: 2
 title:  Télécharger des cartes
 ---
@@ -161,7 +161,7 @@ Sur le petit écran, la carte sélectionnée pour le téléchargement sera mise 
 
 <TabItem value="android" label="Android">
 
-![Fonction de recherche pour télécharger une carte Android](@site/static/img/settings/search_download_map_3_andr.png) ![Fonction de recherche pour télécharger une carte Android](@site/static/img/settings/search_download_map_4_andr.png)
+![Fonction de recherche pour télécharger une carte Android](@site/static/img/settings/search_download_map_3_andr.webp) ![Fonction de recherche pour télécharger une carte Android](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -175,7 +175,9 @@ Sur le petit écran, la carte sélectionnée pour le téléchargement sera mise 
 
 La recherche facilite la recherche d'une carte ou d'une région spécifique, offrant un moyen pratique et rapide de télécharger les données dont vous avez besoin. Vous pouvez trouver et télécharger la carte en utilisant la [fonction de recherche](../search/index.md).
 
-- Lancez une recherche en saisissant le nom d'un pays ou d'une région dans le champ de recherche. Sélectionnez ensuite la carte requise dans la liste qui apparaît.
+- Lancez une recherche en saisissant le nom d'un pays, d'une région ou d'une ville dans le champ de recherche. Sélectionnez ensuite la carte requise dans la liste qui apparaît.
+- Les résultats sont répartis entre *<Translate android="true" ids="regions"/>* et *<Translate android="true" ids="shared_string_maps"/>*. La deuxième ligne d'un résultat indique le pays auquel il appartient.
+- Lorsque vous recherchez une ville, les résultats affichent la carte qui la couvre. Par exemple, `Amsterdam` trouve la carte *North Holland*. Le nom de la ville est affiché au-dessus du nom de la carte.
 - Les cartes disponibles au téléchargement sont affichées en gris avec une icône de téléchargement, les cartes téléchargées sont de couleur verte et ont un bouton de menu.
-- Appuyez sur le nom du résultat requis et la liste des cartes de la région s'ouvrira.
+- Appuyez sur une région pour ouvrir la liste de ses cartes.
 - Sélectionnez les [types de cartes](../personal/maps-resources.md#map-types) : *Carte standard, Carte routière uniquement, Lignes de contour, Wikipédia*.

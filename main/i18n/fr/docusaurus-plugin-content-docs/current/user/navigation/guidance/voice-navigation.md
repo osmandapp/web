@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title:  Guidage vocal / Notifications
 ---
@@ -128,7 +128,7 @@ Dans certains pays ou régions, l'utilisation d'applications d'avertissement de 
 
 <TabItem value="ios" label="iOS">
 
-![Navigation vocale](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Navigation vocale](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -137,7 +137,9 @@ Dans certains pays ou régions, l'utilisation d'applications d'avertissement de 
 L'option **Limitation de vitesse** permet à OsmAnd de vous informer lorsque votre vitesse actuelle dépasse un seuil spécifié. Les données sur les limitations de vitesse légales maximales proviennent d'OpenStreetMap.
 
 **Annoncer en cas de dépassement**  
-La *tolérance de limitation de vitesse* vous permet de sélectionner un écart autorisé (par exemple, de -10 km/h à +20 km/h) par rapport à la [limitation de vitesse maximale légale](https://wiki.openstreetmap.org/wiki/Key:maxspeed) sur la route actuelle. Lorsque votre vitesse dépasse cette tolérance, OsmAnd émet une invite vocale.  
+La *tolérance de limitation de vitesse* vous permet de sélectionner un écart autorisé par rapport à la [limitation de vitesse maximale légale](https://wiki.openstreetmap.org/wiki/Key:maxspeed) sur la route actuelle à l'aide d'un curseur. Lorsque votre vitesse dépasse cette tolérance, OsmAnd émet une invite vocale.  
+
+La plage du curseur dépend du paramètre [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) du profil et va au maximum de -10 km/h à +20 km/h. Pour les profils plus lents, comme *<Translate android="true" ids="app_mode_pedestrian" />*, la plage est plus étroite et la valeur change par pas de 0.1. La valeur est affichée dans les unités de vitesse sélectionnées pour le profil.  
 
 *Règles d'activation des invites vocales* lorsque la limitation de vitesse est dépassée :
 
@@ -359,9 +361,13 @@ Vous pouvez configurer un profil OsmAnd pour qu'il émette des bips au lieu de p
 
 ## Notifications textuelles {#text-notifications}
 
-<InfoAndroidOnly />
+Une fois que vous avez commencé un itinéraire, vous pouvez le suivre sans ouvrir l'application. OsmAnd affiche les informations de navigation dans une notification système sur Android et dans une *Live Activity* sur iOS.
 
-Une fois que vous avez commencé un itinéraire, vous pouvez afficher les informations dans le menu système déroulant de la liste des notifications. Les notifications silencieuses d'OsmAnd contiennent des informations telles que les instructions détaillées, les flèches de direction de virage, l'heure d'arrivée et le temps restant, la vitesse actuelle et la distance jusqu'à la destination.  
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Vous pouvez afficher les informations dans le menu système déroulant de la liste des notifications. Les notifications silencieuses d'OsmAnd contiennent des informations telles que les instructions détaillées, les flèches de direction de virage, l'heure d'arrivée et le temps restant, la vitesse actuelle et la distance jusqu'à la destination.
 
 ![Notification d'itinéraire de navigation Android](@site/static/img/navigation/route/navigation_notifications_android.png)
 
@@ -370,6 +376,20 @@ Boutons actifs dans le menu système déroulant pour votre navigation :
 - *<Translate android="true" ids="stop_navigation_service"/>*. Permet d'arrêter votre navigation.
 - *<Translate android="true" ids="shared_string_pause"/>*. Permet de mettre en pause votre navigation.
 - *<Translate android="true" ids="shared_string_resume"/>*. Permet de reprendre votre navigation.  
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+La *Live Activity* est affichée sur l'écran verrouillé et dans la [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Elle indique le prochain virage avec le nom de la rue et la distance qui vous en sépare, ainsi que la distance et le temps restants jusqu'à la destination.
+
+![Live Activity de navigation iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+La *Live Activity* est activée par défaut. Pour la désactiver pour le profil sélectionné, allez dans *Menu → Paramètres*, sélectionnez le *Profil* souhaité, appuyez sur *Paramètres de navigation* et désactivez *Live Activity*. Si les *Live Activities* sont désactivées pour OsmAnd dans les [Réglages iOS](https://support.apple.com/en-us/120684) (*Réglages → Apps → OsmAnd → Live Activities*), l'interrupteur est inactif et la ligne *Ouvrir les réglages* apparaît en dessous.
+
+</TabItem>
+
+</Tabs>
 
 ### Configurer les notifications {#configure-notifications}
 

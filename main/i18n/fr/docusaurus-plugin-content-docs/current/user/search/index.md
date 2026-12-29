@@ -1,5 +1,5 @@
 ---
-source-hash: bf407399cdc5546133d08abd4e5c9fb3226abf61b6a07f922fcb5088bb047056
+source-hash: 557d0786f6663c4a73be356408d625cbb541a0370db4fc2c555f15942e184055
 sidebar_position: 5
 title: Recherche
 ---
@@ -29,7 +29,7 @@ La recherche d'adresse vous aide à trouver une adresse exacte en la saisissant 
 
 ### [Explorer](./search-history.md) {#search-explore}
 
-L'onglet Explorer vous aide à découvrir des lieux populaires autour de vous et à revenir à des lieux de votre historique. Sur Android, l'onglet comporte deux sections. Les lieux populaires à proximité affiche des points de repère et des attractions bien connus près de votre position, et Historique liste vos recherches précédentes et destinations de navigation. Sur iOS, seul l'historique de recherche est disponible, dans l'onglet Historique.
+L'onglet Explorer vous aide à découvrir des lieux populaires autour de vous et à revenir à des lieux de votre historique. L'onglet comporte deux sections. Les lieux populaires à proximité affiche des points de repère et des attractions bien connus près de votre position, et Historique liste vos recherches précédentes et destinations de navigation.
 
 
 ### [Rechercher des POI](./search-poi.md) {#search-poi}

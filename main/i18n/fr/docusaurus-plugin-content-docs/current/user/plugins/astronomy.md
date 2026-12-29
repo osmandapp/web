@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title:  Astronomie
 unlistead: true
@@ -330,7 +330,7 @@ Cette section contrôle les modes d'affichage principaux de la Carte des étoile
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Bascule entre une vue de trajectoire céleste (2D), qui affiche le ciel comme un dôme projeté avec des trajectoires d'objets, et une vue de ciel style globe (3D) représentant la sphère céleste.
 - **<Translate android="true" ids="shared_string_map"/>**. Active une vue de carte de la Terre supplémentaire affichée sous la Carte des étoiles, vous permettant de relier les objets célestes à vos environs géographiques réels.
-- **<Translate android="true" ids="red_filter"/>**. Applique un filtre de couleur rouge à l'ensemble de l'écran pour réduire la pollution lumineuse et préserver la vision nocturne pendant les observations en ciel sombre.
+- **<Translate android="true" ids="red_filter"/>**. Applique un filtre de couleur rouge à l'ensemble de l'écran pour réduire la pollution lumineuse et préserver la vision nocturne pendant les observations en ciel sombre. Sur Android, la barre d'état et la barre de navigation sont masquées tant que le filtre est activé, sauf dans la recherche. Balayez depuis le bord de l'écran pour les afficher un instant.
 
 ### Objets visibles {#visible-objects}
 

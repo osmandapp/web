@@ -65,7 +65,7 @@ Le paramètre *Afficher le long de l'itinéraire* vous permet de configurer des 
 - Pour le paramètre *Afficher le long de l'itinéraire*, il est recommandé d'utiliser les [Instructions vocales](../guidance/voice-navigation.md) pour la navigation.
 - *Les POI, Favoris et Avertissements de trafic* ne sont pas affichés dans la liste pour un itinéraire que vous avez déjà parcouru.
 
-:::info note
+:::info Remarque
 L'option **Afficher le long de l'itinéraire** n'affecte que les listes de POI et Mes favoris, et non la carte elle-même. Les icônes des POI et des favoris sont affichées partout sur la carte, indépendamment de leur distance par rapport à l'itinéraire.
 :::
 
@@ -161,7 +161,7 @@ Allez à : *<Translate ios="true" ids="shared_string_menu,shared_string_settings
 
 ## Apparence de la ligne d'itinéraire {#route-line-appearance}
 
-:::info Pro feature
+:::info Fonctionnalité Pro
 La personnalisation de la ligne d'itinéraire est une fonctionnalité payante [**OsmAnd Pro**](../../purchases/index.md) <ProFeature />.
 :::
 

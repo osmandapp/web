@@ -1,5 +1,5 @@
 ---
-source-hash: fe4113db0ceca0de38082d9504ed29de109b51547823235ea2036e5b59e91998
+source-hash: 262c9b3c37c9ae20469d501e59f631d954932ce86abb6ee05d9ff3fad6b73d1e
 sidebar_position: 9
 sidebar_label: Planifier l'itinéraire
 title: Planifier l'itinéraire sur le site web
@@ -73,7 +73,7 @@ Si vous avez déjà un fichier de trace, vous pouvez l'importer dans Planifier l
 
 ### Fichiers locaux {#local-files}
 
-Tous les itinéraires et traces que vous créez ou importez dans Planifier l'itinéraire sont ajoutés à la liste Locale dans le panneau de gauche. Cela facilite la gestion de plusieurs fichiers GPX en un seul endroit et le passage d'un à l'autre lors de la planification.
+Tous les itinéraires et traces que vous créez ou importez dans Planifier l'itinéraire sont ajoutés à la liste Local dans le panneau de gauche. Cela facilite la gestion de plusieurs fichiers GPX en un seul endroit et le passage d'un à l'autre lors de la planification.
 
 Chaque élément de la liste dispose d'un interrupteur qui vous permet d'afficher ou de masquer rapidement la trace sur la carte. Sélectionnez une trace dans la liste pour l'ouvrir dans le planificateur et continuer à y travailler. 
 
@@ -86,11 +86,26 @@ Lorsque vous créez ou importez un itinéraire dans Planifier l'itinéraire, un 
 
 Cliquez sur le contrôle de profil pour ouvrir la boîte de dialogue **Changer de profil**. Sélectionnez le profil requis (par exemple, Voiture, Vélo ou Piéton), puis choisissez comment l'appliquer : *Segments suivants* applique le profil uniquement aux nouvelles parties ajoutées à partir de ce point, tandis que *Tous les segments* recalcule l'ensemble de l'itinéraire avec le profil sélectionné.
 
-Depuis le panneau de trace, vous pouvez également **Supprimer** la trace de votre liste locale.
+Depuis le panneau de trace, vous pouvez également **Supprimer** la trace de votre liste locale. Utilisez **Annuler** pour annuler la dernière modification de la trace, comme l'ajout de points, l'effacement des points ou des points de passage, le rognage ou la division, et **Rétablir** pour la répéter. Le panneau Aperçu affiche les valeurs de l'étape précédente. Après *Annuler* ou *Rétablir*, utilisez à nouveau *Altitude (Satellite) → recalculer* pour mettre à jour les données d'altitude satellite.
 
 Dans le [panneau Aperçu](#overview-panel), vous pouvez **Enregistrer dans le cloud** pour conserver l'itinéraire pour une utilisation ultérieure et **Télécharger** en tant que fichier GPX.
 
 ![OsmAnd Web Gestion de la trace](@site/static/img/web/manage_track_2_new.png) ![OsmAnd Web Gestion de la trace](@site/static/img/web/change_profile.png)
+
+
+### Modifier les points de trace {#edit-track-points}
+
+Pour modifier un seul point, faites un clic droit dessus sur la carte. Le menu n'affiche que les actions disponibles pour ce point :
+
+- **Supprimer le point** — retire le point de la trace.
+- **Rogner avant / Rogner après** — supprime tous les points avant ou après le point sélectionné.
+- **Diviser avant / Diviser après** — sépare la trace en parties distinctes au point sélectionné. La liaison entre les parties est supprimée.
+- **Joindre avant / Joindre après** — relie à nouveau les parties divisées. Disponible aux extrémités des parties divisées.
+- **Profil avant / Profil après** — ouvre la boîte de dialogue *Changer de profil* pour les segments avant ou après le point. *Segment précédent* ou *Segment suivant* modifie uniquement le segment le plus proche, tandis que *Tous les segments précédents* ou *Tous les segments suivants* modifie tous les segments de ce côté du point.
+
+Lorsque vous ajoutez un point avec un profil de routage à une trace enregistrée importée, la boîte de dialogue *Ajouter un segment avec routage* apparaît. Après confirmation, les points enregistrés deviennent un seul segment, dont la géométrie ne peut pas être modifiée. *Diviser* et *Profil avant / Profil après* ne sont pas disponibles pour ce segment.
+
+![OsmAnd Web Modifier les points de trace](@site/static/img/web/edit_track_points.webp)
 
 
 ## Panneaux de détails de trace {#track-details-panels}
@@ -124,7 +139,7 @@ Pour des détails supplémentaires sur la trace, ouvrez les sections d'analyse :
 
 - Type de route — divise la trace en segments par classification de route.
 - Surface — affiche les types de surface le long de l'itinéraire basés sur les données OSM.
-- Fluidité — affiche la fluidité des segments basée sur les étiquettes OSM.
+- Régularité — affiche la régularité des segments basée sur les étiquettes OSM.
 
 ![OsmAnd Web Panneau Aperçu](@site/static/img/web/overview_panel.png) 
 

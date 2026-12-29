@@ -1,5 +1,5 @@
 ---
-source-hash: f790174db079e7201b2947913d3a0d224ce27c6741666d1a3964ee54c47c6f3e
+source-hash: f736fa6f9a132ad30c83656b385f838fd6b8a151376ed7d03b7db6b93f111c79
 sidebar_position: 3
 title:  Exploration de recherche
 ---
@@ -16,10 +16,6 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Aperçu {#overview}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 L'onglet **Exploration** de l'outil Recherche vous aide à découvrir des lieux populaires autour de vous et à revenir rapidement aux endroits que vous avez déjà recherchés ou vers lesquels vous avez navigué. Il contient deux sections : [Lieux populaires à proximité](#popular-places-nearby) et [Historique](#history-items).
 
 *L'historique* est un enregistrement de toutes les recherches et destinations de navigation que vous avez saisies ou recherchées dans l'application au cours de la période d'utilisation. Cet outil vous permet de retrouver et d'accéder facilement aux lieux précédemment recherchés, ce qui facilite la navigation et vous fait gagner du temps.
@@ -27,27 +23,10 @@ L'onglet **Exploration** de l'outil Recherche vous aide à découvrir des lieux 
 OsmAnd offre plusieurs moyens de consulter votre historique.
 
 - Le [bouton Rechercher](../widgets/map-buttons.md#search) est toujours affiché sur la carte, et un appui dessus vous amènera à l'[écran général](#how-to-use) de l'outil.
-- Allez dans le menu principal *Menu → Rechercher → Onglet Exploration*.
+- Sur Android, allez dans le menu principal *Menu → Rechercher → Onglet Exploration*.
 - Lors de la préparation d'un itinéraire, appuyez sur *Navigation → Définir la destination → Champ de recherche*.
 - Le bloc d'information dans le menu de navigation de la [préparation d'itinéraire](../navigation/setup/route-navigation.md#navigation-menu) affiche une liste des points de destination récents, qui font également partie de l'historique de recherche.
-- L'historique de recherche est disponible dans [Android Auto](../navigation/auto-car.md#search).
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-*L'historique de recherche* est un enregistrement de toutes les recherches et de tous les lieux que vous avez saisis ou recherchés dans l'application au cours de la période d'utilisation. Cet outil vous permet de retrouver et d'accéder facilement aux lieux précédemment recherchés, ce qui facilite la navigation et vous fait gagner du temps.
-
-OsmAnd offre plusieurs moyens de consulter votre historique de recherche.  
-
-- Le [bouton Rechercher](../widgets/map-buttons.md#search) est toujours affiché sur la carte. Appuyez dessus pour ouvrir l'[écran général](#how-to-use) de l'outil, puis sélectionnez l'onglet *Historique*.
-- Lors de la préparation d'un itinéraire, appuyez sur *Navigation → Définir la destination → Champ de recherche*.
-- Le bloc d'information dans le menu de navigation de la [préparation d'itinéraire](../navigation/setup/route-navigation.md#navigation-menu) affiche une liste des points de destination récents, qui font également partie de l'historique de recherche.
-- L'historique de recherche est disponible dans [CarPlay](../navigation/car-play.md#search).
-
-</TabItem>
-
-</Tabs>
+- L'historique de recherche est disponible dans [Android Auto](../navigation/auto-car.md#search) et [CarPlay](../navigation/car-play.md#search).
 
 
 ## Comment utiliser {#how-to-use}
@@ -58,41 +37,50 @@ OsmAnd offre plusieurs moyens de consulter votre historique de recherche.
 
 ![Exploration de recherche](@site/static/img/search/explore_search_android.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Historique de recherche](@site/static/img/search/history_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
 L'onglet **Exploration** s'ouvre lorsque vous ouvrez l'outil Recherche. L'onglet Exploration sert à fournir des informations pertinentes sur les lieux autour de vous et sur vos actions précédentes.
 
 - *Découvrir des lieux à proximité*. La section [Lieux populaires à proximité](#popular-places-nearby) affiche des points de repère et des attractions connus autour de vous, afin que vous puissiez trouver des endroits intéressants sans saisir de requête.
 - *Re-rechercher*. Vous pouvez utiliser l'historique de recherche pour rechercher à nouveau des lieux ou des adresses précédemment recherchés sans avoir à saisir de nouveau la requête.
 - *Accès rapide aux lieux fréquemment visités*. Si vous visitez fréquemment certains lieux, comme votre domicile, votre travail ou vos endroits préférés, l'historique de recherche enregistre ces lieux, offrant un accès rapide à ceux-ci.
 - *Suivre les trajets précédents*. L'historique de recherche peut être utile pour suivre les trajets et les itinéraires précédents. Vous pouvez suivre les itinéraires que vous avez déjà empruntés, ou [planifier votre prochain itinéraire](../plan-route/create-route.md) en vous basant sur les précédents.
-- *Rechercher des lieux sur une certaine période*. Sur l'écran Historique, les éléments triés par *Récents* sont regroupés par période : *Aujourd'hui*, *Hier*, *La semaine dernière*, puis par mois. Pour trouver un élément spécifique, appuyez sur le titre *Historique* en haut de l'écran et saisissez son nom.
+- *Rechercher des lieux sur une certaine période*. Sur l'écran Historique, les éléments triés par *Récents* sont regroupés par période : *Aujourd'hui*, *Hier*, *La semaine dernière*, puis par mois. Pour trouver un élément spécifique, sur Android, appuyez sur le titre *Historique* en haut de l'écran et saisissez son nom. Sur iOS, saisissez le nom, le type ou la catégorie de l'élément dans le champ de recherche en haut de l'écran.
 - *Supprimer des entrées*. L'historique de recherche offre la possibilité de [supprimer](#delete) les entrées précédentes, ce qui peut être utile pour la confidentialité ou pour garder votre historique organisé.
+
+
+## Lieux populaires à proximité {#popular-places-nearby}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Lieux populaires à proximité](@site/static/img/search/popular_places_nearby.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Historique de recherche](@site/static/img/search/history_search_ios.png)
-
-L'historique de recherche sert à fournir des informations pertinentes sur vos actions précédentes.
-
-- *Re-rechercher*. Vous pouvez utiliser l'historique de recherche pour rechercher à nouveau des lieux ou des adresses précédemment recherchés sans avoir à saisir de nouveau la requête.
-- *Accès rapide aux lieux fréquemment visités*. Si vous visitez fréquemment certains lieux, comme votre domicile, votre travail ou vos endroits préférés, l'historique de recherche enregistre ces lieux, offrant un accès rapide à ceux-ci.  
-- *Suivre les trajets précédents*. L'historique de recherche peut être utile pour suivre les trajets et les itinéraires précédents. Vous pouvez suivre les itinéraires que vous avez déjà empruntés, ou [planifier votre prochain itinéraire](../plan-route/create-route.md) en vous basant sur les précédents.  
-- *Rechercher des lieux sur une certaine période*. La liste de l'historique de recherche est déjà divisée en blocs par mois.
-- *Supprimer des entrées*. L'historique de recherche offre la possibilité de [supprimer](#delete) les entrées précédentes, ce qui peut être utile pour la confidentialité ou pour garder votre historique organisé.
+![Historique de recherche](@site/static/img/search/popular_places_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
+La section **Lieux populaires à proximité** affiche des points de repère et des attractions connus près de votre position. Chaque élément peut inclure le nom du lieu, sa catégorie, la distance et la direction, ainsi qu'une image d'aperçu si disponible.
 
-## Lieux populaires à proximité {#popular-places-nearby}
+- Sur Android, la section affiche une liste déroulante. Appuyez sur *Afficher tout* pour ouvrir la liste complète ou sur *Afficher sur la carte* pour afficher ces lieux sur la carte.
+- Sur iOS, la section affiche 3 lieux. La section est développée par défaut. Appuyez sur le titre de la section pour la réduire ou l'agrandir ; OsmAnd mémorise votre choix. Appuyez sur *Afficher tout* pour ouvrir l'écran *Lieux populaires*, où vous pouvez rechercher dans la liste par nom, trier les lieux par *Pertinence* ou *Le plus proche*, et appuyer sur *Afficher sur la carte* pour afficher ces lieux sur la carte.
 
-<InfoAndroidOnly/>
-
-![Lieux populaires à proximité](@site/static/img/search/popular_places_nearby.webp)
-
-La section **Lieux populaires à proximité** affiche une liste déroulante de points de repère et d'attractions connus près de votre position. Chaque élément peut inclure le nom du lieu, sa catégorie, la distance et la direction, ainsi qu'une image d'aperçu si disponible. Appuyez sur *Afficher tout* pour ouvrir la liste complète ou sur *Afficher sur la carte* pour afficher ces lieux sur la carte.
+S'il n'y a pas de connexion Internet, la section affiche la carte *Aucune connexion Internet*. Appuyez sur *Réessayer* pour recharger la liste. S'il n'y a aucun lieu à afficher, la section affiche la liste des [cartes Wikipédia](../plugins/wikipedia.md) disponibles au téléchargement ou le message *Aucun lieu disponible*.
 
 Pour plus de détails, consultez l'article [Lieux populaires](../map/popular_places.md#explore-in-search).
 
@@ -105,6 +93,16 @@ Pour plus de détails, consultez l'article [Lieux populaires](../map/popular_pla
 
 ![Section Historique](@site/static/img/search/history_section_list.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Historique de recherche](@site/static/img/search/history_search.webp)
+
+</TabItem>
+
+</Tabs>
+
 La section **Historique** de l'onglet Exploration affiche jusqu'à 25 éléments les plus récents. La section est développée par défaut. Appuyez sur le titre de la section pour la réduire ou l'agrandir ; OsmAnd mémorise votre choix. Appuyez sur *Afficher tout* pour ouvrir l'écran *Historique* complet.
 
 Si les options *Historique de recherche* et *Historique de navigation* sont toutes deux désactivées, la section affiche la carte *L'historique est désactivé*. Appuyez sur *Ouvrir les paramètres de l'historique* pour les activer.
@@ -113,22 +111,7 @@ Chaque champ de la liste de l'historique contient certaines des **informations**
 
 - Une icône qui identifie le type ou la catégorie de l'objet trouvé.
 - Le nom de l'objet, le lieu, l'adresse ou la requête de type. Pour les traces, des informations sur la distance, le nombre de points de cheminement et le temps sont affichées.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![Historique de recherche](@site/static/img/search/history_search_ios.png)
-
-Chaque champ de la liste de l'historique de recherche contient certaines des **informations** disponibles pour l'application.
-
-- Une icône qui identifie le type ou la catégorie de l'objet trouvé.
-- Le nom de l'objet, le lieu, l'adresse ou la requête de type. Pour les traces, des informations sur la distance, le nombre de points de cheminement et le temps sont affichées.
 - Distance de votre position actuelle au point et direction par boussole.
-
-</TabItem>
-
-</Tabs>
 
 
 ### Trier et filtrer {#sort-and-filter}
@@ -138,6 +121,16 @@ Chaque champ de la liste de l'historique de recherche contient certaines des **i
 <TabItem value="android" label="Android">
 
 ![Section Historique](@site/static/img/search/history_section_android.webp) ![Section Historique](@site/static/img/search/history_section_2_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Section Historique](@site/static/img/search/history_section_ios.webp) ![Section Historique](@site/static/img/search/history_section_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 Sur l'écran *Historique* complet, vous pouvez trier et filtrer vos éléments d'historique à l'aide des options suivantes :
 
@@ -151,56 +144,29 @@ Sur l'écran *Historique* complet, vous pouvez trier et filtrer vos éléments d
     - *Recherche* — affiche les éléments de votre historique de recherche.
     - *Navigation* — affiche les éléments de votre historique de navigation.
 
-Si l'*Historique de recherche* ou l'*Historique de navigation* est désactivé dans les paramètres de l'historique, le filtre *Type* n'est pas disponible.
+    Si l'*Historique de recherche* ou l'*Historique de navigation* est désactivé dans les paramètres de l'historique, le filtre *Type* n'est pas disponible.
 
 3. **Filtres de catégorie** — filtre les éléments d'historique par catégorie. Les filtres de catégorie disponibles dépendent des types d'éléments présents dans votre historique. Par exemple, vous pouvez voir des catégories telles que POI, Trace, Lieu, Favori ou Adresse. Vous pouvez sélectionner plusieurs catégories à la fois.
 
-4. **Paramètres** — appuyez sur l'icône d'engrenage dans le coin supérieur droit pour ouvrir les paramètres de l'historique, où vous pouvez activer ou désactiver *Historique de recherche*, *Historique de navigation* et *Historique des marqueurs de carte*, sauvegarder l'historique sous forme de fichier ou effacer tout l'historique.
+4. **Paramètres** — appuyez sur l'icône d'engrenage dans le coin supérieur droit pour ouvrir les paramètres de l'historique, où vous pouvez activer ou désactiver *Historique de recherche*, *Historique de navigation* et *Historique des marqueurs de carte*, sauvegarder l'historique sous forme de fichier (*Android*) ou l'exporter (*iOS*), et effacer tout l'historique.
 
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-- **Éléments récents**. Les requêtes ou les lieux les plus récents sont affichés en haut de la liste. Cela permet un accès rapide aux éléments récemment utilisés.
-- **Ordre chronologique**. Les éléments de la liste de l'historique de recherche sont classés par ordre chronologique, en commençant par les entrées les plus anciennes ou les premières et en terminant par les plus récentes ou les dernières. Les anciens éléments descendent progressivement dans la liste à mesure que de nouvelles entrées sont ajoutées, à moins que les anciens éléments de l'historique de recherche n'aient été utilisés, auquel cas ils seront déplacés en haut de la liste.
-- La liste est triée par mois.
-
-</TabItem>
-
-</Tabs>
 
 ### Type d'objets {#type-of-objects}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 Les **types d'objets** suivants entrent dans la liste de l'historique de recherche :
 
 - **Lieux**. Il peut s'agir d'une adresse, d'un nom d'entreprise, d'un numéro de route, de coordonnées, de marqueurs, de points d'intérêt, de notes OSM ou de lieux sur lesquels vous avez appuyé sur la carte.
-- **Traces et points de cheminement**. La liste comprend les traces que vous avez créées, enregistrées ou téléchargées et que vous avez utilisées dans des itinéraires précédents, ainsi que les points de cheminement si vous y avez navigué séparément.
-- **Favoris et photos**. Points favoris et notes photo que vous avez ouverts.
+- **Traces et points de cheminement**. La liste comprend les traces que vous avez créées, enregistrées ou téléchargées et que vous avez utilisées dans des itinéraires précédents, les traces que vous avez ouvertes depuis la Recherche, ainsi que les points de cheminement si vous y avez navigué séparément.
+- **Favoris et photos**. Points favoris et notes photo (*Android*) que vous avez ouverts.
 - **Destinations**. Points vers lesquels vous avez navigué.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-Les **types d'objets** suivants entrent dans la liste de l'historique de recherche :
-
-- **Lieux**. Il peut s'agir d'une adresse, d'un nom d'entreprise, d'un numéro de route, de coordonnées, de marqueurs, de points d'intérêt, de notes OSM ou de lieux sur lesquels vous avez appuyé sur la carte.
-- **Traces et points de cheminement**. La liste comprend les traces que vous avez créées, enregistrées ou téléchargées et que vous avez utilisées dans des itinéraires précédents, ainsi que les points de cheminement si vous y avez navigué séparément.
-
-</TabItem>
-
-</Tabs>
+- **Catégories et filtres POI**. Les catégories et les [filtres personnalisés](./search-poi.md#custom-poi-filter) que vous avez ouverts depuis la Recherche.
 
 
 ## Actions {#actions}
 
 Dans l'outil Historique de recherche, vous pouvez [supprimer](#delete) les requêtes inutiles, toutes à la fois ou par éléments individuels. Vous pouvez utiliser l'[exportation](#export-and-share) de l'historique. L'application Android offre une action supplémentaire de [partage](#share-android) des éléments de recherche sous forme de fichier [GPX](../../technical/osmand-file-formats/osmand-gpx.md).  
 
-Vous pouvez **désactiver ou activer** l'affichage de l'ensemble de l'historique de recherche. Dans ce cas, les requêtes ne sont pas supprimées de l'appareil. Sous Android, le commutateur se trouve en haut de l'écran de [suppression](#delete) et dans les paramètres de l'historique, accessibles via l'icône d'engrenage sur l'écran [Historique](#sort-and-filter). Sous iOS, il se trouve dans *Menu → Paramètres → Paramètres OsmAnd → Historique → Historique de recherche*.
+Vous pouvez **désactiver ou activer** l'affichage de l'ensemble de l'historique de recherche. Dans ce cas, les requêtes ne sont pas supprimées de l'appareil. Le commutateur se trouve dans les paramètres de l'historique, que vous pouvez ouvrir avec l'icône d'engrenage sur l'écran [Historique](#sort-and-filter) ou depuis *Menu → Paramètres → Paramètres OsmAnd → Historique*. Sur Android, le commutateur se trouve également en haut de l'écran de [suppression](#delete).
 
 
 ### Supprimer {#delete}

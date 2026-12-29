@@ -1,5 +1,5 @@
 ---
-source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
+source-hash: d42f7501a0b6bab8d26355d55d1445bb8085360cd004088dfb22a56389cce3b0
 sidebar_position: 2
 sidebar_label:  Compte
 title: Compte OsmAnd
@@ -80,9 +80,11 @@ Ici, vous pouvez voir une liste de tous les achats associés à votre e-mail :
 - Produits uniques (par ex. Maps+ ou éditions spéciales).
 - Abonnements qui se renouvellent mensuellement ou annuellement.
 
+Les produits uniques qui ne sont plus valides, par exemple les achats remboursés, et les abonnements expirés depuis plus d'un mois ne sont pas affichés dans la liste.
+
 Pour chaque élément, la liste montre :
 - Nom du produit et icône.
-- Type – abonnement mensuel, abonnement annuel ou paiement unique.
+- Type – abonnement mensuel, abonnement annuel ou achat unique.
 - Statut – *Actif, Expiré ou Annulé*.
 - Informations sur la date.
 
@@ -96,13 +98,13 @@ Pour plus de détails sur l'utilisation de vos achats sur différentes plateform
 
 ### Synchronisation Cloud {#cloud-sync}
 
-La Synchronisation Cloud vous permet d'accéder aux données que vous avez synchronisées vers OsmAnd Cloud directement sur le [Portail Web de Cartes](https://osmand.net/map/). Une fois connecté avec votre compte OsmAnd Start ou OsmAnd Pro, le site web affiche les Favoris, Pistes et fichiers de sauvegarde que vous avez précédemment synchronisés depuis votre application mobile. C'est une façon simple de visualiser votre contenu cloud sur un écran plus grand et de télécharger vos sauvegardes quand vous en avez besoin.
+La Synchronisation Cloud vous permet d'accéder aux données que vous avez synchronisées vers OsmAnd Cloud directement sur le [Portail Web de Cartes](https://osmand.net/map/). Une fois connecté avec votre compte OsmAnd Start ou OsmAnd Pro, le site web affiche les Favoris, Traces et fichiers de sauvegarde que vous avez précédemment synchronisés depuis votre application mobile. C'est une façon simple de visualiser votre contenu cloud sur un écran plus grand et de télécharger vos sauvegardes quand vous en avez besoin.
 
 Ces éléments deviennent visibles dans le menu juste après vous être connecté sur le site web. Pour mettre à jour ces informations, vous devez synchroniser vos données depuis vos appareils en utilisant l'action [Synchroniser maintenant](https://osmand.net/docs/user/personal/osmand-cloud#last-sync) dans l'application mobile.
 
 La disponibilité de la Synchronisation Cloud dépend du type de votre compte :
-- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchronise [Favoris](../web/web-favorites.md) et les affiche sur le web.
-- OsmAnd Pro – synchronise [Pistes](../web/web-tracks.md), Favoris, et [Sauvegardes](#my-data), et débloque l'accès complet au web aux données cloud.
+- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchronise [Favoris](../web/web-favorites.md) et les affiche sur le web. Les sauvegardes des autres [types de données pris en charge](../personal/osmand-cloud.md#osmand-start), y compris l'historique, les marqueurs, les groupes d'itinéraire (Android) et les Actions rapides, peuvent être téléchargées via [Mes données](#my-data).
+- OsmAnd Pro – synchronise [Traces](../web/web-tracks.md), Favoris, et [Sauvegardes](#my-data), et débloque l'accès complet au web aux données cloud.
 
 ![Trace web](@site/static/img/web/web_track_start.png) ![Trace web](@site/static/img/web/web_track_pro.png)
 
@@ -116,23 +118,55 @@ L'option **Corbeille** contient les fichiers qui ont été supprimés d'OsmAnd C
 
 ![Cloud web](@site/static/img/web/web_changes.png) ![Cloud web](@site/static/img/web/web_trash.png)
 
-### Applications connectées {#connected-apps}
+### Applications connectées — Garmin Connect {#connected-apps}
 
-La section **Applications connectées** vous permet de lier des services externes à votre compte OsmAnd. Actuellement, elle prend en charge l'intégration avec [Garmin Connect™](https://connect.garmin.com/app/), qui permet la synchronisation automatique des activités Garmin. Pour l'ouvrir, allez à : *Carte Web OsmAnd → Compte → Applications connectées*.
+La section **Applications connectées** vous permet de lier des services externes à votre compte OsmAnd. L'intégration [Garmin Connect™](https://connect.garmin.com/app/) assure la synchronisation automatique des activités Garmin. Pour l'ouvrir, allez à : *Carte Web OsmAnd → Compte → Applications connectées*.
 
-L'intégration Garmin Connect est disponible uniquement pour les utilisateurs d'[OsmAnd Pro](https://osmand.net/docs/user/purchases/). Si vous n'avez pas d'abonnement Pro actif, la sélection de l'élément Garmin Connect ouvre la page Tarification.
+L'intégration Garmin Connect est disponible uniquement pour les utilisateurs d'[OsmAnd Pro](https://osmand.net/docs/user/purchases/). Si vous n'avez pas d'abonnement Pro actif, la sélection de l'élément Garmin Connect ouvre la page Tarifs.
 
 Pour connecter votre compte Garmin Connect™, cliquez sur **Se connecter**. Vous serez redirigé vers la page d'autorisation Garmin, où vous devrez vous connecter et accorder l'accès à vos données Garmin Connect™. Pendant l'autorisation, vous pouvez activer la synchronisation des activités récentes pour importer des données des 30 derniers jours. Les activités datant de plus de 30 jours ne peuvent pas être importées automatiquement.
 
-Après la connexion, OsmAnd crée un dossier Garmin Connect dédié dans la [section Pistes](./web-tracks.md) et commence à importer automatiquement les activités. Les nouvelles activités enregistrées dans Garmin Connect™ sont ajoutées à ce dossier sans importation manuelle. Le dossier est également synchronisé avec les applications mobiles OsmAnd lorsque [OsmAnd Cloud](../personal/osmand-cloud.md) est activé.
+Après la connexion, OsmAnd crée un dossier Garmin Connect dédié dans la [section Traces](./web-tracks.md) et commence à importer automatiquement les activités. Les nouvelles activités enregistrées dans Garmin Connect™ sont ajoutées à ce dossier sans importation manuelle. Le dossier est également synchronisé avec les applications mobiles OsmAnd lorsque [OsmAnd Cloud](../personal/osmand-cloud.md) est activé.
 
 Le menu Garmin Connect contient deux sections : **Mes données** et **Paramètres**. Dans Mes données, vous pouvez voir le nombre d'activités synchronisées, ouvrir la dernière activité récupérée ou ouvrir la page Activités Garmin Connect™ à l'aide du bouton **Voir sur Garmin Connect™**. Dans Paramètres, vous pouvez configurer les types d'activités à synchroniser à l'aide de l'option Activités à synchroniser.
 
 Les activités sont regroupées en catégories telles que Cyclisme, Marche et course, Sports nautiques, et Sports d'hiver et autres. Les types d'activités individuels peuvent être activés ou désactivés. Par défaut, tous les types d'activités pris en charge sont sélectionnés après la connexion.
 
-Pour déconnecter votre compte Garmin Connect™, allez à *Paramètres → Se déconnecter* et confirmez l'action. Les pistes précédemment importées restent dans le dossier Garmin Connect, mais les nouvelles activités ne seront plus synchronisées.
+Pour déconnecter votre compte Garmin Connect™, allez à *Paramètres → Se déconnecter* et confirmez l'action. Les traces précédemment importées restent dans le dossier Garmin Connect, mais les nouvelles activités ne seront plus synchronisées.
 
-![Garmin Connect](@site/static/img/web/garmin_connect_new.png) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+
+
+### Applications connectées — Assistants IA {#ai-assistants}
+
+Les assistants IA, tels que Claude, peuvent travailler avec vos données OsmAnd Cloud à la demande. Par exemple, un assistant peut trouver un favori, analyser une trace enregistrée, construire un itinéraire entre des points ou enregistrer une nouvelle trace sur OsmAnd Cloud. L'assistant ne reçoit jamais votre mot de passe OsmAnd.
+
+Les assistants IA sont disponibles uniquement pour les utilisateurs d'[OsmAnd Pro](https://osmand.net/docs/user/purchases/). Si vous n'avez pas d'abonnement Pro actif, l'élément **Assistants IA** affiche le bouton Pro.
+
+L'accès est désactivé par défaut. Pour l'autoriser, allez à *Carte Web OsmAnd → Compte → Applications connectées* et activez l'interrupteur **Assistants IA**.
+
+Pour connecter un assistant :
+
+1. Dans l'assistant, ajoutez un connecteur personnalisé avec l'URL du serveur `https://osmand.net/mcp`.
+2. Connectez-vous à votre compte OsmAnd lorsque l'assistant ouvre la page OsmAnd.
+3. Sur la page des autorisations, choisissez **Consultation** ou **Modification** pour chaque groupe de données, puis approuvez l'accès. La modification inclut la consultation et est toujours désactivée au départ.
+
+Groupes de données :
+
+- **Compte** — e-mail et statut OsmAnd Pro (consultation uniquement).
+- **Favoris** — lieux enregistrés et leurs groupes.
+- **Traces** — traces GPX et dossiers de traces.
+- **Marqueurs de carte** — marqueurs et itinéraires.
+- **Modifications OSM** — vos modifications et notes OpenStreetMap.
+- **Historique** — historique de recherche et de navigation.
+- **Paramètres** — profils, plugins, actions rapides, sources de cartes.
+- **Autres fichiers** — styles de carte, fichiers de routage, notes multimédias, cartes.
+
+Les traces et autres fichiers enregistrés par un assistant apparaissent dans OsmAnd Cloud et sont synchronisés avec les applications mobiles OsmAnd.
+
+Les assistants connectés sont listés sous l'interrupteur **Assistants IA**, chacun avec un résumé de ses autorisations. Sélectionnez un assistant pour ouvrir la boîte de dialogue **Autorisations**, où vous pouvez modifier la consultation et la modification pour chaque groupe et sélectionner **Enregistrer**. Les modifications s'appliquent à la prochaine requête de l'assistant. Pour retirer l'accès d'un assistant, sélectionnez **Se déconnecter**. La désactivation de l'interrupteur **Assistants IA** déconnecte tous les assistants.
+
+![Autorisations des assistants IA](@site/static/img/web/ai_assistants_permissions.webp)
 
 
 ## Dépannage {#troubleshooting}
@@ -146,9 +180,9 @@ Si vous ne vous souvenez pas de votre mot de passe, utilisez le lien **Je n'ai p
 ### Changer l'adresse e-mail {#change-email-address}
 
 Pour mettre à jour votre adresse e-mail,  
-Allez à *Menu Général → Compte → E-mail → ⋮ → Changer l'e-mail*
+Allez à *Menu Général → Compte → E-mail → ⋮ → Modifier l'e-mail*
 
-La boîte de dialogue Changer l'e-mail apparaît. Un code de vérification est envoyé à l'adresse e-mail actuelle. Saisissez ce code dans le champ **Code de l'ancien e-mail**, spécifiez la nouvelle adresse dans **Nouvel e-mail**, puis sélectionnez **Suivant**. Un second code de vérification est envoyé à la nouvelle adresse e-mail. Saisissez-le dans le champ **Code du nouvel e-mail** et sélectionnez **Terminer**. Lorsque le code est accepté, le message *E-mail modifié avec succès* apparaît. Pour des raisons de sécurité, une notification est également envoyée à votre ancienne adresse e-mail.
+La boîte de dialogue Modifier l'e-mail apparaît. Un code de vérification est envoyé à l'adresse e-mail actuelle. Saisissez ce code dans le champ **Code reçu sur l'ancien e-mail**, spécifiez la nouvelle adresse dans **Nouvel e-mail**, puis sélectionnez **Suivant**. Un second code de vérification est envoyé à la nouvelle adresse e-mail. Saisissez-le dans le champ **Code reçu sur le nouvel e-mail** et sélectionnez **Terminer**. Lorsque le code est accepté, le message *E-mail modifié avec succès* apparaît. Pour des raisons de sécurité, une notification est également envoyée à votre ancienne adresse e-mail.
 
 ![Compte web](@site/static/img/web/web_email_new.png)
 
@@ -160,7 +194,7 @@ Le panneau Compte OsmAnd contient des contrôles pour mettre fin à la session w
 
 Pour vous déconnecter, ouvrez Compte OsmAnd et utilisez le bouton **Déconnexion** dans le coin supérieur droit du panneau (icône avec une flèche sortant d'un carré). La sélection de Déconnexion ferme le panneau du compte et met fin à la session active sur le site web.
 
-Pour supprimer un compte, sélectionnez **Supprimer le compte** en bas du panneau Compte OsmAnd. Une boîte de dialogue de confirmation apparaît avec le message *« Êtes-vous sûr de vouloir faire cela ? »* et une brève explication que toutes les données et détails du compte seront supprimés d'OsmAnd Cloud et que les appareils secondaires perdront l'accès aux fonctionnalités payantes. Un code de vérification est envoyé à l'adresse e-mail du compte. Saisissez l'adresse e-mail de votre compte dans le champ **Votre adresse e-mail**. Si le champ est vide ou si l'adresse ne correspond pas au compte avec lequel vous êtes connecté, une erreur apparaît sous le champ et rien n'est envoyé. Saisissez le code dans le champ **Code reçu par e-mail**. Si le code est incorrect, une erreur apparaît sous ce champ. Choisissez **SUPPRIMER LE COMPTE** pour compléter le processus. Cette opération est permanente et ne peut pas être annulée.
+Pour supprimer un compte, sélectionnez **Supprimer le compte** en bas du panneau Compte OsmAnd. Une boîte de dialogue de confirmation apparaît avec le message *« Voulez-vous vraiment faire cela ? »* et une brève explication que toutes les données et détails du compte seront supprimés d'OsmAnd Cloud et que les appareils secondaires perdront l'accès aux fonctionnalités payantes. Un code de vérification est envoyé à l'adresse e-mail du compte. Saisissez l'adresse e-mail de votre compte dans le champ **Votre adresse e-mail**. Si le champ est vide ou si l'adresse ne correspond pas au compte avec lequel vous êtes connecté, une erreur apparaît sous le champ et rien n'est envoyé. Saisissez le code dans le champ **Code reçu par e-mail**. Si le code est incorrect, une erreur apparaît sous ce champ. Choisissez **SUPPRIMER LE COMPTE** pour compléter le processus. Cette opération est permanente et ne peut pas être annulée.
 
 ![Compte web](@site/static/img/web/web_delete.webp)
 
@@ -170,4 +204,4 @@ Pour supprimer un compte, sélectionnez **Supprimer le compte** en bas du pannea
 - [Introduction](./web-overview.md)
 - [Achats multiplateforme](../purchases/cross.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)
-- [Pistes](./web-tracks.md)
+- [Traces](./web-tracks.md)

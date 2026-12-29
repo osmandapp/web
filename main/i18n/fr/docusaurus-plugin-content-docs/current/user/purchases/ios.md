@@ -1,5 +1,5 @@
 ---
-source-hash: 36038585c23bb2f3013d8163abd46b60138b3a6da9250431b659a3e72f6f0695
+source-hash: 96d54aa00905d40b4d121a500a43a858e5dbdf2ca049f677a0ec64b7e61b3592
 sidebar_position: 2
 title:  Achats iOS
 ---
@@ -34,9 +34,9 @@ Vous pouvez télécharger l'application via ce lien - [OsmAnd Maps sur l'Apple A
 
 ### Différence entre les achats (iOS) {#difference-between-purchases-ios}
 
-| Plan | Description | Availability | Notes |
+| Plan | Description | Disponibilité | Remarques |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | Une **formule gratuite** qui donne accès à [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) pour les *Favoris*, les *Paramètres* et l'*édition/notes OSM*. | Disponible pour tous les utilisateurs de la version gratuite d'OsmAnd. | Limité aux fonctionnalités de base du cloud et à **5MB** de stockage. |
+| **OsmAnd Start** | Une **formule gratuite** qui donne accès à [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) pour les *Favoris*, les *Paramètres*, les *éditions/notes OSM*, l'*historique de recherche et de navigation*, les *marqueurs actifs et l'historique des marqueurs* et les *Actions rapides*. | Disponible pour tous les utilisateurs de la version gratuite d'OsmAnd. | **5 Mo** de stockage partagé ; **2 Mo** par fichier compressé. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Un **achat intégré** ou un **abonnement** qui débloque des fonctionnalités avancées pour l'application gratuite OsmAnd. | Disponible sur l'[App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Peut être ajouté au [Partage familial Apple](https://support.apple.com/en-us/HT201088). |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | Une **formule d'abonnement** qui débloque des fonctionnalités avancées supplémentaires et [fonctionnalités pro](#pro-features). | Disponible sur l'[App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Il offre un accès complet aux fonctionnalités d'OsmAnd Cloud. |
 
@@ -89,17 +89,16 @@ La liste ci-dessous contient des informations sur les prix des produits OsmAnd p
 
 ### Fonctionnalités gratuites et payantes {#free-and-paid-features}
 
-|  | OsmAnd Gratuit | [OsmAnd Maps+](#install-osmand-ios)<br/>(in&#8209;app & subscription) | [OsmAnd Pro](#install-osmand-ios) |
+|  | OsmAnd Gratuit | [OsmAnd Maps+](#install-osmand-ios)<br/>(achat intégré et abonnement) | [OsmAnd Pro](#install-osmand-ios) |
 | :------ | :------------- | :------------------ | :------------------ |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg)  |  ![Pro](@site/static/img/svg/pro_icon.svg) |
 |  |  |  |  |
 | [Accès sans publicité](#free-and-paid-features) | Sans publicité | Sans publicité | Sans publicité |
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Toutes les fonctionnalités Pro](#pro-features) | **-** | **-** | ✔ |
-| [Téléchargements de cartes](../start-with/download-maps.md) |  <details><summary>**5 téléchargements de cartes** <br /> (la mise à jour d'une carte compte comme un téléchargement) :</summary> <br /> - Le téléchargement ou la mise à jour d'une carte signifie uniquement le téléchargement-mise à jour de la carte d'un pays (région).<br /> - La **carte générale du monde**, la **correction d'altitude mondiale**, les **polices de carte** et les **invites vocales** ne sont pas comptabilisés dans les 5 possibilités de téléchargement.</details> | ✔ | ✔ |
-| [Mises à jour mensuelles des cartes](../personal/maps-resources.md#updates-menu) |  <details><summary>**Une fois par mois** <br /> (avec 2 jours de retard) :</summary> * limité à 5 téléchargements (la mise à jour d'une carte compte comme un téléchargement) </details> |  ✔ | ✔ |
+| [Téléchargements de cartes](../start-with/download-maps.md) | <details><summary>**Téléchargements de cartes limités**<br/>(1 région sélectionnée)</summary> - Une région est un pays, ou un État aux États-Unis, au Canada, en Russie, au Brésil, en Inde, en Chine et en Australie. <br/> - La première carte que vous téléchargez définit votre région gratuite. <br/> - La carte générale du monde et les cartes des plugins, telles que les courbes de niveau et Wikipédia, ne sont pas comptabilisées. <br/> - [En savoir plus](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Mises à jour mensuelles des cartes](../personal/maps-resources.md#updates-menu) | <details><summary>**Une fois par mois** <br /> (avec 2 jours de retard) :</summary> Les mises à jour des cartes déjà présentes sur votre appareil sont gratuites.</details> | ✔ | ✔ |
 | [Mises à jour horaires des cartes](../personal/maps-resources.md#live-updates)<br/>Mises à jour en direct (délai d'1 heure) - [**](#-map-updates) | **-** | **-**| ✔ |
-| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [Relief 3D](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Données topographiques](../plugins/topography.md#overview)<br/>(Courbes de niveau et Terrain) | **-** | ✔ | ✔ |
 | [Grille de coordonnées — Personnalisation de la couleur](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -111,7 +110,9 @@ La liste ci-dessous contient des informations sur les prix des produits OsmAnd p
 | [Plugin Astronomie](../plugins/astronomy.md) — [Planification d'observation](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Plugin Astronomie](../plugins/astronomy.md) — [Mode AR interactif](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Plugin Astronomie](../plugins/astronomy.md) — [Carte du ciel hors ligne](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
+| [Couleur d'arrière-plan personnalisée des widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Navigation hors ligne et en ligne](../navigation/index.md)<br/>avec instructions détaillées | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Recherche instantanée hors ligne](../search/index.md) | ✔ | ✔ | ✔ |
 | [Enregistrement de trajet](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Exporter des traces GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |
@@ -160,7 +161,7 @@ Un moyen simple de choisir et d'acheter la formule souhaitée est via le menu **
 
 *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_cloud,shared_string_get"/> → Continuer avec OsmAnd Pro*
 
-or  
+ou  
 
 *<Translate ios="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Continuer avec OsmAnd Pro*
 

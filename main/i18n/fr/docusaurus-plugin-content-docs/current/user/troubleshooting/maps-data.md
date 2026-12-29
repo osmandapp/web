@@ -1,5 +1,5 @@
 ---
-source-hash: b2b4863468543cee690b0a3568b81ee3415698752aaf50fecc63c1797c031476
+source-hash: 77d22ffefb6b8805dd03443fcc0f77d07f7dc5e276b1798f0f3b1e0d70fdff20
 sidebar_position: 4
 title:  Cartes & Données
 ---
@@ -211,7 +211,7 @@ Vous pouvez laisser des notes et marquer des lieux sur la carte sous diverses fo
 
 - *[Points de passage](../map/tracks/index.md#types-of-tracks)*. Les points de passage sont placés le long des itinéraires que vous créez, vous aidant à marquer des arrêts spécifiques ou des lieux le long de votre trajet. Vous pouvez également ajouter des descriptions à ces points. Pour ajouter un point de passage, faites un *appui long sur la carte → Itinéraire → ajouter comme étape intermédiaire*.
 
-- *[Notes audio/vidéo](../plugins/audio-video-notes.md)*. Ces notes vous permettent de joindre des fichiers audio, vidéo ou photo à des emplacements spécifiques sur la carte. Pour les activer, activez le plugin Notes audio/vidéo dans *Menu OsmAnd → Plugins*. Pour en ajouter une, faites un *appui long → Actions → choisissez le fichier requis à joindre*.
+- *[Notes audio/vidéo](../plugins/audio-video-notes.md)*. Ces notes vous permettent de joindre des fichiers audio, vidéo ou photo à des emplacements spécifiques sur la carte. Pour les activer, activez le plugin Médias dans *Menu OsmAnd → Plugins*. Pour en ajouter une, faites un *appui long → Actions → Prendre une note audio, Prendre une note vidéo ou Prendre une photo*.
 
 - *[Notes OSM](../plugins/osm-editing.md#create--modify-osm-note)*. Ce sont des rapports que vous pouvez créer pour signaler des erreurs ou des informations manquantes sur OpenStreetMap. Activez le plugin d'édition OSM dans le *Menu OsmAnd → Plugins*. Pour ajouter une note OSM, faites un *appui long → Actions → Ajouter une note OSM*.
 

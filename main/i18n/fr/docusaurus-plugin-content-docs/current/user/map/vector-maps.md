@@ -409,7 +409,7 @@ La fonctionnalité Relief 3D produit un relief surélevé et fournit une représ
 
 Aller à : *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_and.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_and.png)
+![Profondeur nautique, largeur Android](@site/static/img/map/nautical_depth_width_and.png)  ![Profondeur nautique, couleur Android](@site/static/img/map/nautical_depth_color_and.png)
 
 </TabItem>
 
@@ -417,7 +417,7 @@ Aller à : *<Translate android="true" ids="shared_string_menu,configure_map,srtm
 
 Aller à : *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_ios.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_ios.png)
+![Profondeur nautique, largeur iOS](@site/static/img/map/nautical_depth_width_ios.png)  ![Profondeur nautique, couleur iOS](@site/static/img/map/nautical_depth_color_ios.png)
 
 </TabItem>
 
