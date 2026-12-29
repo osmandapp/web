@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title:  Istruzioni vocali / Notifiche
 ---
@@ -128,7 +128,7 @@ In alcuni Paesi o regioni, l'uso di applicazioni di avviso per gli autovelox è 
 
 <TabItem value="ios" label="iOS">
 
-![Navigazione vocale](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Navigazione vocale](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -137,7 +137,9 @@ In alcuni Paesi o regioni, l'uso di applicazioni di avviso per gli autovelox è 
 L'opzione **Limite di velocità** consente a OsmAnd di informare l'utente quando la sua velocità attuale supera una soglia specificata. I dati sui limiti massimi di velocità legali provengono da OpenStreetMap.
 
 **Annuncia in caso di superamento**  
-La *Tolleranza limite di velocità* consente di selezionare una deviazione consentita (ad esempio, da -10 km/h a +20 km/h) rispetto al [limite massimo di velocità legale](https://wiki.openstreetmap.org/wiki/Key:maxspeed) sulla strada attuale. Quando la velocità supera questa tolleranza, OsmAnd emette un'istruzione vocale.  
+La *Tolleranza limite di velocità* consente di selezionare, tramite un cursore, una deviazione consentita rispetto al [limite massimo di velocità legale](https://wiki.openstreetmap.org/wiki/Key:maxspeed) sulla strada attuale. Quando la velocità supera questa tolleranza, OsmAnd emette un'istruzione vocale.  
+
+L'intervallo del cursore dipende dall'impostazione [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) del profilo ed è al massimo da -10 km/h a +20 km/h. Per i profili più lenti, come *<Translate android="true" ids="app_mode_pedestrian" />*, l'intervallo è più ristretto e il valore cambia a passi di 0,1. Il valore è mostrato nelle unità di velocità selezionate per il profilo.  
 
 *Regole per l'attivazione delle istruzioni vocali* quando si supera il limite di velocità:
 
@@ -359,9 +361,13 @@ L'uso di voci registrate in OsmAnd dovrebbe essere solo una soluzione di ripiego
 
 ## Notifiche di testo {#text-notifications}
 
-<InfoAndroidOnly />
+Una volta avviato un percorso, è possibile seguirlo senza aprire l'app. OsmAnd mostra le informazioni di navigazione in una notifica di sistema su Android e in una *Live Activity* su iOS.
 
-Una volta avviato un percorso, è possibile visualizzare le informazioni nel menu a discesa di sistema nell'elenco delle notifiche. Le notifiche silenziose di OsmAnd contengono informazioni come istruzioni passo-passo, frecce di direzione di svolta, ora di arrivo e tempo rimanente, velocità attuale e distanza dalla destinazione.  
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+È possibile visualizzare le informazioni nel menu a discesa di sistema nell'elenco delle notifiche. Le notifiche silenziose di OsmAnd contengono informazioni come istruzioni passo-passo, frecce di direzione di svolta, ora di arrivo e tempo rimanente, velocità attuale e distanza dalla destinazione.
 
 ![Notifica del percorso di navigazione Android](@site/static/img/navigation/route/navigation_notifications_android.png)
 
@@ -370,6 +376,20 @@ Pulsanti attivi nel menu a discesa di sistema per la navigazione:
 - *<Translate android="true" ids="stop_navigation_service"/>*. Consente di interrompere la navigazione.
 - *<Translate android="true" ids="shared_string_pause"/>*. Consente di mettere in pausa la navigazione.
 - *<Translate android="true" ids="shared_string_resume"/>*. Consente di riprendere la navigazione.  
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+La *Live Activity* viene visualizzata sulla schermata di blocco e nella [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Mostra la prossima svolta con il nome della via e la relativa distanza, nonché la distanza e il tempo rimanenti fino alla destinazione.
+
+![Live Activity di navigazione iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+La *Live Activity* è abilitata per impostazione predefinita. Per disattivarla per il profilo selezionato, andare su *Menu → Impostazioni*, selezionare il *Profilo* richiesto, toccare *Impostazioni di navigazione* e disabilitare *Live Activity*. Se le *Live Activity* sono disattivate per OsmAnd nelle [Impostazioni di iOS](https://support.apple.com/en-us/120684) (*Impostazioni → App → OsmAnd → Live Activity*), l'interruttore è inattivo e sotto di esso appare la riga *Apri le impostazioni*.
+
+</TabItem>
+
+</Tabs>
 
 ### Configura notifiche {#configure-notifications}
 

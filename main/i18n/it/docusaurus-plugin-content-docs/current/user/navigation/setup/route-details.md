@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Panoramica {#overview}
 
-OsmAnd consente di trovare il percorso migliore ed esplorarne i dettagli. L'app fornisce informazioni dettagliate sul percorso come la distanza, [il tempo di percorrenza](#distance--time--co2), [il tipo di superficie](#road-attributes), [i dislivelli](#elevation-info), [i dati sull'impronta di CO2](#distance--time--co2) e [le informazioni sulle svolte](#turn-by-turn-information). È inoltre possibile [analizzare](#analyze-on-map) il percorso sulla mappa, scoprire informazioni sui segmenti della traccia, [stampare](#print) il piano del percorso, [salvare](#share--save-actions) il percorso e condividerlo con altri. Grazie a questa funzionalità, conoscerete sempre i dettagli del percorso e potrete pianificare il vostro viaggio in modo più efficiente.  
+OsmAnd consente di trovare il percorso migliore ed esplorarne i dettagli. L'app fornisce informazioni dettagliate sul percorso come la distanza, [il tempo di percorrenza](#distance--time--co2), [il tipo di superficie](#road-attributes), [i dislivelli](#elevation-info), [i dati sull'impronta di CO2](#distance--time--co2) e [le informazioni sulle svolte](#turn-by-turn-information). È inoltre possibile [analizzare](#analyze-on-map) il percorso sulla mappa, scoprire informazioni sui segmenti della traccia, [stampare](#print) il piano del percorso, [salvare](#share--save-actions) il percorso e condividerlo con altri. Grazie a questa funzionalità, è sempre possibile conoscere i dettagli del percorso e pianificare il proprio viaggio in modo più efficiente.  
 
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -304,7 +304,7 @@ Viene misurato l'angolo tra la destinazione (*[Rilevamento](https://en.wikipedia
 
 ![dettagli del percorso](@site/static/img/navigation/route/route_details_print-2.png)  
 
-La funzione **Stampa** della descrizione di un percorso svolta per svolta può essere utile se si preferisce avere una copia fisica della descrizione del percorso invece di utilizzare dispositivi elettronici, o se non si ha accesso ad app di navigazione o a navigatori GPS, non si ha accesso a Internet o se si ha bisogno di informazioni per altre persone che viaggiano con voi.
+La funzione **Stampa** della descrizione di un percorso svolta per svolta può essere utile se si preferisce avere una copia fisica della descrizione del percorso invece di utilizzare dispositivi elettronici, o se non si ha accesso ad app di navigazione o a navigatori GPS, non si ha accesso a Internet o se si ha bisogno di informazioni per altre persone con cui si viaggia.
 
 La descrizione stampata del percorso fornisce *istruzioni dettagliate svolta per svolta* su come percorrere il percorso, includendo la distanza dalla svolta successiva, la direzione di marcia e i nomi delle strade o dei sentieri, nonché informazioni sulla distanza e sul tempo di percorrenza.  
 

@@ -1,6 +1,6 @@
 ---
-source-hash: 38151318e8ffca078fdb264a4c0b0efa447c86b08d4a27dad17b80dd745bed3e
-sidebar_position: 7
+source-hash: c1e40198b8d078b7e3678c0105a5dc91442a1ca2f47b65d03facbd7ca77df64a
+sidebar_position: 6
 title:  Mapillary
 ---
 
@@ -50,7 +50,7 @@ Per visualizzare le immagini a livello stradale sulla mappa di OsmAnd, è necess
 Il livello della mappa con le immagini stradali viene visualizzato sulla mappa di OsmAnd come fila di punti verdi collegati.
 
 - Le foto degli utenti di Mapillary sono allegate a questi punti verdi.
-- Toccate un punto verde sulla mappa per aprire una foto con vista stradale. Le foto possono anche essere selezionate da un elenco nel [menu contestuale della mappa](#map-context-menu), se disponibile.
+- Tocca un punto verde sulla mappa per aprire una foto con vista stradale. Le foto possono anche essere selezionate da un elenco nel [menu contestuale della mappa](#map-context-menu), se disponibile.
 - Dopo la selezione, la schermata dell'applicazione viene divisa tra la mappa di OsmAnd e le immagini stradali a livello stradale di Mapillary.
 - È possibile applicare dei [filtri](#data-filtering) per selezionare le foto da visualizzare sulla mappa.
 

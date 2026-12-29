@@ -1,5 +1,5 @@
 ---
-source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
+source-hash: dcc408166901d6767055a854ed1439657840a5f42648508a4f8eabf9e4f977f7
 sidebar_position: 4
 title:  Widget di navigazione
 ---
@@ -332,7 +332,7 @@ I widget *Guida al percorso* contengono informazioni su:
 
 Il widget **Corsie** evidenzia la corsia corrente quando la navigazione è attiva e visualizza la disposizione delle corsie per la strada effettiva quando la navigazione è passiva. Un indicatore di distanza è mostrato anche sotto il diagramma delle corsie, che rappresenta la distanza rimanente fino alla manovra in cui si applica la guida sulle corsie. Questo widget è disponibile solo per i pannelli Superiore e Inferiore. I dati sono presi dal [progetto OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:turn). Se i dati della mappa non specificano una direzione per ogni corsia, OsmAnd completa le direzioni mancanti in base alla disposizione dell'incrocio.
 
-Su Android, le impostazioni del widget includono l'opzione *Visualizza sulle intersezioni minori quando si procede dritto*, abilitata per impostazione predefinita. Con questa opzione, il widget mostra le corsie a ogni intersezione che superi procedendo dritto, anche quando per quell'intersezione non c'è alcuna istruzione vocale.
+Le impostazioni del widget includono l'opzione *Visualizza sulle intersezioni minori quando si procede dritto*, abilitata per impostazione predefinita. Con questa opzione, il widget mostra le corsie a ogni intersezione che superi procedendo dritto, anche quando per quell'intersezione non c'è alcuna istruzione vocale.
 
 
 ### Prossima svolta {#next-turn}
@@ -423,8 +423,9 @@ I tipi di avviso hanno un design visivo diverso, che dipende dalla **<Translate 
 | *<Translate android="true" ids="show_cameras"/>* | Le [telecamere per il controllo del traffico](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) e gli [autovelox](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera) registrano le infrazioni al codice della strada, tra cui eccesso di velocità, passaggio con il semaforo rosso e altri tipi di comportamento illegale. <br />**NOTA:** gli avvisi sugli autovelox sono vietati o illegali in alcuni paesi. Per [rimuovere completamente gli autovelox](../personal/global-settings.md#legal) da OsmAnd, andare al menu principale *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  | ![Widget avviso moderazione traffico](@site/static/img/widgets/warnings_speed_camera.png)   |
 | *<Translate android="true" ids="traffic_warning_stop"/>* | Un [segnale di stop](https://en.wikipedia.org/wiki/Stop_sign) è un segnale stradale progettato per notificare ai conducenti che devono fermarsi completamente e assicurarsi che l'incrocio sia sgombro da veicoli e pedoni prima di proseguire oltre il segnale.  | ![Widget avviso stop](@site/static/img/widgets/warnings_stop.png) |
 | *<Translate android="true" ids="show_railway_warnings"/>* |Questo avviso significa che c'è un [passaggio a livello](https://en.wikipedia.org/wiki/Crossbuck) più avanti. | ![Widget avviso ferrovie](@site/static/img/widgets/warnings_railways.png) ![Widget avviso ferrovie CA](@site/static/img/widgets/warnings_railways_ca.png)  ![Widget avviso ferrovie USA](@site/static/img/widgets/warnings_railways_us.png)  |
+| *<Translate android="true" ids="traffic_warning_tram"/>* | Questo avviso significa che più avanti c'è un [attraversamento tranviario](https://wiki.openstreetmap.org/wiki/Tag:railway%3Dtram_level_crossing), dove una strada incrocia i binari del tram. | ![Widget avviso tram](@site/static/img/widgets/warnings_tram.webp) |
 | *<Translate android="true" ids="traffic_warning_border_control"/>* |Questo avviso indica che c'è un controllo di frontiera più avanti.| ![Widget avviso controllo di frontiera](@site/static/img/widgets/warnings_border_control.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* | I [simboli di pericolo o di avvertimento](https://en.wikipedia.org/wiki/Hazard_symbol) sono simboli riconoscibili progettati per avvertire di materiali, luoghi o oggetti pericolosi, tra cui correnti elettriche, veleni e radioattività. | ![Widget avviso pericolo](@site/static/img/widgets/warnings_hazard.png)  ![Widget avviso pericolo USA](@site/static/img/widgets/warnings_hazard_us.png) |
+| *<Translate android="true" ids="traffic_warning_hazard"/>* | I [simboli di pericolo o di avvertimento](https://en.wikipedia.org/wiki/Hazard_symbol) sono simboli riconoscibili progettati per avvertire di materiali, luoghi o oggetti pericolosi, tra cui correnti elettriche, veleni e radioattività. | ![Widget avviso pericolo](@site/static/img/widgets/warnings_hazard.png)  ![Widget avviso pericolo USA](@site/static/img/widgets/warnings_hazard_us.png) |
 | *<Translate android="true" ids="traffic_warning_payment"/>* | Questo avviso indica che più avanti c'è un casello per una strada a pedaggio.   ![Widget avviso casello](@site/static/img/widgets/ex_toll_booth.png) | ![Widget avviso limite velocità](@site/static/img/widgets/warnings_limit.png) |
 
 
@@ -433,8 +434,6 @@ I tipi di avviso hanno un design visivo diverso, che dipende dalla **<Translate 
 Il widget Nome della via mostra **il nome della via corrente** con una freccia dritta, o **il nome della via successiva** con la manovra da eseguire. Il nome della via di solito consiste in uno scudo autostradale, un [nome](https://wiki.openstreetmap.org/wiki/Key:name), un [riferimento](https://wiki.openstreetmap.org/wiki/Key:ref), un [riferimento internazionale](https://wiki.openstreetmap.org/wiki/Key:int_ref) e una [destinazione](https://wiki.openstreetmap.org/wiki/Key:destination). 
 
 Nelle **Impostazioni** del widget è possibile scegliere di visualizzare sempre **il nome della via corrente** e utilizzarlo con il widget [**Prossima svolta**](#next-turn). **Informazioni sulla prossima svolta** è disattivata per impostazione predefinita. Se si abilita, il passaggio tra il nome della via corrente e il nome della via successiva avviene quando ci si avvicina al punto in cui si desidera eseguire la manovra (~20 secondi), come per l'istruzione vocale [Svolta tra X m](../../technical/algorithms/voice-prompt-triggering.md#trigger-table).
-
-- Quando si guida lungo una strada o un'autostrada, il widget mostra il nome o la designazione della strada corrente con una freccia blu.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

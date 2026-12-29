@@ -33,7 +33,7 @@ Per prevenire la perdita di dati, assicurati che i tuoi dati personali, percorsi
 
 - **Android**
     - Puoi [scaricare e aprire il file](../navigation/setup/gpx-navigation.md) usando un browser di file o un servizio cloud come Dropbox, e selezionare OsmAnd come applicazione di destinazione.
-    - In alternativa, posiziona il file nella cartella principale di OsmAnd: `osmand/tracks/(sottocartella_opzionale)/il_tuo_file.gpx`.
+    - In alternativa, posiziona il file nella cartella principale di OsmAnd: `osmand/tracks/(optional_sub-folder)/your_file.gpx`.
 
 - **iOS**
     - Per aprire [un file GPX in OsmAnd](../navigation/setup/gpx-navigation.md), scaricalo e scegli OsmAnd come app per aprirlo. Il file sarà quindi disponibile per l'uso all'interno dell'app.
@@ -117,13 +117,13 @@ errors (e.g. if the SD card is too full).
 
 <TabItem value="android" label="Android">
 
-![Import sqlitedb Android](@site/static/img/plugins/online-maps/import-sqlitedb-android.png)
+![Importazione sqlitedb Android](@site/static/img/plugins/online-maps/import-sqlitedb-android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Import sqlitedb iOS](@site/static/img/plugins/online-maps/import-sqlitedb-ios.png)  
+![Importazione sqlitedb iOS](@site/static/img/plugins/online-maps/import-sqlitedb-ios.png)  
 
 </TabItem>
 

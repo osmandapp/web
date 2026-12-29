@@ -38,7 +38,7 @@ Per utilizzare il plugin *Modifica di OpenStreetMap*, è necessario effettuare l
 - *<Translate android="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name,shared_string_settings"/>*  
 - *<Translate android="true" ids="shared_string_menu,configure_profile,plugins_settings,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
+![Impostazioni del plugin di modifica OpenStreetMap Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
 
 </TabItem>
 
@@ -47,7 +47,7 @@ Per utilizzare il plugin *Modifica di OpenStreetMap*, è necessario effettuare l
 - *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name"/>*
 - *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
+![Impostazioni del plugin di modifica OpenStreetMap Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
 
 </TabItem>
 
@@ -74,13 +74,13 @@ Se si dispone di un abbonamento [OsmAnd Pro](../purchases/android.md#pro-feature
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_andr.png)
+![OsmAnd Live per i mappatori](@site/static/img/personal/maps/osm_authorization_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_ios.png)
+![OsmAnd Live per i mappatori](@site/static/img/personal/maps/osm_authorization_ios.png)
 
 </TabItem>
 
@@ -98,13 +98,13 @@ Accedere per contribuire con modifiche e file GPX.
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers.png)
+![OsmAnd Live per i mappatori](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd Live per i mappatori](@site/static/img/personal/maps/map_updates_mappers.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
+![OsmAnd Live per i mappatori](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd Live per i mappatori](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
 
 </TabItem>
 
@@ -121,7 +121,7 @@ L'impostazione <Translate android="true" ids="map_updates_for_mappers"/> consent
 
 Andare a: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![OSM editing layer Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
+![Livello di modifica OSM Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![Livello di modifica OSM Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
 
 </TabItem>
 
@@ -129,7 +129,7 @@ Andare a: *<Translate android="true" ids="shared_string_menu,configure_map,share
 
 Andare a: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
+![Livello di modifica OSM iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
 
 </TabItem>
 
@@ -137,15 +137,15 @@ Andare a: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_st
 
 È possibile abilitare o disabilitare come livello separato la visualizzazione delle modifiche OSM nella sezione [Configura mappa](../map/configure-map-menu.md) del *Menu principale*. Le modifiche OSM includono quanto segue:  
 - **Note OSM (online)**. Visualizza le note pubbliche di OpenStreetMap create dagli utenti per evidenziare problemi di mappatura o richiedere aggiornamenti. Le note sono mostrate come marcatori interattivi che possono essere esaminati, aperti e risolti dai mappatori.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
+![Livello di modifica OSM](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
 - **Modifiche OSM**. Mostra le proprie modifiche OSM locali memorizzate sul dispositivo prima del caricamento sul server di OpenStreetMap. Questo livello aiuta a esaminare la geometria e gli attributi degli oggetti modificati o aggiunti.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
+![Livello di modifica OSM](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
 - **Tag Fixme**. Evidenzia gli oggetti contrassegnati con fixme=* in OSM. Questi elementi contengono commenti dei mappatori che indicano che le informazioni sono incomplete, incerte o necessitano di verifica sul campo.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
+![Livello di modifica OSM](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
 - **Tag Note**. Visualizza gli oggetti che contengono tag note=* — commenti dei mappatori incorporati direttamente nei dati OSM. Questi tag descrivono solitamente condizioni temporanee o contesto aggiuntivo per future modifiche.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
+![Livello di modifica OSM](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
 - **Icone a bassi livelli di zoom**. Abilita rappresentazioni semplificate simili a icone degli oggetti OSM utilizzando abbreviazioni brevi derivate dalle loro chiavi di tag principali. Il loro significato è descritto [qui](https://osmand.net/docs/user/map-legend/osmand#icons-for-low-zooms-option-simplified-icons-). Questa funzionalità rende più oggetti visibili ai bassi livelli di zoom senza sovraccaricare la mappa o causare sovrapposizioni di icone.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
+![Livello di modifica OSM](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
 
 
 ## Creare / Modificare POI {#create--modify-poi}
@@ -163,13 +163,13 @@ Il plugin di modifica di OpenStreetMap consente di creare nuovi oggetti sulla ma
 
 <TabItem value="android" label="Android">  
 
-![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
+![Aggiungere un tag PDI Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![Aggiungere un tag PDI Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Add POI tag ios](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
+![Aggiungere un tag PDI iOS](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
 
 </TabItem>
 
@@ -205,7 +205,7 @@ Ricordare che quando si aggiungono tipi di POI non supportati, è importante ass
 
 Andare a: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_bugs"/>*  
 
-![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
+![Aprire una nota OSM Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![Aprire una nota OSM Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
 
 </TabItem>
 
@@ -213,7 +213,7 @@ Andare a: *<Translate android="true" ids="shared_string_menu,configure_map,layer
 
 Andare a: *<Translate ios="true" ids="shared_string_menu,configure_map,osm_notes_online_layer"/>*  
 
-![Open OSM Note iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
+![Aprire una nota OSM iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
 
 </TabItem>
 
@@ -221,7 +221,7 @@ Andare a: *<Translate ios="true" ids="shared_string_menu,configure_map,osm_notes
 
 Per modificare, commentare o chiudere le note OSM, abilitare la loro visualizzazione sulla mappa nel menu [Configura mappa](../map/configure-map-menu.md).
 
-- La funzione Note OSM consente di aggiungere note alla mappa. In queste note, è possibile descrivere errori o scrivere informazioni mancanti nei dati di OpenStreetMap. Voi e altri utenti potete lasciare commenti sulle vostre note.
+- La funzione Note OSM consente di aggiungere note alla mappa. In queste note, è possibile descrivere errori o scrivere informazioni mancanti nei dati di OpenStreetMap. Sia l'autore sia altri utenti possono lasciare commenti sulle note.
 - È possibile aiutare altri utenti controllando le loro domande o problemi, fornendo commenti e quindi chiudendo le note risolte.
 - Per saperne di più sulle Note di OpenStreetMap [qui](https://wiki.openstreetmap.org/wiki/Notes).
 
@@ -256,13 +256,13 @@ Le tue tracce verranno aggiunte alle [tracce OSM](https://www.openstreetmap.org/
 
 <TabItem value="android" label="Android">
 
-![OpenStretMap editing plugin GPX to OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
+![Plugin di modifica OpenStreetMap, da GPX a OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OpenStretMap editing plugin GPX to OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
+![Plugin di modifica OpenStreetMap, da GPX a OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
 
 </TabItem>
 

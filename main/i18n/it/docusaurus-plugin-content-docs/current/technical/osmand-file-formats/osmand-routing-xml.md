@@ -30,20 +30,20 @@ La penalità 1:2 assegna un fattore di costo di 2.0 a un'inclinazione del 3%. Di
 
 |                  **Option**                 |**Incline:**| &lt;1% | &lt;3%  | &lt;7% | &lt;13% | &lt;25% | &gt;=25% |
 |:--------------------------------------------|:-----------|-----|------|-----|------|------|-------|
-|**_Disabled/Any_** (the shortest but hardest)|            |  -  |   -  |  -  |   -  |   -  |   -   |
-|**_Flat_** (the longest but easy)            |            |     |  1:2 | 1:12| 1:30 | 1:50 | 1:74  |            
-|**_Less hilly_** (default, balanced)         |            |     |  1:2 | 1:8 | 1:16 | 1:32 | 1:48  |     
-|**_Hilly_** (more difficult)                 |            | 1:61|1:19.7|1:7.5|  1:3 | 1:0.5| 1:0.3 | 
+|**_Disattivato/Qualsiasi_** (il più breve ma il più difficile)|            |  -  |   -  |  -  |   -  |   -  |   -   |
+|**_Pianeggiante_** (il più lungo ma facile)  |            |     |  1:2 | 1:12| 1:30 | 1:50 | 1:74  |            
+|**_Meno collinoso_** (predefinito, bilanciato)|            |     |  1:2 | 1:8 | 1:16 | 1:32 | 1:48  |     
+|**_Collinoso_** (più difficile)              |            | 1:61|1:19.7|1:7.5|  1:3 | 1:0.5| 1:0.3 | 
 
 <img src={require('@site/static/img/technical/bicycle_incline.png').default} alt="Grafico Inclinazione Bicicletta" />
 
 
 |                  **Option**                 |**Decline:**| &lt;17% | &lt;35% | &lt;60% | &gt;=60%      |
 |:--------------------------------------------|:-----------|------|------|------|------------|
-|**_Disabled/Any_** (the shortest but hardest)|            |   -  |   -  |   -  |     -      |
-|**_Flat_** (the longest but easy)            |            | 1:6.4| 1:25 | 1:25 | impossible |
-|**_Less hilly_** (default, balanced)         |            | 1:6.4| 1:25 | 1:25 | impossible |
-|**_Hilly_** (more difficult)                 |            | 1:6.4| 1:25 | 1:25 | impossible |
+|**_Disattivato/Qualsiasi_** (il più breve ma il più difficile)|            |   -  |   -  |   -  |     -      |
+|**_Pianeggiante_** (il più lungo ma facile)  |            | 1:6.4| 1:25 | 1:25 | impossible |
+|**_Meno collinoso_** (predefinito, bilanciato)|            | 1:6.4| 1:25 | 1:25 | impossible |
+|**_Collinoso_** (più difficile)              |            | 1:6.4| 1:25 | 1:25 | impossible |
 
 <img src={require('@site/static/img/technical/bicycle_decline.png').default} alt="Grafico Declino Bicicletta" />
 
@@ -63,19 +63,19 @@ A seconda della [modalità selezionata (Meno collinoso, Pianeggiante, Collinoso)
 
 |                  **Option**                 | **Incline:** | &lt;1% | &lt;3% | &lt;7% | &lt;13% | &lt;25% | &gt;=25% | 
 |:--------------------------------------------|:-------------|-----|-----|-----|------|------|-------|
-|**_Disabled/Any_** (the shortest but hardest)|              |  -  |  -  |  -  |   -  |   -  |   -   |
-|**_Flat_** (the longest but easy)            |              |     | 1:2 | 1:12| 1:30 | 1:50 | 1:74  |      
-|**_Less hilly_** (default, balanced)         |              |     | 1:1 | 1:4 | 1:8  | 1:10 | 1:15  |  
-|**_Hilly_** (more difficult)                 |              | 1:61| 1:20| 1:7 | 1: 3 | 1:0.5| 1:0.3 |
+|**_Disattivato/Qualsiasi_** (il più breve ma il più difficile)|              |  -  |  -  |  -  |   -  |   -  |   -   |
+|**_Pianeggiante_** (il più lungo ma facile)  |              |     | 1:2 | 1:12| 1:30 | 1:50 | 1:74  |      
+|**_Meno collinoso_** (predefinito, bilanciato)|              |     | 1:1 | 1:4 | 1:8  | 1:10 | 1:15  |  
+|**_Collinoso_** (più difficile)              |              | 1:61| 1:20| 1:7 | 1: 3 | 1:0.5| 1:0.3 |
 
 <img src={require('@site/static/img/technical/pedestrian_incline.png').default} alt="Grafico Inclinazione Pedonale" />
 
 |                  **Option**                 | **Decline:** | &lt;9% | &lt;17% | &lt;35% | &lt;60% | &gt;=60% |
 |:--------------------------------------------|:-------------|-----|------|------|------|-------|
-|**_Disabled/Any_** (the shortest but hardest)|              |  -  |   -  |   -  |   -  |   -   |
-|**_Flat_** (the longest but easy)            |              | 1:5 | 1:10 | 1:17 | 1:25 | 1:40  |
-|**_Less hilly_** (default, balanced)         |              | 1:5 | 1:10 | 1:17 | 1:25 | 1:40  |
-|**_Hilly_** (more difficult)                 |              |  1:5| 1:10 | 1:17 | 1:25 | 1:40  |
+|**_Disattivato/Qualsiasi_** (il più breve ma il più difficile)|              |  -  |   -  |   -  |   -  |   -   |
+|**_Pianeggiante_** (il più lungo ma facile)  |              | 1:5 | 1:10 | 1:17 | 1:25 | 1:40  |
+|**_Meno collinoso_** (predefinito, bilanciato)|              | 1:5 | 1:10 | 1:17 | 1:25 | 1:40  |
+|**_Collinoso_** (più difficile)              |              |  1:5| 1:10 | 1:17 | 1:25 | 1:40  |
 
 <img src={require('@site/static/img/technical/pedestrian_decline.png').default} alt="Grafico Declino Pedonale" />
 

@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  Punti sulla mappa
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Panoramica {#overview}
 
-La mappa può visualizzare punti come [Preferiti](#favorites), [Punti di Interesse](#points-of-interest-pois), [Segnalibri](#markers), [Wikipedia](#-wikipedia), [Risultati della ricerca](#search-results-poi), [Note audio e video](#-audio--video-points-android) e [Modifiche OSM](#-osm-edit-points).
+La mappa può visualizzare punti come [Preferiti](#favorites), [Punti di Interesse](#points-of-interest-pois), [Segnalibri](#markers), [Wikipedia](#-wikipedia), [Risultati della ricerca](#search-results-poi), [Note multimediali](#-media-points-android) e [Modifiche OSM](#-osm-edit-points).
 
 
 ## Preferiti {#favorites}
@@ -109,6 +109,8 @@ Informazioni dettagliate su un punto di interesse si trovano nel [Menu contestua
 
 **Android**. Toccare il pulsante in basso a sinistra per passare dalla selezione di uno o più punti di interesse.
 
+**iOS**. Toccare una categoria per mostrarla sulla mappa. È possibile selezionare più categorie, che vengono spostate nel gruppo *<Translate ios="true" ids="shared_string_visible_on_map"/>* in cima all'elenco. Toccare di nuovo una categoria selezionata per nasconderla, oppure toccare *<Translate ios="true" ids="shared_string_clear_all"/>* per nasconderle tutte. Per trovare un tipo di PDI, inserirne il nome nel campo di ricerca.
+
 
 ### PDI per Stile Mappa {#map-style-poi}
 
@@ -163,7 +165,7 @@ Andare su: *<Translate ios="true" ids="shared_string_menu,map_markers"/>*
 
 I [Segnalibri mappa](../personal/markers.md) sono punti temporanei contrassegnati sulla mappa come bandierine. Il loro aspetto può essere personalizzato utilizzando **frecce** (Frecce sulla mappa) e **indicazione della distanza** (Linee di direzione).  
 
-Potete leggere di più sull'aspetto dei segnalibri in questo [articolo](../personal/markers#appearance-on-the-map).
+È possibile leggere di più sull'aspetto dei segnalibri in questo [articolo](../personal/markers#appearance-on-the-map).
 
 
 ## Waypoint della traccia {#track-waypoints}
@@ -212,6 +214,12 @@ Le [immagini a livello stradale (Mapillary)](../plugins/mapillary.md) sono visua
 
 Richiede il [plugin Mapillary](../plugins/mapillary.md).
 
+Su Android, le immagini a livello stradale di [Panoramax](../plugins/panoramax.md) sono visualizzate come linee viola e punti foto. È possibile [filtrare](../plugins/panoramax.md#data-filtering) le foto per autore, data o tipo. Per aprire una foto, toccare un punto foto.
+
+Andare su: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+Richiede il [plugin Panoramax](../plugins/panoramax.md).
+
 
 ## * Punto di parcheggio {#-parking-point}
 
@@ -249,13 +257,13 @@ OsmAnd ha punti di interesse speciali contrassegnati da un logo "W" e collegati 
 [Leggi di più](../plugins/wikipedia.md) su come scaricare e utilizzare la funzione Wikipedia in OsmAnd.
 
 
-## * Punti Audio / Video (Android) {#-audio--video-points-android}
+## * Punti multimediali (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Andare su: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Andare su: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![PDI AV](@site/static/img/map/av_poi.png)
 
@@ -263,9 +271,9 @@ Andare su: *<Translate android="true" ids="shared_string_menu,configure_map,laye
 
 </Tabs>
 
-Le note audio/video sono punti con dati audio, foto e video sulla mappa creati dagli utenti.  
+I punti multimediali sono note audio, video e foto create dagli utenti e mostrate sulla mappa.  
 
-Richiede il [plugin Note audio/video](../plugins/audio-video-notes.md).
+Richiede il [plugin File multimediali](../plugins/audio-video-notes.md).
 
 
 ## * Punti di modifica OSM {#-osm-edit-points}
@@ -332,7 +340,7 @@ I [Punti di interesse (PDI)](#points-of-interest-pois) sono luoghi di particolar
 
 I [Punti preferiti](#favorites) sono luoghi che gli utenti ritengono particolarmente importanti o interessanti e che salvano nel loro elenco di luoghi preferiti. I luoghi possono includere qualsiasi posizione che si desidera trovare e tornare a visitare in seguito.
 
-[Note audio/video](#-audio--video-points-android). In formato GPX, è possibile salvare registrazioni audio e video come waypoint. Ciò consente di associare file multimediali a posizioni specifiche sulla mappa o sul percorso.  
+[Note multimediali](#-media-points-android). In formato GPX, è possibile salvare registrazioni audio e video come waypoint. Ciò consente di associare file multimediali a posizioni specifiche sulla mappa o sul percorso.  
 
 Tutti questi tipi di punti possono essere salvati in formato GPX per fornire informazioni sulla posizione e aiutare nella navigazione e nella pianificazione del percorso. Servono a scopi diversi, ma l'idea generale è quella di memorizzare e trasmettere informazioni geografiche in modo da poterle utilizzare nelle proprie attività di navigazione.
 

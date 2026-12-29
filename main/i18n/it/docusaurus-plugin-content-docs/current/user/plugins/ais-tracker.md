@@ -14,16 +14,14 @@ import Translate from '@site/src/components/Translate.js';
 import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
-<InfoAndroidOnly />
-
 ## Panoramica {#overview}
 
 Il plugin **AIS Vessel Tracker** visualizza le posizioni dell'[Automatic Identification System (AIS)](https://en.wikipedia.org/wiki/Automatic_identification_system) e le informazioni dettagliate sulle imbarcazioni vicine. I dati AIS vengono ricevuti tramite una connessione di rete da un ricevitore AIS esterno.
 
 Il plugin può ricevere dati NMEA tramite una connessione di rete utilizzando TCP o UDP. Le posizioni GPS ricevute dai messaggi NMEA RMC/GGA possono essere utilizzate anche come Mia posizione in OsmAnd.
 
-:::caution DISCLAIMER
-**This plugin is a hobby project and is not designed for reliability or accuracy. DO NOT rely on this software for navigation or safety of life.**
+:::caution AVVERTENZA
+**Questo plugin è un progetto amatoriale e non è progettato per garantire affidabilità o precisione. NON fare affidamento su questo software per la navigazione o per la sicurezza delle persone.**
 :::
 
 ## Parametri di Configurazione Richiesti {#required-setup-parameters}
@@ -52,13 +50,13 @@ L'AIS opera su *frequenze VHF* (161.975 MHz e 162.025 MHz) e ha un raggio di seg
 
 <TabItem value="android" label="Android">
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais.png)
+![Localizzatore di imbarcazioni AIS](@site/static/img/plugins/ais/ais.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais.webp)
+![Localizzatore di imbarcazioni AIS](@site/static/img/plugins/ais/ais.webp)
 
 </TabItem>
 
@@ -76,13 +74,13 @@ Se configurato correttamente, le posizione delle imbarcazioni appariranno sulla 
 
 <TabItem value="android" label="Android">
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais_menu.png) ![AIS vessel tracker](@site/static/img/plugins/ais/ais_menu_2.png)
+![Localizzatore di imbarcazioni AIS](@site/static/img/plugins/ais/ais_menu.png) ![Localizzatore di imbarcazioni AIS](@site/static/img/plugins/ais/ais_menu_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais_menu.webp)
+![Localizzatore di imbarcazioni AIS](@site/static/img/plugins/ais/ais_menu.webp)
 
 </TabItem>
 
@@ -123,7 +121,7 @@ Le imbarcazioni AIS trasmettono tre tipi di dati:
 
 ### Simboli e Legende AIS {#ais-symbols-and-legends}
 
-[Guidelines for AIS Symbol Presentation](https://www.e-navigation.nl/sites/default/files/sn_circ243-rev.2_-_guidelines_for_the_presentation_of_navigation-related_symbols_terms_and_abbreviations.pdf)
+[Linee guida per la presentazione dei simboli AIS](https://www.e-navigation.nl/sites/default/files/sn_circ243-rev.2_-_guidelines_for_the_presentation_of_navigation-related_symbols_terms_and_abbreviations.pdf)
 
 | Simboli             | Descrizione   |
 |---------------------|---------------|
@@ -167,7 +165,7 @@ Le imbarcazioni AIS trasmettono tre tipi di dati:
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,plugin_ais_tracker_name,shared_string_settings"/>*
 
-![AIS settings](@site/static/img/plugins/ais/ais_settings_2.webp)  
+![Impostazioni AIS](@site/static/img/plugins/ais/ais_settings_2.webp)  
 
 </TabItem>
 
@@ -175,13 +173,13 @@ Le imbarcazioni AIS trasmettono tre tipi di dati:
 
 *<Translate ios="true" ids="shared_string_menu,plugins_menu_group"/>* → *AIS vessel tracker* → *<Translate ios="true" ids="shared_string_settings"/>* 
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais_settings_ios.webp)
+![Localizzatore di imbarcazioni AIS](@site/static/img/plugins/ais/ais_settings_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-The *AIS vessel tracker* plugin offers various settings to personalize navigation and interaction for users with disabilities. These settings are applied for all [profiles](../personal/profiles.md) in OsmAnd.
+Il plugin *AIS vessel tracker* offre varie impostazioni per personalizzare la navigazione e l'interazione per gli utenti con disabilità. Queste impostazioni si applicano a tutti i [profili](../personal/profiles.md) in OsmAnd.
 
 | Impostazione |  Descrizione  | Esempio  |
 |---------|---------------|----------|
@@ -191,16 +189,16 @@ The *AIS vessel tracker* plugin offers various settings to personalize navigatio
 | Indirizzo IP | Definisci l'IP della fonte dati AIS (se si usa TCP) | `192.168.200.16` |
 | Porta TCP   | Definisci il numero di porta TCP per i dati AIS | `4001` |
 | Porta UDP   | Definisci la porta UDP per la ricezione AIS di OsmAnd  | `10110` |
-| Receive AIS data even if OsmAnd is paused (*Android only*)   | Keep the AIS message listener running if OsmAnd is paused or in the background. If disabled, no AIS messages are received when OsmAnd is in the background  | `Yes/No` |
-| Use NMEA as location source (*iOS only*)   | Use GPS positions from RMC/GGA NMEA messages as My location  | `On/Off` |
+| Ricevi dati AIS anche se OsmAnd è in pausa (*solo Android*)   | Mantiene attivo l'ascolto dei messaggi AIS se OsmAnd è in pausa o in background. Se disabilitato, non viene ricevuto alcun messaggio AIS quando OsmAnd è in background  | `Yes/No` |
+| Usa NMEA come fonte di posizione (*solo iOS*)   | Usa le posizioni GPS dei messaggi NMEA RMC/GGA come La mia posizione  | `On/Off` |
 | | | |
 | **Timeout ricezione segnale AIS** | |  |
-| Ship outdated timeout      | Set timeout for ship outdated visibility: after this time without signal reception, the ship symbol will be crossed out | `2 - 15 min / Disabled` |
-| Timeout for visibility when ship is lost     | Set a timeout for AIS object visibility: If no signal is received within the specified duration, the object will be automatically removed from the display | `3 - 20 min` |
+| Timeout nave non aggiornata      | Imposta il timeout di visibilità per le navi non aggiornate: trascorso questo tempo senza ricevere segnale, il simbolo della nave verrà barrato | `2 - 15 min / Disabled` |
+| Timeout di visibilità per nave persa     | Imposta un timeout per la visibilità degli oggetti AIS: se non viene ricevuto alcun segnale entro il periodo specificato, l'oggetto viene rimosso automaticamente dalla visualizzazione | `3 - 20 min` |
 | | | |
 | **Avvisi sul Punto di Avvicinamento Minimo (CPA)** | | |
-| CPA Warning Time | L'imbarcazione è contrassegnata in rosso se il tempo al CPA è inferiore a questo limite | `1 - 60 min / Disabled` |
-| CPA Warning Distance | L'imbarcazione è contrassegnata in rosso se la distanza dal CPA è inferiore a questo limite | `0.02 - 2 nautical miles` |
+| Tempo di avviso CPA | L'imbarcazione è contrassegnata in rosso se il tempo al CPA è inferiore a questo limite | `1 - 60 min / Disabled` |
+| Distanza di avviso CPA | L'imbarcazione è contrassegnata in rosso se la distanza dal CPA è inferiore a questo limite | `0.02 - 2 nautical miles` |
 
 ### Modalità di Simulazione AIS {#ais-simulation-mode}
 
@@ -223,4 +221,4 @@ Le icone delle imbarcazioni appariranno in base ai dati simulati. Tocca l'icona 
 - [Interagire con la Mappa](../../user/map/interact-with-map.md)
 - [Impostazioni Globali](../../user/personal/global-settings.md)
 - [Mappe Vettoriali (Stili Mappa)](../../user/map/vector-maps.md)
-- [Nautical Plugin](../../user/plugins/nautical-charts.md)
+- [Plugin Nautico](../../user/plugins/nautical-charts.md)

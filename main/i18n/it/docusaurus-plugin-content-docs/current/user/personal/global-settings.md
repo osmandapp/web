@@ -1,5 +1,5 @@
 ---
-source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
+source-hash: b51b1a5cdf74e4faf7fc1d4da9898bf7f5e51b592186c1a5a9a33df08a2cb51f
 sidebar_position: 3
 title:  Impostazioni globali
 ---
@@ -27,7 +27,7 @@ Le **Impostazioni globali** sono le [impostazioni](../personal/profiles.md) gene
 
 Vai a: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
-![Impostazioni generali profili Android](@site/static/img/personal/profiles/global_sett_1_andr.png)  ![Impostazioni generali profili Android](@site/static/img/personal/profiles/global_sett_2_andr.png)
+![Impostazioni generali profili Android](@site/static/img/personal/profiles/global_sett_1_andr.webp)  ![Impostazioni generali profili Android](@site/static/img/personal/profiles/global_sett_2_andr.webp)
 
 </TabItem>
 
@@ -178,6 +178,17 @@ L'immagine per la visualizzazione 3D della mappa viene caricata tassello per tas
 </table>
 
 
+### Modalità di risparmio batteria {#battery-saving-mode}
+
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,battery_saving_mode"/> (solo Android)*
+
+![Impostazioni generali, Modalità di risparmio batteria](@site/static/img/personal/global-settings/battery_saving_mode_andr.webp)
+
+**<Translate android="true" ids="battery_saving_mode"/>** limita la mappa a 20 fotogrammi al secondo per ridurre il consumo della batteria e il surriscaldamento del dispositivo. Il movimento della mappa diventa meno fluido. Questa impostazione disattiva anche la dissolvenza in entrata e in uscita delle icone e delle etichette della mappa.
+
+L'impostazione è disponibile solo quando come motore di rendering della mappa è selezionata la [Versione 2 (OpenGL)](#map-rendering-engine). Su iOS, la Modalità di risparmio batteria si trova nelle impostazioni del [plugin Sviluppo](../plugins/development.md#troubleshooting).
+
+
 ## Privacy e sicurezza {#privacy-and-security}
 
 OsmAnd consente di scegliere se *[condividere la propria attività in-app](#analytics)* e gli [identificatori](#identifiers) (*solo Android*) nell'app, la possibilità di modificare la propria *[cronologia](#history)* e di utilizzare un *[proxy](#proxy)* (*solo Android*) a scelta.  
@@ -208,10 +219,10 @@ Vai a: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osm
 
 </Tabs>
 
-L'impostazione **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) o **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) consente di scegliere se fornire dati anonimi su *Mappe scaricate* e *Schermate visitate* (*Android*). Su iOS, questa impostazione controlla anche se l'app invia informazioni sulla campagna Apple Ads che ha portato all'installazione dell'app.  
+L'impostazione **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) o **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) consente di scegliere se fornire dati anonimi su *Mappe scaricate* e *Schermate visitate* (*Android*). Su iOS, questa impostazione controlla anche se l'app invia informazioni sulla campagna Apple Ads che ha portato all'installazione dell'app (campagna, gruppo di annunci, parola chiave e se l'installazione proviene da un clic su un annuncio) con le richieste di messaggi in-app e le richieste di acquisto. Quando l'impostazione è disabilitata, queste informazioni non vengono lette né inviate.  
 
 :::note
-I dati sulla vostra posizione o sui luoghi visualizzati sulla mappa non vengono raccolti.
+I dati sulla propria posizione o sui luoghi visualizzati sulla mappa non vengono raccolti.
 :::  
 
 ### Identificatori {#identifiers}
@@ -227,7 +238,7 @@ Un **UUID** (*Unique User Identifier* - Identificatore Unico Utente) viene gener
 - Un UUID casuale viene utilizzato per scaricare le mappe offline dai server di OsmAnd per controllare l'uso razionale delle risorse del server, prevedere l'utilizzo del traffico e fornire rapporti mensili generali sui download delle mappe.
 - L'UUID cambia ogni 3 mesi.  
 - A partire dalla versione 4.3 di OsmAnd, è possibile disabilitare la raccolta dei dati utente quando si utilizza l'app OsmAnd. In tal caso, l'UUID non verrà inviato con alcuna richiesta di download.
-- Per le installazioni da Google Play, l'app invia anche la campagna pubblicitaria che ha portato all'installazione (sorgente, mezzo e nome della campagna, e se l'installazione proviene da un clic su un annuncio) con le richieste di controllo aggiornamenti e di acquisto. Quando l'invio dell'UUID è disabilitato, queste informazioni non vengono lette né inviate.
+- Per le installazioni da Google Play, l'app invia anche la campagna pubblicitaria che ha portato all'installazione (sorgente, mezzo e nome della campagna, e se l'installazione proviene da un clic su un annuncio) con le richieste di messaggi in-app e le richieste di acquisto. Quando l'invio dell'UUID è disabilitato, queste informazioni non vengono lette né inviate.
 - È possibile leggere ulteriori informazioni nei [Termini di utilizzo (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier).
 
 

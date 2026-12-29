@@ -1,5 +1,5 @@
 ---
-source-hash: f1a828f975c96bbfda684d9dc28a964129f8890ae914445426256bb589a6171f
+source-hash: ccab9bdd2bc9b4c60077e206658bdc387e6fab50d6928208a75ca653bceea35a
 sidebar_position: 3
 title:  Menu principale
 ---
@@ -42,7 +42,7 @@ L'icona del [Menu principale](../widgets/map-buttons.md#main-menu) '&#8801;' si 
 ### Funzionalità {#features}
 
 - I [Segnalibri](../personal/markers.md) sono uno strumento che permette di contrassegnare un luogo sulla mappa.
-- [I miei luoghi](../personal/myplaces.md) è un menu che include per impostazione predefinita Preferiti e Tracce e in aggiunta può includere [Note A/V](../plugins/audio-video-notes.md) e [Modifiche OSM](../plugins/osm-editing.md) (se tali plugin sono attivati).
+- [I miei luoghi](../personal/myplaces.md) è un menu che include per impostazione predefinita Preferiti e Tracce e in aggiunta può includere [File multimediali](../plugins/audio-video-notes.md) e [Modifiche OSM](../plugins/osm-editing.md) (se tali plugin sono attivati).
 - [Cerca](../search/index.md) (Android) è uno strumento che permette di trovare il luogo o l'oggetto che esistono sulla mappa.
 - Il pulsante [Indicazioni](../widgets/map-buttons.md#navigation) permette di creare un percorso e avviare la navigazione.
 - [Configura mappa](../map/configure-map-menu.md) è un menu che permette di configurare la visualizzazione della mappa.

@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title:  Plugin
 ---
@@ -36,7 +36,7 @@ Per accedere alle funzionalità di un plugin, questo deve prima essere [abilitat
 
 Andare su: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Abilita*
 
-![Abilita plugin Android](@site/static/img/settings/plugins_enable_android.png) ![Esempio plugin Android](@site/static/img/settings/plugin_example_android.png)
+![Abilita plugin Android](@site/static/img/settings/plugins_enable_android.webp) ![Esempio plugin Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -78,10 +78,11 @@ I plugin di OsmAnd possono arricchire questi gruppi di funzionalità: **Livelli*
 | [Meteo](../plugins/weather.md) | [Livello mappa](../plugins/weather.md#display-weather-on-the-map), [Widget](../plugins/weather#weather-widgets), [Schermata](../plugins/weather.md#weather-forecast-screen) |
 | [Vista mappa nautica](#nautical-map-view) | [Stile mappa](../plugins/nautical-charts.md#nautical-map-style), [Profilo](../plugins/nautical-charts.md#nautical-profile)  |
 | [Vista mappa sci](#ski-map-view) | [Stile mappa](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Profilo](../plugins/ski-maps.md#skiing-profile) |
-|[Note audio/video](#audiovideo-notes) 🤖  | [Livello mappa](../plugins/audio-video-notes.md#show-all-on-the-map), [Menu contestuale](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
+|[File multimediali](#media) 🤖  | [Livello mappa](../plugins/audio-video-notes.md#show-all-on-the-map), [Menu contestuale](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
 |[Posizione parcheggio](#parking-position) | [Menu contestuale](../plugins/parking.md#set-a-spot), [Widget](../plugins/parking.md#parking-widget) |
 |[Modifica OpenStreetMap](#openstreetmap-editing)| [Livello mappa](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Livello mappa](../plugins/mapillary.md#map-layer), [Menu contestuale](../plugins/mapillary.md#map-context-menu) , [Widget](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Livello mappa](../plugins/panoramax.md#map-layer) |
 |[Sensori esterni](#external-sensors)  | [Widget](../plugins/external-sensors.md#widgets) |
 |[Metriche del veicolo](#vehicle-metrics)  | [Impostazioni personalizzate](../plugins/vehicle-metrics#scanner-settings), [Widget](../plugins/vehicle-metrics#widgets) |
 |[Astronomia](#astronomy)  | [Schermata](../plugins/astronomy.md#star-map-screen), [Menu contestuale](../plugins/astronomy.md#context-menu) |
@@ -106,7 +107,7 @@ La maggior parte dei plugin fornisce impostazioni specifiche per il profilo o gl
 
 <TabItem value="android" label="Android">
 
-![Impostazioni plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Impostazioni plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Impostazioni plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Impostazioni plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -126,7 +127,7 @@ I seguenti plugin forniscono le proprie impostazioni:
 |:------------|:-------|
 | [Registrazione viaggio](#trip-recording) | Configura le modalità operative della [registrazione del viaggio](../plugins/trip-recording.md#required-setup-parameters) |
 | [Meteo](#weather) | Configura le unità di misura per la visualizzazione degli eventi meteorologici |
-|[Note audio/video](#audiovideo-notes) 🤖  | Seleziona [formato video, durata di archiviazione, ecc.](../plugins/audio-video-notes.md#plugin-settings) |
+|[File multimediali](#media) 🤖  | Seleziona [formato video, durata di archiviazione, ecc.](../plugins/audio-video-notes.md#plugin-settings) |
 |[Modifica OpenStreetMap](#openstreetmap-editing)| Specifica il [login](../plugins/osm-editing.md#settings) utente  |
 |  [Sensori esterni](#external-sensors) 🤖  | Connetti a [Impostazioni](../plugins/external-sensors.md#required-setup-parameters) del dispositivo esterno |
 |  [Accessibilità](#accessibility) 🤖  | Le [Impostazioni](../plugins/accessibility.md#plugin-settings) consentono di utilizzare le [funzionalità di accessibilità di Android](https://www.android.com/accessibility/) all'interno di OsmAnd. |
@@ -170,9 +171,9 @@ La vista della mappa nautica fornisce una rappresentazione grafica dettagliata d
 
 La vista della mappa sciistica mostra i colori invernali e le piste da discesa o da fondo, così come le funivie, le seggiovie, le strutture e i servizi nelle vicinanze, il che è utile per navigare in destinazioni come aree ricreative, stazioni sciistiche e parchi giochi.
 
-### [Note audio/video](./audio-video-notes.md) {#audiovideo-notes}
+### [File multimediali](./audio-video-notes.md) {#media}
 
-Crea note audio/video per riferimenti futuri, ad esempio per ricordare un evento, una scena o un'interazione. Le note audio/video create sono disponibili da *I miei luoghi* e sulla mappa come un livello individuale di storie e pensieri creati dall'utente e legati a una geolocalizzazione. Solo per Android.  
+Crea note audio, video e foto per riferimenti futuri, ad esempio per ricordare un evento, una scena o un'interazione. Le note create sono disponibili dalla [scheda File multimediali](../personal/myplaces.md#media) in *I miei luoghi* e sulla mappa come un livello individuale di storie e pensieri creati dall'utente e legati a una geolocalizzazione. Solo per Android.  
 
 ### [Posizione parcheggio](./parking.md) {#parking-position}
 
@@ -185,6 +186,10 @@ Il plugin di modifica di OpenStreetMap consente di contribuire a OpenStreetMap, 
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 Visualizza le viste a livello stradale dei tuoi percorsi o luoghi di interesse, fornite da [Mapillary](https://www.mapillary.com/) (è necessaria una connessione a Internet).  
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Esplora le foto a livello stradale di [Panoramax](https://panoramax.xyz/), una piattaforma federata di immagini con licenza aperta, e scopri dove sono già state scattate delle foto (è necessaria una connessione a Internet).  
 
 ### [Sensori esterni](./external-sensors.md) {#external-sensors}
 

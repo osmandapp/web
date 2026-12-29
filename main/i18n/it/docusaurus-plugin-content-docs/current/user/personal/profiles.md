@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  Profili (Impostazioni)
 ---
@@ -292,7 +292,7 @@ La sezione **Altro** fornisce impostazioni di profilo aggiuntive per personalizz
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*solo Android*) – Tocca uno spazio vuoto sulla mappa per nascondere i pulsanti di controllo e i widget, massimizzando la visibilità della mappa.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*solo Android*) – Tocca uno spazio vuoto sulla mappa per nascondere i pulsanti di controllo e i widget, massimizzando la visibilità della mappa. Tocca la riga dell'impostazione per scegliere quali barre di sistema nascondere in aggiunta: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; disattivata per impostazione predefinita) e *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; attivata per impostazione predefinita). Scorri dal bordo dello schermo per mostrare per un momento le barre nascoste e tocca di nuovo la mappa per ripristinare tutto. Quando la barra di stato è nascosta su un dispositivo con un foro o una tacca per la fotocamera, la mappa riempie l'area corrispondente. Le impostazioni si applicano al profilo corrente e, dopo averle chiuse, puoi selezionare *<Translate android="true" ids="apply_to_all_profiles"/>*.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*solo Android*) – Disabilita le animazioni in modalità navigazione per transizioni dello schermo più veloci.
 

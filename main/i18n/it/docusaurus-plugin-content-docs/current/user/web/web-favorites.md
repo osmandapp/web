@@ -1,5 +1,5 @@
 ---
-source-hash: d8e3ac6bca80bf8500f62a33f57fa32a0ee54679443c3fba0d0abe6058494828
+source-hash: 569be238e877b1459090e0a4874d670d25d04a368d9fc2b71e876222031379d9
 sidebar_position: 6
 sidebar_label: Preferiti
 title: Preferiti
@@ -30,7 +30,7 @@ Dopo aver effettuato l'accesso a un account [**OsmAnd Pro**](../personal/osmand-
 Le seguenti azioni sono disponibili:
 
 - *Mostra sulla mappa* - mostra i punti preferiti dalla cartella scelta sulla mappa.
-- *Fissa cartella* - fissa una cartella in cima all'elenco dei Preferiti per un accesso rapido. Le cartelle fissate sono separate dalle altre cartelle. Per rimuovere una cartella dalla sezione superiore, seleziona *Annulla fissaggio cartella*. La cartella Personale è fissata per impostazione predefinita.
+- *Fissa cartella* - fissa una cartella in cima all'elenco dei Preferiti per un accesso rapido. Le cartelle fissate sono separate dalle altre cartelle. Per rimuovere una cartella dalla sezione superiore, seleziona *Rimuovi spillo dalla cartella*. La cartella Personale è fissata per impostazione predefinita.
 - *Rinomina* - nome e descrizione della cartella preferiti.
 - *Condividi* - apre le opzioni di condivisione. Puoi scegliere chi può accedere a questa cartella.
 - *Scarica* - scarica la cartella preferiti scelta.
@@ -40,18 +40,34 @@ Quando selezioni una cartella preferiti, la mappa centra automaticamente e regol
 
 Puoi anche utilizzare il pulsante **Focus** per nascondere tutti gli altri preferiti e tracce sulla mappa, semplificando la revisione della cartella selezionata. Disattiva la modalità Focus per ripristinare la visibilità degli altri oggetti della mappa.
 
+### Ordinare i preferiti {#sort-favorites}
+
+Usa il pulsante Ordina per cambiare l'ordine delle cartelle preferiti nell'elenco Preferiti e dei punti preferiti all'interno di una cartella. L'ordinamento selezionato viene salvato separatamente per l'elenco Preferiti e per ogni cartella.
+
+- *Cartelle preferiti* — Cronologico, Nome: A – Z, Nome: Z – A, Prima la data più recente, Prima la data meno recente.
+- *Punti preferiti* — Il più vicino alla posizione attuale, Il più vicino al centro della mappa, Cronologico, Nome: A – Z, Nome: Z – A.
+
+Ogni punto preferito nell'elenco mostra la distanza e una freccia di direzione. Sono blu quando vengono misurate dalla tua posizione attuale e arancioni quando vengono misurate dal centro dell'area visibile della mappa.
+
+- *Il più vicino alla posizione attuale* — ordina i punti in base alla distanza dalla tua posizione attuale. Se la tua posizione non è disponibile, ad esempio quando l'accesso alla posizione è bloccato nel browser, viene utilizzato il centro della mappa.
+- *Il più vicino al centro della mappa* — ordina i punti in base alla distanza dal centro dell'area visibile della mappa.
+
+L'ordine viene calcolato quando apri una cartella o selezioni un'opzione di ordinamento. Quando sposti la mappa o la tua posizione cambia, le distanze e le frecce vengono aggiornate, ma l'ordine resta invariato. Per riordinare i punti in base alla nuova posizione, seleziona di nuovo la stessa opzione.
+
+![Ordinamento dei preferiti](@site/static/img/web/favorites_sort.webp) ![Ordinamento dei preferiti](@site/static/img/web/favorites_sort_map_center.webp)
+
 ### Condividi {#share}
 
 Selezionando **Condividi** si apre la schermata di condivisione, dove è possibile configurare l'accesso a una cartella Preferiti. È possibile selezionare una delle seguenti modalità di accesso:
 - *Privato*. Solo tu puoi visualizzare la cartella. Passare a Privato revoca l'accesso per tutti gli utenti approvati in precedenza. Viene mostrato un dialogo di conferma prima che il cambiamento venga applicato.
-- *Solo richiesta*. Chiunque abbia il link può richiedere l'accesso. Le richieste appaiono nell'elenco In sospeso, dove possono essere approvate, negate o bloccate.
+- *Solo su richiesta*. Chiunque abbia il link può richiedere l'accesso. Le richieste appaiono nell'elenco In sospeso, dove possono essere approvate, negate o bloccate.
 - *Chiunque*. Chiunque abbia il link può visualizzare la cartella immediatamente, senza approvazione.  
 A seconda della modalità di accesso selezionata, il pulsante **Copia link** diventa disponibile. Il link può essere condiviso per consentire la visualizzazione o per richiedere l'accesso.
 
 La schermata di condivisione include tre elenchi di utenti:
-- Approvati — utenti che attualmente hanno accesso alla cartella.
+- Approvato — utenti che attualmente hanno accesso alla cartella.
 - In sospeso — utenti che hanno richiesto l'accesso e stanno attendendo l'approvazione o il rifiuto.
-- Bloccati — utenti che non sono autorizzati ad accedere o richiedere l'accesso.  
+- Bloccato — utenti che non sono autorizzati ad accedere o richiedere l'accesso.  
 Ogni voce utente include un menu che permette di cambiare il loro stato o rimuovere l'accesso.
 
 Durante la configurazione dell'accesso, potrebbero apparire i seguenti dialoghi:
@@ -92,7 +108,7 @@ La sezione **Descrizione** consente di aggiungere note o informazioni aggiuntive
 
 I preferiti possono essere organizzati in cartelle per una gestione più semplice e un accesso rapido. Selezionando la voce **Cartella** si apre un pannello secondario in cui è possibile selezionare le cartelle disponibili. Per impostazione predefinita viene selezionata automaticamente la cartella utilizzata in precedenza. Ogni cartella mostra anche il numero di punti preferiti al suo interno.
 
-È possibile creare nuove cartelle direttamente dal pannello di selezione delle cartelle. Selezionando il pulsante Aggiungi cartella si apre una finestra di dialogo in cui è possibile inserire il nome della cartella e scegliere la sua posizione nell'elenco Preferiti.
+È possibile creare nuove cartelle direttamente dal pannello di selezione delle cartelle. Selezionando il pulsante Aggiungi una nuova cartella si apre una finestra di dialogo in cui è possibile inserire il nome della cartella e scegliere la sua posizione nell'elenco Preferiti.
 
 La finestra di dialogo include anche una sezione Avanzate, in cui è possibile configurare le impostazioni di aspetto predefinite per la cartella. Queste impostazioni includono il colore, l'icona e la forma predefiniti che verranno applicati automaticamente ai punti preferiti aggiunti a questa cartella.
 

@@ -1,5 +1,5 @@
 ---
-source-hash: bf407399cdc5546133d08abd4e5c9fb3226abf61b6a07f922fcb5088bb047056
+source-hash: 557d0786f6663c4a73be356408d625cbb541a0370db4fc2c555f15942e184055
 sidebar_position: 5
 title: Ricerca
 ---
@@ -29,7 +29,7 @@ La ricerca per indirizzo ti aiuta a trovare un indirizzo esatto digitandolo per 
 
 ### [Ricerca Esplora](./search-history.md) {#search-explore}
 
-La scheda Esplora ti aiuta a scoprire i luoghi popolari intorno a te e a tornare ai luoghi della tua cronologia. Su Android la scheda ha due sezioni. Luoghi popolari nelle vicinanze mostra punti di riferimento e attrazioni famosi vicino alla tua posizione, e Cronologia elenca le tue ricerche precedenti e le destinazioni di navigazione. Su iOS è disponibile solo la cronologia delle ricerche, nella scheda Cronologia.
+La scheda Esplora ti aiuta a scoprire i luoghi popolari intorno a te e a tornare ai luoghi della tua cronologia. La scheda ha due sezioni. Luoghi popolari nelle vicinanze mostra punti di riferimento e attrazioni famosi vicino alla tua posizione, e Cronologia elenca le tue ricerche precedenti e le destinazioni di navigazione. 
 
 
 ### [Ricerca POI](./search-poi.md) {#search-poi}

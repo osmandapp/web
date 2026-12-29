@@ -1,5 +1,5 @@
 ---
-source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
+source-hash: a69cc08b99dc5935c08ddf5bd346ccab023569d739e32c7b3c65e03f28947187
 sidebar_position: 4
 title:  Parametri del veicolo
 ---
@@ -228,7 +228,7 @@ L'*Intervallo di velocità* non è disponibile per i profili con routing in line
 
 Le impostazioni *Orario di arrivo stimato* definiscono come OsmAnd calcola l'orario di arrivo durante la navigazione.
 
-- **Adattati alla mia velocità** — disattivata per impostazione predefinita. Quando l'impostazione è disattivata, l'orario di arrivo deriva dalla velocità prevista su ciascuna strada del percorso. Quando è attivata, OsmAnd divide la distanza rimanente per la tua velocità media nell'*Intervallo* selezionato. Viene conteggiato solo il movimento durante la navigazione, le soste vengono ignorate. Subito dopo l'avvio della navigazione, l'orario di arrivo combina la stima del percorso con la tua velocità media finché non ti sei mosso per l'intero *Intervallo*.
+- **Adattati alla mia velocità** — disattivata per impostazione predefinita. Quando l'impostazione è disattivata, l'orario di arrivo deriva dalla velocità prevista su ciascuna strada del percorso. Quando è attivata, OsmAnd divide la distanza rimanente per la tua velocità media nell'*Intervallo* selezionato. Viene conteggiato solo il movimento durante la navigazione, le soste vengono ignorate. Subito dopo l'avvio della navigazione, l'orario di arrivo combina la stima del percorso con la tua velocità media finché non ti sei mosso per l'intero *Intervallo* o per 15 minuti, a seconda di quale periodo sia più breve.
 - **Intervallo** — il periodo in cui viene misurata la tua velocità media, da 15 secondi a 60 minuti. Il valore predefinito è 15 minuti. L'impostazione è disponibile quando *Adattati alla mia velocità* è attivata.
 
 L'orario di arrivo adattato viene mostrato nei widget [*Tempo alla destinazione*](../../widgets/nav-widgets.md#time-to-destination) e [*Tempo al punto intermedio*](../../widgets/nav-widgets.md#time-to-intermediate), nella notifica di navigazione e in [Android Auto](../auto-car.md). Il tempo alla prossima svolta e i suggerimenti vocali non sono interessati.

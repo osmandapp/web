@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title: Itinerari
 sidebar_position: 11
 ---
@@ -28,7 +28,7 @@ OsmAnd dispone di molte potenti funzionalità per visualizzare diversi [itinerar
 
 Vai a: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
-![Configure Map Routes section](@site/static/img/map/configure_map_routes_android.png) ![Routes Classes](@site/static/img/map/routes_classes_android.webp)
+![Sezione Itinerari di Configura mappa](@site/static/img/map/configure_map_routes_android.png) ![Classi di itinerari](@site/static/img/map/routes_classes_android.webp)
 
 - Per visualizzare gli itinerari desiderati sulla mappa, attivali nell'*elenco Itinerari* del menu [Configura mappa](../../map/configure-map-menu.md).
 - OsmAnd può evidenziare gli [itinerari presenti su OpenStreetMap](https://wiki.openstreetmap.org/wiki/Relation:route). È possibile selezionarli toccando [il simbolo sull'itinerario](#save-as-a-track) e, se l'insieme visibile di itinerari è configurato correttamente, è possibile seguirne il colore e le icone.
@@ -38,7 +38,7 @@ Vai a: *<Translate android="true" ids="shared_string_menu,configure_map,renderin
 - Toccando un punto in cui si sovrappongono più itinerari viene visualizzato un menu contestuale con tutti gli itinerari che passano per quel punto. 
 - Per visualizzare tutti gli elementi del nuovo schema di rendering degli itinerari sono necessarie mappe vettoriali aggiornate. 
 
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Itinerari sulla mappa - escursionismo OSMC](@site/static/img/map/map-routes-hiking-osmc.png)![Itinerari sulla mappa - reti di nodi ciclabili](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 </TabItem>
 
@@ -46,14 +46,14 @@ Vai a: *<Translate android="true" ids="shared_string_menu,configure_map,renderin
 
 Vai a: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
-![Track menu iOS](@site/static/img/map/configure_map_routes_ios.png)
+![Menu traccia iOS](@site/static/img/map/configure_map_routes_ios.png)
 
 - Per visualizzare gli itinerari desiderati sulla mappa, attivali nell'*elenco Itinerari* del menu [Configura mappa](../../map/configure-map-menu.md).
 - OsmAnd può evidenziare gli [itinerari presenti su OpenStreetMap](https://wiki.openstreetmap.org/wiki/Relation:route). È possibile selezionarli toccando [il simbolo sull'itinerario](#save-as-a-track) e, se l'insieme visibile di itinerari è configurato correttamente, è possibile seguirne il colore e le icone.
 - È possibile creare una traccia sopra gli itinerari utilizzando lo strumento [Pianifica un itinerario](../../plan-route/create-route.md). 
 - Quando più itinerari percorrono la stessa strada, ciascun itinerario viene visualizzato come una linea semitrasparente separata posizionata sopra le altre.   
 
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Itinerari sulla mappa - escursionismo OSMC](@site/static/img/map/map-routes-hiking-osmc.png)![Itinerari sulla mappa - reti di nodi ciclabili](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 </TabItem>
 
@@ -66,13 +66,13 @@ Vai a: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_ca
 
 <TabItem value="android" label="Android">
 
-![Route info](@site/static/img/map/routes_osm.png) ![Route info](@site/static/img/map/routes_osm_1.png)
+![Informazioni sull'itinerario](@site/static/img/map/routes_osm.png) ![Informazioni sull'itinerario](@site/static/img/map/routes_osm_1.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route info](@site/static/img/map/routes_osm_ios_new.png) ![Route info](@site/static/img/map/routes_osm_ios_new_2.png)
+![Informazioni sull'itinerario](@site/static/img/map/routes_osm_ios_new.png) ![Informazioni sull'itinerario](@site/static/img/map/routes_osm_ios_new_2.png)
 
 </TabItem>
 
@@ -94,7 +94,7 @@ Nel **menu contestuale** è possibile:
 
 ### Dettagli area di arrampicata e parete rocciosa {#climbing-area-and-crag-details}
 
-![Climbing details](@site/static/img/map/climbing_andr.png)
+![Dettagli sull'arrampicata](@site/static/img/map/climbing_andr.png)
 
 Quando si seleziona un'[area di arrampicata o una parete rocciosa](./types-of-routes.md#climbing-routes), OsmAnd fornisce un riepilogo dettagliato del luogo di arrampicata, inclusi: nome e posizione, grado di difficoltà di arrampicata (UIAA, Francese, YDS, ecc.), tipo di roccia, altezza e lunghezza dell'itinerario, qualità dell'arrampicata e condizioni della superficie.
 
@@ -104,13 +104,13 @@ Quando si seleziona un'[area di arrampicata o una parete rocciosa](./types-of-ro
 
 <TabItem value="android" label="Android">
 
-![Route info](@site/static/img/map/route_info_1_andr_new.png) ![Route info](@site/static/img/map/route_info_2_andr_new.png)
+![Informazioni sull'itinerario](@site/static/img/map/route_info_1_andr_new.png) ![Informazioni sull'itinerario](@site/static/img/map/route_info_2_andr_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route info](@site/static/img/map/route_info_1_ios_new.png) ![Route info](@site/static/img/map/route_info_2_ios_new.png)
+![Informazioni sull'itinerario](@site/static/img/map/route_info_1_ios_new.png) ![Informazioni sull'itinerario](@site/static/img/map/route_info_2_ios_new.png)
 
 </TabItem>
 
@@ -131,19 +131,48 @@ Per visualizzare il grafico dell'altitudine, della pendenza o dei dettagli altim
 
 **Nota:** i dati altimetrici vengono generati automaticamente e possono differire leggermente in base ai dati disponibili.
 
+### Super-percorsi {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Sezione di un super-percorso sulla mappa Android](@site/static/img/map/super_route_map_andr.webp) ![Menu contestuale del super-percorso Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Sezione di un super-percorso sulla mappa iOS](@site/static/img/map/super_route_map_ios.webp) ![Menu contestuale del super-percorso iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Alcuni itinerari lunghi, come *EuroVelo 11* o *Tatranská magistrála*, sono super-percorsi: sono composti da diversi itinerari separati. Un super-percorso non ha una propria traccia, quindi si apre come un normale [menu contestuale della mappa](../../map/map-context-menu.md) anziché nella visualizzazione traccia.
+
+Nel menu contestuale di un super-percorso o di una delle sue sezioni, le seguenti righe collegano tra loro gli itinerari:
+
+- **<Translate android="true" ids="route_members"/>**. Le sezioni che compongono il super-percorso. Per ogni sezione è indicata la distanza dal punto aperto.
+- **<Translate android="true" ids="route_part_of"/>**. Il super-percorso a cui appartiene l'itinerario selezionato.
+- **<Translate android="true" ids="multipoligon_related"/>**. Altri itinerari collegati a quello selezionato.
+
+Tocca una sezione per aprirla come traccia, con le stesse [informazioni sull'itinerario](#route-info-and-elevation) e azioni di qualsiasi altro itinerario. Se una sezione non ha una traccia nei dati della mappa, si apre invece il suo normale menu contestuale.
+
+
 ### Salva come traccia {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/routes-4.png)   ![Routes on the ground](@site/static/img/map/routes-5.png)
+![Itinerari sul terreno](@site/static/img/map/routes-4.png)   ![Itinerari sul terreno](@site/static/img/map/routes-5.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/hiking.png)   ![Routes on the ground](@site/static/img/map/hiking_1.png)
+![Itinerari sul terreno](@site/static/img/map/hiking.png)   ![Itinerari sul terreno](@site/static/img/map/hiking_1.png)
 
 </TabItem>
 
@@ -158,13 +187,13 @@ Per salvare l'itinerario come *file GPX*, tocca il pulsante **Salva (Scarica)** 
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/routes_osm_3.png)
+![Itinerari sul terreno](@site/static/img/map/routes_osm_3.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/routes_osm_ios_3.png)
+![Itinerari sul terreno](@site/static/img/map/routes_osm_ios_3.png)
 
 </TabItem>
 
@@ -185,13 +214,13 @@ Verrà avviata la modalità [**Navigazione per traccia**](../../navigation/setup
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/route_search.png) ![Routes on the ground](@site/static/img/map/route_search_1_new.png)
+![Itinerari sul terreno](@site/static/img/map/route_search.png) ![Itinerari sul terreno](@site/static/img/map/route_search_1_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/route_search_ios.png) ![Routes on the ground](@site/static/img/map/route_search_1_ios.png)
+![Itinerari sul terreno](@site/static/img/map/route_search_ios.png) ![Itinerari sul terreno](@site/static/img/map/route_search_1_ios.png)
 
 </TabItem>
 
@@ -203,19 +232,21 @@ Per cercare, vai al menu *<Translate android="true" ids="search_button"/>* o a *
 
 Vai a *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* per trovare gli itinerari desiderati. I risultati della ricerca degli itinerari mostrano il nome dell'itinerario, il tipo di attività, la lunghezza, la posizione, la salita/discesa (su Android) e la distanza dal punto più vicino. 
 
+Un risultato che mostra la lunghezza di un itinerario apre questo itinerario come traccia, anche quando l'itinerario ha lo stesso nome di un [super-percorso](#super-routes).
+
 ### Filtri itinerari {#routes-filters}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/route_search_2_new.png) ![Routes on the ground](@site/static/img/map/route_search_3_new.png)
+![Itinerari sul terreno](@site/static/img/map/route_search_2_new.png) ![Itinerari sul terreno](@site/static/img/map/route_search_3_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/route_search_2_ios.png) ![Routes on the ground](@site/static/img/map/route_search_3_ios.png)
+![Itinerari sul terreno](@site/static/img/map/route_search_2_ios.png) ![Itinerari sul terreno](@site/static/img/map/route_search_3_ios.png)
 
 </TabItem>
 

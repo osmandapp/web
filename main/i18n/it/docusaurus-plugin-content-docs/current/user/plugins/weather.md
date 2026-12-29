@@ -216,7 +216,7 @@ Per ottenere informazioni meteorologiche complete, è possibile utilizzare i liv
 
 ![Domande e risposte sui livelli meteo](@site/static/img/plugins/weather/QA_weather_layers_andr.png)
 
-Per passare la visibilità dei livelli meteo, è possibile utilizzare i pulsanti *Azione rapida* sulla schermata della mappa. Le impostazioni generali per mostrare o nascondere i livelli si trovano nella sezione [Meteo](#weather-forecast-screen) separata del *Menu principale*. Nell'articolo [Azione rapida](../widgets/quick-action.md#configure-map) troverete un elenco dei livelli disponibili per la visualizzazione. Se avete bisogno di un accesso rapido a questa configurazione della mappa, utilizzate lo strumento *Pulsante personalizzato*.
+Per passare la visibilità dei livelli meteo, è possibile utilizzare i pulsanti *Azione rapida* sulla schermata della mappa. Le impostazioni generali per mostrare o nascondere i livelli si trovano nella sezione [Meteo](#weather-forecast-screen) separata del *Menu principale*. Nell'articolo [Azione rapida](../widgets/quick-action.md#configure-map) è presente un elenco dei livelli disponibili per la visualizzazione. Se è necessario un accesso rapido a questa configurazione della mappa, si può utilizzare lo strumento *Pulsante personalizzato*.
 
 - Andare su [Aggiungi azione](../widgets/quick-action.md#custom-buttons): *Menu → Configura schermata → Pulsanti personalizzati → Azione rapida → Aggiungi azione → Configura mappa*.
 - Aggiungere uno o più pulsanti di Azione rapida per modificare la visibilità di un particolare livello meteo.
@@ -229,7 +229,7 @@ Per passare la visibilità dei livelli meteo, è possibile utilizzare i pulsanti
 Quando la scheda Meteo è aperta, se non diversamente specificato, le informazioni meteorologiche richieste vengono scaricate dalla rete. È possibile utilizzare le [previsioni meteo](#download-forecast) precaricate sui propri dispositivi. Le informazioni meteorologiche vengono automaticamente memorizzate nella cache dopo il download e possono essere utilizzate offline fino alla scadenza delle previsioni.  
 
 :::tip
-Sui dispositivi Android, è possibile controllare quando i dati meteo sono stati scaricati toccando il *widget Meteo*. Il plugin OsmAnd Development deve essere abilitato.  
+Sui dispositivi Android, è possibile controllare quando i dati meteo sono stati scaricati toccando il *widget Meteo*. Il plugin Sviluppo OsmAnd deve essere abilitato.  
 ![Data della cache meteo Android](@site/static/img/plugins/weather/weather_cash_andr.png)  
 :::
 

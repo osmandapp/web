@@ -1,5 +1,5 @@
 ---
-source-hash: a0e664d9019f9bb0ffdaf6b9ff9e93af1d9adfce16dee1876bc0696803ea64e7
+source-hash: 29ca47c0ccbaec7eec527d0e7bf1352685a825a985d82026501a94b92bfb66d2
 sidebar_position: 1
 title:  Preparazione del percorso
 ---
@@ -477,6 +477,8 @@ Vai a: *<Translate android="true" ids="shared_string_navigation,shared_string_se
 </Tabs>
 
 Per costruire un percorso, tutte le **mappe necessarie** devono essere scaricate e avere la stessa data di rilascio. Su Android, se le mappe richieste hanno date di rilascio diverse, OsmAnd può passare al routing Standard quando il [Metodo di calcolo del percorso](../routing/car-based-routing.md#route-parameters---car) è impostato su Automatico.
+
+Se da tali mappe viene comunque costruito un percorso veloce, questo potrebbe essere incompleto e terminare prima della destinazione. In questo caso, OsmAnd per Android mostra un messaggio con i nomi delle mappe da aggiornare. Aggiornarle in *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*, quindi costruire di nuovo il percorso.
 
 Si noti che in alcune situazioni il messaggio di mappe mancanti potrebbe essere nascosto nel menu di preparazione del percorso. Se si trascina verso l'alto il menu di navigazione, si vedranno le possibili ragioni per cui il percorso non ha potuto essere calcolato.
 

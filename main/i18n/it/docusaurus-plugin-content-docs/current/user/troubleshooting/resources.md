@@ -1,7 +1,7 @@
 ---
-source-hash: 09518f7c9f30ff95cf4ee3c22d11fc8d1867a10a1fa6a3ea3d7b5c046dd047c7
+source-hash: d43da7ec67660145b04965d60d0c3de99861b40e2580df01e41f994efe7f173f
 sidebar_position: 9
-title: Resources and Customizations
+title: Risorse e personalizzazioni
 ---
 
 import Tabs from '@theme/Tabs';
@@ -55,7 +55,7 @@ L'elenco seguente fornisce convertitori per vari tipi di dati supportati da OsmA
 | Topo map into printable| Questo è [uno strumento](https://github.com/acui/osmand_topo_map_generator) per generare una mappa topografica stampabile utilizzando screenshot da OsmAnd (https://osmand.net). La mappa utilizza la griglia UTM e contiene informazioni sulla declinazione. Deve essere utilizzata con una bussola o un dispositivo GPS con coordinate UTM.| [GitHub](https://github.com/acui/osmand_topo_map_generator)|
 | GPX Solar | GPXsolar proietta un raggio verso il sole da ogni punto di una traccia GPX e lo confronta con il terreno e la vegetazione (LiDAR HD 0,5 m / IGN), per una data e un'ora specificate. Indica, metro per metro, sole o ombra. | [GPX Solar](https://github.com/nico579/gpxsolar)|
 | lidar2map | Uno strumento autonomo che scarica dati LiDAR pubblici dai portali nazionali di 22 paesi | [lidar2map](https://github.com/nico579/lidar2map)|
-| GPX slope colours | Colora una traccia GPX in base alla pendenza: salite, discese e tratti pianeggianti diventano tracce separate con il proprio colore, scritto nel file in modo che OsmAnd le visualizzi. Il gradiente è firmato, quindi segue la direzione di marcia. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
+| GPX slope colors | Colora una traccia GPX in base alla pendenza: salite, discese e tratti pianeggianti diventano tracce separate con il proprio colore, scritto nel file in modo che OsmAnd le visualizzi. Il gradiente è firmato, quindi segue la direzione di marcia. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
 
 ## Risorse personalizzate {#custom-resources}
 
@@ -94,6 +94,7 @@ Di seguito è riportato un elenco di [plugin personalizzati](../plugins/custom.m
 | 🇺🇸Terre e sentieri USA | Una raccolta di mappe specializzate degli Stati Uniti, convertite in formato OBF per OsmAnd, che includono<ul><li>[USGS Public lands and protected areas (PAD-US 3.0), per stato](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview),</li><li>[USFS Trails and Roads, a livello nazionale](https://www.fs.usda.gov/visit/maps),</li><li>[BLM Roads and Trails, a livello nazionale](https://www.blm.gov/maps),</li><li>[BLM Recreation Activity POIs, a livello nazionale](https://www.blm.gov/maps),</li><li>[Private lands (parcel data), per alcuni stati](https://www.usgs.gov/core-science-systems/ngp/tnm-corps/authoritative-source-parcel-viewer)</li></ul>Maggiori informazioni su [Reddit](https://www.reddit.com/r/OsmAnd/comments/19erp5z/padus_usgs_topo_usgs_national_map_arcgis_world/). | [🇺🇸Terre e sentieri USA](https://osmand.net/uploads/plugins/us.maps/2/us.maps-2.osf)  |
 | 🇵🇱Mappa UMP della Polonia | [UMP](https://ump.waw.pl/) copre la maggior parte della Polonia con uno sforzo di sviluppo continuo. Per molto tempo è stato usato il nome UMP-pcPL (mapą prawie całej Polski). | [🇵🇱Mappa UMP della Polonia](https://osmand.net/uploads/plugins/UMP_map.plugin/1/UMP_map.plugin-1.osf)  |
 | Outdoor Explorer  |  Questo plugin include uno stile di mappa leggero che migliora la visibilità di strade sterrate e sentieri in OsmAnd.  | [Outdoor Explorer](https://osmand.net/uploads/plugins/outdoor-explorer.plugin/1/outdoor-explorer.plugin-1.osf)  |
+| 🇺🇸GeOsm Colorado Geology | Una carta geologica offline del Colorado: unità rocciose toccabili con descrizioni, faglie, riepiloghi dei fossili, miniere e simboli di direzione e immersione, con uno stile di mappa "GeOsm geology" e punti di riferimento opzionali con immagini. Dati da [Macrostrat](https://macrostrat.org), USGS, National Park Service e Paleobiology Database. [Note di installazione e sorgente](https://github.com/Ogrueb/GeOsmAnd). | [🇺🇸GeOsm Colorado Geology](https://github.com/Ogrueb/GeOsmAnd/releases/latest/download/GeOsm_Colorado.osf) |
 
 
 ### Stili di mappa {#map-styles}
@@ -110,11 +111,13 @@ Il file predefinito [render.xml](https://github.com/osmandapp/OsmAnd-resources/b
 | Confini amministrativi evidenziati | Lo stile di rendering della mappa si basa su quello predefinito di OsmAnd, con confini amministrativi più evidenziati per una migliore visibilità. |[Confini amministrativi evidenziati](https://github.com/Max1234-Ita/GuidaOsmand/blob/main/risorse/rendering/en_highlighted_boundaries.md)|
 | Mappa Open Fiets | [The Openfietsmap](https://sites.google.com/site/openfietsmap/home?authuser=0) è uno stile di mappa incentrato sul ciclismo, che evidenzia le corsie ciclabili (in rosso), i percorsi ciclabili (tratteggiati in blu), le piste ciclabili (tratteggiate in rosso) e le strade a traffico veicolare limitato, come le strade ciclabili (bordi rossi continui).  |[Stile OpenFietsMap GitHub](https://github.com/ligfietser/OFM_Osmand)|
 | Stile di mappa Selection | Lo ["Stile di mappa Selection"](https://groups.google.com/g/osmand/c/DS7WywdgsDA) è uno stile di mappa di Holder Tamm che consente di scegliere se nascondere o meno determinati oggetti.  |["Stile di mappa Selection"](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
+| Slate coast | Uno stile predefinito ricolorato nello spirito delle mappe dei videogiochi open world: isolati grigi e acqua color verde acqua di giorno, una tavolozza neon di notte. Realizzato dal team di OsmAnd, descritto nell'[articolo del blog](https://osmand.net/blog/slate-coast-style). |[slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=docs&utm_medium=website&utm_campaign=slate_coast_style)|
 | ExplorerRS | [Lo stile di rendering ExplorerRS](https://github.com/sykoram/OsmAnd-ExplorerRS) si basa principalmente su UniMap e routes.addon.render.xml  |["Stile di mappa ExplorerRS"](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
 | Storm Chasing | [Si tratta di uno stile di rendering OsmAnd ottimizzato per l'inseguimento di tempeste](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing rendering style](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Forest and Wildlife Sanctuaries | Evidenzia le aree protette forestali e faunistiche nelle Alpi Bavaresi con confini colorati o poligoni ombreggiati. | [ProtectedAreasRendering](https://github.com/Chefche/OsmandProtectedAreasRendering) |
 
 
-### Routing
+### Calcolo del percorso {#routing}
 
 Il file predefinito `routing.xml` può essere personalizzato per regolare gli algoritmi e i parametri di instradamento per condizioni specifiche.
 

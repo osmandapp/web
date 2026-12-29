@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title:  Mappe e Risorse
 ---
@@ -127,7 +127,7 @@ La scheda **Download** consente di scaricare vari tipi di mappe dai server di Os
 ***La scheda dei download è composta da gruppi di mappe:***
 
 - **Info memoria dispositivo**. Visualizza la quantità di spazio occupato e libero sul tuo dispositivo.
-- **Contatore mappe** (***Versione gratuita***). Mostra quante mappe ti sono rimaste da scaricare.
+- **Banner <Translate android="true" ids="free_version_title"/>** (*solo versione gratuita*). Mostra la regione gratuita e il pulsante *<Translate android="true" ids="get_unlimited_downloads"/>*. [Maggiori informazioni](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Mappe extra](#extra-maps). Mostra i dati della mappa per il [Pacchetto personalizzato](../plugins/custom.md).
 - **Regioni**. Elenco per continente e regione del mondo: *Africa, Antartide, Asia, Australia e Oceania, America Centrale, Europa, Nord America, Russia e Sud America.*
 - [Mappe mondiali](#world-maps). Un elenco di mappe del mondo intero: *Correzione altitudine mondiale (solo Android)*, *Mappa panoramica mondiale*, *Tutto il mondo (Previsioni meteo)*
@@ -136,7 +136,7 @@ La scheda **Download** consente di scaricare vari tipi di mappe dai server di Os
 - **Altre mappe**. Mappe che non possono essere assegnate alla gerarchia di mappe corrente perché non sono supportate o saranno disponibili nelle versioni future.
 - [Istruzioni vocali](../navigation/guidance/voice-navigation.md) (*solo Android*). Pacchetti vocali per le istruzioni di navigazione.
 - [Caratteri mappa](../map/vector-maps.md#map-fonts-android) (*solo Android*). File di caratteri aggiuntivi per visualizzare il testo sulla mappa.
-- **Cerca città o regione** (*solo Android*). Uno strumento di ricerca rapida nella parte superiore della scheda dei download (icona a forma di lente d'ingrandimento) per trovare la città o la regione desiderata.
+- **Cerca città o regione**. Uno strumento di ricerca rapida nella scheda dei download per trovare la città o la regione desiderata.
 
 ### Mappe Mondiali {#world-maps}
 

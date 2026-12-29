@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  Sviluppo OsmAnd
 ---
@@ -47,7 +47,7 @@ Usa uno dei seguenti percorsi per aprire le impostazioni del plugin:
 
 <TabItem value="android" label="Android">  
 
-![Impostazioni di sviluppo Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Impostazioni di sviluppo Android 2](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Impostazioni di sviluppo Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Impostazioni di sviluppo Android 2](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ Usa uno dei seguenti percorsi per aprire le impostazioni del plugin:
 ### Risoluzione dei problemi {#troubleshooting}
 
 - **Simula la tua posizione** (*Android* / *iOS*). [Simula](#gpx-track-simulation) la posizione e il movimento utilizzando una traccia GPX.
-- **Modalità risparmio energetico** (*Android* / *iOS*). Questa impostazione riduce [la frequenza di aggiornamento dello schermo](#map-rendering-fps-widget) di 20 fotogrammi al secondo per aiutare a risparmiare la batteria durante l'uso delle applicazioni. Disattiva anche la dissolvenza graduale in entrata e in uscita di icone ed etichette della mappa.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). Questa impostazione limita [la frequenza di aggiornamento della mappa](#map-rendering-fps-widget) a 20 fotogrammi al secondo per ridurre il consumo della batteria e il surriscaldamento del dispositivo. Il movimento della mappa diventa meno fluido. Disattiva anche la dissolvenza graduale in entrata e in uscita di icone ed etichette della mappa. Su Android, questa impostazione si trova in [Impostazioni globali](../personal/global-settings.md#battery-saving-mode).
 - **Usa icone di posizione 3D** (*iOS*). Permette di selezionare un'icona 3D per l'[icona La mia posizione](../personal/profiles.md#my-location-appearance).
 - **Simula dati OBD** (*Android* / *iOS*). Permette la simulazione dell'uso dello [scanner OBD](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Visualizza le prestazioni di rendering e navigazione.
@@ -94,11 +94,8 @@ Usa uno dei seguenti percorsi per aprire le impostazioni del plugin:
 
 ### Algoritmi interni {#internal-algorithms}
 
-:::caution Solo Android
-:::
-
-- **Modalità provvisoria**. Esegue OsmAnd senza la libreria C++ nativa, utilizzando implementazioni Java per il rendering della mappa e il calcolo del percorso. L'app passa automaticamente a questa modalità se la libreria nativa non si avvia correttamente, consentendo comunque l'avvio e l'uso dell'applicazione. Il rendering della mappa e il calcolo del percorso risultano notevolmente più lenti mentre la modalità provvisoria è attiva. 
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **Modalità provvisoria** (*Android*). Esegue OsmAnd senza la libreria C++ nativa, utilizzando implementazioni Java per il rendering della mappa e il calcolo del percorso. L'app passa automaticamente a questa modalità se la libreria nativa non si avvia correttamente, consentendo comunque l'avvio e l'uso dell'applicazione. Il rendering della mappa e il calcolo del percorso risultano notevolmente più lenti mentre la modalità provvisoria è attiva.
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). Utilizza la [Ricerca spaziale](../search/search-all.md#spatial-search) per le ricerche di PDI e indirizzi. Questa opzione è abilitata per impostazione predefinita. Disattivala per utilizzare il motore di ricerca standard. Su iOS, questa opzione si trova nella sezione *<Translate ios="true" ids="shared_string_search"/>*.
 
 
 ### Impostazioni di memoria {#memory-settings}

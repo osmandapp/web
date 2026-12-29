@@ -1,5 +1,5 @@
 ---
-source-hash: 0c19d193401abb84484ff5570c24cad44445840c466f64041a7446ed6afebfa6
+source-hash: 691acdae756813975ca88fcb3e5fbca82e793e2046cb84c4dd634c1119a51b49
 sidebar_position: 5
 sidebar_label: Tracce
 title: Tracce
@@ -33,7 +33,7 @@ Si tratta di una funzionalità a pagamento <ProFeature/>. Per utilizzarla, acced
 La sezione Tracce contiene tutti gli strumenti e le azioni relativi alle tracce. Sono disponibili le seguenti opzioni:
 
 - Mostra tracce da [OsmAnd Cloud](#cloud-tracks).
-- Aggiungere tracce sulla mappa (cartella **Visibili sulla mappa**).
+- Aggiungere tracce sulla mappa (cartella **Visibile sulla mappa**).
 - Visualizzare tutte le info sulle tracce e il grafico
 - Modifica tracce e aggiungile al Cloud.
 - Scarica ed elimina tracce.
@@ -63,7 +63,7 @@ Se non è possibile importare o salvare una traccia in OsmAnd Cloud, una finestr
 
 ## Visibile sulla mappa {#visible-on-the-map}
 
-La vista **Visibili sulla mappa** elenca tutte le tracce attualmente visualizzate sulla mappa. Qualsiasi traccia può essere aggiunta a questa lista dal pannello principale Tracce utilizzando l'opzione **⋮ → Rendi il percorso visibile**.
+La vista **Visibile sulla mappa** elenca tutte le tracce attualmente visualizzate sulla mappa. Qualsiasi traccia può essere aggiunta a questa lista dal pannello principale Tracce utilizzando l'opzione **⋮ → Rendi il percorso visibile**.
 
 Le tracce visibili sulla mappa sono evidenziate in blu, mentre le tracce attualmente nascoste appaiono in grigio. Un interruttore accanto a ogni traccia ti permette di mostrarla o nasconderla rapidamente. Il pulsante **Nascondi tutto** disattiva tutte le tracce visibili contemporaneamente.
 
@@ -79,7 +79,7 @@ Sotto l'elenco principale, la sezione **Visibili di recente** mostra le tracce c
 Fai clic sul pulsante a tre punti (⋮) per aprire il menu *Cartella traccia*. Da qui, puoi:
 
  - Scarica come OSF.
- - Scarica come Collezione OBF. Esporta la cartella in formato binario OsmAnd, scegliendo un [file OBF](https://osmand.net/docs/technical/osmand-file-formats/osmand-obf/) o un [Travel OBF](https://osmand.net/blog/routes#generated-travel-routes).
+ - Scarica come collezione OBF. Esporta la cartella in formato binario OsmAnd, scegliendo un [file OBF](https://osmand.net/docs/technical/osmand-file-formats/osmand-obf/) o un [Travel OBF](https://osmand.net/blog/routes#generated-travel-routes).
       -  **File OBF**. Puoi scaricare una mappa OBF offline e aprirla con OsmAnd sul tuo dispositivo. È adatta per visualizzare un gran numero di tracce sulla mappa.
       -  **Travel OBF**. Puoi anche importare una mappa di tracce come libro di viaggio, che ti permette di selezionare tracce individuali sulla mappa e utilizzarle come normali file GPX. Un libro di viaggio supporta anche funzionalità come la visualizzazione delle tracce come punti, il filtraggio delle tracce per tipo di attività e il filtraggio dei waypoint.
  - Rinomina. Apre una finestra di dialogo in cui puoi inserire un nuovo nome per la cartella selezionata. La modifica viene sincronizzata con OsmAnd Cloud e apparirà su tutti i dispositivi connessi.
@@ -89,18 +89,18 @@ Fai clic sul pulsante a tre punti (⋮) per aprire il menu *Cartella traccia*. D
 
 ### Cartelle intelligenti {#smart-folders}
 
-**Smart Folders** creati sui dispositivi mobili possono essere sincronizzati e visualizzati nella versione web tramite OsmAnd Cloud. Per assicurarne la visualizzazione sul web, la sincronizzazione di [OsmAnd Settings](../personal/osmand-cloud.md#select-data-to-back-up) deve essere abilitata nelle impostazioni di Cloud.  
-Go to: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_cloud,shared_string_settings,backup_data"/>*
+Le **Cartelle intelligenti** create sui dispositivi mobili possono essere sincronizzate e visualizzate nella versione web tramite OsmAnd Cloud. Per assicurarne la visualizzazione sul web, la sincronizzazione di [Impostazioni di OsmAnd](../personal/osmand-cloud.md#select-data-to-back-up) deve essere abilitata nelle impostazioni di Cloud.  
+Vai a: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_cloud,shared_string_settings,backup_data"/>*
 
-Gli Smart Folders sono attualmente memorizzati come parte delle impostazioni globali, quindi vengono caricati nel Cloud solo quando la sincronizzazione delle Impostazioni è attiva. Dopo aver creato o modificato uno Smart Folder, si consiglia di eseguire una sincronizzazione manuale per aggiornare i dati.
+Le Cartelle intelligenti sono attualmente memorizzate come parte delle impostazioni globali, quindi vengono caricate nel Cloud solo quando la sincronizzazione delle Impostazioni è attiva. Dopo aver creato o modificato una Cartella intelligente, si consiglia di eseguire una sincronizzazione manuale per aggiornare i dati.
 
-Sul web, gli Smart Folders vengono visualizzati nell'elenco delle tracce con un'icona a stella distinta, rendendoli facili da distinguere dalle cartelle normali. Il nome della cartella viene sincronizzato per primo, mentre l'elenco delle tracce dipende dalla configurazione della cartella sul dispositivo.
+Sul web, le Cartelle intelligenti vengono visualizzate nell'elenco delle tracce con un'icona a stella distinta, rendendole facili da distinguere dalle cartelle normali. Il nome della cartella viene sincronizzato per primo, mentre l'elenco delle tracce dipende dalla configurazione della cartella sul dispositivo.
 
-Le tracce vengono visualizzate solo se la configurazione dello Smart Folder è supportata sul web. Ciò include sia le [impostazioni di filtro](../personal/tracks/smart-folder.md#search-filter) sia le [opzioni di raggruppamento](../personal/tracks/smart-folder.md#managing-smart-folders). Se vengono utilizzati parametri non supportati (ad esempio, città più vicina), la cartella potrebbe apparire senza tracce. Per una migliore compatibilità, utilizza parametri comuni come attività, data, distanza o durata.
+Le tracce vengono visualizzate solo se la configurazione della Cartella intelligente è supportata sul web. Ciò include sia le [impostazioni di filtro](../personal/tracks/smart-folder.md#search-filter) sia le [opzioni di raggruppamento](../personal/tracks/smart-folder.md#managing-smart-folders). Se vengono utilizzati parametri non supportati (ad esempio, città più vicina), la cartella potrebbe apparire senza tracce. Per una migliore compatibilità, utilizza parametri comuni come attività, data, distanza o durata.
 
-La sincronizzazione degli Smart Folder può variare a seconda della piattaforma e della configurazione di sincronizzazione. Per risultati più coerenti, assicurati che la sincronizzazione Cloud sia abilitata e aggiornata su tutti i dispositivi.
+La sincronizzazione delle Cartelle intelligenti può variare a seconda della piattaforma e della configurazione di sincronizzazione. Per risultati più coerenti, assicurati che la sincronizzazione Cloud sia abilitata e aggiornata su tutti i dispositivi.
 
-Il menu a tre punti (⋮) fornisce azioni aggiuntive per lo Smart Folder. Puoi scaricare la cartella (*Scarica come OSF*, *Scarica come collezione OBF*), rinominarla (*Rinomina*) o eliminarla (*Elimina*).
+Il menu a tre punti (⋮) fornisce azioni aggiuntive per la Cartella intelligente. Puoi scaricare la cartella (*Scarica come OSF*, *Scarica come collezione OBF*), rinominarla (*Rinomina*) o eliminarla (*Elimina*).
 
 ![Cartelle intelligenti](@site/static/img/web/smart_folder_new.png) ![Cartelle intelligenti](@site/static/img/web/smart_folder_menu_new.png)
 
@@ -111,17 +111,19 @@ Le tracce GPX che hai in [OsmAnd Cloud](../personal/osmand-cloud.md) saranno dis
 
 Quando selezioni una traccia, la mappa centra automaticamente e regola il livello di zoom per visualizzare l'intera traccia nell'area visibile della mappa.
 
-Puoi anche utilizzare il pulsante **Focus** per nascondere tutti gli altri preferiti e tracce sulla mappa, rendendo più facile esaminare la traccia selezionata. Disattiva la modalità Focus per ripristinare la visibilità degli altri oggetti della mappa.
+Puoi anche aprire una traccia visibile direttamente dalla mappa. Passa il cursore sulla linea della traccia per vedere il nome della traccia, quindi fai clic sulla linea o subito accanto per aprire il pannello della traccia. Il punto cliccato viene contrassegnato sia sulla linea della traccia sia sul grafico. Sposta il puntatore sul grafico per vedere altri punti della traccia, oppure fai clic altrove sulla mappa per rimuovere il contrassegno.
+
+Usa il pulsante **Focus** per nascondere tutti gli altri preferiti e tracce sulla mappa, rendendo più facile esaminare la traccia selezionata. Disattiva la modalità Focus per ripristinare la visibilità degli altri oggetti della mappa.
 
 Le seguenti funzionalità sono disponibili dopo aver selezionato una traccia cloud:
-- *Information* - visualizzazione dei dati della traccia.
+- *Informazioni* - visualizzazione dei dati della traccia.
 - *Elevazione* - grafico dell'elevazione.
 - *Velocità* - grafico della velocità.
-- *Slope* - grafico della pendenza.
+- *Pendenza* - grafico della pendenza.
 - *Ricalcola elevazione (satellite)* - ricalcola i valori di elevazione per la traccia selezionata e li mostra nel grafico dell'elevazione.
 - *Tipo di strada* - divide la traccia in segmenti per classificazione stradale.
-- *Surface* - mostra i tipi di superfici della traccia lungo il percorso.
-- *Smoothness* - visualizza la fluidità del segmento basata sui tag OSM.
+- *Superficie* - mostra i tipi di superfici della traccia lungo il percorso.
+- *Levigatezza* - visualizza la levigatezza del segmento basata sui tag OSM.
 
 ![Modifica GPX nel cloud di OsmAnd Web](@site/static/img/web/cloud_track_new.png) ![Modifica GPX nel cloud di OsmAnd Web](@site/static/img/web/cloud_track_details_new.png)
 
@@ -129,5 +131,5 @@ Le seguenti funzionalità sono disponibili dopo aver selezionato una traccia clo
 ## Articoli correlati {#related-articles}
 
 - [Gestisci tracce](../personal/tracks/manage-tracks.md)
-- [Analizzatore Tracce](../web/web-tracks-analyzer.md)
+- [Analizzatore percorsi](../web/web-tracks-analyzer.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)

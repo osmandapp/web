@@ -39,7 +39,7 @@ I file di configurazione _tts.js_ dovrebbero contenere un'intestazione come segu
 
 ## 3. Test dei messaggi vocali {#3-testing-of-voice-prompts}
 
-Puoi abilitare temporaneamente il plugin di sviluppo di OsmAnd, quindi andare nelle sue impostazioni e utilizzare il pulsante `Testa messaggi vocali`. Fornisce diversi esempi di annunci per ogni tipo di messaggio di OsmAnd, utilizzando un'ampia gamma di numeri per testare la formattazione e la pronuncia di tempo/distanza. La didascalia del pulsante indica il contenuto di base del messaggio, la formulazione esatta è specificata nel file tts.js che stai testando.
+Puoi abilitare temporaneamente il plugin di sviluppo di OsmAnd, quindi andare nelle sue impostazioni e utilizzare il pulsante `Test voice prompts`. Fornisce diversi esempi di annunci per ogni tipo di messaggio di OsmAnd, utilizzando un'ampia gamma di numeri per testare la formattazione e la pronuncia di tempo/distanza. La didascalia del pulsante indica il contenuto di base del messaggio, la formulazione esatta è specificata nel file tts.js che stai testando.
 C'è anche un pulsante di test che mostra le impostazioni del tuo dispositivo e le capacità linguistiche.
 
 Durante la navigazione, il messaggio vocale corrente può essere sempre attivato toccando il widget della freccia di svolta.

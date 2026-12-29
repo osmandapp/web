@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title:  Configura Schermata
 ---
@@ -523,7 +523,7 @@ Vai a: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*
 
 ![Layout Schermata Mappa](@site/static/img/widgets/map_screen_layout_1.png) ![Layout Schermata Mappa](@site/static/img/widgets/map_screen_layout_2.png)
 
-L'impostazione **Layout schermata mappa** consente di controllare come i pannelli dei widget sono disposti sulla schermata della mappa. Aiuta a prevenire la sovrapposizione di widget e pulsanti e migliora l'utilizzo dello spazio sullo schermo, specialmente quando si passa tra orientamenti portrait e landscape.
+L'impostazione **Layout schermata mappa** consente di controllare come i pannelli dei widget sono disposti sulla schermata della mappa. Aiuta a prevenire la sovrapposizione di widget e pulsanti e migliora l'utilizzo dello spazio sullo schermo, specialmente quando si passa tra orientamenti verticale e orizzontale.
 
 È possibile aprire le impostazioni del Layout schermata mappa dal menu Configura schermata, direttamente dalle azioni della schermata o tramite il menu a tre punti.
 
@@ -553,9 +553,9 @@ Vai a: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> �
 
 OsmAnd supporta due modalità di layout per la schermata della mappa:
 - **<Translate android="true" ids="single_layout"/>** – utilizza lo stesso layout dei widget per tutte le orientamenti dello schermo. Questa opzione è selezionata per impostazione predefinita.
-- **<Translate android="true" ids="separate_layouts"/>** – consente di configurare layout dei widget diversi per orientamenti Portrait e Landscape.
+- **<Translate android="true" ids="separate_layouts"/>** – consente di configurare layout dei widget diversi per gli orientamenti Verticale e Orizzontale.
 
-Quando Layout separati è abilitato, le modifiche apportate in un orientamento non influenzano l'altro. Questo è utile se si desidera ottimizzare la schermata della mappa in modo diverso per l'uso in portrait e landscape.
+Quando Layout separati è abilitato, le modifiche apportate in un orientamento non influenzano l'altro. Questo è utile se si desidera ottimizzare la schermata della mappa in modo diverso per l'uso in verticale e in orizzontale.
 
 </TabItem>
 
@@ -567,8 +567,8 @@ Vai a: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> �
 
 L'impostazione **<Translate ios="true" ids="screen_elements"/>** definisce se gli orientamenti **<Translate ios="true" ids="map_orientation_portrait"/>** e **<Translate ios="true" ids="map_orientation_landscape"/>** utilizzano gli stessi elementi della schermata o set indipendenti:
 
-- **<Translate ios="true" ids="screen_elements_shared"/>** – Landscape utilizza gli stessi elementi della schermata di Portrait. Le modifiche in un orientamento si applicano a entrambi. Questa opzione è selezionata per impostazione predefinita.
-- **<Translate ios="true" ids="screen_elements_independent"/>** – Portrait e Landscape hanno set indipendenti di elementi della schermata. Le modifiche apportate in un orientamento non influenzano l'altro.
+- **<Translate ios="true" ids="screen_elements_shared"/>** – l'orientamento Orizzontale utilizza gli stessi elementi della schermata di quello Verticale. Le modifiche in un orientamento si applicano a entrambi. Questa opzione è selezionata per impostazione predefinita.
+- **<Translate ios="true" ids="screen_elements_independent"/>** – gli orientamenti Verticale e Orizzontale hanno set indipendenti di elementi della schermata. Le modifiche apportate in un orientamento non influenzano l'altro.
 
 Tocca **✓** per applicare l'opzione selezionata.
 
@@ -579,7 +579,7 @@ Quando è selezionato **<Translate ios="true" ids="screen_elements_independent"/
 </Tabs>
 
 
-### Schede Portrait e Landscape {#portrait-and-landscape-tabs}
+### Schede Verticale e Orizzontale {#portrait-and-landscape-tabs}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -587,11 +587,11 @@ Quando è selezionato **<Translate ios="true" ids="screen_elements_independent"/
 
 ![Layout Schermata Mappa](@site/static/img/widgets/screen_layout_tabs.png)
 
-Quando Layout separati è abilitato, due schede diventano disponibili nella schermata Configura: **Portrait** e **Landscape**. Ogni scheda rappresenta un layout indipendente per l'orientamento dello schermo corrispondente. È possibile passare tra le schede toccandole.
+Quando Layout separati è abilitato, due schede diventano disponibili nella schermata Configura: **Verticale** e **Orizzontale**. Ogni scheda rappresenta un layout indipendente per l'orientamento dello schermo corrispondente. È possibile passare tra le schede toccandole.
 
 È possibile copiare il layout tra gli orientamenti. Per accedere a queste azioni, tocca il menu a tre punti per il pannello dei widget:
-- **<Translate android="true" ids="copy_from_portrait_layout"/>** – copia l'elenco dei widget dal layout Portrait al layout Landscape.
-- **<Translate android="true" ids="copy_from_landscape_layout"/>** – copia l'elenco dei widget dal layout Landscape al layout Portrait.
+- **<Translate android="true" ids="copy_from_portrait_layout"/>** – copia l'elenco dei widget dal layout Verticale al layout Orizzontale.
+- **<Translate android="true" ids="copy_from_landscape_layout"/>** – copia l'elenco dei widget dal layout Orizzontale al layout Verticale.
 
 Viene copiato solo l'elenco dei widget e l'operazione si applica all'interno dello stesso profilo.
 
@@ -603,21 +603,28 @@ Viene copiato solo l'elenco dei widget e l'operazione si applica all'interno del
 
 ![Layout Schermata Mappa](@site/static/img/widgets/screen_layout_landscape.webp)
 
-Le schede **<Translate ios="true" ids="map_orientation_portrait"/>** e **<Translate ios="true" ids="map_orientation_landscape"/>** sono sempre disponibili nella parte superiore del menu **<Translate ios="true" ids="layer_map_appearance"/>**. Ogni scheda mostra le impostazioni per l'orientamento dello schermo corrispondente. Quando **<Translate ios="true" ids="screen_elements"/>** è impostato su **<Translate ios="true" ids="screen_elements_independent"/>**, il menu si apre sulla scheda dell'orientamento attuale del dispositivo. Altrimenti, si apre sulla scheda Portrait.
+Le schede **<Translate ios="true" ids="map_orientation_portrait"/>** e **<Translate ios="true" ids="map_orientation_landscape"/>** sono sempre disponibili nella parte superiore del menu **<Translate ios="true" ids="layer_map_appearance"/>**. Ogni scheda mostra le impostazioni per l'orientamento dello schermo corrispondente. Quando **<Translate ios="true" ids="screen_elements"/>** è impostato su **<Translate ios="true" ids="screen_elements_independent"/>**, il menu si apre sulla scheda dell'orientamento attuale del dispositivo. Altrimenti, si apre sulla scheda Verticale.
 
-Quando **<Translate ios="true" ids="screen_elements"/>** è impostato su **<Translate ios="true" ids="screen_elements_shared"/>**, la scheda Landscape mostra:
+Quando **<Translate ios="true" ids="screen_elements"/>** è impostato su **<Translate ios="true" ids="screen_elements_shared"/>**, la scheda Orizzontale mostra:
 
 - Scheda **<Translate ios="true" ids="screen_elements"/>** – descrive la modalità attuale. Tocca **<Translate ios="true" ids="switch_to_independent"/>** per aprire le impostazioni degli Elementi della schermata.
-- **<Translate ios="true" ids="panels_layout"/>** e **<Translate ios="true" ids="shared_string_appearance"/>** – impostazioni per l'orientamento Landscape.
+- **<Translate ios="true" ids="panels_layout"/>** e **<Translate ios="true" ids="shared_string_appearance"/>** – impostazioni per l'orientamento Orizzontale.
 
-I pannelli dei widget, i pulsanti e le altre impostazioni vengono configurati nella scheda Portrait e si applicano a entrambi gli orientamenti.
+I pannelli dei widget, i pulsanti e le altre impostazioni vengono configurati nella scheda Verticale e si applicano a entrambi gli orientamenti.
 
 Quando **<Translate ios="true" ids="screen_elements"/>** è impostato su **<Translate ios="true" ids="screen_elements_independent"/>**, è possibile copiare l'elenco dei widget di un pannello dall'altro orientamento. Apri il pannello dei widget, tocca **⋮** e seleziona:
 
-- **<Translate ios="true" ids="copy_from_landscape_layout"/>** – disponibile nella scheda Portrait. Copia l'elenco dei widget del pannello dal layout Landscape.
-- **<Translate ios="true" ids="copy_from_portrait_layout"/>** – disponibile nella scheda Landscape. Copia l'elenco dei widget del pannello dal layout Portrait.
+- **<Translate ios="true" ids="copy_from_landscape_layout"/>** – disponibile nella scheda Verticale. Copia l'elenco dei widget del pannello dal layout Orizzontale.
+- **<Translate ios="true" ids="copy_from_portrait_layout"/>** – disponibile nella scheda Orizzontale. Copia l'elenco dei widget del pannello dal layout Verticale.
 
 Viene copiato solo l'elenco dei widget e l'operazione si applica all'interno dello stesso profilo.
+
+Su iPhone Duo, l'impostazione **<Translate ios="true" ids="unfolded_screen"/>** in *<Translate ios="true" ids="layer_map_appearance"/>* definisce se, quando il dispositivo è aperto, viene utilizzato il layout **<Translate ios="true" ids="map_orientation_portrait"/>** o **<Translate ios="true" ids="map_orientation_landscape"/>**. L'impostazione viene salvata separatamente per ogni profilo. Quando il dispositivo è chiuso, il layout segue come sempre l'orientamento dello schermo.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – sullo schermo aperto viene sempre utilizzato il layout Verticale.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – il layout Orizzontale viene utilizzato quando il dispositivo è tenuto in verticale, mentre il layout Verticale quando è tenuto di lato.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – il layout Verticale viene utilizzato quando il dispositivo è tenuto in verticale, mentre il layout Orizzontale quando è tenuto di lato.
+- **<Translate ios="true" ids="shared_string_always"/>** – sullo schermo aperto viene sempre utilizzato il layout Orizzontale. Questa opzione è selezionata per impostazione predefinita.
 
 </TabItem>
 
@@ -641,7 +648,7 @@ L'impostazione **Layout pannelli** controlla come i pannelli widget superiore e 
 - **<Translate android="true" ids="panels_layout_wide"/>** – i pannelli superiore e inferiore si estendono per l'intera larghezza dello schermo.
 - **<Translate android="true" ids="panels_layout_compact"/>** – i pannelli superiore e inferiore si adattano tra i pannelli laterali e i pulsanti della mappa.
 
-Il Layout pannelli può essere configurato indipendentemente per orientamenti Portrait e Landscape, consentendo un migliore adattamento a diverse dimensioni e orientamenti dello schermo.
+Il Layout pannelli può essere configurato indipendentemente per gli orientamenti Verticale e Orizzontale, consentendo un migliore adattamento a diverse dimensioni e orientamenti dello schermo.
 
 </TabItem>
 

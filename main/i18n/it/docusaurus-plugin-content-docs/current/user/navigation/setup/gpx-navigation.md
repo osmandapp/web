@@ -128,7 +128,7 @@ all'*<Translate android="true" ids="start_of_the_track"/>* o al *<Translate andr
 - Scegli il **Tipo di navigazione** per il primo e l'ultimo segmento: costruisci una [*linea retta*](../routing/straight-line-routing.md) o usa il [*tipo di percorso*](../routing/osmand-routing.md#routing-types) dal profilo corrente.
 
 
-### Reverse Track Direction {#reverse-track-direction}
+### Inverti direzione traccia {#reverse-track-direction}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

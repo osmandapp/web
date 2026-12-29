@@ -1,5 +1,5 @@
 ---
-source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
+source-hash: a7447cd8882de6d02aef7b67d1f8447bdfcc0bbf3bbd7e3ff86e48b6391b7e96
 sidebar_position: 4
 title:  Ricerca PDI
 ---
@@ -32,7 +32,7 @@ OsmAnd offre diversi modi per accedere allo strumento di Ricerca in cui si trova
 - Il [pulsante Cerca](../widgets/map-buttons.md#search) è sempre visualizzato sulla mappa e toccandolo si accede alla [schermata generale](#how-to-use) dello strumento, dove si trova la scheda *Categorie*.
 - Andare al *Menu principale → Cerca → Scheda Categorie*.
 - Quando ci si prepara a iniziare un percorso, toccare [*Navigazione → Imposta destinazione → Campo di ricerca → Scheda Categorie*](../navigation/setup/route-navigation.md#set-target-point).  
-- Andare al *Menu principale → Configura mappa → Livello PDI → Cerca*](../map/point-layers-on-map.md#points-of-interest-pois).
+- Andare al [*Menu principale → Configura mappa → Livello PDI → Cerca*](../map/point-layers-on-map.md#points-of-interest-pois).
 
 
 ## Come si usa {#how-to-use}
@@ -144,7 +144,7 @@ Questo luogo può apparire durante la ricerca di:
 
 <TabItem value="ios" label="iOS">
 
-![Ricerca PDI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Ricerca PDI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -162,6 +162,8 @@ Come funziona:
 - *Filtri per caratteristiche* - Dopo aver selezionato una categoria, l'applicazione mostra caratteristiche aggiuntive che possono essere utilizzate per affinare la ricerca. Ad esempio, per la categoria Ristoranti, è possibile selezionare filtri come tipo di cucina (italiana, cinese, ecc.), fascia di prezzo, valutazione e disponibilità di parcheggio.
 - *Applicazione dei filtri* - Si selezionano i valori richiesti nei filtri, dopodiché l'applicazione applica questi filtri ai risultati della ricerca per mostrare solo le proprietà che corrispondono alle caratteristiche specificate.
 - *Visualizzazione dei risultati* - Dopo aver applicato i filtri, OsmAnd visualizza un elenco con brevi informazioni corrispondenti alla categoria e alle caratteristiche impostate.
+
+Su iOS, le azioni *Aggiungi categoria personalizzata*, *Sistema categorie* ed *Elimina le categorie personalizzate* si trovano alla fine dell'elenco delle categorie. *Elimina le categorie personalizzate* compare solo se hai creato categorie personalizzate.
 
 <!--
 Benefits:
@@ -198,8 +200,9 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 Con la funzione **Filtro**, è possibile selezionare le caratteristiche necessarie e ottenere di conseguenza un elenco contenente solo gli oggetti pertinenti. Per utilizzare il filtro:
 
 - Selezionare la categoria di interesse dall'elenco delle categorie.
-- Nella schermata che si apre, toccare l'icona che visualizza il filtro. Si trova sotto il campo di immissione, accanto al chip *Ordina per* su Android e accanto a *Mostra sulla mappa* su iOS.
+- Nella schermata che si apre, toccare il chip del filtro sotto il campo di immissione, accanto al chip *Ordina per*. Su iOS, il chip si chiama *Filtri* e mostra il numero di filtri applicati.
 - Nel filtro, selezionare il tipo di caratteristiche.
+- Per mostrare i risultati, toccare *<Translate android="true" ids="apply_filters"/>* nella parte inferiore della schermata del filtro su Android, oppure il pulsante con il segno di spunta nell'angolo in alto a destra su iOS.
 
 ![Ricerca PDI Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -207,6 +210,8 @@ Le caratteristiche vengono mostrate nel filtro in due modi:
 
 - *Caratteristica con un solo valore* — un interruttore, ad esempio *Bicicletta*. Attivalo per mostrare solo i luoghi che hanno questa caratteristica.
 - *Caratteristica con più valori* — un gruppo con il nome della caratteristica come intestazione. Espandilo e seleziona i valori che ti servono, ad esempio *Accesso camper* → *Designato*, *Sì*.
+
+Ogni caratteristica mostra il numero di luoghi che la possiedono intorno alla posizione di ricerca, e i gruppi e i valori sono ordinati in base a questo numero. Un gruppo mostra fino a 5 valori con luoghi; toccare *Mostra tutto* per vedere gli altri. I gruppi che non hanno luoghi nelle vicinanze sono compressi sotto *Altro*.
 
 Un filtro può essere composto da un numero piuttosto elevato di elementi, la cui presenza dipende dalla categoria selezionata. Ogni categoria ha un numero di filtri specifici, organizzati in cartelle per tipo. In totale ci sono *21 categorie predefinite*. Alcune di esse sono elencate qui:
 
@@ -487,7 +492,7 @@ Un altro modo per **salvare**:
 
 <TabItem value="ios" label="iOS">
 
-![Eliminazione PDI personalizzato iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Eliminazione PDI personalizzato iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -498,7 +503,7 @@ Dalla schermata principale:
 - Toccare il pulsante *Lente d'ingrandimento* nell'angolo in alto a sinistra dello schermo del dispositivo per aprire il menu *Cerca*.
 - Selezionare la scheda *Categorie*.
 - Selezionare una categoria personalizzata salvata e apparirà la schermata dei risultati della ricerca.
-- Toccare l'icona *Filtro* accanto a *Mostra sulla mappa* per aprire la schermata *Filtri*.
+- Toccare il chip del filtro accanto al chip *Ordina per* per aprire la schermata *Filtri*.
 - Toccare il *menu a tre punti*.
 - Nel menu a discesa, selezionare **Modifica filtro**.
 - Per salvare una ricerca PDI personalizzata dopo la modifica:  
@@ -517,7 +522,7 @@ Dalla schermata principale:
 
 <TabItem value="ios" label="iOS">
 
-![Eliminazione PDI personalizzato iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Eliminazione PDI personalizzato iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -526,7 +531,7 @@ Dalla schermata principale:
 È possibile eliminare solo le categorie create utilizzando filtri o la ricerca personalizzata.
 
 - Andare alla scheda [Categorie](#poi-search-by-categories) e selezionare quella desiderata.
-- Nel campo accanto a *Mostra sulla mappa*, toccare l'icona che rappresenta il *filtro*.
+- Toccare il chip del filtro accanto al chip *Ordina per*.
 - Nel menu *Filtri*, toccare il *menu a tre punti* ( &#8285; ) situato nell'angolo in alto a destra dello schermo.
 - Selezionare **Elimina Filtro**.
 - ***Non è possibile annullare l'eliminazione.***

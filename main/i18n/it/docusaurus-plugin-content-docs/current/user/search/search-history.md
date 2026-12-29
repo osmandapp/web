@@ -1,5 +1,5 @@
 ---
-source-hash: f790174db079e7201b2947913d3a0d224ce27c6741666d1a3964ee54c47c6f3e
+source-hash: f736fa6f9a132ad30c83656b385f838fd6b8a151376ed7d03b7db6b93f111c79
 sidebar_position: 3
 title:  Ricerca Esplora
 ---
@@ -16,10 +16,6 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Panoramica {#overview}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 La scheda **Esplora** nello strumento Cerca ti aiuta a scoprire i luoghi popolari intorno a te e a tornare rapidamente ai luoghi che hai cercato o verso cui hai navigato in precedenza. Contiene due sezioni: [Luoghi popolari nelle vicinanze](#popular-places-nearby) e [Cronologia](#history-items).
 
 La *Cronologia* è una registrazione di tutte le ricerche e le destinazioni di navigazione che hai inserito o cercato nell'app durante il periodo di utilizzo. Questo strumento ti consente di trovare e accedere facilmente alle posizioni cercate in precedenza, il che facilita la navigazione e ti fa risparmiare tempo.
@@ -27,27 +23,10 @@ La *Cronologia* è una registrazione di tutte le ricerche e le destinazioni di n
 OsmAnd offre diversi modi per visualizzare la cronologia.
 
 - Il [pulsante Cerca](../widgets/map-buttons.md#search) è sempre visualizzato sulla mappa e toccandolo si accede alla [schermata generale](#how-to-use) dello strumento.
-- Vai al *Menu principale → Cerca → scheda Esplora*.
+- Su Android, vai al *Menu principale → Cerca → scheda Esplora*.
 - Quando ti prepari ad avviare un percorso, tocca *Navigazione → Imposta destinazione → Campo di ricerca*.
 - Il blocco informazioni nel menu di navigazione della [preparazione del percorso](../navigation/setup/route-navigation.md#navigation-menu) mostra un elenco di punti di destinazione recenti, che fanno anche parte della cronologia delle ricerche.
-- La cronologia delle ricerche è disponibile in [Android Auto](../navigation/auto-car.md#search).
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-*Cronologia ricerche* è una registrazione di tutte le ricerche e le posizioni che hai inserito o cercato nell'app durante il periodo di utilizzo. Questo strumento ti consente di trovare e accedere facilmente alle posizioni cercate in precedenza, il che facilita la navigazione e ti fa risparmiare tempo.
-
-OsmAnd offre diversi modi per visualizzare la cronologia delle ricerche.  
-
-- Il [pulsante Cerca](../widgets/map-buttons.md#search) è sempre visualizzato sulla mappa. Toccalo per aprire la [schermata generale](#how-to-use) dello strumento, quindi seleziona la scheda *Cronologia*.
-- Quando ti prepari ad avviare un percorso, tocca *Navigazione → Imposta destinazione → Campo di ricerca*.
-- Il blocco informazioni nel menu di navigazione della [preparazione del percorso](../navigation/setup/route-navigation.md#navigation-menu) mostra un elenco di punti di destinazione recenti, che fanno anche parte della cronologia delle ricerche.
-- La cronologia delle ricerche è disponibile in [CarPlay](../navigation/car-play.md#search).
-
-</TabItem>
-
-</Tabs>
+- La cronologia delle ricerche è disponibile in [Android Auto](../navigation/auto-car.md#search) e [CarPlay](../navigation/car-play.md#search).
 
 
 ## Come usare {#how-to-use}
@@ -58,41 +37,50 @@ OsmAnd offre diversi modi per visualizzare la cronologia delle ricerche.
 
 ![Ricerca Esplora](@site/static/img/search/explore_search_android.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Ricerca cronologia](@site/static/img/search/history_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
 La scheda **Esplora** si apre quando apri lo strumento Cerca. La scheda Esplora serve a fornire informazioni pertinenti sui luoghi intorno a te e sulle tue azioni precedenti.
 
 - *Scopri i luoghi nelle vicinanze*. La sezione [Luoghi popolari nelle vicinanze](#popular-places-nearby) mostra monumenti e attrazioni famosi intorno a te, così puoi trovare luoghi interessanti senza inserire una query.
 - *Ricerca di nuovo*. Puoi utilizzare la cronologia delle ricerche per cercare di nuovo luoghi o indirizzi cercati in precedenza senza dover reinserire la query.
 - *Accesso rapido ai luoghi visitati di frequente*. Se visiti spesso determinati luoghi, come casa, lavoro o luoghi preferiti, la Cronologia ricerche salva tali luoghi, fornendo un accesso rapido ad essi.
 - *Traccia i viaggi precedenti*. La cronologia delle ricerche può essere utile per tracciare viaggi e percorsi precedenti. Puoi tracciare i percorsi che hai fatto prima, o [pianificare il tuo prossimo percorso](../plan-route/create-route.md) basandoti su quelli precedenti.
-- *Cerca luoghi in un determinato periodo di tempo*. Nella schermata Cronologia, gli elementi ordinati per *Recenti* sono raggruppati per periodo: *Oggi*, *Ieri*, *Ultima settimana* e poi per mese. Per trovare un elemento specifico, tocca il titolo *Cronologia* nella parte superiore dello schermo e inserisci il suo nome.
+- *Cerca luoghi in un determinato periodo di tempo*. Nella schermata Cronologia, gli elementi ordinati per *Recenti* sono raggruppati per periodo: *Oggi*, *Ieri*, *Ultima settimana* e poi per mese. Per trovare un elemento specifico, su Android tocca il titolo *Cronologia* nella parte superiore dello schermo e inserisci il suo nome. Su iOS, inserisci il nome, il tipo o la categoria dell'elemento nel campo di ricerca nella parte superiore dello schermo.
 - *Elimina voci*. La Cronologia ricerche offre la possibilità di [eliminare](#delete) le voci precedenti, il che può essere utile per la riservatezza o per mantenere organizzata la cronologia.
+
+
+## Luoghi popolari nelle vicinanze {#popular-places-nearby}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Luoghi popolari nelle vicinanze](@site/static/img/search/popular_places_nearby.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Ricerca cronologia](@site/static/img/search/history_search_ios.png)
-
-La cronologia delle ricerche serve a fornire informazioni pertinenti sulle tue azioni precedenti.
-
-- *Ricerca di nuovo*. Puoi utilizzare la cronologia delle ricerche per cercare di nuovo luoghi o indirizzi cercati in precedenza senza dover reinserire la query.
-- *Accesso rapido ai luoghi visitati di frequente*. Se visiti spesso determinati luoghi, come casa, lavoro o luoghi preferiti, la Cronologia ricerche salva tali luoghi, fornendo un accesso rapido ad essi.  
-- *Traccia i viaggi precedenti*. La cronologia delle ricerche può essere utile per tracciare viaggi e percorsi precedenti. Puoi tracciare i percorsi che hai fatto prima, o [pianificare il tuo prossimo percorso](../plan-route/create-route.md) basandoti su quelli precedenti.  
-- *Cerca luoghi in un determinato periodo di tempo*. L'elenco della cronologia delle ricerche è già suddiviso in blocchi per mese.
-- *Elimina voci*. La Cronologia ricerche offre la possibilità di [eliminare](#delete) le voci precedenti, il che può essere utile per la riservatezza o per mantenere organizzata la cronologia.
+![Ricerca cronologia](@site/static/img/search/popular_places_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
+La sezione **Luoghi popolari nelle vicinanze** mostra monumenti e attrazioni famosi vicino alla tua posizione. Ogni elemento può includere il nome del luogo, la sua categoria, la distanza e la direzione e un'immagine di anteprima, se disponibile.
 
-## Luoghi popolari nelle vicinanze {#popular-places-nearby}
+- Su Android, la sezione mostra un elenco scorrevole. Tocca *Mostra tutto* per aprire l'elenco completo o *Mostra sulla mappa* per visualizzare questi luoghi sulla mappa.
+- Su iOS, la sezione mostra 3 luoghi. La sezione è espansa per impostazione predefinita. Tocca il titolo della sezione per comprimerla o espanderla; OsmAnd ricorda la tua scelta. Tocca *Mostra tutto* per aprire la schermata *Luoghi popolari*, dove puoi cercare nell'elenco per nome, ordinare i luoghi per *Rilevanza* o *Più vicini* e toccare *Mostra sulla mappa* per visualizzare questi luoghi sulla mappa.
 
-<InfoAndroidOnly/>
-
-![Luoghi popolari nelle vicinanze](@site/static/img/search/popular_places_nearby.webp)
-
-La sezione **Luoghi popolari nelle vicinanze** mostra un elenco scorrevole di monumenti e attrazioni famosi vicino alla tua posizione. Ogni elemento può includere il nome del luogo, la sua categoria, la distanza e la direzione e un'immagine di anteprima, se disponibile. Tocca *Mostra tutto* per aprire l'elenco completo o *Mostra sulla mappa* per visualizzare questi luoghi sulla mappa.
+Se non c'è connessione a Internet, la sezione mostra la scheda *Nessuna connessione a internet*. Tocca *Riprova* per ricaricare l'elenco. Se non ci sono luoghi da mostrare, la sezione mostra l'elenco delle [mappe Wikipedia](../plugins/wikipedia.md) disponibili per il download o il messaggio *Nessun luogo visibile nella regione*.
 
 Per maggiori dettagli, consulta l'articolo [Luoghi popolari](../map/popular_places.md#explore-in-search).
 
@@ -105,6 +93,16 @@ Per maggiori dettagli, consulta l'articolo [Luoghi popolari](../map/popular_plac
 
 ![Sezione Cronologia](@site/static/img/search/history_section_list.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Ricerca cronologia](@site/static/img/search/history_search.webp)
+
+</TabItem>
+
+</Tabs>
+
 La sezione **Cronologia** della scheda Esplora mostra fino a 25 elementi più recenti. La sezione è espansa per impostazione predefinita. Tocca il titolo della sezione per comprimerla o espanderla; OsmAnd ricorda la tua scelta. Tocca *Visualizza tutto* per aprire la schermata completa della *Cronologia*.
 
 Se sia la *Cronologia ricerche* che la *Cronologia navigazione* sono disattivate, la sezione mostra la scheda *La cronologia è disattivata*. Tocca *Apri impostazioni Cronologia* per attivarle.
@@ -113,22 +111,7 @@ Ogni campo nell'elenco della Cronologia contiene alcune delle **informazioni** d
 
 - Un'icona che identifica il tipo o la categoria dell'oggetto trovato.
 - Il nome dell'oggetto, la posizione, l'indirizzo o la query di tipo. Per le tracce, vengono visualizzate informazioni sulla distanza, il numero di waypoint e il tempo.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![Ricerca cronologia](@site/static/img/search/history_search_ios.png)
-
-Ogni campo nell'elenco della Cronologia ricerche contiene alcune delle **informazioni** disponibili per l'applicazione.
-
-- Un'icona che identifica il tipo o la categoria dell'oggetto trovato.
-- Il nome dell'oggetto, la posizione, l'indirizzo o la query di tipo. Per le tracce, vengono visualizzate informazioni sulla distanza, il numero di waypoint e il tempo.
 - Distanza dalla tua posizione attuale al punto e direzione tramite bussola.
-
-</TabItem>
-
-</Tabs>
 
 
 ### Ordina e filtra {#sort-and-filter}
@@ -138,6 +121,16 @@ Ogni campo nell'elenco della Cronologia ricerche contiene alcune delle **informa
 <TabItem value="android" label="Android">
 
 ![Sezione Cronologia](@site/static/img/search/history_section_android.webp) ![Sezione Cronologia](@site/static/img/search/history_section_2_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Sezione Cronologia](@site/static/img/search/history_section_ios.webp) ![Sezione Cronologia](@site/static/img/search/history_section_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 Nella schermata completa della *Cronologia* puoi ordinare e filtrare gli elementi della cronologia usando le seguenti opzioni:
 
@@ -151,56 +144,29 @@ Nella schermata completa della *Cronologia* puoi ordinare e filtrare gli element
     - *Ricerca* — mostra gli elementi della cronologia delle ricerche.
     - *Navigazione* — mostra gli elementi della cronologia di navigazione.
 
-Se la *Cronologia ricerche* o la *Cronologia navigazione* è disattivata nelle impostazioni della Cronologia, il filtro *Tipo* non è disponibile.
+    Se la *Cronologia ricerche* o la *Cronologia navigazione* è disattivata nelle impostazioni della Cronologia, il filtro *Tipo* non è disponibile.
 
 3. **Filtri per categoria** — filtrano gli elementi della cronologia per categoria. I filtri per categoria disponibili dipendono dai tipi di elementi presenti nella tua Cronologia. Ad esempio, puoi vedere categorie come PDI, Traccia, Posizione, Preferito o Indirizzo. Puoi selezionare più categorie contemporaneamente.
 
-4. **Impostazioni** — tocca l'icona a forma di ingranaggio nell'angolo in alto a destra per aprire le impostazioni della Cronologia, dove puoi attivare o disattivare la *Cronologia ricerche*, la *Cronologia navigazione* e la *Cronologia marcatori mappa*, eseguire il backup della cronologia come file o cancellare tutta la cronologia.
+4. **Impostazioni** — tocca l'icona a forma di ingranaggio nell'angolo in alto a destra per aprire le impostazioni della Cronologia, dove puoi attivare o disattivare la *Cronologia ricerche*, la *Cronologia navigazione* e la *Cronologia marcatori mappa*, eseguire il backup della cronologia come file (*Android*) o esportarla (*iOS*) e cancellare tutta la cronologia.
 
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-- **Elementi recenti**. Le richieste o le posizioni più recenti vengono visualizzate in cima all'elenco. Ciò consente un accesso rapido agli elementi utilizzati di recente.
-- **Ordine cronologico**. Gli elementi nell'elenco della Cronologia ricerche sono disposti in ordine cronologico, partendo dalle voci più vecchie o più antiche e terminando con le più recenti o le ultime. Gli elementi vecchi scendono gradualmente nell'elenco man mano che vengono aggiunte nuove voci, a meno che gli elementi vecchi nella cronologia delle ricerche non siano stati utilizzati, nel qual caso verranno spostati in cima all'elenco.
-- L'elenco è ordinato per mese.
-
-</TabItem>
-
-</Tabs>
 
 ### Tipo di oggetti {#type-of-objects}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 I seguenti **tipi di oggetti** entrano nell'elenco della Cronologia ricerche:
 
 - **Posizioni**. Può trattarsi di un indirizzo, nome di un'attività commerciale, numero di percorso, coordinate, marcatori, punti di interesse, note OSM o luoghi che hai toccato sulla mappa.
-- **Tracce e Waypoint**. L'elenco include le tracce che hai creato, registrato o scaricato e che hai utilizzato nei percorsi precedenti, e i waypoint se hai navigato verso di essi separatamente.
-- **Preferiti e Foto**. Punti preferiti e note fotografiche che hai aperto.
+- **Tracce e Waypoint**. L'elenco include le tracce che hai creato, registrato o scaricato e che hai utilizzato nei percorsi precedenti, le tracce che hai aperto dalla Ricerca e i waypoint se hai navigato verso di essi separatamente.
+- **Preferiti e Foto**. Punti preferiti e note fotografiche (*Android*) che hai aperto.
 - **Destinazioni**. Punti verso cui hai navigato.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-I seguenti **tipi di oggetti** entrano nell'elenco della Cronologia ricerche:
-
-- **Posizioni**. Può trattarsi di un indirizzo, nome di un'attività commerciale, numero di percorso, coordinate, marcatori, punti di interesse, note OSM o luoghi che hai toccato sulla mappa.
-- **Tracce e Waypoint**. L'elenco include le tracce che hai creato, registrato o scaricato e che hai utilizzato nei percorsi precedenti, e i waypoint se hai navigato verso di essi separatamente.
-
-</TabItem>
-
-</Tabs>
+- **Categorie e filtri PDI**. Le categorie e i [filtri personalizzati](./search-poi.md#custom-poi-filter) che hai aperto dalla Ricerca.
 
 
 ## Azioni {#actions}
 
 Nello strumento Cronologia ricerche, puoi [eliminare](#delete) le query non necessarie, tutte in una volta o per singoli elementi. Puoi utilizzare l'opzione di [esportazione](#export-and-share) della cronologia. L'app Android offre un'azione aggiuntiva di [condivisione](#share-android) degli elementi di ricerca come file [GPX](../../technical/osmand-file-formats/osmand-gpx.md).  
 
-Puoi **disabilitare o abilitare** la visualizzazione dell'intera cronologia delle ricerche. In questo caso, le query non vengono eliminate dal dispositivo. In Android, l'interruttore si trova nella parte superiore della schermata [Elimina](#delete) e nelle impostazioni della Cronologia, che puoi aprire con l'icona a forma di ingranaggio nella schermata [Cronologia](#sort-and-filter). In iOS, si trova in *Menu → Impostazioni → Impostazioni OsmAnd → Cronologia → Cronologia ricerche*.
+Puoi **disabilitare o abilitare** la visualizzazione dell'intera cronologia delle ricerche. In questo caso, le query non vengono eliminate dal dispositivo. L'interruttore si trova nelle impostazioni della Cronologia, che puoi aprire con l'icona a forma di ingranaggio nella schermata [Cronologia](#sort-and-filter) o da *Menu → Impostazioni → Impostazioni OsmAnd → Cronologia*. Su Android, l'interruttore si trova anche nella parte superiore della schermata [Elimina](#delete).
 
 
 ### Elimina {#delete}

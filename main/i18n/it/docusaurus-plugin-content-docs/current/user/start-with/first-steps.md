@@ -19,7 +19,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Benvenuti in OsmAnd (OpenStreetMap Automated Navigation Directions)!  
 
-Scoprite come scaricare le mappe, come configurare l'applicazione, come usare la mappa e creare un percorso, come avviare la navigazione e come cercare i punti di interesse. Familiarizzate con i punti chiave della politica sulla privacy di OsmAnd e dei permessi richiesti.
+Scopri come scaricare le mappe, come configurare l'applicazione, come usare la mappa e creare un percorso, come avviare la navigazione e come cercare i punti di interesse. Familiarizza con i punti chiave della politica sulla privacy di OsmAnd e dei permessi richiesti.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -55,17 +55,17 @@ OsmAnd è un'applicazione mobile per mappe e navigazione disponibile per **Andro
 
 ## Benvenuti in OsmAnd {#welcome-to-osmand}
 
-Il nostro obiettivo è creare un'applicazione orientata alle mappe completamente funzionale che possa essere utilizzata per vari scopi offline e online. L'applicazione ha molte funzionalità, quindi non dovrete passare da un'app all'altra e tutto sarà a portata di mano.
+Il nostro obiettivo è creare un'applicazione orientata alle mappe completamente funzionale che possa essere utilizzata per vari scopi offline e online. L'applicazione ha molte funzionalità, quindi non sarà necessario passare da un'app all'altra e tutto sarà a portata di mano.
 
 - Visualizzare una mappa mondiale con molti dettagli mostrati in [diversi stili di mappa](../map/vector-maps.md).
 - Visualizzare, [cercare](../search/search-poi.md) e salvare vari [Punti di interesse](../map/point-layers-on-map.md).
 - [Pianificare un percorso](../plan-route/create-route.md) in auto, bicicletta, a piedi e combinarli in percorsi multimodali.
 - Avviare la [navigazione con guida vocale](../navigation/guidance/voice-navigation.md) quando si accende e si spegne lo schermo.
-- Arricchire il vostro viaggio turistico con [Wikipedia](../plugins/wikipedia.md) e [Wikivoyage](../plan-route/travel-guides.md) offline.
+- Arricchire il proprio viaggio turistico con [Wikipedia](../plugins/wikipedia.md) e [Wikivoyage](../plan-route/travel-guides.md) offline.
 - Personalizzare completamente come [la mappa viene visualizzata](../map/configure-map-menu.md) e quali [widget](../widgets/index.md) sono mostrati su di essa.
 - Navigare [seguendo un percorso](../navigation/setup/route-navigation.md), [seguendo una traccia data](../navigation/setup/gpx-navigation.md), [con i trasporti pubblici](../navigation/routing/public-transport-navigation.md) e [fuoristrada](../navigation/setup/markers-navigation.md).
 - Tutto funziona **Offline**.
-- E non dimenticate di contribuire a [OpenStreetMap](https://www.openstreetmap.org/) con il [Plugin di modifica OSM](../plugins/osm-editing.md).
+- E non dimenticare di contribuire a [OpenStreetMap](https://www.openstreetmap.org/) con il [Plugin di modifica OSM](../plugins/osm-editing.md).
 
 
 ## Guida alle Azioni {#actions-guide}
@@ -88,7 +88,7 @@ Il nostro obiettivo è creare un'applicazione orientata alle mappe completamente
 
 </Tabs>
 
-Si consiglia di concedere a OsmAnd il permesso di ricevere informazioni sulla posizione precisa del dispositivo. Non raccogliamo, utilizziamo o condividiamo le vostre informazioni private, quindi l'accesso alla geolocalizzazione precisa è necessario per il corretto funzionamento offline della ricerca, della navigazione e di altre funzioni di OsmAnd.  
+Si consiglia di concedere a OsmAnd il permesso di ricevere informazioni sulla posizione precisa del dispositivo. Non raccogliamo, utilizziamo o condividiamo le tue informazioni private, quindi l'accesso alla geolocalizzazione precisa è necessario per il corretto funzionamento offline della ricerca, della navigazione e di altre funzioni di OsmAnd.  
 
 
 ### Come scaricare le mappe {#how-to-download-maps}
@@ -545,7 +545,7 @@ Nel *menu Aiuto*, è anche possibile trovare link utili ai social network di Osm
 
 </Tabs>
 
-Gli articoli più visti tra i nostri utenti si riferiscono agli articoli nell'app o sul sito che hanno raccolto il maggior numero di visualizzazioni o interazioni da parte degli utenti. Questa metrica aiuta a identificare i contenuti particolarmente interessanti o utili per i vostri utenti. Può fornire preziose informazioni sulle preferenze e gli interessi degli utenti, consentendo a sviluppatori e creatori di contenuti di adattare i contenuti futuri per soddisfare meglio le esigenze del pubblico. Inoltre, evidenziare gli articoli popolari può aiutare i nuovi utenti a trovare risorse preziose all'interno dell'app.
+Gli articoli più visti tra i nostri utenti si riferiscono agli articoli nell'app o sul sito che hanno raccolto il maggior numero di visualizzazioni o interazioni da parte degli utenti. Questa metrica aiuta a identificare i contenuti particolarmente interessanti o utili per i propri utenti. Può fornire preziose informazioni sulle preferenze e gli interessi degli utenti, consentendo a sviluppatori e creatori di contenuti di adattare i contenuti futuri per soddisfare meglio le esigenze del pubblico. Inoltre, evidenziare gli articoli popolari può aiutare i nuovi utenti a trovare risorse preziose all'interno dell'app.
 
 
 ### Guida utente {#user-guide}
@@ -587,7 +587,7 @@ La sezione **Guida utente** del menu Aiuto è un manuale completo che segue la s
 
 </Tabs>
 
-Soluzioni e suggerimenti per risolvere problemi comuni. Se avete una domanda specifica, consultate [Risoluzione problemi](../troubleshooting/index.md) per trovare una risposta.
+Soluzioni e suggerimenti per risolvere problemi comuni. Se hai una domanda specifica, consulta [Risoluzione problemi](../troubleshooting/index.md) per trovare una risposta.
 
 - [Configurazione](../troubleshooting/setup.md). Durante la configurazione di un'applicazione, questi sono i problemi che si presentano più spesso.
 - [Mappe e dati](../troubleshooting/maps-data.md). Problemi relativi a mappe, ricerca e al resto dei dati.
@@ -664,7 +664,7 @@ La build è mostrata nel formato OsmAnd Maps &lt;build&gt;, rilasciata &lt;date&
 
 ## Privacy {#privacy}
 
-È un'applicazione [open source](https://github.com/osmandapp/osmand), senza pubblicità / senza tracker e focalizzata sulla privacy. Per preservare la massima privacy, OsmAnd offre in primo luogo le mappe offline, in modo che nessuna interazione o informazione geografica venga divulgata dal vostro dispositivo. Siamo molto attenti a quali dati vengono raccolti e quali dati vengono trasferiti dalla rete, potete leggere di più nella nostra [Politica sulla privacy](https://osmand.net/help-online/privacy-policy).  
+È un'applicazione [open source](https://github.com/osmandapp/osmand), senza pubblicità / senza tracker e focalizzata sulla privacy. Per preservare la massima privacy, OsmAnd offre in primo luogo le mappe offline, in modo che nessuna interazione o informazione geografica venga divulgata dal tuo dispositivo. Siamo molto attenti a quali dati vengono raccolti e quali dati vengono trasferiti dalla rete, è possibile leggere di più nella nostra [Politica sulla privacy](https://osmand.net/help-online/privacy-policy).  
 
 
 ## Permessi {#permissions}
@@ -674,7 +674,7 @@ OsmAnd non ha permessi obbligatori nella versione iOS / Android.
 **Essenziali**:
 
 - **Internet**. Download iniziale / aggiornamento delle mappe offline. Potrebbe anche essere necessario per accedere a funzionalità online come [Immagini a livello stradale](../map/point-layers-on-map.md#-street-level-imagery), [Foto online](../map/map-context-menu.md#online-photos) o [Mappe online](../map/raster-maps.md).
-- **GPS** / **Rete GSM**. Determinare la propria posizione, seguirvi in modalità di navigazione e registrare il vostro viaggio (opzionale). Questo permesso viene richiesto quando si fa clic sul [pulsante della mia posizione](../widgets/map-buttons.md#my-position-and-zoom) o quando si [avvia la navigazione](../navigation/setup/route-navigation.md#start--stop-navigation).
+- **GPS** / **Rete GSM**. Determinare la propria posizione, seguire l'utente in modalità di navigazione e registrare il proprio viaggio (opzionale). Questo permesso viene richiesto quando si fa clic sul [pulsante della mia posizione](../widgets/map-buttons.md#my-position-and-zoom) o quando si [avvia la navigazione](../navigation/setup/route-navigation.md#start--stop-navigation).
 
 **Opzionali**:
 

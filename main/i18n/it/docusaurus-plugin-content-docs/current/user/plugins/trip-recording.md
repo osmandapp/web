@@ -1,5 +1,5 @@
 ---
-source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
+source-hash: 0dfa29c7ba867f4cb085a934550cb6dd23523943d48ba27f0b2d339caa631757
 sidebar_position: 17
 title:  Registrazione tracce
 ---
@@ -248,7 +248,7 @@ OsmAnd cattura il vostro viaggio in un [file GPX](https://en.wikipedia.org/wiki/
 | `cadence` | **Cadenza** misura il numero di rivoluzioni dei pedali al minuto, registrato utilizzando [sensori esterni](../plugins/external-sensors.md). Questo è particolarmente utile per i ciclisti che mirano a monitorare e ottimizzare la loro efficienza di pedalata. [Leggi di più](https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx#sensor-data-tags).  |
 | `power` | **Potenza della bicicletta** quantifica la potenza generata durante la pedalata, catturata da [sensori esterni](../plugins/external-sensors.md). È una metrica essenziale per i ciclisti seri che vogliono valutare le loro prestazioni. [Per saperne di più](https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx#sensor-data-tags).   |
 | `atemp` | **Temperatura dell'aria** registra la temperatura ambiente durante la vostra attività, misurata utilizzando [sensori esterni](../plugins/external-sensors.md). Notare che la temperatura dell'acqua non è supportata. [Dettagli qui](https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx#sensor-data-tags).   |
-| `hr` | **Frequenza cardiaca** monitora i battiti cardiaci al minuto, utilizzando dati da [sensori](../plugins/external-sensors.md) collegati. Questa informazione può essere vitale per tracciare le vostre prestazioni cardiovascolari durante gli allenamenti. [Scopri di più](https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx#sensor-data-tags).  |
+| `hr` | **Frequenza cardiaca** monitora i battiti cardiaci al minuto, utilizzando dati da [sensori](../plugins/external-sensors.md) collegati. Questa informazione può essere vitale per tracciare le vostre prestazioni cardiovascolari durante gli allenamenti. [Scoprite di più](https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx#sensor-data-tags).  |
 
 
 ## Impostazioni di registrazione {#recording-settings}
@@ -274,7 +274,7 @@ Prima di iniziare a tracciare i vostri viaggi, è necessario configurare corrett
 
 <TabItem value="ios" label="iOS">
 
-![Configurazione Registrazione tracce su iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.png)  ![Configurazione Registrazione tracce su iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.png)
+![Configurazione Registrazione tracce su iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.webp)  ![Configurazione Registrazione tracce su iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.webp)
 
 </TabItem>
 
@@ -297,6 +297,7 @@ Prima di iniziare a tracciare i vostri viaggi, è necessario configurare corrett
 | **Metriche veicolo** <br/> *Necessario plugin abilitato* | I dati dallo [scanner OBD-II](../plugins/vehicle-metrics.md#trip-recording) vengono registrati nel file GPX. Visualizzato solo quando il [plugin Metriche veicolo](../plugins/vehicle-metrics.md) è abilitato.<br />*Nota*: È possibile aggiungere quali metriche registrare nel file GPX dalla lista: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Cartella di archiviazione tracce** (*Android*) | Definisce dove nella scheda *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* vengono archiviate le tracce registrate. Le opzioni includono l'archiviazione di tutte le tracce nella cartella Rec o l'organizzazione per mese, come Rec/aaaa-mm. |
 | **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Controlla la visualizzazione di una notifica di sistema di [registrazione tracce](#notifications) nell'area di notifica del dispositivo che consente di avviare la registrazione dei viaggi. Disattivata per impostazione predefinita. |
+| **Live Activity** (*iOS*) | Mostra lo stato della registrazione in una [*Live Activity*](#notifications) sulla schermata di blocco e nella Dynamic Island. Abilitata per impostazione predefinita. |
 | **Tracciamento online** (*Android*) | Consente il tracciamento in tempo reale della vostra posizione inviando i punti registrati a un URL specificato. L'intervallo di tracciamento determina la frequenza con cui i punti vengono inviati e il buffer di tempo memorizza i punti quando non c'è connessione a Internet.<details><summary>*Nota*</summary>Se questa opzione è abilitata e la registrazione della traccia è in corso, il widget Distanza/Avvio-Stop (REC) diventa **verde** invece di **rosso**, indicando che ogni punto registrato viene trasmesso a un URL specificato. Il campo **Indirizzo web** consente di inserire l'URL utilizzando il seguente formato di parametri:<ul><li>`lat={0}`: Latitudine</li><li>`lon={1}`: Longitudine</li><li>`timestamp={2}`: Timestamp (ora Unix)</li><li>`hdop={3}`: Diluizione orizzontale della precisione</li><li>`altitude={4}`: Altitudine</li><li>`speed={5}`: Velocità</li><li>`bearing={6}`: Direzione (direzione del movimento)</li><li>`eta={7}`: Orario di arrivo previsto (ora Unix)</li><li>`etfa={8}`: Orario previsto al primo punto intermedio o al punto di arrivo (ora Unix)</li><li>`eda={9}`: Distanza stimata all'arrivo o a un marcatore (in metri)</li><li>`edfa={10}`: Distanza stimata al primo punto intermedio o al punto di arrivo (in metri)</li><li>`batproc={11}`: Livello della batteria del dispositivo (percentuale)</li></ul>È possibile impostare l'**Intervallo di tracciamento** per specificare la frequenza con cui i punti di localizzazione vengono inviati, con opzioni che vanno da 0 secondi a 5 minuti. Inoltre, il parametro **Buffer di tempo** determina per quanto tempo i punti di localizzazione vengono memorizzati se non c'è connessione a Internet, garantendo che i dati vengano salvati e trasmessi quando la connessione viene ripristinata.</details><br />OsmAnd memorizza i punti di localizzazione non inviati solo nella memoria temporanea dell'app mentre l'applicazione è in esecuzione. Ciò significa che il buffer non viene scritto in una memoria permanente. Se l'app viene chiusa, forzata a terminare o il dispositivo si riavvia, tutti i punti nel buffer vengono persi.<br />L'impostazione Buffer di tempo non definisce per quanto tempo i punti vengono mantenuti in memoria — funziona solo come un filtro al momento del caricamento. Quando OsmAnd tenta di inviare i punti nel buffer, ogni punto viene controllato rispetto al limite del Buffer di tempo. I punti più vecchi del limite selezionato (ad es., 24 ore) vengono rimossi invece di essere caricati. Di conseguenza, il buffer potrebbe contenere temporaneamente punti più vecchi del valore del Buffer di tempo scelto, ma questi punti verranno scartati durante il processo di caricamento. |
 | **Tracce** | Un riferimento rapido alla cartella in cui vengono salvate le tracce nella scheda *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. |
 | **Ripristina impostazioni predefinite del plugin** | Ripristina tutte le impostazioni di registrazione delle tracce per il profilo corrente ai valori predefiniti. |
@@ -317,6 +318,12 @@ Questa funzione consente di gestire le impostazioni di ottimizzazione della batt
 
 
 ### Notifiche {#notifications}
+
+Mentre è attiva una registrazione, OsmAnd ne mostra lo stato al di fuori dell'app: in una notifica di sistema su Android e in una *Live Activity* su iOS.
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Notifica Registrazione Tracce](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
@@ -353,6 +360,21 @@ Il badge dell'icona dell'app appare accanto all'icona di OsmAnd quando la regist
 - Se non c'è nessuna registrazione in corso e il badge è ancora visualizzato, potrebbe significare che un messaggio da OsmAnd è rimasto nel pannello di notifica del dispositivo.  
 - Per disabilitare i badge nelle impostazioni di Android, andare su *Impostazioni dispositivo → App → OsmAnd → Notifiche* e disabilitare l'opzione di visualizzazione del badge per questa app.
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Live Activity di Registrazione tracce iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
+
+Lo stato della registrazione viene visualizzato in una *Live Activity* sulla schermata di blocco e nella [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Mostra la velocità attuale, la distanza, la durata e la salita/discesa della traccia registrata.
+
+- La *Live Activity* è abilitata per impostazione predefinita. Per disattivarla per il profilo selezionato, disabilitare *Live Activity* nelle [impostazioni del plugin](#recording-settings). Ciò non interrompe la registrazione.
+- Se le *Live Activity* sono disattivate per OsmAnd nelle [Impostazioni di iOS](https://support.apple.com/en-us/120684) (*Impostazioni → App → OsmAnd → Live Activity*), l'interruttore è inattivo e sotto di esso appare la riga *Apri le impostazioni*.
+
+</TabItem>
+
+</Tabs>
+
 
 ## Widget {#widgets}
 
@@ -365,13 +387,13 @@ Per iniziare a utilizzare i *widget di Registrazione tracce*, è necessario effe
 3. Aggiungere i **widget di Registrazione tracce** necessari allo schermo. Notare che questa configurazione è **specifica per ogni profilo**.
 
 
-### Aggiungi widget di registrazione {#add-recording-widget}
+### Aggiungete widget di registrazione {#add-recording-widget}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-Andare su: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/> → Scegli un pannello → <Translate android="true" ids="map_widget_monitoring"/>*
+Andare su: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/> → Scegliete un pannello → <Translate android="true" ids="map_widget_monitoring"/>*
 
 ![Aggiunta del widget Distanza/Avvio-Stop su Android](@site/static/img/plugins/trip-recording/add_new_widg_andr.png)
 
@@ -379,7 +401,7 @@ Andare su: *<Translate android="true" ids="shared_string_menu,map_widget_config,
 
 <TabItem value="ios" label="iOS">
 
-Andare su: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_widgets"/> → Scegli un pannello → <Translate android="true" ids="map_widget_monitoring"/>*  
+Andare su: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_widgets"/> → Scegliete un pannello → <Translate android="true" ids="map_widget_monitoring"/>*  
 
 ![Aggiunta del widget Distanza/Avvio-Stop su iOS](@site/static/img/plugins/trip-recording/add_recording_widgets_ios_moving_time.png)
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 1176bc70f0db3fedccaa5992751e310f41f9966db20541d5d42567f84fffd660
+source-hash: 66ff3ca9baff5df8c309c17dc828d896145c55452c6057b4ab0492ba928ec74a
 sidebar_position: 1
 sidebar_label: Introduzione
 title: Introduzione al Pianificatore Web
@@ -55,8 +55,8 @@ Il Portale Mappe Web supporta diversi livelli di accesso: senza accesso, con Osm
 | [Pianificatore di percorso](./planner.md) | Senza accesso |
 | [Sovrapposizioni meteo](./web-weather.md) | Senza accesso |
 | [Impostazioni](./web-map.md#settings) | Senza accesso |
-| [Configura menu mappa](./web-map.md#configure-map-menu) ([POI](./web-map.md#poi-overlay), [Preferiti](./web-map.md#favorites), [Tracce](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) o [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [Configura menu mappa](./web-map.md#configure-map-menu) ([Terreno](./web-map.md#terrain))| [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menu Configura la mappa](./web-map.md#configure-map-menu) ([POI](./web-map.md#poi-overlay), [Preferiti](./web-map.md#favorites), [Tracce](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) o [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menu Configura la mappa](./web-map.md#configure-map-menu) ([Curve di livello](./web-map.md#contour-lines), [Terreno](./web-map.md#terrain))| [Maps+ o OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Sincronizzazione OsmAnd Cloud](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) o [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Ricerca web, Luoghi popolari](./web-search.md) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) o [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Cartelle e Livello Tracce](./web-tracks.md) | [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |

@@ -44,7 +44,7 @@ Il widget **Barra marcatori mappa** (Android) / **Indicazione distanza - Barra s
 | Abilita | *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/> → Scegli un pannello → <Translate android="true" ids="map_markers_bar"/>* |
 | Con un tocco | La parte visibile della mappa si sposta sulla posizione del marcatore. |
 | Tocco lungo + spostamento | Per misurare la distanza e vedere la direzione da un punto particolare della mappa al marcatore tracciato, è necessario effettuare un tocco lungo e spostare immediatamente e leggermente la posizione della mappa (il menu contestuale non deve apparire). |
-| Avvicinamento al marcatore | Se la vostra posizione si trova entro un piccolo raggio dal marcatore della mappa (**< 50 m**), nel campo del widget è possibile visualizzare un pulsante di spunta per eliminare rapidamente il marcatore della mappa (contrassegnarlo come superato). Il marcatore spuntato viene sostituito dal marcatore successivo nell'elenco dei marcatori. |
+| Avvicinamento al marcatore | Se la propria posizione si trova entro un piccolo raggio dal marcatore della mappa (**< 50 m**), nel campo del widget è possibile visualizzare un pulsante di spunta per eliminare rapidamente il marcatore della mappa (contrassegnarlo come superato). Il marcatore spuntato viene sostituito dal marcatore successivo nell'elenco dei marcatori. |
 | Formato distanza | *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,units_and_formats,unit_of_length"/>* |
 
 
@@ -59,7 +59,7 @@ Il widget **Barra marcatori mappa** (Android) / **Indicazione distanza - Barra s
 | Abilita | *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_widgets"/> → Scegli un pannello → <Translate android="true" ids="map_markers_bar"/>*|
 | Con un tocco | La parte visibile della mappa si sposta sulla posizione del marcatore. |
 | Con un tocco | Passaggio da "Distanza" a "Orario di arrivo previsto" (modalità di commutazione). |
-| Avvicinamento al marcatore | Se la vostra posizione si trova entro un piccolo raggio dal marcatore della mappa (**< 50 m**), nel campo del widget è possibile visualizzare un pulsante di spunta per eliminare rapidamente il marcatore della mappa (contrassegnarlo come superato). Il marcatore spuntato viene sostituito dal marcatore successivo nell'elenco dei marcatori. |
+| Avvicinamento al marcatore | Se la propria posizione si trova entro un piccolo raggio dal marcatore della mappa (**< 50 m**), nel campo del widget è possibile visualizzare un pulsante di spunta per eliminare rapidamente il marcatore della mappa (contrassegnarlo come superato). Il marcatore spuntato viene sostituito dal marcatore successivo nell'elenco dei marcatori. |
 | Formato distanza | *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,units_and_formats,unit_of_length"/>* |
 
 </TabItem>

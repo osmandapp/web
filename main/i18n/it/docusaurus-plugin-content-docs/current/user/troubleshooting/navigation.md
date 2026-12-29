@@ -59,7 +59,7 @@ A volte OsmAnd potrebbe mostrare risultati di navigazione inaspettati. Invece di
 
 2. Per i dispositivi di fascia alta è possibile aumentare la memoria fino a 512 MB o 1024 MB - [Dispositivi con memoria allocata](../plugins/development.md#memory-settings).
 
-3. Per la versione Android è possibile creare un profilo di navigazione con routing online o di terze parti (BRouter). Per saperne di più, leggete [qui](../navigation/routing/brouter.md).
+3. Per la versione Android è possibile creare un profilo di navigazione con routing online o di terze parti (BRouter). Per saperne di più, leggere [qui](../navigation/routing/brouter.md).
 
 ### Calcolo di percorsi di 50 km per pedoni {#calculation-of-50-km-routes-for-pedestrians}
 
@@ -76,13 +76,13 @@ Per evitare blocchi con percorsi di distanze simili, si consiglia di passare ad 
 
 Per individuare problemi con percorsi errati o non ottimali, si prega di aprire un nuovo post nelle [discussioni di Github](https://github.com/osmandapp/OsmAnd/discussions) o una [segnalazione su Github](https://github.com/osmandapp/Osmand/issues) e specificare nel modo più dettagliato possibile le seguenti informazioni:
 
-- Quale versione di OsmAnd state usando e su quale dispositivo?
-- Utilizzate le mappe offline offerte per il download all'interno dell'app OsmAnd, o mappe online (a tasselli / raster)?
-- Se utilizzate mappe offline, indicateci il nome esatto del file della mappa in cui si verifica il problema di routing e la sua data di edizione.
-- Indicateci se avete utilizzato il routing offline integrato di OsmAnd o un fornitore di routing online come YOURS, OpenRouteService o OSRM.
+- Quale versione di OsmAnd si sta usando e su quale dispositivo?
+- Si utilizzano le mappe offline offerte per il download all'interno dell'app OsmAnd, o mappe online (a tasselli / raster)?
+- Se si utilizzano mappe offline, indicare il nome esatto del file della mappa in cui si verifica il problema di routing e la sua data di edizione.
+- Indicare se è stato utilizzato il routing offline integrato di OsmAnd o un fornitore di routing online come YOURS, OpenRouteService o OSRM.
 - Quale profilo di routing è stato scelto nell'app OsmAnd (auto, bici o pedone)?
 - Si prega di specificare nel modo più esatto possibile il punto di partenza e di arrivo del percorso. Se possibile, indicare il nome della città e della via per ciascuno. Anche un [Permalink](https://wiki.openstreetmap.org/wiki/Permalink) da openstreetmap.org può essere utile.
-- Indicateci il percorso che vi aspettavate e come OsmAnd lo calcola.
+- Indicare il percorso atteso e come OsmAnd lo calcola.
 
 ## Informazioni stradali {#road-information}
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 29bdd243541ba71672a98f665c28b4b283eea00e13f6b91be2c4dfc1d4a6bfd3
+source-hash: 95d7b481780f235f84194554d56792e2297df65897a0882939589fe8832a02d5
 sidebar_position: 7
 title:  Azione Rapida (Pulsanti personalizzati)
 ---
@@ -21,7 +21,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Il widget Azione Rapida è un elemento interattivo dell'interfaccia utente che fornisce un accesso veloce a funzioni o azioni chiave senza aprire impostazioni aggiuntive. Questo widget è posizionato sulla schermata principale della mappa e consente di semplificare e velocizzare l'interazione con l'applicazione, rendendola più comoda ed efficiente.  
 
-![Quick action widget](@site/static/img/widgets/quick_action_widget.png)
+![Widget azione rapida](@site/static/img/widgets/quick_action_widget.png)
 
 
 ## Widget Azione Rapida {#quick-action-widget}
@@ -32,7 +32,7 @@ Il widget Azione Rapida è un elemento interattivo dell'interfaccia utente che f
 
 Vai a: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
 
-![Quick action widget_android](@site/static/img/widgets/quick_action_widget_android.png)
+![Widget azione rapida su Android](@site/static/img/widgets/quick_action_widget_android.png)
 
 </TabItem>
 
@@ -40,7 +40,7 @@ Vai a: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,c
 
 Vai a: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
 
-![Quick action widget_ios](@site/static/img/widgets/quick_action_widget_ios.png)
+![Widget azione rapida su iOS](@site/static/img/widgets/quick_action_widget_ios.png)
 
 </TabItem>
 
@@ -61,7 +61,7 @@ Per utilizzare il pulsante Azione Rapida, è necessario prima abilitare questo w
 
 Vai a: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/> → Tocca Elimina (icona Cestino nell'angolo in alto a destra) → Seleziona azioni*
 
-![Quick action widget_android_add](@site/static/img/widgets/quick_action_widget_andr.png)  ![Custom button Android](@site/static/img/widgets/add_action_screen_andr.png)
+![Aggiunta di un'azione rapida su Android](@site/static/img/widgets/quick_action_widget_andr.png)  ![Schermata di aggiunta di un'azione Android](@site/static/img/widgets/add_action_screen_andr.png)
 
 </TabItem>
 
@@ -69,7 +69,7 @@ Vai a: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,c
 
 Vai a: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>  → Tocca Modifica (icona Matita nell'angolo in alto a destra) → Seleziona azioni*
 
-![Quick action widget_ios_add](@site/static/img/widgets/quick_action_widget_2_ios.png) ![Custom button Android](@site/static/img/widgets/add_action_screen_ios.png)
+![Aggiunta di un'azione rapida su iOS](@site/static/img/widgets/quick_action_widget_2_ios.png) ![Schermata di aggiunta di un'azione iOS](@site/static/img/widgets/add_action_screen_ios.png)
 
 </TabItem>
 
@@ -97,13 +97,13 @@ Tutte le azioni sono organizzate nel menu **Aggiungi Azione** e raggruppate per 
 
 <TabItem value="android" label="Android">  
 
-![Quick action widget_android_order](@site/static/img/widgets/quick_action_widget_android_order.png)
+![Ordine delle azioni rapide su Android](@site/static/img/widgets/quick_action_widget_android_order.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Quick action widget_ios_order](@site/static/img/widgets/quick_action_widget_ios_order.png)
+![Ordine delle azioni rapide su iOS](@site/static/img/widgets/quick_action_widget_ios_order.png)
 
 </TabItem>
 
@@ -143,7 +143,7 @@ Alcune azioni come *Sorgente mappa*, *Stile mappa*, *Sovrapposizione*, *Sottopos
 
 Vai a: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate android="true" ids="add_button"/>*  
 
-![Custom button Android](@site/static/img/widgets/custom_button_andr.png)  
+![Pulsante personalizzato Android](@site/static/img/widgets/custom_button_andr.png)  
 
 </TabItem>
 
@@ -151,7 +151,7 @@ Vai a: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,s
 
 Vai a: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate ios="true" ids="add_button"/>*  
 
-![Custom button Android](@site/static/img/widgets/custom_button_ios.png)  
+![Pulsante personalizzato iOS](@site/static/img/widgets/custom_button_ios.png)  
 
 </TabItem>
 
@@ -165,7 +165,7 @@ Tutte le [azioni](#action-types) disponibili sono identiche a quelle che possono
 
 <InfoAndroidOnly/>
 
-![Quick action button appearance](@site/static/img/widgets/qa_button_appearance_andr.png)
+![Aspetto del pulsante azione rapida](@site/static/img/widgets/qa_button_appearance_andr.png)
 
 È possibile modificare l'aspetto dei pulsanti di Azione Rapida tramite: *Menu → Configura schermata → Pulsanti personalizzati → Azione rapida → menu a tre punti → Aspetto*. Questa impostazione offre opzioni per personalizzare le dimensioni, la forma, l'icona e l'opacità dello sfondo del pulsante, offrendo un maggiore controllo sull'aspetto dei pulsanti sullo schermo.  
 
@@ -177,19 +177,19 @@ Il widget *Azione Rapida* appare nell'angolo inferiore della schermata della map
 
 - **Aspetto iniziale**. Per impostazione predefinita, il widget di azione rapida è posizionato nell'angolo in basso a destra dell'interfaccia della mappa.
 
-    ![Quick action widget_view](@site/static/img/widgets/quick_action_widget_view.png)
+    ![Visualizzazione del widget azione rapida](@site/static/img/widgets/quick_action_widget_view.png)
 
 - **Spostare il widget**. Premendo a lungo e trascinando il widget, è possibile riposizionarlo sullo schermo, con allineamento automatico a colonne e righe.  
 
-    ![Quick action widget_tap](@site/static/img/widgets/quick_action_widget_tap.png)
+    ![Tocco sul widget azione rapida](@site/static/img/widgets/quick_action_widget_tap.png)
 
 - **Nuovo posizionamento**. Una volta spostato, il widget rimarrà nella sua nuova posizione sulla schermata della mappa fino a quando non verrà nuovamente regolato manualmente.
 
-    ![Quick action widget_move](@site/static/img/widgets/quick_action_widget_move.png)
+    ![Spostamento del widget azione rapida](@site/static/img/widgets/quick_action_widget_move.png)
 
 - **Multipli [Pulsanti personalizzati](#custom-buttons)**. È possibile aggiungere più pulsanti di azione rapida alla schermata della mappa. Questi pulsanti possono anche essere personalizzati e riposizionati individualmente utilizzando lo stesso metodo di trascinamento.
 
-    ![Quick action widget_move](@site/static/img/widgets/quick_action_widget_multi.png)
+    ![Più pulsanti azione rapida](@site/static/img/widgets/quick_action_widget_multi.png)
 
 ### Layout a Griglia per i Pulsanti {#grid-layout-for-buttons}
 
@@ -197,17 +197,17 @@ Il widget *Azione Rapida* appare nell'angolo inferiore della schermata della map
 
 <TabItem value="android" label="Android">  
 
-![Grid for buttons_v_android](@site/static/img/widgets/grid_buttons_v_and.png) 
+![Griglia per i pulsanti in verticale su Android](@site/static/img/widgets/grid_buttons_v_and.png) 
 
-![Grid for buttons_h_android](@site/static/img/widgets/grid_buttons_h_1_and.png)
+![Griglia per i pulsanti in orizzontale su Android](@site/static/img/widgets/grid_buttons_h_1_and.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Grid for buttons_v_ios](@site/static/img/widgets/grid_buttons_v_ios.png) 
+![Griglia per i pulsanti in verticale su iOS](@site/static/img/widgets/grid_buttons_v_ios.png) 
 
-![Grid for buttons_h_ios](@site/static/img/widgets/grid_buttons_h_1_ios.png)
+![Griglia per i pulsanti in orizzontale su iOS](@site/static/img/widgets/grid_buttons_h_1_ios.png)
 
 </TabItem>
 
@@ -234,7 +234,8 @@ I [profili importati](https://osmand.net/docs/user/personal/import-export#export
 | Mostra / Nascondi <br/> [**Livelli meteo**](../plugins/weather.md#weather-layers) | Tutti i dati meteorologici sono presentati come livelli di mappa separati. Con l'Azione Rapida, è possibile accedere rapidamente per attivare o disattivare la visibilità di questi livelli sulla mappa. <br/> - ***Livello precipitazioni*** <br/> - ***Livello nuvole*** <br/> - ***Livello pressione*** <br/> - ***Livello vento*** <br/> - ***Livello animazione vento*** <br/> - ***Livello temperatura*** <br/> C'è anche **Livelli meteo** — un interruttore principale per tutti i livelli meteo attivi. Disattiva tutti i livelli meteo attualmente abilitati contemporaneamente. Quando riattivato, ripristina esattamente lo stesso insieme di livelli che erano attivi prima. |
 | Apri <br/> [**Schermata Meteo**](../plugins/weather.md) | Apre la schermata delle previsioni [*Meteo*](../plugins/weather.md#weather-forecast-screen) con le informazioni dettagliate. |
 | Mostra / Nascondi <br/> [**Preferiti**](../map/point-layers-on-map.md#favorites) | Mostra o nasconde i punti preferiti sulla mappa. |
-| Mostra / Nascondi <br/> [**Tracce**](../personal/tracks/manage-tracks.md#track-menu) | Mostra o nasconde le ultime tracce visibili sulla mappa. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="quick_action_all_tracks"/>**](../personal/tracks/manage-tracks.md#track-menu) | Mostra o nasconde le ultime tracce visibili sulla mappa. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="shared_string_tracks"/>**](../personal/tracks/manage-tracks.md#track-menu) | Mostra o nasconde una o più tracce sulla mappa. <br/> - *<Translate android="true" ids="confirm_every_run"/>*. Toccando l'azione si apre l'elenco delle tracce, dove è possibile mostrarne o nasconderne una o più. <br/> - *<Translate android="true" ids="shared_string_select"/>*. Tocca *<Translate android="true" ids="select_tracks"/>* e scegli una o più tracce, inclusa quella attualmente in registrazione. Un tocco mostra le tracce selezionate sulla mappa, il tocco successivo le nasconde. Se non rimane nessuna delle tracce selezionate, toccando l'azione si apre l'elenco delle tracce. <br/> - Il nome dell'azione viene generato dal nome della prima traccia selezionata e dal numero delle altre tracce, ad esempio *Nome traccia +2*. È possibile modificarlo. <br/> - Le tracce eliminate vengono rimosse automaticamente dall'azione. |
 | Mostra / Nascondi <br/> [**POI**](../map/point-layers-on-map.md#points-of-interest-pois) | Abilita o disabilita la visualizzazione dei livelli POI con le categorie selezionate sulla mappa.<br/>È possibile selezionare più categorie di POI. L'azione sostituisce le categorie di POI selezionate in Configura Mappa senza utilizzare le Azioni Rapide.  |
 | Cambia <br/> [**Modalità mappa**](../map/vector-maps.md#map-mode) | Accesso rapido per passare dalla modalità giorno a quella notte. |
 | Cambia <br/> [**<Translate ios="true" ids="quick_action_map_source_title"/>**](../map/raster-maps.md) | Il pulsante consente di assegnare una singola sorgente mappa o un elenco di sorgenti che cambiano in modo circolare al tocco o con una finestra di dialogo intermedia. <br/> - *Mostra una finestra di dialogo intermedia*. Visualizza una finestra di dialogo con un elenco di mappe. <br/> - *Non mostrare una finestra di dialogo intermedia*. Le sorgenti della mappa cambiano in un ordine definito. <br/> - *Nome visualizzato* - *Sorgente mappa* >. ">" dopo il nome della mappa indica quale sorgente mappa è attualmente selezionata. <br/> - *Nome visualizzato* - > *Sorgente mappa successiva*. ">" prima del nome della mappa indica quale sarà la prossima sorgente mappa selezionata se l'azione viene eseguita. <br/> - *Nota*. Per cambiare le sorgenti mappa in OsmAnd, è possibile impostare una singola azione rapida che consente di passare tra più sorgenti mappa, oppure creare diverse azioni rapide separate, ognuna per una specifica sorgente mappa. |
@@ -243,6 +244,7 @@ I [profili importati](https://osmand.net/docs/user/personal/import-export#export
 | Cambia <br/> [**<Translate ios="true" ids="map_settings_under"/>**](../map/raster-maps.md) | Crea un elenco di sorgenti mappa come sottoposto della mappa e scorrile ciclicamente. <br /> - *Nota*. Per cambiare i sottoposti della mappa in OsmAnd, è possibile impostare una singola azione rapida che consente di passare tra più sottoposti, oppure creare diverse azioni rapide separate, ognuna per uno specifico sottoposto.  |
 | Cambia <br/> [**<Translate android="true" ids="quick_action_map_style"/>**](../map/map-styles.md#default-map-styles) | Crea un elenco di stili di mappa per le mappe vettoriali e scorrile ciclicamente. È possibile mostrare o nascondere la finestra di dialogo di selezione: <br /> - *Se la finestra di dialogo è mostrata*, è possibile selezionare qualsiasi stile dall'elenco. <br /> - *Se la finestra di dialogo è nascosta*, l'azione funziona come un interruttore a un tocco (ciclo solo). <br /> Durante il ciclo, l'etichetta dell'azione rapida con una freccia (ad es., > Nautico) mostra lo stile di mappa successivo che verrà applicato al tocco successivo, non quello attualmente attivo. <br /> - *Nota*. Per cambiare gli stili di mappa in OsmAnd, è possibile impostare una singola azione rapida che consente di passare tra più stili di mappa, oppure creare diverse azioni rapide separate, ognuna per uno specifico stile. |
 | Mostra / Nascondi <br/> [**Livello Mapillary**](../plugins/mapillary.md) | Consente di visualizzare i livelli della mappa con immagini a livello stradale fornite da Mapillary. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="panoramax"/>**](../plugins/panoramax.md#quick-action) | Mostra o nasconde sulla mappa il livello Panoramax con immagini a livello stradale (solo Android). |
 | Mostra / Nascondi <br/> [**<Translate android="true" ids="osm_notes"/>**](../plugins/osm-editing.md) | È possibile scegliere di visualizzare o nascondere tutte le note OSM sulla mappa con un solo tocco del pulsante. |
 
 
@@ -279,8 +281,8 @@ I [profili importati](https://osmand.net/docs/user/personal/import-export#export
 | Avvia  <br/> [**Nuovo segmento di viaggio**](../plugins/trip-recording.md#overview-screen) | Inizia un nuovo segmento del viaggio senza interrompere la registrazione complessiva. |
 | Salva <br/> [**Viaggio registrato e continua**](../plugins/trip-recording.md#current-track-recording) | Salva la registrazione del viaggio corrente e continua a registrare senza interruzioni. |
 | Termina <br/> [**Registrazione viaggio**](../plugins/trip-recording.md#current-track-recording) | Termina la sessione di registrazione del viaggio corrente. |
-| Aggiungi <br/> [**Preferito**](../map/configure-map-menu.md#map-layers) | Aggiunge un preferito alla posizione selezionata (centrale) della mappa. <br /> - *Mostra una finestra di dialogo intermedia*. Visualizza una finestra di dialogo di conferma. <br /> - *Gruppo*. Aggiunge un preferito al gruppo selezionato. <br /> - *Colore*. Aggiunge un preferito con un colore preselezionato <br /> - *Nome*. Aggiunge un preferito con il prefisso del nome specificato.  |
-| Aggiungi <br/> [**Waypoint traccia**](../map/point-layers-on-map.md#track-waypoints) | Aggiunge un nuovo waypoint alla [traccia attualmente in registrazione](../plugins/trip-recording.md) o a [qualsiasi traccia in I Miei Luoghi](../personal/tracks/manage-tracks.md). <br /> - *Mostra una finestra di dialogo intermedia*. Visualizza una finestra di dialogo di conferma. <br /> - *Gruppo*. Aggiunge un preferito al gruppo selezionato. <br /> - *Colore*. Aggiunge un preferito con un colore preselezionato <br /> - *Nome*. Aggiunge un preferito con il prefisso del nome specificato.  |
+| Aggiungi <br/> [**Preferito**](../map/configure-map-menu.md#map-layers) | Aggiunge un preferito alla posizione selezionata (centrale) della mappa. <br /> - *Mostra una finestra di dialogo intermedia*. Visualizza una finestra di dialogo di conferma. <br /> - *Gruppo*. Aggiunge un preferito al gruppo selezionato. <br /> - *Aspetto*. Aggiunge un preferito con colore, icona e forma preselezionati. Queste impostazioni hanno la priorità sull'aspetto predefinito della cartella. <br /> - *Nome*. Aggiunge un preferito con il prefisso del nome specificato.  |
+| Aggiungi <br/> [**Waypoint traccia**](../map/point-layers-on-map.md#track-waypoints) | Aggiunge un nuovo waypoint alla [traccia attualmente in registrazione](../plugins/trip-recording.md) o a [qualsiasi traccia in I Miei Luoghi](../personal/tracks/manage-tracks.md). <br /> - *Mostra una finestra di dialogo intermedia*. Visualizza una finestra di dialogo di conferma. <br /> - *Gruppo*. Aggiunge un preferito al gruppo selezionato. <br /> - *Aspetto*. Aggiunge un waypoint con colore, icona e forma preselezionati. <br /> - *Nome*. Aggiunge un preferito con il prefisso del nome specificato.  |
 | Aggiungi <br/> [**Segnalibro mappa**](../map/configure-map-menu.md#map-layers) | Aggiunge un segnalibro a una posizione selezionata (centrale) della mappa. |
 | Aggiungi <br/> [**Posto auto**](../plugins/parking.md) | Aggiunge un parcheggio a una posizione selezionata (centrale) della mappa. La vecchia posizione del parcheggio viene eliminata. |
 | Aggiungi <br/> [**POI**](../map/point-layers-on-map.md#points-of-interest-pois) | Aggiunge un POI a una posizione selezionata (centrale) della mappa (come l'azione del menu contestuale). <br /> - *Mostra una finestra di dialogo intermedia*. Visualizza una finestra di dialogo di conferma. <br /> - *Tipo di POI* (opzionale). Preseleziona il tipo di POI OSM. <br /> - *Tag/Valore* (multiplo). Aggiunge tag/valori di [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features) |
@@ -324,7 +326,7 @@ I [profili importati](https://osmand.net/docs/user/personal/import-export#export
 
 *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device,shared_string_type"/> → &#43;*
 
-![External devices](@site/static/img/map/external_custom_2_andr.png)
+![Dispositivi esterni](@site/static/img/map/external_custom_2_andr.png)
 
 </TabItem>
 
@@ -332,7 +334,7 @@ I [profili importati](https://osmand.net/docs/user/personal/import-export#export
 
 *<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/> → Dispositivo → Aggiungi*
 
-![External devices](@site/static/img/map/external_custom_2_ios.png)
+![Dispositivi esterni](@site/static/img/map/external_custom_2_ios.png)
 
 </TabItem>
 
