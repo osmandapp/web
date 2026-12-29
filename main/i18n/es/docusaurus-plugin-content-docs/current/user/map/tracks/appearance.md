@@ -1,5 +1,5 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
 title:  Apariencia de la pista
 ---
@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Resumen {#overview}
 
-La función **Apariencia de la pista** permite a los usuarios personalizar cómo se muestran las pistas en el mapa. Esto incluye ajustar el color, el ancho, los indicadores de dirección y otros elementos visuales. Personalizar la apariencia de la pista ayuda a diferenciar múltiples pistas, resaltar rutas específicas y mejorar la legibilidad del mapa.
+La función **Apariencia de la pista** permite a los usuarios personalizar cómo se muestran las pistas en el mapa. Esto incluye ajustar el color, el ancho, el estilo de línea (solo Android), los indicadores de dirección y otros elementos visuales. Personalizar la apariencia de la pista ayuda a diferenciar múltiples pistas, resaltar rutas específicas y mejorar la legibilidad del mapa.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -110,7 +110,7 @@ Para obtener más información sobre los esquemas de paletas de color como forma
 Al crear o editar una paleta, la pantalla del editor incluye:
 - Una vista previa de la escala de colores en la parte superior de la pantalla.
 - Botones de valores seleccionables debajo de la escala de colores (por ejemplo, 50, 100, 150, Sin datos).
-- Un botón + para agregar un nuevo paso.
+- Un botón + para añadir un nuevo paso.
 - Un campo Valor.
 - Opciones de selección de color. Para obtener más información sobre los archivos de paleta.
 - Una opción Eliminar paso para el valor seleccionado.
@@ -136,6 +136,25 @@ Ajuste el ancho de la pista para mejorar la visibilidad en el mapa.
 - **Ancho personalizado**: Ajustable de 1 a 24 px usando un deslizador.
 
 - **Ancho basado en el perfil**: Se puede establecer a través de *Ajustes de navegación → [Personalizar línea de ruta](../../navigation/guidance/navigation-settings.md#customize-route-line)*.
+
+
+### Estilo de línea {#line-style}
+
+<InfoAndroidOnly />
+
+![Apariencia de la pista Estilo de línea Android](@site/static/img/map/line_style_map.webp) ![Apariencia de la pista Estilo de línea Android](@site/static/img/map/line_style_andr.webp)  
+
+El estilo de línea define cómo se dibuja la línea de la pista en el mapa.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — una línea continua. Se usa de forma predeterminada.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — una línea formada por guiones.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — una línea formada por puntos.
+
+La longitud de los guiones y puntos se ajusta al ancho de pista seleccionado. El estilo de línea seleccionado se guarda en el archivo GPX, por lo que la pista lo conserva después de compartirla o importarla.
+
+*<Translate android="true" ids="gpx_line_style"/>* también está disponible al [cambiar la apariencia de varias pistas](#change-appearance-for-multiple-tracks) y en *<Translate android="true" ids="default_appearance"/>* de la carpeta.
+
+**Nota:** *<Translate android="true" ids="gpx_line_style_dashed"/>* y *<Translate android="true" ids="gpx_line_style_dotted"/>* solo están disponibles para una pista con color sólido y sin visualización de [Pista 3D](#3d-track). Cuando la pista se colorea según datos (por ejemplo, Velocidad, Altitud o Pendiente) o la Pista 3D está activada, la pista se dibuja como una línea continua. Al volver a un color sólido o desactivar la Pista 3D, se aplica de nuevo el estilo de línea seleccionado. Mientras *<Translate android="true" ids="gpx_line_style_dashed"/>* o *<Translate android="true" ids="gpx_line_style_dotted"/>* estén aplicados, solo hay colores sólidos disponibles en la lista *Color*.
 
 
 ### Intervalo de división {#split-interval}
@@ -252,7 +271,7 @@ La función de pista 3D es muy beneficiosa para actividades como el parapente, d
 
 <TabItem value="android" label="Android">
 
-![Apariencia Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Apariencia Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Apariencia Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Apariencia Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
@@ -286,6 +305,9 @@ Opciones de personalización de apariencia masiva:
 - **Color** – Aplique un [coloreado](#color) manual o basado en datos.
 
 - **Ancho** – Ajuste el [ancho de la línea de la pista](#width) usando preajustes o manualmente.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – Establezca el [estilo de línea](#line-style) de la pista (solo Android).  
+    Estados: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Intervalo de división** – [Establecer intervalo](#split-interval) para marcadores de distancia / tiempo.  
     Estados: *Inalterado*, &nbsp;*Original*, &nbsp;*Seleccionar*: *Tiempo* o *Distancia*.

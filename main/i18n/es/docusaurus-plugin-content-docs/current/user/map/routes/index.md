@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title:  Rutas
 sidebar_position: 11
 ---
@@ -29,7 +29,7 @@ OsmAnd tiene muchas funciones potentes para mostrar diferentes [rutas](./types-o
 
 Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
-![Configure Map Routes section](@site/static/img/map/configure_map_routes_android.png) ![Routes Classes](@site/static/img/map/routes_classes_android.webp)
+![Sección Rutas de Configurar mapa](@site/static/img/map/configure_map_routes_android.png) ![Clases de rutas](@site/static/img/map/routes_classes_android.webp)
 
 - Para mostrar las rutas necesarias en el mapa, actívelas en la *lista de Rutas* del menú [Configurar mapa](../../map/configure-map-menu.md).
 - OsmAnd puede resaltar [rutas presentes en OpenStreetMap](https://wiki.openstreetmap.org/wiki/Relation:route). Se pueden seleccionar tocando [el símbolo de la ruta](#save-as-a-track) y, si el conjunto visible de rutas está configurado correctamente, podrá seguir el color y los iconos.
@@ -39,7 +39,7 @@ Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,rendering
 - Al tocar un lugar donde se solapan varias rutas, se muestra un menú contextual con todas las rutas que pasan por ese punto.
 - Se requieren mapas vectoriales actualizados para mostrar todos los elementos del nuevo esquema de renderizado de rutas.
 
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Rutas en el mapa: senderismo OSMC](@site/static/img/map/map-routes-hiking-osmc.png)![Rutas en el mapa: redes de nodos ciclistas](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 </TabItem>
 
@@ -47,14 +47,14 @@ Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,rendering
 
 Ir a: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
-![Track menu iOS](@site/static/img/map/configure_map_routes_ios.png)
+![Menú de pista iOS](@site/static/img/map/configure_map_routes_ios.png)
 
 - Para mostrar las rutas necesarias en el mapa, actívelas en la *lista de Rutas* del menú [Configurar mapa](../../map/configure-map-menu.md).
 - OsmAnd puede resaltar [rutas presentes en OpenStreetMap](https://wiki.openstreetmap.org/wiki/Relation:route). Se pueden seleccionar tocando [el símbolo de la ruta](#save-as-a-track) y, si el conjunto visible de rutas está configurado correctamente, podrá seguir el color y los iconos.
 - Puede crear una pista sobre las rutas con la herramienta [Planificar una ruta](../../plan-route/create-route.md).
 - Cuando varias rutas discurren por la misma carretera, cada ruta se muestra como una línea semitransparente independiente colocada encima de las demás.
 
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Rutas en el mapa: senderismo OSMC](@site/static/img/map/map-routes-hiking-osmc.png)![Rutas en el mapa: redes de nodos ciclistas](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 </TabItem>
 
@@ -67,13 +67,13 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_cat
 
 <TabItem value="android" label="Android">
 
-![Route info](@site/static/img/map/routes_osm.png) ![Route info](@site/static/img/map/routes_osm_1.png)
+![Información de la ruta](@site/static/img/map/routes_osm.png) ![Información de la ruta](@site/static/img/map/routes_osm_1.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route info](@site/static/img/map/routes_osm_ios_new.png) ![Route info](@site/static/img/map/routes_osm_ios_new_2.png)
+![Información de la ruta](@site/static/img/map/routes_osm_ios_new.png) ![Información de la ruta](@site/static/img/map/routes_osm_ios_new_2.png)
 
 </TabItem>
 
@@ -95,7 +95,7 @@ En el **menú contextual** puede:
 
 ### Detalles de zona y pared de escalada {#climbing-area-and-crag-details}
 
-![Climbing details](@site/static/img/map/climbing_andr.png)
+![Detalles de escalada](@site/static/img/map/climbing_andr.png)
 
 Al seleccionar una [zona o pared de escalada](./types-of-routes.md#climbing-routes), OsmAnd proporciona un resumen detallado del lugar de escalada, que incluye: nombre y ubicación, grado de dificultad de escalada (UIAA, francés, YDS, etc.), tipo de roca, altura y longitud de la ruta, calidad de escalada y condiciones de la superficie.
 
@@ -105,13 +105,13 @@ Al seleccionar una [zona o pared de escalada](./types-of-routes.md#climbing-rout
 
 <TabItem value="android" label="Android">
 
-![Route info](@site/static/img/map/route_info_1_andr_new.png) ![Route info](@site/static/img/map/route_info_2_andr_new.png)
+![Información de la ruta](@site/static/img/map/route_info_1_andr_new.png) ![Información de la ruta](@site/static/img/map/route_info_2_andr_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route info](@site/static/img/map/route_info_1_ios_new.png) ![Route info](@site/static/img/map/route_info_2_ios_new.png)
+![Información de la ruta](@site/static/img/map/route_info_1_ios_new.png) ![Información de la ruta](@site/static/img/map/route_info_2_ios_new.png)
 
 </TabItem>
 
@@ -132,19 +132,48 @@ También puede abrir la *pestaña Pista* y cambiar a la *vista de altitud* para 
 
 **Nota:** los datos de elevación se generan automáticamente y pueden diferir ligeramente según los datos disponibles.
 
+### Superrutas {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Sección de una superruta en el mapa Android](@site/static/img/map/super_route_map_andr.webp) ![Menú contextual de superruta Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Sección de una superruta en el mapa iOS](@site/static/img/map/super_route_map_ios.webp) ![Menú contextual de superruta iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Algunas rutas largas, como *EuroVelo 11* o *Tatranská magistrála*, son superrutas: están formadas por varias rutas independientes. Una superruta no tiene pista propia, por lo que se abre como un [menú contextual del mapa](../../map/map-context-menu.md) normal en lugar de la vista de pista.
+
+En el menú contextual de una superruta o de una de sus secciones, las siguientes filas enlazan las rutas entre sí:
+
+- **<Translate android="true" ids="route_members"/>**. Las secciones que componen la superruta. Cada sección muestra la distancia hasta ella desde el punto abierto.
+- **<Translate android="true" ids="route_part_of"/>**. La superruta a la que pertenece la ruta seleccionada.
+- **<Translate android="true" ids="multipoligon_related"/>**. Otras rutas relacionadas con la seleccionada.
+
+Toque una sección para abrirla como pista, con la misma [información de la ruta](#route-info-and-elevation) y las mismas acciones que cualquier otra ruta. Si una sección no tiene pista en los datos del mapa, se abre en su lugar su menú contextual normal.
+
+
 ### Guardar como pista {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/routes-4.png)   ![Routes on the ground](@site/static/img/map/routes-5.png)
+![Rutas sobre el terreno](@site/static/img/map/routes-4.png)   ![Rutas sobre el terreno](@site/static/img/map/routes-5.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/hiking.png)   ![Routes on the ground](@site/static/img/map/hiking_1.png)
+![Rutas sobre el terreno](@site/static/img/map/hiking.png)   ![Rutas sobre el terreno](@site/static/img/map/hiking_1.png)
 
 </TabItem>
 
@@ -159,13 +188,13 @@ Para guardar la ruta como un *archivo GPX*, toque el botón **Guardar (Descargar
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/routes_osm_3.png)
+![Rutas sobre el terreno](@site/static/img/map/routes_osm_3.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/routes_osm_ios_3.png)
+![Rutas sobre el terreno](@site/static/img/map/routes_osm_ios_3.png)
 
 </TabItem>
 
@@ -186,13 +215,13 @@ Puede personalizar si las rutas están activadas o desactivadas mediante el widg
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/route_search.png) ![Routes on the ground](@site/static/img/map/route_search_1_new.png)
+![Rutas sobre el terreno](@site/static/img/map/route_search.png) ![Rutas sobre el terreno](@site/static/img/map/route_search_1_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/route_search_ios.png) ![Routes on the ground](@site/static/img/map/route_search_1_ios.png)
+![Rutas sobre el terreno](@site/static/img/map/route_search_ios.png) ![Rutas sobre el terreno](@site/static/img/map/route_search_1_ios.png)
 
 </TabItem>
 
@@ -204,19 +233,21 @@ Para buscar, vaya al menú *<Translate android="true" ids="search_button"/>* o *
 
 Vaya a *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* para encontrar las rutas deseadas. Los resultados de la búsqueda de rutas muestran el nombre de la ruta, el tipo de actividad, la longitud, la ubicación, el ascenso/descenso (en Android) y la distancia al punto más cercano.
 
+Un resultado que muestra la longitud de una ruta abre esta ruta como pista, incluso cuando la ruta comparte su nombre con una [superruta](#super-routes).
+
 ### Filtros de rutas {#routes-filters}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/route_search_2_new.png) ![Routes on the ground](@site/static/img/map/route_search_3_new.png)
+![Rutas sobre el terreno](@site/static/img/map/route_search_2_new.png) ![Rutas sobre el terreno](@site/static/img/map/route_search_3_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/route_search_2_ios.png) ![Routes on the ground](@site/static/img/map/route_search_3_ios.png)
+![Rutas sobre el terreno](@site/static/img/map/route_search_2_ios.png) ![Rutas sobre el terreno](@site/static/img/map/route_search_3_ios.png)
 
 </TabItem>
 

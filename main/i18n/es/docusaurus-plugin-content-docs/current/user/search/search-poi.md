@@ -1,5 +1,5 @@
 ---
-source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
+source-hash: a7447cd8882de6d02aef7b67d1f8447bdfcc0bbf3bbd7e3ff86e48b6391b7e96
 sidebar_position: 4
 title:  Buscar PDI
 ---
@@ -32,7 +32,7 @@ OsmAnd proporciona varias formas de acceder a la herramienta de Búsqueda donde 
 - El [botón de búsqueda](../widgets/map-buttons.md#search) se muestra siempre en el mapa, y al pulsarlo accederá a la [pantalla general](#how-to-use) de la herramienta, donde encontrará la pestaña *Categorías*.
 - Vaya al *Menú principal → Buscar → Pestaña Categorías*.
 - Cuando se prepare para iniciar una ruta, pulse [*Navegación → Establecer destino → Campo de búsqueda → Pestaña Categorías*](../navigation/setup/route-navigation.md#set-target-point).  
-- Vaya al *Menú principal → Configurar mapa → Capa de PDI → Buscar*](../map/point-layers-on-map.md#points-of-interest-pois).
+- Vaya al [*Menú principal → Configurar mapa → Capa de PDI → Buscar*](../map/point-layers-on-map.md#points-of-interest-pois).
 
 
 ## Cómo utilizar {#how-to-use}
@@ -144,7 +144,7 @@ Este lugar puede aparecer al buscar:
 
 <TabItem value="ios" label="iOS">
 
-![Buscar PDI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Buscar PDI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -162,6 +162,8 @@ Cómo funciona:
 - *Filtros de características* - Tras seleccionar una categoría, la aplicación muestra características adicionales que pueden utilizarse para refinar la búsqueda. Por ejemplo, para la categoría Restaurantes, puede seleccionar filtros como el tipo de cocina (italiana, china, etc.), el rango de precios, la valoración y la disponibilidad de aparcamiento.
 - *Aplicación de filtros* - Usted selecciona los valores requeridos en los filtros, y entonces la aplicación aplica estos filtros a los resultados de la búsqueda para mostrar sólo aquellas propiedades que coinciden con las características especificadas.
 - *Visualización de resultados* - Después de aplicar los filtros, OsmAnd muestra una lista con información breve que coincide con la categoría y las características establecidas.
+
+En iOS, las acciones *Añadir categoría personalizada*, *Reordenar categorías* y *Borrar categorías personalizadas* se encuentran al final de la lista de categorías. *Borrar categorías personalizadas* solo aparece si ha creado categorías personalizadas.
 
 <!--
 Benefits:
@@ -198,8 +200,9 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 Con la función **Filtro**, puede seleccionar las características necesarias y, como resultado, obtener una lista que contenga sólo los objetos relevantes. Para utilizar el filtro:
 
 - Seleccione la categoría que le interese de la lista de categorías.
-- En la pantalla que se abre, pulse el icono que muestra el filtro. Se encuentra debajo del campo de entrada, junto al chip *Ordenar por* en Android y junto a *Mostrar en el mapa* en iOS.
+- En la pantalla que se abre, pulse el chip de filtro situado debajo del campo de entrada, junto al chip *Ordenar por*. En iOS, el chip se llama *Filtros* y muestra el número de filtros aplicados.
 - En el filtro, seleccione el tipo de características.
+- Para mostrar los resultados, pulse *<Translate android="true" ids="apply_filters"/>* en la parte inferior de la pantalla de filtros en Android, o el botón de la marca de verificación en la esquina superior derecha en iOS.
 
 ![Buscar PDI Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -207,6 +210,8 @@ Las características se muestran en el filtro de dos maneras:
 
 - *Característica con un valor*: un interruptor, por ejemplo, *Bicicleta*. Actívelo para mostrar solo los lugares que tienen esta característica.
 - *Característica con varios valores*: un grupo con el nombre de la característica como encabezado. Despliéguelo y seleccione los valores que necesite, por ejemplo, *Acceso para caravanas* → *Designado*, *Sí*.
+
+Cada característica muestra el número de lugares que la tienen alrededor de la ubicación de búsqueda, y los grupos y valores se ordenan según este número. Un grupo muestra hasta 5 valores con lugares; pulse *Mostrar todo* para ver el resto. Los grupos que no tienen lugares cercanos se contraen en *Otro*.
 
 Un filtro puede constar de un buen número de elementos, cuya presencia depende de la categoría seleccionada. Cada categoría tiene una serie de filtros específicos, organizados en carpetas por tipo. Hay un total de *21 categorías por defecto*. Algunas de ellas se enumeran aquí:
 
@@ -246,7 +251,7 @@ Un filtro puede constar de un buen número de elementos, cuya presencia depende 
  12. **<Translate android="true" ids="poi_filter_closest_poi"/>**. Incluye los PDI que están cerca de usted.  
         Incluye *216* tipos de filtros.
 
- 13. **<Translate android="true" ids="poi_filter_parking"/>**. [Aparcamiento](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dparking) incluye instalaciones utilizadas por el público, clientes u otros usuarios autorizados para aparcar vehículos como coches y camiones, comúnmente conocido como aparcamiento (inglés británico) o estacionamiento (inglés americano).  
+ 13. **<Translate android="true" ids="poi_filter_parking"/>**. [Aparcamiento](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dparking) incluye instalaciones utilizadas por el público, clientes u otros usuarios autorizados para aparcar vehículos como coches y camiones, comúnmente conocido como aparcamiento (en inglés, *car park* en el Reino Unido o *parking lot* en Estados Unidos).  
         Incluye *34* tipos de filtros.
 
  14. **Transporte personal**. Todos los [tipos de vehículos](https://wiki.openstreetmap.org/wiki/Pl:Key:amenity#Transport) pueden estar en su posesión.  
@@ -309,7 +314,7 @@ Descripción y modo de empleo:
 
 ### Búsqueda en línea {#online-search}
 
-<InfoAndroidOnly />
+<InfoAndroidOnly/>
 
 ![Buscar PDI Android](@site/static/img/search/search_online_2_andr_new.png)  
 
@@ -487,7 +492,7 @@ Otra forma de **guardar**:
 
 <TabItem value="ios" label="iOS">
 
-![Eliminar PDI personalizado iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Eliminar PDI personalizado iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -498,7 +503,7 @@ Desde la pantalla principal:
 - Pulse el botón de la *Lupa* en la esquina superior izquierda de la pantalla del dispositivo para abrir el menú *Buscar*.
 - Seleccione la pestaña *Categorías*.
 - Seleccione una categoría personalizada guardada y aparecerá la pantalla de resultados de la búsqueda.
-- Pulse el icono *Filtro* junto a *Mostrar en el mapa* para abrir la pantalla *Filtros*.
+- Pulse el chip de filtro junto al chip *Ordenar por* para abrir la pantalla *Filtros*.
 - Pulse el *menú de tres puntos*.
 - En el menú desplegable, seleccione **Editar filtro**.
 - Para guardar una búsqueda de PDI personalizada después de editarla:  
@@ -517,7 +522,7 @@ Desde la pantalla principal:
 
 <TabItem value="ios" label="iOS">
 
-![Eliminar PDI personalizado iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Eliminar PDI personalizado iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -526,7 +531,7 @@ Desde la pantalla principal:
 Sólo puede eliminar las categorías que se crearon utilizando filtros o la búsqueda personalizada.
 
 - Vaya a la pestaña [Categorías](#poi-search-by-categories) y seleccione la que desee.
-- En el campo junto a *Mostrar en el mapa*, pulse el icono que representa el *filtro*.
+- Pulse el chip de filtro junto al chip *Ordenar por*.
 - En el menú *Filtros*, pulse el *menú de tres puntos* ( &#8285; ) situado en la esquina superior derecha de la pantalla.
 - Seleccione **Eliminar filtro**.
 - ***No se puede deshacer la eliminación.***

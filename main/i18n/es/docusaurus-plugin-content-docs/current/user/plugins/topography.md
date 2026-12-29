@@ -298,7 +298,7 @@ Sombras de terreno requiere Relieve 3D y lo habilita automáticamente cuando se 
 La función *Modificar esquema de color* te permite seleccionar un esquema de color:
 
 - De una [lista predefinida](#default-color-scheme).
-- De archivos de paleta de colores que hayas creado en tu ordenador. Los archivos personalizados se pueden agregar a OsmAnd utilizando la [herramienta de importación/exportación](../personal/import-export.md).
+- De archivos de paleta de colores que hayas creado en tu ordenador. Los archivos personalizados se pueden añadir a OsmAnd utilizando la [herramienta de importación/exportación](../personal/import-export.md).
 - De paletas creadas o editadas directamente en la aplicación.
 
 Las paletas personalizadas se basan en escalas de color, donde cada color corresponde a un valor específico de los datos del terreno como *Altitud* o *Pendiente*. 
@@ -306,7 +306,7 @@ Puedes:
 
 - definir pasos de valor (niveles de altitud o porcentajes de pendiente);
 - asignar colores a cada paso;
-- agregar o eliminar pasos para ajustar las escalas de color.
+- añadir o eliminar pasos para ajustar las escalas de color.
 
 **Nota:** Sombreado de relieve utiliza un algoritmo de sombreado fijo y no admite paletas de colores personalizadas.
 

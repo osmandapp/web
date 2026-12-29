@@ -1,7 +1,7 @@
 ---
 source-hash: 5f49e7f4a7acdca8244f455851cf4e9787583b3fe4709b42885e86c6dbc08dc3
 sidebar_position: 2
-title:  Map Buttons
+title:  Botones del mapa
 ---
 
 import Tabs from '@theme/Tabs';
@@ -161,7 +161,7 @@ Vaya a: *<Translate android="true" ids="shared_string_menu,map_widget_config,sha
 
 2. **Guarda el ángulo**. Después de cambiar al modo 3D y cambiar el ángulo manualmente con un gesto, el ángulo se guarda y se usa la próxima vez que se active el modo 3D. Esta opción solo se guarda para el perfil seleccionado en ese momento.
 
-3. **Mover**. Puede colocar el botón en cualquier lugar de la pantalla de su dispositivo. Para ello, mantenga presionado el botón y, sin levantar el dedo, arrástrelo al lugar deseado.
+3. **Mover**. Puede colocar el botón en cualquier lugar de la pantalla de su dispositivo. Para ello, mantenga pulsado el botón y, sin levantar el dedo, arrástrelo al lugar deseado.
 
 4. **Posición del botón**. La posición del botón en el mapa en la pantalla de la aplicación se guarda por separado para cada perfil.
 
@@ -206,7 +206,7 @@ Personalizar la apariencia de los botones le permite ajustar el tamaño, la form
 
 Los iconos de los botones se pueden configurar como:
 - **Dinámico** – el icono cambia según la acción o el estado actual.
-- **Personalizado** – elija un icono de sus acciones agregadas.
+- **Personalizado** – elija un icono de sus acciones añadidas.
 - **Específico** – seleccione un icono fijo que siempre se mostrará.
 
 La pantalla de Apariencia incluye una vista previa, que le permite ver cómo se verán sus cambios en el mapa antes de salir de los ajustes.

@@ -25,7 +25,7 @@ Los *esquemas de paleta de colores* te ayudan a visualizar los datos, haciéndol
 
 ## [Mis lugares](./myplaces.md) {#my-places}
 
-*Mis lugares* es el núcleo de la aplicación OsmAnd que te permite gestionar toda tu información personal, como puntos favoritos, rutas importadas, grabadas y archivos GPX creados, ediciones de OpenStreetMap y notas de audio/video.
+*Mis lugares* es el núcleo de la aplicación OsmAnd que te permite gestionar toda tu información personal, como puntos favoritos, rutas importadas, grabadas y archivos GPX creados, ediciones de OpenStreetMap y notas de audio/vídeo.
 
 ## [Favoritos](./favorites.md) {#favorites}
 

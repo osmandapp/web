@@ -1,5 +1,5 @@
 ---
-source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
+source-hash: aa2df187c6dd39cf02f3e15f514a0294bb46ae718ca466032c89d18b0501ab53
 sidebar_position: 9
 title:  Android Auto
 ios: false
@@ -307,11 +307,11 @@ La aplicación OsmAnd te permite usar la vista de mapa 3D en la pantalla de *And
 
 ![Finalizar navegación](@site/static/img/navigation/auto-car/finish_navigation.png)
 
-Cuando la navegación se completa en Android Auto, aparece un diálogo especial de Finalizar Navegación en la pantalla del vehículo. Utiliza el mismo algoritmo de detección de llegada que la aplicación móvil y te ayuda a finalizar rápidamente tu viaje o encontrar un lugar de estacionamiento cercano.
+Cuando la navegación se completa en Android Auto, aparece un diálogo especial de Finalizar Navegación en la pantalla del vehículo. Utiliza el mismo algoritmo de detección de llegada que la aplicación móvil y te ayuda a finalizar rápidamente tu viaje o encontrar un lugar de aparcamiento cercano.
 
 Opciones disponibles:
-- **Marcar como ubicación de estacionamiento**. Guarda tu posición actual como una ubicación de estacionamiento y coloca un marcador de estacionamiento en el mapa.
-- **Buscar estacionamiento**. Abre la pantalla de Búsqueda con la categoría de Estacionamiento preseleccionada, para que puedas localizar fácilmente áreas de estacionamiento cercanas.
+- **Marcar como ubicación de aparcamiento**. Guarda tu posición actual como una ubicación de aparcamiento y coloca un marcador de aparcamiento en el mapa.
+- **Buscar aparcamiento**. Abre la pantalla de Búsqueda con la categoría de Aparcamiento preseleccionada, para que puedas localizar fácilmente áreas de aparcamiento cercanas.
 - **Recalcular ruta**. Construye una nueva ruta a tu destino original si te detuviste antes o deseas continuar conduciendo.
 - **Finalizar navegación**. Termina la navegación por completo y devuelve OsmAnd a la vista predeterminada del mapa.
 
@@ -386,7 +386,9 @@ OsmAnd en *Android Auto* tiene su propia configuración de modo de mapa, indepen
 
 ![Magnificador del mapa de Android Auto](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-*Magnificador del mapa* cambia la ampliación del mapa en la pantalla de *Android Auto*. Para cambiarlo, ve a *Android Auto (OsmAnd) → Botón de Ajustes → Magnificador del mapa*, selecciona un valor y toca *Aplicar*. El valor actual se muestra bajo *Magnificador del mapa* en la lista de ajustes.  
+*Magnificador del mapa* cambia la ampliación del mapa en la pantalla de *Android Auto*. Para cambiarlo, ve a *Android Auto (OsmAnd) → Botón de Ajustes → Magnificador del mapa*, selecciona un valor y toca *Aplicar*. Durante la navegación, el valor seleccionado se aplica inmediatamente y la lista de ajustes se vuelve a abrir. El valor actual se muestra bajo *Magnificador del mapa* en la lista de ajustes.  
+
+Hasta que cambies el valor en *Android Auto*, el mapa utiliza el valor de *Magnificador del mapa* establecido en la aplicación OsmAnd de tu dispositivo. Después de aplicar un valor en la pantalla del vehículo, se guarda por separado y los cambios en tu dispositivo no le afectan.
 
 Para saber cómo afecta la ampliación a la visualización del mapa, consulta [Magnificador del mapa](../map/vector-maps.md#map-magnifier).
 

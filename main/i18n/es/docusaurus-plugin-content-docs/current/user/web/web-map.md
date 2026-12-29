@@ -1,5 +1,5 @@
 ---
-source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
+source-hash: 08b7dc41984ceb8233706355b4691209c15d17a0430de1562a11cb1adcc40045
 sidebar_position: 3
 sidebar_label: Mapa
 title: Mapa global en el sitio web
@@ -31,7 +31,7 @@ We created the [Discussion theme](https://github.com/osmandapp/OsmAnd/discussion
 
 ## Resumen {#overview}
 
-El mapa web de OsmAnd es un mapa global basado en datos de [OpenStreetMap (OSM)](https://www.openstreetmap.org/). Permite a los usuarios ver sus propios datos, como pistas y favoritos, crear rutas de navegación para cualquier perfil y acceder a funciones adicionales como el tiempo, pistas GPX públicas, PDI e imágenes de Wikimedia. Explora y personaliza tu experiencia con los datos directamente en tu navegador.
+El mapa web de OsmAnd es un mapa global basado en datos de [OpenStreetMap (OSM)](https://www.openstreetmap.org/). Permite a los usuarios ver sus propios datos, como rutas y favoritos, crear rutas de navegación para cualquier perfil y acceder a funciones adicionales como el tiempo, rutas GPX públicas, PDI e imágenes de Wikimedia. Explora y personaliza tu experiencia con los datos directamente en tu navegador.
 
 ![Mapa completo de OsmAnd Web](@site/static/img/web/web_map_all.png)
 
@@ -73,7 +73,7 @@ El marcador seleccionado permanece visible al hacer zoom en el mapa.
 
 Los marcadores cercanos pueden ocultarse para hacer más fácil ver el objeto seleccionado.
 
-Cuando el tipo de mapa [OsmAnd vector (beta)](#map-type) está habilitado, puedes seleccionar objetos directamente en el mapa, incluidos PDI, edificios, números de casa y paradas de transporte público. Al pasar el cursor sobre un objeto seleccionable, el puntero cambia a una mano señalando. Los objetos sin nombre ni icono, como carreteras sin nombre y senderos peatonales, no se pueden seleccionar.
+Cuando el tipo de mapa [OsmAnd vector (interactive)](#map-type) está habilitado, puedes seleccionar objetos directamente en el mapa, incluidos PDI, edificios, números de casa y paradas de transporte público. Al pasar el cursor sobre un objeto seleccionable, el puntero cambia a una mano señalando. Los objetos sin nombre ni icono, como carreteras sin nombre y senderos peatonales, no se pueden seleccionar.
 
 Al seleccionar un objeto se abre su panel de detalles:
 
@@ -89,16 +89,17 @@ Si varios objetos están ubicados en el punto seleccionado, el panel los muestra
 
 ## Menú Configurar mapa {#configure-map-menu}
 
-El menú Configurar mapa te permite gestionar los ajustes de visualización de los datos del mapa, como las capas de PDI, Favoritos, pistas, terreno y tipo de mapa. Este menú está disponible después de que inicies sesión en tu cuenta de OsmAnd. Para abrirlo, haz clic en el botón en la **esquina superior izquierda** o accede a él a través del **Menú**.
+El menú Configurar mapa te permite gestionar los ajustes de visualización de los datos del mapa, como las capas de PDI, Favoritos, rutas, curvas de nivel, terreno y tipo de mapa. Este menú está disponible después de que inicies sesión en tu cuenta de OsmAnd. Para abrirlo, haz clic en el botón en la **esquina superior izquierda** o accede a él a través del **Menú**.
 
 - [Superposición de PDI...](#poi-overlay). Te permite elegir y mostrar las categorías de PDI necesarias en el mapa.
 - [Favoritos](#favorites). Activa o desactiva la visualización de favoritos en el mapa.
-- [Pistas](#tracks). Contiene las pistas GPX visibles en el mapa.
+- [Rutas](#tracks). Contiene las rutas GPX visibles en el mapa.
 - [Paradas de transporte](#transport-stops). Activa o desactiva la visualización de paradas de transporte público en el mapa. 
+- [Curvas de nivel](#contour-lines). Activa o desactiva la visualización de curvas de nivel en el mapa.
 - [Terreno](#terrain). Activa o desactiva el esquema de color del terreno en el mapa.
-- [Raster (tiles) / OsmAnd vector (beta)](#map-type). Muestra el tipo de mapa actualmente en uso y te permite cambiar entre el mapa raster y el vectorial.
+- [OsmAnd vector (interactive) / OsmAnd raster (tiles)](#map-type). Muestra el tipo de mapa actualmente en uso y te permite cambiar entre el mapa vectorial y el raster.
 
-![Menú de PDI](@site/static/img/web/configure_map_web_new.webp)
+![Menú Configurar mapa](@site/static/img/web/configure_map_web_new_2.webp)
 
 
 ### Superposición de PDI {#poi-overlay}
@@ -127,32 +128,33 @@ En el panel de detalles de PDI, hay acciones rápidas disponibles desde los boto
 Con un solo clic, puedes activar o desactivar los favoritos en el mapa. Sin embargo, solo se mostrarán los favoritos con la opción [**Mostrar en el mapa activada**](../web/web-favorites.md#manage-favorites).
 
 
-### Pistas {#tracks}
+### Rutas {#tracks}
 
-Esta sección contiene una lista de tus [**pistas GPX visibles en el mapa**](../web/web-tracks.md#visible-on-the-map) y pistas **Visibles recientemente**.
+Esta sección contiene una lista de tus [**rutas GPX visibles en el mapa**](../web/web-tracks.md#visible-on-the-map) y las de **Vistos recientemente**.
 
-- Puedes activar o desactivar las pistas directamente.  
-- Activa o desactiva las pistas desde la lista de **Visibles recientemente**.  
+- Puedes activar o desactivar las rutas directamente.  
+- Activa o desactiva las rutas desde la lista de **Vistos recientemente**.  
 
-Cada pista tiene un menú (⋮) con los siguientes comandos:
+Cada ruta tiene un menú (⋮) con los siguientes comandos:
 
-- **Ocultar ruta**: Oculta la pista actualmente visible del mapa.  
-- **Hacer ruta visible**: Muestra una pista de la lista de Visibles recientemente en el mapa.  
-- **Renombrar**: Te permite renombrar la pista para una identificación más fácil.
-- **Duplicar**: Crea una copia de la pista.
+- **Ocultar ruta**: Oculta la ruta actualmente visible del mapa.  
+- **Hacer ruta visible**: Muestra una ruta de la lista de Vistos recientemente en el mapa.  
+- **Aspecto**: Abre el panel Aspecto para una ruta de OsmAnd Cloud. Debajo de este elemento, el menú muestra los colores usados recientemente. Haz clic en un color para aplicarlo a la ruta.
+- **Renombrar**: Te permite renombrar la ruta para una identificación más fácil.
+- **Duplicar**: Crea una copia de la ruta.
 - **Compartir**: Abre la pantalla de compartición (igual que para [Favoritos](../web/web-favorites.md#share)).
-- **Descargar**: Guarda la pista en tu dispositivo local.  
-- **Eliminar**: Elimina la pista permanentemente de la lista.
+- **Descargar**: Guarda la ruta en tu dispositivo local.  
+- **Eliminar**: Elimina la ruta permanentemente de la lista.
 
-Cuando abres una pista, se muestra un panel con una barra de acciones superior. La barra muestra el nombre de la pista y proporciona acceso rápido a acciones. Además de los comandos del menú de tres puntos, la barra superior incluye **Editar**. **Apariencia** actualmente no está activa.
+Cuando abres una ruta, se muestra un panel con una barra de acciones superior. La barra muestra el nombre de la ruta y proporciona acceso rápido a acciones. Además de los comandos del menú de tres puntos, la barra superior incluye **Editar** y **Aspecto**. Para las rutas de OsmAnd Cloud, Aspecto abre un panel donde puedes cambiar el color y la anchura de la ruta (*Fino*, *Mediano*, *Grueso* o *Personalizado* de 1 a 24) y activar o desactivar *Flechas de dirección* e *Iconos de inicio y fin*. El mapa muestra una vista previa de los cambios. Haz clic en **Aplicar** para guardarlos. **Restaurar a valores predefinidos** devuelve los valores del archivo GPX; haz clic en **Aplicar** para guardarlos.
 
-El panel de la pista incluye las siguientes pestañas:
+El panel de la ruta incluye las siguientes pestañas:
 
-- Resumen — muestra información general de la pista.
-- Pista — actualmente no implementado.
+- Resumen — muestra información general de la ruta.
+- Ruta — actualmente no implementado.
 - Puntos — muestra waypoints y puntos de ruta agrupados por tipo.
 
-![Menú Configurar mapa Pistas](@site/static/img/web/configure_map_track_new.png) ![Menú Configurar mapa Pistas](@site/static/img/web/configure_map_track_2_new.png)
+![Menú Configurar mapa Rutas](@site/static/img/web/configure_map_track_new.webp) ![Menú Configurar mapa Rutas](@site/static/img/web/configure_map_track_2_new.webp)
 
 ### Paradas de transporte {#transport-stops}
 
@@ -174,7 +176,7 @@ Los botones de navegación te permiten moverte entre paradas a lo largo de la ru
 
 **3. Filtro de tipo de transporte**
 
-Un filtro de tipo de transporte te permite filtrar las rutas mostradas en la lista. Por defecto, el filtro está establecido en *Todas* y muestra todas las rutas disponibles. Puedes seleccionar un tipo de transporte específico (por ejemplo, Autobús, Tranvía o Metro) para mostrar solo rutas de ese tipo. El filtro se restablece a *Todas* cada vez que se abre el panel de la parada.
+Un filtro de tipo de transporte te permite filtrar las rutas mostradas en la lista. Por defecto, el filtro está establecido en *Todo* y muestra todas las rutas disponibles. Puedes seleccionar un tipo de transporte específico (por ejemplo, Autobús, Tranvía o Metro) para mostrar solo rutas de ese tipo. El filtro se restablece a *Todo* cada vez que se abre el panel de la parada.
 
 **4. Rutas cercanas**
 
@@ -182,9 +184,27 @@ La sección de Rutas cercanas puede mostrar rutas adicionales ubicadas cerca de 
 
 ![Paradas de transporte](@site/static/img/web/configure_map_transport_stops.png)
 
+### Curvas de nivel {#contour-lines}
+
+Las **Curvas de nivel** muestran la forma del terreno y su altitud. Es una función de pago, disponible con [Maps+ u OsmAnd Pro](https://osmand.net/docs/user/purchases/).
+
+Para mostrarlas, activa el interruptor **Curvas de nivel** en el menú Configurar mapa. El interruptor está desactivado de forma predeterminada.
+
+Las curvas de nivel están disponibles en el mapa [OsmAnd vector (interactive)](#map-type). Si está seleccionado el mapa raster, el elemento muestra la indicación *Disponible con mapas vectoriales*. Haz clic en él para cambiar el tipo de mapa a vectorial y, a continuación, activa el interruptor.
+
+El nivel de detalle depende del zoom del mapa, que se muestra en la URL de la página después de `#`:
+
+- **Zoom 13** — las curvas de nivel aparecen en el mapa.
+- **Zoom 14** — aparecen las etiquetas de altitud, a partir de intervalos de 20 m o 200 ft.
+- **Zoom 15 y superior** — aparecen etiquetas más detalladas, a partir de intervalos de 10 m o 40 ft.
+
+La altitud se muestra en pies si la opción seleccionada en [Unidades de longitud](#units) usa pies, y en metros para todas las demás opciones.
+
+![Menú Configurar mapa Curvas de nivel](@site/static/img/web/configure_map_contour_lines.webp)
+
 ### Terreno {#terrain}
 
-La sección **Terreno** es una función de pago <ProFeature/>. Para usar esta función, primero debes iniciar sesión en tu cuenta de OsmAnd Pro.
+La sección **Terreno** es una función de pago, disponible con [Maps+ u OsmAnd Pro](https://osmand.net/docs/user/purchases/). Para usar esta función, primero debes iniciar sesión en tu cuenta de OsmAnd.
 
 En esta sección, puedes:
 
@@ -200,12 +220,14 @@ En esta sección, puedes:
 
 Selecciona el elemento tipo de mapa en el menú Configurar mapa para elegir uno de los siguientes:
 
-- **Raster (tiles)** — el tipo de mapa predeterminado. En este tipo de mapa, solo puedes seleccionar marcadores mostrados sobre el mapa, como los resultados de [Búsqueda](web-search.md), los marcadores de [superposición de PDI](#poi-overlay), [favoritos](#favorites) y [paradas de transporte](#transport-stops).
-- **OsmAnd vector (beta)** — el mapa vectorial. En este tipo de mapa, puedes [seleccionar objetos directamente en el mapa](#selected-object).
+- **OsmAnd vector (interactive)** — el tipo de mapa predeterminado. Muestra datos cartográficos detallados con un estilo similar al de la aplicación OsmAnd. En este tipo de mapa, puedes [seleccionar objetos directamente en el mapa](#selected-object).
+- **OsmAnd raster (tiles)** — el mapa mostrado como imágenes ya generadas. En este tipo de mapa, solo puedes seleccionar marcadores mostrados sobre el mapa, como los resultados de [Búsqueda](web-search.md), los marcadores de [superposición de PDI](#poi-overlay), [favoritos](#favorites) y [paradas de transporte](#transport-stops).
 
-El tipo de mapa seleccionado se guarda y se aplica la próxima vez que abras el mapa. **Restablecer a valores predeterminados** en el encabezado de Configurar mapa cambia el mapa de nuevo a **Raster (tiles)**.
+El tipo de mapa seleccionado se guarda y se aplica la próxima vez que abras el mapa. **Restaurar a valores predefinidos** en el encabezado de Configurar mapa cambia el mapa de nuevo a **OsmAnd vector (interactive)**.
 
-El mapa vectorial requiere un navegador con soporte para WebGL. Si WebGL no está disponible, el mapa cambia automáticamente a **Raster (tiles)**.
+Mientras se carga el mapa vectorial, se muestra un anillo de progreso en el botón Configurar mapa.
+
+El mapa vectorial requiere un navegador con soporte para WebGL. Si WebGL no está disponible, el mapa cambia automáticamente a **OsmAnd raster (tiles)**.
 
 
 ## Ajustes {#settings}
@@ -268,7 +290,7 @@ In this section of the menu, you can change the map style. You can read more abo
 
 ## Esquemas de URL {#url-schemes}
 
-Para un uso fácil del servicio web de OsmAnd (y la aplicación), puedes aprovechar los enlaces directos. Estas son URL especiales que te permiten transferir datos de ubicación e incluir detalles sobre marcadores, pistas, tiempo y más.
+Para un uso fácil del servicio web de OsmAnd (y la aplicación), puedes aprovechar los enlaces directos. Estas son URL especiales que te permiten transferir datos de ubicación e incluir detalles sobre marcadores, rutas, tiempo y más.
 
 Estas URL se pueden copiar y compartir utilizando cualquier medio compatible con tu dispositivo y son compatibles con las versiones de OsmAnd para Android e iOS.
 
@@ -309,7 +331,7 @@ Dependiendo de los parámetros especificados, las cadenas de URL pueden contener
 
 6. **Configurar mapa**&nbsp; – &nbsp;`osmand.net/map/configure/`
 
-7. **Pistas**&nbsp; – &nbsp;`osmand.net/map/mydata/tracks`
+7. **Rutas**&nbsp; – &nbsp;`osmand.net/map/mydata/tracks`
 
 8. **Favoritos**&nbsp; – &nbsp;`osmand.net/map/mydata/favorites`
 
@@ -328,7 +350,6 @@ Dependiendo de los parámetros especificados, las cadenas de URL pueden contener
 
 - [Menú contextual del mapa](../map/map-context-menu.md)
 - [Cuenta de OsmAnd](./web-cloud.md)
-- [Pistas](./web-tracks.md)
+- [Rutas](./web-tracks.md)
 - [Favoritos](./web-favorites.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)
--->

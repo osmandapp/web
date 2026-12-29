@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title:  Astronomía
 unlistead: true
@@ -141,7 +141,7 @@ Debajo de los bloques de información rápida, el menú también puede incluir i
 ### Acciones {#actions}
 
 Debajo de la información del objeto, el Menú contextual proporciona varias acciones para interactuar con el objeto celeste seleccionado:
-- **<Translate android="true" ids="shared_string_save"/>** – Agrega el objeto a su lista de Favoritos para un acceso rápido.
+- **<Translate android="true" ids="shared_string_save"/>** – Añade el objeto a su lista de Favoritos para un acceso rápido.
 - **<Translate android="true" ids="astro_locate"/>** – Centra el objeto seleccionado en el Mapa estelar.
 - **<Translate android="true" ids="astro_direction"/>** – Muestra la dirección al objeto en el mapa, ayudándole a orientarse mientras observa el cielo.
 - **<Translate android="true" ids="astro_path"/>** – Muestra la trayectoria diaria del objeto a través del cielo, permitiéndole ver cómo se mueve durante el día.
@@ -329,7 +329,7 @@ Esta sección controla los modos principales de visualización del Mapa estelar.
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Cambia entre una vista de trayectoria celeste (2D), que muestra el cielo como un domo proyectado con trayectorias de objetos, y una vista de cielo estilo globo (3D) que representa la esfera celeste.
 - **<Translate android="true" ids="shared_string_map"/>**. Habilita una vista adicional del mapa de la Tierra mostrada debajo del Mapa estelar, permitiéndole relacionar objetos celestes con sus alrededores geográficos reales.
-- **<Translate android="true" ids="red_filter"/>**. Aplica un filtro de color rojo a toda la pantalla para reducir la contaminación lumínica y preservar la visión nocturna durante observaciones en cielos oscuros.
+- **<Translate android="true" ids="red_filter"/>**. Aplica un filtro de color rojo a toda la pantalla para reducir la contaminación lumínica y preservar la visión nocturna durante observaciones en cielos oscuros. En Android, la barra de estado y la barra de navegación se ocultan mientras el filtro está activado, excepto en la Búsqueda. Deslice desde el borde de la pantalla para mostrarlas un momento.
 
 ### Objetos visibles {#visible-objects}
 
@@ -372,11 +372,11 @@ Las **opciones de visualización personal** controlan ayudas visuales adicionale
 
 ### Ayudas de renderizado {#rendering-aids}
 
-Las **ayudas de renderizado** agregan líneas de referencia y cuadrículas para ayudar a orientar el Mapa estelar.
+Las **ayudas de renderizado** añaden líneas de referencia y cuadrículas para ayudar a orientar el Mapa estelar.
 
 | Ayuda | Descripción |
 |-------|-------------|
-| <Translate android="true" ids="azimuthal_grid"/> | Agrega una cuadrícula basada en azimut para la orientación horizontal del cielo. |
+| <Translate android="true" ids="azimuthal_grid"/> | Añade una cuadrícula basada en azimut para la orientación horizontal del cielo. |
 | <Translate android="true" ids="meridian_line"/> | Muestra la línea de meridiano que cruza el cielo de norte a sur. |
 | <Translate android="true" ids="equatorial_grid"/> | Muestra la cuadrícula de coordenadas ecuatoriales celestes. |
 | <Translate android="true" ids="ecliptic_line"/> | Muestra la línea eclíptica que representa la trayectoria aparente del Sol. |

@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title:  Indicaciones de voz / Notificaciones
 ---
@@ -52,16 +52,16 @@ Para obtener más información sobre cómo y cuándo se activan las indicaciones
 - *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,voice_announces"/>*
 - *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_settings,shared_string_sound,shared_string_settings"/>*
 
-![Voice Navigation settings Android](@site/static/img/navigation/voice/voice_promt_android.png) ![Voice Navigation settings Android](@site/static/img/navigation/voice/voice_promt_android.webp)
+![Ajustes de navegación por voz en Android](@site/static/img/navigation/voice/voice_promt_android.png) ![Ajustes de navegación por voz en Android](@site/static/img/navigation/voice/voice_promt_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
 - *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,voice_announces"/>*
-- *<Translate ios="true" ids="routing_settings"/> button* *(or <Translate ios="true" ids="shared_string_menu,shared_string_navigation"/>) → Choose profile → <Translate ios="true" ids="shared_string_settings,routing_settings_2,voice_announces"/>*
+- *botón <Translate ios="true" ids="routing_settings"/>* *(o <Translate ios="true" ids="shared_string_menu,shared_string_navigation"/>) → Elegir perfil → <Translate ios="true" ids="shared_string_settings,routing_settings_2,voice_announces"/>*
 
-![Voice Navigation settings iOS](@site/static/img/navigation/voice/voice_promt-settings-ios.webp) ![Voice Navigation settings iOS](@site/static/img/navigation/voice/voice_promt-settings-ios_2.webp)
+![Ajustes de navegación por voz en iOS](@site/static/img/navigation/voice/voice_promt-settings-ios.webp) ![Ajustes de navegación por voz en iOS](@site/static/img/navigation/voice/voice_promt-settings-ios_2.webp)
 
 </TabItem>
 
@@ -109,7 +109,7 @@ Para obtener más información sobre cómo y cuándo se activan las indicaciones
 
 ### Radares de tráfico {#speed-cameras}
 
-![Voice Navigation announcement timing Android](@site/static/img/navigation/voice/voice_promt-speed-cameras.png)
+![Radares de tráfico en la navegación por voz en Android](@site/static/img/navigation/voice/voice_promt-speed-cameras.png)
 
 Las [Alertas de radares de tráfico](../../personal/global-settings.md#uninstall-speed-cameras) le permiten activar o desactivar los PDI con radares de tráfico. Deberá reiniciar la aplicación OsmAnd para aplicar los cambios.
   
@@ -122,13 +122,13 @@ En algunos países o regiones, el uso de aplicaciones de advertencia de radares 
 
 <TabItem value="android" label="Android">
 
-![Voice Navigation](@site/static/img/navigation/voice/voice_promt_speed_limit_andr.png)
+![Navegación por voz](@site/static/img/navigation/voice/voice_promt_speed_limit_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Voice Navigation](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Navegación por voz](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -137,7 +137,9 @@ En algunos países o regiones, el uso de aplicaciones de advertencia de radares 
 La opción **Límite de velocidad** permite que OsmAnd le informe cuando su velocidad actual excede un umbral especificado. Los datos sobre los límites máximos de velocidad legales se obtienen de OpenStreetMap.
 
 **Anunciar al exceder**  
-*Tolerancia del límite de velocidad* le permite seleccionar una desviación permitida (por ejemplo, de -10 km/h a +20 km/h) del [límite máximo de velocidad legal](https://wiki.openstreetmap.org/wiki/Key:maxspeed) en la carretera actual. Cuando su velocidad excede esta tolerancia, OsmAnd emite una indicación de voz.  
+*Tolerancia del límite de velocidad* le permite seleccionar una desviación permitida del [límite máximo de velocidad legal](https://wiki.openstreetmap.org/wiki/Key:maxspeed) en la carretera actual mediante un control deslizante. Cuando su velocidad excede esta tolerancia, OsmAnd emite una indicación de voz.  
+
+El rango del control deslizante depende de la [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) del perfil y es como máximo de -10 km/h a +20 km/h. Para los perfiles más lentos, como *<Translate android="true" ids="app_mode_pedestrian" />*, el rango es más estrecho y el valor cambia en pasos de 0,1. El valor se muestra en las unidades de velocidad seleccionadas para el perfil.  
 
 *Reglas para activar las indicaciones de voz* cuando se excede el límite de velocidad:
 
@@ -150,7 +152,7 @@ Este ajuste de **Tolerancia del límite de velocidad** afecta la velocidad que s
 
 ### Tiempo de anuncio {#announcement-time}
 
-![Voice Navigation announcement timing Android](@site/static/img/navigation/voice/voice_promt-announ-time.png)  
+![Tiempo de anuncio de la navegación por voz en Android](@site/static/img/navigation/voice/voice_promt-announ-time.png)  
 
 El tiempo de anuncio de las diferentes indicaciones de voz depende del perfil seleccionado, el tipo de indicación, la velocidad de navegación actual y la velocidad de navegación predeterminada. Con este ajuste, puede cambiar la distancia antes de que se activen las indicaciones de voz aplicando un multiplicador de distancia: *<Translate android="true" ids="arrival_distance_factor_normally" />* - 1.0, *<Translate android="true" ids="arrival_distance_factor_early" />* - 1.5, *<Translate android="true" ids="arrival_distance_factor_late" />* - 0.5, *<Translate android="true" ids="arrival_distance_factor_at_last" />* - 0.25.  
 
@@ -161,7 +163,7 @@ En la lista desplegable *Intervalos de tiempo y distancia*, puede ver informaci�
 
 <InfoAndroidOnly/>
 
-![Voice Navigation Android](@site/static/img/navigation/voice/voice_promt-1.png)
+![Navegación por voz en Android](@site/static/img/navigation/voice/voice_promt-1.png)
 
 Para evitar reproducir audio en el mismo flujo de salida al mismo tiempo, el foco de audio se implementa en Android. OsmAnd utilizará el altavoz seleccionado de la lista en este ajuste para la salida de audio. Otras aplicaciones pausarán la reproducción o bajarán el volumen para que le sea más fácil escuchar las indicaciones de voz de OsmAnd.  
 
@@ -248,7 +250,7 @@ Para la solución de problemas, consulte:
 
 Vaya a: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,voice_announces,shared_string_language"/>*
 
-![Voice Navigation Android](@site/static/img/navigation/voice/voice_promt-tts.png)  ![Voice Navigation Android](@site/static/img/navigation/voice/voice_promt-recorded.png)  
+![Navegación por voz en Android](@site/static/img/navigation/voice/voice_promt-tts.png)  ![Navegación por voz en Android](@site/static/img/navigation/voice/voice_promt-recorded.png)  
 
 </TabItem>
 
@@ -256,7 +258,7 @@ Vaya a: *<Translate android="true" ids="shared_string_menu,configure_profile,rou
 
 Vaya a: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,voice_announces,shared_string_language"/>*
 
-![Voice Navigation settings iOS](@site/static/img/navigation/voice/voice_promt-tts-ios.png)
+![Ajustes de navegación por voz en iOS](@site/static/img/navigation/voice/voice_promt-tts-ios.png)
 
 </TabItem>
 
@@ -336,13 +338,13 @@ El uso de voces grabadas en OsmAnd debe ser solo una alternativa. Son bastante l
 
     *<Translate android="true" ids="shared_string_menu,maps_and_resources,other_location,index_name_tts_voice"/>*
 
-    ![Voice Navigation settings Android](@site/static/img/navigation/voice/TTS-preferred-1.png)  ![Voice Navigation settings Android](@site/static/img/navigation/voice/TTS-preferred-2.png)  
+    ![Ajustes de navegación por voz en Android](@site/static/img/navigation/voice/TTS-preferred-1.png)  ![Ajustes de navegación por voz en Android](@site/static/img/navigation/voice/TTS-preferred-2.png)  
 
 - El segundo tipo son indicaciones de voz grabadas, con un conjunto incompleto de funciones:
 
     *<Translate android="true" ids="shared_string_menu,maps_and_resources,index_name_voice"/>*  
 
-    ![Voice Navigation settings Android](@site/static/img/navigation/voice/TTS-recorded.png)  
+    ![Ajustes de navegación por voz en Android](@site/static/img/navigation/voice/TTS-recorded.png)  
 
 
 ### Modos de pitido {#beep-modes}
@@ -361,17 +363,35 @@ Puede configurar un perfil de OsmAnd para que emita pitidos en lugar de hablar, 
 
 ## Notificaciones de texto {#text-notifications}
 
-<InfoAndroidOnly />
+Una vez que inicia una ruta, puede seguirla sin abrir la aplicación. OsmAnd muestra la información de navegación en una notificación del sistema en Android y en una *Live Activity* en iOS.
 
-Una vez que inicia una ruta, puede ver la información en el menú desplegable del sistema en la lista de notificaciones. Las notificaciones silenciosas de OsmAnd contienen información como instrucciones giro a giro, flechas de dirección de giro, hora de llegada y tiempo restante, velocidad actual y distancia al destino.  
+<Tabs groupId="operating-systems" queryString="current-os">
 
-![Navigation route Notification Android](@site/static/img/navigation/route/navigation_notifications_android.png)
+<TabItem value="android" label="Android">
+
+Puede ver la información en el menú desplegable del sistema en la lista de notificaciones. Las notificaciones silenciosas de OsmAnd contienen información como instrucciones giro a giro, flechas de dirección de giro, hora de llegada y tiempo restante, velocidad actual y distancia al destino.
+
+![Notificación de ruta de navegación en Android](@site/static/img/navigation/route/navigation_notifications_android.png)
 
 Botones activos en el menú desplegable del sistema para su navegación:
 
 - *<Translate android="true" ids="stop_navigation_service"/>*. Permite detener su navegación.
 - *<Translate android="true" ids="shared_string_pause"/>*. Permite pausar su navegación.
 - *<Translate android="true" ids="shared_string_resume"/>*. Permite reanudar su navegación.  
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+La *Live Activity* se muestra en la pantalla de bloqueo y en la [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Muestra el siguiente giro con el nombre de la calle y la distancia hasta él, así como la distancia y el tiempo restantes hasta el destino.
+
+![Live Activity de navegación en iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+La *Live Activity* está activada por defecto. Para desactivarla en el perfil seleccionado, vaya a *Menú → Ajustes*, seleccione el *Perfil* requerido, toque *Ajustes de navegación* y desactive *Live Activity*. Si las *Live Activities* están desactivadas para OsmAnd en los [ajustes de iOS](https://support.apple.com/en-us/120684) (*Ajustes → Apps → OsmAnd → Live Activities*), el interruptor está inactivo y debajo aparece la fila *Abrir los ajustes*.
+
+</TabItem>
+
+</Tabs>
 
 ### Configurar notificaciones {#configure-notifications}
 
@@ -386,7 +406,7 @@ Lea sobre cómo se implementa el control de notificaciones en Android en este [a
 
 *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,screen_control"/>*
 
-![Screen control menu Android](@site/static/img/navigation/route/screen_control_android.png)
+![Menú de control de pantalla en Android](@site/static/img/navigation/route/screen_control_android.png)
 
 Puede controlar la pantalla de su dispositivo para ahorrar energía. Este modo tiene dos ajustes generales: *<Translate android="true" ids="screen_timeout"/>* y *<Translate android="true" ids="turn_screen_on"/>*.
 
@@ -394,15 +414,15 @@ Puede controlar la pantalla de su dispositivo para ahorrar energía. Este modo t
 
 1. **<Translate android="true" ids="system_screen_timeout"/>**. La pantalla se apaga dependiendo de la configuración del sistema de su dispositivo. El botón *Cambiar ajustes* proporciona acceso rápido al menú del sistema, como *Pantalla y brillo*, donde puede ajustar el tiempo de espera de la pantalla.
 
-    ![System timeout screen control Android](@site/static/img/navigation/route/system_timeout_android.png)
+    ![Control de pantalla con tiempo de espera del sistema en Android](@site/static/img/navigation/route/system_timeout_android.png)
 
 2. **<Translate android="true" ids="wake_time"/>**. Si *Mantener pantalla encendida* está activado, la pantalla del dispositivo no aplica un tiempo de espera después de activarse. Si está desactivado, puede establecer el tiempo después del cual la pantalla del dispositivo se apagará si no interactúa con ella, de 5 a 60 segundos. El tiempo de espera se cuenta desde la última interacción con el mapa y cada toque lo reinicia. Cuando finaliza, la pantalla se apaga según el tiempo de espera de pantalla del sistema del dispositivo, por lo que OsmAnd puede mantener la pantalla encendida más tiempo que el ajuste del sistema, pero nunca menos.   
 
-    ![Timeout after wakeup Android](@site/static/img/navigation/route/timeout_after_wakeup_android.png) ![Timeout after wakeup Android](@site/static/img/navigation/route/timeout_after_wakeup_1_android.png)
+    ![Tiempo de espera tras la activación en Android](@site/static/img/navigation/route/timeout_after_wakeup_android.png) ![Tiempo de espera tras la activación en Android](@site/static/img/navigation/route/timeout_after_wakeup_1_android.png)
 
 ### Encender pantalla {#turn-screen-on}
 
-![turn screen on Android](@site/static/img/navigation/voice/voice_navigation_Turnscreenon.png)
+![Encender pantalla en Android](@site/static/img/navigation/voice/voice_navigation_Turnscreenon.png)
 
 Seleccione las opciones de activación de la pantalla y asegúrese de que OsmAnd permanezca en primer plano cuando el dispositivo esté bloqueado. Cuando una opción de activación enciende la pantalla, el mapa aparece sobre la pantalla de bloqueo y el dispositivo permanece bloqueado. Si no hay ninguna opción de activación habilitada, se muestra la pantalla de bloqueo habitual.
 

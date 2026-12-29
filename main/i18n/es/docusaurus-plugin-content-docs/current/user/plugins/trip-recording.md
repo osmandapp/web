@@ -1,5 +1,5 @@
 ---
-source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
+source-hash: 0dfa29c7ba867f4cb085a934550cb6dd23523943d48ba27f0b2d339caa631757
 sidebar_position: 17
 title:  Grabación de viaje
 ---
@@ -273,7 +273,7 @@ Antes de comenzar a registrar sus viajes, debe configurar correctamente el **com
 
 <TabItem value="ios" label="iOS">
 
-![Configurando Grabación de viaje en iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.png)  ![Configurando Grabación de viaje en iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.png)
+![Configurando Grabación de viaje en iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.webp)  ![Configurando Grabación de viaje en iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.webp)
 
 </TabItem>
 
@@ -296,6 +296,7 @@ Antes de comenzar a registrar sus viajes, debe configurar correctamente el **com
 | **Métricas del vehículo** <br/> *Necesita complemento activado* | Los datos del [escáner OBD-II](../plugins/vehicle-metrics.md#trip-recording) se registran en el archivo GPX. Se muestra solo cuando el [complemento Métricas del vehículo](../plugins/vehicle-metrics.md) está activado.<br />*Nota*: Puede añadir qué métricas registrar en el archivo GPX desde la lista: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Carpeta de almacenamiento de pistas** (*Android*) | Define dónde se almacenan las pistas grabadas en la pestaña *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. Las opciones incluyen almacenar todas las pistas en la carpeta Rec u organizarlas por mes, como Rec/aaaa-mm. |
 | **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Controla la visualización de una notificación del sistema de [grabación de viaje](#notifications) en el área de notificaciones del dispositivo que le permite comenzar a grabar viajes. Desactivado por defecto. |
+| **Live Activity** (*iOS*) | Muestra el estado de la grabación en una [*Live Activity*](#notifications) en la pantalla de bloqueo y en la Dynamic Island. Activado por defecto. |
 | **Seguimiento en línea** (*Android*) | Permite el seguimiento en tiempo real de su ubicación enviando los puntos grabados a una URL especificada. El intervalo de seguimiento determina la frecuencia con la que se envían los puntos, y el búfer de tiempo almacena los puntos cuando no hay conexión a Internet.<details><summary>*Observación*</summary>Si esta opción está activada y la grabación de la pista está en curso, el widget Distancia/Iniciar-Detener (REC) se vuelve **verde** en lugar de **rojo**, lo que indica que cada punto grabado se está transmitiendo a una URL especificada. El campo **Dirección web** le permite introducir la URL utilizando el siguiente formato de parámetro:<ul><li>`lat={0}`: Latitud</li><li>`lon={1}`: Longitud</li><li>`timestamp={2}`: Marca de tiempo (hora Unix)</li><li>`hdop={3}`: Dilución de precisión horizontal</li><li>`altitude={4}`: Altitud</li><li>`speed={5}`: Velocidad</li><li>`bearing={6}`: Rumbo (dirección del movimiento)</li><li>`eta={7}`: Hora estimada de llegada (hora Unix)</li><li>`etfa={8}`: Tiempo estimado hasta el primer punto intermedio o punto final (hora Unix)</li><li>`eda={9}`: Distancia estimada hasta la llegada o un marcador (en metros)</li><li>`edfa={10}`: Distancia estimada hasta el primer punto intermedio o punto final (en metros)</li><li>`batproc={11}`: Nivel de batería del dispositivo (porcentaje)</li></ul>Puede establecer el **Intervalo de seguimiento** para especificar la frecuencia con la que se envían los puntos de ubicación, con opciones que van desde 0 segundos hasta 5 minutos. Además, el parámetro **Búfer de tiempo** determina cuánto tiempo se almacenan los puntos de ubicación si no hay conexión a Internet, asegurando que los datos se guarden y transmitan cuando se restablezca la conexión.</details><br />OsmAnd almacena los puntos de ubicación no enviados solo en la memoria temporal de la aplicación mientras la aplicación está en ejecución. Esto significa que el búfer no se escribe en el almacenamiento permanente. Si la aplicación se cierra, se detiene a la fuerza o el dispositivo se reinicia, todos los puntos en búfer se pierden.<br />La configuración de Búfer de tiempo no define cuánto tiempo se mantienen los puntos en memoria — solo funciona como un filtro en el momento de la carga. Cuando OsmAnd intenta enviar puntos en búfer, cada punto se verifica contra el límite de Búfer de tiempo. Los puntos más antiguos que el límite seleccionado (por ejemplo, 24 horas) se eliminan en lugar de ser cargados. Como resultado, el búfer puede contener temporalmente puntos más antiguos que el valor de Búfer de tiempo elegido, pero estos puntos se descartarán durante el proceso de carga. |
 | **Pistas** | Una referencia rápida a la carpeta donde se guardan las pistas en la pestaña *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. |
 | **Restablecer la configuración del complemento a los valores predeterminados** | Restablece todos los ajustes de grabación de viaje para el perfil actual a sus valores predeterminados. |
@@ -316,6 +317,12 @@ Esta función le permite gestionar los ajustes de optimización de la batería p
 
 
 ### Notificaciones {#notifications}
+
+Mientras hay una grabación activa, OsmAnd muestra su estado fuera de la aplicación: en una notificación del sistema en Android y en una *Live Activity* en iOS.
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Notificación de Grabación de Viaje](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
@@ -351,6 +358,21 @@ La insignia del icono de la aplicación aparece junto al icono de OsmAnd cuando 
 - Este icono desaparece cuando se completa la grabación de la pista. Para verificar si una grabación está activa, puede ir a *Menú → Mis lugares → Pestaña Pistas* o tocar el widget para gestionar la grabación.  
 - Si no hay ninguna grabación en curso y la insignia todavía se muestra, puede significar que se ha dejado un mensaje de OsmAnd en el panel de notificaciones del dispositivo.  
 - Para desactivar las insignias en los ajustes de Android, vaya a *Ajustes del dispositivo → Aplicaciones → OsmAnd → Notificaciones* y desactive la opción de visualización de insignias para esta aplicación.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Live Activity de Grabación de viaje en iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
+
+El estado de la grabación se muestra en una *Live Activity* en la pantalla de bloqueo y en la [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Muestra la velocidad actual, la distancia, la duración y el ascenso/descenso de la pista grabada.
+
+- La *Live Activity* está activada por defecto. Para desactivarla en el perfil seleccionado, desactive *Live Activity* en los [ajustes del complemento](#recording-settings). Esto no detiene la grabación.
+- Si las *Live Activities* están desactivadas para OsmAnd en los [ajustes de iOS](https://support.apple.com/en-us/120684) (*Ajustes → Apps → OsmAnd → Live Activities*), el interruptor está inactivo y debajo aparece la fila *Abrir los ajustes*.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Widgets {#widgets}
@@ -464,11 +486,6 @@ In addition to the *Distance/Start-Stop* widget, the **Trip Recording plugin** i
 | **Distancia/Iniciar-Detener**. Este widget muestra la distancia de su grabación de viaje en curso. Se añade automáticamente cuando se activa el complemento Grabación de viaje, pero puede ocultarlo a través del menú Configurar pantalla. El widget presenta tres estados distintos: *Grabando*, *Pausado* e *Inactivo*, cada uno indicando el estado actual de su grabación de viaje. |
 | ![Widget de grabación de viaje (REC)](@site/static/img/widgets/tr_rec_wid_rec.png) |
 | Para abrir el [diálogo de Grabación de viaje](#start-a-dialog) al tocar un widget inactivo, active la opción *Mostrar diálogo de inicio* en los ajustes del complemento Grabación de viaje. Si la opción está desactivada, la grabación comenzará inmediatamente después de tocar el widget sin abrir el diálogo.| 
-
-El widget Distancia admite varios modos de visualización:
-- **Distancia total** – distancia total de la grabación actual (predeterminado).
-- **Último ascenso** – distancia de la sección de ascenso más reciente.
-- **Último descenso** – distancia de la sección de descenso más reciente.
 
 
 ### Widgets adicionales {#additional-widgets}

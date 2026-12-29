@@ -1,5 +1,5 @@
 ---
-source-hash: 470447687509454a83c4d6eeaff5fbef4b59e351e6fffa6397d47509009df4d8
+source-hash: b15adefd24d5c04a6341462fee233e784df5efd7f8664b9335c53a0661d5a594
 sidebar_position: 8
 title:  Vista de mapa náutico
 ---
@@ -170,7 +170,7 @@ El mapa náutico puede incluirse en cualquier perfil. Sin embargo, es más valio
 
 ## Estilo de mapa náutico {#nautical-map-style}
 
-El plugin Náutico de OsmAnd amplía los estilos de mapa de la capa vectorial con el estilo de mapa Náutico. Permite mostrar los datos del mapa según las reglas de los mapas náuticos, por ejemplo: zonas amarillas para tierra y bancos de arena, zonas azul claro para aguas poco profundas, etc. Para más información, consulte [Leyenda del mapa](../../user/map-legend/nautical-map.md).  
+El plugin Náutico de OsmAnd amplía los estilos de mapa de la capa vectorial con el estilo de mapa Náutico. Permite mostrar los datos del mapa según las reglas de los mapas náuticos, por ejemplo: zonas amarillas para tierra y bancos de arena, zonas azul claro para aguas poco profundas, zonas verde claro con el patrón "NR" para las [reservas naturales](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve), etc. Para más información, consulte [Leyenda del mapa](../../user/map-legend/nautical-map.md).  
 
 
 ### Detalle del fondo marino {#seabed-detail}

@@ -209,11 +209,11 @@ En el [menú Seguir pista](#follow-track-options), puede elegir si desea navegar
 
 ### Puntos de ruta {#waypoints}
 
-Si la pista tiene puntos de ruta, puede usar [Mostrar a lo largo de la ruta](../guidance/map-during-navigation.md#show-points-along-the-route) y [Guía de voz](../guidance/voice-navigation.md#voice-settings) para recibir notificaciones sobre Puntos de Interés. Puede agregar **Puntos de ruta** a una pista existente a través del [Menú contextual](../../map/map-context-menu.md#-add--edit-track-waypoint), la pista debe estar visible en el mapa.
+Si la pista tiene puntos de ruta, puede usar [Mostrar a lo largo de la ruta](../guidance/map-during-navigation.md#show-points-along-the-route) y [Guía de voz](../guidance/voice-navigation.md#voice-settings) para recibir notificaciones sobre Puntos de Interés. Puede añadir **Puntos de ruta** a una pista existente a través del [Menú contextual](../../map/map-context-menu.md#-add--edit-track-waypoint), la pista debe estar visible en el mapa.
 
 ### Puntos intermedios {#intermediate-points}
 
-Al preparar o navegar por una pista GPX, no puede agregar lugares intermedios por los que planea pasar dentro de esa pista. Solo puede asignar puntos de inicio y fin además de la pista o segmento que planea seguir.
+Al preparar o navegar por una pista GPX, no puede añadir lugares intermedios por los que planea pasar dentro de esa pista. Solo puede asignar puntos de inicio y fin además de la pista o segmento que planea seguir.
 
 ## Guía {#guidance}
 

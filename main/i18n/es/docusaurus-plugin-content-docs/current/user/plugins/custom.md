@@ -1,6 +1,6 @@
 ---
-source-hash: f7e42a121aebcff7943e8adafef1fbff3cfc1eee0eb911687d5bdc3b4002fa7a
-sidebar_position: 5
+source-hash: 902bef4fdd0d54f22291ab4b5aaec0a1b3cb8cc76cda1964e3fb3c36d2adb6fb
+sidebar_position: 4
 title:  Paquete Personalizado
 ---
 
@@ -17,7 +17,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Resumen {#overview}
 
-En la aplicación OsmAnd, puede crear muchas personalizaciones y exportarlas a un archivo `.osf`. Después de agregar una descripción, imagen e icono, estas personalizaciones se convierten en un complemento completamente independiente. Este complemento puede incluir:
+En la aplicación OsmAnd, puede crear muchas personalizaciones y exportarlas a un archivo `.osf`. Después de añadir una descripción, imagen e icono, estas personalizaciones se convierten en un complemento completamente independiente. Este complemento puede incluir:
 
 - Toda la [Configuración de Perfil](../personal/profiles.md) con un nuevo perfil.
 - Un conjunto específico de acciones rápidas y diseños de menú para el *Panel lateral* y el *Menú contextual*.
@@ -281,8 +281,8 @@ Existen muchos tipos de importación para el archivo *items.JSON* de OsmAnd. Tod
 
 ### Descripción del Complemento {#plugin-description}
 
-Para empezar, cree y agregue su complemento a *items.JSON*. El primer tipo de importación es **"PLUGIN"**.  
-   *<u>NOTA</u>*. Debe crear y agregar esta línea para cada tipo **"pluginId":"test.plugin"**, donde *test.plugin* es el nombre de su paquete.  
+Para empezar, cree y añada su complemento a *items.JSON*. El primer tipo de importación es **"PLUGIN"**.  
+   *<u>NOTA</u>*. Debe crear y añadir esta línea para cada tipo **"pluginId":"test.plugin"**, donde *test.plugin* es el nombre de su paquete.  
 
    ![Paquete personalizado](@site/static/img/plugins/custom/2.jpg)
 
@@ -295,15 +295,15 @@ Para importar las imágenes de los iconos de su complemento a OsmAnd, cree una c
 
 ### Perfiles {#profiles}
 
-Usando el tipo **"PROFILE ”** puede agregar un perfil de navegación para su complemento. Puede obtener toda la información sobre su perfil de navegación en el archivo JSON exportado, donde es posible leer qué tipos de *items.JSON* se agregaron (*“QUICK_ACTIONS”, “POI_UI_FILTERS”, “MAP_SOURCES ”* u otros).
+Usando el tipo **"PROFILE ”** puede añadir un perfil de navegación para su complemento. Puede obtener toda la información sobre su perfil de navegación en el archivo JSON exportado, donde es posible leer qué tipos de *items.JSON* se añadieron (*“QUICK_ACTIONS”, “POI_UI_FILTERS”, “MAP_SOURCES ”* u otros).
 NOTA: Comience a crear un perfil de navegación con todos los parámetros, para este propósito exporte los perfiles de navegación y copie los elementos necesarios del archivo de navegación *profiles.osf* (items.JSON) al archivo *PLUGIN.osf* (items.JSON).  
 
    ![Paquete personalizado](@site/static/img/plugins/custom/6.jpg)
 
 ### Descargas {#downloads}
 
-Puede agregar cualquier archivo como *SQLite, OBF o fuentes* para descargar usando el tipo **"DOWNLOADS"**. Los principales tipos de archivos descargables se pueden encontrar [aquí](https://github.com/osmandapp/Osmand/blob/master/OsmAnd/src/net/osmand/plus/download/DownloadActivityType.java#L33).  
-   *<u>NOTA</u>*. La etiqueta **"isHidden":"true"** (por defecto es *false*) puede ocultar los datos de su mapa de [Mapas y Recursos](../personal/maps-resources.md#local-menu) de OsmAnd.  En **"scope-id"** puede agregar toda la información necesaria sobre la URL, el nombre, la descripción de su archivo y más.  
+Puede añadir cualquier archivo como *SQLite, OBF o fuentes* para descargar usando el tipo **"DOWNLOADS"**. Los principales tipos de archivos descargables se pueden encontrar [aquí](https://github.com/osmandapp/Osmand/blob/master/OsmAnd/src/net/osmand/plus/download/DownloadActivityType.java#L33).  
+   *<u>NOTA</u>*. La etiqueta **"isHidden":"true"** (por defecto es *false*) puede ocultar los datos de su mapa de [Mapas y Recursos](../personal/maps-resources.md#local-menu) de OsmAnd.  En **"scope-id"** puede añadir toda la información necesaria sobre la URL, el nombre, la descripción de su archivo y más.  
 
    ![Paquete personalizado](@site/static/img/plugins/custom/3.jpg)
 
@@ -315,11 +315,11 @@ En el tipo **"SUGGESTED_DOWNLOADS"**, puede descargar los mapas que OsmAnd ofrec
 
 ### Archivos {#files}
 
- En el tipo **"FILE"** puede agregar archivos de las carpetas de su complemento a las carpetas de OsmAnd, cuyo "subtipo" se puede encontrar [aquí](https://github.com/osmandapp/Osmand/blob/r3.7/OsmAnd/src/net/osmand/plus/settings/backend/SettingsHelper.java#L1312). En el ejemplo proporcionado, se han agregado los archivos *routing.xml* y *rendering.xml*. Puede leer sobre cómo crear estos archivos en los enlaces [aquí](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml) y [aquí](https://github.com/osmandapp/OsmAnd-resources/tree/master/rendering_styles).  
+ En el tipo **"FILE"** puede añadir archivos de las carpetas de su complemento a las carpetas de OsmAnd, cuyo "subtipo" se puede encontrar [aquí](https://github.com/osmandapp/Osmand/blob/r3.7/OsmAnd/src/net/osmand/plus/settings/backend/SettingsHelper.java#L1312). En el ejemplo proporcionado, se han añadido los archivos *routing.xml* y *rendering.xml*. Puede leer sobre cómo crear estos archivos en los enlaces [aquí](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml) y [aquí](https://github.com/osmandapp/OsmAnd-resources/tree/master/rendering_styles).  
 
    ![Paquete personalizado](@site/static/img/plugins/custom/8.jpg)
 
-Cuando el archivo *items.JSON* y todos los archivos de la carpeta estén listos, puede comprimirlos en un solo documento. Después de eso, el *archivo .zip* debe renombrarse a *.os*f*, y entonces su *PLUGIN.osf* estará listo para ser agregado a la aplicación OsmAnd.
+Cuando el archivo *items.JSON* y todos los archivos de la carpeta estén listos, puede comprimirlos en un solo documento. Después de eso, el *archivo .zip* debe renombrarse a *.os*f*, y entonces su *PLUGIN.osf* estará listo para ser añadido a la aplicación OsmAnd.
 
 
 ## Ejemplos {#examples}

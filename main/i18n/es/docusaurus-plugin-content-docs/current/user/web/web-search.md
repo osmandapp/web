@@ -1,5 +1,5 @@
 ---
-source-hash: 67e24e2d76639e1ba3e1dbe3fc8cff417ee3ff06770c41d09f400cac219c9cdf
+source-hash: 49218729ce88664e35e76195c919dbc5fc8f3c67e025fbb2cf049843c2190bc8
 sidebar_position: 10
 sidebar_label:  Búsqueda
 title: Búsqueda en el sitio web
@@ -20,7 +20,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 El **menú de Búsqueda** se puede acceder desde el panel lateral o desde el icono de Búsqueda 🔍 en el mapa. Contiene:
 
-- [Barra de búsqueda](#search-bar). Introduce palabras clave para buscar ubicaciones específicas, puntos de interés, favoritos o pistas. 
+- [Barra de búsqueda](#search-bar). Introduce palabras clave para buscar ubicaciones específicas, puntos de interés, favoritos o rutas. 
 - [Sección de Categorías](#categories). Navega a través de opciones categorizadas para búsquedas de PDI más fáciles.  
 - [Sección Explorar](#explore). Ver PDI populares para el centro actual del mapa y explorar lugares con fotos en el mapa.
 
@@ -30,7 +30,7 @@ El **menú de Búsqueda** se puede acceder desde el panel lateral o desde el ico
 
 ### Barra de búsqueda {#search-bar}
 
-Usa la **Barra de búsqueda** para encontrar lugares específicos, puntos de interés, [favoritos](../web/web-favorites.md), y [pistas](../web/web-tracks.md) por nombre. Haz clic en el icono de Búsqueda, introduce tu consulta y selecciona un resultado de la lista. Seleccionar un PDI abre el [Menú contextual de PDI](#poi-context-menu), mientras que seleccionar un favorito o una pista abre sus detalles, donde puedes ver información y usar acciones rápidas.
+Usa la **Barra de búsqueda** para encontrar lugares específicos, puntos de interés, [favoritos](../web/web-favorites.md), y [rutas](../web/web-tracks.md) por nombre. Haz clic en el icono de Búsqueda, introduce tu consulta y selecciona un resultado de la lista. Seleccionar un PDI abre el [Menú contextual de PDI](#poi-context-menu), mientras que seleccionar un favorito o una ruta abre sus detalles, donde puedes ver información y usar acciones rápidas.
 
 También puedes combinar varias partes en una sola consulta. Introduce una categoría o una marca junto con un nombre de lugar, por ejemplo, `Hotel Berlin` o `Billa Bratislava`, para encontrar PDI coincidentes en ese lugar. Introduce dos categorías o una categoría y una propiedad, por ejemplo, `Fuel Diesel` o `Cafe Vegan`, para encontrar lugares que coincidan con ambos.
 
@@ -64,7 +64,8 @@ El **Menú contextual de PDI** muestra información clave sobre el lugar selecci
 - **Nombre e icono** — muestra el nombre del PDI y su icono.
 - **Distancia y dirección** — muestra la distancia y la dirección al PDI.
 - **Ubicación** — muestra las coordenadas del PDI.
-- **Horario de apertura** — muestra las horas de apertura analizadas de [datos de OSM](https://wiki.openstreetmap.org/wiki/Key:opening_hours). El estado actual se muestra dinámicamente dependiendo de la hora actual (por ejemplo, *Abierto ahora*, *Cerrado* o *Abre a las 10:00*), y el horario completo se muestra a continuación.
+- **Horario de apertura** — muestra las horas de apertura analizadas de [datos de OSM](https://wiki.openstreetmap.org/wiki/Key:opening_hours). El estado actual y todas las horas se muestran en la hora local del lugar, independientemente de la zona horaria de tu navegador. El estado se actualiza cada vez que abres el Menú contextual de PDI (por ejemplo, `Open until 19:00`, `Opens at 14:00` u `Opens tomorrow at 08:30`), y el horario completo se muestra a continuación.
+- **Xmas: opening hours** — muestra el horario de apertura de un evento navideño, como un mercado de Navidad, con el periodo del evento en la línea siguiente. Si las horas no se pueden reconocer por completo, se muestran tal como están almacenadas en [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:xmas:opening_hours). Estas horas no afectan al estado abierto o cerrado del lugar.
 - **Descripción** — proporciona información adicional sobre el PDI cuando está disponible (por ejemplo, de Wikipedia).
 - **Fotos en línea** — muestra fotos de Wikimedia relacionadas con el PDI cuando están disponibles. Selecciona Mostrar todo para abrir la Galería de fotos. Selecciona una foto para abrirla en la galería (modo Abrir foto).
 - **Datos del objeto** — información adicional de PDI, incluyendo etiquetas de OSM y otros detalles como contactos, enlaces sociales, enlaces a Wikipedia y Wikivoyage, descripciones e inscripciones (cuando están disponibles).

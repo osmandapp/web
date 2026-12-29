@@ -11,7 +11,7 @@ Si desea inspeccionar el contenido de un archivo obf, debe descargar [OsmAndMapC
 Ejemplo y paso a paso para usuarios de Windows:
 - tener Java Runtime Environment instalado
 - descargue o copie cualquier mapa sin conexión de Osmand de su dispositivo a su PC, coloque ese archivo obf idealmente en la carpeta con todos los archivos descomprimidos de Mapcreator
-- Abra la línea de comandos de Windows (por ejemplo, presionando la tecla de Windows y "r", luego ingrese cmd y presione enter
+- Abra la línea de comandos de Windows (por ejemplo, pulsando la tecla de Windows y "r", luego introduzca cmd y pulse enter
 - vaya a la carpeta donde ha descomprimido el Osmand-Mapcreator con el comando cd y el nombre de la carpeta
 - escriba `dir` para ver si está en la carpeta correcta con el archivo inspector.bat
 - escriba `inspector -h` para ver un texto de ayuda

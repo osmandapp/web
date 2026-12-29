@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  Desarrollo de OsmAnd
 ---
@@ -45,7 +45,7 @@ Utilice una de las siguientes rutas para abrir los ajustes del plugin:
 
 <TabItem value="android" label="Android">  
 
-![Ajustes de desarrollo Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Ajustes de desarrollo 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Ajustes de desarrollo Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Ajustes de desarrollo 2 Android](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -65,15 +65,15 @@ Utilice una de las siguientes rutas para abrir los ajustes del plugin:
 
 ### Solución de problemas {#troubleshooting}
 
-- **Simular tu posición** (*Android* / *iOS*). [Simular](#gpx-track-simulation) la ubicación y el movimiento usando una pista GPX.
-- **Modo de ahorro de batería** (*Android* / *iOS*). Este ajuste reduce [la tasa de refresco de la pantalla](#map-rendering-fps-widget) en 20 fotogramas por segundo para ayudar a ahorrar energía de la batería mientras se usan las aplicaciones. También desactiva el desvanecimiento suave de entrada y salida de los iconos y etiquetas del mapa.
+- **Simular su posición** (*Android* / *iOS*). [Simular](#gpx-track-simulation) la ubicación y el movimiento usando una pista GPX.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). Este ajuste limita [la tasa de refresco del mapa](#map-rendering-fps-widget) a 20 fotogramas por segundo para reducir el consumo de batería y el calentamiento del dispositivo. El movimiento del mapa resulta menos fluido. También desactiva el desvanecimiento suave de entrada y salida de los iconos y etiquetas del mapa. En Android, este ajuste se encuentra en [Ajustes globales](../personal/global-settings.md#battery-saving-mode).
 - **Usar iconos de posición de ubicación 3D** (*iOS*). Permite seleccionar un icono 3D para el [icono Mi Ubicación](../personal/profiles.md#my-location-appearance).
 - **Simular datos obd** (*Android* / *iOS*). Permite la simulación del uso del [escáner OBD](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Muestra el rendimiento de renderizado y navegación.
 - **<Translate android="true" ids="show_debug_tile"/>** (*Android* / *iOS*). Muestra información de depuración de rasterización de teselas.
 - **Desactivar capas de mapa** (*Android*). Desactiva todas las capas de mapa sobre el mapa vectorial (se requiere reiniciar).
 - **Búfer de Logcat** (*Android*). Comprobar y compartir registros detallados de la aplicación.  
-- **Mostrar mensaje emergente sobre la tecla presionada** (*Android*). Muestra un mensaje sobre la tecla.
+- **Mostrar mensaje emergente sobre la tecla pulsada** (*Android*). Muestra un mensaje sobre la tecla.
 - **<Translate android="true" ids="write_bearing"/>** (*Android*). <Translate android="true" ids="write_bearing_description"/>. El rumbo es la dirección de la brújula desde su posición actual hasta su destino previsto. Afecta a la *[grabación de pistas](../plugins/trip-recording.md)*.  
 - **<Translate android="true" ids="write_heading"/>** (*Android*). <Translate android="true" ids="write_heading_description"/>. La dirección es la dirección de la brújula desde su posición actual hacia el norte verdadero. Esta opción está habilitada por defecto. Afecta a la *[grabación de pistas](../plugins/trip-recording.md)*.
 - **<Translate android="true" ids="enable_msaa"/>** (*Android*) / **<Translate ios="true" ids="enable_msaa_carplay"/>** (*iOS*). Habilita el antialiasing de múltiples muestras para suavizar el renderizado del mapa. Mejora la calidad visual del [icono Mi Ubicación](../personal/profiles.md#my-location-appearance) y la línea de ruta al reducir los bordes pixelados. En Android, esta opción afecta el renderizado del mapa en el dispositivo y al usar [Android Auto](../navigation/auto-car.md). En iOS, se aplica solo a [CarPlay](../navigation/car-play.md).
@@ -92,11 +92,8 @@ Utilice una de las siguientes rutas para abrir los ajustes del plugin:
 
 ### Algoritmos internos {#internal-algorithms}
 
-:::caution Solo Android
-:::
-
-- **Modo seguro**. Ejecuta OsmAnd sin la biblioteca nativa de C++, utilizando implementaciones en Java para el renderizado del mapa y el cálculo de rutas. La aplicación cambia automáticamente a este modo si la biblioteca nativa falla durante el inicio, permitiendo que se inicie y siga siendo utilizable. El renderizado del mapa y el cálculo de rutas son notablemente más lentos mientras el modo seguro está activo.  
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **Modo seguro** (*Android*). Ejecuta OsmAnd sin la biblioteca nativa de C++, utilizando implementaciones en Java para el renderizado del mapa y el cálculo de rutas. La aplicación cambia automáticamente a este modo si la biblioteca nativa falla durante el inicio, permitiendo que se inicie y siga siendo utilizable. El renderizado del mapa y el cálculo de rutas son notablemente más lentos mientras el modo seguro está activo.
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). Usa la [Búsqueda espacial](../search/search-all.md#spatial-search) para las consultas de PDI y direcciones. Esta opción está activada de forma predeterminada. Desactívela para usar el motor de búsqueda estándar. En iOS, esta opción está en la sección *<Translate ios="true" ids="shared_string_search"/>*.
 
 
 ### Ajustes de memoria {#memory-settings}
@@ -136,7 +133,7 @@ Utilice una de las siguientes rutas para abrir los ajustes del plugin:
 ## Widget de FPS de renderizado de mapa {#map-rendering-fps-widget}
 
 :::info  Importante
-Los widgets de desarrollador de OsmAnd solo se pueden agregar a la pantalla cuando el plugin de desarrollo de OsmAnd está habilitado.  
+Los widgets de desarrollador de OsmAnd solo se pueden añadir a la pantalla cuando el plugin de desarrollo de OsmAnd está habilitado.  
 :::
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -165,7 +162,7 @@ El [Widget de FPS](../widgets/info-widgets.md#map-rendering-fps) muestra qué ta
 ## Widgets de posición de la cámara {#camera-position-widgets}
 
 :::info  Importante
-Los widgets de desarrollador de OsmAnd solo se pueden agregar a la pantalla cuando el plugin de desarrollo de OsmAnd está habilitado.  
+Los widgets de desarrollador de OsmAnd solo se pueden añadir a la pantalla cuando el plugin de desarrollo de OsmAnd está habilitado.  
 :::
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -350,7 +347,7 @@ OsmAnd ofrece la oportunidad de simular la ubicación y el movimiento de su disp
 </Tabs>  
 
 Después de ejecutar la simulación, verá en la pantalla principal de la aplicación que la marca de navegación se mueve según la pista GPX. Toque el [botón mi posición](../map/interact-with-map.md#my-position-and-zoom) para sincronizar *Mi ubicación* (geolocalización simulada del dispositivo) con el centro del mapa.  
-Para detener la simulación del movimiento de su dispositivo, vuelva a los [ajustes](#plugin-settings) de desarrollo de OsmAnd y toque **detener** en la opción **simular tu posición**.
+Para detener la simulación del movimiento de su dispositivo, vuelva a los [ajustes](#plugin-settings) de desarrollo de OsmAnd y toque **detener** en la opción **simular su posición**.
 
 - *<Translate android="true" ids="simulate_location_by_gpx"/>* también se puede acceder a través del **[menú de acción rápida](../widgets/quick-action.md#navigation)**.
 - La velocidad de movimiento de la ubicación durante la simulación se puede establecer igual a la velocidad registrada (1), o más rápido (x2, x3, x4).

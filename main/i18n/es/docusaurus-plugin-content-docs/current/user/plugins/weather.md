@@ -209,7 +209,7 @@ Todos los datos meteorológicos se presentan como capas de mapa separadas. Para 
 
 </Tabs>
 
-Para obtener información meteorológica completa, puede usar las capas del mapa por separado o combinarlas fácilmente. También se pueden agregar isolíneas de un tipo específico a la capa del Tiempo. Simplemente pulse el botón *Capas* o *Isolíneas* en la pantalla.
+Para obtener información meteorológica completa, puede usar las capas del mapa por separado o combinarlas fácilmente. También se pueden añadir isolíneas de un tipo específico a la capa del Tiempo. Simplemente pulse el botón *Capas* o *Isolíneas* en la pantalla.
 
 
 ### Acciones rápidas para capas {#quick-actions-for-layers}

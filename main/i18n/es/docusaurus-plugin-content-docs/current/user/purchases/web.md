@@ -1,5 +1,5 @@
 ---
-source-hash: 7dd018034f91c3c379a76d03258772b0e506136d147238424b5ac05df4862680
+source-hash: 3dd460c0ff2cf264505fc05cca65426be37e9cb91422e0861249d1f83ffb653b
 sidebar_position: 3
 title:  Compras Web
 ---

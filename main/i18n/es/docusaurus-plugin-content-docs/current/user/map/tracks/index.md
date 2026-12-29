@@ -28,7 +28,7 @@ OsmAnd tiene muchas funciones potentes para mostrar varias rutas en el mapa. Las
 - Pista como una ruta (***Ruta***). El archivo tiene una matriz de puntos ```<rtept>```, cada punto descrito como un punto intermedio de la ruta. Depende de cómo se deban conectar los puntos dentro de una ruta, ya sea como pequeños segmentos de ruta o mediante una línea recta. Estas pistas se muestran en el mapa como líneas discontinuas.
 - Waypoints (***Puntos***). El archivo tiene puntos ```<wpt>``` con atributos. Los waypoints se muestran como puntos circulares en el mapa. Puede tocarlos para obtener información adicional.
 
-OsmAnd puede crear pistas con 1–3 combinaciones. [Planificar ruta](../../plan-route/create-route.md) crea una pista con ***Geometría*** y ***Ruta***, si la guarda como ***Pista Simplificada***, solo se conservará la ***Geometría***. [Grabando pista](../../plugins/trip-recording.md#new-track-recording) crea solo ***Geometría***, pero también puede agregarle ***Puntos*** a través del menú contextual.
+OsmAnd puede crear pistas con 1–3 combinaciones. [Planificar ruta](../../plan-route/create-route.md) crea una pista con ***Geometría*** y ***Ruta***, si la guarda como ***Pista Simplificada***, solo se conservará la ***Geometría***. [Grabando pista](../../plugins/trip-recording.md#new-track-recording) crea solo ***Geometría***, pero también puede añadirle ***Puntos*** a través del menú contextual.
 
 
 ## Mostrar Pistas en el Mapa {#display-tracks-on-the-map}

@@ -1,5 +1,5 @@
 ---
-source-hash: e0c18098e22e7ff020fd15511b7790d4f4a1c00cd0da7eb0148c8a01309bf2bc
+source-hash: 1722ba60e05f0a533f19dfdeba26ff4047ac14bb547b7536fd1c06118a5087db
 sidebar_position: 1
 title:  Compras en Android
 ---
@@ -56,7 +56,7 @@ Para dispositivos Android, puedes descargar las versiones **Gratuita** y de **Pa
 
 | Plan | Descripción | Disponibilidad | Notas |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | Un **plan gratuito** que proporciona acceso a [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) para *Favoritos*, *Ajustes* y *edición/notas de OSM*. | Disponible para todos los usuarios de la versión gratuita de OsmAnd. | Limitado a las funciones básicas de la nube y **5MB** de almacenamiento. |
+| **OsmAnd Start** | Un **plan gratuito** que proporciona acceso a [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) para *Favoritos*, *Ajustes*, *ediciones/notas de OSM*, *historial de búsqueda y de navegación*, *marcadores activos e historial de marcadores*, *grupos de itinerario* y *Acciones rápidas*. | Disponible para todos los usuarios de la versión gratuita de OsmAnd. | **5 MB** de almacenamiento compartido; **2 MB** por archivo comprimido. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **OsmAnd+** | Una **aplicación de pago independiente** que incluye funciones avanzadas. | Disponible en [Google Play](https://play.google.com/store/apps/details?id=net.osmand.plus). | Se puede añadir a la [Biblioteca familiar de Google Play](https://support.google.com/googleplay/answer/7007852?hl=en). |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Una **compra dentro de la aplicación** o **suscripción** para la aplicación gratuita OsmAnd, que desbloquea las mismas funciones que OsmAnd+. | Disponible en [Google Play](https://play.google.com/store/apps/details?id=net.osmand) y [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Idéntico en funciones y precio a OsmAnd+. |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | Un **plan de suscripción** que desbloquea funciones avanzadas adicionales y [funciones pro](#pro-features). | Disponible en [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) y [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Proporciona acceso completo a las funciones de OsmAnd Cloud. |
@@ -123,10 +123,9 @@ La siguiente tabla detalla las funciones incluidas en los paquetes gratuitos y d
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Todas las funciones Pro](#pro-features) | **-** | **-** | ✔ |
 | [Relieve 3D](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
-| [Descargas ilimitadas de mapas](../start-with/download-maps.md) | <details><summary>**7 descargas de mapas**</summary>  - La descarga o actualización de un mapa se refiere únicamente a la descarga-actualización del mapa de un país (región). <br/> - **Mapa general del mundo**, **Corrección de altitud mundial**, **Fuentes de mapa** y **Indicaciones de voz** no se cuentan como parte de las 7 posibilidades de descarga. </details> | ✔ | ✔ |
-| [Actualizaciones mensuales de mapas](../personal/maps-resources.md#updates-menu)<br/>Una vez al mes (con 2 días de retraso) | <details><summary>**7 descargas de mapas**</summary> La actualización de un mapa cuenta como una descarga.</details> | ✔ | ✔ |
+| [Descargas ilimitadas de mapas](../start-with/download-maps.md) | <details><summary>**Descargas de mapas limitadas**<br/>(1 región seleccionada)</summary> - Una región es un país, o un estado en EE. UU., Canadá, Rusia, Brasil, India, China y Australia. <br/> - El primer mapa que descargas establece tu región gratuita. <br/> - El mapa general del mundo y los mapas de plugins, como las curvas de nivel y Wikipedia, no se cuentan. <br/> - [Más información](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Actualizaciones mensuales de mapas](../personal/maps-resources.md#updates-menu)<br/>Una vez al mes (con 2 días de retraso) | <details><summary>**✔**</summary> Las actualizaciones de los mapas que ya están en tu dispositivo son gratuitas.</details> | ✔ | ✔ |
 | [Actualizaciones de mapas por hora](../personal/maps-resources.md#live-updates)<br/>Actualizaciones en vivo (retraso de 1 hora) - [**](#-map-updates) | **-** | **-** | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | **-** | ✔ | ✔ |
 | [Soporte para sensores externos](../plugins/external-sensors.md) | **-** | ✔ | ✔ |
 | [Datos topográficos](../plugins/topography.md#overview)<br/>(Curvas de nivel y Terreno) | **-** | ✔ | ✔ |
 | [Cuadrícula de coordenadas — Personalización de color](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -139,8 +138,9 @@ La siguiente tabla detalla las funciones incluidas en los paquetes gratuitos y d
 | [Plugin de astronomía](../plugins/astronomy.md) — [Modo AR interactivo](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Plugin de astronomía](../plugins/astronomy.md) — [Mapa del cielo sin conexión](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Plugin de astronomía](../plugins/astronomy.md) — [Explorador de eclipses](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
-| [Colores personalizados de widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
+| [Color de fondo personalizado de widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Navegación con y sin conexión](../navigation/index.md)<br/>con indicaciones giro a giro | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
 | [Búsqueda instantánea sin conexión](../search/index.md) | ✔ | ✔ | ✔ |
 | [Grabación de viaje](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Exportar tracks GPX](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |

@@ -15,7 +15,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 
 
-## Overview {#overview}
+## Resumen {#overview}
 
 La navegación de transporte público en la aplicación OsmAnd le permite calcular las rutas utilizando el transporte público, lo que sin duda le ayudará a moverse más rápido por la "jungla de asfalto".
 
@@ -42,7 +42,7 @@ El enrutamiento de transporte público está en fase de pruebas. Por ahora, pued
 </Tabs>
 
 
-## How to Use {#how-to-use}
+## Cómo usar {#how-to-use}
 
 Para comenzar a navegar por la ciudad en transporte público, use [el botón de navegación](../../widgets/map-buttons.md#navigation) en la pantalla del mapa o seleccione la opción de navegación en el *Menú principal*.  
 
@@ -119,7 +119,7 @@ Para comenzar a navegar por la ciudad en transporte público, use [el botón de 
 
 </Tabs>
 
-## Public Transport Types {#public-transport-types}
+## Tipos de transporte público {#public-transport-types}
 
 Puede buscar rutas de transporte público bien curadas según sus preferencias y elegir evitar:
 
@@ -132,7 +132,7 @@ Puede buscar rutas de transporte público bien curadas según sus preferencias y
 
 Por defecto, OsmAnd busca rutas que incluyan todos los tipos de transporte público compatibles.
 
-## Alternative Routes {#alternative-routes}
+## Rutas alternativas {#alternative-routes}
 
 Las rutas alternativas son secciones de una ruta que son atendidas por diferentes servicios de transporte y comparten el mismo camino y paradas.
 
@@ -140,7 +140,7 @@ Diferentes servicios de transporte pueden usar números de ruta (refs) diferente
 
 La interfaz de usuario muestra las rutas alternativas como insignias de color con sus refs.
 
-## Performance and Results {#performance-and-results}
+## Rendimiento y resultados {#performance-and-results}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -179,7 +179,7 @@ Note: displaying unlimited routes might slow down your device.
 Possible values: 0 (show all), 5, 10 (default), 15, 100
 -->
 
-## Data and Guideline {#data-and-guideline}
+## Datos y directrices {#data-and-guideline}
 
 OsmAnd utiliza un nuevo esquema de transporte público, también llamado Public Transport Version 2 (PTv2) para el algoritmo de navegación de transporte público de OsmAnd.
 

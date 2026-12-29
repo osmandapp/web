@@ -1,5 +1,5 @@
 ---
-source-hash: 9b261b980d55ca844b224f16fdc5201ded60242c62cc91adffc973d4d27faf3e
+source-hash: ed330ffc569502a22f9747533dd2b3c8e28eb7b16a8d715df513445d7f8620d0
 title: Planificador Web
 ---
 
@@ -29,9 +29,9 @@ Esta sección cubre la interfaz del mapa web de OsmAnd, incluyendo el menú del 
 
 Esta sección explica cómo ver las condiciones meteorológicas y los pronósticos en el mapa web, incluyendo pronósticos basados en el tiempo y superposiciones meteorológicas.
 
-### [Pistas](./web-tracks.md) {#tracks}
+### [Rutas](./web-tracks.md) {#tracks}
 
-Esta sección cubre el trabajo con pistas GPX personales en la web, incluyendo su visualización, edición, organización y sincronización con OsmAnd Cloud.
+Esta sección cubre el trabajo con rutas GPX personales en la web, incluyendo su visualización, edición, organización y sincronización con OsmAnd Cloud.
 
 ### [Favoritos](./web-favorites.md) {#favorites}
 
@@ -39,7 +39,7 @@ Lugares guardados mostrados en el mapa, con opciones para organizarlos en carpet
 
 ### [Analizador de rutas](./web-tracks-analyzer.md) {#tracks-analyzer}
 
-Esta sección se centra en el análisis de segmentos de pista entre puntos seleccionados en el mapa y en la comparación de parámetros clave entre múltiples pistas.
+Esta sección se centra en el análisis de segmentos de ruta entre puntos seleccionados en el mapa y en la comparación de parámetros clave entre múltiples rutas.
 
 ### [Navegación](./web-navigation.md) {#navigation}
 
@@ -52,3 +52,7 @@ Esta sección proporciona información sobre la planificación de rutas o la cre
 ### [Búsqueda](./web-search.md) {#search}
 
 Esta sección explica cómo encontrar puntos de interés (PDI) de diferentes categorías en el mapa, realizar una búsqueda clásica y mostrar iconos de categorías en el mapa.
+
+### [Viajes](./web-travel.md) {#travel}
+
+Esta sección explica cómo explorar el mapa de calor de las trazas GPS públicas de OpenStreetMap, encontrar las rutas que pasan por cualquier punto del mapa e informar de errores en ellas.

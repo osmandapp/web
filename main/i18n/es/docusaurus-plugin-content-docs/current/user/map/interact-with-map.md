@@ -89,7 +89,7 @@ Puede personalizar los iconos del botón **Mi posición** utilizando los ajustes
 Use la función **Bloqueo de pantalla táctil** para evitar toques accidentales durante la navegación. Esto es especialmente útil para actividades como ciclismo o senderismo, donde los toques no intencionados podrían interrumpir su ruta.
 
 **Desbloqueo**.  
-Toque el botón en pantalla o, si el bloqueo está activado, a través de un botón externo (p. ej., Bajar volumen), presione el botón externo y toque el botón en pantalla.  
+Toque el botón en pantalla o, si el bloqueo está activado, a través de un botón externo (p. ej., Bajar volumen), pulse el botón externo y toque el botón en pantalla.  
 
 **Configuración**.
 

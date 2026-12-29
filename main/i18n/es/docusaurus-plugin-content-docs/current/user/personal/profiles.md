@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  Perfiles (Ajustes)
 ---
@@ -292,7 +292,7 @@ La sección **Otros** proporciona ajustes de perfil adicionales para personaliza
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Solo Android*) – Toque un espacio vacío en el mapa para ocultar los botones de control y los widgets, maximizando la visibilidad del mapa.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Solo Android*) – Toque un espacio vacío en el mapa para ocultar los botones de control y los widgets, maximizando la visibilidad del mapa. Toque la fila del ajuste para elegir qué barras del sistema se ocultan también: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; desactivado por defecto) y *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; activado por defecto). Deslice desde el borde de la pantalla para mostrar las barras ocultas durante un momento y vuelva a tocar el mapa para recuperarlo todo. Cuando la barra de estado está oculta en un dispositivo con recorte de cámara, el mapa ocupa la zona del recorte. Los ajustes se aplican al perfil actual y, después de cerrarlos, puede seleccionar *<Translate android="true" ids="apply_to_all_profiles"/>*.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*Solo Android*) – Deshabilite las animaciones en el modo de navegación para transiciones de pantalla más rápidas.
 
@@ -575,7 +575,7 @@ Los plugins desbloquean características adicionales de la aplicación y pueden 
 
 - **Tiempo**. Las capas interactivas del mapa del [Tiempo](../plugins/weather.md#weather-settings) le permiten monitorear la temperatura, la presión del aire, la cobertura de nubes, la velocidad del viento y la precipitación en su ciudad o en cualquier otra ubicación en un mapa global.
 
-- **Notas de Audio / Video** (*Solo Android*). Este elemento abre los [ajustes del plugin de audio-video](../plugins/audio-video-notes.md#plugin-settings) para el perfil seleccionado. El plugin *Notas de Audio/Video* amplía la funcionalidad de OsmAnd permitiéndole crear sus notas en varios formatos como foto, video o audio y asociarlas con una ubicación geográfica o la ubicación actual.  
+- **Notas de Audio / Vídeo** (*Solo Android*). Este elemento abre los [ajustes del plugin de audio-vídeo](../plugins/audio-video-notes.md#plugin-settings) para el perfil seleccionado. El plugin *Notas de Audio/Vídeo* amplía la funcionalidad de OsmAnd permitiéndole crear sus notas en varios formatos como foto, vídeo o audio y asociarlas con una ubicación geográfica o la ubicación actual.  
 
 - **Edición de OpenStreetMap**. Este elemento abre los [ajustes del plugin de edición de OpenStreetMap](../plugins/osm-editing.md#settings) para el perfil seleccionado. Con OsmAnd y el plugin de edición de OSM, puede contribuir a OpenStreetMap.org creando o modificando PDI, añadiendo o comentando notas y subiendo rutas GPX grabadas.
 

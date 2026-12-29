@@ -1,5 +1,5 @@
 ---
-source-hash: cd041547a7f80045d462bbc7c5a375476089c6105d35475b185588517c4f7162
+source-hash: c606018725eb2cb8492e31cbe6759f997b7fc8e5917f570de5823c64da72feee
 sidebar_position: 2
 ---
 
@@ -19,6 +19,25 @@ Puedes obtener la última versión de OsmAnd gratis en las tiendas de aplicacion
 Enlaces directos a las versiones gratuitas de OsmAnd.
 
 ## Versión 5 {#version-5}
+
+### Versión 5.5 {#version-55}
+
+Fecha de lanzamiento 11/2026:
+
+- Versión gratuita: todos los mapas de una región.
+- Android Auto: gratis para todos, ruta anterior y destinos recientes en el panel de control, Modo libre automático, Google Assistant y Gemini, salidas de rotonda en la pantalla del coche y su propio modo de mapa.
+- Búsqueda espacial activada de forma predeterminada: busca alrededor de un lugar, mejor clasificación, sinónimos y sugerencias de corrección.
+- Sombras del sol para edificios 3D y terreno.
+- Plugin Panoramax: imágenes a nivel de calle en el mapa.
+- Biblioteca multimedia: todas las fotos, vídeos y notas de audio en un solo lugar.
+- Líneas de pista discontinuas y punteadas.
+- Ajustes de velocidad de viaje para el cálculo de rutas y la hora de llegada.
+- Acción rápida para mostrar u ocultar pistas.
+- Las etiquetas de las curvas de nivel se orientan cuesta arriba.
+- Destinos intermedios en los detalles de la ruta.
+- Compatibilidad con medidores de potencia BLE.
+
+<DownloadRelease blog="osmand-android-5-5-released" release="net.osmand-5.5.4-5504.apk" />
 
 ### Versión 5.4 {#version-54}
 
@@ -196,7 +215,7 @@ Fecha de lanzamiento 08/2023:
 - Las líneas de contorno funcionan con cualquier "Map source".
 - Lista ampliada de acciones predeterminadas para teclados externos.
 - Archivos de enrutamiento personalizados, opciones añadidas para eliminar o sobrescribir.
-- Añadida opción para "Announce deviation from the route".
+- Añadida opción para "Anunciar un desvío de la ruta".
 - Pantalla de inicio: añadida opción para restaurar el estado de OsmAnd desde un archivo.
 - Añadidas clases de "Hazardous Materials" para la navegación de camiones en América del Norte.
 - Añadido soporte de "Via ferrata" para el enrutamiento peatonal.
@@ -238,7 +257,7 @@ Fecha de lanzamiento 12/2022:
 - Nuevo motor de renderizado de mapas Versión 2 (OpenGL) más rápido, con vista 2.5D
 - Animación fluida de los cambios de ubicación en movimiento
 - Nuevos widgets para las coordenadas del centro del mapa y la elevación de las geolocalizaciones
-- "Distance to tap": opciones de tamaño de texto añadidas
+- "Distancia al pulsar": opciones de tamaño de texto añadidas
 - Widget "Map marker": opción añadida para cambiar el comportamiento del clic
 - Corregida la opción "Display position"
 - GPX: se añadió soporte para las etiquetas "link", "cmt", "desc" y para cualquier extensión personalizada
@@ -576,7 +595,7 @@ Fecha de lanzamiento: 03/2016
 Fecha de lanzamiento: 11/2015
 
 - Nueva interfaz de usuario sensible al contexto para tocar ubicaciones en el mapa y en otras pantallas
-- La pantalla del mapa ahora se inicia directamente a menos que se seleccione 'Show Dashboard on app start'
+- La pantalla del mapa ahora se inicia directamente a menos que se seleccione 'Mostrar panel de control al iniciar la aplicación'
 - Nuevos datos de Wikipedia, ahora se descargan por país y con datos mucho más completos
 - Mejor recálculo de rutas (después de repetidos intentos, el motor ahora sugiere una ruta diferente)
 - La búsqueda de PDI ahora admite consultas más específicas
@@ -699,7 +718,7 @@ Fecha de lanzamiento 03/2014:
 - Enrutamiento completamente actualizado (rápido y preciso)
 - Nueva pantalla con Planificación de rutas (más intuitiva y potente)
 - Botones de ocultación automática en modo de navegación
-- Calcular ruta sin conexión al primer punto de la ruta GPX (opción 'pass the whole track')
+- Calcular ruta sin conexión al primer punto de la ruta GPX (opción 'pasar toda la pista')
 - Simulación activa en túneles
 - Configuración de accesibilidad de velocidad de voz
 
@@ -785,12 +804,12 @@ Fecha de lanzamiento 02/2013:
 
 Fecha de lanzamiento 12/2012:
 
-- Mejora del plugin de audio/video (fotos con información EXIF)
+- Mejora del plugin de audio/vídeo (fotos con información EXIF)
 - Usabilidad corregida y plugin de líneas de contorno reestructurado
 - Paquetes Hillshade para el plugin de líneas de contorno
 - Corrección de errores (enrutamiento subóptimo)
 - Plugin de calculadora de distancias
-- Plugin de notas de audio/video
+- Plugin de notas de audio/vídeo
 - Plugin de líneas de contorno
 - Corrección de errores
 - Opción de estilo de mapa 'Touring view' con más detalles de mapa, nuevos estilos de carretera, más contraste y opción de senderismo alpino (escala SAC)
@@ -816,7 +835,7 @@ Fecha de lanzamiento 09/2012:
 Fecha de lanzamiento: 07/2012
 
 - Soporte de plugins
-- Plugin de estacionamiento ('Where is my car parked at?')
+- Plugin de aparcamiento ('¿Dónde está aparcado mi coche?')
 - Puntos de paso
 - Guía de ruta mejorada
 - Configuración para evitar autopistas durante la navegación

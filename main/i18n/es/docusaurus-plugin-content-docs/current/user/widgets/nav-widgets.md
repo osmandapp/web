@@ -1,5 +1,5 @@
 ---
-source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
+source-hash: dcc408166901d6767055a854ed1439657840a5f42648508a4f8eabf9e4f977f7
 sidebar_position: 4
 title:  Widgets de navegación
 ---
@@ -89,7 +89,7 @@ El widget de Elevación muestra un gráfico con la elevación y la pendiente de 
 
 #### Contenido {#whats-in}
 
-Cuando selecciona una ruta y presiona el botón **Iniciar**, el mapa se abre con su ubicación actual, la ruta y el widget en la parte inferior de la pantalla. El widget tiene el gráfico e información sobre *Ascenso*, *Descenso*, *Pendiente*, distancia, altitud y ángulo de inclinación. Puede seleccionar la *escala óptima* y ver todos los posibles obstáculos en su ruta.  
+Cuando selecciona una ruta y pulsa el botón **Iniciar**, el mapa se abre con su ubicación actual, la ruta y el widget en la parte inferior de la pantalla. El widget tiene el gráfico e información sobre *Ascenso*, *Descenso*, *Pendiente*, distancia, altitud y ángulo de inclinación. Puede seleccionar la *escala óptima* y ver todos los posibles obstáculos en su ruta.  
 
 - Todos los valores se indican ya sea para toda la ruta o solo para el intervalo seleccionado al escalar el gráfico.
 - Lea sobre la [licencia para los datos DEM](../plugins/topography.md#license-for-dem-data-used-by-osmand-for-terrain-detection) utilizados por OsmAnd para determinar la elevación.
@@ -294,7 +294,7 @@ El widget *Límite de velocidad* muestra el límite de velocidad actual basado e
 - El widget funciona en los modos de navegación pasiva y activa.
 - Si los datos de límite de velocidad no están disponibles para una carretera o área específica, *el widget no aparecerá*.
 
-> NOTE: Asegúrese de que sus [mapas estén actualizados](../personal/maps-resources.md#updates-menu) y de que haya descargado todos los datos regionales necesarios para acceder a la información más reciente sobre límites de velocidad.
+> NOTA: Asegúrese de que sus [mapas estén actualizados](../personal/maps-resources.md#updates-menu) y de que haya descargado todos los datos regionales necesarios para acceder a la información más reciente sobre límites de velocidad.
 
 | |  |
 |:------------|:------------|
@@ -332,7 +332,7 @@ Los widgets de *Guía de ruta* contienen información sobre:
 
 El widget **Carriles** resalta el carril actual cuando la navegación está activa y muestra la disposición de los carriles de la carretera real cuando la navegación es pasiva. También se muestra un indicador de distancia debajo del diagrama de carriles, que representa qué tan lejos queda hasta la maniobra donde se aplica la guía de carril. Este widget solo está disponible para los paneles Superior e Inferior. Los datos se toman del [proyecto OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:turn). Si los datos del mapa no especifican una dirección para cada carril, OsmAnd completa las direcciones que faltan según la disposición de la intersección.
 
-En Android, los ajustes del widget incluyen la opción *Mostrar en intersecciones menores al navegar en línea recta*, que está activada por defecto. Con esta opción, el widget muestra los carriles en cada intersección que se pasa al conducir en línea recta, incluso cuando no hay una indicación de voz para esa intersección.
+Los ajustes del widget incluyen la opción *Mostrar en intersecciones menores al navegar en línea recta*, que está activada por defecto. Con esta opción, el widget muestra los carriles en cada intersección que se pasa al conducir en línea recta, incluso cuando no hay una indicación de voz para esa intersección.
 
 
 ### Próximo giro {#next-turn}
@@ -423,8 +423,9 @@ Los tipos de alerta tienen un diseño visual diferente, que depende de la **<Tra
 | *<Translate android="true" ids="show_cameras"/>* | Las [cámaras de control de tráfico](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) y las [cámaras de velocidad](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera) registran infracciones de tráfico, incluyendo exceso de velocidad, pasar semáforos en rojo y otros tipos de comportamiento ilegal. <br />**NOTA:** Las alertas de cámaras de velocidad están prohibidas o son ilegales en algunos países. Para [eliminar completamente las cámaras de velocidad](../personal/global-settings.md#legal) de OsmAnd, vaya al *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>* principal | ![Widgets de alerta de moderación de tráfico](@site/static/img/widgets/warnings_speed_camera.png)   |
 | *<Translate android="true" ids="traffic_warning_stop"/>* | Una [señal de stop](https://en.wikipedia.org/wiki/Stop_sign) es una señal de tráfico diseñada para notificar a los conductores que deben detenerse por completo y asegurarse de que la intersección esté libre de vehículos y peatones antes de continuar más allá de la señal.  | ![Widgets de alerta de stop](@site/static/img/widgets/warnings_stop.png) |
 | *<Translate android="true" ids="show_railway_warnings"/>* |Esta advertencia significa que hay un [cruce ferroviario](https://en.wikipedia.org/wiki/Crossbuck) más adelante. | ![Widgets de alerta de ferrocarril](@site/static/img/widgets/warnings_railways.png) ![Widgets de alerta de ferrocarril en CA](@site/static/img/widgets/warnings_railways_ca.png)  ![Widgets de alerta de ferrocarril en EE.UU.](@site/static/img/widgets/warnings_railways_us.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* |Esta advertencia indica que hay un control fronterzo más adelante.| ![Widgets de alerta de control fronterizo](@site/static/img/widgets/warnings_border_control.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* | Los [símbolos de peligro o símbolos de advertencia](https://en.wikipedia.org/wiki/Hazard_symbol) son símbolos reconocibles diseñados para advertir sobre materiales, lugares u objetos peligrosos, incluyendo corrientes eléctricas, venenos y radiactividad. | ![Widgets de alerta de peligro](@site/static/img/widgets/warnings_hazard.png)  ![Widgets de alerta de peligro en EE.UU.](@site/static/img/widgets/warnings_hazard_us.png) |
+| *<Translate android="true" ids="traffic_warning_tram"/>* | Esta advertencia significa que hay un [cruce de tranvía](https://wiki.openstreetmap.org/wiki/Tag:railway%3Dtram_level_crossing) más adelante, donde una carretera cruza las vías del tranvía. | ![Widgets de alerta de tranvía](@site/static/img/widgets/warnings_tram.webp) |
+| *<Translate android="true" ids="traffic_warning_border_control"/>* |Esta advertencia indica que hay un control fronterizo más adelante.| ![Widgets de alerta de control fronterizo](@site/static/img/widgets/warnings_border_control.png)  |
+| *<Translate android="true" ids="traffic_warning_hazard"/>* | Los [símbolos de peligro o símbolos de advertencia](https://en.wikipedia.org/wiki/Hazard_symbol) son símbolos reconocibles diseñados para advertir sobre materiales, lugares u objetos peligrosos, incluyendo corrientes eléctricas, venenos y radiactividad. | ![Widgets de alerta de peligro](@site/static/img/widgets/warnings_hazard.png)  ![Widgets de alerta de peligro en EE.UU.](@site/static/img/widgets/warnings_hazard_us.png) |
 | *<Translate android="true" ids="traffic_warning_payment"/>* | Esta advertencia indica que hay una cabina de peaje para una carretera de peaje más adelante.   ![Widgets de alerta de cabina de peaje](@site/static/img/widgets/ex_toll_booth.png) | ![Widgets de alerta de límite de velocidad](@site/static/img/widgets/warnings_limit.png) |
 
 

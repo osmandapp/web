@@ -59,7 +59,7 @@ Los siguientes perfiles con sus tipos de enrutamiento están preestablecidos en 
 También puedes crear tu **propio archivo routing.xml** o modificar el **routing.xml** predeterminado y usarlo para la navegación (solo para usuarios avanzados de OsmAnd).
 
 - Copia el archivo [routing.xml](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml) a tu dispositivo. Lee la [información de Ayuda](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml#L25) cuidadosamente. Como ejemplo, mira el archivo [routing.xml](https://groups.google.com/g/osmand/c/JvV7p_JJvEU) del usuario de OsmAnd.
-- Después de realizar los cambios, el nuevo archivo *routing.xml* se puede agregar a OsmAnd tocándolo y seleccionando abrirlo en la aplicación OsmAnd.
+- Después de realizar los cambios, el nuevo archivo *routing.xml* se puede añadir a OsmAnd tocándolo y seleccionando abrirlo en la aplicación OsmAnd.
 - Selecciona el [Tipo de navegación](../../navigation/guidance/navigation-settings.md#navigation-type) modificado para tu perfil.
 
 Puedes encontrar más información sobre esta función en la [*Documentación técnica*](../../../technical/osmand-file-formats/osmand-routing-xml.md) y en la [*página de GitHub de OsmAnd*](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml).

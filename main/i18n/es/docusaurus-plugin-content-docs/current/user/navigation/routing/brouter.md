@@ -174,7 +174,7 @@ Cuando BRouter está configurado, podemos comparar la velocidad de pre-cálculo 
 
 ### Otros ajustes de enrutamiento {#other-routing-settings}
 
-- ***<Translate android="true" ids="calculate_osmand_route_without_internet"/>*** (*Navegación → Ajustes*, [imagen](../routing/online-routing.md#online-routing-setting)). Si esta opción está habilitada, OsmAnd agrega dos segmentos a la pista calculada de Brouter: uno desde *[Mi posición](../../map/interact-with-map.md#my-position-and-zoom)* hasta el punto de inicio de la pista y otro desde el final de la pista hasta el punto final de su ruta. Esta opción está activa si la distancia hacia o desde la pista excede los 60 metros.
+- ***<Translate android="true" ids="calculate_osmand_route_without_internet"/>*** (*Navegación → Ajustes*, [imagen](../routing/online-routing.md#online-routing-setting)). Si esta opción está habilitada, OsmAnd añade dos segmentos a la pista calculada de Brouter: uno desde *[Mi posición](../../map/interact-with-map.md#my-position-and-zoom)* hasta el punto de inicio de la pista y otro desde el final de la pista hasta el punto final de su ruta. Esta opción está activa si la distancia hacia o desde la pista excede los 60 metros.
 
 - En la [sección *Recalcular ruta*](../../navigation/guidance/navigation-settings.md#recalculate-route) de los *Parámetros de ruta*, puede habilitar y ajustar las opciones de recálculo de ruta.
 

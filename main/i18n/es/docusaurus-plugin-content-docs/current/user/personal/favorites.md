@@ -1,5 +1,5 @@
 ---
-source-hash: e98c351cba570a3605d5821b0bfecb95cb14ab0ee196bea305605c28b70da756
+source-hash: 5f0c40dafc071f723cf3e409a25e2160e91c3a7a655a401e44f1a51a32852653
 sidebar_position: 7
 title:  Favoritos
 ---
@@ -171,7 +171,7 @@ La sección Multimedia le permite adjuntar fotos, vídeos, grabaciones de audio 
 
 Una vez adjuntado el multimedia, aparece en la tarjeta Multimedia del menú contextual del favorito. Si no hay multimedia adjunto, la tarjeta muestra *Sin multimedia* y un botón *Añadir*. La misma tarjeta Multimedia también está disponible para [Puntos de ruta](../map/tracks/track-context-menu.md#points--waypoints).
 
-Las notas de audio, vídeo y foto creadas con el [complemento Notas de audio/vídeo](../plugins/audio-video-notes.md) también se guardan como favoritos con multimedia adjunto.
+Las notas de audio, vídeo y foto creadas con el [complemento Multimedia](../plugins/audio-video-notes.md) también se guardan como favoritos con multimedia adjunto. Todo el multimedia adjunto a los favoritos también está disponible en la [pestaña Multimedia](../personal/myplaces.md#media) de Mis Lugares.
 
 La tarjeta Multimedia muestra vistas previas de los elementos adjuntos. Los elementos mostrados siguen el orden de clasificación seleccionado. Toque *Mostrar todo* para abrir la galería completa. La galería muestra todo el multimedia adjunto al favorito seleccionado.
 
@@ -187,7 +187,7 @@ En el modo de selección, toque los elementos para seleccionarlos o use Seleccio
 - **Exportar** — Exportar los archivos multimedia seleccionados.
 - **Eliminar** — Eliminar el multimedia seleccionado del favorito. El multimedia almacenado por OsmAnd y no adjunto a ningún otro elemento también se elimina del dispositivo.
 
-El multimedia capturado en OsmAnd se nombra con el patrón `Tipo_AAAA-MM-DD_HH-mm-ss_ubicación.ext`, por ejemplo `Foto_2026-10-01_09-36-45_0hZTCM5Q--.jpg`. El nombre contiene el tipo de multimedia, la fecha y hora de creación y la ubicación donde se capturó el multimedia, codificada como un [enlace corto de OSM](https://wiki.openstreetmap.org/wiki/Shortlink).
+El multimedia capturado en OsmAnd se nombra con el patrón `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, por ejemplo `Photo_2026-10-01_09-36-45_0hZTCM5Q--.jpg`. El nombre contiene el tipo de multimedia, la fecha y hora de creación y la ubicación donde se capturó el multimedia, codificada como un [enlace corto de OSM](https://wiki.openstreetmap.org/wiki/Shortlink).
 
 ## Gestionar Favoritos {#manage-favorites}
 
@@ -274,7 +274,7 @@ Las acciones disponibles para los puntos favoritos seleccionados son las siguien
 
 - **Compartir** — Exportar los puntos seleccionados como un archivo Favorites.gpx.
 - **Mover** — Mover los puntos favoritos seleccionados a otra carpeta.
-- **Cambiar apariencia** — Cambiar la apariencia de los puntos favoritos seleccionados.
+- **Cambiar apariencia** — Cambiar el color, el icono y la forma de los puntos favoritos seleccionados. Seleccione *<Translate ios="true" ids="shared_string_unchanged"/>* para mantener el estilo individual de cada punto.
 - **Añadir a marcadores del mapa** — Añadir los puntos seleccionados a la lista de Marcadores del mapa.
 - **Añadir a pista** — Añadir los puntos seleccionados a una pista.
 - **Añadir a navegación** — Añadir los puntos seleccionados a la navegación.
@@ -318,7 +318,7 @@ En Android, utilice el ***Menú de tres puntos*** junto a cada carpeta para gest
 - **<Translate android="true" ids="shared_string_move"/>** — Mueva la carpeta seleccionada, incluidos todos los puntos favoritos y las subcarpetas anidadas, a otra carpeta. La carpeta actual y sus subcarpetas no pueden seleccionarse como destino.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Eliminar de los marcadores del mapa** — Añada todos los puntos favoritos de la carpeta a la *lista de Marcadores del mapa* o elimínelos según sea necesario para una fácil referencia.
 - **<Translate android="true" ids="add_to_a_track"/>** — Añada todos los puntos favoritos de la carpeta seleccionada a una pista. Esto abre la pantalla de selección de pistas donde puede elegir o crear una pista.
-- **Añadir a navegación** (*Solo iOS*) — Añada todos los puntos favoritos de la carpeta seleccionada a la navegación.
+- **<Translate android="true" ids="add_to_navigation"/>** — Añada todos los puntos favoritos de la carpeta seleccionada, incluidas las subcarpetas, a la navegación.
 - **<Translate android="true" ids="shared_string_delete"/>** — Elimine permanentemente la carpeta de favoritos seleccionada y todos los puntos que contiene.
 
 ### Cambiar Apariencia del Grupo {#change-group-appearance}
@@ -352,8 +352,10 @@ La opción **Cambiar Apariencia del Grupo** le permite establecer un estilo pred
 Si los favoritos en una carpeta ya tienen iconos, colores o formas diferentes, se muestra el *Estado original*. Esto significa que cada favorito mantiene su estilo actual a menos que seleccione uno nuevo. Al guardar, también se le pedirá que elija cómo se deben aplicar los cambios:
 
 - **Aplicar solo a puntos nuevos** — Los favoritos existentes permanecen sin cambios; los nuevos favoritos heredarán la apariencia predeterminada.
-- **Aplicar a puntos existentes** — Actualice solo los favoritos que ya están en la carpeta.
+- **<Translate android="true" ids="apply_to_existing"/>** (*Solo Android*) — Actualice solo los favoritos que ya están en la carpeta.
 - **Aplicar a todos los puntos** — Aplique el nuevo estilo tanto a los favoritos existentes como a los futuros.
+
+En iOS, para actualizar solo los favoritos que ya están en la carpeta, toque *<Translate ios="true" ids="apply_to_existing"/>* en la parte inferior de la pantalla *<Translate ios="true" ids="default_appearance"/>*. Los cambios se aplican inmediatamente.
 
 Esta flexibilidad le permite estandarizar la apariencia de una carpeta o mantener personalizaciones únicas mientras establece valores predeterminados para puntos nuevos.
 

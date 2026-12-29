@@ -1,5 +1,5 @@
 ---
-source-hash: b2b4863468543cee690b0a3568b81ee3415698752aaf50fecc63c1797c031476
+source-hash: 77d22ffefb6b8805dd03443fcc0f77d07f7dc5e276b1798f0f3b1e0d70fdff20
 sidebar_position: 4
 title:  Mapas y Datos
 ---
@@ -26,7 +26,7 @@ Los enlaces de Google Maps como `https://maps.app.goo.gl/...` no se abren en Osm
 
 OsmAnd es compatible con muchos enlaces compartidos de Google Maps, incluidos algunos enlaces cortos y URL de ubicación compartida. También puede pegar un enlace de Google Maps directamente en la búsqueda de OsmAnd.
 
-**Solución alternativa:** *Mantenga presionado el mensaje → Compartir → seleccione OsmAnd*. Esto envía el enlace a OsmAnd, donde se puede analizar y abrir como una ubicación.
+**Solución alternativa:** *Mantenga pulsado el mensaje → Compartir → seleccione OsmAnd*. Esto envía el enlace a OsmAnd, donde se puede analizar y abrir como una ubicación.
 
 Dependiendo de la información disponible en la URL compartida de Google Maps, la ubicación abierta puede ser aproximada.
 
@@ -114,7 +114,7 @@ Para resolver el problema de la renderización lenta de mapas, especialmente al 
 
 3. **Limitar el número de PDI mostrados.** Muestre solo los PDI principales o limite las categorías mostradas durante la navegación, lo que puede ayudar a acelerar la renderización del mapa. Acceda a estos ajustes en *Menú → Navegación → Ajustes*.
 
-4. **Ajustar el magnificador del mapa.** La configuración del magnificador del mapa podría ser un factor clave en la ralentización del mapa. Establezca el magnificador en 100% manteniendo presionado el botón **"+"** o **"-"** en la pantalla del mapa para optimizar la visualización.
+4. **Ajustar el magnificador del mapa.** La configuración del magnificador del mapa podría ser un factor clave en la ralentización del mapa. Establezca el magnificador en 100% manteniendo pulsado el botón **"+"** o **"-"** en la pantalla del mapa para optimizar la visualización.
 
 5. **Desactivar el zoom automático.** El zoom automático puede resultar en un redibujado frecuente del mapa durante la navegación, causando retrasos. Desactive el zoom automático en *Menú → Ajustes → Perfil → Ajustes de navegación → [Mapa durante la navegación](../navigation/guidance/map-during-navigation.md)*.
 
@@ -128,13 +128,13 @@ Estos cambios deberían reducir el tiempo que se tarda en renderizar los mapas, 
 
 <TabItem value="android" label="Android">
 
-![Emergency Access Android](@site/static/img/troubleshooting/emergency_access_android.png)
+![Acceso de emergencia Android](@site/static/img/troubleshooting/emergency_access_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Emergency Access iOS](@site/static/img/troubleshooting/emergency_access_ios.png)
+![Acceso de emergencia iOS](@site/static/img/troubleshooting/emergency_access_ios.png)
 
 </TabItem>
 
@@ -211,7 +211,7 @@ Puede dejar notas y marcar ubicaciones en el mapa de varias formas, cada una con
 
 - *[Waypoints](../map/tracks/index.md#types-of-tracks)*. Los waypoints se colocan a lo largo de las rutas que crea, ayudándole a marcar paradas o ubicaciones específicas en su viaje. También puede añadir descripciones a estos puntos. Para añadir un waypoint, haga una *pulsación larga en el mapa → Direcciones → añadir como waypoint intermedio*.
 
-- *[Notas de audio/vídeo](../plugins/audio-video-notes.md)*. Estas notas le permiten adjuntar archivos de audio, vídeo o fotos a ubicaciones específicas en el mapa. Para activarlo, active el complemento Notes de audio/vídeo en *Menú de OsmAnd → Complementos*. Para añadir una, haga una *pulsación larga → Acciones → elija el archivo requerido para adjuntar*.
+- *[Notas de audio/vídeo](../plugins/audio-video-notes.md)*. Estas notas le permiten adjuntar archivos de audio, vídeo o fotos a ubicaciones específicas en el mapa. Para activarlo, active el complemento Multimedia en *Menú de OsmAnd → Complementos*. Para añadir una, haga una *pulsación larga → Acciones → Grabar audio, Grabar vídeo o Fotografiar*.
 
 - *[Notas de OSM](../plugins/osm-editing.md#create--modify-osm-note)*. Son informes que puede crear para resaltar errores o información faltante en OpenStreetMap. Active el complemento de edición de OSM en el *Menú de OsmAnd → Complementos*. Para añadir una Nota de OSM, haga una *pulsación larga → Acciones → Añadir nota de OSM*.
 

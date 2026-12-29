@@ -24,7 +24,7 @@ El **plugin Métricas del vehículo** es una función de pago de [**OsmAnd Pro**
 
 El **plugin Métricas del vehículo** permite la monitorización de datos del vehículo en tiempo real a través del [protocolo OBD-II](https://en.wikipedia.org/wiki/OBD-II_PIDs). Los usuarios pueden rastrear métricas esenciales como el rendimiento del motor, la eficiencia del combustible y la velocidad, lo que permite un mantenimiento proactivo del vehículo y la resolución de problemas.  
 
-Los [escáneres OBD-II](https://en.wikipedia.org/wiki/ELM327) son parte integral del diagnóstico automotriz moderno. Con la transmisión de datos en tiempo real, los usuarios obtienen información instantánea sobre los sistemas del vehículo, lo que facilita el mantenimiento preventivo y reduce los costos de reparación. Estas herramientas son vitales tanto para uso personal como para servicios automotrices profesionales.
+Los [escáneres OBD-II](https://en.wikipedia.org/wiki/ELM327) son parte integral del diagnóstico automotriz moderno. Con la transmisión de datos en tiempo real, los usuarios obtienen información instantánea sobre los sistemas del vehículo, lo que facilita el mantenimiento preventivo y reduce los costes de reparación. Estas herramientas son vitales tanto para uso personal como para servicios automotrices profesionales.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

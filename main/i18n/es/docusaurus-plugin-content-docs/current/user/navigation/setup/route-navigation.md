@@ -1,5 +1,5 @@
 ---
-source-hash: a0e664d9019f9bb0ffdaf6b9ff9e93af1d9adfce16dee1876bc0696803ea64e7
+source-hash: 29ca47c0ccbaec7eec527d0e7bf1352685a825a985d82026501a94b92bfb66d2
 sidebar_position: 1
 title:  Preparación de la ruta
 ---
@@ -17,7 +17,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Resumen {#overview}
 
-La función **Preparación de la ruta** en OsmAnd proporciona guía de navegación paso a paso para varios [tipos de enrutamiento](./../routing/osmand-routing.md#routing-types), incluyendo [conducción](./../routing/car-based-routing.md), [caminata](./../routing/pedestrian-routing.md), ciclismo, [equitación](./../routing/horse-routing.md) y [esquí](./../routing/ski-routing.md). Los usuarios pueden personalizar la configuración de navegación, agregar destinos y optimizar las rutas para mayor eficiencia.
+La función **Preparación de la ruta** en OsmAnd proporciona guía de navegación paso a paso para varios [tipos de enrutamiento](./../routing/osmand-routing.md#routing-types), incluyendo [conducción](./../routing/car-based-routing.md), [caminata](./../routing/pedestrian-routing.md), ciclismo, [equitación](./../routing/horse-routing.md) y [esquí](./../routing/ski-routing.md). Los usuarios pueden personalizar la configuración de navegación, añadir destinos y optimizar las rutas para mayor eficiencia.
 
 :::tip
 
@@ -130,7 +130,7 @@ Establezca su destino en el *Menú de navegación* usando:
 
 ![Seleccionar en el mapa](@site/static/img/navigation/route/select_on_map.png)
 
-En cuanto al punto de partida, puede elegir su ubicación actual, la ubicación de un [punto Favorito](../../map/point-layers-on-map.md#favorites), seleccionar un punto en el mapa o usar la [Búsqueda](../../search/index.md). Cuando selecciona un punto en el mapa, se abre un diálogo. El mapa se centra con un marcador, se muestran las coordenadas del centro del mapa y mueve el mapa bajo el marcador en lugar de tocar directamente en un lugar. Para confirmar, presione el botón *Seleccionar*. También puede establecer un punto de partida en el [menú contextual del mapa](../../map/map-context-menu.md) seleccionando la función [Direcciones desde](../../map/map-context-menu.md#directions-to--from).  
+En cuanto al punto de partida, puede elegir su ubicación actual, la ubicación de un [punto Favorito](../../map/point-layers-on-map.md#favorites), seleccionar un punto en el mapa o usar la [Búsqueda](../../search/index.md). Cuando selecciona un punto en el mapa, se abre un diálogo. El mapa se centra con un marcador, se muestran las coordenadas del centro del mapa y mueve el mapa bajo el marcador en lugar de tocar directamente en un lugar. Para confirmar, pulse el botón *Seleccionar*. También puede establecer un punto de partida en el [menú contextual del mapa](../../map/map-context-menu.md) seleccionando la función [Direcciones desde](../../map/map-context-menu.md#directions-to--from).  
 </TabItem>
 
 <TabItem value="ios" label="iOS">
@@ -154,7 +154,7 @@ Lo más importante para iniciar la navegación es determinar su destino. El punt
 
 - **<Translate android="true" ids="search_button"/>** - Abre [el menú de búsqueda](../../search/index.md).
 - **<Translate android="true" ids="shared_string_address"/>** - Abre [el menú de búsqueda de direcciones](../../search/search-address.md).
-- **<Translate android="true" ids="shared_string_select_on_map"/>** - Abre un diálogo donde el mapa se centra con un marcador. Se muestran las coordenadas del centro del mapa, mueve el mapa bajo el marcador y confirma la elección presionando *Seleccionar*.
+- **<Translate android="true" ids="shared_string_select_on_map"/>** - Abre un diálogo donde el mapa se centra con un marcador. Se muestran las coordenadas del centro del mapa, mueve el mapa bajo el marcador y confirma la elección pulsando *Seleccionar*.
 - **<Translate android="true" ids="shared_string_favorites"/>** - Permite usar un [Favorito](../../personal/favorites.md) como destino.
 - **<Translate android="true" ids="shared_string_markers"/>** - Permite elegir uno de los [Marcadores de mapa](../../personal/markers.md) como punto de destino.
 - **Intercambiar punto de partida y destino** &nbsp;&#8595;&#8593; - Permite intercambiar los puntos de *Inicio* y *Fin*.
@@ -477,6 +477,8 @@ Vaya a: *<Translate android="true" ids="shared_string_navigation,shared_string_s
 </Tabs>
 
 Para construir una ruta, todos los **mapas necesarios** deben estar descargados y tener la misma fecha de lanzamiento. En Android, si los mapas requeridos tienen fechas de lanzamiento diferentes, OsmAnd puede cambiar a enrutamiento estándar cuando el [método de cálculo de ruta](../routing/car-based-routing.md#route-parameters---car) está configurado en Automático.
+
+Si aun así se crea una ruta rápida a partir de esos mapas, puede estar incompleta y terminar antes del destino. En este caso, OsmAnd para Android muestra un mensaje con los nombres de los mapas que hay que actualizar. Actualícelos en *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>* y vuelva a crear la ruta.
 
 Tenga en cuenta que, en algunas situaciones, el mensaje de mapas faltantes podría estar oculto en el menú de preparación de la ruta. Si despliega el menú de navegación hacia arriba, verá las posibles razones por las que no se pudo calcular su ruta.
 

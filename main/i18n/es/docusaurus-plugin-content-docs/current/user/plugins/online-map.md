@@ -16,7 +16,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 ## Resumen {#overview}
 
-Los mapas en línea de OsmAnd son una amplia adición a la base de datos de OpenStreetMap ya presente en la aplicación. Con este complemento, puede agregar capas a su mapa con información de una fuente diferente, comenzando con la vista de satélite o rutas de senderismo y terminando con datos muy específicos, como la ubicación de las bocas de incendio. También puede cambiar la fuente principal del mapa de mapas vectoriales a teselas en línea.
+Los mapas en línea de OsmAnd son una amplia adición a la base de datos de OpenStreetMap ya presente en la aplicación. Con este complemento, puede añadir capas a su mapa con información de una fuente diferente, comenzando con la vista de satélite o rutas de senderismo y terminando con datos muy específicos, como la ubicación de las bocas de incendio. También puede cambiar la fuente principal del mapa de mapas vectoriales a teselas en línea.
 
 
 ## Parámetros de configuración requeridos {#required-setup-parameters}
@@ -77,9 +77,9 @@ A pesar de que el complemento se llama *Mapas en línea*, también puede usar lo
 Seleccione el área que necesita descargar, haga clic en el área de precarga, luego establezca los niveles de zoom más pequeños y más grandes que desea mostrar y descargue las teselas.
 Para la <b>versión de Android</b>, puede copiarlos en la carpeta <i>osmand/tiles/*tipo_de_tesela*</i> de su teléfono. También deberá abrir <i>Configurar mapa-. Superposición</i> y elegir las teselas en línea de OsmAnd.
 
-Para la <b>versión de iOS</b>, puede elegir el archivo SQ Lite en su teléfono (cualquier mensajero o dropbox), OsmAnd sugerirá agregarlo. También deberá abrir <i>Mapa → Superposición / Subcapa o Tipo de mapa</i> y elegir la nueva fuente de mapa.
+Para la <b>versión de iOS</b>, puede elegir el archivo SQ Lite en su teléfono (cualquier mensajero o dropbox), OsmAnd sugerirá añadirlo. También deberá abrir <i>Mapa → Superposición / Subcapa o Tipo de mapa</i> y elegir la nueva fuente de mapa.
 
-Cómo agregar un archivo SQ Lite en la versión de Android e iOS de OsmAnd puede leerlo en el <a href="https://anygis.ru/Web/Html/Osmand_en"><b>proyecto Anygis</b></a>.
+Cómo añadir un archivo SQ Lite en la versión de Android e iOS de OsmAnd puede leerlo en el <a href="https://anygis.ru/Web/Html/Osmand_en"><b>proyecto Anygis</b></a>.
 
 
 Las teselas en línea pueden ser útiles cuando solo necesita una pequeña sección del mapa o un tipo específico de él para usar en un área limitada, pero no quiere descargar toda la región. Pueden ser útiles en un sinfín de situaciones.

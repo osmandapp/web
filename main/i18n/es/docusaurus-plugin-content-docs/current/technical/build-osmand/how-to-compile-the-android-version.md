@@ -60,7 +60,7 @@ En OsmAnd/OsmAnd/jni/Application.mk, descomente las líneas
 APP_OPTIM := debug
 APP_DEBUG := true
 ```
-Agregue símbolos de depuración en la configuración del proyecto de Android Studio. Para esto, vaya a Editar configuración / en el menú de la izquierda, seleccione la aplicación de Android "OsmAnd" / en el lado derecho, seleccione la pestaña "Depurador". Y agregue OsmAnd/obj/local donde se construyen las bibliotecas para diferentes configuraciones (arm64-v8a, armeabi-v7a, x86, x86_64).
+Añada símbolos de depuración en la configuración del proyecto de Android Studio. Para esto, vaya a Editar configuración / en el menú de la izquierda, seleccione la aplicación de Android "OsmAnd" / en el lado derecho, seleccione la pestaña "Depurador". Y añada OsmAnd/obj/local donde se construyen las bibliotecas para diferentes configuraciones (arm64-v8a, armeabi-v7a, x86, x86_64).
 
 ## Compilar la biblioteca OpenGL {#compile-opengl-library}
 
