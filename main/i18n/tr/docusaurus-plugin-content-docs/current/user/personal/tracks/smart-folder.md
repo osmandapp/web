@@ -29,7 +29,7 @@ Bu özellik, gereksinimlerinize uygun belirli parkurları hızlı bir şekilde b
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/> sekmesi*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/> sekmesi*
 
 ![Yerlerim parkurları](@site/static/img/personal/tracks/my_places_tracks_filter_2_andr.png)
 
@@ -37,7 +37,7 @@ Bu özellik, gereksinimlerinize uygun belirli parkurları hızlı bir şekilde b
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> sekmesi*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> sekmesi*
 
 ![Yerlerim parkurları](@site/static/img/personal/tracks/my_places_tracks_filter_ios.png)
 

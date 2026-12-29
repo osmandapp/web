@@ -15,7 +15,7 @@ Windows kullanıcıları için örnek ve adım adım talimatlar:
 - cd komutu ve klasör adıyla Osmand-Mapcreator'ı açtığınız klasöre gidin
 - inspector.bat dosyasının bulunduğu doğru klasörde olup olmadığınızı görmek için `dir` yazın
 - bazı yardım metinlerini görmek için `inspector -h` yazın
-- `inspector -vaddress haritanızın_adı.obf \>output.csv` yazın
+- `inspector -vaddress name_of_your_map.obf \>output.csv` yazın
 - Yetersiz bellek veya benzeri bir Java konsol hatası alırsanız, inspector.bat dosyasını -Xmx512M (veya benzeri) parametresindeki sayıyı adım adım daha yüksek bir değere artırarak düzenleyin
 - Bu (muhtemelen çok büyük) CSV metin dosyasını Notepad++ gibi çok büyük dosyaları yükleyebilen herhangi bir düzenleyiciye veya programa yüklemeyi deneyin... veya Excel veya LibreOffice calc gibi herhangi bir elektronik tablo programına aktarmayı deneyin (alan ayırıcı olarak SEKME'yi seçin)
 - Yer adlarını veya sokak adlarını bulmak için herhangi bir arama özelliğini kullanın

@@ -1,5 +1,5 @@
 ---
-source-hash: e98c351cba570a3605d5821b0bfecb95cb14ab0ee196bea305605c28b70da756
+source-hash: 5f0c40dafc071f723cf3e409a25e2160e91c3a7a655a401e44f1a51a32852653
 sidebar_position: 7
 title:  Favoriler
 ---
@@ -131,7 +131,7 @@ Bir favori noktayı değiştirmek için:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>* → *Favoriyi seç* → *<Translate android="true" ids="favourites_context_menu_edit,select_icon_profile_dialog_title"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>* → *Favoriyi seç* → *<Translate android="true" ids="favourites_context_menu_edit,select_icon_profile_dialog_title"/>*
 
 ![Yerlerim favoriler android](@site/static/img/personal/favorite_icon_andr.png)
 
@@ -139,7 +139,7 @@ Bir favori noktayı değiştirmek için:
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>* → *Favoriyi seç* → *<Translate ios="true" ids="ctx_mnu_edit_fav,select_icon_profile_dialog_title"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>* → *Favoriyi seç* → *<Translate ios="true" ids="ctx_mnu_edit_fav,select_icon_profile_dialog_title"/>*
 
 ![yerlerim_ios](@site/static/img/personal/favorite_icon_3_ios.png)
 
@@ -171,7 +171,7 @@ Medya bölümü, bir favori noktasına fotoğraf, video, ses kaydı ve görünt�
 
 Medya eklendikten sonra, favori bağlam menüsündeki Medya kartında görünür. Hiçbir medya eklenmemişse kart *Medya yok* ifadesini ve bir *Ekle* düğmesini gösterir. Aynı Medya kartı [Ara noktalar](../map/tracks/track-context-menu.md#points--waypoints) için de kullanılabilir.
 
-[Ses/Video Notları eklentisi](../plugins/audio-video-notes.md) ile oluşturulan ses, video ve fotoğraf notları da ekli medyaya sahip favoriler olarak kaydedilir.
+[Ortam eklentisi](../plugins/audio-video-notes.md) ile oluşturulan ses, video ve fotoğraf notları da ekli medyaya sahip favoriler olarak kaydedilir. Favorilere eklenen tüm medya, Yerlerim'in [Ortam sekmesinde](../personal/myplaces.md#media) de bulunur.
 
 Medya kartı, eklenen öğelerin önizlemelerini gösterir. Görüntülenen öğeler seçilen sıralama düzenini takip eder. Tam galeriyi açmak için *Tümünü göster* öğesine dokunun. Galeri, seçilen favoriye eklenen tüm medyayı görüntüler.
 
@@ -195,7 +195,7 @@ OsmAnd'da çekilen medya, `Type_YYYY-MM-DD_HH-mm-ss_location.ext` kalıbı kulla
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
 
 ![Yerlerim favoriler android](@site/static/img/personal/my_places_android_new.png)
 
@@ -203,7 +203,7 @@ OsmAnd'da çekilen medya, `Type_YYYY-MM-DD_HH-mm-ss_location.ext` kalıbı kulla
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
 
 ![yerlerim_ios](@site/static/img/personal/my_places_ios_new.png)
 
@@ -273,7 +273,7 @@ Seçilen favori noktaları için mevcut eylemler şunlardır:
 
 - **Paylaş** — Seçilen noktaları Favorites.gpx dosyası olarak dışa aktarın.
 - **Taşı** — Seçilen favori noktalarını başka bir klasöre taşıyın.
-- **Görünümü değiştir** — Seçilen favori noktalarının görünümünü değiştirin.
+- **Görünümü değiştir** — Seçilen favori noktalarının rengini, simgesini ve şeklini değiştirin. Her noktanın kendi stilini korumak için *<Translate ios="true" ids="shared_string_unchanged"/>* seçeneğini belirleyin.
 - **Harita işaretçilerine ekle** — Seçilen noktaları Harita işaretçileri listesine ekleyin.
 - **İze ekle** — Seçilen noktaları bir ize ekleyin.
 - **Navigasyona ekle** — Seçilen noktaları navigasyona ekleyin.
@@ -317,7 +317,7 @@ Android'de her klasörün yanındaki ***Üç nokta menüsünü*** kullanarak fav
 - **<Translate android="true" ids="shared_string_move"/>** — Seçilen klasörü, içindeki tüm favori noktaları ve iç içe alt klasörleriyle birlikte başka bir klasöre taşıyın. Geçerli klasör ve alt klasörleri hedef olarak seçilemez.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Harita işaretçilerinden kaldır** — Klasördeki tüm favori noktaları *Harita işaretçileri listesine* ekleyin veya gerektiğinde kaldırın, kolay başvuru için.
 - **<Translate android="true" ids="add_to_a_track"/>** — Seçilen klasördeki tüm favori noktaları bir ize ekleyin. Bu, iz seçme ekranını açar burada bir iz seçebilir veya oluşturabilirsiniz.
-- **Navigasyona ekle** (*Yalnızca iOS*) — Seçilen klasördeki tüm favori noktaları navigasyona ekleyin.
+- **<Translate android="true" ids="add_to_navigation"/>** — Alt klasörler dahil, seçilen klasördeki tüm favori noktaları navigasyona ekleyin.
 - **<Translate android="true" ids="shared_string_delete"/>** — Seçilen favoriler klasörünü ve içindeki tüm noktaları kalıcı olarak silin.
 
 ### Grup Görünümünü Değiştir {#change-group-appearance}
@@ -326,7 +326,7 @@ Android'de her klasörün yanındaki ***Üç nokta menüsünü*** kullanarak fav
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *Üç nokta menüsü → Varsayılan görünümü değiştir*
+Şuraya gidin: *Üç nokta menüsü → Varsayılan görünümü değiştir*
 
 ![Favoriler klasör işlevleri android](@site/static/img/personal/favorite_change_appearance_new.png)
 
@@ -334,7 +334,7 @@ Android'de her klasörün yanındaki ***Üç nokta menüsünü*** kullanarak fav
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *Klasöre uzun dokunun → Varsayılan görünüm*
+Şuraya gidin: *Klasöre uzun dokunun → Varsayılan görünüm*
 
 ![Favoriler eylemleri ios](@site/static/img/personal/favorite_add_new_group_3_ios.webp)
 
@@ -351,8 +351,10 @@ Android'de her klasörün yanındaki ***Üç nokta menüsünü*** kullanarak fav
 Klasördeki favoriler zaten farklı simgeler, renkler veya şekillere sahipse, *Orijinal durum* görüntülenir. Bu, her favorinin mevcut stilini koruduğu anlamına gelir, yeni bir tane seçmediğiniz sürece. Kaydederken, değişikliklerin nasıl uygulanacağını seçmeniz için ayrıca sorulacaktır:
 
 - **Yalnızca yeni noktalara uygula** — Mevcut favoriler değişmez; yeni favoriler varsayılan görünümü miras alır.
-- **Mevcut noktalara uygula** — Yalnızca klasördeki mevcut favorileri güncelleyin.
+- **<Translate android="true" ids="apply_to_existing"/>** (*Yalnızca Android*) — Yalnızca klasördeki mevcut favorileri güncelleyin.
 - **Tüm noktalara uygula** — Yeni stili hem mevcut hem de gelecekteki favorilere uygulayın.
+
+iOS'ta yalnızca klasördeki mevcut favorileri güncellemek için *<Translate ios="true" ids="default_appearance"/>* ekranının altındaki *<Translate ios="true" ids="apply_to_existing"/>* öğesine dokunun. Değişiklikler hemen uygulanır.
 
 Bu esneklik, bir klasörün görünümünü standartlaştırmanıza veya benzersiz özelleştirmeleri korurken yeni noktalar için varsayılanlar ayarlamanıza olanak tanır.
 
@@ -372,7 +374,7 @@ OsmAnd, favorileri [yedeklemek](./import-export.md) ve [geri yüklemek](./import
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
 
 ![Favoriler klasör işlevleri android](@site/static/img/personal/favorites_free_backup_andr.png)
 
@@ -380,7 +382,7 @@ OsmAnd, favorileri [yedeklemek](./import-export.md) ve [geri yüklemek](./import
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
 
 ![Favoriler eylemleri ios](@site/static/img/personal/favorites_free_backup_2_ios.webp)
 
@@ -403,7 +405,7 @@ OsmAnd, favorileri [yedeklemek](./import-export.md) ve [geri yüklemek](./import
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favourites"/>*
 
 ![Favoriler klasör işlevleri android](@site/static/img/personal/favorites_free_backup_purch_andr.png)
 
@@ -411,7 +413,7 @@ OsmAnd, favorileri [yedeklemek](./import-export.md) ve [geri yüklemek](./import
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_favorites"/>*
 
 ![Favoriler eylemleri ios](@site/static/img/personal/favorites_free_backup_purch_ios.png)
 
@@ -457,7 +459,7 @@ OsmAnd, favorileri [yedeklemek](./import-export.md) ve [geri yüklemek](./import
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *Android → data → net.osmand → files → backup*
+Şuraya gidin: *Android → data → net.osmand → files → backup*
 
 ![Favoriler yedekleme dışa aktarma Android](@site/static/img/personal/favorites_backup_export_andr.png)  ![Favoriler otomatik yedekleme android](@site/static/img/personal/favorites_autobackup_andr.png)  
 
@@ -465,7 +467,7 @@ OsmAnd, favorileri [yedeklemek](./import-export.md) ve [geri yüklemek](./import
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *Dosyalar → iPhone'umda → OsmAnd Haritaları → favourites_backup*
+Şuraya gidin: *Dosyalar → iPhone'umda → OsmAnd Haritaları → favourites_backup*
 
 ![Favoriler otomatik yedekleme ios](@site/static/img/personal/favorites_autobackup.png)  
 

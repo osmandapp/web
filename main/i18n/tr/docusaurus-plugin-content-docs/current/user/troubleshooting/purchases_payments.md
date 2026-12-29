@@ -1,5 +1,5 @@
 ---
-source-hash: 3e8ac9992e039c617c093a24702772bc6cdb0c520e1dcadb77013d26c7264441
+source-hash: 2de1a95647b95326adc6ad32c4251c7cca63455f50e494ea96cde19fdee60782
 sidebar_position: 2
 title:  Satın Almalar ve Ödemeler
 ---
@@ -106,7 +106,7 @@ Amazon satın alımınız OsmAnd Cloud aracılığıyla otomatik olarak etkinle�
 
 ## OsmAnd Unlimited'ın etkin olup olmadığını nasıl anlarım {#how-to-identify-if-osmand-unlimited-is-active}
 
-*Menü → Haritaları indir* yolunu izleyin ve harita sayacına (*Ücretsiz sürüm. X indirme kaldı* etiketli alan) dokunun. OsmAnd Unlimited etkinse, görüntülenen şey ücretsiz indirme sayısı yerine kalan cihaz depolama alanı olacaktır.
+*<Translate android="true" ids="shared_string_menu,maps_and_resources"/>* bölümüne gidin. Ücretsiz sürümde **<Translate android="true" ids="free_version_title"/>** afişi ücretsiz bölgenizi gösterir. Afiş görüntülenmiyorsa sınırsız harita indirme etkindir.
 
 
 ## iOS için OsmAnd'ın tam sürümünü ayrı bir uygulama olarak edinebilir miyim? {#can-i-get-the-full-version-of-osmand-as-a-separate-app-for-ios}
@@ -114,14 +114,26 @@ Amazon satın alımınız OsmAnd Cloud aracılığıyla otomatik olarak etkinle�
 iOS için OsmAnd'ın yalnızca tek bir sürümü bulunmaktadır. Tam sürüme erişmek için uygulama içi satın alımlar yoluyla ek işlevlerin kilidini açmanız gerekir.
 
 
-## 5 veya 7 ücretsiz indirme ne anlama geliyor? {#what-do-5-or-7-free-downloads-mean}
+## Ücretsiz sürüme hangi haritalar dahildir? {#what-maps-are-included-in-the-free-version}
 
-iOS'ta 5, Android'de ise 7 ücretsiz indirmeye izin verilir. Her indirme, ister bir harita, ister bir güncelleme (harita güncellemeleri indirme olarak sayılır), ister ses paketleri veya diğer öğeler olsun, mevcut sayıyı azaltır. Lütfen, öğeleri indirmelerinizden kaldırmanın ücretsiz indirme sayısını geri getirmediğini unutmayın.
+OsmAnd'ın ücretsiz sürümü bir bölgenin tüm haritalarını içerir. Bölge; bir ülke ya da ABD, Kanada, Rusya, Brezilya, Hindistan, Çin ve Avustralya'daki bir eyalettir.
+
+- İndirdiğiniz ilk harita ücretsiz bölgenizi belirler. Bu bölgenin diğer haritaları sınırsız olarak indirilir.
+- Cihazınızda zaten bulunan haritaların güncellemeleri ücretsizdir.
+- Dünya genel haritası ile eş yükselti eğrileri ve Wikipedia gibi eklenti haritaları ücretsiz bölgeye dahil sayılmaz.
+- OsmAnd 5.5 öncesinde ücretsiz sürümü kullandıysanız ücretsiz bölgeniz, mevcut konumunuza veya en çok harita verisi indirdiğiniz bölgeye göre belirlenir. Daha önce indirdiğiniz tüm haritalar cihazınızda kalır ve güncellenmeye devam eder.
+
+**Not:** OsmAnd'ın 5.5'ten önceki sürümlerinde ücretsiz sürüm, iOS'ta 5, Android'de ise 7 harita indirme içerir. Her harita güncellemesi, yeni bir harita indirmek gibi indirme olarak sayılır; bu nedenle cihazınızda zaten bulunan haritaları güncellemek de ücretsiz indirme sayısını azaltır.
 
 
-## OsmAnd Free'de ek harita indirmelerini nasıl alabilirim? {#how-can-i-get-additional-map-downloads-in-osmand-free}
+## Ücretsiz sürümde başka bir bölgenin haritalarını nasıl indirebilirim? {#how-can-i-download-maps-of-another-region-in-the-free-version}
 
-5 (iOS) veya 7 (Android) ücretsiz indirmeyi kullandıysanız, *e-posta listesine abone olarak* 3 ek indirme alabilirsiniz. Tüm ücretsiz indirmeler kullanıldıktan sonra abonelik seçeneği içeren bir banner görünecektir.
+Ücretsiz bölgenizin dışındaki bir haritayı indirdiğinizde OsmAnd iki seçenek sunar:
+
+- **<Translate android="true" ids="free_region_delete_and_download"/>** — yeni haritanın bölgesi ücretsiz bölgeniz olur. Önceki bölgenin haritaları silinir; dünya genel haritası ve eklenti haritaları ise cihazınızda kalır.
+- **<Translate android="true" ids="get_unlimited_downloads"/>** — tüm bölgelerin haritalarını içeren [Maps+](../purchases/index.md) satın alma ekranını açar.
+
+Ücretsiz bölgenizi değiştirmek mümkündür, ancak değiştirme sayısı sınırlı olabilir.
 
 
 ## OsmAnd Cloud için Doğrulama Kodu Alınamadı {#verification-code-for-osmand-cloud-not-received}

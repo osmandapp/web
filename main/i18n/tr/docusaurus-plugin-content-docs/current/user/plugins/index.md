@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title: Eklentiler
 ---
@@ -36,7 +36,7 @@ Bir eklentinin işlevselliğine erişmek için öncelikle [etkinleştirilmesi](#
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Etkinleştir*
 
-![Eklentileri etkinleştir Android](@site/static/img/settings/plugins_enable_android.png) ![Eklenti örneği Android](@site/static/img/settings/plugin_example_android.png)
+![Eklentileri etkinleştir Android](@site/static/img/settings/plugins_enable_android.webp) ![Eklenti örneği Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -78,10 +78,11 @@ OsmAnd Eklentileri şu Özellik gruplarını artırabilir: **Katmanlar**, **Widg
 | [Hava Durumu](../plugins/weather.md) | [Harita katmanı](../plugins/weather.md#display-weather-on-the-map), [Widget](../plugins/weather#weather-widgets), [Ekran](../plugins/weather.md#weather-forecast-screen) |
 | [Deniz haritası görünümü](#nautical-map-view) | [Harita stili](../plugins/nautical-charts.md#nautical-map-style), [Profil](../plugins/nautical-charts.md#nautical-profile)  |
 | [Kayak haritası görünümü](#ski-map-view) | [Harita stili](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Profil](../plugins/ski-maps.md#skiing-profile) |
-|[Ses/video notları](#audiovideo-notes) 🤖  | [Harita katmanı](../plugins/audio-video-notes.md#show-all-on-the-map), [Bağlam menüsü](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
+|[Ortam](#media) 🤖  | [Harita katmanı](../plugins/audio-video-notes.md#show-all-on-the-map), [Bağlam menüsü](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
 |[Park konumu](#parking-position) | [Bağlam menüsü](../plugins/parking.md#set-a-spot), [Widget](../plugins/parking.md#parking-widget) |
 |[OpenStreetMap düzenleme](#openstreetmap-editing)| [Harita katmanı](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Harita katmanı](../plugins/mapillary.md#map-layer), [Bağlam menüsü](../plugins/mapillary.md#map-context-menu) , [Widget](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Harita katmanı](../plugins/panoramax.md#map-layer) |
 |[Harici Sensörler](#external-sensors) | [Widget](../plugins/external-sensors.md#widgets) |
 |[Araç Metrikleri](#vehicle-metrics)  | [Özel Ayarlar](../plugins/vehicle-metrics#scanner-settings), [Widget](../plugins/vehicle-metrics#widgets) |
 |[Gökbilim](#astronomy)  | [Ekran](../plugins/astronomy.md#star-map-screen), [Bağlam Menüsü](../plugins/astronomy.md#context-menu) |
@@ -93,7 +94,7 @@ OsmAnd Eklentileri şu Özellik gruplarını artırabilir: **Katmanlar**, **Widg
 
 ### Eklenti Ayarları {#plugin-settings}
 
-:::caution NOTE
+:::caution NOT
 Yalnızca OsmAnd geliştirme eklentisi ve OSM düzenleme eklentisi tüm profillerin ayarlarını değiştirir. Kalan eklentiler her profil için ayrı ayrı yapılandırılır.  
 :::
 
@@ -106,7 +107,7 @@ Yalnızca OsmAnd geliştirme eklentisi ve OSM düzenleme eklentisi tüm profille
 
 <TabItem value="android" label="Android">
 
-![Ayarlar eklentisi Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Ayarlar eklentisi Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Ayarlar eklentisi Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Ayarlar eklentisi Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -126,7 +127,7 @@ Aşağıdaki eklentiler kendi ayarlarını sağlar:
 |:------------|:-------|
 | [Gezi kaydı](#trip-recording) | Gezi kaydı [çalışma modlarını](../plugins/trip-recording.md#required-setup-parameters) yapılandırın |
 | [Hava Durumu](#weather) | Hava olaylarını görüntülemek için ölçü birimlerini yapılandırın |
-|[Ses/video notları](#audiovideo-notes) 🤖  | [Video formatını, ne kadar süreyle saklanacağını vb.](../plugins/audio-video-notes.md#plugin-settings) seçin |
+|[Ortam](#media) 🤖  | [Video formatını, ne kadar süreyle saklanacağını vb.](../plugins/audio-video-notes.md#plugin-settings) seçin |
 |[OpenStreetMap düzenleme](#openstreetmap-editing)| Kullanıcı [girişini](../plugins/osm-editing.md#settings) belirtin  |
 |  [Harici Sensörler](#external-sensors) 🤖  | Harici cihaza bağlanın [Ayarlar](../plugins/external-sensors.md#required-setup-parameters) |
 |  [Erişilebilirlik](#accessibility) 🤖  | [Ayarlar](../plugins/accessibility.md#plugin-settings) OsmAnd içinde Erişilebilirlik [Android özelliklerini](https://www.android.com/accessibility/) kullanmanıza olanak tanır. |
@@ -170,9 +171,9 @@ Deniz haritası görünümü, su üzerinde gezinmenize, popüler trafik rotalar�
 
 Kayak Haritası Görünümü, kış renklerini ve yokuş aşağı veya kros pistlerini, ayrıca teleferikleri, telesiyejleri, yakındaki tesisleri ve hizmetleri gösterir; bu, rekreasyon alanları, kayak merkezleri ve arazi parkları gibi destinasyonlarda gezinmek için kullanışlıdır.
 
-### [Ses/Video Notları](./audio-video-notes.md) {#audiovideo-notes}
+### [Ortam](./audio-video-notes.md) {#media}
 
-Gelecekteki referans için ses/video notları oluşturun, örneğin bir olayı, sahneyi veya etkileşimi hatırlamak için. Oluşturulan ses/video notları *Yerlerim*'den ve harita üzerinde coğrafi konuma bağlı kullanıcı yapımı hikayelerin ve düşüncelerin ayrı bir katmanı olarak mevcuttur. Yalnızca Android için.  
+Gelecekteki referans için ses, video ve fotoğraf notları oluşturun, örneğin bir olayı, sahneyi veya etkileşimi hatırlamak için. Oluşturulan notlar *Yerlerim*'deki [Ortam sekmesinden](../personal/myplaces.md#media) ve harita üzerinde coğrafi konuma bağlı kullanıcı yapımı hikayelerin ve düşüncelerin ayrı bir katmanı olarak mevcuttur. Yalnızca Android için.  
 
 ### [Park Konumu](./parking.md) {#parking-position}
 
@@ -185,6 +186,10 @@ OpenStreetMap düzenleme eklentisi, dünyanın kapsamlı bir haritasını oluşt
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 [Mapillary](https://www.mapillary.com/) tarafından sağlanan rotalarınızın veya ilgi çekici yerlerinizin sokak düzeyindeki görünümlerini görün (internet bağlantısı gereklidir).  
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Açık lisanslı görüntülerden oluşan federe bir platform olan [Panoramax](https://panoramax.xyz/) üzerindeki sokak düzeyinde fotoğrafları keşfedin ve nerelerde zaten fotoğraf çekildiğini görün (internet bağlantısı gereklidir).  
 
 ### [Harici Sensörler](./external-sensors.md) {#external-sensors}
 
@@ -217,3 +222,8 @@ AIS konumlarını ve çevredeki gemiler hakkındaki bilgileri görüntüleyin. A
 ## [Özel Eklenti Oluşturma](./custom.md) {#create-a-custom-plugin}
 
 *Özel Paket* makalesini takip ederek kendi eklentinizi oluşturabilirsiniz.
+
+
+_______
+
+

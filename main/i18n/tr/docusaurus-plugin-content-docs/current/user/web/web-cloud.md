@@ -1,5 +1,5 @@
 ---
-source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
+source-hash: d42f7501a0b6bab8d26355d55d1445bb8085360cd004088dfb22a56389cce3b0
 sidebar_position: 2
 sidebar_label:  Hesap
 title: OsmAnd Hesabı
@@ -41,7 +41,7 @@ Kod doğrulandıktan sonra web hesabınız oluşturulur ve otomatik olarak oturu
 
 ### Giriş Yap {#login}
 
-Zaten bir OsmAnd hesabınız varsa, aynı e-posta ve parola ile [**OsmAnd Harita Portalı**](https://osmand.net/map) adresinde oturum açabilirsiniz. **Hesap menüsüne** gidin ve **Giriş Yap** seçeneğini seçin. Açılan diyaloğa OsmAnd hesabınıza bağlı e-posta adresini girin, parolanızı yazın ve **Devam Et**'i seçin. Başarılı bir girişten sonra OsmAnd Hesap paneli açılır ve verileriniz, satın alımlarınız ve ayarlarınızla çalışabilirsiniz.
+Zaten bir OsmAnd hesabınız varsa, aynı e-posta ve parola ile [**OsmAnd Harita Portalı**](https://osmand.net/map) adresinde oturum açabilirsiniz. **Hesap menüsüne** gidin ve **Giriş yap** seçeneğini seçin. Açılan diyaloğa OsmAnd hesabınıza bağlı e-posta adresini girin, parolanızı yazın ve **Devam Et**'i seçin. Başarılı bir girişten sonra OsmAnd Hesap paneli açılır ve verileriniz, satın alımlarınız ve ayarlarınızla çalışabilirsiniz.
 
 
 ## Hesabı Yönetme {#managing-account}
@@ -79,6 +79,8 @@ Burada e-postanıza bağlı tüm satın alımların bir listesini görebilirsini
 - Tek seferlik ürünler (ör. Maps+ veya özel sürümler).
 - Aylık veya yıllık yenilenen abonelikler.
 
+Artık geçerli olmayan tek seferlik ürünler (örneğin iade edilen satın alımlar) ve süresi bir aydan uzun süre önce dolan abonelikler listede gösterilmez.
+
 Liste her öğe için şunları gösterir:
 - Ürün adı ve simgesi.
 - Tür – aylık abonelik, yıllık abonelik veya tek seferlik ödeme.
@@ -100,7 +102,7 @@ Bulut Senkronizasyonu, [Web Harita Portalı](https://osmand.net/map/)'nda OsmAnd
 Bu öğeler web sitesinde oturum açtıktan hemen sonra menüde görünür hale gelir. Bu bilgileri güncellemek için mobil uygulamada [Şimdi Senkronize Et](https://osmand.net/docs/user/personal/osmand-cloud#last-sync) eylemini kullanarak verilerinizi cihazlarınızdan senkronize etmeniz gerekir.
 
 Bulut Senkronizasyonu kullanılabilirliği hesap türünüze bağlıdır:
-- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – [Favorileri](../web/web-favorites.md) senkronize eder ve web'de gösterir.
+- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – [Favorileri](../web/web-favorites.md) senkronize eder ve web'de gösterir. Geçmiş, işaretçiler, seyahat planı grupları (Android) ve Hızlı eylemler dahil diğer [desteklenen veri türlerinin](../personal/osmand-cloud.md#osmand-start) yedekleri [Verilerim](#my-data) üzerinden indirilebilir.
 - OsmAnd Pro – [Parkurları](../web/web-tracks.md), Favorileri ve [Yedekleri](#my-data) senkronize eder ve bulut verilerine tam web erişimini açar.
 
 ![Web parkuru](@site/static/img/web/web_track_start.png) ![Web parkuru](@site/static/img/web/web_track_pro.png)
@@ -111,13 +113,13 @@ Oturum açtığınızda, OsmAnd Cloud bölümü Menü → Ayarlar'da görünür 
 
 **Değişiklikler** seçeneği, OsmAnd Cloud hesabınızda depolanan dosyaların kronolojik bir listesini gösterir. Öğeler aya göre gruplandırılır ve dosya adı, değişiklik türü (örneğin, eklendi, değiştirildi veya silindi), son güncelleme zamanı ve oluşturan cihazı içerir. Her giriş için üç nokta menüsünü açabilir ve seçili dosyayı bilgisayarınıza kaydetmek için *İndir*'i veya *Sil*'i seçebilirsiniz.
 
-**Çöp Kutusu** seçeneği, OsmAnd Cloud'dan silinen dosyaları içerir. Liste de aya göre gruplandırılır ve her dosyanın ne zaman kaldırıldığını ve hangi cihazdan kaldırıldığını gösterir. Bir dosyanın yanındaki üç nokta menüsünü kullanarak bir kopyayı *İndir*', *Çöp kutusundan Geri Yükle* (dosyayı OsmAnd Cloud'a geri döndürerek verilerinize tekrar erişilebilir hale getirin) veya *Hemen Sil*'i seçerek kalıcı olarak kaldırabilirsiniz. Bu, kazara veri kaybını önlerken, bir dosyanın artık gerekmediğinden emin olduğunuzda bulut depolama alanını boşaltmanıza olanak tanır. Ayrıca, Çöp Kutusu panel başlığındaki Çöp Kutusu simgesine tıklayarak tüm silinen öğeleri bir kerede temizleyebilirsiniz. Bu, **Çöp kutusunu boşalt** diyaloğunu açar; burada silmeyi onaylayarak Çöp Kutusu'ndeki tüm dosyaları kalıcı olarak kaldırırsınız.
+**Çöp Kutusu** seçeneği, OsmAnd Cloud'dan silinen dosyaları içerir. Liste de aya göre gruplandırılır ve her dosyanın ne zaman kaldırıldığını ve hangi cihazdan kaldırıldığını gösterir. Bir dosyanın yanındaki üç nokta menüsünü kullanarak bir kopyayı *İndir*, *Çöp kutusundan Geri Yükle* (dosyayı OsmAnd Cloud'a geri döndürerek verilerinize tekrar erişilebilir hale getirin) veya *Hemen Sil*'i seçerek kalıcı olarak kaldırabilirsiniz. Bu, kazara veri kaybını önlerken, bir dosyanın artık gerekmediğinden emin olduğunuzda bulut depolama alanını boşaltmanıza olanak tanır. Ayrıca, Çöp Kutusu panel başlığındaki Çöp Kutusu simgesine tıklayarak tüm silinen öğeleri bir kerede temizleyebilirsiniz. Bu, **Çöp kutusunu boşalt** diyaloğunu açar; burada silmeyi onaylayarak Çöp Kutusu'ndaki tüm dosyaları kalıcı olarak kaldırırsınız.
 
 ![Web bulutu](@site/static/img/web/web_changes.png) ![Web bulutu](@site/static/img/web/web_trash.png)
 
-### Bağlı Uygulamalar {#connected-apps}
+### Bağlı Uygulamalar — Garmin Connect {#connected-apps}
 
-**Bağlı Uygulamalar** bölümü, harici hizmetleri OsmAnd hesabınıza bağlamanıza olanak tanır. Şu anda [Garmin Connect™](https://connect.garmin.com/app/) entegrasyonunu destekler ve Garmin aktivitelerinin otomatik senkronizasyonunu sağlar. Açmak için şuraya gidin: *OsmAnd Web Harita → Hesap → Bağlı uygulamalar*.
+**Bağlı Uygulamalar** bölümü, harici hizmetleri OsmAnd hesabınıza bağlamanıza olanak tanır. [Garmin Connect™](https://connect.garmin.com/app/) entegrasyonu, Garmin aktivitelerinin otomatik senkronizasyonunu sağlar. Açmak için şuraya gidin: *OsmAnd Web Harita → Hesap → Bağlı uygulamalar*.
 
 Garmin Connect entegrasyonu yalnızca [OsmAnd Pro](https://osmand.net/docs/user/purchases/) kullanıcıları için kullanılabilir. Etkin bir Pro aboneliğiniz yoksa, Garmin Connect öğesini seçmek Fiyatlandırma sayfasını açar.
 
@@ -125,14 +127,45 @@ Garmin Connect™ hesabınızı bağlamak için **Bağla**'ya tıklayın. Garmin
 
 Bağlantıdan sonra OsmAnd, [Parkurlar bölümünde](./web-tracks.md) özel bir Garmin Connect klasörü oluşturur ve etkinlikleri otomatik olarak içe aktarmaya başlar. Garmin Connect™'te kaydedilen yeni etkinlikler, manuel içe aktarma olmadan bu klasöre eklenir. Klasör ayrıca [OsmAnd Cloud](../personal/osmand-cloud.md) etkinleştirildiğinde OsmAnd mobil uygulamalarıyla senkronize edilir.
 
-Garmin Connect menüsü iki bölüm içerir: **Verilerim** ve **Ayarlar**. Verilerim'de senkronize edilmiş etkinlik sayısını görüntüleyebilir, son alınan etkinliği açabilir veya **Garmin Connect™ üzerinde görüntüle** düğmesini kullanarak Garmin Connect™ Etkinlikler sayfasını açabilirsiniz. Ayarlar'da, Etkinlikleri senkronize et seçeneğini kullanarak hangi etkinlik türlerinin senkronize edilmesi gerektiğini yapılandırabilirsiniz.
+Garmin Connect menüsü iki bölüm içerir: **Verilerim** ve **Ayarlar**. Verilerim'de senkronize edilmiş etkinlik sayısını görüntüleyebilir, son alınan etkinliği açabilir veya **Garmin Connect™ üzerinde görüntüle** düğmesini kullanarak Garmin Connect™ Etkinlikler sayfasını açabilirsiniz. Ayarlar'da, Senkronize edilecek etkinlikler seçeneğini kullanarak hangi etkinlik türlerinin senkronize edilmesi gerektiğini yapılandırabilirsiniz.
 
-Etkinlikler, Bisiklet, Yürüyüş ve Koşu, Su Sporları ve Kış ve Diğer Sporlar gibi kategorilere ayrılır. Bireysel etkinlik türleri etkinleştirilebilir veya devre dışı bırakılabilir. Varsayılan olarak, bağlantıdan sonra tüm desteklenen etkinlik türleri seçilir.
+Etkinlikler, Bisiklet, Yürüyüş & Koşu, Su Sporları ve Kış & Diğer Sporlar gibi kategorilere ayrılır. Bireysel etkinlik türleri etkinleştirilebilir veya devre dışı bırakılabilir. Varsayılan olarak, bağlantıdan sonra tüm desteklenen etkinlik türleri seçilir.
 
 Garmin Connect™ hesabınızın bağlantısını kesmek için *Ayarlar → Bağlantıyı kes* bölümüne gidin ve işlemi onaylayın. Önceden içe aktarılan parkurlar Garmin Connect klasöründe kalır, ancak yeni etkinlikler artık senkronize edilmez.
 
-![Garmin Connect](@site/static/img/web/garmin_connect_new.png) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
 
+
+### Bağlı Uygulamalar — Yapay Zeka Asistanları {#ai-assistants}
+
+Claude gibi yapay zeka asistanları, isteğiniz üzerine OsmAnd Cloud verilerinizle çalışabilir. Örneğin bir asistan bir favoriyi bulabilir, kaydedilmiş bir parkuru analiz edebilir, noktalar arasında rota oluşturabilir veya OsmAnd Cloud'a yeni bir parkur kaydedebilir. Asistan OsmAnd parolanızı hiçbir zaman almaz.
+
+Yapay zeka asistanları yalnızca [OsmAnd Pro](https://osmand.net/docs/user/purchases/) kullanıcıları için kullanılabilir. Etkin bir Pro aboneliğiniz yoksa, **Yapay zeka asistanları** öğesi Pro düğmesini gösterir.
+
+Erişim varsayılan olarak kapalıdır. İzin vermek için *OsmAnd Web Harita → Hesap → Bağlı uygulamalar* yolunu izleyin ve **Yapay zeka asistanları** anahtarını açın.
+
+Bir asistanı bağlamak için:
+
+1. Asistanda, `https://osmand.net/mcp` sunucu URL'sine sahip özel bir bağlayıcı ekleyin.
+2. Asistan OsmAnd sayfasını açtığında OsmAnd hesabınızda oturum açın.
+3. İzin sayfasında her veri grubu için **Görüntüleme** veya **Düzenle** seçeneğini belirleyin ve erişimi onaylayın. Düzenle izni Görüntüleme iznini de kapsar ve başlangıçta her zaman kapalıdır.
+
+Veri grupları:
+
+- **Hesap** — e-posta ve OsmAnd Pro durumu (yalnızca görüntüleme).
+- **Favoriler** — kayıtlı yerler ve grupları.
+- **Parkurlar** — GPX parkurları ve parkur klasörleri.
+- **Harita işaretçileri** — işaretçiler ve seyahat planları.
+- **OSM düzenlemeleri** — OpenStreetMap düzenlemeleriniz ve notlarınız.
+- **Geçmiş** — arama ve navigasyon geçmişi.
+- **Ayarlar** — profiller, eklentiler, hızlı eylemler, harita kaynakları.
+- **Diğer dosyalar** — harita stilleri, rota dosyaları, medya notları, haritalar.
+
+Bir asistanın kaydettiği parkurlar ve diğer dosyalar OsmAnd Cloud'da görünür ve OsmAnd mobil uygulamalarıyla senkronize edilir.
+
+Bağlı asistanlar, **Yapay zeka asistanları** anahtarının altında izinlerinin özetiyle birlikte listelenir. **İzinler** iletişim kutusunu açmak için bir asistan seçin; burada her grup için Görüntüleme ve Düzenle izinlerini değiştirip **Kaydet**'i seçebilirsiniz. Değişiklikler asistanın bir sonraki isteğinde geçerli olur. Bir asistanın erişimini kaldırmak için **Bağlantıyı kes**'i seçin. **Yapay zeka asistanları** anahtarını kapatmak tüm asistanların bağlantısını keser.
+
+![Yapay zeka asistanları izinleri](@site/static/img/web/ai_assistants_permissions.webp)
 
 ## Sorun Giderme {#troubleshooting}
 
@@ -157,7 +190,7 @@ E-postayı değiştir diyaloğu görünür. Mevcut e-posta adresine bir doğrula
 
 OsmAnd Hesap paneli, mevcut web oturumunu sonlandırmak ve hesabı kalıcı olarak kaldırmak için kontroller içerir.
 
-Çıkış yapmak için, OsmAnd Hesap'ı açın ve panelin sağ üst köşindeki **Çıkış Yap** düğmesini kullanın (kareyi terk eden ok simgesi). Çıkış Yap'ı seçmek, hesap panelini kapatır ve web sitesindeki aktif oturumu sonlandırır.
+Çıkış yapmak için, OsmAnd Hesap'ı açın ve panelin sağ üst köşesindeki **Çıkış Yap** düğmesini kullanın (kareyi terk eden ok simgesi). Çıkış Yap'ı seçmek, hesap panelini kapatır ve web sitesindeki aktif oturumu sonlandırır.
 
 Hesabı silmek için, OsmAnd Hesap panelinin en altında **Hesabı sil**'i seçin. *“Bunu yapmak istediğinizden emin misiniz?”* mesajı ve tüm verilerin ve hesap detaylarının OsmAnd Cloud'dan kaldırılacağı, ikincil cihazların ücretli özelliklere erişimi kaybedeceği kısa bir açıklamayla bir onay diyaloğu görünür. Hesap e-posta adresine bir doğrulama kodu gönderilir. Hesabınızın e-posta adresini **E-posta adresiniz** alanına girin. Alan boşsa veya adres giriş yaptığınız hesapla eşleşmiyorsa, alanın altında bir hata görünür ve hiçbir şey gönderilmez. Kodu **E-postadaki kod** alanına girin. Kod yanlışsa, bu alanın altında bir hata görünür. İşlemi tamamlamak için **HESABI SİL**'i seçin. Bu işlem kalıcıdır ve geri alınamaz.
 

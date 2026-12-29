@@ -18,8 +18,8 @@ Yardımınız için teşekkür ederiz!
 
 #### S1: Hangi dizeleri çevirmeliyim? {#q1-which-strings-should-i-translate}
 Weblate aracı kendini açıklayıcıdır. Sadece dosyaları doğrudan düzenlemeye çalışırsanız:
-* `strings.xml` dosyasında, dizeler `<string name="shared_string_save_as_gpx">GPX parkuru olarak kaydet</string>` şeklinde görünür. Yalnızca `Rotayı GPX parkuru olarak kaydet` kısmını çevirin.
-* `swing_messages.properties` dosyasında, dizeler `IndexCreator.INDEX_CITIES=Şehirler indeksleniyor...` şeklinde görünür. Yalnızca sağ kısmı `Şehirler indeksleniyor...` çevirin.
+* `strings.xml` dosyasında, dizeler `<string name="shared_string_save_as_gpx">Save as GPX track</string>` şeklinde görünür. Yalnızca `Save route as GPX track` kısmını çevirin.
+* `swing_messages.properties` dosyasında, dizeler `IndexCreator.INDEX_CITIES=Indexing cities...` şeklinde görünür. Yalnızca sağ kısmı `Indexing cities...` çevirin.
 
 #### S2: Weblate veya github'da oluşturmak istemiyorum, dosyayı size gönderebilir miyim? {#q2-i-dont-want-to-create-in-weblate-or-github-can-i-simply-post-you-the-file}
 Evet, dosyayı e-posta ile gönderebilirsiniz, ancak lütfen tercih edilen yolları deneyin, kolaydır.

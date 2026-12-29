@@ -1,5 +1,5 @@
 ---
-source-hash: a0e664d9019f9bb0ffdaf6b9ff9e93af1d9adfce16dee1876bc0696803ea64e7
+source-hash: 29ca47c0ccbaec7eec527d0e7bf1352685a825a985d82026501a94b92bfb66d2
 sidebar_position: 1
 title: Rota Hazırlığı
 ---
@@ -434,7 +434,7 @@ Bir navigasyon rotası oluşturulduğunda, **<Translate android="true" ids="simu
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_navigation,shared_string_settings,simulate_navigation"/>  →*  &#x2699
+Şuraya gidin: *<Translate android="true" ids="shared_string_navigation,shared_string_settings,simulate_navigation"/>  →*  &#x2699
 
 ![Simüle navigasyon Android](@site/static/img/navigation/route/simulate_navigation_andr_2.png)
 
@@ -442,7 +442,7 @@ Bir navigasyon rotası oluşturulduğunda, **<Translate android="true" ids="simu
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate android="true" ids="shared_string_navigation,shared_string_settings,simulate_navigation"/>  →*  &#x2699
+Şuraya gidin: *<Translate android="true" ids="shared_string_navigation,shared_string_settings,simulate_navigation"/>  →*  &#x2699
 
 ![Simüle navigasyon ios](@site/static/img/navigation/route/simulate_navigation_ios_2.png)
 
@@ -465,18 +465,20 @@ Bir navigasyon rotası oluşturulduğunda, **<Translate android="true" ids="simu
 
 <TabItem value="android" label="Android">
 
-![Message no maps when building navigation Android 5](@site/static/img/navigation/route/navigation_by_route_no_maps_5.webp) ![Message no maps when building navigation Android 5](@site/static/img/navigation/route/navigation_by_route_outdates_maps.webp)
+![Navigasyon oluşturulurken harita yok mesajı Android 5](@site/static/img/navigation/route/navigation_by_route_no_maps_5.webp) ![Navigasyon oluşturulurken harita yok mesajı Android 5](@site/static/img/navigation/route/navigation_by_route_outdates_maps.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Message no maps when building navigation iOS](@site/static/img/navigation/route/navigation_by_route_no_maps_1_ios_new.png)
+![Navigasyon oluşturulurken harita yok mesajı iOS](@site/static/img/navigation/route/navigation_by_route_no_maps_1_ios_new.png)
 </TabItem>
 
 </Tabs>
 
 Bir rota oluşturmak için tüm **gerekli haritaların** indirilmiş ve aynı yayın tarihine sahip olması gerekir. Android'de, gerekli haritaların farklı yayın tarihleri varsa, OsmAnd [Rota hesaplama yöntemi](../routing/car-based-routing.md#route-parameters---car) *Otomatik* olarak ayarlandığında Standart rotalamaya geçebilir.
+
+Bu tür haritalardan yine de hızlı bir rota oluşturulursa, rota eksik olabilir ve hedefe ulaşmadan bitebilir. Bu durumda Android için OsmAnd, güncellenmesi gereken haritaların adlarını içeren bir mesaj gösterir. Bu haritaları *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>* bölümünden güncelleyin, ardından rotayı yeniden oluşturun.
 
 Lütfen unutmayın, bazı durumlarda eksik haritalar mesajının rota hazırlık menüsünde gizlenebileceğini unutmayın. Navigasyon menüsünü yukarı çekerseniz, rotanızın neden hesaplanamadığına dair olası nedenleri göreceksiniz.
 

@@ -1,5 +1,5 @@
 ---
-source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
+source-hash: a6cd3dbcbd312d43d13d99d876349a26864ac70f12cc789f0364cfba67d67459
 sidebar_position: 3
 title: Harita Bağlam Menüsü
 ---
@@ -153,7 +153,7 @@ Ek olarak, panel [OpenStreetMap Detaylarını](https://wiki.openstreetmap.org/wi
 
 - [Web sitesi](https://wiki.openstreetmap.org/wiki/Key:website)
 - [Telefon numarası](https://wiki.openstreetmap.org/wiki/Key:contact) — [ülke kodu](https://wiki.openstreetmap.org/wiki/Key:phone) içeren numaralar daha kolay okunsun diye rakam gruplarına ayrılır, örneğin `+33 6 12 34 56 78`. Bir numarayı aradığınızda veya kopyaladığınızda OsmAnd, [OpenStreetMap](https://www.openstreetmap.org/)'te saklanan değeri kullanır.
-- [Çalışma saatleri](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — uygulama dilinde görüntülenir; haftanın günlerini, ayları, resmi tatilleri ve okul tatillerini içerir. Yerin çalışmadığı günler *kapalı* olarak işaretlenir. OpenStreetMap çalışma saatlerinin en son doğrulandığı tarihi içeriyorsa ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), genişletmek için satıra dokunun. *<Translate android="true" ids="poi_check_date"/>*, saatlerin altında uygulama dilinin kısa tarih biçiminde gösterilir.
+- [Çalışma saatleri](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — uygulama dilinde görüntülenir; haftanın günlerini, ayları, resmi tatilleri ve okul tatillerini içerir. Yerin çalışmadığı günler *kapalı* olarak işaretlenir. OpenStreetMap çalışma saatlerinin en son doğrulandığı tarihi içeriyorsa ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), genişletmek için satıra dokunun. *<Translate android="true" ids="poi_check_date"/>*, saatlerin altında uygulama dilinin (Android) veya cihazın bölge ayarlarının (iOS) kısa tarih biçiminde gösterilir.
 - **<Translate android="true" ids="poi_xmas_opening_hours"/>** — Noel pazarı gibi bir Noel etkinliğinin çalışma saatleri; etkinlik dönemi bir sonraki satırda gösterilir. Saatler tam olarak tanınamazsa, OpenStreetMap'te saklandığı şekliyle gösterilir. Bu saatler yerin açık veya kapalı durumunu etkilemez.
 - [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — nesnenin verilerinin OpenStreetMap'te en son doğrulandığı tarih.
 - [Ücret](https://wiki.openstreetmap.org/wiki/Key:fee)
@@ -186,7 +186,7 @@ Yukarıda listelenen alanların ötesinde, OsmAnd ayrıca OpenStreetMap'ten alı
 
 Bu bölüm, [Wikipedia makalesinden](../plugins/wikipedia.md#wikipedia-article), [Favori](../personal/favorites.md) veya Yol Noktası açıklamasından bir açıklama bölümü içerir, dokunarak tam açıklamayı açabilirsiniz.
 
-Seçilen yerin bir Wikipedia makalesi varsa, bu bölümde kısa bir önizleme gösterilir. Tam makale çevrimdışı olarak mevcut değilse, *Wikipedia'da Oku* düğmesi görünür. Buna dokunmak, kullanıcının erişimine bağlı olarak seçenekler içeren bir iletişim kutusunu açar: satın alınmış plana sahip kullanıcılar bölgesel Wikipedia verilerini indirebilir veya makaleyi tarayıcıda açabilir, ücretsiz kullanıcılar ise makaleyi çevrimiçi açabilir veya çevrimdışı erişim sunan ekrana geçebilir.
+Seçilen yerin bir Wikipedia makalesi varsa, bu bölümde kısa bir önizleme gösterilir. Tam makale çevrimdışı olarak mevcut değilse, *Wikipedia'da Oku* düğmesi görünür. Buna dokunmak, kullanıcının erişimine bağlı olarak seçenekler içeren bir iletişim kutusunu açar: satın alınmış plana sahip kullanıcılar bölgesel Wikipedia verilerini indirebilir veya makaleyi tarayıcıda açabilir, ücretsiz kullanıcılar ise makaleyi çevrimiçi açabilir veya çevrimdışı erişim sunan ekrana geçebilir. Android'de yerin OpenStreetMap'te kendi açıklaması da varsa, bu açıklama Wikipedia makalesinin altında gösterilir. Kısa bir açıklama tam olarak gösterilir ve *<Translate android="true" ids="context_menu_read_full"/>* düğmesi yalnızca metin sığmadığında görünür. Metnini kopyalamak için açıklamaya uzun dokunun.
 
 
 
@@ -410,7 +410,7 @@ OpenStreetMap bağlantısı, hakkında tam bilgi bulabileceğiniz OpenStreetMap 
 
 </Tabs>
 
-Harita üzerinde Popüler bir Yere dokunduğunuzda, *İÇN bağlam menüsündeki* **Çevrimiçi Fotoğraflar** bölümü, [Wikipedia](https://www.wikipedia.org/) ve [Wikimedia Commons](https://www.wikimedia.org/) kaynaklı görüntü önizlemelerini görüntüler. Bir İÇN'ye OpenStreetMap'te bir [Mapillary](../plugins/mapillary.md) görüntüsü bağlıysa (`mapillary` etiketi), bu görüntü **Çevrimiçi Fotoğraflar** bölümünde ilk sırada gösterilir. Mapillary eklentisinin etkinleştirilmesi gerekmez.
+Harita üzerinde Popüler bir Yere dokunduğunuzda, *İÇN bağlam menüsündeki* **Çevrimiçi Fotoğraflar** bölümü, [Wikipedia](https://www.wikipedia.org/) ve [Wikimedia Commons](https://www.wikimedia.org/) kaynaklı görüntü önizlemelerini görüntüler. Bir İÇN'ye OpenStreetMap'te bir [Mapillary](../plugins/mapillary.md) görüntüsü bağlıysa (`mapillary` etiketi), bu görüntü **Çevrimiçi Fotoğraflar** bölümünde ilk sırada gösterilir. Mapillary eklentisinin etkinleştirilmesi gerekmez. Android'de [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) etiketiyle bağlanan fotoğraflar, Wikimedia fotoğraflarından önce olmak üzere sırada onu takip eder. [Panoramax eklentisinin](../plugins/panoramax.md) de etkinleştirilmesi gerekmez.
 
 Bir fotoğrafa dokunmak, şunları yapabileceğiniz **Galeri** görünümünü açar:
 
@@ -447,10 +447,14 @@ Mapillary görüntüleri, çekildikleri yol veya patika ile hizalanmış yönlü
 
 Şunları yapabilirsiniz:
 
-- Mapillary'nin görüntüleyicisini açmak ve yakındaki sokak seviyesi görüntülerine göz atmak için **Keşfet** düğmesini kullanın.
+- Mapillary'nin görüntüleyicisini açmak ve yakındaki sokak seviyesi görüntülerine göz atmak için **Gezin** düğmesini kullanın.
 - Mapillary platformuna kendi fotoğraflarınızı katkıda bulunmak için **Fotoğraf Ekle** düğmesine dokunun.
 
 > *Bu özelliği nasıl etkinleştireceğinizi ve kullanacağınızı [Mapillary eklenti kılavuzunda](../plugins/mapillary.md) daha fazla bilgi edinin.*
+
+Android'de, açık lisanslı bir fotoğraf platformu olan [Panoramax](https://panoramax.xyz/) sokak düzeyinde görüntülerini de görüntüleyebilirsiniz. Fotoğraf dizileri haritada ayrı bir katman olarak görünür ve bir fotoğraf noktasına dokunmak fotoğrafı haritanın üzerinde açar.
+
+> *Daha fazla bilgi için [Panoramax eklenti kılavuzuna](../plugins/panoramax.md) bakın.*
 
 
 ### * Ses/Video Notu {#-audiovideo-note}
@@ -894,16 +898,16 @@ Nesnenin bağlam menüsü aracılığıyla OpenStreetMap Notlarını [yorumlayab
 <InfoAndroidOnly />
 
 :::note
-Ses/video notları kaydetmek için OsmAnd [**Ses/Video Notları eklentisini**](../plugins/audio-video-notes.md) etkinleştirin.
+Ses/video notları kaydetmek için OsmAnd [**Ortam eklentisini**](../plugins/audio-video-notes.md) etkinleştirin.
 :::
 
 ![Eylem Ses-Video Android](@site/static/img/map/action_av_note_android.png)
 
 Harita üzerinde seçilen bir noktada bir medya notu kaydeder veya çeker.
 
-- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - seçilen noktada bir [sesli not](../map/point-layers-on-map.md#-audio--video-points-android) oluşturur (ses simgesiyle kaplama üzerinde yeni bir nokta oluşturur).
-- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - seçilen noktada bir [video notu](../map/point-layers-on-map.md#-audio--video-points-android) oluşturur (video simgesiyle kaplama üzerinde yeni bir nokta oluşturur).
-- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - harita üzerinde bir [fotoğraf noktası](../map/point-layers-on-map.md#-audio--video-points-android) oluşturur.
+- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - seçilen noktada bir [sesli not](../map/point-layers-on-map.md#-media-points-android) oluşturur (ses simgesiyle kaplama üzerinde yeni bir nokta oluşturur).
+- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - seçilen noktada bir [video notu](../map/point-layers-on-map.md#-media-points-android) oluşturur (video simgesiyle kaplama üzerinde yeni bir nokta oluşturur).
+- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - harita üzerinde bir [fotoğraf noktası](../map/point-layers-on-map.md#-media-points-android) oluşturur.
 
 
 ## Özelleştir {#customize}

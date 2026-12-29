@@ -21,7 +21,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 OsmAnd Web Haritası'ndaki Hava Durumu özelliği, mevcut hava koşullarını ve tahmin verilerini doğrudan harita üzerinde görüntüler. Birden fazla tahmin kaynağından hava bilgilerine erişim sağlar, zaman ayarlamasını destekler ve sıcaklık, rüzgar, basınç, bulut örtüsü ve yağış gibi hava durumu katmanlarını görüntülemeye olanak tanır.
 
-Hava durumu verileri oturum açmadan kullanılabilir. Hava Durumu görünümü, harita arayüzünden doğrudan açılabilir; menü panelindeki şemsiye simgesine tıklayarak veya haritaya sağ tıklayıp bağlam menüsünden Open weather'ı seçerek.
+Hava durumu verileri oturum açmadan kullanılabilir. Hava Durumu görünümü, harita arayüzünden doğrudan açılabilir; menü panelindeki şemsiye simgesine tıklayarak veya haritaya sağ tıklayıp bağlam menüsünden *Hava durumunu aç* seçeneğini seçerek.
 
 
 ## Veri Kaynağı {#data-source}

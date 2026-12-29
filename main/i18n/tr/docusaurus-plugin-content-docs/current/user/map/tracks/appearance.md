@@ -1,5 +1,5 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
 title:  İz Görünümü
 ---
@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Genel Bakış {#overview}
 
-**İz Görünümü** özelliği, kullanıcıların izlerin haritada nasıl görüntülendiğini özelleştirmesine olanak tanır. Buna renk, genişlik, yön göstergeleri ve diğer görsel öğelerin ayarlanması dahildir. İz görünümünü özelleştirmek, birden fazla izi ayırt etmeye, belirli rotaları vurgulamaya ve harita okunabilirliğini iyileştirmeye yardımcı olur.
+**İz Görünümü** özelliği, kullanıcıların izlerin haritada nasıl görüntülendiğini özelleştirmesine olanak tanır. Buna renk, genişlik, çizgi stili (yalnızca Android), yön göstergeleri ve diğer görsel öğelerin ayarlanması dahildir. İz görünümünü özelleştirmek, birden fazla izi ayırt etmeye, belirli rotaları vurgulamaya ve harita okunabilirliğini iyileştirmeye yardımcı olur.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -51,7 +51,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### Renk {#color}
 
-:::tip purchases
+:::tip satın almalar
 Bazı ayarları yalnızca *OsmAnd Pro* ile kullanabilirsiniz. <a href="https://osmand.net/docs/user/purchases/android#free-and-paid-features">Android</a> ve <a href="https://osmand.net/docs/user/purchases/ios#free-and-paid-features">iOS</a> Ücretsiz ve Ücretli özellikler.
 :::
 
@@ -101,7 +101,7 @@ Tüm renkler ekranındaki + düğmesine dokunun. İki tür palet mevcuttur:
 - **<Translate android="true" ids="gradient_range_type_relative"/>** — renkler izin minimum, ortalama ve maksimum değerlerine göre otomatik olarak ölçeklenir.
 - **<Translate android="true" ids="gradient_range_type_fixed"/>** — renkler belirli mutlak sayılara atanır (örneğin, 50 km/s). Değerler manuel olarak düzenlenebilir. Birimler [sistem ayarlarını](../../personal/profiles.md#units--formats) takip eder. Renk ölçeği farklı izlere uygulandığında otomatik olarak yeniden ölçeklenmez.
 
-:::info Pro feature
+:::info Pro özelliği
 Özel paletler oluşturmak bir [**OsmAnd Pro**](../../purchases/index.md) ücretli özelliktir <ProFeature />.
 :::
 
@@ -136,6 +136,25 @@ Haritada görünürlüğü artırmak için iz genişliğini ayarlayın.
 - **Özel genişlik**: Bir kaydırıcı kullanarak 1 ila 24 piksel arasında ayarlanabilir.
 
 - **Profile dayalı genişlik**: *Navigasyon ayarları → [Rota Çizgisini Özelleştir](../../navigation/guidance/navigation-settings.md#customize-route-line)* aracılığıyla ayarlanabilir.
+
+
+### Çizgi Stili {#line-style}
+
+<InfoAndroidOnly />
+
+![İz Görünümü Çizgi stili Android](@site/static/img/map/line_style_map.webp) ![İz Görünümü Çizgi stili Android](@site/static/img/map/line_style_andr.webp)  
+
+Çizgi stili, iz çizgisinin haritada nasıl çizileceğini belirler.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — kesintisiz bir çizgi. Varsayılan olarak kullanılır.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — kısa çizgilerden oluşan bir çizgi.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — noktalardan oluşan bir çizgi.
+
+Kısa çizgilerin ve noktaların uzunluğu seçilen iz genişliğine göre ayarlanır. Seçilen çizgi stili GPX dosyasına kaydedilir, böylece iz paylaşıldıktan veya içe aktarıldıktan sonra bu stili korur.
+
+*<Translate android="true" ids="gpx_line_style"/>*, [birden fazla izin görünümünü değiştirirken](#change-appearance-for-multiple-tracks) ve klasörün *<Translate android="true" ids="default_appearance"/>* bölümünde de kullanılabilir.
+
+**Not:** *<Translate android="true" ids="gpx_line_style_dashed"/>* ve *<Translate android="true" ids="gpx_line_style_dotted"/>* yalnızca düz renkli ve [3B İz](#3d-track) görselleştirmesi olmayan bir iz için kullanılabilir. İz verilere göre renklendirildiğinde (örneğin, Hız, Rakım veya Yamaç) veya 3B İz etkinleştirildiğinde, iz kesintisiz bir çizgi olarak çizilir. Düz renge geri döndüğünüzde veya 3B İz'i kapattığınızda, seçilen çizgi stili yeniden uygulanır. *<Translate android="true" ids="gpx_line_style_dashed"/>* veya *<Translate android="true" ids="gpx_line_style_dotted"/>* uygulanırken *Renk* listesinde yalnızca düz renkler kullanılabilir.
 
 
 ### Bölme Aralığı {#split-interval}
@@ -181,7 +200,7 @@ Tüm **iz görünümü ayarlarını** varsayılan değerlerine geri yükler.
 
 ## 3B İz {#3d-track}
 
-:::tip Purchase
+:::tip Satın alma
 3B İz Görselleştirmesi bir [ücretli özelliktir](../../purchases/index.md).  
 :::
 
@@ -252,7 +271,7 @@ Seçenekler şunları içerir: *Üst*, &nbsp;*Alt*, &nbsp;*Üst ve alt*.
 
 <TabItem value="android" label="Android">
 
-![Görünüm Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Görünüm Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Görünüm Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Görünüm Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
@@ -286,6 +305,9 @@ Toplu görünüm özelleştirme seçenekleri:
 - **Renk** – Manuel veya veri tabanlı [renklendirme](#color) uygulayın.
 
 - **Genişlik** – Ön ayarları kullanarak veya manuel olarak [iz çizgisi genişliğini](#width) ayarlayın.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – İzin [çizgi stilini](#line-style) ayarlayın (yalnızca Android).  
+    Durumlar: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Bölme aralığı** – Mesafe / zaman işaretleyicileri için [aralığı ayarlayın](#split-interval).  
     Durumlar: *Değişmemiş*, &nbsp;*Orijinal*, &nbsp;*Seç*: *Zaman* veya *Mesafe*.

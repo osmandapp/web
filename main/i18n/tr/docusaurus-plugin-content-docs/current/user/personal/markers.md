@@ -128,7 +128,7 @@ Geçmiş, devre dışı bırakılmış (geçilmiş) tüm işaretleyicilerin bir 
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_markers_item,shared_string_more_without_dots,appearance_on_the_map"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_markers_item,shared_string_more_without_dots,appearance_on_the_map"/>*
 
 ![haritada_görünüm](@site/static/img/widgets/appearence_on_the_map-01.png) ![haritada_görünüm](@site/static/img/widgets/appearence_on_the_map-02.png)
 
@@ -136,7 +136,7 @@ Geçmiş, devre dışı bırakılmış (geçilmiş) tüm işaretleyicilerin bir 
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,map_markers,appearance_on_map"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,map_markers,appearance_on_map"/>*
 
 ![Harita işaretleyicileri Görünüm iOS](@site/static/img/widgets/map_markers_appearance_ios-01.png) ![Harita işaretleyicileri Görünüm iOS](@site/static/img/widgets/map_markers_appearance_ios-02.png)
 

@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  Profiller (Ayarlar)
 ---
@@ -42,7 +42,7 @@ OsmAnd, sürüş, bisiklet, yürüyüş ve kayak ile tekne gezintisi gibi daha �
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*
 
 ![Profil ayarları iOS](@site/static/img/personal/profiles/profile_settings_ios.png)
 
@@ -82,7 +82,7 @@ Bu bölüm, görünüm, navigasyon seçenekleri, harita gösterimi, ayarlar men�
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile"/>*
 
 ![Favori klasörü işlevleri Android](@site/static/img/personal/profile_settings_free_backup_andr.png)
 
@@ -90,7 +90,7 @@ Bu bölüm, görünüm, navigasyon seçenekleri, harita gösterimi, ayarlar men�
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*
 
 ![Favori işlemleri iOS](@site/static/img/personal/profile_settings_free_backup_ios.png)
 
@@ -113,7 +113,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,shared_string_appearance"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,shared_string_appearance"/>*
 
 ![Profil genel ayarları Görünüm Android](@site/static/img/personal/profiles/profiles_appearance_2_andr.png)
 
@@ -121,7 +121,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_appearance"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_appearance"/>*
 
 ![Profil genel ayarları Görünüm iOS](@site/static/img/personal/profiles/profiles_appearance_3_ios.webp)
 
@@ -264,7 +264,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,shared_string_other"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,shared_string_other"/>*
 
 ![Profil genel ayarları Diğer Android](@site/static/img/personal/profiles/other_settings_android.png)
 
@@ -272,7 +272,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_others"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,general_settings_2,shared_string_others"/>*
 
 ![Profil genel ayarları Diğer iOS](@site/static/img/personal/profiles/profile_general_settings_other_ios.png)  
 
@@ -292,7 +292,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Yalnızca Android*) – Kontrol düğmelerini ve widget'ları gizlemek için haritada boş bir alana dokunun, harita görünürlüğünü en üst düzeye çıkarın.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Yalnızca Android*) – Kontrol düğmelerini ve widget'ları gizlemek için haritada boş bir alana dokunun, harita görünürlüğünü en üst düzeye çıkarın. Ayrıca hangi sistem çubuklarının gizleneceğini seçmek için ayar satırına dokunun: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; varsayılan olarak kapalı) ve *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; varsayılan olarak açık). Gizlenen çubukları kısa süreliğine göstermek için ekranın kenarından kaydırın ve her şeyi geri getirmek için haritaya tekrar dokunun. Kamera kesiği olan bir cihazda durum çubuğu gizlendiğinde harita, kesik alanını doldurur. Ayarlar geçerli profile uygulanır ve ayarları kapattıktan sonra *<Translate android="true" ids="apply_to_all_profiles"/>* seçeneğini seçebilirsiniz.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*Yalnızca Android*) – Daha hızlı ekran geçişleri için navigasyon modunda animasyonları devre dışı bırakın.
 
@@ -304,7 +304,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*
 
 ![Navigasyon ayarları Android](@site/static/img/navigation/navigation_settings_overview_andr.png)
 
@@ -312,7 +312,7 @@ Bu bölüm, uygulama teması ve pusula düğmesi, harita ve profil veri birimler
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
 ![Navigasyon ayarları iOS](@site/static/img/navigation/navigation_settings_overview_2_ios.png)
 
@@ -358,7 +358,7 @@ Navigasyon seçeneklerine ilişkin ayrıntılı bir genel bakış için, OsmAnd'
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,configure_map"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,configure_map"/>*  
 
 ![Profil Haritayı yapılandır ayarları iOS](@site/static/img/personal/profiles/profile_configure_map_ios.png)
 
@@ -387,8 +387,8 @@ Bu menü ile şunları yapabilirsiniz:
 
 <TabItem value="android" label="Android">  
 
-- Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
-- Şuraya git: *Menü → Ayarlar → Uygulama Profili → Ekranı yapılandır*
+- Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
+- Şuraya gidin: *Menü → Ayarlar → Uygulama Profili → Ekranı yapılandır*
 
 ![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_1-1_andr.png)  ![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_3_andr.png)  
 
@@ -396,7 +396,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config"/>*  
 
 ![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_ios_1.png)  ![Ekranı yapılandır menüsü](@site/static/img/widgets/configure_screen_overview_ios_2.png)
 
@@ -413,7 +413,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,profile_appearance"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,profile_appearance"/>*
 
 ![Profil görünümü](@site/static/img/personal/profiles/profile_appearance_1_andr.png)
 
@@ -421,7 +421,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,profile_appearance"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,profile_appearance"/>*  
 
 ![Profil görünümü](@site/static/img/personal/profiles/profile_appearance_1_ios_new.png)
 
@@ -438,7 +438,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,profile_appearance"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,profile_appearance"/>*
 
 ![Konumum görünümü](@site/static/img/personal/profiles/location_appearance_andr.png)
 
@@ -448,7 +448,7 @@ Bu menü ile şunları yapabilirsiniz:
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,profile_appearance"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,profile_appearance"/>*  
 
 ![Konumum görünümü](@site/static/img/personal/profiles/location_appearance_2_ios_new.png)
 
@@ -552,7 +552,7 @@ Eklentinin ayarlarına erişmek için önce ana menünün *Eklenti bölümünde*
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugin_settings"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugin_settings"/>*  
 
 ![Profil ayarları Eklentiler Android](@site/static/img/personal/profiles/profile_plugins_1_andr.png)
 
@@ -560,7 +560,7 @@ Eklentinin ayarlarına erişmek için önce ana menünün *Eklenti bölümünde*
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,plugins_menu_group"/>*
 
 ![Profil ayarları Eklentiler iOS](@site/static/img/personal/profiles/profile_plugins_1_ios.png)
 

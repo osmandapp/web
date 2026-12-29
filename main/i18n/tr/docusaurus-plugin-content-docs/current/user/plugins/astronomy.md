@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title:  Astronomi
 unlistead: true
@@ -45,7 +45,7 @@ Android'de eklenti her iki Harita render motoruyla da çalışır ancak OpenGL m
 
 <TabItem value="android" label="Android">
 
-**Git:** *Etkinleştirilmiş eklenti → <Translate android="true" ids="shared_string_menu,star_map"/>* 
+**Gidin:** *Etkinleştirilmiş eklenti → <Translate android="true" ids="shared_string_menu,star_map"/>* 
 
 ![Yıldız haritası ekranı](@site/static/img/plugins/starwatcher/view_new_1.png)
 
@@ -53,7 +53,7 @@ Android'de eklenti her iki Harita render motoruyla da çalışır ancak OpenGL m
 
 <TabItem value="ios" label="iOS">
 
-**Git:** *Etkinleştirilmiş eklenti → <Translate ios="true" ids="shared_string_menu,star_map"/>* 
+**Gidin:** *Etkinleştirilmiş eklenti → <Translate ios="true" ids="shared_string_menu,star_map"/>* 
 
 ![Yıldız haritası ekranı](@site/static/img/plugins/starwatcher/view_ios.webp)
 
@@ -255,7 +255,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 ![AR Görünümü](@site/static/img/plugins/starwatcher/ar_view_android.webp)
 
-**Git:** *Etkinleştirilmiş eklenti → <Translate android="true" ids="shared_string_menu,star_map"/> → AR modu* 
+**Gidin:** *Etkinleştirilmiş eklenti → <Translate android="true" ids="shared_string_menu,star_map"/> → AR modu* 
 
 </TabItem>
 
@@ -263,7 +263,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 ![AR Görünümü](@site/static/img/plugins/starwatcher/ar_view_ios.webp)
 
-**Git:** *Etkinleştirilmiş eklenti → <Translate ios="true" ids="shared_string_menu,star_map"/> → AR modu*
+**Gidin:** *Etkinleştirilmiş eklenti → <Translate ios="true" ids="shared_string_menu,star_map"/> → AR modu*
 
 </TabItem>
 
@@ -329,7 +329,7 @@ Bu bölüm, Yıldız haritasının ana görüntüleme modlarını kontrol eder.
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Nesne yollarıyla yansıtılmış kubbe olarak gökyüzünü gösteren göksel yol görünümü (2D) ile göksel küreyi temsil eden küre benzeri gökyüzü görünümü (3D) arasında geçiş yapar.
 - **<Translate android="true" ids="shared_string_map"/>**. Yıldız haritasının altında ek Dünya haritası görünümünü etkinleştirir, göksel nesneleri gerçek coğrafi çevrenizle ilişkilendirmenize yardımcı olur.
-- **<Translate android="true" ids="red_filter"/>**. Karanlık gökyüzü gözlemleri sırasında ışık kirliliğini azaltmak ve gece görüşünü korumak için tüm ekrana kırmızı renk filtresi uygular.
+- **<Translate android="true" ids="red_filter"/>**. Karanlık gökyüzü gözlemleri sırasında ışık kirliliğini azaltmak ve gece görüşünü korumak için tüm ekrana kırmızı renk filtresi uygular. Android'de filtre açıkken, Arama dışında durum çubuğu ve gezinme çubuğu gizlenir. Bunları kısa süreliğine göstermek için ekranın kenarından kaydırın.
 
 ### Görünür Nesneler {#visible-objects}
 
@@ -422,7 +422,7 @@ All astronomical data appears as map overlays, visible at zoom scales 5-15. Laye
 
 </Tabs>
 
-Astronomi eklentisindeki **Arama** özelliği (**iOS'ta Keşfet**), göksel nesneleri bulmanıza, gökyüzü kategorilerini keşfetmenize ve gözlem verilerine erişmenize olanak tanır. Arama'yı açmak için Yıldız haritasındaki Arama düğmesine dokunun. Bu, göksel nesneleri keşfetmek ve düzenlemek için birkaç bölüm sağlayan Arama ekranını açar. Arama ekranı şu bölümleri içerir:
+Astronomi eklentisindeki **Arama** özelliği (**iOS'ta Gezin**), göksel nesneleri bulmanıza, gökyüzü kategorilerini keşfetmenize ve gözlem verilerine erişmenize olanak tanır. Arama'yı açmak için Yıldız haritasındaki Arama düğmesine dokunun. Bu, göksel nesneleri keşfetmek ve düzenlemek için birkaç bölüm sağlayan Arama ekranını açar. Arama ekranı şu bölümleri içerir:
 
 **1. Şimdi İzle**
 

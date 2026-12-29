@@ -1,5 +1,5 @@
 ---
-source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
+source-hash: 0dfa29c7ba867f4cb085a934550cb6dd23523943d48ba27f0b2d339caa631757
 sidebar_position: 17
 title:  Gezi Kaydı
 ---
@@ -195,13 +195,13 @@ Daha fazla ayrıntı için, yeniden adlandırma, silme veya ara noktalar ekleme 
 
 <TabItem value="android" label="Android">
 
-![show_tr_onmap_andr_1](@site/static/img/plugins/trip-recording/show_tr_onmap_andr_1.png) ![Harita parkurlarını yapılandır Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_1_andr.png)
+![Kaydedilen parkuru haritada gösterme Android](@site/static/img/plugins/trip-recording/show_tr_onmap_andr_1.png) ![Harita parkurlarını yapılandır Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_1_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![sshow_tr_onmap_ios_1](@site/static/img/plugins/trip-recording/show_tr_onmap_ios_1.png) ![Harita parkurlarını yapılandır iOS](@site/static/img/personal/tracks/follow_track_1_ios.png)
+![Kaydedilen parkuru haritada gösterme iOS](@site/static/img/plugins/trip-recording/show_tr_onmap_ios_1.png) ![Harita parkurlarını yapılandır iOS](@site/static/img/personal/tracks/follow_track_1_ios.png)
 </TabItem>
 
 </Tabs>
@@ -274,7 +274,7 @@ Gezilerinizi izlemeye başlamadan önce, en iyi performans için **Gezi Kaydı e
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta Gezi kaydını yapılandırma](@site/static/img/plugins/trip-recording/recording_sett_1_ios.png)  ![iOS'ta Gezi kaydını yapılandırma](@site/static/img/plugins/trip-recording/recording_sett_2_ios.png)
+![iOS'ta Gezi kaydını yapılandırma](@site/static/img/plugins/trip-recording/recording_sett_1_ios.webp)  ![iOS'ta Gezi kaydını yapılandırma](@site/static/img/plugins/trip-recording/recording_sett_2_ios.webp)
 
 </TabItem>
 
@@ -297,6 +297,7 @@ Gezilerinizi izlemeye başlamadan önce, en iyi performans için **Gezi Kaydı e
 | **Araç Metrikleri** <br/> *Eklentinin etkinleştirilmesi gerekir* | [OBD-II tarayıcısından](../plugins/vehicle-metrics.md#trip-recording) gelen veriler GPX dosyasına kaydedilir. Yalnızca [Araç Metrikleri eklentisi](../plugins/vehicle-metrics.md) etkinleştirildiğinde görüntülenir.<br />*Not*: Listeden GPX dosyasına hangi metriklerin kaydedileceğini ekleyebilirsiniz: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Parkur depolama klasörü** (*Android*) | *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* sekmesinde kaydedilen parkurların nerede depolanacağını tanımlar. Seçenekler arasında tüm parkurları Rec klasöründe depolamak veya bunları Rec/yyyyy-mm gibi aylara göre düzenlemek bulunur. |
 | **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Gezileri kaydetmeye başlamanıza olanak tanıyan cihazın bildirim alanında bir [gezi kaydı](#notifications) sistem bildiriminin görüntülenmesini kontrol eder. Varsayılan olarak devre dışıdır. |
+| **Live Activity** (*iOS*) | Kayıt durumunu Kilit Ekranında ve Dynamic Island'da bir [*Live Activity*](#notifications) içinde gösterir. Varsayılan olarak etkindir. |
 | **Çevrimiçi izleme** (*Android*) | Kaydedilen noktaları belirtilen bir URL'ye göndererek konumunuzun gerçek zamanlı olarak izlenmesine olanak tanır. İzleme aralığı, noktaların ne sıklıkta gönderileceğini belirler ve zaman arabelleği, İnternet bağlantısı olmadığında noktaları depolar.<details><summary>*Açıklama*</summary>Bu seçenek etkinleştirilirse ve parkur kaydı devam ediyorsa, Mesafe/Başlat-Durdur (REC) widget'ı **kırmızı** yerine **yeşil** renge döner ve kaydedilen her noktanın belirtilen bir URL'ye iletildiğini gösterir. **Web adresi** alanı, aşağıdaki parametre formatını kullanarak URL'yi girmenize olanak tanır:<ul><li>`lat={0}`: Enlem</li><li>`lon={1}`: Boylam</li><li>`timestamp={2}`: Zaman damgası (Unix zamanı)</li><li>`hdop={3}`: Yatay doğruluk azaltma</li><li>`altitude={4}`: Rakım</li><li>`speed={5}`: Hız</li><li>`bearing={6}`: Yön (hareket yönü)</li><li>`eta={7}`: Tahmini varış zamanı (Unix zamanı)</li><li>`etfa={8}`: İlk ara noktaya veya bitiş noktasına tahmini süre (Unix zamanı)</li><li>`eda={9}`: Varışa veya bir işaretleyiciye tahmini mesafe (metre cinsinden)</li><li>`edfa={10}`: İlk ara noktaya veya bitiş noktasına tahmini mesafe (metre cinsinden)</li><li>`batproc={11}`: Cihaz pil seviyesi (yüzde)</li></ul>Konum noktalarının ne sıklıkta gönderileceğini belirtmek için **İzleme Aralığı**nı 0 saniyeden 5 dakikaya kadar seçeneklerle ayarlayabilirsiniz. Ayrıca, **Zaman Arabelleği** parametresi, İnternet bağlantısı olmadığında konum noktalarının ne kadar süreyle depolanacağını belirleyerek, bağlantı geri geldiğinde verilerin kaydedilmesini ve iletilmesini sağlar.</details><br />OsmAnd, gönderilmemiş konum noktalarını yalnızca uygulama çalışırken uygulamanın geçici belleğinde depolar. Bu, arabelleğin kalıcı depolamaya yazılmadığı anlamına gelir. Uygulama kapatılırsa, zorla durdurulursa veya cihaz yeniden başlarsa, tüm arabelleğe alınmış noktalar kaybolur.<br />Zaman Arabelleği ayarı, noktaların bellekte ne kadar süre tutulacağını tanımlamaz — yalnızca yükleme anında filtre olarak çalışır. OsmAnd arabelleğe alınmış noktaları göndermeye çalıştığında, her nokta Zaman Arabelleği sınırına karşı kontrol edilir. Seçilen sınırdan (örneğin, 24 saat) eski noktalar yüklenmek yerine kaldırılır. Sonuç olarak, aralıklı olarak seçilen Zaman Arabelleği değerinden eski noktalar içerebilir, ancak bu noktalar yükleme işlemi sırasında atılır. |
 | **Parkurlar** | Parkurların kaydedildiği klasöre hızlı bir referans *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* sekmesi. |
 | **Eklenti ayarlarını varsayılana sıfırla** | Mevcut profil için tüm gezi kaydı ayarlarını varsayılanlarına sıfırlar. |
@@ -317,6 +318,12 @@ Bu özellik, OsmAnd için pil optimizasyon ayarlarını yönetmenize olanak tan�
 
 
 ### Bildirimler {#notifications}
+
+Bir kayıt etkinken OsmAnd, durumunu uygulama dışında gösterir: Android'de bir sistem bildiriminde, iOS'ta ise bir *Live Activity* içinde.
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Gezi Kaydı Bildirimi](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
@@ -352,6 +359,21 @@ Uygulama simgesi rozeti, parkur kaydı etkin olduğunda OsmAnd simgesinin yanın
 - Bu simge, parkur kaydı tamamlandığında kaybolur. Bir kaydın etkin olup olmadığını kontrol etmek için *Menü → Yerlerim → Parkurlar sekmesi*'ne gidebilir veya kaydı yönetmek için widget'a dokunabilirsiniz.  
 - Devam eden bir kayıt yoksa ve rozet hala görüntüleniyorsa, bu, OsmAnd'dan gelen bir mesajın cihaz bildirim panelinde kalmış olabileceği anlamına gelebilir.  
 - Android ayarlarında rozetleri devre dışı bırakmak için cihaz *Ayarları → Uygulamalar → OsmAnd → Bildirimler*'e gidin ve bu uygulama için rozet görüntüleme seçeneğini devre dışı bırakın.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Gezi Kaydı Live Activity iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
+
+Kayıt durumu, Kilit Ekranında ve [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios)'da bir *Live Activity* içinde görüntülenir. Kaydedilen parkurun mevcut hızını, mesafesini, süresini ve yokuş yukarı/aşağı değerlerini gösterir.
+
+- *Live Activity* varsayılan olarak etkindir. Seçilen profil için kapatmak üzere [eklenti ayarlarında](#recording-settings) *Live Activity* seçeneğini devre dışı bırakın. Bu, kaydı durdurmaz.
+- [iOS Ayarları](https://support.apple.com/en-us/120684)'nda (*Ayarlar → Uygulamalar → OsmAnd → Live Activities*) OsmAnd için *Live Activities* kapatılmışsa, anahtar etkin olmaz ve altında *Ayarları aç* satırı görünür.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Widget'lar {#widgets}

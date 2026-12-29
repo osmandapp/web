@@ -1,5 +1,5 @@
 ---
-source-hash: fe4113db0ceca0de38082d9504ed29de109b51547823235ea2036e5b59e91998
+source-hash: 262c9b3c37c9ae20469d501e59f631d954932ce86abb6ee05d9ff3fad6b73d1e
 sidebar_position: 9
 sidebar_label: Rota Planla
 title: Web Sitesinde Rota Planla
@@ -86,11 +86,26 @@ Rota Planla'da bir rota oluşturduğunuzda veya içe aktardığınızda, dikey b
 
 Profil denetimine tıklayarak **Profili değiştir** iletişim kutusunu açın. İhtiyacınız olan profili seçin (örneğin, Araba, Bisiklet veya Yaya), ardından nasıl uygulanacağını seçin: *Sonraki segmentler* profili yalnızca bu noktadan itibaren eklenen yeni kısımlara uygular, *Tüm segmentler* ise seçilen profille tüm rotayı yeniden hesaplar.
 
-Parkur panelinden ayrıca parkuru yerel listenizden **Sil**'ebilirsiniz.
+Parkur panelinden ayrıca parkuru yerel listenizden **Sil**'ebilirsiniz. Nokta ekleme, noktaları veya ara noktaları temizleme, kırpma ya da bölme gibi parkurdaki son değişikliği iptal etmek için **Geri al**'ı, yeniden uygulamak için **Yinele**'yi kullanın. Genel Bakış paneli önceki adımın değerlerini gösterir. *Geri al* veya *Yinele* işleminden sonra uydu yükseklik verilerini güncellemek için *Yükseklik (Uydu) → yeniden hesapla*'yı tekrar kullanın.
 
-[Genel Bakış paneli](#overview-panel)'nde, rotayı daha sonra kullanmak için **Buluta Kaydet**'i ve GPX dosyası olarak **İndir**'i kullanabilirsiniz.
+[Genel Bakış paneli](#overview-panel)'nde, rotayı daha sonra kullanmak için **Buluta kaydet**'i ve GPX dosyası olarak **İndir**'i kullanabilirsiniz.
 
 ![OsmAnd Web Parkuru Yönet](@site/static/img/web/manage_track_2_new.png) ![OsmAnd Web Parkuru Yönet](@site/static/img/web/change_profile.png)
+
+
+### Parkur Noktalarını Düzenle {#edit-track-points}
+
+Tek bir noktayı düzenlemek için haritada üzerine sağ tıklayın. Menüde yalnızca bu nokta için kullanılabilen eylemler gösterilir:
+
+- **Noktayı sil** — noktayı parkurdan kaldırır.
+- **Öncesini kırp / Sonrasını kırp** — seçilen noktadan önceki veya sonraki tüm noktaları kaldırır.
+- **Öncesinde böl / Sonrasında böl** — parkuru seçilen noktada ayrı parçalara böler. Parçalar arasındaki bağlantı kaldırılır.
+- **Öncesinde birleştir / Sonrasında birleştir** — bölünmüş parçaları yeniden birleştirir. Bölünmüş parçaların uçlarında kullanılabilir.
+- **Öncesinde profil / Sonrasında profil** — noktadan önceki veya sonraki segmentler için *Profili değiştir* iletişim kutusunu açar. *Önceki segment* veya *Sonraki segment* yalnızca en yakın segmenti değiştirirken, *Önceki tüm segmentler* veya *Sonraki tüm segmentler* noktanın o tarafındaki her segmenti değiştirir.
+
+İçe aktarılan, kaydedilmiş bir parkura yönlendirme profiliyle bir nokta eklediğinizde *Yönlendirmeli segment ekle* iletişim kutusu görünür. Onayladıktan sonra kaydedilen noktalar tek bir segment haline gelir ve geometrisi düzenlenemez. *Böl* ve *Öncesinde profil / Sonrasında profil* bu segment için kullanılamaz.
+
+![OsmAnd Web Parkur Noktalarını Düzenle](@site/static/img/web/edit_track_points.webp)
 
 
 ## Parkur Ayrıntı Panelleri {#track-details-panels}

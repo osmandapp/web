@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  OsmAnd Geliştirme
 ---
@@ -47,7 +47,7 @@ Eklenti ayarlarını açmak için aşağıdaki yollardan birini kullanın:
 
 <TabItem value="android" label="Android">  
 
-![Geliştirme Ayarları Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Geliştirme Ayarları 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Geliştirme Ayarları Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Geliştirme Ayarları 2 Android](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ Eklenti ayarlarını açmak için aşağıdaki yollardan birini kullanın:
 ### Sorun Giderme {#troubleshooting}
 
 - **Konumunuzu simüle edin** (*Android* / *iOS*). Konumu ve hareketi bir GPX parkuru kullanarak [simüle edin](#gpx-track-simulation).
-- **Pil tasarruf modu** (*Android* / *iOS*). Bu ayar [ekran yenileme hızını](#map-rendering-fps-widget) saniyede 20 kare azaltarak uygulamaları kullanırken pil gücünden tasarruf etmeye yardımcı olur. Ayrıca harita simgelerinin ve etiketlerinin yumuşak belirme ve kaybolma efektini de kapatır.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). Bu ayar, pil tüketimini ve cihazın ısınmasını azaltmak için [harita yenileme hızını](#map-rendering-fps-widget) saniyede 20 kare ile sınırlar. Harita hareketi daha az akıcı hale gelir. Ayrıca harita simgelerinin ve etiketlerinin yumuşak belirme ve kaybolma efektini de kapatır. Android'de bu ayar [Küresel Ayarlar](../personal/global-settings.md#battery-saving-mode) bölümünde bulunur.
 - **3D konum simgelerini kullan** (*iOS*). [Konumum simgesi](../personal/profiles.md#my-location-appearance) için 3D simge seçmenize olanak tanır.
 - **OBD verilerini simüle et** (*Android* / *iOS*). [OBD tarayıcı](./vehicle-metrics.md) kullanımının simüle edilmesine olanak tanır.
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Oluşturma ve navigasyon performansını görüntüler.
@@ -94,11 +94,8 @@ Eklenti ayarlarını açmak için aşağıdaki yollardan birini kullanın:
 
 ### Dahili Algoritmalar {#internal-algorithms}
 
-:::caution Yalnızca Android
-:::
-
-- **Güvenli mod**. OsmAnd'ı yerel C++ kütüphanesi olmadan çalıştırır; bunun yerine harita oluşturma ve rota hesaplama için Java uygulamalarını kullanır. Yerel kütüphane başlangıç sırasında başarısız olursa uygulama otomatik olarak bu moda geçer; böylece uygulama başlayabilir ve kullanılabilir kalır. Güvenli mod etkinken harita oluşturma ve rota hesaplama belirgin şekilde daha yavaştır. 
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **Güvenli mod** (*Android*). OsmAnd'ı yerel C++ kütüphanesi olmadan çalıştırır; bunun yerine harita oluşturma ve rota hesaplama için Java uygulamalarını kullanır. Yerel kütüphane başlangıç sırasında başarısız olursa uygulama otomatik olarak bu moda geçer; böylece uygulama başlayabilir ve kullanılabilir kalır. Güvenli mod etkinken harita oluşturma ve rota hesaplama belirgin şekilde daha yavaştır.
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). POI ve adres sorguları için [Uzamsal Arama](../search/search-all.md#spatial-search) kullanır. Bu seçenek varsayılan olarak etkindir. Standart arama motorunu kullanmak için kapatın. iOS'ta bu seçenek *<Translate ios="true" ids="shared_string_search"/>* bölümündedir.
 
 
 ### Bellek Ayarları {#memory-settings}

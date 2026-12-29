@@ -1,5 +1,5 @@
 ---
-source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
+source-hash: e3185cc0dd7a30911f8f99336c4333d0222988a1572d29d70c27254a410a0ffa
 sidebar_position: 4
 ---
 
@@ -38,8 +38,8 @@ OsmAnd her gün çeşitli Kullanıma Hazır yapılar yayınlayarak yeni özellik
 - **[Ücretsiz sürüm](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** bir bölgenin tüm haritalarını içerir.
 - Haritada katman olarak sokak seviyesinde görüntüler sunan, katkıda bulunana, tarihe ve türe göre filtrelenebilen yeni **Panoramax eklentisi**.
 - 3D binalar ve arazi tarafından oluşturulan gerçekçi **[güneş gölgeleri](https://osmand.net/docs/user/plugins/topography#sun-position)** ve 3D Kabartma için ayarlanabilir **[Arazi gölgeleri](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)**.
-- Fotoğraflarınızı, videolarınızı ve sesli notlarınızı tek bir yerde toplayan **[Yerlerim](https://osmand.net/docs/user/personal/myplaces)** içinde medya kitaplığı.
-- **[İz görünümünde](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)** kesikli ve noktalı çizgiler; klasörün varsayılan görünümü olarak da kullanılabilir.
+- Fotoğraflarınızı, videolarınızı ve sesli notlarınızı tek bir yerde toplayan **[Yerlerim](https://osmand.net/docs/user/personal/myplaces)** içinde Ortam kitaplığı.
+- **[İz görünümünde](https://osmand.net/docs/user/map/tracks/appearance#line-style)** kesikli ve noktalı çizgiler; klasörün varsayılan görünümü olarak da kullanılabilir.
 - **[Araç parametrelerinde](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)** rota hesaplaması için hız aralığı ve gerçek hızınıza dayalı varış zamanı içeren yeni Seyahat hızı ayarları.
 - Bir veya birkaç izi tek dokunuşla göstermek ya da gizlemek için yeni **[Hızlı eylem](https://osmand.net/docs/user/widgets/quick-action#my-places)**.
 - **[Kontur çizgisi](https://osmand.net/docs/user/plugins/topography#contour-lines)** etiketleri, kağıt topografik haritalarda olduğu gibi yokuş yukarıya bakabilir.

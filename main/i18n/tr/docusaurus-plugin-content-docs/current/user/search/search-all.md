@@ -1,5 +1,5 @@
 ---
-source-hash: 83c6b3cc35441b3510683f9cda657be179761027b2c6e5d5aac6777b74251f2f
+source-hash: d87b1741585c35fa39f8bc1e8d1cc99637b5755bd9068e0f5c28a2f2409f8270
 sidebar_position: 1
 title: Tümünü Ara
 ---
@@ -20,7 +20,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Genel Bakış {#overview}
 
-**Arama**, konumları hızlı bir şekilde bulmak için kullanışlı bir araçtır. Bir konumu adres, koordinatlar, ilgi çekici noktalar (POI) veya önceki aramalarla bulmak için Aramayı kullanabilirsiniz. [Adres Ara](#search-address), tam bir konum elde etmek istediğiniz adresi girmenizi sağlar. [Koordinat](#search-coordinates) araması enlem ve boylam gibi coğrafi koordinatlarla çalışır. [POI](#search-poi) araması ile kafeler, oteller veya benzin istasyonları gibi belirli kategorilerdeki yakındaki yerleri arayabilirsiniz. Arama aracındaki [Keşfet](#search-explore) sekmesi yakındaki popüler yerleri vurgular ve son ziyaret edilen konumlara hızlı erişim sağlar. Arama özelliği, gezileri planlamayı, bilinmeyen arazide gezinmeyi ve yakındaki POI'leri bulmayı kolaylaştırır.
+**Arama**, konumları hızlı bir şekilde bulmak için kullanışlı bir araçtır. Bir konumu adres, koordinatlar, ilgi çekici noktalar (POI) veya önceki aramalarla bulmak için Aramayı kullanabilirsiniz. [Adres Ara](#search-address), tam bir konum elde etmek istediğiniz adresi girmenizi sağlar. [Koordinat](#search-coordinates) araması enlem ve boylam gibi coğrafi koordinatlarla çalışır. [POI](#search-poi) araması ile kafeler, oteller veya benzin istasyonları gibi belirli kategorilerdeki yakındaki yerleri arayabilirsiniz. Arama aracındaki [Gezin](#search-explore) sekmesi yakındaki popüler yerleri vurgular ve son ziyaret edilen konumlara hızlı erişim sağlar. Arama özelliği, gezileri planlamayı, bilinmeyen arazide gezinmeyi ve yakındaki POI'leri bulmayı kolaylaştırır.
 
 
 ## Nasıl Kullanılır {#how-to-use}
@@ -35,7 +35,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta POI listesi arama](@site/static/img/search/poi_list_1_ios.png)  
+![iOS'ta POI listesi arama](@site/static/img/search/poi_list_1_ios.webp)  
 
 </TabItem>
 
@@ -97,31 +97,21 @@ Karışıklığı önlemek için bazen anahtar veya değer tırnak içine alın�
 
 ![Android'de arama sonuçlarını sıralama](@site/static/img/search/search_sort_by.webp)
 
-OsmAnd, arama sonuçlarını birkaç kritere göre otomatik olarak sıralar:
-
-1. **Eşleşen sorgular** — Girdiğiniz kelimelerle tam veya kısmi eşleşmeler içeren sonuçlar daha üstte görüntülenir.
-
-2. **İlgililik** — Arama sorgusuyla yakından eşleşen isimli nesneler genellikle sonuçlarda daha üstte gösterilir.
-
-3. **Nesne türü** — Sorguya bağlı olarak, sonuçlar şehirler, caddeler, adresler veya POI'ler gibi farklı nesne türlerini içerebilir.
-
-4. **Mesafe** — Sonuçların benzer eşleşme kriterleri ve nesne türleri olduğunda, kullanıcının mevcut konumuna en yakın sonuçlar önce gösterilir.
-
-5. **Önem** — İyi bilinen simgeler veya sıkça referans verilen yerler, arama sorgusuyla yakından eşleştiğinde sonuçlarda daha üstte görünebilir.
-
-Ayrıca arama sonuçları listesinin üstündeki sıralama çipini kullanarak arama sonuçlarının sıralama düzenini manuel olarak değiştirebilirsiniz. Çip seçili seçeneği gösterir. Çipe dokunun ve *Sırala* menüsünde aşağıdakilerden birini seçin:
-- **İlgililik** — Arama sonuçlarını arama sorgusuna göre sıralar.
-- **En yakın** — Arama sonuçlarını mesafeye göre sıralar, en yakın sonuçlar önce gösterilir.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
+![iOS'ta arama sonuçlarını sıralama](@site/static/img/search/search_sort_by_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
 OsmAnd, arama sonuçlarını birkaç kritere göre otomatik olarak sıralar:
 
 1. **Eşleşen sorgular** — Girdiğiniz kelimelerle tam veya kısmi eşleşmeler içeren sonuçlar daha üstte görüntülenir.
 
-2. **İlgililik** — Arama sorgusuyla yakından eşleşen isimli nesneler genellikle sonuçlarda daha üstte gösterilir.
+2. **Alaka düzeyi** — Arama sorgusuyla yakından eşleşen isimli nesneler genellikle sonuçlarda daha üstte gösterilir.
 
 3. **Nesne türü** — Sorguya bağlı olarak, sonuçlar şehirler, caddeler, adresler veya POI'ler gibi farklı nesne türlerini içerebilir.
 
@@ -129,17 +119,9 @@ OsmAnd, arama sonuçlarını birkaç kritere göre otomatik olarak sıralar:
 
 5. **Önem** — İyi bilinen simgeler veya sıkça referans verilen yerler, arama sorgusuyla yakından eşleştiğinde sonuçlarda daha üstte görünebilir.
 
-***Örneğin***, *postane* arama sorgusu, daha uzak mesafelerde benzer isimlere sahip başka öğeler olsa bile, en yakın postaneleri önce gösterecektir.  
-
-***Mevcut sınırlamalar:***
-
-- Arama sonuçlarının sıralama düzenini değiştirmek için manuel bir ayar yoktur.
-- Sıralama işlemi, yukarıda listelenen kriterlere göre OsmAnd tarafından **otomatik olarak yönetilir**.
-- Arama sonuçlarının çok geniş olduğu durumlarda, OsmAnd, en yüksek kelime eşleşme doğruluğuna sahip olanları **görüntülenen sonuçları sınırlayabilir**.
-
-</TabItem>
-
-</Tabs>
+Ayrıca arama sonuçları listesinin üstündeki sıralama çipini kullanarak arama sonuçlarının sıralama düzenini manuel olarak değiştirebilirsiniz. Çip seçili seçeneği gösterir. Çipe dokunun ve *Sıralama ölçütü* menüsünde aşağıdakilerden birini seçin:
+- **Alaka düzeyi** — Arama sonuçlarını arama sorgusuna göre sıralar.
+- **En yakın** — Arama sonuçlarını mesafeye göre sıralar, en yakın sonuçlar önce gösterilir.
 
 
 ### Tam Metin Arama {#full-text-search}
@@ -154,7 +136,7 @@ OsmAnd, arama sonuçlarını birkaç kritere göre otomatik olarak sıralar:
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta favori arama](@site/static/img/search/favorite_search_ios.png)  
+![iOS'ta favori arama](@site/static/img/search/favorite_search_ios.webp)  
 
 </TabItem>
 
@@ -166,11 +148,13 @@ Bir sorgu girerken görünen noktalar listesinden harita üzerinde gerekli konum
 
 2. Siz yazdıkça, liste sorgunuzla eşleşen sonuçları görüntüler. Sonuçlar [Arama Sonuçlarını Sıralama](#sorting-search-results) bölümünde açıklandığı gibi sıralanır.
 
-3. Android'de ada göre arama yaparken OsmAnd, arama sonuçlarında temsil edilen türlere göre POI türü çipleri görüntüler. Sonuçları seçilen POI türüne göre filtrelemek için bir çipe dokunun. Birden fazla POI türü seçebilirsiniz. Seçildikten sonra bir çip listenin ilk konumuna taşınır. Bir çipi tekrar seçmek için dokunarak seçimini kaldırabilir ve tam arama sonuçlarına dönebilirsiniz.
+3. Ada göre arama yaparken OsmAnd, arama sonuçlarında temsil edilen türlere göre POI türü çipleri görüntüler. Sonuçları seçilen POI türüne göre filtrelemek için bir çipe dokunun. Birden fazla POI türü seçebilirsiniz. Seçildikten sonra bir çip listenin ilk konumuna taşınır. Bir çipi tekrar seçmek için dokunarak seçimini kaldırabilir ve tam arama sonuçlarına dönebilirsiniz.
 
 4. Bir [marka adı](../search/search-poi.md#how-to-use) girerseniz, liste bu ada göre, en yakın mesafeye göre sıralanmış sonuçlarla başlayacaktır.
 
 5. Arama sonuçları ayrıca bir [Seyahat rehberi makalesi](../plan-route/travel-guides.md#travel-article) içerebilir. Buna dokunmak, harita üzerinde bir konum göstermek yerine doğrudan makaleyi açar.
+
+Hiçbir şey bulunamazsa, arama sonuçları sorgunuzu ve arama yarıçapını içeren *Sonuç bulunamadı* mesajını gösterir. Daha geniş bir alanda aramak için *Yarıçapı artır* düğmesine dokunun. Bir POI kategorisine süzgeç uygulanmışsa, süzgeçleri sıfırlamak için *Süzgeçleri temizle* düğmesine dokunun.
 
 :::note Adres aramalarındaki TIGER veri sınırlamaları
 OsmAnd, ABD adresleri hakkında bilgi sağlamak için ABD haritalarına [**TIGER verilerini**](../../technical/algorithms/trace-address-search-issues.md#us-address-search-and-tiger-data) entegre etmiştir. TIGER veri kümesi **aralık tabanlıdır** ve kesin ev numaralarını içermez, bu nedenle bazı adresler eksik veya yanlış olabilir.
@@ -178,13 +162,27 @@ OsmAnd, ABD adresleri hakkında bilgi sağlamak için ABD haritalarına [**TIGER
 
 ### Uzamsal Arama {#spatial-search}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
 
-![Uzamsal arama](@site/static/img/search/spatial_search.webp)
+<TabItem value="android" label="Android">
 
-Uzamsal Arama, yalnızca adların sorgunuzla ne kadar eşleştiğini değil, nesnelerin birbirine göre nerede bulunduğunu da dikkate alan deneysel bir arama motorudur. OsmAnd'ın, bir yer adı ve bir POI kategorisi gibi birkaç bölümü birleştiren sorguları doğru yorumlamasına yardımcı olur.
+![Android'de Uzamsal Arama](@site/static/img/search/spatial_search.webp)
 
-Uzamsal Arama varsayılan olarak devre dışıdır. Etkinleştirmek için [OsmAnd Geliştirme eklentisi](../plugins/development.md#internal-algorithms) ayarlarına gidin ve *Uzamsal metin aramasını kullan* seçeneğini açın. Etkinleştirildiğinde, Uzamsal Arama POI ve adres sorguları için standart arama motorunun yerini alır.
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![iOS'ta Uzamsal Arama](@site/static/img/search/spatial_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Uzamsal Arama, yalnızca adların sorgunuzla ne kadar eşleştiğini değil, nesnelerin birbirine göre nerede bulunduğunu da dikkate alan bir arama motorudur. OsmAnd'ın, bir yer adı ve bir POI kategorisi gibi birkaç bölümü birleştiren sorguları doğru yorumlamasına yardımcı olur.
+
+Uzamsal Arama varsayılan olarak etkindir ve POI ile adres sorguları için kullanılır. Bunun yerine standart arama motorunu kullanmak için [OsmAnd Geliştirme eklentisi](../plugins/development.md#internal-algorithms) ayarlarına gidin ve *<Translate android="true" ids="use_spatial_search"/>* seçeneğini kapatın. iOS'ta bu seçenek *<Translate ios="true" ids="shared_string_search"/>* bölümündedir.
+
+**Not:** Uzamsal Arama, Temmuz 2026 veya daha yeni sürümlü haritalarla çalışır. OsmAnd'ı 5.5'ten eski bir sürümden güncelledikten sonra haritalarınız eskiyse, *<Translate android="true" ids="outdated_maps_warning_title"/>* mesajı bir kez gösterilir. Harita güncellemelerinin listesini açmak için *<Translate android="true" ids="shared_string_update"/>* düğmesine dokunun. Arama konumunun 100 km yakınında daha eski sürümlü bir harita indirilmişse, standart arama motoru kullanılır ve arama sonuçlarının en üstündeki bir satır haritalarınızı güncellemeyi önerir. *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>* ekranını açmak için bu satıra dokunun. Güncellemeden sonra, bir sonraki sorgunuzdan itibaren Uzamsal Arama kullanılır.
 
 Uzamsal Arama ile şunları yapabilirsiniz:
 - Belirli bir yerdeki POI'yi arayın. Tek bir sorguda bir kategori ve bir yer adı girin, örneğin Hotel Berlin. Yer adı arama alanı olarak kullanılır ve kategori bunun içinde aranır.
@@ -193,21 +191,41 @@ Uzamsal Arama ile şunları yapabilirsiniz:
 - Sorgularınızda cadde adlarının farklı biçimlerini ve çevrilmiş kategori adlarını kullanın. Kategoriler; uygulama dilindeki adlarıyla, İngilizce adlarıyla, [harita dilindeki](../map/vector-maps.md#map-language) adlarıyla ve arama yaptığınız bölgenin ana dilindeki adlarıyla bulunur. Örneğin, uygulama Ukraynaca iken Leipzig'de `schule` araması Okul kategorisini bulur.
 - Bir kategoriyi, insanların onun için sık kullandığı başka sözcüklerle bulun. Örneğin, `RV park` Karavan alanı kategorisini bulur.
 - Eczane, otopark veya restoran gibi popüler POI kategorilerine göre arama yaparken daha hızlı sonuç alın.
+- Adres sonuçlarını iki satır halinde görün. İlk satır ev numarasını ve caddeyi, ikinci satır ise şehri gösterir. Bir caddenin binalarının listesini görmek için sonuçlarda o caddeye dokunun.
+- İdari sınırlar gibi alanları bulun. Bunlar sonuçlarda *<Translate android="true" ids="city_type_boundary"/>* türüyle görünür.
+- Aynı ada sahip Wikipedia makalelerini ve adresleri ayrı sonuçlar olarak görün.
+- Yerleri, birkaç POI türünün paylaştığı bir özelliğe, örneğin bir tıbbi uzmanlık alanına göre bulun. Örneğin, `Paediatrics` satırı bu uzmanlık alanına sahip türleri (*Hastane, Doktorlar…*) listeler. Doktorlar, klinikler ve hastaneler dahil bu uzmanlık alanına sahip tüm yerleri görmek için satıra dokunun.
+- Posta hizmeti veren mağazaları bulun. Bunları sonuçlarda görmek için `Post partner` yazın. `Post office` kategorisi yalnızca postaneleri gösterir.
+- Bir sözcükte yazım hatası olduğunda düzeltilmiş bir sorgu alın. Dört veya daha fazla harfli bir sözcükte bir harf eksik, fazla, yanlış veya yer değiştirmişse, sonuçlarda düzeltilmiş sorguyu ve turuncu bir arama simgesini içeren bir satır görünür. Düzeltilmiş sorguyla arama yapmak için satıra dokunun. Örneğin, `dersden` için `dresden` önerilir.
 
 Bir sözcük yazarken arama sonuçları, eşleşen POI kategorilerini satırlar halinde ve adı eşleşen yerleri gösterir. Bir kategorinin yerleri, kategori adındaki bir sözcüğü tam olarak yazdıktan sonra sonuçlarda görünür. Örneğin, `ca` kategori satırlarını ve eşleşen adları gösterir, `cafe` ise kafeleri listeler.
+
+Aradığınız yer arama konumundan uzaktaysa, tüm sonuçlar gösterilene kadar *<Translate android="true" ids="show_more"/>* düğmesine, ardından listenin altındaki *<Translate android="true" ids="increase_search_radius"/>* düğmesine dokunun. Yarıçapı 700 km'ye kadar iki kez artırabilirsiniz. Bundan sonra düğme artık gösterilmez.
 
 **Not:** Kısa bir sözcük indirilen haritalarınızdaki çok sayıda nesneyle eşleşiyorsa, yalnızca tam sözcük olarak eşleştirilir. Bu sözcükle başlayan sonuçları görmek için daha fazla harf yazın.
 
 ### Etrafta Ara {#search-around}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Etrafta ara](@site/static/img/search/search_around_berlin.webp)
 
-Harita merkezi konumunuzdan 50 m'den fazla uzaktaysa ve harita konumunuzu takip etmiyorsa, arama harita merkezi çevresinde yapılır ve arama alanında *Arama N km uzakta* yazar. Harita merkezi konumunuzdan 70 km'den fazla uzaktaysa, sıralama çipinin yanında arama alanını gösteren bir çip görünür. Çip seçili seçeneği gösterir. Çipe dokunun ve *Etrafta ara* menüsünde aşağıdakilerden birini seçin:
-- **Harita merkezi** — Haritanın mevcut merkezinin etrafında arama yapar. Bu seçenek varsayılan olarak seçilidir.
-- **Konumum** — Mevcut konumunuzun etrafında arama yapar.
-- **Yer adı** — [Uzamsal Arama](#spatial-search) ile bulduğunuz bir yerin etrafında arama yapar. Örneğin, *Hotel Berlin* girin, ardından arama sonuçlarının üstündeki *Hotel near Berlin* öğesine dokunun. Çipte *Berlin* görünür ve Berlin çevresindeki oteller gösterilir. Bu seçenek yalnızca Uzamsal Arama etkinleştirildiğinde kullanılabilir. 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![iOS'ta etrafta arama](@site/static/img/search/search_around_ios.webp)  
+
+</TabItem>
+
+</Tabs>
+
+Harita merkezi konumunuzdan 50 m'den fazla uzaktaysa ve harita konumunuzu takip etmiyorsa, arama harita merkezi çevresinde yapılır ve arama alanında *Arama N km uzakta* yazar. Sıralama çipinin yanında arama alanını gösteren bir çip görünür. Android'de bu çip, harita merkezi konumunuzdan 70 km'den fazla uzaktayken görünür. iOS'ta ise arama harita merkezi çevresinde yapıldığında her zaman görünür. Çip seçili seçeneği gösterir. Çipe dokunun ve aşağıdakilerden birini seçin:
+- **Harita merkezi** — Haritanın mevcut merkezinin etrafında arama yapar. Bu seçenek varsayılan olarak seçilidir. iOS'ta seçenek, harita merkezinden konumunuza olan mesafeyi gösterir.
+- **Konumum** (*Android*) / **Yakınımda** (*iOS*) — Mevcut konumunuzun etrafında arama yapar.
+- **Yer adı** — [Uzamsal Arama](#spatial-search) ile bulduğunuz bir yerin etrafında arama yapar. Örneğin, *Hotel Berlin* girin, ardından arama sonuçlarının üstündeki *Hotel near Berlin* öğesine dokunun. Çipte *Berlin* görünür ve Berlin çevresindeki oteller gösterilir. Standart arama motoru kullanıldığında bu seçenek kullanılamaz. 
 
 ### Haritada Ara {#search-on-the-map}
 
@@ -229,11 +247,15 @@ Harita merkezi konumunuzdan 50 m'den fazla uzaktaysa ve harita konumunuzu takip 
 
 OsmAnd, cihazınızın ekranındaki bir haritada görüntülenen noktaları aramanıza olanak tanır. Bunu yapmak için:
 
-- Arama aracına ulaşmak için [yollardan birini](#how-to-use) kullanın.
+- Arama aracına ulaşmak için [yollardan birini](#how-to-use) kullanın. iOS'ta Arama bir yan panel olarak açılır ve açıkken haritayı kaydırıp yakınlaştırabilirsiniz.
 - Arama kutusuna adı veya adresi yazmaya başlayın.
-- Arama giriş alanının altında *Haritada göster* düğmesi olan bir kutu görünecektir. Android'de, arama sonuçları ekranının altında *Haritada göster* Kayan Eylem Düğmesi (FAB) görünür.
-- Haritaya gitmek için bu düğmeye dokunun.
+- *Haritada göster* düğmesi, sonuçlar en az bir cadde, POI veya başka bir harita nesnesi içerdiğinde görünür. Bu, arama sonuçları ekranının altında bulunan bir Kayan Eylem Düğmesidir (FAB). Sonuçlar yalnızca kategoriler, koordinatlar, Favoriler veya arama önerileri içeriyorsa düğme gizlenir.
+- Haritaya gitmek için bu düğmeye dokunun. Bulunan yerler haritada gösterilir. [Bağlam menüsünü](../map/map-context-menu.md) açmak için bir yere dokunun.
 - Ekranın üst kısmında sorgunuzu yazmaya devam edebilirsiniz.
+- Bulunan yerleri liste olarak görmek için arama araç çubuğundaki *Liste* düğmesine dokunun. Liste, haritanın üzerinde bir panelde açılır.
+- iOS'ta, aramayı kapattıktan sonra bulunan kategoriyi haritada [POI katmanı](../map/point-layers-on-map.md#points-of-interest-pois) olarak tutmak için arama araç çubuğundaki *<Translate ios="true" ids="poi_filter_keep_on_map"/>* simgesine dokunun. Simge, henüz katmanda olmayan POI kategorileri ve kaydedilmiş özel süzgeçler için görünür.
+
+Haritadan geri döndüğünüzde, önceki arama ekranı yeniden açılır.
 
 
 ### Yakınlarda Ara {#search-nearby}
@@ -255,7 +277,7 @@ Belirli bir konumun yakınında aramayı kullanabilirsiniz. Bunu yapmak için, a
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta arama](@site/static/img/search/street_search_ios.png)  
+![iOS'ta arama](@site/static/img/search/street_search_ios_2.webp)  
 
 </TabItem>
 
@@ -264,25 +286,25 @@ Belirli bir konumun yakınında aramayı kullanabilirsiniz. Bunu yapmak için, a
 **Adres Ara**, OpenStreetMap verilerini kullanır. Bu arama türü, hazır sıralanmış bir listeden belirli bir adresin konumunu ve yol tarifini bulmanızı sağlar. Daha fazla bilgiyi [Adres Ara](./search-address.md) makalesinde okuyun.
 
 
-## Keşfet Ara {#search-explore}
+## Aramada Gezin {#search-explore}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Keşfet araması](@site/static/img/search/explore_search_android.webp)
+![Gezin araması](@site/static/img/search/explore_search_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Geçmiş araması](@site/static/img/search/history_search_ios.png)
+![Geçmiş araması](@site/static/img/search/history_search_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-Android'de, Arama aracındaki **Keşfet** sekmesi, mevcut konumunuzun yakınındaki yerleri hızlıca keşfetmenize ve geçmişinize erişmenize yardımcı olur. iOS'ta **Geçmiş** sekmesi, daha önce bulunan yerleri, adresleri veya sık ziyaret edilen yerleri sorguyu tekrar girmeden tekrar aramanızı sağlar. Daha fazla bilgi için [Keşfet Ara](./search-history.md) makalesine bakın.
+Arama aracındaki **Gezin** sekmesi, mevcut konumunuzun yakınındaki yerleri hızlıca keşfetmenize ve geçmişinize erişmenize yardımcı olur. Daha fazla bilgi için [Aramada Gezin](./search-history.md) makalesine bakın.
 
 
 ## POI Ara {#search-poi}
@@ -297,7 +319,7 @@ Android'de, Arama aracındaki **Keşfet** sekmesi, mevcut konumunuzun yakınınd
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta POI arama](@site/static/img/search/search_poi_categoties_1_ios.png)
+![iOS'ta POI arama](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -338,7 +360,7 @@ Koordinat araması doğru bir konum sağlar. Örneğin, bir harita, GPS cihazı 
 ## İlgili Makaleler {#related-articles}
 
 - [Adres Ara](./search-address.md)
-- [Keşfet Ara](./search-history.md)
+- [Aramada Gezin](./search-history.md)
 - [POI Ara](./search-poi.md)
 - [Koordinat Ara](./search-coordinates.md)
 - [Popüler Yerler](../map/popular_places.md)

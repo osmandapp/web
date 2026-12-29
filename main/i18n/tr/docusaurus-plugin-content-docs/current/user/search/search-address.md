@@ -1,5 +1,5 @@
 ---
-source-hash: e36caad58f36cfd88f8d8bd575e69fdf2d3e8f63a1d4a934dba6e473f1b95388
+source-hash: dce48129e9401bf13572038c4c9b6fc296eef8e75071154a1b42ef3022e5e1ed
 sidebar_position: 2
 title: Adres Ara
 ---
@@ -20,13 +20,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Adres araması, indirilen haritaları kullanarak çevrimdışı çalışır. Aradığınız bölgenin haritasının yüklü olduğundan emin olun. Sonuçlar, OpenStreetMap'te mevcut olan adres verilerine bağlıdır.
 
-OsmAnd arama sonuçlarını otomatik olarak sıralar, bu nedenle yakındaki ve daha ilgili sonuçlar listede daha üstte görünür. Android'de sıralamayı, sonuç listesinin üstündeki sıralama çipiyle değiştirebilirsiniz. Çip seçili seçeneği gösterir. Çipe dokunun ve *Sırala* menüsünde aşağıdakilerden birini seçin:
+OsmAnd arama sonuçlarını otomatik olarak sıralar, bu nedenle yakındaki ve daha ilgili sonuçlar listede daha üstte görünür. Sıralamayı, sonuç listesinin üstündeki sıralama çipiyle değiştirebilirsiniz. Çip seçili seçeneği gösterir. Çipe dokunun ve *Sıralama ölçütü* menüsünde aşağıdakilerden birini seçin:
 - *Alaka düzeyi* — Sonuçları sorgunuzla ne kadar yakından eşleştiklerine göre sıralar.
 - *En yakın* — Sonuçları mesafeye göre sıralar, en yakın sonuçlar önce gösterilir.
 
-Yine Android'de, sonuçların üstünde *Kasaba*, *Şehir*, *Cadde* veya *Posta kodu* gibi nesne türlerine ait çipler görünür. Yalnızca o türdeki sonuçları göstermek için bir çipe dokunun. Daha fazla bilgi için [Arama Sonuçlarını Sıralama](./search-all.md#sorting-search-results) bölümüne bakın.
+Sonuçların üstünde *Kasaba*, *Şehir*, *Cadde* veya *Posta kodu* gibi nesne türlerine ait çipler görünür. Yalnızca o türdeki sonuçları göstermek için bir çipe dokunun. Daha fazla bilgi için [Arama Sonuçlarını Sıralama](./search-all.md#sorting-search-results) bölümüne bakın.
 
-Android'de harita merkezi konumunuzdan 50 m'den fazla uzaktaysa ve harita konumunuzu takip etmiyorsa, arama harita merkezi çevresinde yapılır ve arama alanında *Arama N km uzakta* yazar. Harita merkezi konumunuzdan 70 km'den fazla uzaktaysa, sıralama çipinin yanında arama alanını gösteren bir çip, *Harita merkezi* veya *Konumum*, görünür. Nerede arama yapılacağını seçmek için ona dokunun. Daha fazla bilgi için [Çevrede Arama](./search-all.md#search-around) bölümüne bakın.
+Harita merkezi konumunuzdan 50 m'den fazla uzaktaysa ve harita konumunuzu takip etmiyorsa, arama harita merkezi çevresinde yapılır. Bu durumda, sıralama çipinin yanında arama alanını gösteren bir çip görünebilir. Nerede arama yapılacağını seçmek için ona dokunun: *Harita merkezi*, *Konumum* (*Android*) veya *Yakınımda* (*iOS*). Daha fazla bilgi için [Etrafta Ara](./search-all.md#search-around) bölümüne bakın.
 
 OsmAnd, **Adres Ara** bölümünün bulunduğu *Arama aracına* ulaşmak için çeşitli yollar sunar.
 
@@ -60,7 +60,11 @@ OsmAnd, **Adres Ara** bölümünün bulunduğu *Arama aracına* ulaşmak için �
 - [**Posta kodu ara**](#postcode-search) — Her zaman kullanılabilir. Arama alanını posta kodu girişine geçirir. En az bir karakter yazana kadar liste boş kalır, ardından eşleşen sonuçlar görünür.
 - [**Koordinat arama**](#coordinates-search) — Her zaman kullanılabilir. Koordinat giriş ekranını açar.
 
-**En yakın şehirler** listesi düğmelerin altında görüntülenir ve arama konumunun, yani konumunuzun veya harita merkezinin çevresindeki en fazla 15 şehir ve kasabayı gösterir. Her öğe adı, türünü, *Şehir* veya *Kasaba*, ve arama konumundan uzaklığı ile yönünü gösterir. Android'de bölge de gösterilir.
+iOS'ta düğmeler iki grupta düzenlenmiştir: ilk grupta *&lt;şehir&gt; içinde cadde seç* ve *Şehir seç*, ikinci grupta ise *Posta kodu ara* ve *Koordinat arama*.
+
+Android'de *Adres* sekmesi yalnızca adres sonuçlarını gösterir: şehirler, kasabalar, köyler, caddeler, binalar ve posta kodları. POI'ler ve Wikipedia makaleleri bu sekmenin listelerinde görünmez.
+
+**En yakın şehirler** listesi düğmelerin altında görüntülenir ve arama konumunun, yani konumunuzun veya harita merkezinin çevresindeki en fazla 15 şehir ve kasabayı gösterir. Her öğe adı, türünü (*Şehir* veya *Kasaba*), arama konumundan uzaklığı ile yönünü ve bölgeyi gösterir. Bir şehrin caddelerinin listesini açmak için o şehre dokunun.
 
 ## Tam metin arama {#full-text-search}
 
@@ -144,7 +148,7 @@ Arama motoru ayrıca farklı kelime sırası, yazım farklılıkları, kısaltma
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta cadde arama](@site/static/img/search/town_search_ios.png)
+![iOS'ta cadde arama](@site/static/img/search/town_search_ios.webp)
 
 </TabItem>
 
@@ -154,8 +158,8 @@ Bu arama şekli, seçilen bir yerleşim yeri içindeki belirli konumları bulmay
 
 - Bunu yapmak için **Önce şehir/kasaba/yerleşim yeri belirt** (Android) veya **Şehir seç** (iOS) üzerine dokunun.
 - Açılan listeden gerekli yerleşim yerini seçin. [Burada](#full-text-search) arama sorgularının görüntülenme sırası ve her öğe hakkında hangi bilgilerin mevcut olduğu açıklanmaktadır.
-- Android'de *Alaka düzeyi* veya *En yakın* seçeneğini belirlemek için sıralama çipine dokunun. Harita merkezi konumunuzdan 70 km'den fazla uzaktaysa, *Harita merkezi* ve *Konumum* arasında seçim yapmak için arama alanı çipini kullanın. Sonuçlarda bulunan *Şehir*, *Kasaba* veya *Köy* gibi yerleşim yeri türlerine ait çipler listenin üstünde görünür. Yalnızca o türdeki sonuçları göstermek için bir çipe dokunun.
-- Bir sonraki ekranda, adresi daha da daraltabilir veya yerleşim yerini haritada gösterebilirsiniz. iOS'ta arama alanının altındaki *Haritada göster* düğmesine dokunun. Android'de sağ alt köşedeki yüzen düğme olan *Haritada göster* düğmesine dokunun.
+- *Alaka düzeyi* veya *En yakın* seçeneğini belirlemek için sıralama çipine dokunun. Nerede arama yapılacağını seçmek için arama alanı çipini kullanın. Sonuçlarda bulunan *Şehir*, *Kasaba* veya *Köy* gibi yerleşim yeri türlerine ait çipler listenin üstünde görünür. Yalnızca o türdeki sonuçları göstermek için bir çipe dokunun.
+- Bir sonraki ekranda, adresi daha da daraltabilir veya yerleşim yerini haritada gösterebilirsiniz. Ekranın alt kısmındaki *Haritada göster* düğmesine dokunun.
 - Aramanızı belirtmek için, aradığınız adresin bulunduğu şehrin, kasabanın veya köyün adının tamamını veya yalnızca bir kısmını girebilirsiniz. Bu, aramanızı daraltmanıza ve daha doğru bir liste almanıza olanak tanır.
 - Adresin, ev numarasının veya kavşak adının son öğesine dokunmak, nesnenin [harita bağlam menüsünü](../map/map-context-menu.md#select-an-object-single-tap) açar.  
 
@@ -177,7 +181,7 @@ Bu arama şekli, seçilen bir yerleşim yeri içindeki belirli konumları bulmay
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta cadde arama](@site/static/img/search/address_street_search_3_ios.png) ![iOS'ta cadde arama](@site/static/img/search/address_street_search_4_ios.png)
+![iOS'ta cadde arama](@site/static/img/search/address_street_search_ios.webp) ![iOS'ta cadde arama](@site/static/img/search/address_street_search_4_ios.png)
 
 </TabItem>
 
@@ -187,7 +191,7 @@ Cadde araması, en son aradığınız şehirde yapılır. Adı düğmede göster
 
 - Bu arama türünü kullanmak için **&lt;şehir&gt; içinde cadde ara** (*Android*) veya **&lt;şehir&gt; içinde cadde seç** (*iOS*) üzerine dokunun.
 - Şehir adı arama alanına zaten girilmiştir ve şehrin caddelerinin listesi hemen açılır. Şehir adının yanındaki arama alanına cadde adını yazmaya başlayabilirsiniz ve liste daralacak, size en uygun sonuçları verecektir.
-- Android'de *Alaka düzeyi* veya *En yakın* seçeneğini belirlemek için sıralama çipine dokunun. Harita merkezi konumunuzdan 70 km'den fazla uzaktaysa, *Harita merkezi* ve *Konumum* arasında seçim yapmak için arama alanı çipini kullanın. Sonuçlarda bulunan *Cadde* veya *Bina* gibi nesne türlerine ait çipler listenin üstünde görünür. Yalnızca o türdeki sonuçları göstermek için bir çipe dokunun.
+- *Alaka düzeyi* veya *En yakın* seçeneğini belirlemek için sıralama çipine dokunun. Nerede arama yapılacağını seçmek için arama alanı çipini kullanın. Sonuçlarda bulunan *Cadde* veya *Bina* gibi nesne türlerine ait çipler listenin üstünde görünür. Yalnızca o türdeki sonuçları göstermek için bir çipe dokunun.
 - Bir caddeyi seçerek binalarının listesini açın. Gerekli ev numarasını seçerek adresin [harita bağlam menüsünü](../map/map-context-menu.md#select-an-object-single-tap) açın.
 - Diğer öğelerde, cadde araması [Şehir Seç](#select-city) ile aynıdır.
 
@@ -205,28 +209,22 @@ Cadde araması, en son aradığınız şehirde yapılır. Adı düğmede göster
 
 ![Android'de posta kodu arama](@site/static/img/search/postcode_android.webp)
 
-*Adres* sekmesinde **Posta kodu ara** düğmesine dokunun. Yazmaya başlayana kadar liste boş kalır. Posta kodunu, tek bir rakam bile olsa, girin; uygulama eşleşen posta kodlarının bir listesini sunar.
-
-- *Alaka düzeyi* veya *En yakın* seçeneğini belirlemek için sıralama çipine dokunun. Harita merkezi konumunuzdan 70 km'den fazla uzaktaysa, *Harita merkezi* ve *Konumum* arasında seçim yapmak için arama alanı çipini kullanın. Listede yalnızca posta kodlarını göstermek için *Posta kodu* çipine dokunun.
-- Gerekli posta kodunu seçin. Bu posta koduna sahip caddelerin listesi açılır ve posta kodu arama alanında kalır.
-- Adresi daraltmak için bir cadde ve ardından ev numarasını seçin. Bu, adresin [harita bağlam menüsünü](../map/map-context-menu.md#select-an-object-single-tap) açar.
-- Posta kodunun kendisini haritada görmek için sağ alt köşedeki yüzen düğme olan *Haritada göster* düğmesine dokunun. Harita, posta kodunun [bağlam menüsüyle](../map/map-context-menu.md#select-an-object-single-tap) açılır.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta posta kodu arama](@site/static/img/search/postcode_ios.png)
-
-**Posta kodu aramasını kullanmak için, sadece numarayı girmeniz yeterlidir**, bu tek bir rakamdan bile oluşabilir ve uygulama mevcut ilgili posta kodlarının bir listesini sunar.
-
-- Gerekli kodu seçin ve üzerine dokunun.
-- *Haritada &lt;posta kodu&gt; göster* özelliğini kullanabilirsiniz. Bu, konum hakkında ek bilgi olmaksızın seçilen posta koduyla bir [harita bağlam menüsü](../map/map-context-menu.md#select-an-object-single-tap) açar.
-- Önce listeden gerekli caddeyi ve ardından numarayı seçerek bu koda göre aramanızı daraltabilirsiniz.
+![iOS'ta posta kodu arama](@site/static/img/search/postcode_ios.webp)
 
 </TabItem>
 
 </Tabs>
+
+*Adres* sekmesinde **Posta kodu ara** düğmesine dokunun. Yazmaya başlayana kadar liste boş kalır. Posta kodunu, tek bir rakam bile olsa, girin; uygulama eşleşen posta kodlarının bir listesini sunar.
+
+- *Alaka düzeyi* veya *En yakın* seçeneğini belirlemek için sıralama çipine dokunun. Nerede arama yapılacağını seçmek için arama alanı çipini kullanın. Listede yalnızca posta kodlarını göstermek için *Posta kodu* çipine dokunun.
+- Gerekli posta kodunu seçin. Bu posta koduna sahip caddelerin listesi açılır ve posta kodu arama alanında kalır.
+- Adresi daraltmak için bir cadde ve ardından ev numarasını seçin. Bu, adresin [harita bağlam menüsünü](../map/map-context-menu.md#select-an-object-single-tap) açar.
+- Posta kodunun kendisini haritada görmek için ekranın alt kısmındaki *Haritada göster* düğmesine dokunun. Harita, posta kodunun [bağlam menüsüyle](../map/map-context-menu.md#select-an-object-single-tap) açılır.
 
 **Posta koduna göre arama aşağıdaki durumlarda faydalı olabilir:**
 
@@ -250,7 +248,7 @@ Daha fazla bilgi için **[Birleşik Krallık Posta Kodu verileri](https://github
 
 <TabItem value="ios" label="iOS">
 
-![iOS'ta koordinat arama](@site/static/img/search/coordinates_search_ios.png)
+![iOS'ta koordinat arama](@site/static/img/search/coordinates_search_ios.webp)
 
 </TabItem>
 
@@ -262,6 +260,6 @@ Daha fazla bilgi için **[Birleşik Krallık Posta Kodu verileri](https://github
 ## İlgili Makaleler {#related-articles}
 
 - [Tümünü Ara](./search-all.md)
-- [Keşfet Ara](./search-history.md)
+- [Aramada Gezin](./search-history.md)
 - [POI Ara](./search-poi.md)
 - [Koordinat Ara](./search-coordinates.md)

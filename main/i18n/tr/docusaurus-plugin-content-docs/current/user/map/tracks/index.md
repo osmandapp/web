@@ -41,7 +41,7 @@ Hangi izleri görüntüleyip gizleyeceğinizi seçerek iz görünürlüğünü y
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,show_gpx"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,show_gpx"/>*
 
 ![Harita izlerini yapılandır Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_1_andr.webp)   ![Harita izlerini yapılandır Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_andr.webp)  
 
@@ -49,7 +49,7 @@ Hangi izleri görüntüleyip gizleyeceğinizi seçerek iz görünürlüğünü y
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_gpx_tracks"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_gpx_tracks"/>*
 
 ![Harita izlerini yapılandır iOS](@site/static/img/personal/tracks/follow_track_1_ios.webp)  ![Harita izlerini yapılandır iOS](@site/static/img/personal/tracks/configure_map_track_menu_ios.webp)
 
@@ -65,7 +65,7 @@ Hangi izleri görüntüleyip gizleyeceğinizi seçerek iz görünürlüğünü y
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/> → &#8942; → <Translate android="true" ids="shared_string_show_on_map"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/> → &#8942; → <Translate android="true" ids="shared_string_show_on_map"/>*
 
 ![Android'de izlerle Yerlerim](@site/static/img/personal/tracks/one_track_menu_andr.png)
 
@@ -73,7 +73,7 @@ Hangi izleri görüntüleyip gizleyeceğinizi seçerek iz görünürlüğünü y
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> → seçilen GPX izine uzun dokunun → Haritada göster*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> → seçilen GPX izine uzun dokunun → Haritada göster*
 
 ![iOS'ta bir izin bağlam menüsü](@site/static/img/personal/tracks/one_track_menu_ios.png)
 
@@ -114,7 +114,7 @@ Haritada bir iz seçtiğinizde veya bir izi kaydettikten veya içe aktardıktan 
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *İze dokunun → İz sekmesi → <Translate android="true" ids="analyze_on_map"/>*  
+Şuraya gidin: *İze dokunun → İz sekmesi → <Translate android="true" ids="analyze_on_map"/>*  
 
 ![İz menüsü haritada analiz et Android](@site/static/img/personal/tracks/analyze_track_on_map_andr_new.png)    ![İz menüsü haritada mesafeyi analiz et Android](@site/static/img/personal/tracks/analyze_track_on_map_distance_andr.png)
 
@@ -122,7 +122,7 @@ Haritada bir iz seçtiğinizde veya bir izi kaydettikten veya içe aktardıktan 
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *İze dokunun → İz sekmesi → <Translate ios="true" ids="analyze_on_map"/>*  
+Şuraya gidin: *İze dokunun → İz sekmesi → <Translate ios="true" ids="analyze_on_map"/>*  
 
 ![İz menüsü haritada analiz et](@site/static/img/personal/tracks/track_analyze_ios_new.png)  ![İz menüsü haritada analiz et](@site/static/img/personal/tracks/track_analyze_on_map_ios.png)
 

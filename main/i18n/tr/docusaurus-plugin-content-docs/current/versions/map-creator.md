@@ -7,6 +7,6 @@ import Download from '@site/src/components/buttons/Download.js';
 # OsmAnd MapCreator {#osmand-mapcreator}
 
 
-[**OsmAndMapCreator**](https://wiki.openstreetmap.org/wiki/OsmAndMapCreator), OsmAnd tarafından desteklenen tüm haritaları kendiniz oluşturmak için kullanılabilir. En son sürümü [web sitesinden](https://download.osmand.net/latest-night-build/OsmAndMapCreator-main.zip) indirebilirsiniz. OsmAndMapCreator, raster ve vektör haritaları oluşturmak için kullanıcı arayüzü özelliklerine sahiptir. Vektör harita oluşturmak için OSM dosyasına (`*.pbf, *.osm.gz, *.osm.bz2`) ve çevrimiçi sqlite harita dosyası oluşturmak için `temel döşeme URL'sine` ihtiyacınız olacaktır.
+[**OsmAndMapCreator**](https://wiki.openstreetmap.org/wiki/OsmAndMapCreator), OsmAnd tarafından desteklenen tüm haritaları kendiniz oluşturmak için kullanılabilir. En son sürümü [web sitesinden](https://download.osmand.net/latest-night-build/OsmAndMapCreator-main.zip) indirebilirsiniz. OsmAndMapCreator, raster ve vektör haritaları oluşturmak için kullanıcı arayüzü özelliklerine sahiptir. Vektör harita oluşturmak için OSM dosyasına (`*.pbf, *.osm.gz, *.osm.bz2`) ve çevrimiçi sqlite harita dosyası oluşturmak için `base tile url`'ye ihtiyacınız olacaktır.
 
 <Download link="https://download.osmand.net/latest-night-build/OsmAndMapCreator-main.zip"/>

@@ -50,7 +50,7 @@ Bir rota, belirtilen noktalar arasındaki bir dizi segmentten oluşur. Segmentle
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,plan_a_route"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,plan_a_route"/>*  
 
 ![Rota planla android](@site/static/img/plan-route/plan-route-menu-andr.png)
 
@@ -58,7 +58,7 @@ Bir rota, belirtilen noktalar arasındaki bir dizi segmentten oluşur. Segmentle
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,plan_route"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,plan_route"/>*  
 
 ![Rota planla ios](@site/static/img/plan-route/plan-route-menu-ios.png)
 
@@ -82,13 +82,13 @@ Bir iz oluştururken veya düzenlerken noktaları kolayca yerleştirmek için **
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,plan_a_route,plan_route_open_existing_track"/> / <Translate android="true" ids="plan_route_import_track"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,plan_a_route,plan_route_open_existing_track"/> / <Translate android="true" ids="plan_route_import_track"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,plan_route,plan_route_open_existing_track"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,plan_route,plan_route_open_existing_track"/>*
 
 </TabItem>
 

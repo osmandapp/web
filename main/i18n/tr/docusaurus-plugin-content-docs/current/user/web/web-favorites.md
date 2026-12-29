@@ -1,5 +1,5 @@
 ---
-source-hash: d8e3ac6bca80bf8500f62a33f57fa32a0ee54679443c3fba0d0abe6058494828
+source-hash: 569be238e877b1459090e0a4874d670d25d04a368d9fc2b71e876222031379d9
 sidebar_position: 6
 sidebar_label: Favoriler
 title: Favoriler
@@ -39,6 +39,22 @@ Aşağıdaki eylemler kullanılabilir:
 Bir favoriler klasörü seçtiğinizde, harita otomatik olarak ortalanır ve yakınlaştırma düzeyini ayarlayarak o klasördeki tüm favori noktaları görünür harita alanında gösterir.
 
 Ayrıca, seçilen klasörü incelemeyi kolaylaştırmak için diğer tüm favorileri ve parkurları haritada gizlemek üzere **Odak** düğmesini kullanabilirsiniz. Odak modunu kapatmak, diğer harita nesnelerinin görünürlüğünü geri yükler.
+
+### Favorileri Sırala {#sort-favorites}
+
+Favoriler listesindeki favori klasörlerinin ve bir klasördeki favori noktalarının sırasını değiştirmek için Sıralama düğmesini kullanın. Seçilen sıralama, Favoriler listesi ve her klasör için ayrı ayrı kaydedilir.
+
+- *Favori klasörleri* — Son değiştirme, Ad: A – Z, Ad: Z – A, Önce en yeni tarih, Önce en eski tarih.
+- *Favori noktaları* — Mevcut konuma en yakın, Harita merkezine en yakın, Son değiştirme, Ad: A – Z, Ad: Z – A.
+
+Listedeki her favori noktasında mesafe ve bir yön oku gösterilir. Bunlar mevcut konumunuzdan ölçüldüğünde mavi, görünür harita alanının merkezinden ölçüldüğünde turuncudur.
+
+- *Mevcut konuma en yakın* — noktaları mevcut konumunuza olan mesafeye göre sıralar. Konumunuz kullanılamıyorsa (örneğin tarayıcıda konum erişimi engellenmişse) harita merkezi kullanılır.
+- *Harita merkezine en yakın* — noktaları görünür harita alanının merkezine olan mesafeye göre sıralar.
+
+Sıra, bir klasörü açtığınızda veya bir sıralama seçeneği belirlediğinizde hesaplanır. Haritayı hareket ettirdiğinizde veya konumunuz değiştiğinde mesafeler ve oklar güncellenir ancak sıra aynı kalır. Noktaları yeni konuma göre yeniden sıralamak için aynı seçeneği tekrar seçin.
+
+![Favorileri sıralama](@site/static/img/web/favorites_sort.webp) ![Favorileri sıralama](@site/static/img/web/favorites_sort_map_center.webp)
 
 ### Paylaş {#share}
 
@@ -90,7 +106,7 @@ Adres alanı ayrıca algılanan adresi temizleme veya geri yükleme için hızl�
 
 **Açıklama** bölümü, favoriye notlar veya ek bilgiler eklemenize olanak tanır. Not ekle seçilmesi, açıklamayı ikincil bir panelde düzenleyici olarak açar. Zaten bir açıklama eklenmişse, ana panelde kısa bir önizleme görüntülenir ve iki metin satırıyla sınırlıdır. Açıklama düzenleyici zengin metin biçimlendirmesini destekler ve önceki panele dönüldüğünde değişiklikleri otomatik olarak korur.
 
-Favoriler, daha kolay yönetim ve hızlı erişim için klasörler halinde düzenenebilir. **Klasör** öğesi seçilmesi, mevcut klasörlerin seçilebileceği ikincil bir paneli açar. Önceden kullanılan klasör varsayılan olarak otomatik olarak seçilir. Her klasör ayrıca içinde depolanan favori noktalarının sayısını da gösterir.
+Favoriler, daha kolay yönetim ve hızlı erişim için klasörler halinde düzenlenebilir. **Klasör** öğesi seçilmesi, mevcut klasörlerin seçilebileceği ikincil bir paneli açar. Önceden kullanılan klasör varsayılan olarak otomatik olarak seçilir. Her klasör ayrıca içinde depolanan favori noktalarının sayısını da gösterir.
 
 Yeni klasörler doğrudan klasör seçim panelinden oluşturulabilir. Klasör ekle düğmesi seçilmesi, klasör adını girebileceğiniz ve Favoriler listesindeki konumunu seçebileceğiniz bir iletişim kutusunu açar.
 
@@ -100,7 +116,7 @@ Yeni klasörler doğrudan klasör seçim panelinden oluşturulabilir. Klasör ek
 
 ### Görünüm {#appearance}
 
-**Görünüm** bölümü, favorinin harita üzerinde nasıl görüntürüleceğini özelleştirmenize olanak tanır. Aşağıdaki özellikler kullanılabilir: simge, renk ve şekil. 
+**Görünüm** bölümü, favorinin harita üzerinde nasıl görüntüleneceğini özelleştirmenize olanak tanır. Aşağıdaki özellikler kullanılabilir: simge, renk ve şekil. 
 
 **Simge** seçilmesi, kategorilere ayrılmış simge gruplarını içeren ikincil bir paneli açar.
 

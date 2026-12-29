@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -53,6 +53,7 @@ Bu bölüm, OsmAnd'ın harita üzerinde izleri nasıl görüntülediğini ve gö
 |:----------------------------------------|:---------|
 | `<color>` | - Harita üzerindeki iz çizgisinin rengini tanımlar. <br/> - *Dize:* HEX renk kodu `#RRGGBB` veya `#AARRGGBB` |
 | `<width>` | - İz çizgisinin genişliğini belirtir. <br/> - *Dize:* `“thin”`, `“medium"`, `“bold”` (`“currentTrackWidth”` özniteliği tarafından tanımlanır) veya tamsayı (1-24) |
+| `<line_style>` | - İz çizgisinin stilini tanımlar (yalnızca Android). <br/> - *Dize:* `"solid"` (varsayılan), `"dashed"`, `"dotted"` |
 | `<show_arrows>` | - İz boyunca yön oklarını etkinleştirir veya devre dışı bırakır. <br/> - *Bool:* `"true"` / `"false"` |
 | `<show_start_finish>` | - İzin başlangıcı ve sonu için işaretçileri gösterir veya gizler. <br/> - *Bool:* `"true"` / `"false"` |
 | `<split_type>` | - İz için segmentasyon türünü belirtir. <br/> - *Dize:* `"no_split"`, `"distance"`, `"time"` |
@@ -119,7 +120,7 @@ Aşağıdaki etiketler, OsmAnd'daki ara nokta simgelerinin görünümünü kontr
 
 ```xml
 <wpt lat="52.5163" lon="13.3779">
-  <name>Brandenburg Kapısı</name>
+  <name>Brandenburg Gate</name>
   <extensions>
     <osmand:color>#FF5020</osmand:color>
     <osmand:icon>city_gate</osmand:icon>
@@ -140,21 +141,21 @@ OsmAnd'daki ara noktalar, türlerine göre gruplara ayrılabilir. Bu gruplama, k
 ```xml
 <gpx>
   <wpt lat="1.234" lon="5.678">
-    <name>Suyu görmek için yukarı bak</name>
-    <type>su kemeri</type>
+    <name>Look up to see the water</name>
+    <type>aqueduct</type>
   </wpt>
   <wpt lat="5.678" lon="1.234">
-    <name>Hayaletlere dikkat et</name>
-    <type>kale</type>
+    <name>Beware of ghosts</name>
+    <type>castle</type>
   </wpt>
   <wpt lat="66.666" lon="66.666">
-    <name>Beetlejuice'un evi</name>
-    <type>kale</type>
+    <name>The house of Beetlejuice</name>
+    <type>castle</type>
   </wpt>
   <extensions>
     <osmand:points_groups>
-      <group name="kale" color="#FF0000" icon="historic_castle" background="circle"/>
-      <group name="su kemeri" color="#0000FF" icon="bridge_structure_arch" background="circle"/>
+      <group name="castle" color="#FF0000" icon="historic_castle" background="circle"/>
+      <group name="aqueduct" color="#0000FF" icon="bridge_structure_arch" background="circle"/>
     </osmand:points_groups>
   </extensions>
 </gpx>
@@ -196,12 +197,12 @@ XML sözdizimiyle çakışmaları önlemek için özel karakterleri aşağıdaki
 <metadata>
   <desc>
     &lt;p&gt;
-        İlk paragraf &lt;b&gt;kısa&lt;/b&gt; açıklama olarak görüntülenecektir.
-        HTML etiketleri kısa açıklamalarda kaldırılır.
+        The first paragraph will be displayed as &lt;b&gt;brief&lt;/b&gt; description.
+        HTML tags are stripped in brief descriptions.
     &lt;/p&gt;
     &lt;p&gt;
-      &lt;h3&gt;İkinci paragraf&lt;/h3&gt;
-        &lt;b&gt;Merhaba dünya!&lt;/b&gt;&lt;br/&gt;
+      &lt;h3&gt;Second paragraph&lt;/h3&gt;
+        &lt;b&gt;Hello, world!&lt;/b&gt;&lt;br/&gt;
         &lt;img src="..."/&gt;&lt;br/&gt;
         &lt;a href="..."&gt;url&lt;/a&gt;&lt;br/&gt;
         &lt;table&gt; ... &lt;/table&gt;
@@ -225,7 +226,7 @@ OsmAnd GPX dosyalarında meta veriler, yazar bilgileri veya ara noktalarla URL'l
 ```xml
 <metadata>
   <link href="https://osmand.net/img/logo.png">
-    <text>OsmAnd Logosu</text>
+    <text>OsmAnd Logo</text>
   </link>
 </metadata>
 ```
@@ -302,16 +303,16 @@ Bir gpx dosyası birkaç rota içerebilir. Her biri **trkseg** / **extensions** 
 ```xml
 <trk>
   <trkseg>
-    // Segment noktalarının listesi. Noktaların sırası, rota segmentlerinin sırasına ve uzunluğuna karşılık gelir (<route><segment length="x" ... />).
-    // "length" özniteliğinin değeri, rotanın bu segmentindeki nokta sayısına karşılık gelir.
+    // List of segment points. The order of the points corresponds to the order and length of the route segments (<route><segment length="x" ... />).
+    // The value of the "length" attribute corresponds to the number of points in this segment of the route.
     <trkpt ... ></trkpt>
     <extensions>
-      // Rota segmentlerinin listesi
+      // List of route segments
       <route>
         <segment ... />
       </route>
-      // Rotaya dahil edilen segmentlerin özellikleri.
-      // Bu veriler, bir rotanın ilk yapımı sırasında çevrimdışı haritalardan alınır.
+      // Properties of segments included in the route.
+      // This data is taken from offline maps during the initial construction of a route.
       <types>
         <type ... />
       </types>
@@ -319,16 +320,16 @@ Bir gpx dosyası birkaç rota içerebilir. Her biri **trkseg** / **extensions** 
   </trkseg>
 </trk>
 
-// Ara rota noktalarının listesi. Birden çok rota varsa, rte listesinin sırası rota segmentlerinin sırasıyla eşleşir.
+// List of intermediate route points. If there are multiple routes, the order of the rte list matches the order of the route segments.
 <rte>
   <rtept ... />
-    // "Rota planla" ile oluşturulan rotalar için anahtar noktaların parametreleri kaydedilir.
-    // Eğer rtept ilk ve son değilse, ondan önce (aynı idx ile) trkpt aynı verilerle olacaktır.
+    // For routes built with the "Plan route", the parameters of key points are saved.
+    // If rtept is not first and last, before it (with the same idx) trkpt will be with the same data.
     <extensions>
-      // Sonraki segment için rota profil türü (araba, bisiklet, yaya vb.).
+      // Route profile type for next segment (car, bicycle, pedestrian, etc.).
       <profile>...</profile>
-      // Bu segment için hesaplanan rotanın ilk noktasına karşılık gelen gpx segmentindeki noktanın indeksi.
-      // Eğer rtept ilk ve son değilse, ondan önce (aynı idx ile) trkpt aynı verilerle olacaktır.
+      // The index of the point in the gpx segment that corresponds to the first point of the calculated route for this segment.
+      // If rtept is not first and last, before it (with the same idx) trkpt will be with the same data.
       <trkpt_idx>...</trkpt_idx>
     </extensions>
   </rtept>
@@ -358,10 +359,10 @@ Bir gpx dosyası birkaç rota içerebilir. Her biri **trkseg** / **extensions** 
 ```xml
 <gpx version="1.1" creator="OsmAndRouterV2" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
   <metadata>
-    <name>Cuma 06 Kasım 2020</name>
+    <name>Fri 06 Nov 2020</name>
   </metadata>
   <trk>
-    <name>Cuma 06 Kasım 2020</name>
+    <name>Fri 06 Nov 2020</name>
     <trkseg>
       <trkpt lat="52.3639849" lon="4.8900533">
         <ele>0.801</ele>
@@ -462,7 +463,7 @@ Aşağıdaki etiketlerle iz çizgilerini özelleştirin:
 <gpx>
   <metadata>
     <name>
-      Meta Verilerde bulunan iz adı
+      Track name located in Metadata
     </name>
   </metadata>
   <trk>
@@ -503,7 +504,7 @@ Hiçbir kalkan özelliği tanımlanmamışsa, OsmAnd iz için otomatik boyutland
 ```xml
 <gpx>
   <trk>
-    <name>Örnek Rota</name>
+    <name>Sample Route</name>
   </trk>
   <extensions>
     <osmand:shield_text>ABC</osmand:shield_text>
@@ -569,7 +570,7 @@ Ara nokta simgeleri aşağıdaki etiketlerle özelleştirilebilir:
 ```xml
 <gpx>
   <metadata>
-    <name>Xemxija Miras Yolu</name>
+    <name>Xemxija Heritage Trail</name>
   </metadata>
   <extensions>
     <osmand:ref>XHT</osmand:ref>
@@ -577,7 +578,7 @@ Ara nokta simgeleri aşağıdaki etiketlerle özelleştirilebilir:
   <wpt lat="35.948477" lon="14.3806796">
     <name>Il-Mighba Rumana</name>
     <extensions>
-      <osmand:name_-_en>Roma Arı Kovanı</osmand:name_-_en>
+      <osmand:name_-_en>The Roman Apiary</osmand:name_-_en>
     </extensions>
   </wpt>
 </gpx>

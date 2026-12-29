@@ -94,7 +94,7 @@ UNESCO Küresel Jeoparklar Ağı listesi veya dünyanın en büyük ve en karma�
 *Seyahat rehberleri* ekranı iki genel bölümden oluşur: bir [*arama alanı*](#search) ve iki sekmeli bir *seyahat rehberleri* listesi: *[<Translate android="true" ids="shared_string_explore"/> ve <Translate android="true" ids="saved_articles"/>](#explore-and-bookmark)*. Tek bir sekme dokunuşuyla aralarında geçiş yapabilirsiniz.
 *Seyahat Rehberleri*'ni (*<Translate android="true" ids="shared_string_menu,shared_string_travel_guides"/>*), açtığınızda, OsmAnd size haritanın mevcut merkezinin coğrafi koordinatlarına yakın ilginç yerler hakkındaki makaleleri gösterecektir. Listedeki öğeye dokunduğunuzda, [Seyahat rehberi makalesi](#travel-article) açılır. Ekranın altında *Yer İşaretleri sekmesine* bir geçiş bulunur.  
 
-### Keşfet ve Yer İşareti Koy {#explore-and-bookmark}
+### Gezin ve Yer İşareti Koy {#explore-and-bookmark}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -112,7 +112,7 @@ UNESCO Küresel Jeoparklar Ağı listesi veya dünyanın en büyük ve en karma�
 
 </Tabs>
 
-**Keşfet** veya **<Translate android="true" ids="popular_destinations"/>** sekmesinde, ekranın merkezine bitişik (konum dışı) en iyi 30 makale listelenir. Başlığı ve makalenin kısa bir açıklaması olan listeden bir öğeye dokunarak, o makalenin tam metnini görüntüleyebilirsiniz.  
+**Gezin** veya **<Translate android="true" ids="popular_destinations"/>** sekmesinde, ekranın merkezine bitişik (konum dışı) en iyi 30 makale listelenir. Başlığı ve makalenin kısa bir açıklaması olan listeden bir öğeye dokunarak, o makalenin tam metnini görüntüleyebilirsiniz.  
 *Yer İşareti düğmesine* dokunursanız, makale daha sonra okumak üzere kaydedilecek ve Yer İşaretleri sekmesinde mevcut olacaktır. *Yer İşaretli Makaleler* sekmesinde, makaleler kaydedildikleri gibi düzenlenir, en yeni makaleler en üsttedir.
 
 - &nbsp;**<Translate android="true" ids="shared_string_read"/>**. [Seyahat makalesini](#travel-article) açar.
@@ -192,7 +192,7 @@ Seçenekler menüsünde, çevrimdışı olduğunuzda kullanmak üzere görüntü
 
 </Tabs>
 
-*[Keşfet sekmesindeki](#explore-and-bookmark)* önerilen seçeneklerden veya *[Ara](#search)* seçeneğini kullanarak bir makaleyi açabilirsiniz. Bir *Seyahat rehberi makalesinden* *[Noktalar](#points)* adı verilen turistik yerleri OsmAnd haritasına eklediğinizde, yol noktasının [açıklama bölümündeki](../map/tracks/track-context-menu.md#description-and-info) *Tamamını oku* düğmesini kullanarak makaleyi de açabilirsiniz.
+*[Gezin sekmesindeki](#explore-and-bookmark)* önerilen seçeneklerden veya *[Ara](#search)* seçeneğini kullanarak bir makaleyi açabilirsiniz. Bir *Seyahat rehberi makalesinden* *[Noktalar](#points)* adı verilen turistik yerleri OsmAnd haritasına eklediğinizde, yol noktasının [açıklama bölümündeki](../map/tracks/track-context-menu.md#description-and-info) *Tamamını oku* düğmesini kullanarak makaleyi de açabilirsiniz.
 
 Ekranın üst kısmında aşağıdaki kontroller bulunur:
 
@@ -226,7 +226,7 @@ Ekranın altında şu düğmeler bulunur:
 </Tabs>
 
 *Seyahat rehberi makalelerinde*, bir makaleden diğerine geçmek için **Gezinme menüsünü** kullanın. Buna, resmin üzerindeki adres alanına dokunarak erişebilirsiniz. NOT, Seyahat Rehberlerindeki makaleler şu şekilde gruplandırılmıştır: *Kıta → Bölge → Ülke → Eyalet (bölge) → Şehir*.
-Ekranın sol üst köşesindeki oka dokunursanız, doğrudan *Keşfet* veya *Yer İşaretli makaleler* sekmesine gidersiniz (daha önce hangi sekmeyi açtığınıza bağlı olarak).
+Ekranın sol üst köşesindeki oka dokunursanız, doğrudan *Gezin* veya *Yer İşaretli makaleler* sekmesine gidersiniz (daha önce hangi sekmeyi açtığınıza bağlı olarak).
 
 
 ### İçindekiler tablosu {#table-of-contents}

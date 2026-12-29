@@ -33,7 +33,7 @@ Araç rotalama, sürücülerin varış noktalarına en verimli ve doğrudan rota
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,route_parameters"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,route_parameters"/>*
 
 ![Araç rotalama ayarları Android](@site/static/img/navigation/routing/routing_car_settings_andr_2.webp)
 
@@ -41,7 +41,7 @@ Araç rotalama, sürücülerin varış noktalarına en verimli ve doğrudan rota
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,route_parameters"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,route_parameters"/>*
 
 ![Araç rotalama ayarları iOS 1](@site/static/img/navigation/routing/car_routing_ios.png)
 
@@ -71,7 +71,7 @@ Kamyon rotalama, araç rotalamasına benzer, ancak büyük ticari araç sürüc�
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,route_parameters"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,route_parameters"/>*
 
 ![Kamyon rotalama ayarları Android 2](@site/static/img/navigation/routing/routing_truck_andr.png)
 
@@ -79,7 +79,7 @@ Kamyon rotalama, araç rotalamasına benzer, ancak büyük ticari araç sürüc�
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,route_parameters"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,route_parameters"/>*
 
 ![Kamyon rotalama ayarları iOS 2](@site/static/img/navigation/routing/truck_routing_ios.png)
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title: Ekranı Yapılandır
 ---
@@ -617,6 +617,13 @@ Widget panelleri, düğmeler ve diğer ayarlar Portre sekmesinde yapılandırıl
 - **<Translate ios="true" ids="copy_from_portrait_layout"/>** – Yatay sekmesinde kullanılabilir. Panelin widget listesini Portre düzeninden kopyalar.
 
 Yalnızca widget listesi kopyalanır ve işlem aynı profil içinde uygulanır.
+
+iPhone Duo'da, *<Translate ios="true" ids="layer_map_appearance"/>* içindeki **<Translate ios="true" ids="unfolded_screen"/>** ayarı, cihaz açıldığında **<Translate ios="true" ids="map_orientation_portrait"/>** düzeninin mi yoksa **<Translate ios="true" ids="map_orientation_landscape"/>** düzeninin mi kullanılacağını belirler. Ayar her profil için ayrı kaydedilir. Cihaz katlandığında düzen, her zamanki gibi ekran yönelimini takip eder.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – açık ekranda her zaman Portre düzeni kullanılır.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – cihaz dik tutulduğunda Yatay düzeni, yan tutulduğunda Portre düzeni kullanılır.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – cihaz dik tutulduğunda Portre düzeni, yan tutulduğunda Yatay düzeni kullanılır.
+- **<Translate ios="true" ids="shared_string_always"/>** – açık ekranda her zaman Yatay düzeni kullanılır. Bu seçenek varsayılan olarak seçilidir.
 
 </TabItem>
 

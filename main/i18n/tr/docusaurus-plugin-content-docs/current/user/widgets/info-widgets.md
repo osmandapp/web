@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title:  Bilgi Widget'ları
 ---
@@ -709,12 +709,12 @@ Bu, Mapillary uygulamasına hızlı erişim sağlayan bir Mapillary eklentisi wi
 <InfoAndroidOnly />
 
 :::note
-Ses/Video Notları widget'larını harita ekranına eklemek için OsmAnd [Ses/Video Notları eklentisini](../plugins/audio-video-notes.md) etkinleştirin.
+Ses/Video Notları widget'larını harita ekranına eklemek için OsmAnd [Ortam eklentisini](../plugins/audio-video-notes.md) etkinleştirin.
 :::
 
 ![Ses-video notları widget'ı](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-Bunlar, sesli, görüntülü veya fotoğraf notları almaya başlamak/durdurmak için hızlı erişim sağlayan Ses/video notları eklentisi widget'larıdır.  
+Bunlar, sesli, görüntülü veya fotoğraf notları almaya başlamak/durdurmak için hızlı erişim sağlayan Ortam eklentisi widget'larıdır.  
 
 Hangi eylemin varsayılan olarak seçileceğini yapılandırabilirsiniz:
 

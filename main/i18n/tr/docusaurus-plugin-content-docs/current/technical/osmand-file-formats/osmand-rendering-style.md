@@ -21,9 +21,9 @@ Harita stili dosyası birkaç bölümden oluşur.
 | **Öznitelikler** ve **sabitler** | `<renderingAttribute>` ve `<renderingConstant>` olarak tanımlanır, farklı harita nesneleri için aynı oluşturma stili bloklarının yeniden kullanılmasına olanak tanır | 
 | **Sıra** bölümü | [`<order>`](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml#L2876) bloğu olarak tanımlanır. Her harita nesnesi, nokta, çizgi veya çokgen (`objectType`) olarak oluşturulup oluşturulmayacağını ve hangi `order` ile görüntüleneceğini belirlemek için sıra bölümünde aranır. **Arama parametreleri** (girdi): `tag`, `value`, `zoom`, `point` (doğru veya yanlış), `area` (osm türü), `cycle` (başlangıç ve bitiş noktası aynı). **Arama sonucu** (çıktı): `objectType` (nokta = 1, çizgi = 2, çokgen = 3), `order` (0-255). Oluşturma sırası şu şekilde tanımlanır: çokgenler, çizgi gölgeleri, çizgiler, noktalar. Çokgenler için `order` aynıysa, çokgenler en büyük çokgenden en küçüğe doğru görüntülenir. Not: çokgenler kısmen üst üste binmemelidir, aksi takdirde davranış tanımlı değildir. |
 | **Metin** bölümü | [`<text>`](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml#L3811) bloğu olarak tanımlanır. Görüntülenen her harita nesnesi, metni görüntüleyip görüntülemeyeceğini ve nasıl görüntüleneceğini belirlemek için aranır. **Arama parametreleri** (girdi): `tag`, `value`, `zoom`, `nameTag` (her metin etiketi kontrol edilir). **Arama sonucu** (çıktı): `textOnPath`, `textMinDistance` (aynı metinler arasındaki kenar boşluğu, örn. yol adları, referanslar), `textSize`, `textColor`, `textHaloRadius`, `textOrder`, `textDy`, `textBold`, `nameTag2` (varsa parantez içinde ek ad), `textShield` (metnin etrafındaki arka plan), `icon` (metin yerine simge), `textItalic`, `textWrapWidth`, `intersectionMargin` (metnin üst üste binmemesi için ek kenar boşluğu). |
-| **Nokta** bölümü | [`<point>`](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml#6467) bloğu olarak tanımlanır. Görüntülenen her nokta harita nesnesi (sıra bölümünde tanımlanır), nasıl görüntüleneceğini belirlemek için bu bölümde aranır. **Arama parametreleri** (girdi): `tag`, `value`, `zoom`, `e`. **Arama sonucu** (çıktı): `shield` (simge kalkanı), `icon`, `iconVisibleSize` (simgeleri karıştırmamak için ek boşluk), `iconOrder`, `intersectionSizeFactor`. |
-| **Çokgen** bölümü | [`<polygon>`](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml#8580) bloğu olarak tanımlanır. Görüntülenen her çokgen harita nesnesi (sıra bölümünde tanımlanır), nasıl görüntüleneceğini belirlemek için bu bölümde aranır. **Arama parametreleri** (girdi): `tag`, `value`, `zoom`. **Arama sonucu** (çıktı): `color` (çokgeni doldurma rengi), `shader` (aynı simgeyle çokgeni doldurma), `color_2, color_N` (çokgenin etrafındaki çizginin rengi), `strokeWidth_2` (çizgi genişliği), `pathEffect_2`, `cap_2`. |
-| **Çizgi** bölümü | [`<line>`](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml#9535) bloğu olarak tanımlanır. Görüntülenen her çizgi harita nesnesi (sıra bölümünde tanımlanır), nasıl görüntüleneceğini belirlemek için bu bölümde aranır. 1 çizgi nesnesi, -2 katman aşağıya ve 7 katman yukarıya kadar birden çok birleşik çizgi olarak oluşturulabilir. **Arama parametreleri** (girdi): `tag`, `value`, `zoom`, `nameTag` (her metin etiketi kontrol edilir). **Arama sonucu** (çıktı): `color, color_*` (çokgenin etrafındaki çizginin rengi), `strokeWidth, strokeWidth_*` (çizgi genişliği), `pathEffect, pathEffect_*` (yol efekti), `cap, cap_*` (BUTT, ROUND, SQUARE), `pathIcon`, `pathIconStep`, `shadowRadius` (çizginin etrafındaki gölge). |
+| **Nokta** bölümü | [`<point>`](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml#6467) bloğu olarak tanımlanır. Görüntülenen her nokta harita nesnesi (`order` bölümünde tanımlanır), nasıl görüntüleneceğini belirlemek için bu bölümde aranır. **Arama parametreleri** (girdi): `tag`, `value`, `zoom`, `e`. **Arama sonucu** (çıktı): `shield` (simge kalkanı), `icon`, `iconVisibleSize` (simgeleri karıştırmamak için ek boşluk), `iconOrder`, `intersectionSizeFactor`. |
+| **Çokgen** bölümü | [`<polygon>`](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml#8580) bloğu olarak tanımlanır. Görüntülenen her çokgen harita nesnesi (`order` bölümünde tanımlanır), nasıl görüntüleneceğini belirlemek için bu bölümde aranır. **Arama parametreleri** (girdi): `tag`, `value`, `zoom`. **Arama sonucu** (çıktı): `color` (çokgeni doldurma rengi), `shader` (aynı simgeyle çokgeni doldurma), `color_2, color_N` (çokgenin etrafındaki çizginin rengi), `strokeWidth_2` (çizgi genişliği), `pathEffect_2`, `cap_2`. |
+| **Çizgi** bölümü | [`<line>`](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml#9535) bloğu olarak tanımlanır. Görüntülenen her çizgi harita nesnesi (`order` bölümünde tanımlanır), nasıl görüntüleneceğini belirlemek için bu bölümde aranır. 1 çizgi nesnesi, -2 katman aşağıya ve 7 katman yukarıya kadar birden çok birleşik çizgi olarak oluşturulabilir. **Arama parametreleri** (girdi): `tag`, `value`, `zoom`, `nameTag` (her metin etiketi kontrol edilir). **Arama sonucu** (çıktı): `color, color_*` (çokgenin etrafındaki çizginin rengi), `strokeWidth, strokeWidth_*` (çizgi genişliği), `pathEffect, pathEffect_*` (yol efekti), `cap, cap_*` (BUTT, ROUND, SQUARE), `pathIcon`, `pathIconStep`, `shadowRadius` (çizginin etrafındaki gölge). |
 
 
 ## Harita Özelliği Seçicileri {#map-feature-selectors}
@@ -57,7 +57,7 @@ Oluşturma öznitelikleri, ekstra seçicilerle gömülü bir yapıya sahip olabi
 
 ### Özel öznitelikler {#special-attributes}
 
-Özel öznitelikler, seçiciler tarafından kullanılmayan ancak uygulama içinde çizilen belirli bir özelliği (örn. navigasyon rotası, cetvel, gpx izi vb.) sorgulamak için doğrudan kod tarafından kullanılan `<renderingAttribute>`'lerdir.
+Özel öznitelikler, seçiciler tarafından kullanılmayan ancak uygulama içinde çizilen belirli bir özelliği (örn. navigasyon rotası, cetvel, gpx izi vb.) sorgulamak için doğrudan kod tarafından kullanılan `<renderingAttribute >`'lerdir.
 
 
 | Özel öznitelik | Açıklama |
@@ -94,14 +94,14 @@ Harita stili parametreleri, tek bir dosya tanımı içinde birden çok oluşturm
 
 İşte `baseAppMode` parametresinin tanımı. `possibleValues`, OsmAnd UI'da görüntülenecek değerlerdir, `category` bu özelliğin hangi UI kategorisine ait olduğunu gösterir.
 ```
-<renderingProperty attr="baseAppMode" name="Varsayılan Oluşturma modu" description="Temel (üst) profile göre ilgili Kullanıcı Profili için harita optimizasyonu"
+<renderingProperty attr="baseAppMode" name="Default Rendering mode" description="Map optimization for respective User Profile based on base (parent) profile"
 		type="string" possibleValues="default, car, bicycle, pedestrian, public_transport, boat, ski"/>
 ```
 
 Daha sonra seçim stilinde, bu seçicinin ne zaman uygulanabileceğini, yani kullanıcı tarafından belirtilen hangi uygulama modu için uygulanabileceğini belirtebilirsiniz.
 ```
 <renderingAttribute name="roadsDensityLimitPerTile">
-		<!-- Döşeme başına görüntülenecek yol sayısı -->
+		<!-- Number of roads to display per tile -->
 		<case moreDetailed="true" attrIntValue="55"/>
 		<case baseAppMode="pedestrian" attrIntValue="40"/>
 		<case baseAppMode="bicycle" attrIntValue="40"/>
@@ -109,4 +109,4 @@ Daha sonra seçim stilinde, bu seçicinin ne zaman uygulanabileceğini, yani kul
 	</renderingAttribute>
 ```
 
-Yani kullanıcı `moreDetailed=true` seçerse, yoğunluk için çıktı değeri `55` olacak ve `baseAppMode=pedestrian` (başka bir parametre) ise `40` olacak, aksi takdirde `60` olacaktır.
+Yani kullanıcı `moreDetailed=true` seçerse, yoğunluk için çıktı değeri `55` olacak ve `baseAppMode=pedestrian` (başka bir parametre) ise `40` olacak, aksi takdirde 60 olacaktır.

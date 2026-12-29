@@ -1,5 +1,5 @@
 ---
-source-hash: 1176bc70f0db3fedccaa5992751e310f41f9966db20541d5d42567f84fffd660
+source-hash: 66ff3ca9baff5df8c309c17dc828d896145c55452c6057b4ab0492ba928ec74a
 sidebar_position: 1
 sidebar_label: Giriş
 title: Web Planlayıcıya Giriş
@@ -55,10 +55,10 @@ Web Harita Portalı, giriş yapmadan, OsmAnd Start ile ve OsmAnd Pro ile olmak �
 | [Rota Planlayıcı](./planner.md) | Giriş Yapmadan |
 | [Hava Durumu Katmanları](./web-weather.md) | Giriş Yapmadan |
 | [Ayarlar](./web-map.md#settings) | Giriş Yapmadan |
-| [Harita Menüsünü Yapılandırma](./web-map.md#configure-map-menu) ([POI'ler](./web-map.md#poi-overlay), [Favoriler](./web-map.md#favorites), [Parkurlar](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) or [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [Harita Menüsünü Yapılandırma](./web-map.md#configure-map-menu) ([Arazi](./web-map.md#terrain))| [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [OsmAnd Cloud Senkronizasyonu](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) or [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [Web Arama, Popüler Yerler](./web-search.md) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) or [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Harita Menüsünü Yapılandırma](./web-map.md#configure-map-menu) ([POI'ler](./web-map.md#poi-overlay), [Favoriler](./web-map.md#favorites), [Parkurlar](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) veya [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Harita Menüsünü Yapılandırma](./web-map.md#configure-map-menu) ([Kontur çizgileri](./web-map.md#contour-lines), [Arazi](./web-map.md#terrain))| [Maps+ veya OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [OsmAnd Cloud Senkronizasyonu](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) veya [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Web Arama, Popüler Yerler](./web-search.md) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) veya [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Parkur klasörleri ve Katman](./web-tracks.md) | [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 
 

@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Genel Bakış {#overview}
 
-:::info Pro feature
+:::info Pro özelliği
 Araç Metrikleri eklentisi, [**OsmAnd Pro**](../purchases/index.md) ücretli bir özelliktir <ProFeature />. Araç hızı ve Motor devri bilgileri OsmAnd ücretsiz sürümünde mevcuttur.
 :::
 
@@ -30,13 +30,13 @@ Araç Metrikleri eklentisi, [**OsmAnd Pro**](../purchases/index.md) ücretli bir
 
 <TabItem value="android" label="Android">
 
-![OBD settings](@site/static/img/plugins/obd/obd_overview_2.png)
+![OBD ayarları](@site/static/img/plugins/obd/obd_overview_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OBD settings](@site/static/img/plugins/obd/obd_overview_ios.png)
+![OBD ayarları](@site/static/img/plugins/obd/obd_overview_ios.png)
 
 </TabItem>
 
@@ -65,7 +65,7 @@ Bir OBD-II tarayıcısından veri kullanmak için:
 
 |  |  |
 |--|--|
-|![OBD connection](@site/static/img/plugins/obd/obd_connect.png)|![OBD connection](@site/static/img/plugins/obd/obd_connect_2.png)|
+|![OBD bağlantısı](@site/static/img/plugins/obd/obd_connect.png)|![OBD bağlantısı](@site/static/img/plugins/obd/obd_connect_2.png)|
 
 </TabItem>
 
@@ -73,7 +73,7 @@ Bir OBD-II tarayıcısından veri kullanmak için:
 
 |  |  |
 |--|--|
-|![OBD connection](@site/static/img/plugins/obd/obd_connect_ios.png)|![OBD connection](@site/static/img/plugins/obd/obd_connect_ios_2.png)|
+|![OBD bağlantısı](@site/static/img/plugins/obd/obd_connect_ios.png)|![OBD bağlantısı](@site/static/img/plugins/obd/obd_connect_ios_2.png)|
 
 </TabItem>
 
@@ -97,7 +97,7 @@ Listeden OBD-II cihazınızı seçin ve bağlantıyı kurun.
 
 |  |  |
 |--|--|
-|![OBD settings](@site/static/img/plugins/obd/obd_settings.png)|![OBD settings](@site/static/img/plugins/obd/obd_settings_1.png)|
+|![OBD ayarları](@site/static/img/plugins/obd/obd_settings.png)|![OBD ayarları](@site/static/img/plugins/obd/obd_settings_1.png)|
 
 
 </TabItem>
@@ -108,7 +108,7 @@ Listeden OBD-II cihazınızı seçin ve bağlantıyı kurun.
 
 |  |  |
 |--|--|
-|![OBD settings](@site/static/img/plugins/obd/obd_settings_ios.png)|![OBD settings](@site/static/img/plugins/obd/obd_settings_ios_1.png)|
+|![OBD ayarları](@site/static/img/plugins/obd/obd_settings_ios.png)|![OBD ayarları](@site/static/img/plugins/obd/obd_settings_ios_1.png)|
 
 </TabItem>
 
@@ -165,7 +165,7 @@ Metrikler netlik için kategorize edilmiştir. Gelişmiş teşhis araçları, bu
 
 | | |
 |--|--|
-|![OBD recording](@site/static/img/plugins/obd/obd_recording.png)| ![OBD recording](@site/static/img/plugins/obd/obd_recording_1.png)|
+|![OBD kaydı](@site/static/img/plugins/obd/obd_recording.png)| ![OBD kaydı](@site/static/img/plugins/obd/obd_recording_1.png)|
 
 
 </TabItem>
@@ -176,7 +176,7 @@ Metrikler netlik için kategorize edilmiştir. Gelişmiş teşhis araçları, bu
 
 | | |
 |--|--|
-|![OBD recording](@site/static/img/plugins/obd/obd_recording_ios.png)| ![OBD recording](@site/static/img/plugins/obd/obd_recording_ios_1.png)|
+|![OBD kaydı](@site/static/img/plugins/obd/obd_recording_ios.png)| ![OBD kaydı](@site/static/img/plugins/obd/obd_recording_ios_1.png)|
 
 </TabItem>
 
@@ -207,7 +207,7 @@ Bu etiketler, kaydedilen GPX dosyasını incelerken belirli araç verilerini tan
 
 | | |
 |--|--|
-|![OBD settings](@site/static/img/plugins/obd/obd_widget_1_new.png)| ![OBD settings](@site/static/img/plugins/obd/obd_widget.png)|
+|![OBD ayarları](@site/static/img/plugins/obd/obd_widget_1_new.png)| ![OBD ayarları](@site/static/img/plugins/obd/obd_widget.png)|
 
 
 </TabItem>
@@ -218,7 +218,7 @@ Bu etiketler, kaydedilen GPX dosyasını incelerken belirli araç verilerini tan
 
 | | |
 |--|--|
-|![OBD settings](@site/static/img/plugins/obd/obd_widget_ios_1_neww.png)| ![OBD settings](@site/static/img/plugins/obd/obd_widget_ios.png)|
+|![OBD ayarları](@site/static/img/plugins/obd/obd_widget_ios_1_neww.png)| ![OBD ayarları](@site/static/img/plugins/obd/obd_widget_ios.png)|
 
 </TabItem>
 

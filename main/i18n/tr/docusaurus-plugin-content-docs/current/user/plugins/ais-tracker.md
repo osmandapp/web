@@ -51,13 +51,13 @@ AIS, *VHF frekanslarında* (161.975 MHz ve 162.025 MHz) çalışır ve görüş 
 
 <TabItem value="android" label="Android">
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais.png)
+![AIS gemi takipçisi](@site/static/img/plugins/ais/ais.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais.webp)
+![AIS gemi takipçisi](@site/static/img/plugins/ais/ais.webp)
 
 </TabItem>
 
@@ -76,13 +76,13 @@ Doğru şekilde ayarlandığında, gemi konumları haritada görünecektir. Teme
 
 <TabItem value="android" label="Android">
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais_menu.png) ![AIS vessel tracker](@site/static/img/plugins/ais/ais_menu_2.png)
+![AIS gemi takipçisi](@site/static/img/plugins/ais/ais_menu.png) ![AIS gemi takipçisi](@site/static/img/plugins/ais/ais_menu_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais_menu.webp)
+![AIS gemi takipçisi](@site/static/img/plugins/ais/ais_menu.webp)
 
 </TabItem>
 
@@ -167,7 +167,7 @@ AIS gemileri üç tür veri iletir:
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,plugin_ais_tracker_name,shared_string_settings"/>*
 
-![AIS settings](@site/static/img/plugins/ais/ais_settings_2.webp)  
+![AIS ayarları](@site/static/img/plugins/ais/ais_settings_2.webp)  
 
 </TabItem>
 
@@ -175,7 +175,7 @@ AIS gemileri üç tür veri iletir:
 
 *<Translate ios="true" ids="shared_string_menu,plugins_menu_group"/>* → *AIS gemi takipçisi* → *<Translate ios="true" ids="shared_string_settings"/>* 
 
-![AIS vessel tracker](@site/static/img/plugins/ais/ais_settings_ios.webp)
+![AIS gemi takipçisi](@site/static/img/plugins/ais/ais_settings_ios.webp)
 
 </TabItem>
 
@@ -191,16 +191,16 @@ AIS gemileri üç tür veri iletir:
 | IP adresi | AIS veri kaynağının IP'sini tanımlayın (TCP kullanılıyorsa) | `192.168.200.16` |
 | TCP bağlantı noktası   | AIS verileri için TCP bağlantı noktası numarasını tanımlayın | `4001` |
 | UDP bağlantı noktası | OsmAnd AIS alımı için UDP bağlantı noktasını tanımlayın  | `10110` |
-| OsmAnd duraklatıldığında bile AIS verilerini al (*Yalnızca Android*)   | OsmAnd duraklatıldığında veya arka planda çalışırken AIS ileti dinleyicisini çalışır durumda tutun. Devre dışı bırakılırsa, OsmAnd arka plandayken AIS iletileri alınmaz  | `Evet/Hayır` |
-| NMEA'yı konum kaynağı olarak kullan (*Yalnızca iOS*)   | RMC/GGA NMEA mesajlarından gelen GPS konumlarını Benim konumum olarak kullan  | `Açık/Kapalı` |
+| OsmAnd duraklatıldığında bile AIS verilerini al (*Yalnızca Android*)   | OsmAnd duraklatıldığında veya arka planda çalışırken AIS ileti dinleyicisini çalışır durumda tutun. Devre dışı bırakılırsa, OsmAnd arka plandayken AIS iletileri alınmaz  | `Yes/No` |
+| NMEA'yı konum kaynağı olarak kullan (*Yalnızca iOS*)   | RMC/GGA NMEA mesajlarından gelen GPS konumlarını Benim konumum olarak kullan  | `On/Off` |
 | | | |
 | **AIS Sinyal alım zaman aşımı** | |  |
-| Gemi güncelliğini yitirme zaman aşımı      | Gemi güncelliğini yitirme görünürlüğü için zaman aşımı ayarlayın: bu süre boyunca sinyal alınmazsa gemi simgesi üstü çizili olur | `2 - 15 dk / Devre Dışı` |
-| Gemi kaybolduğunda görünürlük için zaman aşımı     | AIS nesnesi görünürlüğü için bir zaman aşımı ayarlayın: Belirtilen süre içinde sinyal alınmazsa nesne ekrandan otomatik olarak kaldırılır | `3 - 20 dk` |
+| Gemi güncelliğini yitirme zaman aşımı      | Gemi güncelliğini yitirme görünürlüğü için zaman aşımı ayarlayın: bu süre boyunca sinyal alınmazsa gemi simgesi üstü çizili olur | `2 - 15 min / Disabled` |
+| Gemi kaybolduğunda görünürlük için zaman aşımı     | AIS nesnesi görünürlüğü için bir zaman aşımı ayarlayın: Belirtilen süre içinde sinyal alınmazsa nesne ekrandan otomatik olarak kaldırılır | `3 - 20 min` |
 | | | |
 | **En Yakın Yaklaşma Noktası (CPA) Uyarıları** | | |
-| CPA Uyarı Süresi | CPA'ya kadar olan süre bu limitin altındaysa gemi kırmızı renkle işaretlenir | `1 - 60 dk / Devre Dışı` |
-| CPA Uyarı Mesafesi | CPA'ya olan mesafe bu limitin altındaysa gemi kırmızı renkle işaretlenir | `0.02 - 2 deniz mili` |
+| CPA Uyarı Süresi | CPA'ya kadar olan süre bu limitin altındaysa gemi kırmızı renkle işaretlenir | `1 - 60 min / Disabled` |
+| CPA Uyarı Mesafesi | CPA'ya olan mesafe bu limitin altındaysa gemi kırmızı renkle işaretlenir | `0.02 - 2 nautical miles` |
 
 
 ### AIS Simülasyon Modu {#ais-simulation-mode}

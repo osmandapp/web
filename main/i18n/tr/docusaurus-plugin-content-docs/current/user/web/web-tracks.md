@@ -1,5 +1,5 @@
 ---
-source-hash: 0c19d193401abb84484ff5570c24cad44445840c466f64041a7446ed6afebfa6
+source-hash: 691acdae756813975ca88fcb3e5fbca82e793e2046cb84c4dd634c1119a51b49
 sidebar_position: 5
 sidebar_label: Parkurlar
 title: Parkurlar
@@ -79,7 +79,7 @@ Ana listenin altında, **Son görülenler** bölümü, daha önce haritada göst
 Üç nokta düğmesine (⋮) tıklayarak *Parkur Klasörü* menüsünü açın. Buradan şunları yapabilirsiniz:
 
  - OSF olarak indir.
- - OBF Koleksiyonu olarak indir. Klasörü OsmAnd İkili Formatında dışa aktarın, [OBF dosyası](https://osmand.net/docs/technical/osmand-file-formats/osmand-obf/) veya [Seyahat OBF](https://osmand.net/blog/routes#generated-travel-routes) seçin.
+ - OBF koleksiyonu olarak indir. Klasörü OsmAnd İkili Formatında dışa aktarın, [OBF dosyası](https://osmand.net/docs/technical/osmand-file-formats/osmand-obf/) veya [Seyahat OBF](https://osmand.net/blog/routes#generated-travel-routes) seçin.
       -  **OBF dosyası**. Çevrimdışı bir OBF haritasını indirip cihazınızda OsmAnd ile açabilirsiniz. Haritada çok sayıda parkur görüntülemek için uygundur.
       -  **Seyahat OBF**. Parkurların haritasını bir seyahat kitabı olarak da içe aktarabilirsiniz, bu sayede haritada bireysel parkurları seçebilir ve bunları normal GPX dosyaları gibi kullanabilirsiniz. Bir seyahat kitabı ayrıca parkurları nokta olarak görüntüleme, parkurları aktivite türüne göre filtreleme ve işaret noktalarını filtreleme gibi özellikleri destekler.
  - Yeniden Adlandır. Seçili klasör için yeni bir ad girebileceğiniz bir iletişim kutusu açar. Değişiklik OsmAnd Cloud'a senkronize edilir ve tüm bağlı cihazlarda görünür.
@@ -111,7 +111,9 @@ Akıllı Klasör senkronizasyonu, platforma ve senkronizasyon yapılandırmasın
 
 Bir parkur seçtikten sonra harita otomatik olarak ortalanır ve yakınlaştırma düzeyini ayarlayarak tüm parkuru görünür harita alanında gösterir.
 
-Ayrıca **Odak** düğmesini kullanarak haritadaki diğer tüm favorileri ve parkurları gizleyebilirsiniz, bu da seçili parkuru incelemeyi kolaylaştırır. Odak modunu kapatmak diğer harita nesnelerinin görünürlüğünü geri yükler.
+Görünür bir parkuru doğrudan haritadan da açabilirsiniz. Parkur adını görmek için parkur çizgisinin üzerine gelin, ardından parkur panelini açmak için çizgiye veya hemen yanına tıklayın. Tıklanan nokta hem parkur çizgisinde hem de grafikte işaretlenir. Parkurun diğer noktalarını görmek için işaretçiyi grafiğin üzerinde gezdirin veya işareti temizlemek için haritada başka bir yere tıklayın.
+
+Seçili parkuru incelemeyi kolaylaştırmak üzere **Odak** düğmesini kullanarak haritadaki diğer tüm favorileri ve parkurları gizleyebilirsiniz. Odak modunu kapatmak diğer harita nesnelerinin görünürlüğünü geri yükler.
 
 Bulut parkuru seçildikten sonra aşağıdaki özellikler mevcuttur:
 - *Bilgi* - parkur verilerini görüntüleme.

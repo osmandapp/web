@@ -114,7 +114,7 @@ OsmAnd, adres aramaları için OpenStreetMap verilerini kullanır ve ABD Nüfus 
 
 ABD adresleriyle ilgili sorunları çözme:
 
-1. Girilen adres **bileşenlere ayrılır**: `[Ev Numarası] [Sokak Adı]`, `[Şehir]`, `[Eyalet]`, `[Posta Kodu]`
+1. Girilen adres **bileşenlere ayrılır**: `[House Number] [Street Name]`, `[City]`, `[State]`, `[ZIP Code]`
 
 2. Sistem **önce OSM'yi** ev numaraları ve sokaklarla tam eşleşme için kontrol eder.
 

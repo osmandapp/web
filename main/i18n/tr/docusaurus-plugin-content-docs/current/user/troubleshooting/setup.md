@@ -33,7 +33,7 @@ Veri kaybını önlemek için kişisel verilerinizin, rotalarınızın ve harita
 
 - **Android**
     - Bir dosya tarayıcısı veya Dropbox gibi bir bulut hizmeti kullanarak [dosyayı indirebilir ve açabilir](../navigation/setup/gpx-navigation.md) ve hedef uygulama olarak OsmAnd'ı seçebilirsiniz.
-    - Alternatif olarak, dosyayı OsmAnd ana klasörüne yerleştirin: `osmand/tracks/(isteğe bağlı_alt-klasör)/dosyanız.gpx`.
+    - Alternatif olarak, dosyayı OsmAnd ana klasörüne yerleştirin: `osmand/tracks/(optional_sub-folder)/your_file.gpx`.
 
 - **iOS**
     - [Bir GPX dosyasını OsmAnd'da açmak](../navigation/setup/gpx-navigation.md) için, dosyayı indirmeniz ve açmak için OsmAnd'ı seçmeniz yeterlidir. Dosya daha sonra uygulama içinde kullanıma sunulacaktır.

@@ -38,7 +38,7 @@ OsmAnd ve OSM düzenleme eklentisi ile OpenStreetMap.org'a kendi bilgilerinizi k
 - *<Translate android="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name,shared_string_settings"/>*  
 - *<Translate android="true" ids="shared_string_menu,configure_profile,plugins_settings,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
+![OpenStreetMap düzenleme eklentisi ayarları Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
 
 </TabItem>
 
@@ -47,7 +47,7 @@ OsmAnd ve OSM düzenleme eklentisi ile OpenStreetMap.org'a kendi bilgilerinizi k
 - *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name"/>*
 - *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
+![OpenStreetMap düzenleme eklentisi ayarları Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
 
 </TabItem>
 
@@ -74,13 +74,13 @@ Bir [OsmAnd Pro](../purchases/android.md#pro-features) aboneliğiniz varsa, OSM'
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_andr.png)
+![Haritacılar için OsmAnd Live](@site/static/img/personal/maps/osm_authorization_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_ios.png)
+![Haritacılar için OsmAnd Live](@site/static/img/personal/maps/osm_authorization_ios.png)
 
 </TabItem>
 
@@ -98,13 +98,13 @@ Değişiklikleri ve GPX dosyalarını katkıda bulunmak için giriş yapın.
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers.png)
+![Haritacılar için OsmAnd Live](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![Haritacılar için OsmAnd Live](@site/static/img/personal/maps/map_updates_mappers.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
+![Haritacılar için OsmAnd Live](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![Haritacılar için OsmAnd Live](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
 
 </TabItem>
 
@@ -121,7 +121,7 @@ Değişiklikleri ve GPX dosyalarını katkıda bulunmak için giriş yapın.
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![OSM editing layer Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
+![OSM düzenleme katmanı Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![OSM düzenleme katmanı Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
 
 </TabItem>
 
@@ -129,7 +129,7 @@ Değişiklikleri ve GPX dosyalarını katkıda bulunmak için giriş yapın.
 
 Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
+![OSM düzenleme katmanı iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
 
 </TabItem>
 
@@ -137,15 +137,15 @@ Değişiklikleri ve GPX dosyalarını katkıda bulunmak için giriş yapın.
 
 *Ana Menü*'nün [Haritayı Yapılandır](../map/configure-map-menu.md) bölümünde OSM değişikliklerinin görüntülenmesini ayrı bir katman olarak etkinleştirebilir veya devre dışı bırakabilirsiniz.  OSM değişiklikleri şunları içerir:  
 - **OSM Notları (çevrimiçi)**. Kullanıcılar tarafından haritalama sorunlarını vurgulamak veya güncellemeleri talep etmek için oluşturulan genel OpenStreetMap notlarını görüntüler. Notlar, haritacılar tarafından incelenebilen, açılabilen ve çözülebilen etkileşimli işaretler olarak gösterilir.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
+![OSM düzenleme katmanı](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
 - **OSM Düzenlemeleri**. OpenStreetMap sunucusuna yüklenmeden önce cihazda depolanan kendi yerel OSM düzenlemelerinizi gösterir. Bu katman, değiştirdiğiniz veya eklediğiniz nesnelerin geometrisini ve özniteliklerini incelemeye yardımcı olur.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
+![OSM düzenleme katmanı](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
 - **Fixme Etiketleri**. OSM'de fixme=* ile etiketlenmiş nesneleri vurgular. Bu öğeler, bilginin eksik, belirsiz veya saha doğrulaması gerektirdiğini belirten haritacı yorumlarını içerir.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
+![OSM düzenleme katmanı](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
 - **Not Etiketleri**. note=* etiketlerini içeren nesneleri görüntüler — OSM verilerine doğrudan gömülü haritacı yorumları. Bu etiketler genellikle geçici koşulları veya gelecekteki düzenlemeler için ek bağlamı tanımlar.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
+![OSM düzenleme katmanı](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
 - **Düşük Yakınlaştırmalarda Simgeler**. Birincil etiket anahtarlarından türetilen kısa kısaltmalar kullanarak OSM nesnelerinin basitleştirilmiş simge benzeri temsillerini etkinleştirir. Anlamları [burada](https://osmand.net/docs/user/map-legend/osmand#icons-for-low-zooms-option-simplified-icons-) açıklanmıştır. Bu özellik, haritayı aşırı yüklemeden veya simge örtüşmesine neden olmadan düşük yakınlaştırma seviyelerinde daha fazla nesneyi görünür kılar.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
+![OSM düzenleme katmanı](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
 
 
 ## İÇN Oluştur / Değiştir {#create--modify-poi}
@@ -163,13 +163,13 @@ OpenStreetMap düzenleme eklentisi, haritada [ilgi çekici noktalar veya İÇN'l
 
 <TabItem value="android" label="Android">  
 
-![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
+![İÇN etiketi ekleme Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![İÇN etiketi ekleme Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Add POI tag ios](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
+![İÇN etiketi ekleme iOS](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
 
 </TabItem>
 
@@ -205,7 +205,7 @@ Desteklenmeyen İÇN türlerini eklerken, uygulamanın doğru çalışmasını v
 
 Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_bugs"/>*  
 
-![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
+![OSM notu açma Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![OSM notu açma Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
 
 </TabItem>
 
@@ -213,7 +213,7 @@ Desteklenmeyen İÇN türlerini eklerken, uygulamanın doğru çalışmasını v
 
 Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,osm_notes_online_layer"/>*  
 
-![Open OSM Note iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
+![OSM notu açma iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
 
 </TabItem>
 
@@ -244,7 +244,7 @@ Kaydettiğiniz GPS izleri şunlar için kullanışlıdır:
 - **Navigasyon**. Yüklediğiniz GPX dosya verilerine dayanarak, navigasyon uygulamaları ve özel cihazlar izleri hesaplayabilir.
 - [OpenStreetMap tabanlı haritalarda](https://wiki.openstreetmap.org/wiki/Track_drawing_websites) kaydettiğiniz izler ve rotalar hakkındaki **bilgileri paylaşmak**.  
 
-:::info NOTE
+:::info NOT
 İzleriniz bir saat içinde [OSM izlerine](https://www.openstreetmap.org/traces) eklenecek ve burada sizin ve başkalarının görüntülemesi, araması ve kullanması için hazır olacaktır.
 :::  
 
@@ -256,13 +256,13 @@ Kaydettiğiniz GPS izleri şunlar için kullanışlıdır:
 
 <TabItem value="android" label="Android">
 
-![OpenStretMap editing plugin GPX to OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
+![OpenStreetMap düzenleme eklentisi GPX'ten OSM'ye Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OpenStretMap editing plugin GPX to OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
+![OpenStreetMap düzenleme eklentisi GPX'ten OSM'ye iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
 
 </TabItem>
 

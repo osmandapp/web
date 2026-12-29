@@ -106,7 +106,7 @@ Pusula düğmesi, harita yönünü kontrol etmek için birden fazla eylem sağla
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_widget_compass"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_widget_compass"/>*
 
 ![Pusula widget'ı](@site/static/img/widgets/map_butt_compass_widg_andr.png)
 
@@ -114,7 +114,7 @@ Pusula düğmesi, harita yönünü kontrol etmek için birden fazla eylem sağla
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons,map_widget_compass"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons,map_widget_compass"/>*
 
 ![Pusula widget'ı](@site/static/img/widgets/map_butt_compass_widg_ios.png)
 
@@ -135,7 +135,7 @@ Düğmedeki pusula simgesi her zaman Kuzey'i gösterir. Pusula düğmesinin ekra
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_3d_mode_action"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_3d_mode_action"/>*  
 
 ![3D modu](@site/static/img/widgets/map_butt_3D_mode_andr.png)
 
@@ -143,7 +143,7 @@ Düğmedeki pusula simgesi her zaman Kuzey'i gösterir. Pusula düğmesinin ekra
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_3d_mode_action"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_3d_mode_action"/>*  
 
 ![3D modu](@site/static/img/widgets/map_butt_3D_mode_ios.png)
 
@@ -183,9 +183,9 @@ Düğmedeki pusula simgesi her zaman Kuzey'i gösterir. Pusula düğmesinin ekra
 | :--- | :--- |
 | ![Harita Düğmesi Görünümü](@site/static/img/widgets/map_butt_appearance_default_andr.png) | ![Harita Düğmesi Görünümü](@site/static/img/widgets/map_butt_appearance_custom_andr.png) |
 
-**Şuraya git** (Özel düğmeler için): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,quick_action_item"/>* → üç nokta menüsü → *<Translate android="true" ids="shared_string_appearance"/>*  
-**Şuraya git** (tüm Varsayılan düğmeler için): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → üç nokta menüsü → *<Translate android="true" ids="shared_string_appearance"/>*  
-**Şuraya git** (belirli bir Varsayılan düğme için): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → bir düğme seçin → *<Translate android="true" ids="shared_string_appearance"/>*  
+**Şuraya gidin** (Özel düğmeler için): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,quick_action_item"/>* → üç nokta menüsü → *<Translate android="true" ids="shared_string_appearance"/>*  
+**Şuraya gidin** (tüm Varsayılan düğmeler için): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → üç nokta menüsü → *<Translate android="true" ids="shared_string_appearance"/>*  
+**Şuraya gidin** (belirli bir Varsayılan düğme için): *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → bir düğme seçin → *<Translate android="true" ids="shared_string_appearance"/>*  
 
 </TabItem>
 
@@ -195,8 +195,8 @@ Düğmedeki pusula simgesi her zaman Kuzey'i gösterir. Pusula düğmesinin ekra
 | :--- | :--- |
 | ![Harita Düğmesi Görünümü](@site/static/img/widgets/map_butt_appearance_default_ios.png) | ![Harita Düğmesi Görünümü](@site/static/img/widgets/map_butt_appearance_custom_ios.png) |
 
-**Şuraya git** (Özel düğmeler için): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,shared_string_quick_actions"/>* → üç nokta menüsü → *<Translate ios="true" ids="shared_string_appearance"/>*
-**Şuraya git** (belirli bir Varsayılan düğme için): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → bir düğme seçin → *<Translate ios="true" ids="shared_string_appearance"/>*
+**Şuraya gidin** (Özel düğmeler için): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,shared_string_quick_actions"/>* → üç nokta menüsü → *<Translate ios="true" ids="shared_string_appearance"/>*
+**Şuraya gidin** (belirli bir Varsayılan düğme için): *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons"/>* → bir düğme seçin → *<Translate ios="true" ids="shared_string_appearance"/>*
 
 </TabItem>
 

@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  Haritadaki Noktalar
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Genel Bakış {#overview}
 
-Harita, [Favoriler](#favorites), [İlgi Çekici Noktalar](#points-of-interest-pois), [İşaretleyiciler](#markers), [Wikipedia](#-wikipedia), [Arama sonuçları](#search-results-poi), [Sesli ve Görüntülü notlar](#-audio--video-points-android) ve [OSM düzenleme](#-osm-edit-points) gibi noktaları görüntüleyebilir.
+Harita, [Favoriler](#favorites), [İlgi Çekici Noktalar](#points-of-interest-pois), [İşaretleyiciler](#markers), [Wikipedia](#-wikipedia), [Arama sonuçları](#search-results-poi), [Ortam notları](#-media-points-android) ve [OSM düzenleme](#-osm-edit-points) gibi noktaları görüntüleyebilir.
 
 
 ## Favoriler {#favorites}
@@ -24,7 +24,7 @@ Harita, [Favoriler](#favorites), [İlgi Çekici Noktalar](#points-of-interest-po
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_favorites"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_favorites"/>*
 
 ![Favoriler katmanı Android](@site/static/img/map/favorites_layer.png)  
 
@@ -32,7 +32,7 @@ Harita, [Favoriler](#favorites), [İlgi Çekici Noktalar](#points-of-interest-po
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_favorites"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_favorites"/>*
 
 ![Favoriler katmanı iOS](@site/static/img/map/favorites_layer_ios.png)  
 
@@ -53,7 +53,7 @@ OsmAnd'in Android sürümünde, haritada ve arama sırasında yalnızca belirli 
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,layer_amenity_label"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,layer_amenity_label"/>*
 
 ![Favori etiketleri katmanı](@site/static/img/map/favorite_labels_layer.png)  
 
@@ -61,7 +61,7 @@ OsmAnd'in Android sürümünde, haritada ve arama sırasında yalnızca belirli 
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,layer_amenity_label"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,layer_amenity_label"/>*
 
 ![Favori etiketleri katmanı](@site/static/img/map/favorite_labels_layer.png)  
 
@@ -78,7 +78,7 @@ Varsayılan olarak, Favoriler ve ilgi çekici noktalar (İÇN) adları olmadan g
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,layer_poi"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,layer_poi"/>*
 
 ![İÇN katmanı Android](@site/static/img/map/poi_overlay_android.png)
 
@@ -86,7 +86,7 @@ Varsayılan olarak, Favoriler ve ilgi çekici noktalar (İÇN) adları olmadan g
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,poi_overlay"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,poi_overlay"/>*
 
 ![İÇN katmanı iOS](@site/static/img/map/poi_overlay_ios.png)  
 
@@ -109,6 +109,8 @@ Standart OsmAnd İÇN türlerinden birini veya çoğunu seçebilir veya kendi [�
 
 **Android**. Bir veya daha fazla ilgi çekici nokta seçimi arasında geçiş yapmak için sol alt düğmeye dokunun.
 
+**iOS**. Bir kategoriyi haritada göstermek için ona dokunun. Birkaç kategori seçebilirsiniz; bunlar listenin en üstündeki *<Translate ios="true" ids="shared_string_visible_on_map"/>* grubuna taşınır. Seçili bir kategoriyi gizlemek için ona tekrar dokunun veya hepsini gizlemek için *<Translate ios="true" ids="shared_string_clear_all"/>* öğesine dokunun. Bir İÇN türünü bulmak için arama alanına adını girin.
+
 
 ### Harita Stili İÇN {#map-style-poi}
 
@@ -116,7 +118,7 @@ Standart OsmAnd İÇN türlerinden birini veya çoğunu seçebilir veya kendi [�
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,shared_string_hide"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,shared_string_hide"/>*
 
 ![Harita stili üzerinde İÇN](@site/static/img/map/poi_layer.png)
 
@@ -124,7 +126,7 @@ Standart OsmAnd İÇN türlerinden birini veya çoğunu seçebilir veya kendi [�
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,configure_map,rendering_category_hide"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,configure_map,rendering_category_hide"/>*
 
 ![Topo stili üzerinde İÇN](@site/static/img/map/poi_layer_topo_style.png)  
 
@@ -145,7 +147,7 @@ Daha fazla bilgi için [okuyun](../map/vector-maps.md#hide).
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_markers_item"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_markers_item"/>*
 
 ![Harita işaretleyicileri Android](@site/static/img/map/map_markers_android.png)
 
@@ -153,7 +155,7 @@ Daha fazla bilgi için [okuyun](../map/vector-maps.md#hide).
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,map_markers"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,map_markers"/>*
 
 ![Harita işaretleyicileri iOS](@site/static/img/map/map_markers_ios.png)  
 
@@ -192,7 +194,7 @@ Arama sonuçları, haritada özel bir İÇN katmanı olarak görüntülenebilir.
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,street_level_imagery"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,street_level_imagery"/>*
 
 ![Mapillary filtresi](@site/static/img/map/mapillary_filter.png)
 
@@ -200,7 +202,7 @@ Arama sonuçları, haritada özel bir İÇN katmanı olarak görüntülenebilir.
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,street_level_imagery"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,street_level_imagery"/>*
 
 ![Mapillary sokak görünümü](@site/static/img/map/mapillary_street-view.png)
 
@@ -211,6 +213,12 @@ Arama sonuçları, haritada özel bir İÇN katmanı olarak görüntülenebilir.
 [Sokak seviyesi görüntüleri (Mapillary)](../plugins/mapillary.md) haritada yeşil noktalar olarak görüntülenir. Sokak görünümünün fotoğrafları bu noktalara eklenir. Bir [filtre](../plugins/mapillary.md#data-filtering) oluşturabilir ve haritada görüntülemek istediğiniz fotoğrafları seçebilirsiniz. Bir sokak görünümü fotoğrafını açmak için yeşil noktaya dokunun.  
 
 [Mapillary eklentisi](../plugins/mapillary.md) gerektirir.
+
+Android'de [Panoramax](../plugins/panoramax.md) sokak düzeyinde görüntüleri mor çizgiler ve fotoğraf noktaları olarak gösterilir. Fotoğrafları katkıda bulunana, tarihe veya türe göre [filtreleyebilirsiniz](../plugins/panoramax.md#data-filtering). Bir fotoğrafı açmak için fotoğraf noktasına dokunun.
+
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+[Panoramax eklentisi](../plugins/panoramax.md) gerektirir.
 
 
 ## * Park Noktası {#-parking-point}
@@ -228,7 +236,7 @@ Bir [Park noktası](../plugins/parking.md), kullanıcılar tarafından haritada 
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
 
 ![Haritadaki Wikipedia](@site/static/img/map/map-wikipedia-on-map.png)
 
@@ -236,7 +244,7 @@ Bir [Park noktası](../plugins/parking.md), kullanıcılar tarafından haritada 
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,download_wikipedia_maps"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,download_wikipedia_maps"/>*
 
 ![Wikipedia dili - iOS](@site/static/img/map/map-wikipedia-language-ios.png)
 
@@ -249,13 +257,13 @@ OsmAnd, "W" logosuyla işaretlenmiş ve Wikipedia makalelerine bağlantılı öz
 Wikipedia özelliğini OsmAnd'de nasıl indireceğinizi ve kullanacağınızı [buradan](../plugins/wikipedia.md) okuyun.
 
 
-## * Sesli / Görüntülü Noktalar (Android) {#-audio--video-points-android}
+## * Ortam Noktaları (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![S/G İÇN](@site/static/img/map/av_poi.png)
 
@@ -263,9 +271,9 @@ Wikipedia özelliğini OsmAnd'de nasıl indireceğinizi ve kullanacağınızı [
 
 </Tabs>
 
-Sesli / Görüntülü notlar, kullanıcılar tarafından oluşturulan harita üzerindeki ses, fotoğraf ve video verileri içeren noktalardır.  
+Ortam noktaları, kullanıcılar tarafından oluşturulan ve haritada gösterilen ses, video ve fotoğraf notlarıdır.  
 
-[Sesli / Görüntülü not eklentisi](../plugins/audio-video-notes.md) gerektirir.
+[Ortam eklentisi](../plugins/audio-video-notes.md) gerektirir.
 
 
 ## * OSM Düzenleme Noktaları {#-osm-edit-points}
@@ -274,7 +282,7 @@ Sesli / Görüntülü notlar, kullanıcılar tarafından oluşturulan harita üz
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_edits"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_edits"/>*
 
 ![OSM düzenleme İÇN](@site/static/img/map/osm_edit_poi.png)
 
@@ -282,7 +290,7 @@ Sesli / Görüntülü notlar, kullanıcılar tarafından oluşturulan harita üz
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,configure_map,osm_edits_title"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,configure_map,osm_edits_title"/>*
 
 ![OSM düzenleme İÇN](@site/static/img/map/osm_edit_poi.png)
 
@@ -301,7 +309,7 @@ OSM düzenleme noktaları, [OpenStreetMap projesine](https://www.openstreetmap.o
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_bugs"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_bugs"/>*
 
 ![OSM notları](@site/static/img/map/osm_note.png)
 
@@ -309,7 +317,7 @@ OSM düzenleme noktaları, [OpenStreetMap projesine](https://www.openstreetmap.o
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,configure_map,osm_notes_online_layer"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,configure_map,osm_notes_online_layer"/>*
 
 ![OSM notları](@site/static/img/map/osm_note.png)
 
@@ -332,7 +340,7 @@ Ara noktalar, İÇN'ler, Favori noktalar ve Sesli/görüntülü notlar, konumlar
 
 [Favori noktalar](#favorites), kullanıcıların özellikle önemli veya ilginç bulduğu ve favori yerler listelerine kaydettiği yerlerdir. Yerler, daha sonra bulmak ve geri dönmek isteyebileceğiniz herhangi bir konumu içerebilir.
 
-[Sesli/görüntülü notlar](#-audio--video-points-android). GPX formatında, sesli ve görüntülü kayıtları ara noktalar olarak kaydedebilirsiniz. Bu, medya dosyalarını harita veya rota üzerindeki belirli konumlara ilişkilendirmenize olanak tanır.  
+[Ortam notları](#-media-points-android). GPX formatında, sesli ve görüntülü kayıtları ara noktalar olarak kaydedebilirsiniz. Bu, medya dosyalarını harita veya rota üzerindeki belirli konumlara ilişkilendirmenize olanak tanır.  
 
 Tüm bu nokta türleri, konum bilgisi sağlamak ve navigasyon ve rota planlamasına yardımcı olmak için GPX formatında kaydedilebilir. Farklı amaçlara hizmet ederler, ancak genel fikir, coğrafi bilgileri depolamak ve iletmek, böylece navigasyon görevlerinizde kullanabilmenizdir.
 

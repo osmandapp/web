@@ -1,5 +1,5 @@
 ---
-source-hash: 470447687509454a83c4d6eeaff5fbef4b59e351e6fffa6397d47509009df4d8
+source-hash: b15adefd24d5c04a6341462fee233e784df5efd7f8664b9335c53a0661d5a594
 sidebar_position: 8
 title: Deniz Haritası Görünümü
 ---
@@ -66,7 +66,7 @@ Aşağıdaki kurulum, Deniz haritasının ekranda görünmesini sağlar:
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_widget_renderer,nautical_renderer"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_widget_renderer,nautical_renderer"/>*  
 
 ![Android'de Deniz Haritası Türü](@site/static/img/plugins/nautical-charts/and_map_style1.png)
 
@@ -74,7 +74,7 @@ Aşağıdaki kurulum, Deniz haritasının ekranda görünmesini sağlar:
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_type,map_settings_offline"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_type,map_settings_offline"/>*  
 
 ![iOS'ta Deniz Haritası Türü](@site/static/img/plugins/nautical-charts/ios_nautical_map_type1.png)
 
@@ -97,7 +97,7 @@ Mevcut harita stilini Deniz olarak değiştirmek için aşağıdaki ayarları ya
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,maps_and_resources,nautical_maps"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,maps_and_resources,nautical_maps"/>*  
 
 ![Android'de Deniz eklentisi haritaları görünümü](@site/static/img/plugins/nautical-charts/plugin_nautical_view_android.png)
 
@@ -105,7 +105,7 @@ Mevcut harita stilini Deniz olarak değiştirmek için aşağıdaki ayarları ya
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres,nautical_maps"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,res_mapsres,nautical_maps"/>*  
 
 ![iOS'ta Deniz eklentisi haritaları görünümü](@site/static/img/plugins/nautical-charts/plugin_nautical_view_ios.png)
 
@@ -149,7 +149,7 @@ Deniz eklentisini devre dışı bırakmak, yüklenen deniz verilerini kaldırmaz
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*  
 
 ![Android'de Deniz derinlik konturları](@site/static/img/plugins/nautical-charts/and_boat_profile-2.png)
 
@@ -157,7 +157,7 @@ Deniz eklentisini devre dışı bırakmak, yüklenen deniz verilerini kaldırmaz
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,app_profiles"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,app_profiles"/>*
 
 ![iOS'ta Derinlik konturları](@site/static/img/plugins/nautical-charts/ios_boat_profile-2.png)
 
@@ -170,7 +170,7 @@ Deniz haritası herhangi bir profile dahil edilebilir. Ancak, en çok [Tekne pro
 
 ## Deniz Haritası Stili {#nautical-map-style}
 
-OsmAnd'daki Deniz eklentisi, vektör katmanı harita stillerini Deniz harita stiliyle genişletir. Harita verilerini Deniz harita kurallarına göre görüntülemenizi sağlar, örneğin: kara ve sığlıklar için sarı alanlar, sığ sular için açık mavi alanlar vb. Daha fazla bilgi için [Harita lejantına](../../user/map-legend/nautical-map.md) bakın.  
+OsmAnd'daki Deniz eklentisi, vektör katmanı harita stillerini Deniz harita stiliyle genişletir. Harita verilerini Deniz harita kurallarına göre görüntülemenizi sağlar, örneğin: kara ve sığlıklar için sarı alanlar, sığ sular için açık mavi alanlar, [doğa koruma alanları](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve) için "NR" desenli açık yeşil alanlar vb. Daha fazla bilgi için [Harita lejantına](../../user/map-legend/nautical-map.md) bakın.  
 
 
 ### Deniz Yatağı Detayı {#seabed-detail}
@@ -179,7 +179,7 @@ OsmAnd'daki Deniz eklentisi, vektör katmanı harita stillerini Deniz harita sti
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_others,rendering_attr_seabedDetail_name"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_others,rendering_attr_seabedDetail_name"/>*  
 
 ![Deniz yatağı detayları](@site/static/img/plugins/nautical-charts/and_seabed_details1.png)
 
@@ -187,7 +187,7 @@ OsmAnd'daki Deniz eklentisi, vektör katmanı harita stillerini Deniz harita sti
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *Menü → Haritayı yapılandır → Harita stili → Ayrıntılar → Deniz yatağı detayı*
+Şuraya gidin: *Menü → Haritayı yapılandır → Harita stili → Ayrıntılar → Deniz yatağı detayı*
 
 ![Deniz yatağı detayları](@site/static/img/plugins/nautical-charts/ios_seabed_details.png)
 
@@ -208,9 +208,9 @@ Yüzey detaylarının sınıflandırılması ve oluşturma seçenekleri hakkınd
 
 ### Işık Detayı {#light-detail}
 
-Android Şuraya git: *Menü → Haritayı yapılandır → Harita stili Deniz → Diğer harita öznitelikleri → Işık detayı*
+Android Şuraya gidin: *Menü → Haritayı yapılandır → Harita stili Deniz → Diğer harita öznitelikleri → Işık detayı*
 
-iOS Şuraya git: *Menü → Haritayı yapılandır → Harita türü Deniz → Ayrıntılar → Işık detayı*
+iOS Şuraya gidin: *Menü → Haritayı yapılandır → Harita türü Deniz → Ayrıntılar → Işık detayı*
 
 Bu seçenek, seyir ışıkları için bilgi seviyesini görüntüler. Her fener veya işaret yakınına ışık özelliklerinin ne kadar ayrıntılı görüneceğini seçebilirsiniz.
 
@@ -230,7 +230,7 @@ Bu seçenek, seyir ışıkları için bilgi seviyesini görüntüler. Her fener 
 
 ![Deniz Android](@site/static/img/plugins/nautical-charts/marine_android.png)
 
-Şuraya git: *Menü* → *Haritayı yapılandır* → *Harita stili* → *Deniz*
+Şuraya gidin: *Menü* → *Haritayı yapılandır* → *Harita stili* → *Deniz*
 
 </TabItem>
 
@@ -238,7 +238,7 @@ Bu seçenek, seyir ışıkları için bilgi seviyesini görüntüler. Her fener 
 
 ![Deniz iOS](@site/static/img/plugins/nautical-charts/marine_ios.png)
 
-Şuraya git: *Menü* → *Haritayı yapılandır* → *Harita türü* → *Deniz*
+Şuraya gidin: *Menü* → *Haritayı yapılandır* → *Harita türü* → *Deniz*
 
 </TabItem>
 
@@ -260,7 +260,7 @@ Bu bilgiyi görüntülemek için, Deniz eklentisi etkinleştirilmelidir ve Düny
 
 ![Android Öznitelikler](@site/static/img/plugins/nautical-charts/marine_details_android.png)
 
-Şuraya git: *Menü* → *Haritayı yapılandır* → *Deniz Harita stili* → *Diğer harita öznitelikleri*
+Şuraya gidin: *Menü* → *Haritayı yapılandır* → *Deniz Harita stili* → *Diğer harita öznitelikleri*
 
 </TabItem>
 
@@ -268,9 +268,9 @@ Bu bilgiyi görüntülemek için, Deniz eklentisi etkinleştirilmelidir ve Düny
 
 ![iOS Öznitelikler](@site/static/img/plugins/nautical-charts/marine_details_ios.png)
 
-Şuraya git: *Menü* → *Haritayı yapılandır* → *Deniz Harita türü* → *Ayrıntılar* → *Işık detayı/Deniz yatağı detayı*
+Şuraya gidin: *Menü* → *Haritayı yapılandır* → *Deniz Harita türü* → *Ayrıntılar* → *Işık detayı/Deniz yatağı detayı*
 
-Şuraya git: *Menü* → *Haritayı yapılandır* → *Deniz Harita türü* → Diğer seçenekleri seçin
+Şuraya gidin: *Menü* → *Haritayı yapılandır* → *Deniz Harita türü* → Diğer seçenekleri seçin
 
 </TabItem>
 
@@ -321,7 +321,7 @@ Derinlik noktası [paketleri](../start-with/download-maps.md#overview) Avrupa, K
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,nautical_depth"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,nautical_depth"/>*  
 
 ![Android'de Deniz derinlik konturları](@site/static/img/plugins/nautical-charts/and_depth_contours-3.png)
 
@@ -329,7 +329,7 @@ Derinlik noktası [paketleri](../start-with/download-maps.md#overview) Avrupa, K
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_style,nautical_depth"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_style,nautical_depth"/>*
 
 ![iOS'ta Derinlik konturları](@site/static/img/plugins/nautical-charts/ios_depth_contours-2.png)
 

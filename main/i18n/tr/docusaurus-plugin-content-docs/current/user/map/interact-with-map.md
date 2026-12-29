@@ -121,7 +121,7 @@ Hareketler ve düğmeler dahil olmak üzere harita etkileşimleri sırasında t�
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,shared_string_appearance,rotate_map_to"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,shared_string_appearance,rotate_map_to"/>*
 
 ![Pusula widget'ı](@site/static/img/map/map_orientation_mode_2_andr.png)  
   
@@ -129,7 +129,7 @@ Hareketler ve düğmeler dahil olmak üzere harita etkileşimleri sırasında t�
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,shared_string_appearance,rotate_map_to"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,shared_string_appearance,rotate_map_to"/>*
 
 ![Pusula widget'ı](@site/static/img/map/map_orientation_mode_ios.png)  
 
@@ -145,7 +145,7 @@ Hareketler ve düğmeler dahil olmak üzere harita etkileşimleri sırasında t�
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_widget_compass"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_widget_compass"/>*
 
 ![Pusula widget'ı](@site/static/img/widgets/compass_widget.png)
   
@@ -153,7 +153,7 @@ Hareketler ve düğmeler dahil olmak üzere harita etkileşimleri sırasında t�
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons,map_widget_compass"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons,map_widget_compass"/>*
 
 ![Pusula widget'ı](@site/static/img/widgets/compass_widget.png)
 
@@ -210,7 +210,7 @@ Eski [harita oluşturma motoru](../personal/global-settings.md#map-rendering-eng
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
 ![Küresel Görünüm](@site/static/img/map/globe_view_1.png) ![Küresel Görünüm](@site/static/img/map/globe_view_2.png)
 
@@ -218,15 +218,15 @@ Eski [harita oluşturma motoru](../personal/global-settings.md#map-rendering-eng
 
 Küresel Görünüm şu anda yalnızca şu durumlarda kullanılabilir:
 - [Topografi eklentisi](../plugins/topography.md) etkinleştirildiğinde.  
-Şuraya git: *<Translate android="true" ids="shared_string_menu,plugin_settings,srtm_plugin_name"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,plugin_settings,srtm_plugin_name"/>*
 - [Harita oluşturma motoru](../personal/global-settings.md#map-rendering-engine) Sürüm 2 (OpenGL) olarak ayarlandığında.  
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,map_rendering_engine,map_rendering_engine_v2"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,map_rendering_engine,map_rendering_engine_v2"/>*  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
 ![Küresel Görünüm](@site/static/img/map/globe_view_1_ios.png) ![Küresel Görünüm](@site/static/img/map/globe_view_2_ios_new.png)
 
@@ -257,7 +257,7 @@ Klavye, *Harici giriş cihazları* seçeneği kapatıldığında ve *Yok* seçil
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,other_menu_group,external_input_device"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,other_menu_group,external_input_device"/>*
 
 ![Harici cihazlar](@site/static/img/map/external_menu_android.png) ![Harici cihazlar](@site/static/img/map/external_types_android.png)
 
@@ -265,7 +265,7 @@ Klavye, *Harici giriş cihazları* seçeneği kapatıldığında ve *Yok* seçil
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/>*
 
 ![Harici cihazlar](@site/static/img/map/external_types_2_ios.png)
 
