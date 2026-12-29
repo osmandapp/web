@@ -1,5 +1,5 @@
 ---
-source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
+source-hash: 08b7dc41984ceb8233706355b4691209c15d17a0430de1562a11cb1adcc40045
 sidebar_position: 3
 sidebar_label: Harita
 title: Web Sitesindeki Küresel Harita
@@ -46,7 +46,7 @@ Açmak için haritada herhangi bir yere sağ tıklayın. Bu menü aşağıdaki e
 
 - **Hava durumunu aç** – Hava durumu ayrıntılarını görüntülemek için [Hava durumu menüsü](../web/web-weather.md) erişin.
 - **Yeni rota oluştur** – Seçilen konumu başlangıç veya varış noktası olarak kullanarak [*Rota planla* aracı](../web/web-navigation.md) açar.
-- **Favori Ekle** –  Haritadaki herhangi bir noktada kolay erişim için bir [favori](../web/web-favorites.md#favorites-actions) oluşturmanıza ve kaydetmenize olanak tanır.
+- **Favori ekle** –  Haritadaki herhangi bir noktada kolay erişim için bir [favori](../web/web-favorites.md#favorites-actions) oluşturmanıza ve kaydetmenize olanak tanır.
 - **Buradan yol tarifi** –  Seçilen noktayı navigasyon için [başlangıç konumu](../web/web-navigation.md#start-a-route) olarak ayarlar.
 - **Buraya yol tarifi** – Seçilen noktayı [navigasyon için varış noktası](../web/web-navigation.md#start-a-route) olarak ayarlar.
 - **Koordinatları kopyala** – Seçilen noktanın koordinatlarını harici kullanım için kopyalar.
@@ -73,7 +73,7 @@ Haritayı yakınlaştırdığınızda seçilen işaretçi görünür kalır.
 
 Seçilen nesneyi daha kolay görmek için yakındaki işaretçiler gizlenebilir.
 
-[OsmAnd vektör (beta)](#map-type) harita türü etkinleştirildiğinde, POI'ler, binalar, kapı numaraları ve toplu taşıma durakları dahil olmak üzere nesneleri doğrudan harita üzerinde seçebilirsiniz. Seçilebilir bir nesnenin üzerine geldiğinizde işaretçi, işaret eden bir ele dönüşür. Adı veya simgesi olmayan nesneler, örneğin adsız yollar ve patikalar, seçilemez.
+[OsmAnd vector (interactive)](#map-type) harita türü etkinleştirildiğinde, POI'ler, binalar, kapı numaraları ve toplu taşıma durakları dahil olmak üzere nesneleri doğrudan harita üzerinde seçebilirsiniz. Seçilebilir bir nesnenin üzerine geldiğinizde işaretçi, işaret eden bir ele dönüşür. Adı veya simgesi olmayan nesneler, örneğin adsız yollar ve patikalar, seçilemez.
 
 Bir nesne seçmek, ayrıntılar panelini açar:
 
@@ -89,23 +89,24 @@ Seçilen noktada birden fazla nesne bulunuyorsa, panel bunları tek tek gösteri
 
 ## Harita Menüsünü Yapılandır {#configure-map-menu}
 
-Harita Menüsünü Yapılandır menüsü, POI katmanları, favoriler, parkurlar, arazi ve harita türü gibi harita verileri için görüntüleme ayarlarını yönetmenize olanak tanır. Bu menü, OsmAnd hesabınıza giriş yaptıktan sonra kullanılabilir. Açmak için **sol üst köşedeki** düğmeye tıklayın veya **Menü** aracılığıyla erişin.
+Harita Menüsünü Yapılandır menüsü, POI katmanları, favoriler, parkurlar, kontur çizgileri, arazi ve harita türü gibi harita verileri için görüntüleme ayarlarını yönetmenize olanak tanır. Bu menü, OsmAnd hesabınıza giriş yaptıktan sonra kullanılabilir. Açmak için **sol üst köşedeki** düğmeye tıklayın veya **Menü** aracılığıyla erişin.
 
 - [POI katmanı...](#poi-overlay). Haritada gerekli POI kategorilerini seçmenize ve göstermenize olanak tanır.
 - [Favoriler](#favorites). Haritada favorilerin görüntülenmesini açıp kapatın.
 - [Parkurlar](#tracks). Haritada görünen GPX parkurlarını içerir.
 - [Ulaşım durakları](#transport-stops). Haritada toplu taşıma duraklarının görüntülenmesini açıp kapatın. 
+- [Kontur çizgileri](#contour-lines). Haritada kontur çizgilerinin görüntülenmesini açıp kapatın.
 - [Arazi](#terrain). Haritada arazi renk şemasını etkinleştirin veya devre dışı bırakın.
-- [Raster (karolar) / OsmAnd vektör (beta)](#map-type). Kullanılan harita türünü gösterir ve raster ile vektör harita arasında geçiş yapmanızı sağlar.
+- [OsmAnd vector (interactive) / OsmAnd raster (tiles)](#map-type). Kullanılan harita türünü gösterir ve vektör ile raster harita arasında geçiş yapmanızı sağlar.
 
-![POI menüsü](@site/static/img/web/configure_map_web_new.webp)
+![Haritayı yapılandır menüsü](@site/static/img/web/configure_map_web_new_2.webp)
 
 
 ### POI katmanı {#poi-overlay}
 
 POI katmanı özelliği, seçilen kategorilere göre haritada İlgi Noktalarını (POI'leri) görüntülemenize olanak tanır. Bu, harita üzerinde yerleri doğrudan taramak istediğinizde kullanışlıdır.
 
-Katmanı açmak için: *Harita menüsünü yapılandır → POI katmanı*...Katman listesi 18 kategori içerir. Bir kategoriyi etkinleştirebilir veya herhangi bir kombinasyonda birden fazla kategoriyi etkinleştirebilirsiniz. En az bir kategori etkinleştirildiğinde, katman seçimi bir kerede temizlemek için **Tümünü seçimi kaldır** eylemi sağlar.
+Katmanı açmak için: *Harita menüsünü yapılandır → POI katmanı*...Katman listesi 18 kategori içerir. Bir kategoriyi etkinleştirebilir veya herhangi bir kombinasyonda birden fazla kategoriyi etkinleştirebilirsiniz. En az bir kategori etkinleştirildiğinde, katman seçimi bir kerede temizlemek için **Tümünün seçimini kaldır** eylemi sağlar.
 
 **Not:** Belirli bir yer arıyorsanız, haritadaki [**Arama bölümünü**](web-search.md) de kullanabilirsiniz.
 
@@ -138,13 +139,14 @@ Her parkurun, aşağıdaki komutları içeren bir **Bağlam Menüsü** (⋮ dü�
 
 - **Parkuru gizle**: Haritada şu anda görünen parkuru gizler.  
 - **Parkuru görünür yap**: Son görülenler listesindeki bir parkuru haritada görüntüler.  
+- **Görünüm**: OsmAnd Cloud'daki bir parkur için Görünüm panelini açar. Menüde bu öğenin altında son kullanılan renkler gösterilir. Parkura uygulamak için bir renge tıklayın.
 - **Yeniden adlandır**: Daha kolay tanımlama için parkuru yeniden adlandırmanıza olanak tanır.  
 - **Çoğalt**: Parkurun bir kopyasını oluşturur.
 - **Paylaş**: [Favoriler](../web/web-favorites.md#share) için olanla aynı paylaşım ekranını açar.
 - **İndir**: Parkuru yerel cihazınıza kaydeder.  
 - **Sil**: Parkuru listeden kalıcı olarak kaldırır.
 
-Bir parkuru açtığınızda, üst eylem çubuğu olan bir panel görüntülenir. Çubuk parkur adını gösterir ve hızlı eylem erişimi sağlar. Üç nokta menüsü komutlarına ek olarak, üst çubuk **Düzenle** içerir. **Görünüm** şu anda aktif değildir.
+Bir parkuru açtığınızda, üst eylem çubuğu olan bir panel görüntülenir. Çubuk parkur adını gösterir ve hızlı eylem erişimi sağlar. Üç nokta menüsü komutlarına ek olarak, üst çubuk **Düzenle** ve **Görünüm** içerir. OsmAnd Cloud'daki parkurlar için Görünüm, parkurun rengini ve genişliğini (*İnce*, *Orta*, *Kalın* veya 1 ile 24 arasında *Özel*) değiştirebileceğiniz, *Yön okları* ve *Başlangıç/bitiş simgeleri* seçeneklerini açıp kapatabileceğiniz bir panel açar. Harita, değişikliklerin önizlemesini gösterir. Kaydetmek için **Uygula**'ya tıklayın. **Varsayılana sıfırla**, GPX dosyasındaki değerleri geri getirir; bunları kaydetmek için **Uygula**'ya tıklayın.
 
 Parkur paneli aşağıdaki sekmeleri içerir:
 
@@ -152,7 +154,7 @@ Parkur paneli aşağıdaki sekmeleri içerir:
 - Parkur — şu anda uygulanmadı.
 - Noktalar — türlerine göre gruplandırılmış ara noktaları ve rota noktalarını gösterir.
 
-![Haritayı yapılandır menüsü Parkurlar](@site/static/img/web/configure_map_track_new.png) ![Haritayı yapılandır menüsü Parkurlar](@site/static/img/web/configure_map_track_2_new.png)
+![Haritayı yapılandır menüsü Parkurlar](@site/static/img/web/configure_map_track_new.webp) ![Haritayı yapılandır menüsü Parkurlar](@site/static/img/web/configure_map_track_2_new.webp)
 
 ### Ulaşım durakları {#transport-stops}
 
@@ -182,9 +184,27 @@ Yakındaki rotalar bölümü, seçilen durağa yakın konumdaki ek rotaları gö
 
 ![Ulaşım durakları](@site/static/img/web/configure_map_transport_stops.png)
 
+### Kontur çizgileri {#contour-lines}
+
+**Kontur çizgileri**, arazinin şeklini ve yüksekliğini gösterir. Bu, [Maps+ veya OsmAnd Pro](https://osmand.net/docs/user/purchases/) ile kullanılabilen ücretli bir özelliktir.
+
+Görüntülemek için Haritayı Yapılandır menüsündeki **Kontur çizgileri** anahtarını açın. Anahtar varsayılan olarak kapalıdır.
+
+Kontur çizgileri [OsmAnd vector (interactive)](#map-type) haritasında kullanılabilir. Raster harita seçiliyse öğede *Vektör haritalarda kullanılabilir* ipucu gösterilir. Harita türünü vektör olarak değiştirmek için ona tıklayın, ardından anahtarı açın.
+
+Ayrıntı düzeyi, sayfa URL'sinde `#` işaretinden sonra gösterilen harita yakınlaştırmasına bağlıdır:
+
+- **Yakınlaştırma 13** — kontur çizgileri haritada görünür.
+- **Yakınlaştırma 14** — 20 m veya 200 ft aralıklardan başlayan yükseklik etiketleri görünür.
+- **Yakınlaştırma 15 ve üzeri** — 10 m veya 40 ft aralıklardan başlayan daha ayrıntılı etiketler görünür.
+
+Seçilen [Uzunluk birimleri](#units) seçeneği fit (feet) kullanıyorsa yükseklik fit cinsinden, diğer tüm seçeneklerde metre cinsinden gösterilir.
+
+![Haritayı yapılandır menüsü Kontur çizgileri](@site/static/img/web/configure_map_contour_lines.webp)
+
 ### Arazi {#terrain}
 
-**Arazi** bölümü ücretli bir özelliktir <ProFeature/>. Bu özelliği kullanmak için öncelikle OsmAnd Pro hesabınıza giriş yapmanız gerekir.
+**Arazi** bölümü, [Maps+ veya OsmAnd Pro](https://osmand.net/docs/user/purchases/) ile kullanılabilen ücretli bir özelliktir. Bu özelliği kullanmak için öncelikle OsmAnd hesabınıza giriş yapmanız gerekir.
 
 Bu bölümde şunları yapabilirsiniz:
 
@@ -200,12 +220,14 @@ Bu bölümde şunları yapabilirsiniz:
 
 Aşağıdakilerden birini seçmek için Haritayı Yapılandır menüsündeki harita türü öğesini seçin:
 
-- **Raster (karolar)** — varsayılan harita türü. Bu harita türünde yalnızca harita üzerinde gösterilen işaretçileri seçebilirsiniz, örneğin [Arama](web-search.md) sonuçları, [POI katmanı](#poi-overlay) işaretçileri, [favoriler](#favorites) ve [taşıma durakları](#transport-stops).
-- **OsmAnd vektör (beta)** — vektör harita. Bu harita türünde [nesneleri doğrudan harita üzerinde seçebilirsiniz](#selected-object).
+- **OsmAnd vector (interactive)** — varsayılan harita türü. OsmAnd uygulamasına benzer bir stilde ayrıntılı harita verileri gösterir. Bu harita türünde [nesneleri doğrudan harita üzerinde seçebilirsiniz](#selected-object).
+- **OsmAnd raster (tiles)** — hazır görüntüler olarak gösterilen harita. Bu harita türünde yalnızca harita üzerinde gösterilen işaretçileri seçebilirsiniz, örneğin [Arama](web-search.md) sonuçları, [POI katmanı](#poi-overlay) işaretçileri, [favoriler](#favorites) ve [taşıma durakları](#transport-stops).
 
-Seçilen harita türü kaydedilir ve haritayı bir sonraki açışınızda uygulanır. Haritayı Yapılandır başlığındaki **Varsayılana sıfırla** haritayı **Raster (karolar)** türüne geri döndürür.
+Seçilen harita türü kaydedilir ve haritayı bir sonraki açışınızda uygulanır. Haritayı Yapılandır başlığındaki **Varsayılana sıfırla** haritayı **OsmAnd vector (interactive)** türüne geri döndürür.
 
-Vektör harita, WebGL destekleyen bir tarayıcı gerektirir. WebGL kullanılamıyorsa harita otomatik olarak **Raster (karolar)** türüne geçer.
+Vektör harita yüklenirken Haritayı Yapılandır düğmesinde bir ilerleme halkası gösterilir.
+
+Vektör harita, WebGL destekleyen bir tarayıcı gerektirir. WebGL kullanılamıyorsa harita otomatik olarak **OsmAnd raster (tiles)** türüne geçer.
 
 
 ## Ayarlar {#settings}

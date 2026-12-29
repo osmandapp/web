@@ -32,13 +32,13 @@ Moped'in rota ayarları çok basittir ve sadece birkaç seçenekten oluşur.
 
 <TabItem value="android" label="Android">
 
-![Moped routing settings Android](@site/static/img/navigation/routing/moped_routing_andr.png)
+![Moped rota ayarları Android](@site/static/img/navigation/routing/moped_routing_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Moped routing settings iOS](@site/static/img/navigation/routing/moped_routing_new_ios.png)
+![Moped rota ayarları iOS](@site/static/img/navigation/routing/moped_routing_new_ios.png)
 
 </TabItem>
 
@@ -46,6 +46,6 @@ Moped'in rota ayarları çok basittir ve sadece birkaç seçenekten oluşur.
 
 | Parametre | Açıklama | Not |
 |:------------|:---------------|:---------------|
-| *<Translate android="true" ids="impassable_road"/>* |  <details><summary> Navigasyon sırasında kaçınmak istediğiniz yolları seçin.  </summary>![Avoid roads Android](@site/static/img/navigation/routing/avoid_moped_android.png) </details>  | Harita üzerinde bir yol [seçebilirsiniz](../../map/map-context-menu/#avoid-road) veya listeden yol türü/türlerini seçebilirsiniz:  <ul><li>[<Translate android="true" ids="routing_attr_avoid_ferries_name"/>](https://wiki.openstreetmap.org/wiki/Ferries) (araçları su kütleleri üzerinden taşıyan bir su taşımacılığı türü)</li></ul>|
+| *<Translate android="true" ids="impassable_road"/>* |  <details><summary> Navigasyon sırasında kaçınmak istediğiniz yolları seçin.  </summary>![Yollardan kaçın Android](@site/static/img/navigation/routing/avoid_moped_android.png) </details>  | Harita üzerinde bir yol [seçebilirsiniz](../../map/map-context-menu/#avoid-road) veya listeden yol türü/türlerini seçebilirsiniz:  <ul><li>[<Translate android="true" ids="routing_attr_avoid_ferries_name"/>](https://wiki.openstreetmap.org/wiki/Ferries) (araçları su kütleleri üzerinden taşıyan bir su taşımacılığı türü)</li></ul>|
 | *<Translate android="true" ids="routing_attr_allow_private_name"/>* |  Rota hesaplanırken özel erişim kısıtlamaları göz ardı edilecektir.  | *[private](https://wiki.openstreetmap.org/wiki/Key:access)* etiketi, OSM'de otoyolların ve diğer ulaşım yollarının yanı sıra binaların, girişlerin, olanakların ve eğlence tesislerinin kullanımındaki kısıtlamaları tanımlamak için kullanılır.   |
 | *<Translate android="true" ids="temporary_conditional_routing"/>* |  Rota hesaplanırken OpenStreetMap'ten geçici kısıtlamaları dikkate alır (örneğin, mevsimsel kapanmalar veya inşaat çalışmaları).  | OSM verileri güncel olmayabilir, bu nedenle bazı geçici kısıtlamalar navigasyon sırasında artık geçerli olmayabilir.   |

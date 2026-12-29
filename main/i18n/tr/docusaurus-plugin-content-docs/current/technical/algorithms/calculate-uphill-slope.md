@@ -29,7 +29,7 @@ Bazı parkurlar, önce filtrelenmesi gereken çok sayıda gürültülü veri iç
 ### %70 eğimi filtrele {#filter-70-slope}
 
 Filtreleme, grafikte soldaki 1 komşu noktadan ve sağdaki 1 komşu noktadan önemli ölçüde daha yüksek veya daha düşük olan **aşırı noktaları** bulmaya dayanır. 
-Bu **aşırı noktalar** daha fazla hesaplama işleminden hariç tutulur. ```Eşik``` [ %70 eğimdir](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationApproximator.java#L11) - [kod](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationApproximator.java#L72).
+Bu **aşırı noktalar** daha fazla hesaplama işleminden hariç tutulur. ```threshold``` [ %70 eğimdir](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationApproximator.java#L11) - [kod](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationApproximator.java#L72).
 
 **Örnek 1**. (tüm noktalar 10m aralıklarla dağıtılmıştır), yükseklik - [5, 3, 10, 3, 5]. 10 aşırı noktadır: çünkü 10 > 3 (%70 eğim).
 
@@ -50,7 +50,7 @@ Yerel tepeleri ```/\``` temsil eden noktalar filtrelenir, bu en yüksek ve en d�
 
 Ekstremumları bulmak için [Rames-Dougals-Peucker](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm) algoritması kullanılır. Rastgele bir grafikte tam olarak ekstremumları bulmak için kesinlikle iyi değildir, ancak yükseklik hesaplamasında, 1 uzun yokuş yukarı ve arada fark edilmeyen kısa yokuş aşağılar sırasında oluşabilecek birçok rastgele küçük zirveyi önler.
 
-Algoritmanın temel amacı, yükseklik grafiğini temsil edebilecek minimum sayıda düz çizgi bulmaktır. ```Eşik``` **[7 metredir](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationDiffsCalculator.java#L13)**. Dolayısıyla 7 metreden fazla farkı olan tüm zirveler düz yüzeylerde tespit edilecek ve daha az ise tespit edilmeyecektir.
+Algoritmanın temel amacı, yükseklik grafiğini temsil edebilecek minimum sayıda düz çizgi bulmaktır. ```threshold``` **[7 metredir](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationDiffsCalculator.java#L13)**. Dolayısıyla 7 metreden fazla farkı olan tüm zirveler düz yüzeylerde tespit edilecek ve daha az ise tespit edilmeyecektir.
 
 Ekstremumlar, OsmAnd geliştirme eklentisi etkinleştirildiğinde grafikte mavi noktalar olarak görüntülenir.
 
@@ -63,8 +63,8 @@ Ekstremumlar, OsmAnd geliştirme eklentisi etkinleştirildiğinde grafikte mavi 
 
 Örneğin, yukarı ve aşağı giden basit bir parkurunuz varsa, yolunuzda yalnızca 1 maksimumunuz vardır, bu nedenle
   ``` 
-  Başlangıç yükseklik farkı = <başlangıç yüksekliği> - <Ekstremum yüksekliği>    : 
-  Bitiş yükseklik farkı = <Ekstremum yüksekliği> - <bitiş yüksekliği>      : pozitifse - **yokuş yukarı**, negatifse - **yokuş aşağı**
+  Start ele diff = <start elevation> - <Extremum elevation>    : 
+  End   ele diff = <Extremum elevation> - <end elevation>      : if positive - **uphill**, if negative - **downhill**
   ```
 
 1. *Başlangıç yükseklik farkı* > 0 ise

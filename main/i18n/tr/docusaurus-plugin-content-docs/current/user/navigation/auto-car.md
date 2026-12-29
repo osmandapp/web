@@ -1,5 +1,5 @@
 ---
-source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
+source-hash: aa2df187c6dd39cf02f3e15f514a0294bb46ae718ca466032c89d18b0501ab53
 sidebar_position: 9
 title:  Android Auto
 ios: false
@@ -386,7 +386,9 @@ Bir ara nokta (sonraki durak) için [**Rota bilgisi**](#next-turn) öğesini etk
 
 ![Android Auto Harita Büyüteci](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-*Harita büyüteci*, *Android Auto* ekranındaki haritanın büyütme oranını değiştirir. Değiştirmek için *Android Auto (OsmAnd) → Ayarlar düğmesi → Harita büyüteci* öğesine gidin, bir değer seçin ve *Uygula*'ya dokunun. Geçerli değer, ayarlar listesinde *Harita büyüteci* altında gösterilir.  
+*Harita büyüteci*, *Android Auto* ekranındaki haritanın büyütme oranını değiştirir. Değiştirmek için *Android Auto (OsmAnd) → Ayarlar düğmesi → Harita büyüteci* öğesine gidin, bir değer seçin ve *Uygula*'ya dokunun. Navigasyon sırasında seçilen değer hemen uygulanır ve ayarlar listesi yeniden açılır. Geçerli değer, ayarlar listesinde *Harita büyüteci* altında gösterilir.  
+
+Değeri *Android Auto*'da değiştirene kadar harita, cihazınızdaki OsmAnd uygulamasında ayarlanan *Harita büyüteci* değerini kullanır. Araç ekranında bir değer uyguladıktan sonra bu değer ayrı olarak kaydedilir ve cihazınızdaki değişiklikler onu etkilemez.
 
 Büyütmenin harita görünümünü nasıl etkilediğini öğrenmek için [Harita büyüteci](../map/vector-maps.md#map-magnifier) bölümüne bakın.
 

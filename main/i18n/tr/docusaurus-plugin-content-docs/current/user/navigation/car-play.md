@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -47,6 +47,8 @@ Cihazınız *CarPlay*'e bağlıyken, uygulama ekranındaki harita kilitlenir. Bu
 
 - [Konumum](../widgets/map-buttons.md#my-position-and-zoom). Haritanın görünür kısmını, mevcut konumunuzun ekranın ortasında olacak şekilde hareket ettirir.
 - [Yakınlaştır](../widgets/map-buttons.md#my-position-and-zoom). Haritanın görünür kısmını yakınlaştırmanıza ve uzaklaştırmanıza olanak tanır.
+
+Uzun sürüşlerde haritanın akıcı ve duyarlı kalması için OsmAnd, *CarPlay*'de harita kare hızını otomatik olarak 20 FPS ile (30 Hz yenileme hızına sahip araç ekranlarında 15 FPS ile) sınırlar. Bu, [Çok İşlevli Gösterge Paneli](#multifunction-dashboard) için de geçerlidir.
 
 
 ## Gerekli Kurulum Parametreleri {#required-setup-parameters}
@@ -148,13 +150,15 @@ Sürüş sırasında, seçilen noktalar yaklaştığınızda veya geçtiğinizde
 
 ### Favoriler {#favorites}
 
-![CarPlay ekranı](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![CarPlay ekranı](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **Favoriler**, OsmAnd'ın harita üzerinde bir tür not almanızı sağlayan özelliklerinden biridir.
 
 - **CarPlay** kullanırken, *Favorileri* ekleyemez veya değiştiremezsiniz, yalnızca mevcut olanları kullanabilirsiniz.
 - [Favoriler](../personal/favorites.md#manage-favorites) listesi OsmAnd uygulamasında *Menü → Yerlerim → Favoriler* bölümünde bulunabilir.
 - Bunları navigasyon için kullanmak istiyorsanız, cihazı araç multimedya sisteminize bağlamadan önce ihtiyacınız olan her şeyi yapılandırın.  
+
+*CarPlay*'deki *Favoriler* listesi, ayarlanmışsa [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal) noktasıyla başlar. Tek adımda eve bir rota oluşturmak için ona dokunun. Altında [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified) klasörü, *<Translate ios="true" ids="personal_category_name"/>* klasörü ve ardından alfabetik sırayla diğer tüm klasörler bulunur.
 
 
 ### Harita İşaretleyicileri {#map-markers}

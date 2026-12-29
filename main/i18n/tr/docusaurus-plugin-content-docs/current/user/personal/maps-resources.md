@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title: Haritalar ve Kaynaklar
 ---
@@ -26,7 +26,7 @@ OsmAnd iki tür harita ile çalışır: [Vektör haritaları](../map/vector-maps
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*
 
 ![Haritalar menüsü Android](@site/static/img/personal/maps/maps_overview_1_andr.png)
 
@@ -34,7 +34,7 @@ OsmAnd iki tür harita ile çalışır: [Vektör haritaları](../map/vector-maps
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
 
 ![Haritalar menüsü iOS](@site/static/img/personal/maps/maps_overview_ios.png)
 
@@ -92,7 +92,7 @@ Aktif bir abonelik olmadan, bu harita türleri İndir yerine bir *Satın Al* dü
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,maps_and_resources,downloads"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,maps_and_resources,downloads"/>*
 
 ![Genel Android harita indirme menüsü](@site/static/img/personal/maps/download_menu_andr.png)
 
@@ -100,7 +100,7 @@ Aktif bir abonelik olmadan, bu harita türleri İndir yerine bir *Satın Al* dü
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
 
 ![Genel iOS harita indirme menüsü](@site/static/img/personal/maps/download_menu_ios.png)
 
@@ -127,7 +127,7 @@ Aktif bir abonelik olmadan, bu harita türleri İndir yerine bir *Satın Al* dü
 ***İndirilenler sekmesi harita gruplarından oluşur:***
 
 - **Cihaz belleği bilgisi**. Cihazınızdaki dolu ve boş alan miktarını görselleştirin.
-- **Harita sayacı** (***Ücretsiz sürüm***). İndirmek için kaç haritanız kaldığını gösterir.
+- **<Translate android="true" ids="free_version_title"/> afişi** (*yalnızca ücretsiz sürüm*). Ücretsiz bölgenizi ve *<Translate android="true" ids="get_unlimited_downloads"/>* düğmesini gösterir. [Daha fazla bilgi](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Ek haritalar](#extra-maps). [Özel paket](../plugins/custom.md) için harita verilerini gösterir.
 - **Bölgeler**. Kıta ve dünya bölgesine göre listeleme: *Afrika, Antarktika, Asya, Avustralya ve Okyanusya, Orta Amerika, Avrupa, Kuzey Amerika, Rusya ve Güney Amerika.*
 - [Dünya haritaları](#world-maps). Tüm dünyanın haritalarının bir listesi: *World altitude correction (Android only)*, *World overview map*, *All world (Weather forecast)*
@@ -136,7 +136,7 @@ Aktif bir abonelik olmadan, bu harita türleri İndir yerine bir *Satın Al* dü
 - **Diğer haritalar**. Desteklenmedikleri veya gelecekteki sürümlerinde mevcut olacakları için mevcut harita hiyerarşisine atanamayan haritalar.
 - [Sesli komutlar](../navigation/guidance/voice-navigation.md) (*Yalnızca Android*). Navigasyon komutlarını seslendirmek için ses paketleri.
 - [Harita yazı tipleri](../map/vector-maps.md#map-fonts-android) (*Yalnızca Android*). Harita üzerinde metin görüntülemek için ek yazı tipi dosyaları.
-- **Şehir veya bölge ara** (*Yalnızca Android*). İndirilenler sekmesinin üst kısmında (büyüteç simgesi) gerekli şehri veya bölgeyi bulmak için hızlı bir arama aracı.
+- **Şehir veya bölge ara**. İndirilenler sekmesinde gerekli şehri veya bölgeyi bulmak için hızlı bir arama aracı.
 
 ### Dünya Haritaları {#world-maps}
 
@@ -190,7 +190,7 @@ Gruplanmış bir ülke öğesi açıldığında, o ülke için tam harita listes
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_local"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_local"/>*
 
 ![Yerel sekme Android 1](@site/static/img/settings/new_map_and_resourses_andr_1.png) ![Yerel sekme Android 2](@site/static/img/settings/new_map_and_resourses_andr_2.png)
 
@@ -209,7 +209,7 @@ Yerel sekmesi, cihazınızdaki tüm OsmAnd verileri için depolama kullanımına
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_local"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_local"/>*
 
 ![Yerel sekme menüsü iOS](@site/static/img/personal/maps/local_tab_ios.png)
 
@@ -325,7 +325,7 @@ Mevcut **Eylemler** veri türüne bağlıdır:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_updates"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_updates"/>*
 
 ![Haritalar menüsü Haritaları güncelle Android](@site/static/img/personal/maps/maps_update_andr.webp) ![Haritalar menüsü Güncelleme sekmesi Android](@site/static/img/personal/maps/maps_update_tab_andr.webp)
 
@@ -349,7 +349,7 @@ Bir harita devre dışı bırakıldığında, Yerel sekmesinden geçici olarak k
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates"/>*
 
 ![Haritalar menüsü Haritaları güncelle iOS](@site/static/img/personal/maps/maps_update_ios_new.png) ![Hava durumu tahmini Haritaları güncelle iOS](@site/static/img/personal/maps/maps_update_2_ios.png)
 
@@ -379,7 +379,7 @@ Canlı güncellemeler bir [**OsmAnd Pro**](../purchases/index.md) ücretli özel
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_updates,live_updates"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,maps_and_resources,download_tab_updates,live_updates"/>*  
 
 ![Haritalar menüsü OsmAnd canlı Android](@site/static/img/personal/maps/maps_menu_osmand_live_android.png) ![Haritalar menüsü OsmAnd canlı düzenle Android](@site/static/img/personal/maps/maps_menu_osmand_live_edit_android.png)
 
@@ -387,7 +387,7 @@ Canlı güncellemeler bir [**OsmAnd Pro**](../purchases/index.md) ücretli özel
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates,live_updates"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,res_mapsres,download_tab_updates,live_updates"/>*
 
 ![Haritalar menüsü OsmAnd canlı  iOS](@site/static/img/personal/maps/maps_menu_live_updates_ios.png) ![Haritalar menüsü OsmAnd canlı düzenle iOS](@site/static/img/personal/maps/maps_menu_live_updates_edit_ios.png)
 

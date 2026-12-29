@@ -1,5 +1,5 @@
 ---
-source-hash: 1e4aec6f72946e16539e16387ad515a3f9a679af93b952962603672526fc606e
+source-hash: 89b0308bdd98cc705da7d02015eb2f5c89e762c0c7d022da2740f234bb12eb33
 sidebar_position: 1
 title: Erişilebilirlik
 ---
@@ -14,7 +14,7 @@ import Translate from '@site/src/components/Translate.js';
 import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
-:::caution Note
+:::caution Not
 Erişilebilirlik eklentisi yalnızca OsmAnd'ın **Android sürümünde** mevcuttur. [iOS Sürümü](#how-to-use-ios) sistemin varsayılan erişilebilirlik ayarlarına dayanır.
 :::
 
@@ -25,7 +25,7 @@ Erişilebilirlik, [Android Erişilebilirlik](https://www.android.com/accessibili
 
 ### Nasıl Kullanılır (Android) {#how-to-use-android}
 
-![Accessibility](@site/static/img/plugins/Accessibility/access_turned_off.png)
+![Erişilebilirlik](@site/static/img/plugins/Accessibility/access_turned_off.png)
 
 ***Erişilebilirlik eklentisini etkinleştirin:***  
 
@@ -72,6 +72,7 @@ OsmAnd'ın iOS sürümü, sistemin **yerleşik erişilebilirlik araçlarını** 
 
 2. **Desteklenen özellikler**:
    - Harita etkileşimleri için **ekran okuyucu desteği**.
+   - **Renk paletleri**. VoiceOver renk adını, saydamlığını (renk yarı saydamsa) ve rengin seçili olup olmadığını okur. *<Translate ios="true" ids="shared_string_duplicate_color"/>* seçeneği, VoiceOver eylemi olarak tüm renklerde kullanılabilir. Özel renklerde *<Translate ios="true" ids="shared_string_edit_color"/>* ve *<Translate ios="true" ids="shared_string_delete_color"/>* seçenekleri de kullanılabilir.
    - iOS ayarları aracılığıyla **özelleştirilebilir hareketler**.
    - Tüm standart [OsmAnd hareketleri](../map/interact-with-map.md#gestures) mevcuttur.
 
@@ -114,7 +115,7 @@ Akıllı Otomatik Duyuru etkinleştirildiğinde, duyurular mevcut navigasyon hed
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_accessibility,shared_string_settings"/>*
 
-![Accessibility](@site/static/img/plugins/accessibility/access_new.png)  
+![Erişilebilirlik](@site/static/img/plugins/accessibility/access_new.png)  
 
 Erişilebilirlik eklentisi, engelli kullanıcılar için navigasyon ve etkileşimi kişiselleştirmek için çeşitli ayarlar sunar. Bu ayarlar OsmAnd'da [profil](../personal/profiles.md) göre uygulanır.
 
@@ -148,7 +149,7 @@ Bu özellik, özellikle saat tabanlı yönelim tercih eden görme engelli kullan
 Etkinleştirmek için:
 *Menü* → *Eklentiler* → *Erişilebilirlik* → *Ayarlar* → *Yön Stili* → **Yana doğru** veya **Saat yönünde** seçin.
 
-:::info note
+:::info Not
 Yön Stili bağımsız bir seçenektir. Akıllı Otomatik Duyuru'ya bağlı değildir ve Akıllı Otomatik Duyuru etkinleştirilmiş olsun veya olmasın çalışır.
 :::
 

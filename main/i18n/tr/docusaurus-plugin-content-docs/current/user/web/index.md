@@ -1,5 +1,5 @@
 ---
-source-hash: 9b261b980d55ca844b224f16fdc5201ded60242c62cc91adffc973d4d27faf3e
+source-hash: ed330ffc569502a22f9747533dd2b3c8e28eb7b16a8d715df513445d7f8620d0
 title: Web Planlayıcı
 ---
 
@@ -53,3 +53,7 @@ Bu bölüm, farklı profiller kullanarak rota planlama veya navigasyon oluşturm
 ### [Ara](./web-search.md) {#search}
 
 Bu bölüm, harita üzerinde farklı kategorilerden ilgi çekici noktaları (POI'ler) nasıl bulacağınızı, klasik bir arama yapacağınızı ve harita üzerinde kategori simgelerini nasıl görüntüleyeceğinizi açıklar.
+
+### [Seyahat](./web-travel.md) {#travel}
+
+Bu bölüm, OpenStreetMap'teki herkese açık GPS izlerinin ısı haritasını nasıl keşfedeceğinizi, haritadaki herhangi bir noktadan geçen parkurları nasıl bulacağınızı ve bunlardaki hataları nasıl bildireceğinizi açıklar.

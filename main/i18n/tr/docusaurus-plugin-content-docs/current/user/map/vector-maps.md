@@ -25,7 +25,7 @@ Vektör haritalar, yollar, binalar, noktalar ve poligonlar gibi mekansal veriler
 
 Vektör verileri sabit görüntüler olarak saklanmadığından, rengi, çizgi genişliği, şeffaflığı veya deseni dahil görünümü kolayca değiştirilebilir. Bu yaklaşım, verimli işleme, düşük bellek kullanımı ve kalite kaybı olmadan herhangi bir yakınlaştırma seviyesinde yumuşak ölçeklendirme sağlar.
 
-:::info note
+:::info Not
 Çok küçük poligonlar harita verisi oluşturulması sırasında basitleştirilebilir veya bozulabilir. Yaklaşık bir metrekareden küçük alana sahip nesneler görüntülenmeyebilir. Doğru görselleştirme için, küçük özellikler poligonlar yerine tek düğümler olarak haritalanmalıdır.
 :::
 
@@ -49,7 +49,7 @@ Mevcut stillerin ayrıntılı açıklaması ve özel stiller oluşturma talimatl
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_mode"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_mode"/>*  
 
 ![Harita Modu](@site/static/img/map/map_mode_andr.png)
 
@@ -57,7 +57,7 @@ Mevcut stillerin ayrıntılı açıklaması ve özel stiller oluşturma talimatl
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,map_mode"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,map_mode"/>*
 
 ![Harita Modu](@site/static/img/map/map_mode_4-9_ios.png)
 
@@ -83,13 +83,13 @@ Harita, seçenekler listesinden seçilen moda göre açık veya koyu temada gör
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,rendering_attr_roadStyle_name"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,rendering_attr_roadStyle_name"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_attr_roadStyle_name"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_attr_roadStyle_name"/>*
 
 </TabItem>
 
@@ -121,7 +121,7 @@ Yollar için özel ayarlar, yol atlasına uyması için renkleri değiştirebili
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,rendering_category_details"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,rendering_category_details"/>*
 
 </TabItem>
 
@@ -173,13 +173,13 @@ Yollar için özel ayarlar, yol atlasına uyması için renkleri değiştirebili
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,shared_string_hide"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,shared_string_hide"/>*  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_category_hide"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_category_hide"/>*
 
 </TabItem>
 
@@ -204,13 +204,13 @@ Harita görünürlüğünü artırmak için belirli nesneleri gizlemeniz gerekeb
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,icon_group_transport"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,icon_group_transport"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_category_transport"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,rendering_category_transport"/>*
 
 </TabItem>
 
@@ -267,13 +267,13 @@ Bu ayar, haritanın büyütmesini değiştirmeye yardımcı olur. Raster ve vekt
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,text_size"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,text_size"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,text_size"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,text_size"/>*
 
 </TabItem>
 
@@ -295,7 +295,7 @@ Haritadaki adlar OSM topluluğu tarafından gerekli dile çevrilmemişse, [trans
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_locale"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_locale"/>*
 
 - **Yerel adlar**   
     ![Harita dili yerel adlar](@site/static/img/map/map-language-local-names_2.png)
@@ -311,7 +311,7 @@ Haritadaki adlar OSM topluluğu tarafından gerekli dile çevrilmemişse, [trans
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_language,map_locale"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_language,map_locale"/>*
 
 - **Yerel adlar**    
     ![Harita dili yerel adlar](@site/static/img/map/map-language-local-names_2.png)
@@ -352,13 +352,13 @@ Bazı ilgili yazı tipi sorunları GitHub'da belgelenmiştir: [3911](https://git
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/>*  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name"/>*
 
 </TabItem>
 
@@ -372,7 +372,7 @@ Kontur çizgileri tüm harita stilleriyle uyumludur ve [Kontur çizgileri menüs
 
 ### Arazi {#terrain}
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,shared_string_terrain"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,shared_string_terrain"/>*
 
 Arazi seçeneği, Hillshade, Slope ve Altitude gibi üç özelliği özelleştirmenize olanak tanır. Daha fazla ayrıntı için [Topografya](../plugins/topography.md#terrain) makalesine bakın.
 
@@ -382,7 +382,7 @@ Arazi seçeneği, Hillshade, Slope ve Altitude gibi üç özelliği özelleştir
 
 <TabItem value="android" label="Android"> 
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*  
 
 ![3D Binalar](@site/static/img/map/3d_buildings_1_new.png) ![3D Binalar](@site/static/img/map/3d_buildings_2.png)
 
@@ -390,7 +390,7 @@ Arazi seçeneği, Hillshade, Slope ve Altitude gibi üç özelliği özelleştir
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,enable_3d_objects"/>*
 
 ![3D Binalar](@site/static/img/map/3d_buildings_1_ios_new.png) ![3D Binalar](@site/static/img/map/3d_buildings_2_ios.png)
 
@@ -404,7 +404,7 @@ Android'de bu seçenek, Topografya eklentisi etkinleştirildiğinde kullanılabi
 
 ### 3D Kabartma {#3d-relief}
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,relief_3d"/>*
 
 3D Kabartma özelliği, kabartmalı bir kabartma üretir ve manzalanın üç boyutlu bir temsilini sağlar. 3D Kabartma çevrimdışı çalışır ve [OsmAnd vektör haritaları](../map/vector-maps.md) ile veya herhangi bir [raster harita](../map/raster-maps.md#layers) ile [Harita Kaynağı](../map/raster-maps.md#main) olarak veya [Alt/Üst Katman](../map/raster-maps.md#overlay) olarak kullanılabilir. Daha ayrıntılı bilgi [burada](../plugins/topography.md#3d-relief) mevcuttur.
 
@@ -414,7 +414,7 @@ Android'de bu seçenek, Topografya eklentisi etkinleştirildiğinde kullanılabi
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
 ![Deniz derinliği çizgi kalınlığı](@site/static/img/map/nautical_depth_width_and.png)  ![Deniz derinliği rengi](@site/static/img/map/nautical_depth_color_and.png)
 
@@ -422,7 +422,7 @@ Android'de bu seçenek, Topografya eklentisi etkinleştirildiğinde kullanılabi
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
 ![Deniz derinliği çizgi kalınlığı](@site/static/img/map/nautical_depth_width_ios.png)  ![Deniz derinliği rengi](@site/static/img/map/nautical_depth_color_ios.png)
 
@@ -440,7 +440,7 @@ Deniz haritası görünümü hakkında daha fazla ayrıntı için [Deniz Haritas
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
 ![Küre Görünümü](@site/static/img/map/globe_view_1.png) ![Küre Görünümü](@site/static/img/map/globe_view_2.png)
 
@@ -448,7 +448,7 @@ Deniz haritası görünümü hakkında daha fazla ayrıntı için [Deniz Haritas
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
 ![Küre Görünümü](@site/static/img/map/globe_view_1_ios.png) ![Küre Görünümü](@site/static/img/map/globe_view_2_ios_new.png)
 
@@ -467,7 +467,7 @@ Deniz haritası görünümü hakkında daha fazla ayrıntı için [Deniz Haritas
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
 ![Harita sınırlarını göster](@site/static/img/map/show-borders-andr.png)  
 
@@ -475,7 +475,7 @@ Deniz haritası görünümü hakkında daha fazla ayrıntı için [Deniz Haritas
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
 ![Harita sınırlarını göster](@site/static/img/map/show-borders-ios.png)
 
@@ -499,7 +499,7 @@ Android'de arşivlenmiş haritalar **Turuncu** renkte gösterilir. iOS'ta günce
 Koordinat Izgarasının Renk Özelleştirmesi [ücretli bir özelliktir](../purchases/index.md).  
 :::
 
-Şuraya git: *Menü → Haritayı Yapılandır → Göster → Koordinat Izgarası*  
+Şuraya gidin: *Menü → Haritayı Yapılandır → Göster → Koordinat Izgarası*  
 
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -552,13 +552,13 @@ Varsayılan olarak ızgara DDD.DDDDD formatını kullanır. Bu menüde seçtiği
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
 </TabItem>
 

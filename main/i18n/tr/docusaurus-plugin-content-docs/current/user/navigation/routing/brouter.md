@@ -125,8 +125,8 @@ O zaman "mystring" profili Brouter uygulamasında kullanılacaktır. Bu yeni eş
 ### Örnekler: OsmAnd-profil adı Brouter-uygulaması {#examples-osmand-profile-name-brouter-app}
 
 ```xml
-Brouter[trekking] "trekking" profili kullanılacak dosya: trekking.brf
-Brouter[fastbike] "fastbike" profili kullanılacak dosya: fastbike.brf
+Brouter[trekking] "trekking" profile will be used file: trekking.brf
+Brouter[fastbike] "fastbike" profile will be used file: fastbike.brf
 ....
 ```
 

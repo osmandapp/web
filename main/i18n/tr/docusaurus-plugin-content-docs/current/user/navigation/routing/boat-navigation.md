@@ -43,7 +43,7 @@ Varsayılan olarak, *Tekne profili* devre dışıdır. Bu profili rota belirleme
 
 Tekne rotası, Navigasyon ayarlarının [Rota parametreleri bölümünde](../../navigation/guidance/navigation-settings.md#route-parameters) ihtiyaçlarınıza göre yapılandırılabilir.  
 
-Tipik olarak, *Tekne rotası* tekne profiliyle (Nautical eklentisiyle birlikte etkinleştirilen son profil) kullanılır.  Ancak, tekne rotasını diğer profillerle de kullanmak mümkündür ve tekne profilinde farklı [rota türleri](#other-routing-types-for-boat) de kullanılabilir.  
+Tipik olarak, *Tekne rotası* tekne profiliyle ([Nautical eklentisiyle](../../plugins/nautical-charts.md) birlikte etkinleştirilen son profil) kullanılır.  Ancak, tekne rotasını diğer profillerle de kullanmak mümkündür ve tekne profilinde farklı [rota türleri](#other-routing-types-for-boat) de kullanılabilir.  
 
 
 <Tabs groupId="operating-systems" queryString="current-os">

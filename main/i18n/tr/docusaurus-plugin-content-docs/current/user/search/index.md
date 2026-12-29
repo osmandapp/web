@@ -1,5 +1,5 @@
 ---
-source-hash: bf407399cdc5546133d08abd4e5c9fb3226abf61b6a07f922fcb5088bb047056
+source-hash: 557d0786f6663c4a73be356408d625cbb541a0370db4fc2c555f15942e184055
 sidebar_position: 5
 title: Arama
 ---
@@ -14,7 +14,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ### Genel Bakış {#overview}
 
-**Arama**, OsmAnd'ın gerekli yerleri, nesneleri veya adresleri bulmanızı sağlayan önemli bir aracıdır. Mevcut arama seçenekleri, nesneleri bulmak için farklı yollar sunar. Hassas navigasyon için adrese göre arama, en yakın nesneleri bulmak için POI kategorilerine göre arama, yakındaki popüler yerleri keşfetmek ve geçmişinizdeki yerlere geri dönmek için Keşfet sekmesi ve hassas konum için koordinatlara göre arama kullanabilirsiniz.
+**Arama**, OsmAnd'ın gerekli yerleri, nesneleri veya adresleri bulmanızı sağlayan önemli bir aracıdır. Mevcut arama seçenekleri, nesneleri bulmak için farklı yollar sunar. Hassas navigasyon için adrese göre arama, en yakın nesneleri bulmak için POI kategorilerine göre arama, yakındaki popüler yerleri keşfetmek ve geçmişinizdeki yerlere geri dönmek için Gezin sekmesi ve hassas konum için koordinatlara göre arama kullanabilirsiniz.
 
 
 ### [Tümünü Ara](./search-all.md) {#search-all}
@@ -27,9 +27,9 @@ Arama aracı, tek bir arama alanına girilen adresleri, ilgi çekici noktaları,
 Adres araması, adresi tam olarak yazarak, şehir, sokak ve bina numarasını sırayla seçerek veya posta koduyla tam adresi bulmanıza yardımcı olur.
 
 
-### [Keşfet Ara](./search-history.md) {#search-explore}
+### [Aramada Gezin](./search-history.md) {#search-explore}
 
-Keşfet sekmesi, çevrenizdeki popüler yerleri keşfetmenize ve geçmişinizdeki yerlere geri dönmenize yardımcı olur. Android'de sekme iki bölümden oluşur. Yakındaki popüler yerler, konumunuzun yakınındaki tanınmış simge yapıları ve çekim noktalarını gösterir; Geçmiş ise önceki aramalarınızı ve navigasyon hedeflerinizi listeler. iOS'ta yalnızca arama geçmişi mevcuttur ve Geçmiş sekmesinde yer alır.
+Gezin sekmesi, çevrenizdeki popüler yerleri keşfetmenize ve geçmişinizdeki yerlere geri dönmenize yardımcı olur. Sekme iki bölümden oluşur. Yakındaki popüler yerler, konumunuzun yakınındaki tanınmış simge yapıları ve çekim noktalarını gösterir; Geçmiş ise önceki aramalarınızı ve navigasyon hedeflerinizi listeler. 
 
 
 ### [POI Ara](./search-poi.md) {#search-poi}

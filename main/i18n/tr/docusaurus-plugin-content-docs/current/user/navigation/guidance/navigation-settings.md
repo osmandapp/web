@@ -142,7 +142,7 @@ Tüm rota parametreleri, belgelemenin ilgili bölümlerinde ayrıntılı olarak 
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *Menü → Ayarlar → uygulama profili → Navigasyon ayarları → Rota parametreleri → Geliştirme*
+Şuraya gidin: *Menü → Ayarlar → uygulama profili → Navigasyon ayarları → Rota parametreleri → Geliştirme*
 
 ![Navigasyon Ayarları Android](@site/static/img/navigation/navigation_settings_development_1_andr.png)
 
@@ -150,7 +150,7 @@ Tüm rota parametreleri, belgelemenin ilgili bölümlerinde ayrıntılı olarak 
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *Menü → Ayarlar → uygulama profili → Navigasyon ayarları → Rota parametreleri → Geliştirme*
+Şuraya gidin: *Menü → Ayarlar → uygulama profili → Navigasyon ayarları → Rota parametreleri → Geliştirme*
 
 ![Navigasyon Ayarları iOS](@site/static/img/navigation/navigation_settings_development_1_ios.png)
 
@@ -202,7 +202,7 @@ Tüm rota parametreleri, belgelemenin ilgili bölümlerinde ayrıntılı olarak 
 
 *[Sesli Komutlar / Bildirimler](./voice-navigation.md)* makalesinin ilk bölümü, sesli komutların nasıl ayrıntılı olarak ayarlanacağını açıklar.  
 
-Navigasyon sırasında sesli talimatlar, seçilen bir rotada gezinirken sürücü veya yaya olarak hedefinize ulaşmanıza yardımcı olur. Dönüşler, sürüş yönleri, yol işaretleri, hedefinize olan mesafeler ve navigasyonunuzu etkileyebilecek diğer faktörler hakkında bilgi içerirler.  
+Navigasyon sırasında sesli talimatlar, [seçilen bir rotada gezinirken](../setup/route-navigation.md) sürücü veya yaya olarak hedefinize ulaşmanıza yardımcı olur. Dönüşler, sürüş yönleri, yol işaretleri, hedefinize olan mesafeler ve navigasyonunuzu etkileyebilecek diğer faktörler hakkında bilgi içerirler.  
 
 Hedef noktanız olarak bir iz seçerseniz, sesli komutların doğru çalışması için [Yollara Bağla](../setup/gpx-navigation.md#attach-to-the-roads) seçeneğini kullanmanız gerekir.
 
@@ -225,7 +225,7 @@ Hedef noktanız olarak bir iz seçerseniz, sesli komutların doğru çalışmas�
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
 ![Navigasyon Ayarları](@site/static/img/navigation/navigation_settings_screen-alerts_new_andr.png)
 
@@ -233,7 +233,7 @@ Hedef noktanız olarak bir iz seçerseniz, sesli komutların doğru çalışmas�
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
 ![Navigasyon Ayarları](@site/static/img/navigation/navigation_settings_screen-alerts_new_ios.png)
 
@@ -267,13 +267,13 @@ Uyarı türlerinin, seyahat bölgesine bağlı olarak farklı görsel görünüm
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,map_during_navigation"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,map_during_navigation"/>*  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,map_during_navigation"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,map_during_navigation"/>*  
 
 </TabItem>
 
@@ -291,7 +291,7 @@ Navigasyon sırasında haritanın davranışının nasıl değiştiğini [Naviga
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="profile_type_user_string,shared_string_settings,configure_profile,routing_settings_2,customize_route_line"/>*  
+Şuraya gidin: *<Translate android="true" ids="profile_type_user_string,shared_string_settings,configure_profile,routing_settings_2,customize_route_line"/>*  
 
 ![Navigasyon Ayarları](@site/static/img/navigation/navigation_settings_route-line_andr.png)
 
@@ -299,7 +299,7 @@ Navigasyon sırasında haritanın davranışının nasıl değiştiğini [Naviga
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,customize_route_line"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,customize_route_line"/>*
 
 ![Navigasyon Ayarları](@site/static/img/navigation/navigation_settings_route-line_ios.png)
 
@@ -316,7 +316,7 @@ Navigasyon sırasında haritanın davranışının nasıl değiştiğini [Naviga
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
 ![Navigasyon Ayarları Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_1_andr.png)
 
@@ -324,7 +324,7 @@ Navigasyon sırasında haritanın davranışının nasıl değiştiğini [Naviga
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
 ![Navigasyon Ayarları iOS](@site/static/img/navigation/navigation_settings_vehicle-parameters_ios.png)
 
@@ -341,7 +341,7 @@ OsmAnd'ın en uygun rotayı hesaplamasını sağlamak için, aracınızın hız,
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,detailed_track_guidance"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,detailed_track_guidance"/>*
 
 ![Yollara Bağla 1](@site/static/img/navigation/gpx/detailed_track_guidance_1_andr.png)    ![Navigasyon Ayarları Android](@site/static/img/navigation/gpx/detailed_track_guidance_2_andr.png)
 
@@ -349,7 +349,7 @@ OsmAnd'ın en uygun rotayı hesaplamasını sağlamak için, aracınızın hız,
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>* → *Detaylı iz rehberliği*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>* → *Detaylı iz rehberliği*
 
 ![Navigasyon Ayarları](@site/static/img/navigation/detailed_track_guidance_1_ios.png)   ![Navigasyon Ayarları](@site/static/img/navigation/detailed_track_guidance_2_ios.png)
 

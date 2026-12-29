@@ -1,5 +1,5 @@
 ---
-source-hash: 09518f7c9f30ff95cf4ee3c22d11fc8d1867a10a1fa6a3ea3d7b5c046dd047c7
+source-hash: d43da7ec67660145b04965d60d0c3de99861b40e2580df01e41f994efe7f173f
 sidebar_position: 9
 title: Kaynaklar ve Özelleştirmeler
 ---
@@ -25,7 +25,7 @@ Bu makale, özel kullanıcı kılavuzlarına, sosyal medya gruplarına, eklentil
 
 Diğer OsmAnd kullanıcılarıyla bağlantı kurmak, soru sormak ve deneyimlerinizi paylaşmak için uygulamaya adanmış birçok sosyal medya grubundan birine katılın. Bu gruplar, kullanıcıların ipuçlarını değiş tokuş edebileceği, özellikleri tartışabileceği ve tavsiye alabileceği canlı topluluklardır.
 
-| Platform | Group Name | Description | Link |
+| Platform | Grup adı | Açıklama | Bağlantı |
 | :-- | :-- | :-- | :-- |
 | Facebook | OsmAnd users community (*English*)  |  Bu, OsmAnd kullanıcılarının diğer kullanıcılara yardımcı olabileceği bir gruptur.  |  [Facebook](https://www.facebook.com/groups/osmandusers/) |
 |  Facebook | Osmand-gebruikers (*Dutch*)  |  "Osmand" uygulamasındaki güncellemelerden ve/veya değişikliklerden haberdar olmak isterseniz, bunları buradan okuyabilirsiniz. İpuçları, sorular, yorumlar da hoş geldiniz.  |  [Facebook](https://www.facebook.com/groups/1734792863427411) |
@@ -43,19 +43,19 @@ Diğer OsmAnd kullanıcılarıyla bağlantı kurmak, soru sormak ve deneyimlerin
 
 Aşağıdaki liste, OsmAnd tarafından desteklenen çeşitli veri türleri için dönüştürücüler sağlar ve kullanıcıların farklı veri formatlarını aktarmasına, değiştirmesine ve entegre etmesine olanak tanır.
 
-| Type | Description | Link |
+| Tür | Açıklama | Bağlantı |
 |-- | -- | --|
-| GoogleMap To OSMAnd GPX | Creates a folder of OSMAnd style GPX files from a google my maps map (GMap) | [GitHub](https://github.com/tmusolf/GoogleMapToOSMAndGPX) |
-| KML to OsmAnd GPX | Python script to convert *KML* files to *GPX* format with icons. Other tools available. |[GitHub](https://github.com/tmusolf/KMLtoOSMAndGPX) |
-| KMZ to GPX | Python script to convert *KMZ* files to *GPX* format, including icons. | [GitHub](https://github.com/mariush444/gmapIcons2osmand) |
-| Garmin | Tool for converting Garmin Basecamp files to OsmAnd. | [GitHub](https://github.com/maurizioandreotti/GPX-Basecamp-2-OsmAnd)|
-| GeoPDF/Tiff, ozi to OsmAnd | Conversion of geoPDF, geoTiff, and ozi map formats to OsmAnd. | [GitHub](https://github.com/mariush444/raster2osmand) |
-| GPX to KML | Tool to convert OsmAnd *GPX* files to *KML* format, preserving icons. | [GitHub](https://github.com/mariush444/osmand2kml) |
-| iOverlander GPX to OsmAnd | Python script to convert iOverlander *GPX* files exported to OsmAnd with icons. | [GitHub](https://github.com/mariush444/Osmand-tools/blob/main/iOver.zip) |
-| Topo map into printable| This is [a tool](https://github.com/acui/osmand_topo_map_generator) to generate a printablea tool to generate a printable topographic map by using screenshots from OsmAnd (https://osmand.net). The map uses the UTM grid and has declination information. It's to be used with a compass or a GPS device with UTM coordinates.| [GitHub](https://github.com/acui/osmand_topo_map_generator)|
-| GPX Solar | GPXsolar casts a ray toward the sun from every point of a GPX track and tests it against the terrain and the vegetation (0.5 m HD LiDAR / IGN), for a given date and time. It tells you, meter by meter, sun or shade. | [GPX Solar](https://github.com/nico579/gpxsolar)|
-| lidar2map | A self-contained tool that downloads public LiDAR data from national portals across 22 countries| [lidar2map](https://github.com/nico579/lidar2map)|
-| GPX slope colours | Colours a GPX track by slope: climbs, descents and flat sections become separate tracks with their own colour, written into the file so OsmAnd displays them. The gradient is signed, so it follows the direction of travel. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
+| GoogleMap To OSMAnd GPX | Bir Google My Maps haritasından (GMap) OSMAnd tarzı GPX dosyaları içeren bir klasör oluşturur | [GitHub](https://github.com/tmusolf/GoogleMapToOSMAndGPX) |
+| KML to OsmAnd GPX | *KML* dosyalarını simgeli *GPX* biçimine dönüştüren Python betiği. Başka araçlar da mevcuttur. |[GitHub](https://github.com/tmusolf/KMLtoOSMAndGPX) |
+| KMZ to GPX | *KMZ* dosyalarını simgeler dahil *GPX* biçimine dönüştüren Python betiği. | [GitHub](https://github.com/mariush444/gmapIcons2osmand) |
+| Garmin | Garmin Basecamp dosyalarını OsmAnd'a dönüştürme aracı. | [GitHub](https://github.com/maurizioandreotti/GPX-Basecamp-2-OsmAnd)|
+| GeoPDF/Tiff, ozi to OsmAnd | geoPDF, geoTiff ve ozi harita biçimlerinin OsmAnd'a dönüştürülmesi. | [GitHub](https://github.com/mariush444/raster2osmand) |
+| GPX to KML | OsmAnd *GPX* dosyalarını simgeleri koruyarak *KML* biçimine dönüştüren araç. | [GitHub](https://github.com/mariush444/osmand2kml) |
+| iOverlander GPX to OsmAnd | Dışa aktarılan iOverlander *GPX* dosyalarını simgeli olarak OsmAnd'a dönüştüren Python betiği. | [GitHub](https://github.com/mariush444/Osmand-tools/blob/main/iOver.zip) |
+| Topo map into printable| OsmAnd (https://osmand.net) ekran görüntülerini kullanarak yazdırılabilir topografik harita oluşturmaya yarayan [bir araç](https://github.com/acui/osmand_topo_map_generator). Harita UTM ızgarasını kullanır ve manyetik sapma bilgisi içerir. Pusula veya UTM koordinatlı bir GPS cihazıyla birlikte kullanılmak üzere tasarlanmıştır.| [GitHub](https://github.com/acui/osmand_topo_map_generator)|
+| GPX Solar | GPXsolar, belirli bir tarih ve saat için GPX parkurunun her noktasından güneşe doğru bir ışın gönderir ve bunu arazi ile bitki örtüsüne (0,5 m HD LiDAR / IGN) karşı sınar. Size metre metre güneş mi gölge mi olduğunu söyler. | [GPX Solar](https://github.com/nico579/gpxsolar)|
+| lidar2map | 22 ülkedeki ulusal portallardan herkese açık LiDAR verilerini indiren bağımsız bir araç| [lidar2map](https://github.com/nico579/lidar2map)|
+| GPX slope colors | Bir GPX parkurunu eğime göre renklendirir: tırmanışlar, inişler ve düz bölümler kendi rengine sahip ayrı parkurlara dönüşür; renkler OsmAnd'ın gösterebilmesi için dosyaya yazılır. Eğim işaretlidir, bu nedenle hareket yönünü izler. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
 
 ## Özel Kaynaklar {#custom-resources}
 
@@ -65,7 +65,7 @@ OsmAnd'in resmi belgeleri kapsamlıdır, ancak topluluk, belirli özellikler ve 
 
 Birden çok dilde mevcut olan bu kılavuzlar, genellikle resmi kılavuzlarda yer almayan benzersiz içgörüler, ipuçları ve püf noktaları sunar. Bu kaynaklar, uygulamanın özellikleri hakkında daha fazla bilgi sunarak resmi [OsmAnd Kullanıcı Kılavuzu](https://osmand.net/docs/user/), için uygun eklemelerdir.
 
-| Language | Description | Link |
+| Dil | Açıklama | Bağlantı |
 | :-- | :-- | :-- |
 | Spanish  |  ¿Qué es OsmAnd y para qué sirve?  |  [Goiena](https://www.goiena.org/osmand) |
 | Spanish  |  Este manual tiene el fin de explicar detalladamente todas las funciones que tiene esta app, entre ellas explicar de qué manera funciona el waypoint, los tracks y el Go to. Todo ello con la intención de obtener más herramientas para la navegación virtual y que sirva como herramienta para los trabajos geodésicos. |  [Geodesia](https://www.studocu.com/pe/document/universidad-nacional-de-ingenieria/geodesia/manual-de-uso-aplicativo-osmand-gps-trabajo-de-campo/18722995) |
@@ -84,7 +84,7 @@ Birden çok dilde mevcut olan bu kılavuzlar, genellikle resmi kılavuzlarda yer
 
 Aşağıda, OsmAnd ekibi ve kullanıcı topluluğu tarafından geliştirilen ve belirli kullanım durumları için gelişmiş işlevsellik sunan [özel eklentilerin](../plugins/custom.md) bir listesi bulunmaktadır.
 
-| Name | Description | Plugin's Link |
+| Ad | Açıklama | Eklenti bağlantısı |
 |--|--|--|
 | Advanced Profiles & Maps  | [OsmAnd Rendering Github](https://github.com/OsmAnd-Rendering) verilerinden. Eklenti, Enduro, CycloRoute ve Yürüyüş harita stillerini (daha fazla bilgi [burada](../map/map-styles.md#default-map-styles)) ve 5 yeni [profil](https://osmand.net/docs/user/personal/profiles) (Yaya, Bisiklet ve üç Motosiklet profili) ekler. Ayrıca, *Gelişmiş Çevrimiçi Haritalar* klasöründeki [Haritalar ve Kaynaklar](../personal/maps-resources.md#extra-maps) menüsü aracılığıyla İspanya, Fransa, Norveç, Suisse, Avusturya, Belçika ve Arjantin için çevrimiçi haritalar sağlar. | [Advanced Profiles & Maps](https://osmand.net/uploads/plugins/osmand.rendering.plugin/1/osmand.rendering.plugin-1.osf)  |
 | Saudi Arabia Desert Maps by Rahal Team  | Suudi Arabistan Krallığı'nın profesyonel bir çevrimdışı haritası; topografik özellikler, yollar, şehirler, köyler ve su kaynakları dahil. Çöl gezileri için mükemmel. Daha fazla bilgi için [Rahal Haritalar](https://rahalteam.com) adresini ziyaret edin. | [🇸🇦 Saudi Arabia Desert Maps by Rahal Team](https://osmand.net/uploads/plugins/desert.saudi.plugin/1/desert.saudi.plugin-1.osf)  |
@@ -94,13 +94,14 @@ Aşağıda, OsmAnd ekibi ve kullanıcı topluluğu tarafından geliştirilen ve 
 | 🇺🇸US Lands & Trails | OsmAnd OBF formatına dönüştürülmüş özel ABD haritaları koleksiyonu, şu özellikleri içerir:<ul><li>[USGS Kamu arazileri ve korunan alanlar (PAD-US 3.0), eyalete göre](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview),</li><li>[USFS Patikaları ve Yolları, ülke çapında](https://www.fs.usda.gov/visit/maps),</li><li>[BLM Yolları ve Patikaları, ülke çapında](https://www.blm.gov/maps),</li><li>[BLM Receation Activity POIs, ülke çapında](https://www.blm.gov/maps),</li><li>[Bazı eyaletler için özel araziler (parsel verileri)](https://www.usgs.gov/core-science-systems/ngp/tnm-corps/authoritative-source-parcel-viewer)</li></ul>Daha fazla bilgi için [Reddit](https://www.reddit.com/r/OsmAnd/comments/19erp5z/padus_usgs_topo_usgs_national_map_arcgis_world/). | [🇺🇸US Lands & Trails](https://osmand.net/uploads/plugins/us.maps/2/us.maps-2.osf)  |
 | 🇵🇱Poland UMP Map | [UMP](https://ump.waw.pl/) devam eden bir geliştirme çabasıyla Polonya'nın çoğunu kapsar. Uzun süre UMP-pcPL (mapą prawie całej Polski) adı kullanıldı. | [🇵🇱Poland UMP Map](https://osmand.net/uploads/plugins/UMP_map.plugin/1/UMP_map.plugin-1.osf)  |
 | Outdoor Explorer  |  Bu eklenti, OsmAnd'de stabilize edilmemiş yolların ve patikaların görünürlüğünü artıran hafif bir harita stili içerir.  | [Outdoor Explorer](https://osmand.net/uploads/plugins/outdoor-explorer.plugin/1/outdoor-explorer.plugin-1.osf)  |
+| 🇺🇸GeOsm Colorado Geology | Colorado'nun çevrimdışı jeoloji haritası: açıklamalarıyla birlikte dokunulabilir kaya birimleri, faylar, fosil özetleri, madenler ve doğrultu-eğim sembolleri, "GeOsm geology" harita stili ve isteğe bağlı resimli referans noktaları. Veriler [Macrostrat](https://macrostrat.org), USGS, Ulusal Park Servisi ve Paleobiology Database kaynaklıdır. [Kurulum notları ve kaynak](https://github.com/Ogrueb/GeOsmAnd). | [🇺🇸GeOsm Colorado Geology](https://github.com/Ogrueb/GeOsmAnd/releases/latest/download/GeOsm_Colorado.osf) |
 
 
 ### Harita Stilleri {#map-styles}
 
 Varsayılan [render.xml](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/default.render.xml) (Harita Stili) dosyası, bireysel tercihlere uyacak şekilde [değiştirilebilir](../../technical/osmand-file-formats/osmand-rendering-style.md). Aşağıda, kullanıcılar tarafından önerilen harita stillerinin bir tablosu bulunmaktadır.
 
-| Source Name | Description | Link |
+| Kaynak adı | Açıklama | Bağlantı |
 | -- | -- | --|
 | Gravel Roads Seeker | Yol yüzeyinin daha iyi görselleştirilmesini sağlayan harita stili; asfaltlanmış ve stabilize edilmemiş yollar arasında ayrım yapar (*Fransızca* web sayfası). | [Gravel Roads Seeker](https://sites.google.com/view/gravel-roads-seeker/planification-navigation/osmand) |
 | OsmAnd Rendering GitHUB | Çevrimiçi haritalara, topografik haritalara, ortofotolara ve farklı ülkelerdeki bazı ana coğrafi kurumlardan elde edilebilen diğer coğrafi kaynaklara erişim koleksiyonu. Güncellemeler devam etmektedir, ancak herhangi bir dosya güncel değilse, kullanıcıların bildirmesi teşvik edilir. | [Online Maps: ARG, AT, BE, CH, ES, FR, NO](https://github.com/OsmAnd-Rendering/Online-Maps) |
@@ -109,16 +110,18 @@ Varsayılan [render.xml](https://github.com/osmandapp/OsmAnd-resources/blob/mast
 | OsmAndRailwayStyles | [OpenRailwayMap](https://www.openrailwaymap.org/) benzeri bir renk şeması kullanarak demiryollarına odaklanan çevrimdışı harita stilleri. |[OsmAndRailwayStyles GitHub](https://github.com/fuzzysolutions/OsmAndRailwayStyles)|
 | Highlighted Admin Boundaries | Harita oluşturma stili, daha iyi görünürlük için daha fazla vurgulanmış Yönetim Sınırları ile OsmAnd varsayılanına dayanmaktadır. |[Highlighted Admin Boundaries](https://github.com/Max1234-Ita/GuidaOsmand/blob/main/risorse/rendering/en_highlighted_boundaries.md)|
 | Open Fiets map | [Openfietsmap](https://sites.google.com/site/openfietsmap/home?authuser=0), bisiklet odaklı bir harita stilidir ve bisiklet şeritlerini (kırmızı), bisiklet rotalarını (mavi kesikli), bisiklet yollarını (kırmızı kesikli) ve bisiklet caddeleri gibi sınırlı araç trafiğine sahip yolları (düz kırmızı kenarlıklar) vurgular.  |[OpenFietsMap-style GitHub](https://github.com/ligfietser/OFM_Osmand)|
-| Selection Map Style | ["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA), Holder Tamm tarafından belirli nesneleri gizleyip gizlemeyeceğinizi seçmenize olanak tanıyan bir harita stilidir.  |["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
-| ExplorerRS | [The ExplorerRS rendering style](https://github.com/sykoram/OsmAnd-ExplorerRS) esas olarak UniMap ve routes.addon.render.xml'e dayanmaktadır  |["ExplorerRS" Map Style](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
+| Selection Map Style | ["Selection" harita stili](https://groups.google.com/g/osmand/c/DS7WywdgsDA), Holder Tamm tarafından belirli nesneleri gizleyip gizlemeyeceğinizi seçmenize olanak tanıyan bir harita stilidir.  |["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
+| Slate coast | Açık dünya oyun haritalarının ruhuyla yeniden renklendirilmiş varsayılan stil: gündüz gri şehir blokları ve turkuaz su, gece ise neon palet. OsmAnd ekibi tarafından yapılmıştır ve [blog yazısında](https://osmand.net/blog/slate-coast-style) anlatılmaktadır. |[slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=docs&utm_medium=website&utm_campaign=slate_coast_style)|
+| ExplorerRS | [ExplorerRS oluşturma stili](https://github.com/sykoram/OsmAnd-ExplorerRS) esas olarak UniMap ve routes.addon.render.xml'e dayanmaktadır  |["ExplorerRS" harita stili](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
 | Storm Chasing | [Bu, fırtına avı için optimize edilmiş bir OsmAnd oluşturma stili](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing rendering style](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Forest and Wildlife Sanctuaries | Bavyera Alpleri'ndeki orman ve yaban hayatı koruma alanlarını renkli sınırlarla veya gölgeli çokgenlerle vurgular. | [ProtectedAreasRendering](https://github.com/Chefche/OsmandProtectedAreasRendering) |
 
 
 ### Yönlendirme
 
 Varsayılan `routing.xml` dosyası, belirli koşullar için yönlendirme algoritmalarını ve parametrelerini ayarlamak üzere özelleştirilebilir.
 
-| Source Name | Description | Link |
+| Kaynak adı | Açıklama | Bağlantı |
 | -- | -- | --|
 | Weather-aware Routing (Gh0stz0x) | Yağmurlu koşullarda rota hesaplamasını ayarlayan, yüzey tipini (örneğin çıplak kaya), eğimi ve resmi patika zorluk derecelerini (CAI/SAC ölçekleri) dikkate alan ve geliştirilmiş "Tünellerden Kaçın" mantığı içeren özel `routing.xml` değişikliği. | [Gh0stz0x/OsmAnd-resources](https://github.com/Gh0stz0x/OsmAnd-resources) |
 
@@ -127,7 +130,7 @@ Varsayılan `routing.xml` dosyası, belirli koşullar için yönlendirme algorit
 
 Kullanıcılar tarafından oluşturulan özel vektör haritaları (OBF dosyaları).
 
-| Source Name | Description | Link|
+| Kaynak adı | Açıklama | Bağlantı|
 | -- | -- | --|
 | OpenSuperMaps | [pnoll1](https://github.com/pnoll1) tarafından oluşturulan, ayrıntılı vektör haritaları sunan haritalar. |[OpenSuperMap](https://opensupermaps.com/)|
 | UMP PL | [UMP-pcPL](https://ump.waw.pl/) - Polonya'nın alternatif bir haritası. |[UMP-PL plugin](https://github.com/mariush444/Osmand-tools/blob/main/UMP-PL-OsmAnd_v4_plugin.osf)|
@@ -137,7 +140,7 @@ Kullanıcılar tarafından oluşturulan özel vektör haritaları (OBF dosyalar�
 
 Aşağıdaki tablo, kullanıcılar tarafından hazırlanan çeşitli çevrimiçi harita kaynaklarını listeler ve farklı coğrafi bölgelerden ve hizmetlerden özel harita verilerine erişim sağlar.
 
-| Name | Description | Link|
+| Ad | Açıklama | Bağlantı|
 | -- | -- | --|
 | Gravel Roads Seeker | Stabilize yollar haritası (*Fransızca* web sayfası). WMTS (Web Harita Döşeme Hizmeti) veya WMS (Web Harita Hizmeti) gibi döşeme sunucularından gerçek zamanlı olarak oluşturulan çevrimiçi bir harita. | [Gravel Roads Seeker](https://sites.google.com/view/gravel-roads-seeker/cartes-hors-route/cartes-online?authuser=0) |
 | OsmAnd Rendering GitHUB | Topo, ortofoto ve diğerlerini içeren çevrimiçi haritaların bir koleksiyonu, farklı ülkelerin bazı ana coğrafi enstitülerinden temin edilebilir. | [OsmAnd Rendering GitHub](https://osmand-rendering.github.io/Online-Maps/index_EN.html) |
@@ -145,7 +148,7 @@ Aşağıdaki tablo, kullanıcılar tarafından hazırlanan çeşitli çevrimiçi
 | Basemap AT WMTS | [basemap.at WMTS](https://basemap.at/en/) temel alınarak mariush444 tarafından oluşturulan Avusturya haritaları seti |[Austria-basemap.osf](https://github.com/mariush444/Osmand-tools/raw/main/%F0%9F%87%A6%F0%9F%87%B9%20Austria-basemap.osf)|
 | OsmAnd maps IGN (FR) | Fransız coğrafi enstitüsü IGN tarafından sağlanan haritalar seti. | [OsmAnd maps IGN (FR) - GitHub](https://github.com/OSM-Plein-Air/OsmAnd-maps-IGN/releases)|
 | AnyGis maps collection | Site, turist, dağ, deniz haritaları ve diğerleri dahil olmak üzere ülke tatilleri için bir harita koleksiyonu sunar. | [AnyGis](http://anygis.ru/Web/Html/Osmand_en)|
-| PREVIFOC Wildfire Risk (ES) | Independent OsmAnd overlay showing today’s and tomorrow’s wildfire-risk levels for the Comunitat Valenciana, Spain, using official public data. | [Project and installation](https://previfoc.davidramosweb.com) · [GitHub](https://github.com/davidramosweb/OsmAnd-incendios) · [Direct `.osf` package](https://previfoc.davidramosweb.com/previfoc.osf) |
+| PREVIFOC Wildfire Risk (ES) | Resmî kamu verilerini kullanarak İspanya'nın Comunitat Valenciana bölgesi için bugünün ve yarının orman yangını risk düzeylerini gösteren bağımsız bir OsmAnd bindirme katmanı. | [Proje ve kurulum](https://previfoc.davidramosweb.com) · [GitHub](https://github.com/davidramosweb/OsmAnd-incendios) · [Doğrudan `.osf` paketi](https://previfoc.davidramosweb.com/previfoc.osf) |
 
 
 

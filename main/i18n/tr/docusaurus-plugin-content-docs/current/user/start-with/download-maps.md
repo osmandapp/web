@@ -1,5 +1,5 @@
 ---
-source-hash: 02488ffc13aed2fc0d33253f071c8dbb2d3bc8a182a496a94f4a68885929b5dd
+source-hash: 560896a055e4a174d8a5e70c8e45a29ab6c2fad5c3a5fc094fb0b235b624583e
 sidebar_position: 2
 title:  Haritaları İndir
 ---
@@ -84,7 +84,7 @@ Bir VPN kullanıyorsanız, OsmAnd VPN'in sanal konumuna göre bir harita önereb
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,maps_and_resources,downloads"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,maps_and_resources,downloads"/>*
 
 ![Harita menüsü genel Android](@site/static/img/personal/maps/download_menu_andr.png)
 
@@ -92,7 +92,7 @@ Bir VPN kullanıyorsanız, OsmAnd VPN'in sanal konumuna göre bir harita önereb
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,res_mapsres"/>*
 
 ![Harita menüsü genel iOS](@site/static/img/personal/maps/download_menu_ios.png)
 
@@ -161,7 +161,7 @@ Küçük ekranda, indirilmek üzere seçilen harita sarı renkte, zaten indirilm
 
 <TabItem value="android" label="Android">
 
-![Harita indirmek için arama işlevi Android](@site/static/img/settings/search_download_map_3_andr.png) ![Harita indirmek için arama işlevi Android](@site/static/img/settings/search_download_map_4_andr.png)
+![Harita indirmek için arama işlevi Android](@site/static/img/settings/search_download_map_3_andr.webp) ![Harita indirmek için arama işlevi Android](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -175,7 +175,9 @@ Küçük ekranda, indirilmek üzere seçilen harita sarı renkte, zaten indirilm
 
 Arama, belirli bir haritayı veya bölgeyi bulmayı kolaylaştırır ve ihtiyacınız olan verileri indirmenin uygun ve hızlı bir yolunu sunar. [Arama işlevini](../search/index.md) kullanarak haritayı bulabilir ve indirebilirsiniz.
 
-- Arama alanına bir ülke veya bölge adı girerek aramayı başlatın. Ardından görünen listeden gerekli haritayı seçin.
+- Arama alanına bir ülke, bölge veya şehir adı girerek aramayı başlatın. Ardından görünen listeden gerekli haritayı seçin.
+- Sonuçlar *<Translate android="true" ids="regions"/>* ve *<Translate android="true" ids="shared_string_maps"/>* olarak ayrılır. Bir sonucun ikinci satırı ait olduğu ülkeyi gösterir.
+- Bir şehir aradığınızda, sonuçlar o şehri kapsayan haritayı gösterir. Örneğin, `Amsterdam` araması *North Holland* haritasını bulur. Şehir adı harita adının üstünde görüntülenir.
 - İndirilebilecek haritalar gri renkte ve bir indirme simgesiyle görüntülenir, indirilmiş haritalar yeşil renkte ve bir menü düğmesiyle görüntülenir.
-- Gerekli sonucun adına dokunun ve Bölge genelindeki harita listesi açılacaktır.
+- Haritalarının listesini açmak için bir bölgeye dokunun.
 - [Harita türlerini](../personal/maps-resources.md#map-types) seçin: *Standart harita, Sadece yol haritası, Kontur çizgileri, Wikipedia*.

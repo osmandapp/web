@@ -1,5 +1,5 @@
 ---
-source-hash: ff258064d779b26129f3ed54a6c4982b439d96449a0d7c6d702aefdfb1ea57ae
+source-hash: f068bb5dc323d7b7970101a3c90698cfceebd7d73937c5a17768ba1d34afd5bf
 sidebar_position: 8
 title: Popüler Yerler
 ---
@@ -38,6 +38,12 @@ Bu özelliğe dahil edilen her yer, OsmAnd'ın doğrulanmış adları, önizleme
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+![Popüler yerler](@site/static/img/map/popular_places/popular_places.webp) ![Popüler yerler](@site/static/img/map/popular_places/popular_places_1.webp)
+
+</TabItem>
+
 </Tabs>
 
 
@@ -62,22 +68,20 @@ Bu özelliğe erişmenin iki ana yolu vardır:
 
 - **Ücretsiz sürüm**  
   Yakındaki yerleri liste görünümünde keşfetmek için [Arama](#explore-in-search) yoluyla erişin.  
-  *<Translate android="true" ids="android_button_seq"/> only*. Şuraya gidin: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
+  Şuraya gidin: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
   
-  Bu Keşfet listesi, yakınınızdaki popülerlik sıralamasına göre Wikipedia/Wikidata yerlerini gösterir ve çevrimiçi çalışır. En fazla 50 yer görüntüler. Keşfet/Wikipedia sonuçları derecelendirme sıralamasına göre olduğu için, bu sonuçlardaki sıralama düzenli İÇN aramasından farklı olabilir.
+  Bu Gezin listesi, yakınınızdaki popülerlik sıralamasına göre Wikipedia/Wikidata yerlerini gösterir ve çevrimiçi çalışır. Android'de en fazla 50 yer görüntüler. Gezin/Wikipedia sonuçları derecelendirme sıralamasına göre olduğu için, bu sonuçlardaki sıralama düzenli İÇN aramasından farklı olabilir.
 
 - **Ücretli sürümler** *(Maps+ ve OsmAnd Pro)*  
   [Haritayı Yapılandır](#enable-layer) bölümünde görsel katmanı etkinleştirin.  
-  *<Translate android="true" ids="android_button_seq"/> & IOS*. Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
+  Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
 
   Bu modda, popüler İÇN'ler harita üzerinde küçük resim önizlemeleri ve Wikipedia içeriğiyle doğrudan görünür.
 
   Katman ayarlarında **çevrimiçi** ve **çevrimdışı** Wikipedia kaynakları arasında geçiş yapabilirsiniz. Daha fazla bilgi için [Katmanı Etkinleştir](#enable-layer) bölümüne bakın.
 
 
-## Aramada Keşfet {#explore-in-search}
-
-<InfoAndroidOnly/>
+## Aramada Gezin {#explore-in-search}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -85,13 +89,21 @@ Bu özelliğe erişmenin iki ana yolu vardır:
 
 Şuraya gidin: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
 
-![Keşfet modu](@site/static/img/map/popular_places/popular_places_search.webp) ![Keşfet modu](@site/static/img/map/popular_places/popular_places_search_2.webp)
+![Gezin modu](@site/static/img/map/popular_places/popular_places_search.webp) ![Gezin modu](@site/static/img/map/popular_places/popular_places_search_2.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Şuraya gidin: *<Translate ios="true" ids="shared_string_search,shared_string_explore,popular_places_nearby"/>*
+
+![iOS'ta Gezin modu](@site/static/img/search/history_search_new_ios.webp) ![iOS'ta Gezin modu](@site/static/img/search/popular_places_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-**<Translate android="true" ids="popular_places_nearby"/>** bölümü, bulunduğunuz yere yakın en yüksek puanlı yer işaretlerinin kaydırılabilir bir listesini görüntüler. Her öğe şunları içerir:
+**<Translate android="true" ids="popular_places_nearby"/>** bölümü, bulunduğunuz yere yakın en yüksek puanlı yer işaretlerini görüntüler. Her öğe şunları içerir:
 
 - Yerin adı.
 - Kısa açıklama.
@@ -99,13 +111,15 @@ Bu özelliğe erişmenin iki ana yolu vardır:
 - Mesafe ve yön.
 - Küçük resim (varsa).
 
-**Tümünü Göster**'e dokunarak tam listeyi görüntüleyin veya listelenen tüm İÇN'leri haritada görüntülemek için **Haritada Göster**'e dokunun.
+Android'de bölüm kaydırılabilir bir liste görüntüler. **Tümünü Göster**'e dokunarak tam listeyi görüntüleyin veya listelenen tüm İÇN'leri haritada görüntülemek için **Haritada Göster**'e dokunun.
+
+iOS'ta bölüm 3 yer görüntüler. *Popüler yerler* ekranını açmak için *Tümünü göster*'e dokunun. Burada listede ada göre arama yapabilir, yerleri *Alaka düzeyi* veya *En yakın* seçeneğine göre sıralayabilir ve yerleri haritada görüntülemek için *Haritada göster*'e dokunabilirsiniz. Bu ekrandaki kartlar ayrıca adresi, çalışma saatlerini ve bir açıklamayı gösterir.
 
 Herhangi bir yere dokunmak, [İÇN bağlam menüsünü](./map-context-menu.md) açar; burada fotoğrafları önizleyebilir ve ilgili [Wikipedia içeriğine](../plugins/wikipedia.md) erişebilirsiniz.
 
 :::tip
-Arama tabanlı Keşfet Modu, ücretsiz sürümde **yalnızca çevrimiçi** çalışır.  
-**Çevrimdışı** kullanmak için bir [Maps+ veya OsmAnd Pro](../purchases/android.md) aboneliğine ve indirilmiş [Wikipedia haritalarına](../plugins/wikipedia.md) ihtiyacınız vardır.
+Arama tabanlı Gezin Modu, ücretsiz sürümde **yalnızca çevrimiçi** çalışır.  
+**Çevrimdışı** kullanmak için bir [Maps+ veya OsmAnd Pro](../purchases/index.md) aboneliğine ve indirilmiş [Wikipedia haritalarına](../plugins/wikipedia.md) ihtiyacınız vardır.
 :::
 
 
@@ -175,7 +189,7 @@ Haritadaki bir İÇN'ye dokunmak, [çevrimiçi fotoğrafları](#online-photos) g
 
 </Tabs>
 
-Bu, seçilen Popüler Yer'in (Wikipedia) bir fotoğraf önizlemesini ve OpenStreetMap'te İÇN'ye bağlı fotoğrafları görüntüleyen [İÇN bağlam menüsü](./map-context-menu.md) içindeki bir bölümdür. İÇN'nin [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) etiketindeki fotoğraf, [Mapillary eklentisi](../plugins/mapillary.md) devre dışı olsa bile ilk sırada gösterilir. Android'de [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) etiketindeki fotoğraflar bunu izler, yani sıralama Mapillary, Panoramax, Wikimedia şeklindedir. Mevcut fotoğraflar arasında gezinmek için yatay olarak kaydırabilir veya [tam ekran modunda](#gallery) açmak için herhangi bir görüntüye dokunabilirsiniz.
+Bu, seçilen Popüler Yer'in (Wikipedia) bir fotoğraf önizlemesini ve OpenStreetMap'te İÇN'ye bağlı fotoğrafları görüntüleyen [İÇN bağlam menüsü](./map-context-menu.md) içindeki bir bölümdür. İÇN'nin [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) etiketindeki fotoğraf, [Mapillary eklentisi](../plugins/mapillary.md) devre dışı olsa bile ilk sırada gösterilir. Android'de [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) etiketindeki fotoğraflar bunu izler, yani sıralama Mapillary, Panoramax, Wikimedia şeklindedir. `panoramax` etiketi birden fazla fotoğraf listeliyorsa, her biri gösterilir. Mevcut fotoğraflar arasında gezinmek için yatay olarak kaydırabilir veya [tam ekran modunda](#gallery) açmak için herhangi bir görüntüye dokunabilirsiniz.
 
 Çevrimiçi görüntülenen görüntüler, çevrimdışı erişim için otomatik olarak önbelleğe alınır. Önbelleğe alınmış fotoğraflar köşede küçük bir çevrimdışı rozet gösterir. Önizleme ızgarası iPadOS ve macOS'ta ekran boyutuna uyum sağlar ve büyük ekranlarda rahat bir görüntü düzeni sağlar. OsmAnd ayrıca Çevrimiçi Fotoğraflar bölümü kapatıldığında tekrarlanan ağ isteklerini tetiklemeyi önler ve farklı İÇN'ler arasında hızlı geçişlerde önceki istekleri iptal eder.
 
@@ -209,12 +223,12 @@ Her fotoğraf üzerinde aşağıdaki eylemleri de gerçekleştirebilirsiniz:
   Seçilen görüntüyü cihazınızda yüklü herhangi bir uyumlu uygulama (örn. mesajlaşma, e-posta veya sosyal medya) kullanarak paylaşın. Paylaşılan içerik, görüntüyü ve kaynak bağlantısını (varsa) içerir.
 
 - **Ayrıntılar**  
-  Görüntü hakkında meta verileri gösteren ayrıntılı bir görünüm açın: *Açıklama (tam metin)*, *Ad*, *Eklenme tarihi*, *Yazar*, *Lisans*, *Kaynak* ve *Doğrudan bağlantı*. Android'de Mapillary fotoğrafları *Yazar*, *Eklenme* (çekim tarihi), *Kaynak*, *Lisans* ve fotoğraf sayfasına [Mapillary](https://www.mapillary.com/) üzerinde bir *Bağlantı* gösterir.
+  Görüntü hakkında meta verileri gösteren ayrıntılı bir görünüm açın: *Açıklama (tam metin)*, *Ad*, *Eklenme tarihi*, *Yazar*, *Lisans*, *Kaynak* ve *Doğrudan bağlantı*. Android'de Mapillary ve Panoramax fotoğrafları *Yazar*, *Eklenme* (çekim tarihi), *Kaynak*, *Lisans* ve [Mapillary](https://www.mapillary.com/) veya [Panoramax](https://panoramax.xyz/) üzerindeki fotoğraf sayfasına bir *Bağlantı* gösterir. Panoramax 360° fotoğrafları OsmAnd'da düz olarak gösterilir. Bunları döndürmek için *Bağlantı* ile fotoğraf sayfasını açın.
 
   **Not:** Açıklama dili, uygulamanın görüntüleme diline bağlıdır. Seçili dilde açıklama mevcut değilse, OsmAnd İngilizce sürümü veya ilk mevcut çeviriyi gösterir.
 
 - **Tarayıcıda aç**  
-  Görüntünün kaynak sayfasını (genellikle [Wikimedia Commons](https://commons.wikimedia.org/) veya Mapillary fotoğrafları için fotoğraf görüntüleyici sayfası) varsayılan tarayıcınızda başlatın. Bu, tam görüntüyü, lisans bilgilerini ve ilgili içeriği görüntülemenizi sağlar.
+  Görüntünün kaynak sayfasını (genellikle [Wikimedia Commons](https://commons.wikimedia.org/) veya Mapillary ve Panoramax fotoğrafları için fotoğraf görüntüleyici sayfası) varsayılan tarayıcınızda başlatın. Bu, tam görüntüyü, lisans bilgilerini ve ilgili içeriği görüntülemenizi sağlar.
 
 - **İndir**  
   Görüntüyü cihazınızın depolama alanına kaydedin. İndirilen görüntü, cihazınızın varsayılan İndirilenler klasöründe bulunabilir ve çevrimdışı erişilebilir.

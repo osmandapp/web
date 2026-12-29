@@ -1,5 +1,5 @@
 ---
-source-hash: b2b4863468543cee690b0a3568b81ee3415698752aaf50fecc63c1797c031476
+source-hash: 77d22ffefb6b8805dd03443fcc0f77d07f7dc5e276b1798f0f3b1e0d70fdff20
 sidebar_position: 4
 title: Haritalar ve Veriler
 ---
@@ -211,7 +211,7 @@ Harita üzerinde çeşitli biçimlerde notlar bırakabilir ve konumları işaret
 
 - *[Yol Noktaları](../map/tracks/index.md#types-of-tracks)*. Yol noktaları, oluşturduğunuz rotalar boyunca yerleştirilir ve yolculuğunuz boyunca belirli durakları veya konumları işaretlemenize yardımcı olur. Bu noktalara açıklama da ekleyebilirsiniz. Bir yol noktası eklemek için, *harita üzerinde uzun dokunun → Yol Tarifi → ara yol noktası olarak ekle*.
 
-- *[Ses/Video Notları](../plugins/audio-video-notes.md)*. Bu notlar, harita üzerindeki belirli konumlara ses, video veya fotoğraf dosyaları eklemenize olanak tanır. Etkinleştirmek için, *OsmAnd menüsü → Eklentiler* bölümünde Ses/Video Notları eklentisini etkinleştirin. Bir tane eklemek için, *uzun dokunun → Eylemler → eklenecek gerekli dosyayı seçin*.
+- *[Ses/Video Notları](../plugins/audio-video-notes.md)*. Bu notlar, harita üzerindeki belirli konumlara ses, video veya fotoğraf dosyaları eklemenize olanak tanır. Etkinleştirmek için, *OsmAnd menüsü → Eklentiler* bölümünde Ortam eklentisini etkinleştirin. Bir tane eklemek için, *uzun dokunun → Eylemler → Sesli bir not al, Bir video notu al veya Fotoğraf çek*.
 
 - *[OSM Notları](../plugins/osm-editing.md#create--modify-osm-note)*. Bunlar, OpenStreetMap'teki hataları veya eksik bilgileri vurgulamak için oluşturabileceğiniz raporlardır. *OsmAnd menüsü → Eklentiler* bölümünde OSM düzenleme eklentisini etkinleştirin. Bir OSM Notu eklemek için, *uzun dokunun → Eylemler → OSM notu ekle*.
 

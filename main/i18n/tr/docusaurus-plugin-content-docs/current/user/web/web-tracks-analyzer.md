@@ -25,7 +25,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 1. OsmAnd Web Harita Portalı'nda OsmAnd Pro hesabınıza [giriş yapın](./web-cloud.md#login). Parkurlarınız [OsmAnd Cloud](./web-cloud.md#cloud-sync) ile senkronize edilmiş olmalıdır.
 2. *Menü → Parkur analizörü* (büyüteçli grafik simgesi) seçeneğini açın.
-3. **Parkurları seç** panelinde **Tüm parkurlar**'i veya yalnızca ihtiyacınız olan klasörleri seçin.
+3. **Parkurları seç** panelinde **Tüm parkurlar**'ı veya yalnızca ihtiyacınız olan klasörleri seçin.
 4. Haritaya sağ tıklayın ve **A Noktası**'nı seçin. İki nokta arasındaki bir segmenti analiz etmek için ayrıca **B Noktası**'nı de ayarlayın.
 5. Bulunan segmentlerin listesini inceleyin, [sıralayın ve hangi parametrelerin gösterileceğini seçin](#sorting-and-visible-parameters).
 
@@ -55,7 +55,7 @@ Sol taraftaki sonuçlar listesinde her eşleşen segment gösterilir. Her segmen
 Her segment ayrıca şu eylemleri içeren üç nokta menüsüne (⋮) sahiptir:
 - Parkur Aç — seçilen segmentle ilgili tam parkuru açar.
 - Parkuru gizle / Parkuru görünür yap — parkurun haritada gösterilip gösterilmeyeceğini kontrol eder.
-- Hariç Tut — segmenti mevcut analiz sonuçlarından kaldırır.
+- Hariç tut — segmenti mevcut analiz sonuçlarından kaldırır.
 
 ![Parkur Analizörü](@site/static/img/web/web_analyzer_menu.png)
 

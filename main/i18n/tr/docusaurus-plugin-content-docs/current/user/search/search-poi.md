@@ -1,5 +1,5 @@
 ---
-source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
+source-hash: a7447cd8882de6d02aef7b67d1f8447bdfcc0bbf3bbd7e3ff86e48b6391b7e96
 sidebar_position: 4
 title: POI Ara
 ---
@@ -144,7 +144,7 @@ Bu yer, şunlar için aranırken görünebilir:
 
 <TabItem value="ios" label="iOS">
 
-![POI Ara iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![POI Ara iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -162,6 +162,8 @@ Nasıl çalışır:
 - *Özellik Filtreleri* - Bir kategori seçtikten sonra, uygulama aramayı iyileştirmek için kullanılabilecek ek özellikleri gösterir. Örneğin, Restoranlar kategorisi için mutfak türü (İtalyan, Çin vb.), fiyat aralığı, derecelendirme ve park yeri mevcudiyeti gibi filtreleri seçebilirsiniz.
 - *Filtreleri Uygulama* - Filtrelerde gerekli değerleri seçersiniz ve ardından uygulama, belirtilen özelliklerle eşleşen yalnızca bu özellikleri göstermek için bu filtreleri arama sonuçlarına uygular.
 - *Sonuçları Görüntüleme* - Filtreleri uyguladıktan sonra, OsmAnd kategori ve özellik setine uyan kısa bilgilerle bir liste görüntüler.
+
+iOS'ta *Özel kategori ekle*, *Kategorileri yeniden düzenle* ve *Özel kategorileri sil* eylemleri kategori listesinin sonundadır. *Özel kategorileri sil* yalnızca özel kategoriler oluşturduysanız görünür.
 
 <!--
 Faydaları:
@@ -198,8 +200,9 @@ Listedeki seçilen POI'ye dokunmak, POI'nin [Harita Bağlam menüsünü](../map/
 **Filtre** işleviyle gerekli özellikleri seçebilir ve sonuç olarak yalnızca ilgili nesneleri içeren bir liste elde edebilirsiniz. Filtreyi kullanmak için:
 
 - Kategori listesinden ilgilendiğiniz kategoriyi seçin.
-- Açılan ekranda filtreyi gösteren simgeye dokunun. Giriş alanının altında, Android'de *Sırala* çipinin yanında ve iOS'ta *Haritada göster* yanında bulunur.
+- Açılan ekranda, giriş alanının altında *Sıralama ölçütü* çipinin yanındaki filtre çipine dokunun. iOS'ta bu çipin adı *Süzgeçler*'dir ve uygulanan filtrelerin sayısını gösterir.
 - Filtrede özellik türünü seçin.
+- Sonuçları göstermek için Android'de filtre ekranının altındaki *<Translate android="true" ids="apply_filters"/>* düğmesine, iOS'ta ise sağ üst köşedeki onay işareti düğmesine dokunun.
 
 ![POI Ara Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -207,6 +210,8 @@ Listedeki seçilen POI'ye dokunmak, POI'nin [Harita Bağlam menüsünü](../map/
 
 - *Tek değerli özellik* — bir anahtar, örneğin *Bisiklet*. Yalnızca bu özelliğe sahip yerleri göstermek için açın.
 - *Birden çok değerli özellik* — başlık olarak özellik adına sahip bir grup. Grubu genişletin ve ihtiyacınız olan değerleri seçin, örneğin *Karavan erişimi* → *Ayrılmış*, *Evet*.
+
+Her özellik, arama konumunun çevresinde o özelliğe sahip yerlerin sayısını gösterir; gruplar ve değerler bu sayıya göre sıralanır. Bir grup, yeri bulunan en fazla 5 değer gösterir; geri kalanını görmek için *Tümünü göster*'e dokunun. Yakında hiç yeri olmayan gruplar *Diğer* altında daraltılır.
 
 Bir filtre, seçilen kategoriye bağlı olarak oldukça fazla sayıda öğeden oluşabilir. Her kategorinin, türe göre klasörler halinde düzenlenmiş, kendisine özgü bir dizi filtresi vardır. Toplamda *21 varsayılan kategori* vardır. Bazıları burada listelenmiştir:
 
@@ -486,7 +491,7 @@ Başka bir **kaydetme** yolu:
 
 <TabItem value="ios" label="iOS">
 
-![Özel POI sil iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Özel POI sil iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -497,7 +502,7 @@ Ana ekrandan:
 - *Arama* menüsünü açmak için cihaz ekranının sol üst köşesindeki *Büyüteç* düğmesine dokunun.
 - *Kategoriler* sekmesini seçin.
 - Kaydedilmiş bir özel kategori seçin ve arama sonuçları ekranı görünür.
-- *Haritada Göster*'in yanındaki *Filtre* simgesine dokunarak *Filtreler* ekranını açın.
+- *Süzgeçler* ekranını açmak için *Sıralama ölçütü* çipinin yanındaki filtre çipine dokunun.
 - *Üç nokta menüsüne* dokunun.
 - Açılır menüden **Filtreyi düzenle**'yi seçin.
 - Düzenledikten sonra özel bir POI aramasını kaydetmek için:  
@@ -516,7 +521,7 @@ Ana ekrandan:
 
 <TabItem value="ios" label="iOS">
 
-![Özel POI sil iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Özel POI sil iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -525,7 +530,7 @@ Ana ekrandan:
 Yalnızca filtreler veya özel arama kullanılarak oluşturulan kategorileri silebilirsiniz.
 
 - [Kategoriler](#poi-search-by-categories) sekmesine gidin ve gerekli olanı seçin.
-- *Haritada Göster*'in yanındaki alanda, *filtreyi* temsil eden simgeye dokunun.
+- *Sıralama ölçütü* çipinin yanındaki filtre çipine dokunun.
 - *Filtreler* menüsünde, ekranın sağ üst köşesinde bulunan *üç nokta menüsüne* ( &#8285; ) dokunun.
 - **Filtreyi Sil**'i seçin.
 - ***Silme işlemini geri alamazsınız.***

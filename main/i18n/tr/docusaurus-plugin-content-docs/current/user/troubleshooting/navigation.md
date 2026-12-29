@@ -1,7 +1,7 @@
 ---
 source-hash: 4c58d782e15692dfeecf9d5e40d30dd5b5184e21f753e45ac1e269bc61bfd510
 sidebar_position: 3
-title:  Navigation
+title:  Navigasyon
 ---
 
 import Tabs from '@theme/Tabs';
@@ -36,21 +36,21 @@ Bazen OsmAnd beklenmedik navigasyon sonuçları gösterebilir. Yol ağına uymak
 
 **Çözümler:**
 
-1. Profilini sıfırla.
-- *Menü* → *Ayarlar* → *Uygulama profili (Navigasyon Profili)*'ni aç.
-- *Varsayılana Sıfırla*'yı seç.
+1. Profilinizi sıfırlayın.
+- *Menü* → *Ayarlar* → *Uygulama profili (Navigasyon Profili)*'ni açın.
+- *Varsayılana Sıfırla*'yı seçin.
 
-2. Haritaları kaldır ve yeniden yükle.
-- *Menü* → *Haritalar ve Kaynaklar* → *Yerel*'i aç ve etkilenen bölge(ler) için tüm haritaları sil.
-- Sonra *Menü* → *Haritalar ve Kaynaklar* → *İndirmeler*'e git ve haritaları tekrar indir.
-- İsteğe bağlı olarak *Menü* → *Haritalar ve Kaynaklar* → *Güncellemeler*'i kontrol et ve tüm bölgelerin aynı güncelleme tarihine sahip olduğundan emin ol.
+2. Haritaları kaldırın ve yeniden yükleyin.
+- *Menü* → *Haritalar ve Kaynaklar* → *Yerel*'i açın ve etkilenen bölge(ler) için tüm haritaları silin.
+- Sonra *Menü* → *Haritalar ve Kaynaklar* → *İndirmeler*'e gidin ve haritaları tekrar indirin.
+- İsteğe bağlı olarak *Menü* → *Haritalar ve Kaynaklar* → *Güncellemeler*'i kontrol edin ve tüm bölgelerin aynı güncelleme tarihine sahip olduğundan emin olun.
 
-3. Yönlendirme motorunu değiştir.
-- Eklentiyi etkinleştir: *Menü* → *Eklentiler* → *OsmAnd geliştirme*.
-- Sonra *Menü* → *Ayarlar* → *Uygulama profili* → *Navigasyon ayarları* → *Rota parametreleri* → *Geliştirme* → *Yönlendirme türü*'nü aç ve *HH × C++* ↔ *HH × Java* arasında geçiş yap (A* klasik veya A* 2-aşama da deneyebilirsiniz).
+3. Yönlendirme motorunu değiştirin.
+- Eklentiyi etkinleştirin: *Menü* → *Eklentiler* → *OsmAnd geliştirme*.
+- Sonra *Menü* → *Ayarlar* → *Uygulama profili* → *Navigasyon ayarları* → *Rota parametreleri* → *Geliştirme* → *Yönlendirme türü*'nü açın ve *HH × C++* ↔ *HH × Java* arasında geçiş yapın (A* klasik veya A* 2-aşama da deneyebilirsiniz).
 
 4. Son çare olarak.
-- Uygulamayı yeniden yükle ve haritaları tekrar indir (gizli çatışmalar devam ettiğinde yardımcı olur).
+- Uygulamayı yeniden yükleyin ve haritaları tekrar indirin (gizli çatışmalar devam ettiğinde yardımcı olur).
 
 
 ### 250 km'den uzun rotalar nasıl hesaplanır? {#how-to-calculate-routes-longer-than-250km}

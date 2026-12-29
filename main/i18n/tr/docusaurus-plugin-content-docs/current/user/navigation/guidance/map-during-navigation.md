@@ -27,7 +27,7 @@ Bu makale, navigasyon sırasında haritanın görünümünü nasıl yapılandır
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,map_during_navigation"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,map_during_navigation"/>*  
 
 ![Navigasyon sırasında harita ekranı](@site/static/img/navigation/map_during_navigation_android.png)
 
@@ -35,7 +35,7 @@ Bu makale, navigasyon sırasında haritanın görünümünü nasıl yapılandır
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,map_during_navigation"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,map_during_navigation"/>*  
 
 ![Navigasyon sırasında harita ekranı](@site/static/img/navigation/map_during_navigation_2_ios.png)
 
@@ -64,7 +64,7 @@ Navigasyon sırasında, haritanın görünümü seçilen navigasyon profiline g�
 - *Rota boyunca göster* ayarı için, navigasyon için [Sesli komutlar](../guidance/voice-navigation.md) kullanılması önerilir.
 - *İÇN'ler, Favori ve Trafik uyarıları*, zaten kat ettiğiniz bir rota için listede görüntülenmez.
 
-:::info note
+:::info Not
 **Rota boyunca göster** seçeneği yalnızca İÇN ve Favorilerim listelerini etkiler, haritayı değil. İÇN ve Favori simgeleri, rotadan uzaklıklarına bakılmaksızın haritanın her yerinde görüntülenir.
 :::
 
@@ -75,7 +75,7 @@ Navigasyon sırasında, haritanın görünümü seçilen navigasyon profiline g�
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_settings,show_along_the_route"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_settings,show_along_the_route"/>*
 
 ![rota boyunca noktalar](@site/static/img/navigation/show-points-along-4-andr.png)
 
@@ -83,7 +83,7 @@ Navigasyon sırasında, haritanın görünümü seçilen navigasyon profiline g�
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_navigation,shared_string_settings"/>* *→ Rota boyunca göster*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_navigation,shared_string_settings"/>* *→ Rota boyunca göster*
 
 ![rota boyunca noktalar](@site/static/img/navigation/show-points-along-4-ios.png)  
 
@@ -141,13 +141,13 @@ Liste, oluşturduğunuz rotanın yakınındaki daha önce eklenmiş tüm [Favori
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
 </TabItem>
 
@@ -160,7 +160,7 @@ Liste, oluşturduğunuz rotanın yakınındaki daha önce eklenmiş tüm [Favori
 
 ## Rota Çizgisi Görünümü {#route-line-appearance}
 
-:::info Pro feature
+:::info Pro özelliği
 Rota Çizgisini Özelleştirme, [**OsmAnd Pro**](../../purchases/index.md) ücretli bir özelliktir <ProFeature />.
 :::
 
@@ -168,7 +168,7 @@ Rota Çizgisini Özelleştirme, [**OsmAnd Pro**](../../purchases/index.md) ücre
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,configure_profile,routing_settings_2,customize_route_line"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,configure_profile,routing_settings_2,customize_route_line"/>*  
 
 ![Navigasyon rotası Android](@site/static/img/navigation/route/route_line_appearance_andr.png)  
 
@@ -176,7 +176,7 @@ Rota Çizgisini Özelleştirme, [**OsmAnd Pro**](../../purchases/index.md) ücre
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,customize_route_line"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,customize_route_line"/>*
 
 ![Navigasyon rotası iOS](@site/static/img/navigation/route/RLApp_iOS.png)
 

@@ -26,7 +26,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Boş durumda, Navigasyon size rota noktaları eklemenizi ister: *Başlangıç ve Hedef noktalarını ayarlamak için haritaya tıklayın*.
 
-Rota noktaları Rota panelinden sağlanabilir. **Başlangıç noktasını ayarla** veya **Hedef belirle** seçtiğinizde, alan *Mevcut konum* gibi öneriler ve geçmişten daha önce kullanılan noktalar gösterir. Kaydedilmiş önerileri *Geçmişi Temizle* kullanarak kaldırabilirsiniz.
+Rota noktaları Rota panelinden sağlanabilir. **Başlangıç noktasını ayarla** veya **Hedef belirle** seçtiğinizde, alan *Mevcut konum* gibi öneriler ve geçmişten daha önce kullanılan noktalar gösterir. Kaydedilmiş önerileri *Geçmişi temizle* kullanarak kaldırabilirsiniz.
 
 Ayrıca, rota noktası alanlarında enlem, boylam formatını kullanarak koordinatları doğrudan girebilirsiniz (örneğin, 48.23737, 24.40830). Diğer koordinat formatları veya paylaşılan bağlantılar her zaman tanınmayabilir. Bir konum doğru ayrıştırılmıyorsa, onu lat,lon'a dönüştürmeyi deneyin veya yeri arama kullanarak bulun.
 
@@ -72,7 +72,7 @@ Tipik bölümler şunlardır:
 
 **[Yollara yapıştır](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)** bloğu, mevcut bir GPX parkurunu navigasyonun temeli olarak kullanmanızı sağlar. OsmAnd Web parkuru yakındaki yollarla eşleştirir dönüş dönüş rehberliği sağlamak için.
 
-Parkur Seç'e tıkladığınızda, tarayıcı bilgisayarınızdan bir .gpx dosyası seçebileceğiniz bir dosya seçici açar. Bir parkur seçtikten sonra:
+Parkur seç'e tıkladığınızda, tarayıcı bilgisayarınızdan bir .gpx dosyası seçebileceğiniz bir dosya seçici açar. Bir parkur seçtikten sonra:
 - Parkur haritada görüntülenir ve rotayı hesaplamak için kullanılır.
 - Rota özeti (mesafe ve süre) Rota panelinde gösterilir.
 - Seçilen dosya Seçili parkur altında görünür (parkur dosyasının adıyla).
@@ -118,7 +118,7 @@ Fark nedir:
 - Tam parkur verisi, parkur geometrisine ek olarak rota/navigasyon bilgilerini içerebilir (navigasyon talimatlarını korumak veya OsmAnd'da rotayı yeniden düzenlemek istiyorsanız faydalıdır).
 - Basitleştirilmiş parkur, rota/navigasyon verilerini kaldırarak yalnızca parkur şeklini bırakarak diğer uygulamalar için daha temiz bir GPX dışa aktarır. Basitleştirilmiş parkur dışa aktarılırken işaret noktaları korunur.
 
-Rotayı bir parkur olarak kaydetmek için *Buluta Kaydet / OsmAnd Cloud'a Yükle*'yi kullanın. Bu, bulut parkurlarına kaydetmeyi onaylayabileceğiniz, Adı düzenleyebileceğiniz, isteğe bağlı olarak bir Klasör seçebileceğiniz, ardından Kaydet veya İptal edebileceğiniz bir diyaloğu açar. Oturum açmadıysanız, *Buluta Kaydet / OsmAnd Cloud'a Yükle* Fiyatlandırma sayfasını açar.
+Rotayı bir parkur olarak kaydetmek için *Buluta kaydet / OsmAnd Cloud'a Yükle*'yi kullanın. Bu, bulut parkurlarına kaydetmeyi onaylayabileceğiniz, Adı düzenleyebileceğiniz, isteğe bağlı olarak bir Klasör seçebileceğiniz, ardından Kaydet veya İptal edebileceğiniz bir diyaloğu açar. Oturum açmadıysanız, *Buluta kaydet / OsmAnd Cloud'a Yükle* Fiyatlandırma sayfasını açar.
 
 ![Web Navigasyonu](@site/static/img/web/download_options.png)
 

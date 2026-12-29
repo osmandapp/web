@@ -1,7 +1,7 @@
 ---
-source-hash: 29bdd243541ba71672a98f665c28b4b283eea00e13f6b91be2c4dfc1d4a6bfd3
+source-hash: 95d7b481780f235f84194554d56792e2297df65897a0882939589fe8832a02d5
 sidebar_position: 7
-title:  Quick Action (Custom buttons)
+title:  Hızlı eylem (Özel düğmeler)
 ---
 
 import Tabs from '@theme/Tabs';
@@ -30,7 +30,7 @@ Hızlı Eylem pencere öğesi, ek ayarları açmaya gerek kalmadan temel işlevl
 
 <TabItem value="android" label="Android">  
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
 
 ![Hızlı eylem pencere öğesi_android](@site/static/img/widgets/quick_action_widget_android.png)
 
@@ -38,7 +38,7 @@ Hızlı Eylem pencere öğesi, ek ayarları açmaya gerek kalmadan temel işlevl
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/>*
 
 ![Hızlı eylem pencere öğesi_ios](@site/static/img/widgets/quick_action_widget_ios.png)
 
@@ -59,7 +59,7 @@ Hızlı Eylem düğmesini kullanmak için önce bu pencere öğesini etkinleşti
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/> → Sil'e dokunun (sağ üst köşedeki Çöp Kutusu simgesi) → Eylemleri seçin*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,custom_buttons,configure_screen_quick_action"/> → Sil'e dokunun (sağ üst köşedeki Çöp Kutusu simgesi) → Eylemleri seçin*
 
 ![Hızlı eylem pencere öğesi_android_add](@site/static/img/widgets/quick_action_widget_andr.png)  ![Özel düğme Android](@site/static/img/widgets/add_action_screen_andr.png)
 
@@ -67,7 +67,7 @@ Hızlı Eylem düğmesini kullanmak için önce bu pencere öğesini etkinleşti
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>  → Düzenle'ye dokunun (sağ üst köşedeki Kalem simgesi) → Eylemleri seçin*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>  → Düzenle'ye dokunun (sağ üst köşedeki Kalem simgesi) → Eylemleri seçin*
 
 ![Hızlı eylem pencere öğesi_ios_add](@site/static/img/widgets/quick_action_widget_2_ios.png) ![Özel düğme Android](@site/static/img/widgets/add_action_screen_ios.png)
 
@@ -128,7 +128,7 @@ Hızlı eylem düğmesine atanan eylemler ekranlarda gruplandırılır. Bu eylem
 - *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>* adresine gidin.
 - *Düzenle*'ye (kalem simgesi) dokunun, ardından eylemleri yeniden düzenlemek için üç dikey çizgi simgesinde *Basılı Tut ve Sürükle* özelliğini kullanın.
 
-:::info note
+:::info Not
 *Harita kaynağı*, *Harita stili*, *Katman*, *Alt katman*, *Arazi renk şeması* ve *Profil ekle* gibi bazı eylemler döngü olarak atanabilir. Düğmeye her dokunuş, seçilen katmanlar arasında döngü yapar. Listeden manuel seçim için ara bir diyalog gösterilebilir veya tanımlı sırayla geçiş için gizlenebilir.
 :::
 
@@ -141,7 +141,7 @@ Hızlı eylem düğmesine atanan eylemler ekranlarda gruplandırılır. Bu eylem
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate android="true" ids="add_button"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate android="true" ids="add_button"/>*  
 
 ![Özel düğme Android](@site/static/img/widgets/custom_button_andr.png)  
 
@@ -149,7 +149,7 @@ Hızlı eylem düğmesine atanan eylemler ekranlarda gruplandırılır. Bu eylem
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate ios="true" ids="add_button"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,custom_buttons"/> →*&nbsp;  "**＋**"  &nbsp;*→ <Translate ios="true" ids="add_button"/>*  
 
 ![Özel düğme Android](@site/static/img/widgets/custom_button_ios.png)  
 
@@ -234,7 +234,8 @@ Başka bir cihazdan [içe aktarılan profiller](https://osmand.net/docs/user/per
 | Göster / Gizle <br/> [**Hava durumu katmanları**](../plugins/weather.md#weather-layers) | Tüm hava durumu verileri ayrı harita katmanları olarak sunulur. Hızlı Eylem ile bu katmanların haritadaki görünürlüğünü değiştirmek için hızlı erişim sağlayabilirsiniz. <br/> - ***Yağış katmanı*** <br/> - ***Bulut katmanı*** <br/> - ***Basınç katmanı*** <br/> - ***Rüzgar katmanı*** <br/> - ***Rüzgar animasyon katmanı*** <br/> - ***Sıcaklık katmanı*** <br/> Ayrıca **Hava durumu katmanları** — tüm etkin hava durumu katmanları için bir ana anahtar bulunur. Bir kerede tüm şu anda etkin hava durumu katmanlarını kapatır. Tekrar açıldığında, daha önce etkin olan tam aynı katman kümesini geri yükler. |
 | Aç <br/> [**Hava durumu ekranı**](../plugins/weather.md) | Ayrıntılı bilgileri içeren [*Hava durumu* tahmin ekranını](../plugins/weather.md#weather-forecast-screen) açar. |
 | Göster / Gizle <br/> [**Favoriler**](../map/point-layers-on-map.md#favorites) | Favori noktaları haritada gösterir veya gizler. |
-| Göster / Gizle <br/> [**Parkurlar**](../personal/tracks/manage-tracks.md#track-menu) | Haritadaki son görünür parkurları gösterir veya gizler. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="quick_action_all_tracks"/>**](../personal/tracks/manage-tracks.md#track-menu) | Haritadaki son görünür parkurları gösterir veya gizler. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="shared_string_tracks"/>**](../personal/tracks/manage-tracks.md#track-menu) | Haritada bir veya daha fazla parkuru gösterir veya gizler. <br/> - *<Translate android="true" ids="confirm_every_run"/>*. Eyleme dokunmak, bir veya daha fazlasını gösterebileceğiniz ya da gizleyebileceğiniz parkur listesini açar. <br/> - *<Translate android="true" ids="shared_string_select"/>*. *<Translate android="true" ids="select_tracks"/>* öğesine dokunun ve o anda kaydedilen parkur dahil bir veya daha fazla parkur seçin. Bir dokunuş seçilen parkurları haritada gösterir, sonraki dokunuş gizler. Seçilen parkurlardan hiçbiri kalmadıysa, eyleme dokunmak parkur listesini açar. <br/> - Eylem adı, seçilen ilk parkurun adından ve diğer parkurların sayısından oluşturulur, örneğin *Parkur adı +2*. Bu adı değiştirebilirsiniz. <br/> - Silinen parkurlar eylemden otomatik olarak kaldırılır. |
 | Göster / Gizle <br/> [**İÇN**](../map/point-layers-on-map.md#points-of-interest-pois) | Seçilen kategorilerle İÇN katmanlarının haritada görüntülenmesini etkinleştirir veya devre dışı bırakır.<br/>Birden çok İÇN kategorisi seçebilirsiniz. Eylem, Hızlı Eylemler kullanılmadan Haritayı Yapılandır'dan seçilen İÇN kategorilerini değiştirir.  |
 | Değiştir <br/> [**Harita modu**](../map/vector-maps.md#map-mode) | Gündüz ve gece modları arasında geçiş yapmak için hızlı erişim. |
 | Değiştir <br/> [**<Translate ios="true" ids="quick_action_map_source_title"/>**](../map/raster-maps.md) | Düğme, tek bir harita kaynağı veya dokunulduğunda veya geçici bir iletişim kutusuyla dairesel olarak değişen bir kaynak listesi atamanıza olanak tanır. <br/> - *Geçici bir iletişim kutusu göster*. Haritaların bir listesini içeren bir iletişim kutusu görüntüler. <br/> - *Geçici bir iletişim kutusu gösterme*. Harita kaynakları tanımlanmış bir sırayla değişir. <br/> - *Görüntülenen Ad* - *Harita kaynağı* >. Harita adından sonraki ">" işareti, şu anda hangi harita kaynağının seçili olduğunu gösterir. <br/> - *Görüntülenen Ad* - > *Sonraki harita kaynağı*. Harita adından önceki ">" işareti, eylem yürütülürse bir sonraki seçilen harita kaynağının ne olacağını gösterir. <br/> - *Not*. OsmAnd'da harita kaynaklarını değiştirmek için, birden çok harita kaynağı arasında geçiş yapmanızı sağlayan tek bir hızlı eylem ayarlayabilir veya her biri belirli bir harita kaynağı için birkaç ayrı hızlı eylem oluşturabilirsiniz. |
@@ -243,6 +244,7 @@ Başka bir cihazdan [içe aktarılan profiller](https://osmand.net/docs/user/per
 | Değiştir <br/> [**<Translate ios="true" ids="map_settings_under"/>**](../map/raster-maps.md) | Harita alt katmanı olarak bir harita kaynakları listesi oluşturun ve bunlar arasında geçiş yapın. <br /> - *Not*. OsmAnd'da harita alt katmanlarını değiştirmek için, birden çok harita alt katmanı arasında geçiş yapmanızı sağlayan tek bir hızlı eylem ayarlayabilir veya her biri belirli bir harita alt katmanı için birkaç ayrı hızlı eylem oluşturabilirsiniz.  |
 | Değiştir <br/> [**<Translate android="true" ids="quick_action_map_style"/>**](../map/map-styles.md#default-map-styles) | Vektör haritaları için bir harita stili listesi oluşturun ve bunlar arasında geçiş yapın. Seçim diyalogunu gösterebilir veya gizleyebilirsiniz: <br /> - *Diyalog gösteriliyorsa*, listeden herhangi bir stili seçebilirsiniz. <br /> - *Diyalog gizliyse*, eylem tek dokunuşla geçiş (yalnızca döngü) olarak çalışır. <br /> Döngü sırasında, ok ile birlikte hızlı eylem etiketi (ör. > Nautical) bir sonraki dokunuşta uygulanacak bir sonraki harita stilini gösterir, şu anda etkin olanı değil. <br /> - *Not*. OsmAnd'da harita stillerini değiştirmek için, birden çok harita katmanı arasında geçiş yapmanızı sağlayan tek bir hızlı eylem ayarlayabilir veya her biri belirli bir harita stili için birkaç ayrı hızlı eylem oluşturabilirsiniz. |
 | Göster / Gizle <br/> [**Mapillary katmanı**](../plugins/mapillary.md) | Mapillary tarafından sağlanan sokak seviyesi görüntüleri ile harita katmanlarını görüntülemenizi sağlar. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="panoramax"/>**](../plugins/panoramax.md#quick-action) | Haritada sokak seviyesi görüntüleri içeren Panoramax katmanını gösterir veya gizler (yalnızca Android). |
 | Göster / Gizle <br/> [**<Translate android="true" ids="osm_notes"/>**](../plugins/osm-editing.md) | Tek bir düğmeye dokunarak haritadaki tüm OSM notlarını görüntülemeyi veya gizlemeyi seçebilirsiniz. |
 
 
@@ -268,7 +270,7 @@ Başka bir cihazdan [içe aktarılan profiller](https://osmand.net/docs/user/per
 | Taşı <br/> [**Haritayı yukarı**](../map/interact-with-map.md) | Dokunulduğunda, harita ekranı yukarı hareket eder. |
 | Taşı <br/> [**Haritayı sola**](../map/interact-with-map.md) | Düğmeye dokunduğunuzda, harita ekranı sola hareket eder. |
 | Taşı <br/> [**Haritayı sağa**](../map/interact-with-map.md) | Hızlı eylem düğmesiyle haritayı sağa taşıyabilirsiniz. |
-| Taşı <br/> [**Konumuma**](../map/interact-with-map.md#my-location-and-zoom) | Haritayı *Konumum* konumuna taşır. |
+| Taşı <br/> [**Konumuma**](../map/interact-with-map.md#my-position-and-zoom) | Haritayı *Konumum* konumuna taşır. |
 
 
 ### Yerlerim {#my-places}
@@ -279,8 +281,8 @@ Başka bir cihazdan [içe aktarılan profiller](https://osmand.net/docs/user/per
 | Başlat  <br/> [**Yeni gezi segmenti**](../plugins/trip-recording.md#overview-screen) | Genel kaydı durdurmadan gezinin yeni bir segmentini başlatın. |
 | Kaydet <br/> [**Kaydedilen Gezi ve Devam Et**](../plugins/trip-recording.md#current-track-recording) | Mevcut gezi kaydını kaydedin ve kesintisiz kayda devam edin. |
 | Bitir <br/> [**Gezi kaydı**](../plugins/trip-recording.md#current-track-recording) | Mevcut gezi kayıt oturumunu sonlandırın. |
-| Ekle <br/> [**Favori**](../map/configure-map-menu.md#map-layers) | Seçilen (merkezi) harita konumuna bir favori ekler. <br /> - *Geçici bir iletişim kutusu göster*. Bir onay iletişim kutusu görüntüler. <br /> - *Grup*. Seçilen gruba bir favori ekler. <br /> - *Renk*. Önceden seçilmiş bir renkle bir favori ekler <br /> - *Ad*. Belirtilen ad öneksiyle bir favori ekler.  |
-| Ekle <br/> [**Parkur ara noktası**](../map/point-layers-on-map.md#track-waypoints) | [Şu anda kaydedilen parkura](../plugins/trip-recording.md) veya [Yerlerim'deki herhangi bir parkura](../personal/tracks/manage-tracks.md) yeni bir Parkur ara noktası ekler. <br /> - *Geçici bir iletişim kutusu göster*. Bir onay iletişim kutusu görüntüler. <br /> - *Grup*. Seçilen gruba bir favori ekler. <br /> - *Renk*. Önceden seçilmiş bir renkle bir favori ekler <br /> - *Ad*. Belirtilen ad öneksiyle bir favori ekler.  |
+| Ekle <br/> [**Favori**](../map/configure-map-menu.md#map-layers) | Seçilen (merkezi) harita konumuna bir favori ekler. <br /> - *Geçici bir iletişim kutusu göster*. Bir onay iletişim kutusu görüntüler. <br /> - *Grup*. Seçilen gruba bir favori ekler. <br /> - *Görünüm*. Önceden seçilmiş renk, simge ve şekle sahip bir favori ekler. Bu ayarlar, klasörün varsayılan görünümünden önceliklidir. <br /> - *Ad*. Belirtilen ad öneksiyle bir favori ekler.  |
+| Ekle <br/> [**Parkur ara noktası**](../map/point-layers-on-map.md#track-waypoints) | [Şu anda kaydedilen parkura](../plugins/trip-recording.md) veya [Yerlerim'deki herhangi bir parkura](../personal/tracks/manage-tracks.md) yeni bir Parkur ara noktası ekler. <br /> - *Geçici bir iletişim kutusu göster*. Bir onay iletişim kutusu görüntüler. <br /> - *Grup*. Seçilen gruba bir favori ekler. <br /> - *Görünüm*. Önceden seçilmiş renk, simge ve şekle sahip bir ara nokta ekler. <br /> - *Ad*. Belirtilen ad öneksiyle bir favori ekler.  |
 | Ekle <br/> [**Harita işareti**](../map/configure-map-menu.md#map-layers) | Seçilen (merkez) harita konumuna işaretçi ekler. |
 | Ekle <br/> [**Park yeri**](../plugins/parking.md) | Seçilen (merkez) harita konumuna park yeri ekler. Eski park konumu silinir. |
 | Ekle <br/> [**İÇN**](../map/point-layers-on-map.md#points-of-interest-pois) | Seçilen (merkez) harita konumuna İÇN ekler (bağlam menüsü eylemiyle aynı). <br /> - *Geçici bir iletişim kutusu göster*. Bir onay iletişim kutusu görüntüler. <br /> - *İÇN Türü* (isteğe bağlı). OSM İÇN türünü önceden seçer. <br /> - *Etiket/Değer* (birden çok). [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features) etiketleri / değerleri ekler |

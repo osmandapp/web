@@ -1,5 +1,5 @@
 ---
-source-hash: 9204ec2b2a947567e89e1f0eea7048ded8e2787b64954b67c1a97dc1602466ca
+source-hash: 1722ba60e05f0a533f19dfdeba26ff4047ac14bb547b7536fd1c06118a5087db
 sidebar_position: 1
 title: Android Satın Almaları
 ---
@@ -56,7 +56,7 @@ Android cihazlar için uygulamanın **Ücretsiz** ve **Ücretli** sürümlerini 
 
 | Plan | Açıklama | Kullanılabilirlik | Notlar |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | *Favoriler*, *Ayarlar* ve *OSM düzenleme/notlar* için [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) erişimi sağlayan **ücretsiz bir plan**. | Ücretsiz OsmAnd sürümünün tüm kullanıcıları için kullanılabilir. | Temel bulut özellikleri ve **5MB** depolama alanıyla sınırlıdır. |
+| **OsmAnd Start** | *Favoriler*, *Ayarlar*, *OSM düzenlemeleri/notları*, *arama ve gezinti geçmişi*, *etkin işaretleyiciler ve işaretleyici geçmişi*, *seyahat planı grupları* ve *Hızlı eylemler* için [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) erişimi sağlayan **ücretsiz bir plan**. | Ücretsiz OsmAnd sürümünün tüm kullanıcıları için kullanılabilir. | **5 MB** paylaşımlı depolama alanı; sıkıştırılmış dosya başına **2 MB**. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **OsmAnd+** | Gelişmiş özellikler içeren **ayrı bir ücretli uygulama**. | [Google Play](https://play.google.com/store/apps/details?id=net.osmand.plus) üzerinden kullanılabilir. | [Google Play Aile Kitaplığı](https://support.google.com/googleplay/answer/7007852?hl=en) özelliğine eklenebilir. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Ücretsiz OsmAnd uygulaması için OsmAnd+ ile aynı özelliklerin kilidini açan bir **uygulama içi satın alma** veya **abonelik**. | [Google Play](https://play.google.com/store/apps/details?id=net.osmand) ve [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545) üzerinden kullanılabilir. | Özellikler ve fiyat açısından OsmAnd+ ile aynıdır. |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | Ek gelişmiş ve [pro özelliklerin](#pro-features) kilidini açan bir **abonelik planı**. | [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) ve [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545) üzerinden kullanılabilir. | OsmAnd Cloud özelliklerine tam erişim sağlar. |
@@ -121,13 +121,12 @@ Aşağıdaki tabloda, OsmAnd'ın hem ücretsiz hem de ücretli paketlerine dahil
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg)  |  ![Pro](@site/static/img/svg/pro_icon.svg) |
 |  |  |  |  |
 | [Reklamsız erişim](#free-and-paid-features) | Reklamsız | Reklamsız | Reklamsız |
-| [OsmAnd Cloud](../personal/osmand-cloud.md) | [Başlangıç](../personal/osmand-cloud.md#osmand-start) | [Başlangıç](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
+| [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Tüm Pro Özellikleri](#pro-features) | **-** | **-** | ✔ |
 | [3D Rölyef](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
-| [Sınırsız harita indirme](../start-with/download-maps.md) | <details><summary>**7 harita indirme**</summary>  - Harita indirme veya güncelleme, yalnızca bir ülke (bölge) haritasının indirilmesi-güncellenmesi anlamına gelir. <br/> - **Dünya genel haritası**, **Dünya yükseklik düzeltmesi**, **Harita yazı tipleri** ve **Sesli komutlar** 7 indirme imkanı olarak sayılmaz. </details> | ✔ | ✔ |
-| [Aylık harita güncellemeleri](../personal/maps-resources.md#updates-menu)<br/>Ayda bir kez (2 gün gecikmeyle) | <details><summary>**7 harita indirme**</summary> Harita güncellemesi indirme olarak sayılır.</details> | ✔ | ✔ |
+| [Sınırsız harita indirme](../start-with/download-maps.md) | <details><summary>**Sınırlı harita indirme**<br/>(1 Seçili Bölge)</summary> - Bölge; bir ülke ya da ABD, Kanada, Rusya, Brezilya, Hindistan, Çin ve Avustralya'daki bir eyalettir. <br/> - İndirdiğiniz ilk harita ücretsiz bölgenizi belirler. <br/> - Dünya genel haritası ile eş yükselti eğrileri ve Wikipedia gibi eklenti haritaları sayılmaz. <br/> - [Devamını okuyun](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Aylık harita güncellemeleri](../personal/maps-resources.md#updates-menu)<br/>Ayda bir kez (2 gün gecikmeyle) | <details><summary>**✔**</summary> Cihazınızda zaten bulunan haritaların güncellemeleri ücretsizdir.</details> | ✔ | ✔ |
 | [Saatlik harita güncellemeleri](../personal/maps-resources.md#live-updates)<br/>Canlı güncellemeler (1 saat gecikme) - [**](#-map-updates) | **-** | **-** | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | **-** | ✔ | ✔ |
 | [Harici sensör desteği](../plugins/external-sensors.md) | **-** | ✔ | ✔ |
 | [Topografya verileri](../plugins/topography.md#overview)<br/>(Kontur çizgileri ve Arazi) | **-** | ✔ | ✔ |
 | [Koordinat Izgara — Renk Özelleştirme](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -140,8 +139,9 @@ Aşağıdaki tabloda, OsmAnd'ın hem ücretsiz hem de ücretli paketlerine dahil
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Etkileşimli AR Modu](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Çevrimdışı Gökyüzü Haritası](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Tutulma Gezgini](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
-| [Özel widget renkleri](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
+| [Özel widget arka plan rengi](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Çevrimdışı ve çevrimiçi navigasyon](../navigation/index.md)<br/>adım adım yön tarifiyle | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
 | [Çevrimdışı anlık arama](../search/index.md) | ✔ | ✔ | ✔ |
 | [Yolculuk kaydı](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX izlerini dışa aktarma](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |

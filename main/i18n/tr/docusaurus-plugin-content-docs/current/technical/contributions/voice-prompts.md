@@ -19,16 +19,16 @@ sidebar_position: 4
 _tts.js_ yapılandırma dosyaları, söz konusu dosya için hangi belirli özelliklerin uygulandığını ve doğrulandığını takip eden aşağıdaki gibi bir başlık içermelidir:
 
 ```
-// UYGULANAN (X) veya EKSİK ( ) ÖZELLİKLER, bu dilde gerekli değilse (N/A):
+// IMPLEMENTED (X) or MISSING ( ) FEATURES, (N/A) if not needed in this language:
 //
-// (X) Temel navigasyon komutları: rota (yeniden) hesaplandı (mesafe ve zaman desteğiyle), dönüşler, döner kavşaklar, u-dönüşleri, düz/takip et, varış
-// (X) Yakındaki nokta adlarını duyur (hedef / ara / GPX ara noktası / favoriler / POI)
-// (X) Dikkat komutları: HIZ_KAMERASI; HIZ_SINIRI; SINIR_KONTROLÜ; DEMİRYOLU; TRAFİK_SAKİNLEŞTİRME; GEÇİŞ_ÜCRETİ_KABİNİ; DUR; YAYA; MAKSİMUM; TÜNEL
-// (X) Diğer komutlar: gps kayboldu, rotadan çıktı, rotaya geri döndü
-// (X) Sokak adı ve edatlar (üzerine / üzerinde / -e) ve sokak hedefi (-e doğru) desteği
-// (X) Mesafe birimi desteği (metre / fit / yarda)
-// (N/A) Özel dilbilgisi: (lütfen belirtin)
-// (X) Otoyol çıkışlarını duyurma desteği
+// (X) Basic navigation prompts: route (re)calculated (with distance and time support), turns, roundabouts, u-turns, straight/follow, arrival
+// (X) Announce nearby point names (destination / intermediate / GPX waypoint / favorites / POI)
+// (X) Attention prompts: SPEED_CAMERA; SPEED_LIMIT; BORDER_CONTROL; RAILWAY; TRAFFIC_CALMING; TOLL_BOOTH; STOP; PEDESTRIAN; MAXIMUM; TUNNEL
+// (X) Other prompts: gps lost, off route, back to route
+// (X) Street name and prepositions (onto / on / to) and street destination (toward) support
+// (X) Distance unit support (meters / feet / yard)
+// (N/A) Special grammar: (please specify which)
+// (X) Support announcing highway exits
 ```
 
 ## 2. Ses Dilleri ve Varyantları {#2-voice-languages-and-variants}
@@ -39,7 +39,7 @@ _tts.js_ yapılandırma dosyaları, söz konusu dosya için hangi belirli özell
 
 ## 3. Sesli Komutların Test Edilmesi {#3-testing-of-voice-prompts}
 
-OsmAnd geliştirme eklentisini geçici olarak etkinleştirebilir, ardından ayarlarına gidip `Sesli komutları test et` düğmesini kullanabilirsiniz. Bu, OsmAnd komutlarının her türü için, zaman/mesafe biçimlendirmesini ve telaffuzu test etmek için geniş bir sayı aralığı kullanarak çeşitli duyuru örnekleri sunar. Düğme başlığı temel komut içeriğini belirtir, tam ifade test ettiğiniz tts.js dosyasında belirtilir.
+OsmAnd geliştirme eklentisini geçici olarak etkinleştirebilir, ardından ayarlarına gidip `Test voice prompts` düğmesini kullanabilirsiniz. Bu, OsmAnd komutlarının her türü için, zaman/mesafe biçimlendirmesini ve telaffuzu test etmek için geniş bir sayı aralığı kullanarak çeşitli duyuru örnekleri sunar. Düğme başlığı temel komut içeriğini belirtir, tam ifade test ettiğiniz tts.js dosyasında belirtilir.
 Cihaz ayarlarınızı ve dil yeteneklerinizi gösteren bir test düğmesi de vardır.
 
 Navigasyon sırasında, mevcut sesli komut her zaman dönüş oku widget'ına dokunularak tetiklenebilir.
@@ -49,7 +49,7 @@ Navigasyon sırasında, mevcut sesli komut her zaman dönüş oku widget'ına do
 Bazı ipuçları:
 
 - OsmAnd yalnızca kelime seçimini, kelime sırasını, çekimler, durumlar, tekil/çoğul vb. açısından dilbilgisini sağlar; telaffuz ise cihazınızda kullandığınız TTS motoru tarafından gerçekleştirilir (dahili ve üçüncü taraf olanlar vardır).
-- Bu, dil başına tek bir ses tanım dosyasında yapılır. Github'da dosyalar [burada](https://github.com/osmandapp/OsmAnd-resources/tree/master/voice) bulunur ve lütfen cihazınızda yerel olarak klasör/dosya kuralları için yukarıya bakın.
+- Bu, dil başına tek bir ses tanım dosyasında yapılır. Github'da dosyalar <a href="https://github.com/osmandapp/OsmAnd-resources/tree/master/voice">burada</a> bulunur ve lütfen cihazınızda yerel olarak klasör/dosya kuralları için yukarıya bakın.
 - Dosya artık js'dedir (eski PROLOG'dan daha yaygın hale getirmek için taşınmıştır).
 - Yeni bir yapılandırma dosyası oluşturmak için lütfen _en\_tts.js_'den klonlayarak başlayın, yani onu şablon olarak kullanın.
 - Ardından, özel dilbilgisi, kelime sırası, sayı oluşturma vb. için mevcut çözümlere bakmak için dilbilgisel olarak daha karmaşık diller (örn. Almanca, Çekçe veya Slovakça) için mevcut yapılandırma dosyalarına bakmak faydalı olabilir. Özellikle kendi dilinize benzer dillere bakın.

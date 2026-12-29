@@ -251,7 +251,7 @@ Herhangi bir nedenle, tek bir _geopdf_'yi _geotiff_'e dönüştürmek isterseniz
 **Kullanım:**
 
 &nbsp;<i>gdal_translate ```<GeoPDF filename> <Output Geotiff Filename>``` -of gtiff --config
-gdal_pdf_layers_off “```<pdf katman adı 1>,<pdf katman adı 2>,<pdf katman adı 3>```” --config gdal_pdf_dpi ```<çıktı dpi>``` </i>&nbsp;
+gdal_pdf_layers_off “```<pdf layername 1>,<pdf layername 2>,<pdf layername 3>```” --config gdal_pdf_dpi ```<output dpi>``` </i>&nbsp;
 
 **Örnekler:**
 
@@ -259,7 +259,7 @@ Tüm katmanlarıyla pdf'yi varsayılan DPI'da bir geotiff'e dönüştürme:
 
 &nbsp;<i>gdal_translate geo_sample_map.pdf output_sample_map.tif -of gtiff</i>&nbsp;
 
-_gdal_pdf_layers_off_ parametresi ve ardından virgülle ayrılmış katman adları listesiyle dönüştürmeden birkaç katmanı hariç tutma. Çıkış dosyası, belirtilen 600 DPI'ye sahip bir geotiff'tir:
+<i>gdal_pdf_layers_off</i> parametresi ve ardından virgülle ayrılmış katman adları listesiyle dönüştürmeden birkaç katmanı hariç tutma. Çıkış dosyası, belirtilen 600 DPI'ye sahip bir geotiff'tir:
 
 &nbsp;<i>gdal_translate geo_sample_map.pdf output_sample_map.tif -of gtiff --config gdal_pdf_layers_off “Map_Collar, Map_Frame.Projections_and_Grids, Map_Frame.Terrain.Shaded_Relief, Images.Orthoimage” --config gdal_pdf_dpi 600</i>&nbsp;
 

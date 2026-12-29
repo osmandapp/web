@@ -47,9 +47,9 @@ Yerel işleme kütüphanesi, Çevrimdışı İşleme veya Çevrimdışı Yerel Y
 4. İşletim sistemi için belirli bir [hedef](https://github.com/osmandapp/OsmAnd-core/tree/legacy_core/targets) seçin ve belirli bir 'debug', 'release' veya '' (varsayılan) sürümünü derleyin. Örnek:
   ```
   cd core-legacy/targets
-  ./intel-darwin.sh release # macOS sürümü
-  ./amd64-linux-clang.sh debug # linux debug - varsayılan
-  cd ....baked # intel-darwin-intel-darwin-clang-release.baked veya amd64-linux-amd64-clang-release.baked gibi
+  ./intel-darwin.sh release # macOs release
+  ./amd64-linux-clang.sh debug # linux debug - default
+  cd ....baked # like intel-darwin-intel-darwin-clang-release.baked or amd64-linux-amd64-clang-release.baked
   make -j4
   ```
 5. İkililer core-legacy/binaries/ adresinde bulunacaktır.
@@ -62,7 +62,7 @@ Yerel işleme kütüphanesi, Çevrimdışı İşleme veya Çevrimdışı Yerel Y
 - Eksik dosyalar externals/libjpeg-turbo/jconfigint.h.in mevcut değil.
 Libjpeg-turbo'nun derlenemediğini deneyimlerseniz
 ```
-targets/.cmake/../../externals/skia/upstream.patched/third_party/externals/libjpeg-turbo/jconfigint.h.in mevcut değil.
+targets/.cmake/../../externals/skia/upstream.patched/third_party/externals/libjpeg-turbo/jconfigint.h.in does not exist.
 ```
 Dosyaları burada bulabilir ve belirtilen klasöre koyabilirsiniz
 https://github.com/osmandapp/OsmAnd-core/blob/legacy_core/externals/jpeg/jconfig.h

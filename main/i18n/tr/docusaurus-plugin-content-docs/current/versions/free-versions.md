@@ -1,5 +1,5 @@
 ---
-source-hash: cd041547a7f80045d462bbc7c5a375476089c6105d35475b185588517c4f7162
+source-hash: c606018725eb2cb8492e31cbe6759f997b7fc8e5917f570de5823c64da72feee
 sidebar_position: 2
 ---
 
@@ -19,6 +19,25 @@ OsmAnd'ın en son sürümünü listelenen uygulama mağazalarından ücretsiz ol
 Ücretsiz OsmAnd sürümlerine doğrudan bağlantılar.
 
 ## Sürüm 5 {#version-5}
+
+### Sürüm 5.5 {#version-55}
+
+Yayın tarihi 11/2026:
+
+- Ücretsiz sürüm: bir bölgenin tüm haritaları.
+- Android Auto: herkes için ücretsiz; gösterge panelinde önceki rota ve son hedefler, otomatik Serbest sürüş, Google Assistant ve Gemini, araç ekranında döner kavşak çıkışları ve kendine ait harita modu.
+- Uzamsal Arama varsayılan olarak açık: bir yerin çevresinde arama, daha iyi sıralama, eş anlamlılar ve önerilen düzeltmeler.
+- 3B binalar ve arazi için güneş gölgeleri.
+- Panoramax eklentisi: harita üzerinde sokak düzeyinde görüntüler.
+- Ortam kitaplığı: tüm fotoğraflar, videolar ve sesli notlar tek bir yerde.
+- Kesikli ve noktalı parkur çizgileri.
+- Rota hesaplama ve varış zamanı için Seyahat hızı ayarları.
+- Parkurları göstermek veya gizlemek için Hızlı eylem.
+- Eş yükselti eğrisi etiketleri yokuş yukarıya bakar.
+- Rota ayrıntılarında ara hedefler.
+- BLE güç ölçer desteği.
+
+<DownloadRelease blog="osmand-android-5-5-released" release="net.osmand-5.5.4-5504.apk" />
 
 ### Sürüm 5.4 {#version-54}
 
@@ -89,7 +108,7 @@ Yayın tarihi 06/2025:
 
 Yayın tarihi 04/2025:
 
-- Yeni Keşfet modu ile en iyi dereceli POI'leri keşfedin
+- Yeni Gezin modu ile en iyi dereceli POI'leri keşfedin
 - Tüm OSM rotaları, artık aranabilir! Yürüyüş, bisiklet, MTB ve daha fazlası
 - Yeni navigasyon widget'ı dönüş okunu ve navigasyon talimatlarını birleştirir
 - Mevcut rota bilgi widget'ı: tahmini varış süresi, varış zamanı ve mesafeyi gösterir
@@ -857,7 +876,7 @@ Yayın tarihi 09/2011:
 - GPX navigasyonu (daha fazla seçenek, çökmekten sonra navigasyona devam et, döner kavşakları destekle)
 - Çevrimdışı kullanım için rotayı GPX parkuru olarak kaydetme işlevi
 - GPX izlemeyi iyileştir (bazı yanlış konumları filtrele ve doğruluk/yükseklik/hızı kaydet)
-- [Upload GPX](https://download.osmand.net/gpx/) to OSM community
+- OSM topluluğuna [GPX yükleme](https://download.osmand.net/gpx/)
 - Sesli navigasyon için Metin Okuma motoru
 - Tüm dünya için temel harita uygulamayla paketlenmiş
 - Çevrimdışı navigasyonu ayarla (hala deneysel)

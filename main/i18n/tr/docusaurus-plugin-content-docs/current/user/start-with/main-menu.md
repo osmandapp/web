@@ -1,5 +1,5 @@
 ---
-source-hash: f1a828f975c96bbfda684d9dc28a964129f8890ae914445426256bb589a6171f
+source-hash: ccab9bdd2bc9b4c60077e206658bdc387e6fab50d6928208a75ca653bceea35a
 sidebar_position: 3
 title: Ana Menü
 ---
@@ -42,7 +42,7 @@ import Translate from '@site/src/components/Translate.js';
 ### Özellikler {#features}
 
 - [Harita işaretleyicileri](../personal/markers.md), harita üzerinde yer işaretlemeye olanak tanıyan bir araçtır.
-- [Yerlerim](../personal/myplaces.md), varsayılan olarak Favoriler ve parkurları içeren ve ayrıca [A/V notları](../plugins/audio-video-notes.md) ve [OSM düzenlemeleri](../plugins/osm-editing.md) (bu eklentiler açıksa) içerebilen bir menüdür.
+- [Yerlerim](../personal/myplaces.md), varsayılan olarak Favoriler ve parkurları içeren ve ayrıca [Ortam](../plugins/audio-video-notes.md) ve [OSM düzenlemeleri](../plugins/osm-editing.md) (bu eklentiler açıksa) içerebilen bir menüdür.
 - [Arama](../search/index.md) (Android), harita üzerinde bulunan yer veya nesneyi bulmanızı sağlayan bir araçtır.
 - [Yol Tarifleri](../widgets/map-buttons.md#navigation) düğmesi, bir rota oluşturmanıza ve navigasyonu başlatmanıza olanak tanır.
 - [Haritayı yapılandır](../map/configure-map-menu.md), harita görünümünü yapılandırmaya olanak tanıyan bir menüdür.
@@ -62,7 +62,7 @@ import Translate from '@site/src/components/Translate.js';
 
 *Ana Menü*, profili değiştirmeye ve [özelleştirmeye](../personal/profiles.md) hızlı erişim sağlar. Profillerin temel amacı, navigasyon için farklı bir uygulama görünümü ve hissi sağlamaktır. Ancak, ekranı ve widget'ları özelleştirmek ve farklı görüntüleme amaçları için profilleri değiştirmek için kullanabilirsiniz. Tüm [ayarlar](../personal/profiles.md) her profil için ayrı ayrı yapılandırılır.
 
-![profile_menu](@site/static/img/menu/profile_menu.png)
+![Profil menüsü](@site/static/img/menu/profile_menu.png)
 
 Bu menüde aktif profili **değiştirebilir**, aktif profil için **yapılandırabilir** (ayarları değiştirebilir) veya tüm uygulama profillerini **yönetebilirsiniz**.
 

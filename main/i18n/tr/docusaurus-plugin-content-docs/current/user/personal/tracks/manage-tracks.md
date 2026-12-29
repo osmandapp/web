@@ -70,7 +70,7 @@ OsmAnd'e aşağıdaki yollarla iz ekleyebilirsiniz:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*
 
 ![İzlerle Yerlerim Android](@site/static/img/personal/tracks/view_all_tracks_andr.png)
 
@@ -82,7 +82,7 @@ Listedeki her iz, ikinci satırda üst klasör adını `|` ile ayrılmış şeki
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
 
 ![İzlerle Yerlerim iOS](@site/static/img/personal/tracks/my_places_tracks_menu_1_ios.webp)
 
@@ -103,7 +103,7 @@ Listedeki her iz, ikinci satırda üst klasör adını `|` ile ayrılmış şeki
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> sekmesi*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> sekmesi*
 
 ![İzlerle Yerlerim Android](@site/static/img/personal/tracks/one_track_menu_andr.png)
 
@@ -111,7 +111,7 @@ Listedeki her iz, ikinci satırda üst klasör adını `|` ile ayrılmış şeki
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
 
 ![İzin bağlam menüsü iOS](@site/static/img/personal/tracks/one_track_menu_ios.webp)
 
@@ -316,7 +316,7 @@ Klasör alanındaki *üç nokta menüsüne* dokunarak klasör menüsünü **aç�
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_tracks"/> sekmesi*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_tracks"/> sekmesi*
 
 ![İzlerle Yerlerim Android](@site/static/img/personal/tracks/dashboard_andr.webp)
 
@@ -324,7 +324,7 @@ Klasör alanındaki *üç nokta menüsüne* dokunarak klasör menüsünü **aç�
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
 
 ![İzlerle Yerlerim iOS](@site/static/img/personal/tracks/dashboard_2_ios.webp)
 
@@ -348,7 +348,7 @@ Klasör alanındaki *üç nokta menüsüne* dokunarak klasör menüsünü **aç�
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
 
 ![Yerlerim iz sıralama işlevi Android](@site/static/img/personal/tracks/my_places_tracks_menu_andr.png)
 
@@ -356,7 +356,7 @@ Klasör alanındaki *üç nokta menüsüne* dokunarak klasör menüsünü **aç�
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
 
 ![Yerlerim izler iOS](@site/static/img/personal/tracks/my_places_tracks_menu_ios_2.webp)
 
@@ -387,7 +387,7 @@ Klasör eylemleri nasıl açılır:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
 
 ![İzlerle Yerlerim Android](@site/static/img/personal/tracks/tracks_delete_folder_andr.png)
 
@@ -395,7 +395,7 @@ Klasör eylemleri nasıl açılır:
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/>*
 
 ![İzin bağlam menüsü iOS](@site/static/img/personal/tracks/tracks_delete_folder_ios.webp)
 

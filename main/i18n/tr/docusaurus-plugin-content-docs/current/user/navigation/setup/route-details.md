@@ -187,7 +187,7 @@ Veri mevcutsa, aşağıdaki türlerden birini seçebilirsiniz:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_details"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_details"/>*
 
 ![Navigasyon rotası Android](@site/static/img/navigation/route/route_details_attributes_andr.png)
 
@@ -195,7 +195,7 @@ Veri mevcutsa, aşağıdaki türlerden birini seçebilirsiniz:
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_navigation,shared_string_details,shared_string_analysis"/> sekmesi*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_navigation,shared_string_details,shared_string_analysis"/> sekmesi*
 
 ![Navigasyon rotası iOS](@site/static/img/navigation/route/route_details_attributes_ios.png)
 

@@ -1,6 +1,6 @@
 ---
-source-hash: 38151318e8ffca078fdb264a4c0b0efa447c86b08d4a27dad17b80dd745bed3e
-sidebar_position: 7
+source-hash: c1e40198b8d078b7e3678c0105a5dc91442a1ca2f47b65d03facbd7ca77df64a
+sidebar_position: 6
 title: Mapillary
 ---
 
@@ -158,7 +158,7 @@ Fotoğraf eklemek için [Mapillary uygulamasına](https://www.mapillary.com/mobi
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/> → Bir panel seçin → <Translate android="true" ids="mapillary"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_widgets"/> → Bir panel seçin → <Translate android="true" ids="mapillary"/>*
 
 ![Mapillary eklentisi Android](@site/static/img/plugins/mapillary/mapillary_widget_1_andr.png)  ![Mapillary eklentisi Harita Bağlam menüsü Android](@site/static/img/plugins/mapillary/mapillary_widget_2_andr.png)
 
@@ -166,7 +166,7 @@ Fotoğraf eklemek için [Mapillary uygulamasına](https://www.mapillary.com/mobi
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_widgets"/> → Bir panel seçin → <Translate ios="true" ids="mapillary"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_widgets"/> → Bir panel seçin → <Translate ios="true" ids="mapillary"/>*
 
 ![Mapillary eklentisi Harita Bağlam menüsü iOS](@site/static/img/plugins/mapillary/mapillary_app_activation_ios.png)
 

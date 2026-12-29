@@ -1,5 +1,5 @@
 ---
-source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
+source-hash: b51b1a5cdf74e4faf7fc1d4da9898bf7f5e51b592186c1a5a9a33df08a2cb51f
 sidebar_position: 3
 title:  Küresel Ayarlar
 ---
@@ -25,15 +25,15 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
-![Profiller Genel Ayarlar Android](@site/static/img/personal/profiles/global_sett_1_andr.png)  ![Profiller Genel Ayarlar Android](@site/static/img/personal/profiles/global_sett_2_andr.png)
+![Profiller Genel Ayarlar Android](@site/static/img/personal/profiles/global_sett_1_andr.webp)  ![Profiller Genel Ayarlar Android](@site/static/img/personal/profiles/global_sett_2_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
 ![Profiller Genel Ayarlar iOS](@site/static/img/personal/profiles/general_settings_1_ios.png)
 
@@ -92,7 +92,7 @@ Bu özellik OsmAnd uygulamasının iOS sürümü için mevcuttur.
 
 ![Profiller Depolama Ayarları Android](@site/static/img/personal/profiles/main_storage.webp) ![Profiller Depolama Ayarları Android](@site/static/img/personal/profiles/media_storage.webp)
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,data_storage,main_storage"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,data_storage,main_storage"/>*
 
 1. **Cihaz belleği**, cihazınızda ne kadar boş alan kaldığını gösterir. OsmAnd verileriniz hakkında ayrıntılı bilgileri görüntüleyebileceğiniz ve yönetebileceğiniz [*Haritalar ve Kaynaklar*](../personal/maps-resources.md#local-menu) menüsüne erişmek için bir alana dokunun.
 
@@ -109,7 +109,7 @@ Bu özellik OsmAnd uygulamasının iOS sürümü için mevcuttur.
 Android 11-12 sürümlerinde yeni depolama erişim yönergeleri uygulanmıştır. Ayrıntılar için [**Sorun Giderme**](../troubleshooting/maps-data.md#maps-slowly-loading-on-android-11-12-sd-card) bölümüne bakın.
 :::
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,data_storage,media_storage"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,data_storage,media_storage"/>*
 
 **Medya depolama** ayarı, favorilere, izlere ve diğer OsmAnd öğelerine eklenen fotoğrafların, videoların ve ses dosyalarının nerede saklanacağını belirler. Dosyaların özel kalmasını veya diğer uygulamalardan erişilebilir olmasını isteyip istemediğinize bağlı olarak bir depolama konumu seçebilirsiniz.
 - **Ana depolama** — <Translate android="true" ids="media_storage_main_storage_descr"/>
@@ -128,13 +128,13 @@ Ayrıca *Her zaman yerel bir kopya tut* anahtarı vardır. Etkinleştirildiğind
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *iOS cihazı → Ayarlar → Genel → iPhone depolama → OsmAnd Haritaları*  
+Şuraya gidin: *iOS cihazı → Ayarlar → Genel → iPhone depolama → OsmAnd Haritaları*  
 
 ![Genel Ayarlar depolama iOS](@site/static/img/personal/profiles/general_settings_storage_ios.png)  
 
 OsmAnd dosyaları [*Dosyalar*](https://apps.apple.com/us/app/files/id1232058109) uygulamasında görünür. Tüm OsmAnd dosyalarına erişebilirsiniz: [izler](../personal/tracks/manage-tracks.md), [favoriler](../personal/favorites.md), [haritalar](../personal/maps-resources.md), [rendering.xml](../../technical/build-osmand/rendering.md), [routing.xmlustom](../../technical/build-osmand/routing.md). Bunu yapmak için aşağıdaki yolu izleyin:  
 
-Şuraya git: *Dosyalar → Telefonumda → OsmAnd Haritaları*
+Şuraya gidin: *Dosyalar → Telefonumda → OsmAnd Haritaları*
 
 ![Genel Ayarlar depolama iOS](@site/static/img/personal/profiles/files-1.png) ![Genel Ayarlar depolama iOS](@site/static/img/personal/profiles/files-2.png)
 
@@ -178,6 +178,17 @@ Haritanın 3B görünümü için görüntü döşeme döşeme yüklenir, ardınd
 </table>
 
 
+### Pil Tasarrufu Modu {#battery-saving-mode}
+
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,battery_saving_mode"/> (Yalnızca Android)*
+
+![Genel Ayarlar Pil Tasarrufu Modu](@site/static/img/personal/global-settings/battery_saving_mode_andr.webp)
+
+**<Translate android="true" ids="battery_saving_mode"/>**, pil tüketimini ve cihazın ısınmasını azaltmak için haritayı saniyede 20 kare ile sınırlar. Harita hareketi daha az akıcı hale gelir. Bu ayar ayrıca harita simgelerinin ve etiketlerinin yumuşak belirme ve kaybolma efektini de kapatır.
+
+Bu ayar yalnızca harita oluşturma motoru olarak [Sürüm 2 (OpenGL)](#map-rendering-engine) seçildiğinde kullanılabilir. iOS'ta Pil tasarrufu modu, [Geliştirme eklentisi](../plugins/development.md#troubleshooting) ayarlarında bulunur.
+
+
 ## Gizlilik ve Güvenlik {#privacy-and-security}
 
 OsmAnd, uygulamada [uygulama içi etkinliğinizi](#analytics) ve [tanımlayıcılarınızı](#identifiers) (*yalnızca Android*) paylaşıp paylaşmayacağınızı, [geçmişinizi](#history) düzenleme yeteneğini ve seçtiğiniz bir [proxy'yi](#proxy) (*yalnızca Android*) kullanma yeteneğini seçmenize olanak tanır.  
@@ -192,7 +203,7 @@ Daha fazla bilgi [*OsmAnd Gizlilik ve Güvenlik Politikası*](../../legal/privac
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,analytics_pref_title"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,analytics_pref_title"/>*  
 
 ![Genel Ayarlar Analizler Android](@site/static/img/personal/profiles/general_settings_analitics_andr.png)  
 
@@ -200,7 +211,7 @@ Daha fazla bilgi [*OsmAnd Gizlilik ve Güvenlik Politikası*](../../legal/privac
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,send_anonymous_data"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,send_anonymous_data"/>*
 
 ![Genel Ayarlar Anonim veri gönder iOS](@site/static/img/personal/profiles/general_settings_send_anonymous_data_ios.png)
 
@@ -208,7 +219,7 @@ Daha fazla bilgi [*OsmAnd Gizlilik ve Güvenlik Politikası*](../../legal/privac
 
 </Tabs>
 
-**<Translate android="true" ids="analytics_pref_title"/>** (*Android*) veya **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) ayarı, *İndirilen Haritalar* ve *Ziyaret Edilen Ekranlar* (*Android*) hakkında anonim veri sağlayıp sağlamayacağınızı seçmenize olanak tanır. iOS'ta bu ayar, uygulamanın kuruluma yol açan Apple Ads kampanyasına ilişkin bilgileri gönderip göndermeyeceğini de kontrol eder.  
+**<Translate android="true" ids="analytics_pref_title"/>** (*Android*) veya **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) ayarı, *İndirilen Haritalar* ve *Ziyaret Edilen Ekranlar* (*Android*) hakkında anonim veri sağlayıp sağlamayacağınızı seçmenize olanak tanır. iOS'ta bu ayar, uygulamanın kuruluma yol açan Apple Ads kampanyasına ilişkin bilgileri uygulama içi mesaj istekleri ve satın alma istekleriyle birlikte gönderip göndermeyeceğini de kontrol eder (kampanya, reklam grubu, anahtar kelime ve kurulumun bir reklam tıklamasından gelip gelmediği). Ayar devre dışı bırakıldığında bu bilgi okunmaz ve gönderilmez.  
 
 :::note
 Konumunuz veya haritada görüntülediğiniz yerler hakkında veri toplanmaz.
@@ -227,7 +238,7 @@ Her OsmAnd uygulama yüklemesi için bir **UUID** (*Benzersiz Kullanıcı Tanım
 - Sunucu kaynaklarının rasyonel kullanımını kontrol etmek, trafik kullanımını tahmin etmek ve harita indirmeleri hakkında genel aylık raporlar sağlamak için OsmAnd sunucularından çevrimdışı haritaları indirmek için rastgele bir UUID kullanılır.
 - UUID her 3 ayda bir değişir.  
 - OsmAnd sürüm 4.3'ten itibaren, OsmAnd uygulamasını kullanırken kullanıcı verilerinin toplanmasını devre dışı bırakabilirsiniz. O zaman UUID herhangi bir indirme isteğiyle gönderilmeyecektir.
-- Google Play'den yapılan kurulumlarda uygulama, kuruluma yol açan reklam kampanyasını (kampanya kaynağı, ortamı ve adı ile kurulumun bir reklam tıklamasından gelip gelmediği) güncelleme denetimi ve satın alma istekleriyle birlikte gönderir. UUID gönderimi devre dışı bırakıldığında bu bilgi okunmaz ve gönderilmez.
+- Google Play'den yapılan kurulumlarda uygulama, kuruluma yol açan reklam kampanyasını (kampanya kaynağı, ortamı ve adı ile kurulumun bir reklam tıklamasından gelip gelmediği) uygulama içi mesaj istekleri ve satın alma istekleriyle birlikte gönderir. UUID gönderimi devre dışı bırakıldığında bu bilgi okunmaz ve gönderilmez.
 - Daha fazla bilgiyi [Kullanım Koşulları (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier) bölümünde okuyabilirsiniz.
 
 
@@ -237,7 +248,7 @@ Her OsmAnd uygulama yüklemesi için bir **UUID** (*Benzersiz Kullanıcı Tanım
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
 
 ![Genel Ayarlar Geçmiş Android](@site/static/img/personal/profiles/general_settings_history_android.png) ![Genel Ayarlar Geçmiş Android](@site/static/img/personal/profiles/general_settings_history_android_new_2.png)
 
@@ -245,7 +256,7 @@ Her OsmAnd uygulama yüklemesi için bir **UUID** (*Benzersiz Kullanıcı Tanım
 
 <TabItem value="ios" label="iOS">  
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_history"/>*
 
 ![Genel Ayarlar Geçmiş iOS](@site/static/img/personal/profiles/history_settings_ios.png) ![Genel Ayarlar Geçmiş iOS](@site/static/img/personal/profiles/history_settings_ios_4.png)  
 
@@ -371,7 +382,7 @@ OsmAnd sizi [hız kameraları hakkında uyarabilir](../navigation/guidance/navig
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  
 
 ![Genel Ayarlar Kameralar Android](@site/static/img/personal/profiles/uninstall_speed_camera_1_andr.png)   ![Genel Ayarlar Kameralar Android](@site/static/img/personal/profiles/uninstall_speed_camera_2_andr.png)
 
@@ -379,7 +390,7 @@ OsmAnd sizi [hız kameraları hakkında uyarabilir](../navigation/guidance/navig
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  
 
 ![Genel Ayarlar Kameralar iOS](@site/static/img/personal/profiles/uninstall_speed_camera_1_ios.png)   ![Genel Ayarlar Kameralar iOS](@site/static/img/personal/profiles/uninstall_speed_camera_2_ios.png)
 

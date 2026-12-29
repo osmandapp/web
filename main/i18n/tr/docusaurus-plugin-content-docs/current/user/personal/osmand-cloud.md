@@ -1,5 +1,5 @@
 ---
-source-hash: 7ab1b7c975524abc4cbcb3957975026e9c46aff353e0f442c1228dc360748218
+source-hash: 0bc81eafff7150743637316f7738ae435973dfc6235d1a4c588fd8797364a379
 sidebar_position: 11
 title:  OsmAnd Cloud
 ---
@@ -20,7 +20,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ## Genel Bakış {#overview}
 
 :::info Pro özelliği
-OsmAnd Cloud, [**OsmAnd Pro**](../purchases/index.md) ücretli bir özelliktir <ProFeature />.
+OsmAnd Cloud'a tam erişim [**OsmAnd Pro**](../purchases/index.md) <ProFeature /> ile birlikte sunulur. Desteklenen veri türlerinin ücretsiz yedeklemeleri [OsmAnd Start](#osmand-start) ile yapılabilir.
 :::
 
 :::note çapraz platform  
@@ -41,7 +41,7 @@ OsmAnd, aşağıdaki adımlarla *([Android](../purchases/android.md) ← → [iO
     1.1 **Tam Cloud erişimi için OsmAnd Pro'ya abone olun.**  
    [Android](../purchases/android.md#how-to-buy) veya [iOS](../purchases/ios.md#how-to-buy) için satın alma hakkında daha fazla bilgi edinin.
 
-    2.1 Favoriler, ayarlar ve OSM düzenlemeleri/notları için bulut yedeklemeleri için **ücretsiz OsmAnd Start planını kullanın**.  
+    2.1 Favoriler, ayarlar, OSM düzenlemeleri/notları, arama ve gezinti geçmişi, etkin işaretleyiciler, işaretleyici geçmişi, seyahat planı grupları (Android) ve Hızlı eylemler için bulut yedeklemeleri amacıyla **ücretsiz OsmAnd Start planını kullanın**.
    Ücretsiz depolama sınırı **5 MB**'tır.
 
 2. Diğer platformlarda [OsmAnd Pro](../purchases/cross.md), [OsmAnd Maps+](../purchases/cross.md) veya OsmAnd Start'ı etkinleştirmek için **kayıtlı e-postayı** giriş olarak kullanın.
@@ -119,13 +119,19 @@ Kayıt sırasında sorun yaşıyorsanız:
 
 </Tabs>  
 
-**OsmAnd Start** planı, **OsmAnd Cloud**'a sınırlı temel özelliklerle ve **Favorilerinizi, Ayarlarınızı ve OpenStreetMap (OSM) düzenlemelerinizi ve notlarınızı** depolamak ve senkronize etmek için 5MB depolama alanıyla ücretsiz erişim sağlar. Bu plan, [OsmAnd Ücretsiz veya Maps+](../purchases/index.md) kullanıcıları için mevcuttur.  
+**OsmAnd Start** planı, aşağıda listelenen desteklenen tüm yedekleme türlerinin ortak kullandığı **5 MB** depolama alanıyla **OsmAnd Cloud**'a ücretsiz erişim sağlar. Bu plan, [OsmAnd Ücretsiz veya Maps+](../purchases/index.md) kullanıcıları için mevcuttur.
 
 OsmAnd Start'a dahil olan özellikler:
 
 - [Ücretsiz Favoriler Yedeklemesi](../personal/favorites.md#free-cloud-backup) – Önemli konumları ve rotaları Favorilerinize kaydedin ve OsmAnd Cloud'a bağlı herhangi bir cihazdan erişin.  
 - [Ücretsiz Ayarlar Yedeklemesi](../personal/profiles.md#free-cloud-backup) – OsmAnd uygulama ayarlarınızı OsmAnd Cloud'a kaydedin ve sorunsuz bir deneyim için diğer cihazlarda geri yükleyin.  
 - [OSM Düzenlemeleri/Notları](../plugins/osm-editing.md) – Harita verilerini oluşturarak ve düzenleyerek, notlar ekleyerek ve değişiklikleri doğrudan OsmAnd Cloud'a kaydederek OpenStreetMap'e katkıda bulunun.
+- [Arama ve Gezinti Geçmişi](../search/search-history.md) – Arama geçmişinizi ve daha önce kullandığınız navigasyon hedeflerini yedekleyin.
+- [Harita İşaretleyicileri](../personal/markers.md) – Etkin işaretleyicileri ve işaretleyici geçmişini yedekleyin.
+- [Seyahat Planı Grupları](../personal/markers.md) – İşaretleyici gruplarını ve noktalarını yedekleyin (yalnızca Android).
+- [Hızlı eylemler](../widgets/quick-action.md) – Hızlı eylem düğmelerini ve yapılandırılmış eylemlerini yedekleyin.
+
+Sıkıştırılmış her dosya, ortak **5 MB** depolama sınırı içinde en fazla **2 MB** olabilir.
 
 ### OsmAnd Start Nasıl Etkinleştirilir {#how-to-activate-osmand-start}
 
@@ -193,6 +199,8 @@ Zaten bir **OsmAnd Pro** aboneliğiniz veya **aktif bir OsmAnd Cloud hesabınız
 - *Şimdi senkronize et*. Bu cihazda ve bulutta değiştirdiğiniz [ayarlar](#settings) menüsündeki tüm seçili veri bölümlerini senkronize etmek için bu seçeneği belirleyin.  
 
 **Şimdi senkronize et**, Değişiklikler menüsündeki [Yerel ve Bulut](#local-and-cloud) bölümlerindeki *Tümünü Yükle* ve *Tümünü İndir* düğmelerini birleştirir. **Çakışmalar** bu şekilde senkronize edilmez.
+
+**Not:** OsmAnd Cloud'daki bir dosyanın adı cihazınız için çok uzunsa bu dosya indirilmez ve verilerinizin geri kalanı her zamanki gibi senkronize edilir. Elle senkronize ettiğinizde OsmAnd *<Translate android="true" ids="cloud_file_name_too_long"/>* mesajını gösterir. Dosyayı indirmek için OsmAnd Cloud'da, örneğin [OsmAnd web sitesinde](../web/web-tracks.md), adını değiştirin.
 
 <!--
 #### GPX Koleksiyonlarını Senkronize Etme {#syncing-gpx-collections}

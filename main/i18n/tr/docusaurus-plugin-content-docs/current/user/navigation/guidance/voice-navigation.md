@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title:  Sesli Komutlar / Bildirimler
 ---
@@ -128,7 +128,7 @@ Bazı ülkelerde veya bölgelerde hız kamerası uyarı uygulamalarını kullanm
 
 <TabItem value="ios" label="iOS">
 
-![Sesli Navigasyon](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Sesli Navigasyon](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -137,7 +137,9 @@ Bazı ülkelerde veya bölgelerde hız kamerası uyarı uygulamalarını kullanm
 **Hız sınırı** seçeneği, OsmAnd'ın mevcut hızınızın belirli bir eşiği aştığında sizi bilgilendirmesini sağlar. Maksimum yasal hız sınırlarına ilişkin veriler OpenStreetMap'ten alınır.
 
 **Aşıldığında duyur**  
-*Hız sınırı toleransı*, mevcut yolda [yasal maksimum hız sınırından](https://wiki.openstreetmap.org/wiki/Key:maxspeed) izin verilen bir sapmayı (örn. -10 km/s ila +20 km/s) seçmenize olanak tanır. Hızınız bu toleransı aştığında, OsmAnd bir sesli komut verir.  
+*Hız sınırı toleransı*, mevcut yolda [yasal maksimum hız sınırından](https://wiki.openstreetmap.org/wiki/Key:maxspeed) izin verilen bir sapmayı bir kaydırıcı kullanarak seçmenize olanak tanır. Hızınız bu toleransı aştığında, OsmAnd bir sesli komut verir.  
+
+Kaydırıcının aralığı profilin [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) değerine bağlıdır ve en fazla -10 km/s ila +20 km/s olur. *<Translate android="true" ids="app_mode_pedestrian" />* gibi daha yavaş profillerde aralık daha dardır ve değer 0,1'lik adımlarla değişir. Değer, profil için seçilen hız birimleriyle gösterilir.  
 
 *Hız sınırı aşıldığında sesli komutları etkinleştirme kuralları*:
 
@@ -246,7 +248,7 @@ Sorun giderme için şuraya bakın:
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,voice_announces,shared_string_language"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,voice_announces,shared_string_language"/>*
 
 ![Sesli Navigasyon Android](@site/static/img/navigation/voice/voice_promt-tts.png)  ![Sesli Navigasyon Android](@site/static/img/navigation/voice/voice_promt-recorded.png)  
 
@@ -254,7 +256,7 @@ Sorun giderme için şuraya bakın:
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,voice_announces,shared_string_language"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,voice_announces,shared_string_language"/>*
 
 ![Sesli Navigasyon ayarları iOS](@site/static/img/navigation/voice/voice_promt-tts-ios.png)
 
@@ -359,9 +361,13 @@ OsmAnd profilini, bir bisiklet bilgisayarına benzer şekilde konuşmak yerine b
 
 ## Metin Bildirimleri {#text-notifications}
 
-<InfoAndroidOnly />
+Bir rotayı başlattığınızda, uygulamayı açmadan rotayı takip edebilirsiniz. OsmAnd, navigasyon bilgilerini Android'de bir sistem bildiriminde, iOS'ta ise bir *Live Activity* içinde gösterir.
 
-Bir rotayı başlattığınızda, bildirim listesindeki açılır sistem menüsünde bilgileri görüntüleyebilirsiniz. OsmAnd'ın sessiz bildirimleri, adım adım talimatlar, dönüş yön okları, varış zamanı ve kalan süre, mevcut hız ve hedefe olan mesafe gibi bilgiler içerir.  
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Bildirim listesindeki açılır sistem menüsünde bilgileri görüntüleyebilirsiniz. OsmAnd'ın sessiz bildirimleri, adım adım talimatlar, dönüş yön okları, varış zamanı ve kalan süre, mevcut hız ve hedefe olan mesafe gibi bilgiler içerir.  
 
 ![Navigasyon rotası Bildirimi Android](@site/static/img/navigation/route/navigation_notifications_android.png)
 
@@ -370,6 +376,20 @@ Navigasyonunuz için Açılır sistem menüsündeki aktif düğmeler:
 - *<Translate android="true" ids="stop_navigation_service"/>*. Navigasyonunuzu durdurmanıza olanak tanır.
 - *<Translate android="true" ids="shared_string_pause"/>*. Navigasyonunuzu duraklatmanıza olanak tanır.
 - *<Translate android="true" ids="shared_string_resume"/>*. Navigasyonunuza devam etmenize olanak tanır.  
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+*Live Activity*, Kilit Ekranında ve [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios)'da görüntülenir. Sokak adı ve ona olan mesafeyle birlikte bir sonraki dönüşü, ayrıca hedefe kalan mesafeyi ve süreyi gösterir.
+
+![Navigasyon Live Activity iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+*Live Activity* varsayılan olarak etkindir. Seçilen profil için kapatmak üzere *Menü → Ayarlar* bölümüne gidin, gerekli *Profili* seçin, *Navigasyon ayarları*'na dokunun ve *Live Activity* seçeneğini devre dışı bırakın. [iOS Ayarları](https://support.apple.com/en-us/120684)'nda (*Ayarlar → Uygulamalar → OsmAnd → Live Activities*) OsmAnd için *Live Activities* kapatılmışsa, anahtar etkin olmaz ve altında *Ayarları aç* satırı görünür.
+
+</TabItem>
+
+</Tabs>
 
 ### Bildirimleri Yapılandır {#configure-notifications}
 

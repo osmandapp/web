@@ -20,9 +20,9 @@ Hedef SDK araçları: [29](https://github.com/osmandapp/OsmAnd/blob/master/OsmAn
 2. **Gradle** (komut satırı):
     - **Ortam değişkenlerini** belirtin. ANDROID_SDK ve ANDROID_HOME, Android Studio'nun dosyaları yerleştirdiği yerlerdir:
     ```
-    export ANDROID_SDK=/[sizin-yolunuz]/Android/sdk
-    export ANDROID_NDK=/[sizin-yolunuz]/android-ndk-23
-    export ANDROID_HOME=/[sizin-yolunuz]/Android/sdk
+    export ANDROID_SDK=/[your-path]/Android/sdk
+    export ANDROID_NDK=/[your-path]/android-ndk-23
+    export ANDROID_HOME=/[your-path]/Android/sdk
     ```
     - Komut satırıyla derleyin
     ```
@@ -30,7 +30,7 @@ Hedef SDK araçları: [29](https://github.com/osmandapp/OsmAnd/blob/master/OsmAn
     ```
 3. **Android Studio**:
  ```
- android projesini içe aktarın ve `android.OsmAnd` modülünü çalıştırın
+ import android project and run module flavor `android.OsmAnd`
  ```
 4. Derlemeleri gece derlemesiyle uyumlu hale getirmek için [debug.keystore](https://github.com/osmandapp/Osmand/tree/master/keystores) dosyamızı kullanabilirsiniz.
 
@@ -82,9 +82,9 @@ Opengl kütüphanesi assembleNightlyFree**Opengl**FatDebug gibi hedefler için g
 3. **Gradle** (komut satırı):
     - **Ortam değişkenlerini** belirtin. ANDROID_SDK ve ANDROID_HOME, Android Studio'nun dosyaları yerleştirdiği yerlerdir:
     ```
-    export ANDROID_SDK=/[sizin-yolunuz]/Android/sdk
-    export ANDROID_NDK=/[sizin-yolunuz]/android-ndk-23
-    export ANDROID_HOME=/[sizin-yolunuz]/Android/sdk
+    export ANDROID_SDK=/[your-path]/Android/sdk
+    export ANDROID_NDK=/[your-path]/android-ndk-23
+    export ANDROID_HOME=/[your-path]/Android/sdk
     ```
     - [gradle build görevi](https://github.com/osmandapp/OsmAnd-core/blob/master/wrappers/android/build.gradle) ile derleyin
     ```

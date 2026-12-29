@@ -1,5 +1,5 @@
 ---
-source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
+source-hash: dcc408166901d6767055a854ed1439657840a5f42648508a4f8eabf9e4f977f7
 sidebar_position: 4
 title: Navigasyon Widget'ları
 ---
@@ -332,7 +332,7 @@ Sonraki dönüşe kalan mesafe, yol adı, mevcut sokak adı ve şerit bilgileri 
 
 **Şeritler** widget'ı, navigasyon aktifken mevcut şeridi vurgular ve navigasyon pasifken mevcut yol için şerit düzenini gösterir. Şerit diyagramının altında, şerit rehberliğinin uygulanacağı manevraya kadar ne kadar kaldığını gösteren bir mesafe göstergesi de bulunur. Bu widget yalnızca Üst ve Alt paneller için kullanılabilir. Veriler [OpenStreetMap projesinden](https://wiki.openstreetmap.org/wiki/Key:turn) alınmıştır. Harita verisi her şerit için bir yön belirtmiyorsa, OsmAnd eksik yönleri kavşağın düzenine göre tamamlar.
 
-Android'de widget ayarları, varsayılan olarak etkin olan *Düz giderken küçük kavşaklarda göster* seçeneğini içerir. Bu seçenekle widget, o kavşak için sesli komut olmasa bile düz giderken geçtiğiniz her kavşakta şeritleri gösterir.
+Widget ayarları, varsayılan olarak etkin olan *Düz giderken küçük kavşaklarda göster* seçeneğini içerir. Bu seçenekle widget, o kavşak için sesli komut olmasa bile düz giderken geçtiğiniz her kavşakta şeritleri gösterir.
 
 
 ### Sonraki Dönüş {#next-turn}
@@ -423,8 +423,9 @@ Uyarı türleri, **<Translate android="true" ids="driving_region"/>**'a bağlı 
 | *<Translate android="true" ids="show_cameras"/>* | [Trafik denetleme kameraları](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) ve [hız kameraları](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera), hız aşımı, kırmızı ışık ihlali ve diğer yasa dışı davranışlar dahil olmak üzere trafik ihlallerini kaydeder. <br />**NOT:** Hız kamerası uyarıları bazı ülkelerde yasaktır veya yasa dışıdır. Hız kameralarını OsmAnd'dan tamamen [kaldırmak](../personal/global-settings.md#legal) için ana *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>* bölümüne gidin.  | ![Uyarı trafik sakinleştirme widget'ları](@site/static/img/widgets/warnings_speed_camera.png)   |
 | *<Translate android="true" ids="traffic_warning_stop"/>* | [Dur işareti](https://en.wikipedia.org/wiki/Stop_sign), sürücüleri tamamen durmaları ve işaretten geçmeden önce kavşağın araçlardan ve yayalardan güvenli bir şekilde boş olduğundan emin olmaları gerektiğini bildirmek için tasarlanmış bir trafik işaretidir.  | ![Uyarı dur widget'ları](@site/static/img/widgets/warnings_stop.png) |
 | *<Translate android="true" ids="show_railway_warnings"/>* |Bu uyarı, ileride bir [demiryolu geçidi](https://en.wikipedia.org/wiki/Crossbuck) olduğunu gösterir. | ![Uyarı demiryolları widget'ları](@site/static/img/widgets/warnings_railways.png) ![Uyarı demiryolları CA widget'ları](@site/static/img/widgets/warnings_railways_ca.png)  ![Uyarı demiryolları ABD widget'ları](@site/static/img/widgets/warnings_railways_us.png)  |
+| *<Translate android="true" ids="traffic_warning_tram"/>* | Bu uyarı, ileride bir yolun tramvay raylarını kestiği bir [tramvay geçidi](https://wiki.openstreetmap.org/wiki/Tag:railway%3Dtram_level_crossing) olduğunu gösterir. | ![Uyarı tramvay widget'ları](@site/static/img/widgets/warnings_tram.webp) |
 | *<Translate android="true" ids="traffic_warning_border_control"/>* |Bu uyarı, ileride sınır kontrolü olduğunu gösterir.| ![Uyarı sınır kontrol widget'ları](@site/static/img/widgets/warnings_border_control.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* | [Tehlike sembolleri veya uyarı sembolleri](https://en.wikipedia.org/wiki/Hazard_symbol), elektrik akımları, zehirler ve radyoaktivite dahil olmak üzere tehlikeli maddeler, konumlar veya nesneler hakkında uyarıda bulunmak için tasarlanmış tanınabilir sembollerdir. | ![Uyarı tehlike widget'ları](@site/static/img/widgets/warnings_hazard.png)  ![Uyarı tehlike ABD widget'ları](@site/static/img/widgets/warnings_hazard_us.png) |
+| *<Translate android="true" ids="traffic_warning_hazard"/>* | [Tehlike sembolleri veya uyarı sembolleri](https://en.wikipedia.org/wiki/Hazard_symbol), elektrik akımları, zehirler ve radyoaktivite dahil olmak üzere tehlikeli maddeler, konumlar veya nesneler hakkında uyarıda bulunmak için tasarlanmış tanınabilir sembollerdir. | ![Uyarı tehlike widget'ları](@site/static/img/widgets/warnings_hazard.png)  ![Uyarı tehlike ABD widget'ları](@site/static/img/widgets/warnings_hazard_us.png) |
 | *<Translate android="true" ids="traffic_warning_payment"/>* | Bu uyarı, ileride ücretli bir yol için gişe olduğunu gösterir.   ![Uyarı gişe widget'ları](@site/static/img/widgets/ex_toll_booth.png) | ![Uyarı hız limiti widget'ları](@site/static/img/widgets/warnings_limit.png) |
 
 
@@ -433,8 +434,6 @@ Uyarı türleri, **<Translate android="true" ids="driving_region"/>**'a bağlı 
 Sokak adı widget'ı, düz bir okla **mevcut sokak adını** veya yapılacak manevrayla **bir sonraki sokak adını** gösterir. Sokak adı genellikle bir otoyol kalkanı, bir [ad](https://wiki.openstreetmap.org/wiki/Key:name), bir [ref](https://wiki.openstreetmap.org/wiki/Key:ref), bir [uluslararası ref](https://wiki.openstreetmap.org/wiki/Key:int_ref) ve bir [hedef](https://wiki.openstreetmap.org/wiki/Key:destination) içerir. 
 
 Widget **Ayarları**'nda her zaman **mevcut sokak adını** görüntülemeyi seçebilir ve bunu [**Sonraki dönüş**](#next-turn) widget'ı ile kullanabilirsiniz. **Sonraki dönüş bilgilerini** etkinleştirirseniz, mevcut sokak adı ile bir sonraki sokak adı arasında geçiş, manevrayı gerçekleştirmek istediğiniz yere yaklaştığınızda (~20 saniye) gerçekleşir, tıpkı sesli komut [X m sonra dön](../../technical/algorithms/voice-prompt-triggering.md#trigger-table) gibi.
-
-- Bir cadde veya otoyol boyunca sürerken, widget mevcut caddenin (yolun) adını veya tanımını mavi bir okla gösterir.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

@@ -110,7 +110,7 @@ Navigasyon için, seçilen iz birden fazla segment veya izden oluşuyorsa, belir
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_navigation,shared_string_settings,follow_track"/>*
+Şuraya gidin: *<Translate ios="true" ids="shared_string_navigation,shared_string_settings,follow_track"/>*
 
 
 ![Rota ile Navigasyon ekranı iOS](@site/static/img/navigation/gpx/follow_the_track_4-1_ios.png)

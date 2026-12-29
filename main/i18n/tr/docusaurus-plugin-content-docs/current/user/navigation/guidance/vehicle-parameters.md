@@ -1,5 +1,5 @@
 ---
-source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
+source-hash: a69cc08b99dc5935c08ddf5bd346ccab023569d739e32c7b3c65e03f28947187
 sidebar_position: 4
 title: Araç parametreleri
 ---
@@ -22,7 +22,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
 ![Navigasyon Ayarları Android](@site/static/img/navigation/vehicle-parameters_andr.webp)
 
@@ -30,7 +30,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
 ![Navigasyon Ayarları Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_ios.png)
 
@@ -54,7 +54,7 @@ OsmAnd uygulamasındaki parametreleri doğru bir şekilde ayarlamak, bir rotada 
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
 ![Navigasyon Ayarları Android](@site/static/img/navigation/navigation_settings_sizes2_andr.png)
 
@@ -62,7 +62,7 @@ OsmAnd uygulamasındaki parametreleri doğru bir şekilde ayarlamak, bir rotada 
 
 <TabItem value="ios" label="iOS">
 
-Şuraya git: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
+Şuraya gidin: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
 ![Navigasyon Ayarları Android](@site/static/img/navigation/navigation_settings_sizes2_ios.png)
 
@@ -179,7 +179,7 @@ Mevcut yedi yakıt tipi: ***Benzin, Dizel, LPG, CNG, Elektrik, Hibrit*** ve ***E
 
 <TabItem value="android" label="Android">
 
-Şuraya git: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,vehicle_parameters,travel_speed"/>*
+Şuraya gidin: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,vehicle_parameters,travel_speed"/>*
 
 ![Seyahat hızı Android](@site/static/img/navigation/navigation_settings_travel_speed_andr.webp)
 
@@ -227,7 +227,7 @@ Bazı navigasyon türleri için minimum ve maksimum izin verilen hız ayarlanabi
 
 *Tahmini varış zamanı* ayarları, OsmAnd'ın navigasyon sırasında varış zamanını nasıl hesaplayacağını belirler.
 
-- **Hızıma uyum sağla** — varsayılan olarak kapalıdır. Ayar kapalıyken varış zamanı, rotadaki her yoldaki beklenen hızdan hesaplanır. Açıkken OsmAnd, kalan mesafeyi seçilen *Aralık* boyunca ortalama hızınıza böler. Yalnızca navigasyon sırasındaki hareket sayılır, duraklamalar atlanır. Navigasyon başladıktan hemen sonra, tüm *Aralık* boyunca hareket etmiş olana kadar varış zamanı, rota tahmini ile ortalama hızınızın birleşiminden hesaplanır.
+- **Hızıma uyum sağla** — varsayılan olarak kapalıdır. Ayar kapalıyken varış zamanı, rotadaki her yoldaki beklenen hızdan hesaplanır. Açıkken OsmAnd, kalan mesafeyi seçilen *Aralık* boyunca ortalama hızınıza böler. Yalnızca navigasyon sırasındaki hareket sayılır, duraklamalar atlanır. Navigasyon başladıktan hemen sonra, tüm *Aralık* boyunca veya 15 dakika boyunca (hangisi daha kısaysa) hareket etmiş olana kadar varış zamanı, rota tahmini ile ortalama hızınızın birleşiminden hesaplanır.
 - **Aralık** — ortalama hızınızın ölçüldüğü süre; 15 saniyeden 60 dakikaya kadardır. Varsayılan değer 15 dakikadır. Ayar, *Hızıma uyum sağla* açıkken kullanılabilir.
 
 Uyarlanmış varış zamanı, [*Varış süresi*](../../widgets/nav-widgets.md#time-to-destination) ve [*Ara noktaya kalan süre*](../../widgets/nav-widgets.md#time-to-intermediate) widget'larında, navigasyon bildiriminde ve [Android Auto](../auto-car.md)'da gösterilir. Bir sonraki dönüşe kalan süre ve sesli anonslar etkilenmez.

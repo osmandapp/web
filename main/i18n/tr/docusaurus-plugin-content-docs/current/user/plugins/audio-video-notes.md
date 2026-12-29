@@ -1,7 +1,7 @@
 ---
-source-hash: 2c0a6908a74d63cbb4449e258729df822d9ac3927942ad52a8271ce7c951c29c
-sidebar_position: 4
-title:  Sesli / Görüntülü Notlar
+source-hash: 18ab7cd88e1b301db254b1847eff3a240a537517c7ce80a1a3b0c3940f2efdf4
+sidebar_position: 7
+title:  Ortam
 ---
 
 import Tabs from '@theme/Tabs';
@@ -18,11 +18,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Genel Bakış {#overview}
 
-Ses ve video kayıtlarınız gelecekte faydalı olabilir, örneğin nerede olduğunuzun anıları gibi. [Yerlerim](../personal/myplaces.md) menüsünde mevcutturlar ve Sesli/Görüntülü Notlar eklentisi etkinleştirildiğinde görünürler.
+Ses ve video kayıtlarınız gelecekte faydalı olabilir, örneğin nerede olduğunuzun anıları gibi. [Yerlerim](../personal/myplaces.md) menüsünde mevcutturlar ve Ortam eklentisi etkinleştirildiğinde görünürler.
 
-Sesli/Görüntülü Notlar eklentisi, fotoğraf, video veya ses gibi çeşitli formatlarda kendi notlarınızı oluşturmanıza ve bunları coğrafi konumunuzla veya mevcut konumunuzla ilişkilendirmenize olanak tanıyarak OsmAnd'ın işlevselliğini genişletir. Kayıtları yalnızca eklenti açıkken, [Sesli/Görüntülü Notlar widget'ını](../widgets/info-widgets.md#audiovideo-notes-widget) ve/veya [harita bağlam menüsünü](../map/map-context-menu.md#-audiovideo-note) kullanarak yapabilirsiniz. Alınan veriler otomatik olarak [Yerlerim](../personal/myplaces.md) bölümüne kaydedilir ve buradan kolayca yönetilebilir ve paylaşılabilir.  
+Ortam eklentisi, fotoğraf, video veya ses gibi çeşitli formatlarda kendi notlarınızı oluşturmanıza ve bunları coğrafi konumunuzla veya mevcut konumunuzla ilişkilendirmenize olanak tanıyarak OsmAnd'ın işlevselliğini genişletir. Kayıtları yalnızca eklenti açıkken, [Sesli/Görüntülü Notlar widget'ını](../widgets/info-widgets.md#audiovideo-notes-widget) ve/veya [harita bağlam menüsünü](../map/map-context-menu.md#-audiovideo-note) kullanarak yapabilirsiniz. Alınan veriler otomatik olarak Yerlerim'in [Ortam sekmesine](../personal/myplaces.md#media) kaydedilir ve buradan kolayca yönetilebilir ve paylaşılabilir.  
 
-Oluşturulan tüm sesli ve görüntülü notlar Kayıt katmanını oluşturur. Haritada etkinleştirildiğinde, kaydedilen verilerin görünümünü değiştirir ve kayıtları yönetmek için daha fazla ayar bulunur. Kayıt katmanında, sesli ve görüntülü notlar haritada POI olarak yerleştirilir ve böylece yalnızca cihaz sahibine görünen bir kullanıcı anlatısı oluşturulur.
+Oluşturulan tüm sesli ve görüntülü notlar Ortam katmanını oluşturur. Haritada etkinleştirildiğinde, kaydedilen verilerin görünümünü değiştirir ve kayıtları yönetmek için daha fazla ayar bulunur. Ortam katmanında, sesli ve görüntülü notlar haritada POI olarak yerleştirilir ve böylece yalnızca cihaz sahibine görünen bir kullanıcı anlatısı oluşturulur.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -37,9 +37,9 @@ Oluşturulan tüm sesli ve görüntülü notlar Kayıt katmanını oluşturur. H
 
 ## Gerekli Kurulum Parametreleri {#required-setup-parameters}
 
-Sesli/görüntülü notlar, Sesli/görüntülü notlar eklentisi ile sağlanır ve aşağıdaki kurulumu gerektirir:
+Sesli/görüntülü notlar, Ortam eklentisi ile sağlanır ve aşağıdaki kurulumu gerektirir:
 
-1. *Ana Menü*'nün Eklentiler bölümünde [Sesli/görüntülü notlar eklentisini](../plugins/index.md#enable--disable) etkinleştirin.  
+1. *Ana Menü*'nün Eklentiler bölümünde [Ortam eklentisini](../plugins/index.md#enable--disable) etkinleştirin.  
 2. En uygun kullanım için harita ekranına bir [widget](../widgets/info-widgets.md#audiovideo-notes-widget) ekleyin.
 3. Gerekirse, her profil için [kayıt ayarlarını](#plugin-settings) özelleştirin.  
 
@@ -50,9 +50,9 @@ Sesli/görüntülü notlar, Sesli/görüntülü notlar eklentisi ile sağlanır 
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,plugins_menu_group,audionotes_plugin_name,shared_string_settings"/>*  
+*<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_media,shared_string_settings"/>*  
 
-![Sesli video eklenti ayarları Fotoğraf Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.png)
+![Sesli video eklenti ayarları Fotoğraf Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.webp)
 
 </TabItem>
 
@@ -73,9 +73,9 @@ Her profil için *ses ve video kayıt seçeneklerini* yapılandırabilirsiniz.
 | **<Translate android="true" ids="multimedia_rec_split_title"/>** | Etkinleştirilirse, depolama boyutu limitine ulaşırsa eski video kayıtları otomatik olarak yeniden yazılır ve yeni video kayıtlarıyla değiştirilir.  |
 | **<Translate android="true" ids="rec_split_clip_length"/>** | Bu, kaydedilen video klipler için üst zaman sınırını belirler. 1 dakikadan 30 dakikaya kadar seçenekler mevcuttur.|
 | **<Translate android="true" ids="rec_split_storage_size"/>** | Bu, kaydedilen video için ayrılan depolama boyutunu belirler. 1024 MB'tan 62 GB'a kadar seçenekler mevcuttur. Belirli bir seçenek aralığı ve varsayılan seçenek, belirli bir cihazın parametreleriyle belirlenir. Bir sistem mesajı, depolama boyutunun belirlenen sınıra ulaştığını size hatırlatacaktır. |
-| **<Translate android="true" ids="notes"/>** | Bu seçenek sizi [Yerlerim'deki Sesli/görüntülü notlara](../personal/myplaces.md) yönlendirir - uygulamada şimdiye kadar yapılmış tüm Sesli/görüntülü notların merkezi depolama alanı. |
-| **<Translate android="true" ids="reset_plugin_to_default"/>** | Tüm A/V notları ayarları için varsayılan değerleri belirleyebilirsiniz.  |
-| **<Translate android="true" ids="copy_from_other_profile"/>** | Sesli/görüntülü not kayıt yapılandırmasını kopyalamak ve mevcut profil için ayarlamak üzere bir profil seçmek için bir iletişim kutusu açar. |
+| **<Translate android="true" ids="shared_string_media"/>** | Uygulamadaki tüm fotoğraf, video ve sesli notların merkezi depolama alanı olan Yerlerim'deki [Ortam sekmesini](../personal/myplaces.md#media) açar. |
+| **<Translate android="true" ids="reset_plugin_to_default"/>** | Tüm Ortam eklentisi ayarları için varsayılan değerleri belirleyebilirsiniz.  |
+| **<Translate android="true" ids="copy_from_other_profile"/>** | Ortam eklentisi ayarlarını kopyalamak ve mevcut profil için ayarlamak üzere bir profil seçmek için bir iletişim kutusu açar. |
 
 
 ## Tek Bir Not Oluşturma {#create-a-single-note}
@@ -147,8 +147,8 @@ Haritada seçilen bir noktaya bağlı bir not oluşturmak için noktanın [Bağl
 
 Kaydı, Bağlam menüsü veya widget kaydı başlatmış olsun, <Translate android="true" ids="map_widget_av_notes"/> widget'ına dokunarak durdurmak mümkündür. *Bir fotoğraf notu* için kamera işlevselliği belirir ve bir fotoğraf çekebilir, sonucu görüntüleyebilir, kabul edip kaydedebilir veya yeni bir fotoğraf çekebilirsiniz.
 
-:::info note
-Otomatik olarak, tüm fotoğraf, ses ve video kayıtları şuraya kaydedilir: <Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/> sekmesi. Her not ayrıca **media** klasöründe bir favori olarak da kaydedilir. Bkz. [Favori Olarak A/V Notları](#av-notes-as-favorites).
+:::info Not
+Otomatik olarak, tüm fotoğraf, ses ve video kayıtları şuraya kaydedilir: <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/> sekmesi. Her not ayrıca **media** klasöründe bir favori olarak da kaydedilir. Bkz. [Favori Olarak Notlar](#notes-as-favorites).
 :::
 
 
@@ -171,15 +171,15 @@ Coğrafi bir yere bağlı bilgilerinizi, düşüncelerinizi, fikirlerinizi vb. a
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Sesli video eklentisi Yerlerim menüsü](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu.png)
+![Sesli video eklentisi Yerlerim menüsü](@site/static/img/personal/my_places_media_android.webp)
 
 </TabItem>
 
 </Tabs>
 
-[Yerlerim](../personal/myplaces.md), tüm notlarınız için merkezi bir depodur. Tüm notlarınızı sıralı bir listede görüntülemenize, belirli bir notu haritada göstermenize ve tüm not listenizi yönetmenize olanak tanır.
+[Yerlerim](../personal/myplaces.md), tüm notlarınız için merkezi bir depodur. Ortam sekmesi, tüm notlarınızı sıralı bir listede veya ızgarada görüntülemenize, belirli bir notu haritada göstermenize ve tüm not listenizi yönetmenize olanak tanır. Sekmenin tam açıklaması için [Yerlerim](../personal/myplaces.md#media) sayfasına bakın.
 
 
 ### Haritada Göster {#show-on-the-map}
@@ -194,7 +194,7 @@ Coğrafi bir yere bağlı bilgilerinizi, düşüncelerinizi, fikirlerinizi vb. a
 
 </Tabs>
 
-Haritada belirli bir notu göstermek için Yerlerim'deki notlar listesini kullanın, ihtiyacınız olanı bulun ve üzerine dokunun. Sonuç olarak, harita belirir, notun konumunu vurgular ve Bağlam menüsünü açar. Bağlam menüsündeki seçenekleri seçerek notla çalışmak mümkündür.
+Haritada belirli bir notu göstermek için onu Yerlerim'in Ortam sekmesinde bulun, yanındaki **⋮** simgesine dokunun ve **<Translate android="true" ids="shared_string_show_on_map"/>** seçeneğini belirleyin. Sonuç olarak, harita belirir, notun konumunu vurgular ve Bağlam menüsünü açar. Bağlam menüsündeki seçenekleri seçerek notla çalışmak mümkündür.
 
 
 ### Oynat {#play}
@@ -203,17 +203,16 @@ Haritada belirli bir notu göstermek için Yerlerim'deki notlar listesini kullan
 
 <TabItem value="android" label="Android">
 
-![Sesli video eklentisi Bağlam menüsü](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png)  
-![Sesli video eklentisi Yerlerim menüsü eylemleri](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Sesli video eklentisi Bağlam menüsü](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png) ![Sesli video eklentisi Yerlerim menüsü eylemleri](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Bir notu oynatmak için, not için açılan [Bağlam menüsündeki](../map/map-context-menu#overview) ilgili seçeneği kullanın:
+Bir notu oynatmak için aşağıdaki seçeneklerden birini kullanın:
 
-- haritada;
-- Yerlerim'de.
+- haritadaki notun [Bağlam menüsündeki](../map/map-context-menu#overview) **<Translate android="true" ids="recording_context_menu_play"/>** seçeneği;
+- Yerlerim'in Ortam sekmesinde nota dokunun. Not, tam ekran görüntüleyicide açılır ve oynatılmaya başlar.
 
 [Ayrıntılar](../map/map-context-menu#details) bölümü, enlem ve boylam, notun tarihi ve saati ve fotoğraflar gibi notlar hakkında daha fazla veri sağlar.
 
@@ -224,19 +223,21 @@ Bir notu oynatmak için, not için açılan [Bağlam menüsündeki](../map/map-c
 
 <TabItem value="android" label="Android">
 
-![Sesli video eklentisi Yerlerim menüsü eylemleri](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Sesli video eklentisi Yerlerim menüsü eylemleri](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Yerlerim'de bir notu yönetmek için listedeki notun dikey üç noktasına dokunun, mevcut seçenekler aşağıdaki gibi görünür:
+Yerlerim'in Ortam sekmesinde bir notu yönetmek için listede notun yanındaki **⋮** simgesine dokunun, mevcut seçenekler aşağıdaki gibi görünür:
 
-- **<Translate android="true" ids="recording_context_menu_play"/>** / **<Translate android="true" ids="watch"/>**. Seçilen videoyu açın ve görüntüleyin veya sesli notu oynatın.
+- **<Translate android="true" ids="shared_string_view"/>**. Notu tam ekran görüntüleyicide açar. Ses oynatılmaya başlar.
 - **<Translate android="true" ids="shared_string_share"/>**. Seçilen notu çeşitli platformlar aracılığıyla başkalarıyla kolayca paylaşın.
 - **<Translate android="true" ids="shared_string_show_on_map"/>**. Notun haritadaki tam konumunu ve Bağlam menüsünü gösterir.
-- **<Translate android="true" ids="shared_string_rename"/>**. Daha kolay tanımlama için notun adını değiştirin.
-- **<Translate android="true" ids="shared_string_delete"/>**. Notları uygulamadan kalıcı olarak kaldırır.
+- **<Translate android="true" ids="shared_string_rename"/>**. Daha kolay tanımlama için notun adını değiştirin. Yeni ad, dosya adının otomatik oluşturulan kısmının önüne eklenir; böylece not tarihini, saatini ve konumunu korur.
+- **<Translate android="true" ids="shared_string_delete"/>**. Notları cihazdan kalıcı olarak kaldırır.
+
+Menünün tüm seçenekleri için [Yerlerim](../personal/myplaces.md#media) sayfasına bakın.
 
 
 ## Kayıt Widget'ı {#recording-widget}
@@ -245,7 +246,7 @@ Yerlerim'de bir notu yönetmek için listedeki notun dikey üç noktasına dokun
 
 <TabItem value="android" label="Android">
 
-![Widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![Widget](@site/static/img/plugins/audio-video-notes/widget.png)  
+![Widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![Widget](@site/static/img/plugins/audio-video-notes/widget.webp)  
 
 </TabItem>
 
@@ -292,33 +293,13 @@ Bir kayıt dış giriş cihazı aracılığıyla durdurulduğunda, Bağlam menü
 
 <TabItem value="android" label="Android">
 
-![Sesli video eklentisi Yerlerim menüsü Üç eylem](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.png)
+![Sesli video eklentisi Yerlerim menüsü Üç eylem](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Alt çubuktaki seçenekler, [Yerlerim](../personal/myplaces.md#audiovideo-notes) menüsündeki notlar listesini yönetmek için kullanılabilir.
-
-
-### GPX Yol Noktaları ile Paylaş {#share-with-gpx-waypoints}
-
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
-
-![Paylaş](@site/static/img/plugins/audio-video-notes/my_places_a-v_share_gpx.png)
-
-</TabItem>
-
-</Tabs>
-
-[Yerlerim](../personal/myplaces.md#audiovideo-notes) ekranında alt menü düğmesine tıklayarak, seçilen notları yol noktaları olarak içeren [GPX](../plugins/audio-video-notes.md#waypoints-created-from-notes) dahil tüm Notları paylaşabilirsiniz. Belirli notları seçmek için her notun yanında bir onay kutusu görünecektir. Notların üzerinde iki onay kutusu vardır: *Tarihe göre A/V notları* ve *Konumlar* onay kutusu. *Konumlar* onay kutusu, koordinatlar ve verilerle ayrı bir GPX dosyası eklemenizi sağlar.  
-
-Her not, oluşturulduğu zamanı, veri miktarını ve bir kayıt ise kayıt zamanını ve konum verilerini içerir, GPX verileri ekleyebilirsiniz.  
-Desteklenen dosya formatları: ses - **3gp**, video - **mp4**, fotoğraf -**jpg**.
+[Yerlerim](../personal/myplaces.md#media) içindeki Ortam sekmesinde birden çok notu aynı anda yönetmek için seçim moduna girmek üzere bir nota uzun dokunun. Notları seçin veya **<Translate android="true" ids="shared_string_select_all"/>** öğesine dokunun, ardından **⋮** simgesine dokunup **<Translate android="true" ids="shared_string_share"/>** veya **<Translate android="true" ids="shared_string_delete"/>** seçeneğini belirleyin.
 
 
 ### Tümünü Haritada Göster {#show-all-on-the-map}
@@ -327,9 +308,9 @@ Desteklenen dosya formatları: ses - **3gp**, video - **mp4**, fotoğraf -**jpg*
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+*<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
-![Notları haritada göster](@site/static/img/plugins/audio-video-notes/recording_layer.png)
+![Notları haritada göster](@site/static/img/plugins/audio-video-notes/media_layer.webp)
 
 </TabItem>
 
@@ -337,14 +318,14 @@ Desteklenen dosya formatları: ses - **3gp**, video - **mp4**, fotoğraf -**jpg*
 
 Haritada görüntülenen notlar, işaretleri nerede gördüğünüzü, hangi kapıyı açmanız gerektiğini, çıkışın nerede olduğunu, en uygun yolu ve daha fazlasını anlatan hikayenizi anlatabilir. Notları [birer birer](#show-on-the-map) veya hepsini aynı anda gösterebilirsiniz.
 
-Tüm notları göstermek veya gizlemek için [Kayıt](../map/point-layers-on-map#-audio--video-points-android) harita katmanını kullanın. [Haritayı Yapılandır](../map/configure-map-menu) menüsünde açarsanız, Kayıt katmanı tüm notları haritada gösterir.
+Tüm notları göstermek veya gizlemek için [Ortam](../map/point-layers-on-map#-media-points-android) harita katmanını kullanın. [Haritayı Yapılandır](../map/configure-map-menu) menüsünde açarsanız, Ortam katmanı tüm notları haritada gösterir.
 
-![Haritada not yok](@site/static/img/plugins/audio-video-notes/no_notes_on_map.png) ![Notlar haritada](@site/static/img/plugins/audio-video-notes/notes_on_map.png)
+![Haritada not yok](@site/static/img/plugins/audio-video-notes/no_notes_on_map.webp) ![Notlar haritada](@site/static/img/plugins/audio-video-notes/notes_on_map.webp)
 
 
-## Favori Olarak A/V Notları {#av-notes-as-favorites}
+## Favori Olarak Notlar {#notes-as-favorites}
 
-Ses, video ve fotoğraf notları Sık Kullanılanlar ile ilişkilendirilir. Her notun, *Yerlerim → Sık Kullanılanlar* içindeki **media** klasöründe, notun konumuna yerleştirilmiş ve not türü ile oluşturulma zamanına göre adlandırılmış (örneğin *Fotoğraf 1 Eki 2026 09:45*) karşılık gelen bir favori noktası vardır. Not dosyası bu favoriye eklenir ve onun [Medya kartında](../personal/favorites.md#media) görünür. Notun kendisi de *A/V notları* sekmesinde kullanılabilir olmaya devam eder.
+Ses, video ve fotoğraf notları Sık Kullanılanlar ile ilişkilendirilir. Her notun, *Yerlerim → Sık Kullanılanlar* içindeki **media** klasöründe, notun konumuna yerleştirilmiş ve not türü ile oluşturulma zamanına göre adlandırılmış (örneğin *Fotoğraf 1 Eki 2026 09:45*) karşılık gelen bir favori noktası vardır. Not dosyası bu favoriye eklenir ve onun [Medya kartında](../personal/favorites.md#media) görünür. Notun kendisi de [Ortam](../personal/myplaces.md#media) sekmesinde kullanılabilir olmaya devam eder.
 
 - OsmAnd daha önceki bir sürümden 5.4 sürümüne güncellendiğinde, mevcut her not için otomatik olarak bir favori oluşturulur.
 - Widget veya harita bağlam menüsüyle kaydedilen yeni notlar **media** klasörüne otomatik olarak eklenir.
@@ -356,8 +337,7 @@ Ses, video ve fotoğraf notları Sık Kullanılanlar ile ilişkilendirilir. Her 
 
 <TabItem value="android" label="Android">
 
-![Haritada notlar ve yol noktaları](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png)  
-![İzdeki yol noktaları](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
+![Haritada notlar ve yol noktaları](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png) ![İzdeki yol noktaları](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
 
 </TabItem>
 
@@ -395,7 +375,7 @@ Bir yol noktası oluşturmanın iki yolu vardır: otomatik ve manuel.
     - Bir yol noktası eklemek istediğiniz izi seçin.
     - *<Translate android="true" ids="quick_action_add_gpx"/>* iletişim kutusu açılır ve yol noktasına ad, simge, renk ve diğer bazı özellikleri ayarlamanıza olanak tanır. Tamamlandığında, **Kaydet**'e dokunun.
 
-:::info note
+:::info Not
 Manuel olarak oluşturulan her yol noktası için adlar belirleyebilirsiniz.
 :::
 
@@ -404,18 +384,18 @@ Manuel olarak oluşturulan her yol noktası için adlar belirleyebilirsiniz.
 
 - Bir yol noktası, haritada bir yol noktası olarak ve [belirli bir iz'in yol noktaları](../map/tracks/track-context-menu.md#points--waypoints) listesinde görüntülenebilir. Yol noktasını silmek, ilgili ses/video/fotoğraf notunu silmez.
 
-- Bir ses, video veya fotoğraf notu, haritada ve [Yerlerim'deki](../plugins/audio-video-notes#view-in-my-places) A/V notları listesinde görüntülenebilir. Ses, video veya fotoğraf notunu silmek, ilgili yol noktasını silmez.
+- Bir ses, video veya fotoğraf notu, haritada ve Yerlerim'deki [Ortam sekmesinde](../personal/myplaces.md#media) görüntülenebilir. Ses, video veya fotoğraf notunu silmek, ilgili yol noktasını silmez.
 
 - Haritada, bir yol noktası ve bir ses, video veya fotoğraf notu haritada görünebilir veya görünmeyebilir. Bu, profil için hangi katmanın şu anda açık olduğuna göre belirlenir.
 
-- Ne İzler ne de Kayıt katmanı açık olmadığında, hem yol noktaları hem de notlar Yerlerim'de dokunularak gösterilebilir. Bu durumda, harita dokunulan notun konumlarını veya sırasıyla dokunulan iz'in tüm yol noktalarının konumlarını gösterir.
+- Ne İzler ne de Ortam katmanı açık olmadığında, hem yol noktaları hem de notlar Yerlerim'de dokunularak gösterilebilir. Bu durumda, harita dokunulan notun konumlarını veya sırasıyla dokunulan iz'in tüm yol noktalarının konumlarını gösterir.
 
 | Görünür | Katman açık |
 | --- | --- |
 | Yalnızca yol noktaları | İzler katmanı |
-| Yol noktaları ve notlar | İzler ve Kayıt katmanı |
-| Yalnızca notlar | Kayıt katmanı |
-| Hiçbiri | Ne İzler ne de Kayıt katmanı. |
+| Yol noktaları ve notlar | İzler ve Ortam katmanı |
+| Yalnızca notlar | Ortam katmanı |
+| Hiçbiri | Ne İzler ne de Ortam katmanı. |
 
 
 ### Yol Noktaları İçeren GPX Dosyası {#gpx-file-with-waypoints}
@@ -429,7 +409,7 @@ Bir ses/video/fotoğraf notundan bir yol noktası ile eklenen iz'in GPX dosyası
 
 ### Dosya Adı Ayrıntıları {#file-name-details}
 
-<Translate android="true" ids="audionotes_plugin_name"/> eklentisi, ses, video ve fotoğraf dosyalarını `Type_YYYY-MM-DD_HH-mm-ss_location.ext` kalıbıyla adlandırır, örneğin `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. `location` kısmı, notun enlem ve boylamını içerir ve [Kısa bağlantı](https://wiki.openstreetmap.org/wiki/Shortlink) belirtimine göre kodlanmıştır.
+<Translate android="true" ids="shared_string_media"/> eklentisi, ses, video ve fotoğraf dosyalarını `Type_YYYY-MM-DD_HH-mm-ss_location.ext` kalıbıyla adlandırır, örneğin `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. `location` kısmı, notun enlem ve boylamını içerir ve [Kısa bağlantı](https://wiki.openstreetmap.org/wiki/Shortlink) belirtimine göre kodlanmıştır.
 
 
 ### JOSM'ye Aktar {#export-to-josm}

@@ -1,5 +1,5 @@
 ---
-source-hash: 67e24e2d76639e1ba3e1dbe3fc8cff417ee3ff06770c41d09f400cac219c9cdf
+source-hash: 49218729ce88664e35e76195c919dbc5fc8f3c67e025fbb2cf049843c2190bc8
 sidebar_position: 10
 sidebar_label:  Arama
 title: Web Sitesinde Arama
@@ -64,7 +64,8 @@ Sonuç listesine dönmek için *Geri*'ye tıklayın. Menüyü kapatmak için *Ka
 - **Ad ve simge** — POI adını ve simgesini gösterir.
 - **Mesafe ve yön** — POI'ye olan mesafe ve yönü gösterir.
 - **Konum** — POI koordinatlarını görüntüler.
-- **Açılış saatleri** — [OSM verilerinden](https://wiki.openstreetmap.org/wiki/Key:opening_hours) ayrıştırılmış açılış saatlerini gösterir. Mevcut durum, mevcut zamana göre dinamik olarak görüntülenir (örneğin, *Şimdi açık*, *Kapalı* veya *10:00'de açılır*), ve tam program aşağıda gösterilir.
+- **Açılış saatleri** — [OSM verilerinden](https://wiki.openstreetmap.org/wiki/Key:opening_hours) ayrıştırılmış açılış saatlerini gösterir. Mevcut durum ve tüm saatler, tarayıcınızın saat diliminden bağımsız olarak yerin yerel saatine göre gösterilir. Durum, POI Bağlam Menüsü'nü her açtığınızda güncellenir (örneğin, `Open until 19:00`, `Opens at 14:00` veya `Opens tomorrow at 08:30`) ve tam program aşağıda gösterilir.
+- **Noel: açılış saatleri** — Noel pazarı gibi bir Noel etkinliğinin açılış saatlerini, sonraki satırda etkinlik dönemiyle birlikte gösterir. Saatler tam olarak tanınamazsa, [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:xmas:opening_hours) içinde saklandığı gibi gösterilir. Bu saatler yerin açık veya kapalı durumunu etkilemez.
 - **Açıklama** — Mevcut olduğunda POI hakkında ek bilgi sağlar (örneğin, Wikipedia'dan).
 - **Çevrimiçi fotoğraflar** — Mevcut olduğunda POI ile ilgili Wikimedia fotoğraflarını gösterir. Fotoğraf Galerisini açmak için Tamamını göster'i seçin. Bir fotoğrafı galeride açmak için seçin (Fotoğrafı Aç modu).
 - **Nesne verileri** — Ek POI bilgileri, OSM etiketleri ve diğer ayrıntılar gibi bağlantılar, sosyal bağlantılar, Wikipedia ve Wikivoyage bağlantıları, açıklamalar ve yazıtlar (mevcut olduğunda) içerir.

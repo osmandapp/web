@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title: Rotalar
 sidebar_position: 11
 ---
@@ -131,6 +131,35 @@ Ayrıca *İz sekmesini* açıp *Yükseklik görünümüne* geçerek rotanın tam
 
 **Not:** Yükselti verileri otomatik olarak oluşturulur ve mevcut verilere bağlı olarak biraz farklılık gösterebilir.
 
+### Süper Rotalar {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Haritada bir süper rotanın bölümü Android](@site/static/img/map/super_route_map_andr.webp) ![Süper rota bağlam menüsü Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Haritada bir süper rotanın bölümü iOS](@site/static/img/map/super_route_map_ios.webp) ![Süper rota bağlam menüsü iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+*EuroVelo 11* veya *Tatranská magistrála* gibi bazı uzun rotalar süper rotalardır: birkaç ayrı rotadan oluşurlar. Bir süper rotanın kendine ait bir izi yoktur, bu nedenle iz görünümü yerine normal bir [harita bağlam menüsü](../../map/map-context-menu.md) olarak açılır.
+
+Bir süper rotanın veya bölümlerinden birinin bağlam menüsünde, aşağıdaki satırlar rotaları birbirine bağlar:
+
+- **<Translate android="true" ids="route_members"/>**. Süper rotayı oluşturan bölümler. Her bölüm, açılan noktadan kendisine olan mesafeyi gösterir.
+- **<Translate android="true" ids="route_part_of"/>**. Seçilen rotanın ait olduğu süper rota.
+- **<Translate android="true" ids="multipoligon_related"/>**. Seçilen rotayla bağlantılı diğer rotalar.
+
+Bir bölümü, diğer rotalarla aynı [rota bilgisi](#route-info-and-elevation) ve eylemlerle bir iz olarak açmak için ona dokunun. Bir bölümün harita verilerinde izi yoksa, bunun yerine normal bağlam menüsü açılır.
+
+
 ### İz Olarak Kaydet {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -202,6 +231,8 @@ Rotaların açık veya kapalı olmasını [Hızlı Eylem](../../widgets/quick-ac
 Aramak için *<Translate android="true" ids="search_button"/>* menüsüne veya *<Translate android="true" ids="search_button,search_categories"/>* bölümüne gidin ve etkinliğinizi girin.
 
 İstediğiniz rotaları bulmak için *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* bölümüne gidin. Rota arama sonuçları rota adını, etkinlik türünü, uzunluğu, konumu, yokuş yukarı/aşağı (Android'de) ve en yakın noktaya olan mesafeyi gösterir.
+
+Bir rotanın uzunluğunu gösteren sonuç, rota adını bir [süper rota](#super-routes) ile paylaşsa bile bu rotayı bir iz olarak açar.
 
 ### Rota Filtreleri {#routes-filters}
 

@@ -1,5 +1,5 @@
 ---
-source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
+source-hash: 510f93e06d6ab11973aa140ebc913985289cb17222d781b3246763be07d21bf9
 sidebar_position: 4
 title: Haritayı Yapılandır
 ---
@@ -23,7 +23,8 @@ import Translate from '@site/src/components/Translate.js';
 
 **Göster** bölümü:  
 
-![Haritayı yapılandır android](@site/static/img/map/configure_map_show1_new_andr.png)  ![Haritayı yapılandır android](@site/static/img/map/configure_map_show2_new_andr.png)  
+![Haritayı yapılandır android](@site/static/img/map/configure_map_show1_new_andr.png)  
+![Haritayı yapılandır android](@site/static/img/map/configure_map_show2_new_andr.webp)  
 
 **Topografya** bölümü:  
 
@@ -99,6 +100,7 @@ import Translate from '@site/src/components/Translate.js';
    - [Ulaşım](../map/vector-maps.md#transport) - toplu taşıma duraklarını gösterir.
    - [İzler](../map/tracks/index.md) - içe aktarılan, planlanan veya kaydedilen izleri harita üzerinde görüntüler.
    - [Sokak seviyesi görüntüleri](../plugins/mapillary.md#map-layer) - mevcut sokak seviyesi görüntüleri olan noktaları görüntüler.
+   - [Panoramax](../plugins/panoramax.md#map-layer) - Panoramax kaynaklı sokak seviyesi görüntülerini haritada görüntüler (yalnızca Android).
    - [Seyahat rehberleri](../plan-route/travel-guides.md) - harita üzerinde seyahat rehberlerini görüntüler.
    - [Popüler yerler](../map/popular_places.md) - Wikipedia makalelerine dayalı popüler yerleri vurgular ve haritada görüntüler.
    - [OSM düzenleme](../plugins/osm-editing.md#osm-editing-layer) - OpenStreetMap düzenlemelerini, notları ve haritalama ile ilgili yardımcı katmanları görüntüler.
