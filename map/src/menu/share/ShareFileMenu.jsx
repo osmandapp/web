@@ -54,8 +54,9 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
     const [userGroups, setUserGroups] = useState({});
     const [link, setLink] = useState(null);
     const [generatedUuid, setGeneratedUuid] = useState(null);
-    const [selectedShareType, setSelectedShareType] = useState(initialShareType());
     const [forcedUpdate, setForcedUpdate] = useState(false);
+
+    const selectedShareType = currentShareType();
 
     const userAccess = {
         [APPROVED_ACCESS_TYPE]: {
@@ -99,7 +100,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
 
     useEffect(() => {
         updateUserRequests(ctx).then();
-    }, [selectedAccessTab, selectedShareType]);
+    }, [selectedAccessTab, selectedShareType.key]);
 
     useEffect(() => {
         if (forcedUpdate) {
@@ -111,7 +112,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
         return null;
     }
 
-    function initialShareType() {
+    function currentShareType() {
         if (ctx.shareFile && !ctx.shareFile.sharedObj) {
             return shareTypes.private;
         }
@@ -184,11 +185,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
             </AppBar>
             <Box>
                 <ShareFileItem file={ctx.shareFile.mainFile} type={ctx.shareFile.mainFile.type} />
-                <ShareType
-                    selectedShareType={selectedShareType}
-                    setSelectedShareType={setSelectedShareType}
-                    shareTypes={shareTypes}
-                />
+                <ShareType selectedShareType={selectedShareType} shareTypes={shareTypes} />
                 <ThickDivider />
                 <Box>
                     <SubTitleMenu text={t('web:share_users')} />

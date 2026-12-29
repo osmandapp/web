@@ -100,7 +100,9 @@ async function sendFileRequests(fileId, ctx) {
     if (updatedFile) {
         ctx.setUpdatedRequestList((prev) => prev.filter((request) => !requests.includes(request)));
         ctx.setShareFile((prev) =>
-            prev?.sharedObj?.file?.id === updatedFile.id ? withSharedFile(prev, updatedFile) : prev
+            prev?.sharedObj?.file?.id === updatedFile.id
+                ? withSharedFile(prev, { ...updatedFile, publicAccess: prev.sharedObj.file.publicAccess })
+                : prev
         );
     } else {
         ctx.setUpdatedRequestList((prev) =>

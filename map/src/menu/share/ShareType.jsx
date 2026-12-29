@@ -9,7 +9,7 @@ import { useTranslation } from 'react-i18next';
 import AppContext from '../../context/AppContext';
 import { changeShareTypeFile } from '../../manager/ShareManager';
 
-export default function ShareType({ selectedShareType, setSelectedShareType, shareTypes }) {
+export default function ShareType({ selectedShareType, shareTypes }) {
     const ctx = useContext(AppContext);
     const { t } = useTranslation();
     const anchorEl = useRef(null);
@@ -19,11 +19,11 @@ export default function ShareType({ selectedShareType, setSelectedShareType, sha
 
     async function changeShareType(type) {
         setChanging(true);
-        const changed = await changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: type.key, ctx });
-        if (changed) {
-            setSelectedShareType(type);
+        try {
+            await changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: type.key, ctx });
+        } finally {
+            setChanging(false);
         }
-        setChanging(false);
     }
 
     return (
@@ -81,12 +81,13 @@ export default function ShareType({ selectedShareType, setSelectedShareType, sha
                                         id={`se-share-type-${item.name}`}
                                         key={item.key}
                                         onClick={() => {
+                                            setOpenShareTypesMenu(false);
+                                            if (item.key === selectedShareType.key) return;
                                             if (item.key === shareTypes.private.key) {
                                                 setOpenDeleteShareFileDialog(true);
                                             } else {
                                                 changeShareType(item).then();
                                             }
-                                            setOpenShareTypesMenu(false);
                                         }}
                                     >
                                         {item.name}
@@ -103,7 +104,8 @@ export default function ShareType({ selectedShareType, setSelectedShareType, sha
                     setDialogOpen={setOpenDeleteShareFileDialog}
                     currentType={selectedShareType.key}
                     shareTypes={shareTypes}
-                    setSelectedShareType={setSelectedShareType}
+                    changeShareType={changeShareType}
+                    changing={changing}
                 />
             )}
         </>
