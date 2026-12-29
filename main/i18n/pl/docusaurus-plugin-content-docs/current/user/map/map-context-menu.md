@@ -1,5 +1,5 @@
 ---
-source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
+source-hash: a6cd3dbcbd312d43d13d99d876349a26864ac70f12cc789f0364cfba67d67459
 sidebar_position: 3
 title: Menu kontekstowe mapy
 ---
@@ -152,7 +152,7 @@ Dodatkowo panel może zawierać [Szczegóły OpenStreetMap](https://wiki.openstr
 
 - [Strona internetowa](https://wiki.openstreetmap.org/wiki/Key:website)
 - [Numer telefonu](https://wiki.openstreetmap.org/wiki/Key:contact) — numery zawierające [kod kraju](https://wiki.openstreetmap.org/wiki/Key:phone) są podzielone na grupy cyfr, aby łatwiej je odczytać, na przykład `+33 6 12 34 56 78`. Podczas dzwonienia lub kopiowania numeru OsmAnd używa wartości zapisanej w [OpenStreetMap](https://www.openstreetmap.org/).
-- [Godziny otwarcia](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — wyświetlane w języku aplikacji, wraz z dniami tygodnia, miesiącami, świętami państwowymi i feriami szkolnymi. Dni, w których miejsce nie pracuje, są oznaczone jako *zamknięte*. Jeśli OpenStreetMap zawiera datę ostatniej weryfikacji godzin otwarcia ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), dotknij wiersza, aby go rozwinąć. *<Translate android="true" ids="poi_check_date"/>* jest wyświetlana pod godzinami w skróconym formacie daty języka aplikacji.
+- [Godziny otwarcia](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — wyświetlane w języku aplikacji, wraz z dniami tygodnia, miesiącami, świętami państwowymi i feriami szkolnymi. Dni, w których miejsce nie pracuje, są oznaczone jako *zamknięte*. Jeśli OpenStreetMap zawiera datę ostatniej weryfikacji godzin otwarcia ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), dotknij wiersza, aby go rozwinąć. *<Translate android="true" ids="poi_check_date"/>* jest wyświetlana pod godzinami w skróconym formacie daty języka aplikacji (Android) lub ustawień regionu urządzenia (iOS).
 - **<Translate android="true" ids="poi_xmas_opening_hours"/>** — godziny otwarcia wydarzenia bożonarodzeniowego, takiego jak jarmark bożonarodzeniowy, z okresem wydarzenia w następnym wierszu. Jeśli godzin nie można w pełni rozpoznać, są wyświetlane tak, jak zapisano w OpenStreetMap. Te godziny nie wpływają na status otwarcia lub zamknięcia miejsca.
 - [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — data ostatniej weryfikacji danych obiektu w OpenStreetMap.
 - [Opłata](https://wiki.openstreetmap.org/wiki/Key:fee)
@@ -185,7 +185,7 @@ Poza polami wymienionymi powyżej, OsmAnd może również wyświetlać dodatkowe
 
 Ta część zawiera fragment opisu z [artykułu Wikipedii](../plugins/wikipedia.md#wikipedia-article), opisu [Ulubionego](../personal/favorites.md) lub punktu trasy, dotykając możesz otworzyć pełny opis.
 
-Jeśli wybrane miejsce ma artykuł na Wikipedii, w tej sekcji wyświetlany jest krótki podgląd. Gdy pełny artykuł nie jest dostępny offline, pojawia się przycisk *Przeczytaj na Wikipedii*. Dotknięcie go otwiera okno dialogowe z opcjami w zależności od dostępu użytkownika: użytkownicy z zakupionym planem mogą pobrać regionalne dane Wikipedii lub otworzyć artykuł w przeglądarce, podczas gdy darmowi użytkownicy mogą otworzyć artykuł online lub przejść do ekranu oferującego dostęp offline.
+Jeśli wybrane miejsce ma artykuł na Wikipedii, w tej sekcji wyświetlany jest krótki podgląd. Gdy pełny artykuł nie jest dostępny offline, pojawia się przycisk *Przeczytaj na Wikipedii*. Dotknięcie go otwiera okno dialogowe z opcjami w zależności od dostępu użytkownika: użytkownicy z zakupionym planem mogą pobrać regionalne dane Wikipedii lub otworzyć artykuł w przeglądarce, podczas gdy darmowi użytkownicy mogą otworzyć artykuł online lub przejść do ekranu oferującego dostęp offline. Na Androidzie, jeśli miejsce ma również własny opis w OpenStreetMap, jest on wyświetlany pod artykułem z Wikipedii. Krótki opis jest wyświetlany w całości, a przycisk *<Translate android="true" ids="context_menu_read_full"/>* pojawia się tylko wtedy, gdy tekst się nie mieści. Przytrzymaj opis, aby skopiować jego tekst.
 
 
 ### Alternatywne nazwy {#alternative-names}
@@ -406,7 +406,7 @@ Link OpenStreetMap zapewnia bezpośredni link do obiektu OpenStreetMap, gdzie mo
 
 </Tabs>
 
-Gdy dotkniesz Popularnego Miejsca na mapie, sekcja **Zdjęcia online** w *menu kontekstowym POI* wyświetla podglądy obrazów pochodzących z [Wikipedii](https://www.wikipedia.org/) i [Wikimedia Commons](https://www.wikimedia.org/). Jeśli POI ma obraz [Mapillary](../plugins/mapillary.md) powiązany w OpenStreetMap (tag `mapillary`), ten obraz jest wyświetlany jako pierwszy w sekcji **Zdjęcia online**. Wtyczka Mapillary nie musi być włączona.
+Gdy dotkniesz Popularnego Miejsca na mapie, sekcja **Zdjęcia online** w *menu kontekstowym POI* wyświetla podglądy obrazów pochodzących z [Wikipedii](https://www.wikipedia.org/) i [Wikimedia Commons](https://www.wikimedia.org/). Jeśli POI ma obraz [Mapillary](../plugins/mapillary.md) powiązany w OpenStreetMap (tag `mapillary`), ten obraz jest wyświetlany jako pierwszy w sekcji **Zdjęcia online**. Wtyczka Mapillary nie musi być włączona. Na Androidzie jako następne, przed zdjęciami z Wikimedia, wyświetlane są zdjęcia powiązane za pomocą tagu [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax). [Wtyczka Panoramax](../plugins/panoramax.md) również nie musi być włączona.
 
 Dotknięcie zdjęcia otwiera widok **Galerii**, gdzie możesz:
 
@@ -443,10 +443,14 @@ Obrazy Mapillary pojawiają się jako ikony zdjęć z kierunkiem, wyrównane z d
 
 Możesz:
 
-- Użyć przycisku **Eksploruj**, aby otworzyć przeglądarkę Mapillary i przeglądać pobliskie zdjęcia na poziomie ulicy.
+- Użyć przycisku **Przeglądaj**, aby otworzyć przeglądarkę Mapillary i przeglądać pobliskie zdjęcia na poziomie ulicy.
 - Dotknąć przycisku **Dodaj zdjęcia**, aby dodać własne zdjęcia na platformę Mapillary.
 
 > *Dowiedz się więcej o tym, jak aktywować i używać tej funkcji w [przewodniku wtyczki Mapillary](../plugins/mapillary.md).*
+
+Na Androidzie możesz także przeglądać zdjęcia z poziomu ulicy z serwisu [Panoramax](https://panoramax.xyz/), platformy ze zdjęciami na otwartej licencji. Sekwencje zdjęć pojawiają się na mapie jako osobna warstwa, a stuknięcie punktu zdjęcia otwiera zdjęcie nad mapą.
+
+> *Dowiedz się więcej w [przewodniku wtyczki Panoramax](../plugins/panoramax.md).*
 
 
 ### * Notatka audio/wideo {#-audiovideo-note}
@@ -501,7 +505,7 @@ W menu kontekstowym znajdują się opcje **dodawania** lub **edycji** wybranego 
 
 - Aby **Dodać**, musisz wybrać punkt / obiekt, dotknąć ikony *Gwiazdki* (z podpisem Dodaj) i wprowadzić wszystkie niezbędne informacje.  
 
-- Aby **Edytować** informacje o ulubionym punkcie, musisz włączyć *Pokaż na mapie* (*Menu → Moje miejsca → Ulubione*), a następnie nacisnąć na niego, a w menu kontekstowym zamiast ikony *Gwiazdki* pojawi się ikona *Ołówca* (z podpisem Edytuj).
+- Aby **Edytować** informacje o ulubionym punkcie, musisz włączyć *Wyświetlanie na mapie* (*Menu → Moje miejsca → Ulubione*), a następnie nacisnąć na niego, a w menu kontekstowym zamiast ikony *Gwiazdki* pojawi się ikona *Ołówca* (z podpisem Edytuj).
 
 - [<Translate android="true" ids="add_edit_favorite"/>](../personal/myplaces.md) - dodaje wybrony punkt do listy ulubionych.
 
@@ -891,16 +895,16 @@ W przypadku korzystania z *trybu offline* do dodawania / edytowania POI lub uwag
 <InfoAndroidOnly />
 
 :::note
-Aby nagrywać notatki audio/wideo, włącz wtyczkę OsmAnd [**Notatki audio/wideo**](../plugins/audio-video-notes.md).
+Aby nagrywać notatki audio/wideo, włącz [**wtyczkę Media**](../plugins/audio-video-notes.md) w OsmAnd.
 :::
 
 ![Akcja Audio-Wideo Android](@site/static/img/map/action_av_note_android.png)
 
 Nagrywa lub robi notatkę multimedialną w wybranym punkcie na mapie.
 
-- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - tworzy [notatkę audio](../map/point-layers-on-map.md#-audio--video-points-android) w wybranym punkcie (tworzy nowy punkt na nakładce z ikoną audio).
-- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - tworzy [notatkę wideo](../map/point-layers-on-map.md#-audio--video-points-android) w wybranym punkcie (tworzy nowy punkt na nakładce z ikoną wideo).
-- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - tworzy [punkt ze zdjęciem](../map/point-layers-on-map.md#-audio--video-points-android) na mapie.
+- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - tworzy [notatkę audio](../map/point-layers-on-map.md#-media-points-android) w wybranym punkcie (tworzy nowy punkt na nakładce z ikoną audio).
+- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - tworzy [notatkę wideo](../map/point-layers-on-map.md#-media-points-android) w wybranym punkcie (tworzy nowy punkt na nakładce z ikoną wideo).
+- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - tworzy [punkt ze zdjęciem](../map/point-layers-on-map.md#-media-points-android) na mapie.
 
 
 ## Dostosuj {#customize}

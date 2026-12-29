@@ -1,5 +1,5 @@
 ---
-source-hash: e98c351cba570a3605d5821b0bfecb95cb14ab0ee196bea305605c28b70da756
+source-hash: 5f0c40dafc071f723cf3e409a25e2160e91c3a7a655a401e44f1a51a32852653
 sidebar_position: 7
 title:  Ulubione
 ---
@@ -92,7 +92,7 @@ Podczas dodawania punktu z danych OSM, odpowiednie informacje o POI są automaty
 - **Wizualna personalizacja** — Ikona, kolor, kształt mogą odpowiadać domyślnemu [wyglądowi grupy](#change-group-appearance) lub być dostosowane indywidualnie.
 - **Multimedia** (*tylko Android*) — Dołącz zdjęcia, filmy, nagrania audio lub obrazy z Galerii lub Plików.
 
-**UWAGA:** Jeśli warstwa Ulubione jest wyłączona w [Konfiguruj mapę](../map/configure-map-menu), dodanie nowego punktu ulubionego automatycznie włącza warstwę, aby nowo dodany ulubiony był widoczny na mapie.
+**UWAGA:** Jeśli warstwa Ulubione jest wyłączona w [Skonfiguruj mapę](../map/configure-map-menu), dodanie nowego punktu ulubionego automatycznie włącza warstwę, aby nowo dodany ulubiony był widoczny na mapie.
 
 
 ### Edytuj / Zastąp / Usuń {#edit--replace--delete}
@@ -171,9 +171,9 @@ Sekcja Multimedia umożliwia dołączanie zdjęć, filmów, nagrania audio i obr
 
 Po dołączeniu multimediów pojawiają się one w karcie Multimedia w menu kontekstowym ulubionego. Jeśli nie dołączono żadnych multimediów, karta pokazuje *Brak multimediów* oraz przycisk *Dodaj*. Ta sama karta Multimedia jest również dostępna dla [Punktów trasy](../map/tracks/track-context-menu.md#points--waypoints).
 
-Notatki audio, wideo i zdjęciowe utworzone za pomocą [wtyczki Notatki audio/wideo](../plugins/audio-video-notes.md) są również zapisywane jako ulubione z dołączonymi multimediami.
+Notatki audio, wideo i zdjęciowe utworzone za pomocą [wtyczki Media](../plugins/audio-video-notes.md) są również zapisywane jako ulubione z dołączonymi multimediami. Wszystkie multimedia dołączone do ulubionych są też dostępne na [karcie Media](../personal/myplaces.md#media) w Moich miejscach.
 
-Karta Multimedia wyświetla podglądy dołączonych elementów. Wyświetlane elementy są zgodne z wybranym porządkiem sortowania. Dotknij *Pokaż wszystko*, aby otworzyć pełną galerię. Galeria wyświetla wszystkie multimedia dołączone do wybranego ulubionego.
+Karta Multimedia wyświetla podglądy dołączonych elementów. Wyświetlane elementy są zgodne z wybranym porządkiem sortowania. Dotknij *Wyświetl wszystko*, aby otworzyć pełną galerię. Galeria wyświetla wszystkie multimedia dołączone do wybranego ulubionego.
 
 Dotknij dowolnego elementu, aby otworzyć go w widoku pełnoekranowym. Zdjęcia i filmy można przeglądać bezpośrednio, a nagrania audio zawierają elementy sterujące odtwarzaniem.
 
@@ -274,7 +274,7 @@ Dostępne akcje dla wybranych punktów ulubionych są następujące:
 
 - **Udostępnij** — Eksportuj wybrane punkty jako plik Favorites.gpx.
 - **Przenieś** — Przenieś wybrane punkty ulubione do innego folderu.
-- **Zmień wygląd** — Zmień wygląd wybranych punktów ulubionych.
+- **Zmień wygląd** — Zmień kolor, ikonę i kształt wybranych punktów ulubionych. Wybierz *<Translate ios="true" ids="shared_string_unchanged"/>*, aby zachować indywidualny styl każdego punktu.
 - **Dodaj do znaczników mapy** — Dodaj wybrane punkty do listy znaczników mapy.
 - **Dodaj do śladu** — Dodaj wybrane punkty do śladu.
 - **Dodaj do nawigacji** — Dodaj wybrane punkty do nawigacji.
@@ -282,7 +282,7 @@ Dostępne akcje dla wybranych punktów ulubionych są następujące:
 
 Dla wybronych folderów dostępne są te same akcje, z następującymi dodatkowymi opcjami:
 
-- **Pokaż na mapie** / **Ukryj na mapie** — Pokaż lub ukryj punkty ulubione z wybronych folderów na mapie.
+- **Wyświetlanie na mapie** / **Ukryj na mapie** — Pokaż lub ukryj punkty ulubione z wybronych folderów na mapie.
 - **Przypnij** / **Odepnij folder** — Przypnij lub odepnij wybrane foldery.
 
 </TabItem>
@@ -318,7 +318,7 @@ Na Androidzie użyj ***menu z trzema kropkami*** obok każdego folderu, aby zarz
 - **<Translate android="true" ids="shared_string_move"/>** — Przenieś wybrany folder, w tym wszystkie punkty ulubione i zagnieżdżone podfoldery, do innego folderu. Bieżący folder i jego podfoldery nie mogą zostać wybrane jako miejsce docelowe.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Usuń ze znaczników mapy** — Dodaj wszystkie punkty ulubione z folderu do *listy znaczników mapy* lub usuń je w razie potrzeby, aby ułatwić sobie odniesienie.
 - **<Translate android="true" ids="add_to_a_track"/>** — Dodaj wszystkie punkty ulubione z wybranego folderu do śladu. Otwiera to ekran wyboru śladu, w którym możesz wybrać lub utworzyć ślad.
-- **Dodaj do nawigacji** (*tylko iOS*) — Dodaj wszystkie punkty ulubione z wybranego folderu do nawigacji.
+- **<Translate android="true" ids="add_to_navigation"/>** — Dodaj do nawigacji wszystkie punkty ulubione z wybranego folderu, łącznie z podfolderami.
 - **<Translate android="true" ids="shared_string_delete"/>** — Trwale usuń wybrany folder ulubionych i wszystkie punkty w nim zawarte.
 
 ### Zmień wygląd grupy {#change-group-appearance}
@@ -352,8 +352,10 @@ Opcja **Zmień wygląd grupy** pozwala ustawić domyślny styl dla wszystkich ul
 Jeśli ulubione w folderze mają już różne ikony, kolory lub kształty, wyświetlany jest stan *Oryginalny*. Oznacza to, że każde ulubione zachowuje swój aktualny styl, chyba że wybierzesz nowy. Podczas zapisywania zostaniesz również poproszony o wybranie, jak zmiany powinny być zastosowane:
 
 - **Zastosuj tylko do nowych punktów** — Istniejące ulubione pozostają niezmienione; nowe ulubione odziedziczą domyślny wygląd.
-- **Zastosuj do istniejących punktów** — Zaktualizuj tylko ulubione już znajdujące się w folderze.
+- **<Translate android="true" ids="apply_to_existing"/>** (*tylko Android*) — Zaktualizuj tylko ulubione już znajdujące się w folderze.
 - **Zastosuj do wszystkich punktów** — Zastosuj nowy styl zarówno do istniejących, jak i przyszłych ulubionych.
+
+W systemie iOS, aby zaktualizować tylko ulubione już znajdujące się w folderze, stuknij *<Translate ios="true" ids="apply_to_existing"/>* na dole ekranu *<Translate ios="true" ids="default_appearance"/>*. Zmiany są stosowane natychmiast.
 
 Ta elastyczność pozwala na ujednolicenie wyglądu folderu lub zachowanie unikalnych personalizacji, jednocześnie ustawiając domyślne wartości dla nowych punktów.
 

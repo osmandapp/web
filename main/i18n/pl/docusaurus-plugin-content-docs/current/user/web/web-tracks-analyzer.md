@@ -23,7 +23,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Jak używać {#how-to-use}
 
-1. [Zaloguj się](./web-cloud.md#login) na swoje konto OsmAnd Pro w Web Map Portal. Twoje ślady muszą być zsynchronizowane z [OsmAnd Cloud](./web-cloud.md#cloud-sync).
+1. [Zaloguj się](./web-cloud.md#login) na swoje konto OsmAnd Pro w internetowym portalu map. Twoje ślady muszą być zsynchronizowane z [OsmAnd Cloud](./web-cloud.md#cloud-sync).
 2. Otwórz *Menu → Analizator śladów* (ikona wykresu z lupą).
 3. W panelu **Wybierz ślady** wybierz **Wszystkie ślady** lub tylko potrzebne foldery.
 4. Kliknij prawym przyciskiem myszy na mapie i wybierz **Punkt A**. Aby przeanalizować segment między dwoma punktami, ustaw także **Punkt B**.
@@ -35,7 +35,7 @@ Z jednym punktem analizator znajduje segmenty śladów przechodzące przez wybra
 
 
 ## Sortowanie i widoczne parametry {#sorting-and-visible-parameters}
-Po znalezieniu pasujących segmentów przez analyzer, wyniki są wyświetlane jako lista. Lista może być posortowana za pomocą opcji **Sortuj**, co zmienia sposób wyświetlania segmentów. Ponadto przycisk **Pola** otwiera panel Widocznych parametrów, gdzie możesz kontrolować, które parametry analizy są wyświetlane dla każdego segmentu. Możesz wyświetlić wszystkie dostępne parametry lub wybrać tylko te istotne dla Twojej analizy.
+Po znalezieniu pasujących segmentów przez analizator, wyniki są wyświetlane jako lista. Lista może być posortowana za pomocą opcji **Sortuj**, co zmienia sposób wyświetlania segmentów. Ponadto przycisk **Pola** otwiera panel Widocznych parametrów, gdzie możesz kontrolować, które parametry analizy są wyświetlane dla każdego segmentu. Możesz wyświetlić wszystkie dostępne parametry lub wybrać tylko te istotne dla Twojej analizy.
 
 Dostępne parametry obejmują:
 
@@ -54,7 +54,7 @@ Każdy pasujący segment jest wyświetlany w liście wyników po lewej stronie. 
 
 Każdy segment ma również menu z trzema kropkami (⋮) z następującymi akcjami:
 - Otwórz ślad — otwiera pełny ślad związany z wybranym segmentem.
-- Ukryj ślad / Pokaż ślad — kontroluje, czy ślad jest wyświetlany na mapie.
+- Ukryj ślad / Uczyń ślad widocznym — kontroluje, czy ślad jest wyświetlany na mapie.
 - Wyklucz — usuwa segment z aktualnych wyników analizy.
 
 ![Analizator śladów](@site/static/img/web/web_analyzer_menu.png)

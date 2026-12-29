@@ -1,5 +1,5 @@
 ---
-source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
+source-hash: dcc408166901d6767055a854ed1439657840a5f42648508a4f8eabf9e4f977f7
 sidebar_position: 4
 title:  Widżety nawigacyjne
 ---
@@ -332,7 +332,7 @@ Widżety *Wskazówki dotyczące trasy* zawierają informacje o:
 
 Widżet **Pasy ruchu** podświetla bieżący pas, gdy nawigacja jest aktywna, i wyświetla układ pasów dla rzeczywistej drogi, gdy nawigacja jest pasywna. Wskaznik odległości jest również wyświetlany poniżej schematu pasów, wskazujący, jak daleko pozostało do manewru, w którym stosuje się wskazówki dotyczące pasów. Ten widżet jest dostępny tylko dla paneli górnych i dolnych. Dane pochodzą z projektu [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:turn). Jeśli dane mapy nie określają kierunku dla każdego pasa, OsmAnd uzupełnia brakujące kierunki na podstawie układu skrzyżowania.
 
-Na Androidzie ustawienia widżetu zawierają opcję *Wyświetlaj na mniejszych skrzyżowaniach podczas jazdy prosto*, która jest domyślnie włączona. Dzięki tej opcji widżet pokazuje pasy na każdym skrzyżowaniu, które mijasz, jadąc prosto, nawet jeśli dla tego skrzyżowania nie ma komunikatu głosowego.
+Ustawienia widżetu zawierają opcję *Wyświetlaj na mniejszych skrzyżowaniach podczas jazdy prosto*, która jest domyślnie włączona. Dzięki tej opcji widżet pokazuje pasy na każdym skrzyżowaniu, które mijasz, jadąc prosto, nawet jeśli dla tego skrzyżowania nie ma komunikatu głosowego.
 
 
 ### Następny zakręt {#next-turn}
@@ -423,8 +423,9 @@ Typy alertów mają różny wygląd, który zależy od **<Translate android="tru
 | *<Translate android="true" ids="show_cameras"/>* | [Kamery egzekwowania przepisów ruchu drogowego](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) i [fotoradary](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera) rejestrują wykroczenia drogowe, w tym przekroczenie prędkości, przejeżdżanie na czerwonym świetle i inne rodzaje nielegalnych zachowań. <br />**UWAGA:** Alerty o fotoradarach są zabronione lub nielegalne w niektórych krajach. Aby całkowicie [usunąć fotoradary](../personal/global-settings.md#legal) z OsmAnd, przejdź do głównego *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  | ![Widżet alertu o fotoradarze](@site/static/img/widgets/warnings_speed_camera.png)   |
 | *<Translate android="true" ids="traffic_warning_stop"/>* | [Znak stopu](https://en.wikipedia.org/wiki/Stop_sign) to znak drogowy przeznaczony do powiadamiania kierowców, że muszą całkowicie się zatrzymać i upewnić się, że skrzyżowanie jest bezpiecznie wolne od pojazdów i pieszych przed kontynuowaniem jazdy za znakiem.  | ![Widżet alertu o znaku stop](@site/static/img/widgets/warnings_stop.png) |
 | *<Translate android="true" ids="show_railway_warnings"/>* |To ostrzeżenie oznacza, że przed tobą znajduje się [przejazd kolejowy](https://en.wikipedia.org/wiki/Crossbuck). | ![Widżet alertu o przejeździe kolejowym](@site/static/img/widgets/warnings_railways.png) ![Widżet alertu o przejeździe kolejowym (CA)](@site/static/img/widgets/warnings_railways_ca.png)  ![Widżet alertu o przejeździe kolejowym (USA)](@site/static/img/widgets/warnings_railways_us.png)  |
+| *<Translate android="true" ids="traffic_warning_tram"/>* | To ostrzeżenie oznacza, że przed tobą znajduje się [przejazd tramwajowy](https://wiki.openstreetmap.org/wiki/Tag:railway%3Dtram_level_crossing), na którym droga przecina tory tramwajowe. | ![Widżet alertu o przejeździe tramwajowym](@site/static/img/widgets/warnings_tram.webp) |
 | *<Translate android="true" ids="traffic_warning_border_control"/>* |To ostrzeżenie wskazuje, że przed tobą znajduje się kontrola graniczna.| ![Widżet alertu o kontroli granicznej](@site/static/img/widgets/warnings_border_control.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* | [Symbole zagrożenia lub symbole ostrzegawcze](https://en.wikipedia.org/wiki/Hazard_symbol) to rozpoznawalne symbole przeznaczone do ostrzegania o niebezpiecznych materiałach, miejscach lub obiektach, w tym prądach elektrycznych, truciznach i radioaktywności. | ![Widżet alertu o zagrożeniu](@site/static/img/widgets/warnings_hazard.png)  ![Widżet alertu o zagrożeniu (USA)](@site/static/img/widgets/warnings_hazard_us.png) |
+| *<Translate android="true" ids="traffic_warning_hazard"/>* | [Symbole zagrożenia lub symbole ostrzegawcze](https://en.wikipedia.org/wiki/Hazard_symbol) to rozpoznawalne symbole przeznaczone do ostrzegania o niebezpiecznych materiałach, miejscach lub obiektach, w tym prądach elektrycznych, truciznach i radioaktywności. | ![Widżet alertu o zagrożeniu](@site/static/img/widgets/warnings_hazard.png)  ![Widżet alertu o zagrożeniu (USA)](@site/static/img/widgets/warnings_hazard_us.png) |
 | *<Translate android="true" ids="traffic_warning_payment"/>* | To ostrzeżenie wskazuje, że przed tobą znajduje się punkt poboru opłat za płatną drogę.   ![Widżet alertu o punkcie poboru opłat](@site/static/img/widgets/ex_toll_booth.png) | ![Widżet alertu o ograniczeniu prędkości](@site/static/img/widgets/warnings_limit.png) |
 
 
@@ -433,8 +434,6 @@ Typy alertów mają różny wygląd, który zależy od **<Translate android="tru
 Widżet Nazwa ulicy pokazuje **nazwę bieżącej ulicy** z prostą strzałką lub **nazwę następnej ulicy** z manewrem do wykonania. Nazwa ulicy zwykle składa się z tarczy drogowej, [nazwy](https://wiki.openstreetmap.org/wiki/Key:name), [ref](https://wiki.openstreetmap.org/wiki/Key:ref), [międzynarodowego ref](https://wiki.openstreetmap.org/wiki/Key:int_ref) i [kierunku](https://wiki.openstreetmap.org/wiki/Key:destination). 
 
 W **Ustawieniach** widżetu możesz wybrać, aby zawsze wyświetlać **nazwę bieżącej ulicy** i używać jej z widżetem [**Następny zakręt**](#next-turn). **Informacje o następnym zakręcie** są domyślnie WYŁĄCZONE. Jeśli włączysz tę opcję, przełączanie między nazwą bieżącej ulicy a nazwą następnej ulicy nastąpi, gdy zbliżysz się do miejsca, w którym chcesz wykonać manewr (~20 sekund), podobnie jak w przypadku komunikatu głosowego [Skręć za X m](../../technical/algorithms/voice-prompt-triggering.md#trigger-table).
-
-- Podczas jazdy ulicą lub autostradą widżet pokazuje nazwę lub oznaczenie bieżącej ulicy (drogi) z niebieską strzałką.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

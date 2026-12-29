@@ -57,7 +57,7 @@ Atrybuty renderowania mogą mieć osadzoną strukturę z dodatkowymi selektorami
 
 ### Atrybuty specjalne {#special-attributes}
 
-Atrybuty specjalne to `<renderingAttribute>`, które nie są używane przez selektory, ale bezpośrednio przez kod do zapytania o konkretną funkcję, która jest rysowana w aplikacji, taką jak trasa nawigacyjna, linijka, ślad gpx itp.
+Atrybuty specjalne to `<renderingAttribute >`, które nie są używane przez selektory, ale bezpośrednio przez kod do zapytania o konkretną funkcję, która jest rysowana w aplikacji, taką jak trasa nawigacyjna, linijka, ślad gpx itp.
 
 
 | Atrybut specjalny | Opis |
@@ -94,14 +94,14 @@ Parametry stylu mapy pozwalają łączyć wiele stylów renderowania w jednej de
 
 Oto definicja parametru `baseAppMode`. `possibleValues` to wartości, które będą wyświetlane w interfejsie użytkownika OsmAnd, `category` pomaga określić, do której kategorii interfejsu użytkownika należy ta właściwość.
 ```
-<renderingProperty attr="baseAppMode" name="Domyślny tryb renderowania" description="Optymalizacja mapy dla odpowiedniego profilu użytkownika na podstawie profilu bazowego (nadrzędnego)"
+<renderingProperty attr="baseAppMode" name="Default Rendering mode" description="Map optimization for respective User Profile based on base (parent) profile"
 		type="string" possibleValues="default, car, bicycle, pedestrian, public_transport, boat, ski"/>
 ```
 
 Później w stylu wyboru możesz określić, kiedy ten selektor może być zastosowany, tzn. dla którego trybu aplikacji określonego przez użytkownika
 ```
 <renderingAttribute name="roadsDensityLimitPerTile">
-		<!-- Liczba dróg do wyświetlenia na kafelku -->
+		                                            
 		<case moreDetailed="true" attrIntValue="55"/>
 		<case baseAppMode="pedestrian" attrIntValue="40"/>
 		<case baseAppMode="bicycle" attrIntValue="40"/>

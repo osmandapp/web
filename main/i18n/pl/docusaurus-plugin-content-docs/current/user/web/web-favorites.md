@@ -1,5 +1,5 @@
 ---
-source-hash: d8e3ac6bca80bf8500f62a33f57fa32a0ee54679443c3fba0d0abe6058494828
+source-hash: 569be238e877b1459090e0a4874d670d25d04a368d9fc2b71e876222031379d9
 sidebar_position: 6
 sidebar_label: Ulubione
 title: Ulubione
@@ -29,7 +29,7 @@ Ulubione w Planerze WWW pozwalają zapisywać i zarządzać ważnymi miejscami b
 Po zalogowaniu się na konto [**OsmAnd Pro**](../personal/osmand-cloud.md#login) lub [**OsmAnd Start**](../personal/osmand-cloud.md#osmand-start), Twoje Ulubione w Planerze WWW są zorganizowane w foldery. Każdy folder grupuje zapisane miejsca i zapewnia zestaw czynności dostępnych z menu Ulubione. 
 Dostępne są następujące czynności:
 
-- *Pokaż na mapie* - pokazuje na mapie ulubione punkty z wybranego folderu.
+- *Wyświetlanie na mapie* - pokazuje na mapie ulubione punkty z wybranego folderu.
 - *Przypnij folder* - przypina folder na górze listy Ulubione, aby zapewnić szybki dostęp. Przypięte foldery są oddzielone od pozostałych folderów. Aby usunąć folder z górnej sekcji, wybierz *Odepnij folder*. Folder Osobiste jest domyślnie przypięty.
 - *Zmień nazwę* - nazwa i opis folderu ulubionych.
 - *Udostępnij* - otwiera opcje udostępniania. Możesz wybrać, kto ma dostęp do tego folderu.
@@ -38,14 +38,30 @@ Dostępne są następujące czynności:
 
 Po wybraniu folderu ulubionych mapa automatycznie wyśrodkowuje się i dostosowuje poziom powiększenia, aby wyświetlić wszystkie punkty ulubionych z tego folderu w widocznym obszarze mapy.
 
-Możesz również użyć przycisku **Focus**, aby ukryć wszystkie inne ulubione i ślady na mapie, co ułatwia przeglądanie wybranego folderu. Wyłącz tryb Focus, aby przywrócić widoczność innych obiektów mapy.
+Możesz również użyć przycisku **Fokus**, aby ukryć wszystkie inne ulubione i ślady na mapie, co ułatwia przeglądanie wybranego folderu. Wyłącz tryb Fokus, aby przywrócić widoczność innych obiektów mapy.
+
+### Sortowanie ulubionych {#sort-favorites}
+
+Użyj przycisku Sortuj, aby zmienić kolejność folderów ulubionych na liście Ulubione oraz punktów ulubionych wewnątrz folderu. Wybrane sortowanie jest zapisywane osobno dla listy Ulubione i dla każdego folderu.
+
+- *Foldery ulubionych* — Ostatnia modyfikacja, Nazwa: A – Z, Nazwa: Z – A, Najpierw najnowsza data, Najpierw najstarsza data.
+- *Punkty ulubione* — Najbliżej aktualnej lokalizacji, Najbliżej środka mapy, Ostatnia modyfikacja, Nazwa: A – Z, Nazwa: Z – A.
+
+Każdy punkt ulubiony na liście pokazuje odległość i strzałkę kierunku. Są niebieskie, gdy pomiar odbywa się od Twojej aktualnej lokalizacji, i pomarańczowe, gdy od środka widocznego obszaru mapy.
+
+- *Najbliżej aktualnej lokalizacji* — sortuje punkty według odległości od Twojej aktualnej lokalizacji. Jeśli Twoja lokalizacja jest niedostępna, na przykład gdy dostęp do lokalizacji jest zablokowany w przeglądarce, używany jest środek mapy.
+- *Najbliżej środka mapy* — sortuje punkty według odległości od środka widocznego obszaru mapy.
+
+Kolejność jest obliczana, gdy otwierasz folder lub wybierasz opcję sortowania. Gdy przesuwasz mapę lub zmienia się Twoja lokalizacja, odległości i strzałki są aktualizowane, ale kolejność pozostaje taka sama. Aby ponownie posortować punkty względem nowego położenia, wybierz jeszcze raz tę samą opcję.
+
+![Sortowanie ulubionych](@site/static/img/web/favorites_sort.webp) ![Sortowanie ulubionych](@site/static/img/web/favorites_sort_map_center.webp)
 
 ### Udostępnianie {#share}
 
 Wybranie **Udostępnij** otwiera ekran udostępniania, w którym można skonfigurować dostęp do folderu Ulubione. Można wybrać jeden z następujących trybów dostępu:
-- *Prywatne*. Tylko Ty możesz przeglądać folder. Przełączenie na Prywatny cofa dostęp dla wszystkich wcześniej zatwierdzonych użytkowników. Przed zastosowaniem zmiany wyświetlany jest dialog potwierdzający.
+- *Prywatne*. Tylko Ty możesz przeglądać folder. Przełączenie na Prywatne cofa dostęp dla wszystkich wcześniej zatwierdzonych użytkowników. Przed zastosowaniem zmiany wyświetlany jest dialog potwierdzający.
 - *Tylko na żądanie*. Każdy posiadający link może zażądać dostępu. Żądania pojawiają się na liście Oczekujące, gdzie można je zatwierdzić, odrzucić lub zablokować.
-- *Wszyscy*. Każdy posiadający link może natychmiast przeglądać folder bez zatwierdzania.  
+- *Każdy*. Każdy posiadający link może natychmiast przeglądać folder bez zatwierdzania.  
 W zależności od wybranego trybu dostępu przycisk **Kopiuj link** staje się dostępny. Link można udostępnić, aby umożliwić przeglądanie lub zażądać dostępu.
 
 Ekran udostępniania zawiera trzy listy użytkowników:
@@ -55,7 +71,7 @@ Ekran udostępniania zawiera trzy listy użytkowników:
 Każdy wpis użytkownika zawiera menu, które pozwala na zmianę jego statusu lub usunięcie dostępu.
 
 Podczas konfigurowania dostępu mogą pojawić się następujące okna dialogowe:
-- *Zmień dostęp*. Wyświetlane podczas przełączania folderu na Prywatny. Dialog ostrzega, że cały istniejący dostęp użytkownika zostanie cofnięty przed potwierdzeniem zmiany.
+- *Zmień dostęp*. Wyświetlane podczas przełączania folderu na Prywatne. Dialog ostrzega, że cały istniejący dostęp użytkownika zostanie cofnięty przed potwierdzeniem zmiany.
 - *Żądania dostępu*. Wyświetlane podczas zarządzania użytkownikami na liście Oczekujące, umożliwia zatwierdzenie lub odrzucenie żądań dostępu.
 
 ![OsmAnd Web — edycja ulubionych w chmurze](@site/static/img/web/favorites_share.png) ![OsmAnd Web — edycja ulubionych w chmurze](@site/static/img/web/favorites_share_2.png)
@@ -116,7 +132,7 @@ Wybranie **Kolor** otwiera panel palety kolorów.
 - Kolory można edytować, duplikować lub usuwać za pomocą menu kontekstowego.
 - Nowo dodane kolory są zapisywane w palecie użytkownika i pozostają dostępne później.
 
-Opcja **Kształt** definiuje formę tła używaną dla znacznika ulubionego.  Dostępne są następujące kształty: circle, square, and octagon.
+Opcja **Kształt** definiuje formę tła używaną dla znacznika ulubionego.  Dostępne są następujące kształty: okrąg, kwadrat i ośmiokąt.
 
 Podgląd wyglądu jest natychmiast aktualizowany zarówno w panelu edycji, jak i na mapie podczas zmiany ikony, koloru lub kształtu.
 
@@ -127,7 +143,7 @@ Podgląd wyglądu jest natychmiast aktualizowany zarówno w panelu edycji, jak i
 Oprócz edycji każdy ulubiony zapewnia kilka innych czynności, które można uzyskać z panelu Szczegóły lub z menu trzech kropek (⋮) na liście Ulubione:
 - *Usuń* - trwale usuwa wybrany ulubiony punkt. Ta czynność jest dostępna zarówno w panelu Szczegóły, jak i w menu trzech kropek. Po synchronizacji usunięcie obejmuje ulubiony punkt na wszystkich urządzeniach.
 - *Udostępnij* - ta czynność pozwala udostępnić bezpośredni link do miejsca.
-- *Kierunki z* - ustawia wybrany ulubiony punkt jako punkt początkowy planowania trasy. Panel Trasa otwiera się automatycznie, umożliwiając wybór celu i profilu nawigacji.
+- *Trasa z* - ustawia wybrany ulubiony punkt jako punkt początkowy planowania trasy. Panel Trasa otwiera się automatycznie, umożliwiając wybór celu i profilu nawigacji.
 - *Nawigacja* - ustawia wybrany ulubiony punkt jako punkt docelowy. 
 
 

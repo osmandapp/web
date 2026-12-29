@@ -254,7 +254,7 @@ Dotknij punktu w grupie, aby otworzyć jego menu kontekstowe. Możesz:
 Dodane w edytorze punkty mogą być połączone linią prostą lub jako trasa między punktami wybranego profilu. Dostęp do opcji *Trasa między punktami* można uzyskać na kilka sposobów:
 
 1. Z menu *Opcje* *→* *Trasa między punktami*.
-2. Dotknij *ikony profilu* w lewym dolnym rogu ekranu mapy. Nie górnej ikony, która otworzy menu Konfiguruj mapę.
+2. Dotknij *ikony profilu* w lewym dolnym rogu ekranu mapy. Nie górnej ikony, która otworzy menu Skonfiguruj mapę.
 3. W *[Menu kontekstowym punktu](#point-context-menu) → Zmień typ trasy przed/po*.  
 
 Możesz zmienić trasę między 2 konkretnymi punktami lub między wieloma punktami:

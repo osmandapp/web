@@ -54,7 +54,7 @@ Opis URL:
 * I wiele innych podobnych w różnych domenach google.`<lang>`
 
 ### OSM: {#osm}
-* `http://www.openstreetmap.org/search?query=<szer>%2C<dług>`
+* `http://www.openstreetmap.org/search?query=<lat>%2C<lon>`
 * https://openstreetmap.org/#map=11/34/-106
 * https://osm.org/go/TyFSutZ-?m= (https://wiki.openstreetmap.org/wiki/Shortlink)
 

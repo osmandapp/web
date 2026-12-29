@@ -24,7 +24,7 @@ Mapy online OsmAnd to obszerne rozszerzenie bazy danych OpenStreetMap już obecn
 Możliwość korzystania z map online jest automatycznie włączona w wersji OsmAnd na iOS. Aby wyświetlić mapy online na Androidzie, należy dokonać następujących ustawień:
 
 1. [Włącz](../plugins/index.md#enable--disable) wtyczkę **Mapy online** w *Menu główne → Wtyczki → Mapy online*.
-2. Dokonaj niezbędnych ustawień w sekcji [Źródło mapy](../map/raster-maps.md#layers) w menu Konfiguruj mapę.
+2. Dokonaj niezbędnych ustawień w sekcji [Źródło mapy](../map/raster-maps.md#layers) w menu Skonfiguruj mapę.
 3. Ustaw mapę *Źródło mapy*, *Nakładka* i *Podkład*. Wybierz preferowanego dostawcę map satelitarnych.
 4. Pobierz wybraną [Mapę online](#how-to-prepare-raster-maps), jeśli jest to potrzebne.
 
@@ -75,7 +75,7 @@ Główny artykuł na temat przygotowywania map [przeczytaj tutaj](https://osmand
 Mimo że wtyczka nazywa się *Mapy online*, można z nich korzystać również bez połączenia z internetem. Wystarczy zapisać fragmenty map (często nazywane kafelkami), aby użyć ich później. Aby to zrobić, pobierz specjalne narzędzie [Map Creator](https://download.osmand.net/latest-night-build/OsmAndMapCreator-main.zip) opracowane przez zespół OsmAnd.
 
 Wybierz obszar, który chcesz pobrać, kliknij Preload area, a następnie ustaw najmniejszy i największy poziom powiększenia, który chcesz wyświetlić, i pobierz kafelki.
-W przypadku <b>wersji na Androida</b> możesz skopiować je do folderu <i>osmand/tiles/*typ_kafelka*</i> w telefonie. Będziesz także musiał otworzyć <i>Konfiguruj mapę → Nakładka mapy</i> i wybrać kafelki online OsmAnd.
+W przypadku <b>wersji na Androida</b> możesz skopiować je do folderu <i>osmand/tiles/*typ_kafelka*</i> w telefonie. Będziesz także musiał otworzyć <i>Skonfiguruj mapę → Nakładka mapy</i> i wybrać kafelki online OsmAnd.
 
 W przypadku <b>wersji na iOS</b> możesz wybrać plik SQ Lite w telefonie (z dowolnego komunikatora lub Dropboxa), a OsmAnd zaproponuje jego dodanie. Będziesz także musiał otworzyć <i>Mapa → Nakładka / Podkład lub Typ mapy</i> i wybrać nowe źródło mapy.
 

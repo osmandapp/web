@@ -1,5 +1,5 @@
 ---
-source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
+source-hash: a7447cd8882de6d02aef7b67d1f8447bdfcc0bbf3bbd7e3ff86e48b6391b7e96
 sidebar_position: 4
 title:  Wyszukiwanie POI
 ---
@@ -32,7 +32,7 @@ OsmAnd zapewnia kilka sposobów dotarcia do narzędzia Wyszukiwania, w którym z
 - [Przycisk Wyszukaj](../widgets/map-buttons.md#search) jest zawsze wyświetlany na mapie, a jego dotknięcie przeniesie Cię do [ekranu głównego](#how-to-use) narzędzia, gdzie można znaleźć zakładkę *Kategorie*.
 - Przejdź do głównego *Menu → Wyszukaj → zakładka Kategorie*.
 - Przygotowując się do rozpoczęcia trasy, dotknij [*Nawigacja → Ustaw cel → Pole wyszukiwania → zakładka Kategorie*](../navigation/setup/route-navigation.md#set-target-point).  
-- Przejdź do głównego [*Menu → Konfiguruj mapę → Warstwa POI → Wyszukaj*](../map/point-layers-on-map.md#points-of-interest-pois).
+- Przejdź do głównego [*Menu → Skonfiguruj mapę → Warstwa POI → Wyszukaj*](../map/point-layers-on-map.md#points-of-interest-pois).
 
 
 ## Jak używać {#how-to-use}
@@ -68,9 +68,9 @@ Ikona wyświetlona w wynikach wyszukiwania odpowiada ikonie używanej na mapie i
 
 Wyniki wyszukiwania mogą zawierać dodatkowe informacje o lokalizacji, takie jak miasto, w którym znajduje się POI. Pomaga to odróżnić miejsca o tej samej nazwie podczas wyszukiwania marek lub popularnych miejsc.
     
-- **Wyszukaj POI na mapie** - Pokaż na mapie:
-    - Możesz wybrać wymagane kategorie z [**listy**](../map/point-layers-on-map.md#points-of-interest-pois) w *Konfiguruj mapę → Pokaż warstwę POI...* i wyszukiwać według ikon w oczekiwanej lokalizacji.
-    - Możesz najpierw wprowadzić zapytanie wyszukiwania lub rozpocząć wyszukiwanie POI w *Menu → Wyszukaj → Kategorie*, a następnie kliknąć **Pokaż na mapie**.
+- **Wyszukaj POI na mapie** - Wyświetlanie na mapie:
+    - Możesz wybrać wymagane kategorie z [**listy**](../map/point-layers-on-map.md#points-of-interest-pois) w *Skonfiguruj mapę → Pokaż warstwę POI...* i wyszukiwać według ikon w oczekiwanej lokalizacji.
+    - Możesz najpierw wprowadzić zapytanie wyszukiwania lub rozpocząć wyszukiwanie POI w *Menu → Wyszukaj → Kategorie*, a następnie kliknąć **Wyświetlanie na mapie**.
 
 - **Wyszukiwanie według marki**:
     - Wyszukiwanie obiektu biznesowego według nazwy marki (takiej jak Audi, Starbucks czy Aldi) jest bardzo podobne do wyszukiwania różnych POI według typu, główną różnicą jest to, że lista marek jest dostarczana wewnątrz mapy i może ulec zmianie podczas każdej aktualizacji. 
@@ -144,7 +144,7 @@ To miejsce może pojawić się podczas wyszukiwania:
 
 <TabItem value="ios" label="iOS">
 
-![Wyszukiwanie POI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Wyszukiwanie POI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -162,6 +162,8 @@ Jak to działa:
 - *Filtry cech* - Po wybraniu kategorii aplikacja pokazuje dodatkowe cechy, które można wykorzystać do zawężenia wyszukiwania. Na przykład dla kategorii Restauracje można wybrać filtry takie jak rodzaj kuchni (włoska, chińska itp.), przedział cenowy, ocena i dostępność parkingu.
 - *Stosowanie filtrów* - Wybierasz wymagane wartości w filtrach, a następnie aplikacja stosuje te filtry do wyników wyszukiwania, aby pokazać tylko te właściwości, które pasują do określonych cech.
 - *Wyświetlanie wyników* - Po zastosowaniu filtrów OsmAnd wyświetla listę z krótkimi informacjami pasującymi do ustawionej kategorii i cech.
+
+W systemie iOS działania *Dodaj niestandardową kategorię*, *Zmień układ kategorii* i *Usuń niestandardowe kategorie* znajdują się na końcu listy kategorii. *Usuń niestandardowe kategorie* pojawia się tylko wtedy, gdy masz utworzone niestandardowe kategorie.
 
 <!--
 Benefits:
@@ -198,8 +200,9 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 Dzięki funkcji **Filtruj** możesz wybrać niezbędne cechy i w rezultacie otrzymać listę zawierającą tylko odpowiednie obiekty. Aby użyć filtra:
 
 - Wybierz interesującą Cię kategorię z listy kategorii.
-- Na ekranie, który się otworzy, dotknij ikony wyświetlającej filtr. Znajduje się ona pod polem wprowadzania, obok *Sortuj według* na Androidzie i obok *Pokaż na mapie* na iOS.
+- Na ekranie, który się otworzy, dotknij chipa filtra pod polem wprowadzania, obok chipa *Sortuj według*. W systemie iOS chip nazywa się *Filtry* i pokazuje liczbę zastosowanych filtrów.
 - W filtrze wybierz typ cech.
+- Aby wyświetlić wyniki, dotknij *<Translate android="true" ids="apply_filters"/>* u dołu ekranu filtrów na Androidzie lub przycisku ze znacznikiem wyboru w prawym górnym rogu na iOS.
 
 ![Wyszukiwanie POI Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -207,6 +210,8 @@ Cechy są pokazywane w filtrze na dwa sposoby:
 
 - *Cecha z jedną wartością* — przełącznik, na przykład *Rower*. Włącz go, aby pokazać tylko miejsca, które mają tę cechę.
 - *Cecha z kilkoma wartościami* — grupa z nazwą cechy jako nagłówkiem. Rozwiń ją i wybierz potrzebne wartości, na przykład *Dostęp dla przyczep kempingowych* → *Wyznaczony*, *Tak*.
+
+Przy każdej cesze widnieje liczba miejsc z tą cechą wokół lokalizacji wyszukiwania, a grupy i wartości są posortowane według tej liczby. Grupa pokazuje maksymalnie 5 wartości, dla których są miejsca; dotknij *Wyświetl wszystko*, aby zobaczyć pozostałe. Grupy, dla których w pobliżu nie ma miejsc, są zwinięte w sekcji *Inne*.
 
 Filtr może składać się z dość dużej liczby pozycji, których obecność zależy od wybranej kategorii. Każda kategoria ma szereg specyficznych dla niej filtrów, uporządkowanych w folderach według typu. W sumie istnieją *21 domyślne kategorie*. Są one wymienione tutaj:
 
@@ -487,7 +492,7 @@ Inny sposób **zapisu**:
 
 <TabItem value="ios" label="iOS">
 
-![Usuwanie niestandardowego POI iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Usuwanie niestandardowego POI iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -498,7 +503,7 @@ Z ekranu głównego:
 - Dotknij przycisku *Lupy* w lewym górnym rogu ekranu urządzenia, aby otworzyć menu *Wyszukaj*.
 - Wybierz zakładkę *Kategorie*.
 - Wybierz zapisaną kategorię niestandardową, a pojawi się ekran wyników wyszukiwania.
-- Dotknij ikony *Filtruj* obok *Pokaż na mapie*, aby otworzyć ekran *Filtry*.
+- Dotknij chipa filtra obok chipa *Sortuj według*, aby otworzyć ekran *Filtry*.
 - Dotknij *menu z trzema kropkami*.
 - W menu rozwijanym wybierz **Edytuj filtr**.
 - Aby zapisać niestandardowe wyszukiwanie POI po edycji:  
@@ -517,7 +522,7 @@ Z ekranu głównego:
 
 <TabItem value="ios" label="iOS">
 
-![Usuwanie niestandardowego POI iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Usuwanie niestandardowego POI iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -526,7 +531,7 @@ Z ekranu głównego:
 Można usuwać tylko kategorie, które zostały utworzone za pomocą filtrów lub wyszukiwania niestandardowego.
 
 - Przejdź do zakładki [Kategorie](#poi-search-by-categories) i wybierz wymaganą.
-- W polu obok *Pokaż na mapie* dotknij ikony reprezentującej *filtr*.
+- Dotknij chipa filtra obok chipa *Sortuj według*.
 - W menu *Filtry* dotknij *menu z trzemi kropkami* ( &#8285; ) znajdującego się w prawym górnym rogu ekranu.
 - Wybierz **Usuń filtr**.
 - ***Nie można cofnąć usunięcia.***

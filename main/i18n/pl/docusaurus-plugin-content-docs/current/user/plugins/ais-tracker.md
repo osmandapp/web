@@ -192,16 +192,16 @@ Wtyczka *Śledzenie statków AIS* oferuje różne ustawienia do personalizacji n
 | Adres IP | Zdefiniuj adres IP źródła danych AIS (jeśli używany jest TCP) | `192.168.200.16` |
 | Port TCP   | Zdefiniuj numer portu TCP dla danych AIS | `4001` |
 | Port UDP   | Zdefiniuj port UDP dla odbioru AIS przez OsmAnd  | `10110` |
-| Odbieraj dane AIS nawet gdy OsmAnd jest wstrzymany (*tylko Android*)   | Utrzymuj nasłuchiwanie komunikatów AIS, gdy OsmAnd jest wstrzymany lub w tle. Jeśli wyłączone, nie są odbierane komunikaty AIS, gdy OsmAnd jest w tle  | `Tak/Nie` |
-| Użyj NMEA jako źródła lokalizacji (*tylko iOS*)   | Używaj pozycji GPS z komunikatów NMEA RMC/GGA jako „Moja lokalizacja”  | `Włącz/Wyłącz` |
+| Odbieraj dane AIS nawet gdy OsmAnd jest wstrzymany (*tylko Android*)   | Utrzymuj nasłuchiwanie komunikatów AIS, gdy OsmAnd jest wstrzymany lub w tle. Jeśli wyłączone, nie są odbierane komunikaty AIS, gdy OsmAnd jest w tle  | `Yes/No` |
+| Użyj NMEA jako źródła lokalizacji (*tylko iOS*)   | Używaj pozycji GPS z komunikatów NMEA RMC/GGA jako „Moja lokalizacja”  | `On/Off` |
 | | | |
 | **Limit czasu odbioru sygnału AIS** | |  |
-| Limit czasu dla nieaktualnych statków      | Ustaw limit czasu widoczności nieaktualnych statków: po upływie tego czasu bez odbioru sygnału symbol statku zostanie przekreślony | `2 - 15 min / Wyłączone` |
+| Limit czasu dla nieaktualnych statków      | Ustaw limit czasu widoczności nieaktualnych statków: po upływie tego czasu bez odbioru sygnału symbol statku zostanie przekreślony | `2 - 15 min / Disabled` |
 | Limit czasu widoczności statku     | Ustaw limit czasu widoczności obiektów AIS: jeśli w określonym czasie nie zostanie odebrany sygnał, obiekt zostanie automatycznie usunięty z wyświetlacza | `3 - 20 min` |
 | | | |
 | **Alerty najbliższego punktu podejścia (CPA)** | | |
-| Czas ostrzeżenia CPA | Statek jest oznaczony na czerwono, jeśli czas do CPA jest poniżej tego limitu | `1 - 60 min / Wyłączone` |
-| Odległość ostrzeżenia CPA | Statek jest oznaczony na czerwono, jeśli odległość do CPA jest poniżej tego limitu | `0.02 - 2 mile morskie` |
+| Czas ostrzeżenia CPA | Statek jest oznaczony na czerwono, jeśli czas do CPA jest poniżej tego limitu | `1 - 60 min / Disabled` |
+| Odległość ostrzeżenia CPA | Statek jest oznaczony na czerwono, jeśli odległość do CPA jest poniżej tego limitu | `0.02 - 2 nautical miles` |
 
 
 ### Tryb symulacji AIS {#ais-simulation-mode}

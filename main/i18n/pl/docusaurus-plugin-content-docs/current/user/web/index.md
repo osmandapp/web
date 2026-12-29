@@ -1,5 +1,5 @@
 ---
-source-hash: 9b261b980d55ca844b224f16fdc5201ded60242c62cc91adffc973d4d27faf3e
+source-hash: ed330ffc569502a22f9747533dd2b3c8e28eb7b16a8d715df513445d7f8620d0
 title: Planer internetowy
 ---
 
@@ -53,3 +53,7 @@ Ta sekcja zawiera informacje na temat planowania tras lub tworzenia nawigacji pr
 ### [Wyszukiwanie](./web-search.md) {#search}
 
 W tej sekcji wyjaśniono, jak znaleźć punkty zainteresowania (POI) z różnych kategorii na mapie, przeprowadzić klasyczne wyszukiwanie i wyświetlić ikony kategorii na mapie.
+
+### [Podróże](./web-travel.md) {#travel}
+
+W tej sekcji wyjaśniono, jak przeglądać mapę cieplną publicznych śladów GPS z OpenStreetMap, znajdować ślady przebiegające przez dowolny punkt na mapie i zgłaszać w nich błędy.

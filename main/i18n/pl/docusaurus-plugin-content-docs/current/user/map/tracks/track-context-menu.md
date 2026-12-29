@@ -187,7 +187,7 @@ Ta sekcja zakładki *Przegląd* wyświetla ***dane tagów*** i ***wszystkie ogó
 
 <details>
 
-<summary>Example XML code of GPX file</summary>
+<summary>Przykładowy kod XML pliku GPX</summary>
 
 ```xml
  <metadata>
@@ -550,7 +550,7 @@ Możesz włączać lub wyłączać waypointy grupy na mapie za pomocą przycisku
 
 <details>
 
-<summary>Example XML code of Waypoint tags</summary>
+<summary>Przykładowy kod XML tagów waypointów</summary>
 
 ```xml
   <wpt lat="40.123456" lon="-73.987654">
@@ -579,7 +579,7 @@ Możesz włączać lub wyłączać waypointy grupy na mapie za pomocą przycisku
 
 <details>
 
-<summary>Example XML code of Route point tags</summary>
+<summary>Przykładowy kod XML tagów punktów trasy</summary>
 
 ```xml
   <rte>

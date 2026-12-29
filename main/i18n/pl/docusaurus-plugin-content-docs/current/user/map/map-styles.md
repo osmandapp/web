@@ -19,7 +19,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';import Info
 
 Style map określają, jak dane wektorowe mapy są renderowane w OsmAnd. Styl kontroluje wygląd wizualny obiektów mapy, takich jak drogi, budynki, użytkowanie terenu, woda i punkty zainteresowania, w tym kolory, wzory linii i etykiety.
 
-OsmAnd oferuje kilka wbudowanych stylów zoptymalizowanych pod różne aktywności. Możesz przełączać style w menu [Konfiguruj mapę](./configure-map-menu.md) i dostosowywać parametry stylu. Style map wektorowych obsługują przełączanie między trybami dziennym i nocnym.
+OsmAnd oferuje kilka wbudowanych stylów zoptymalizowanych pod różne aktywności. Możesz przełączać style w menu [Skonfiguruj mapę](./configure-map-menu.md) i dostosowywać parametry stylu. Style map wektorowych obsługują przełączanie między trybami dziennym i nocnym.
 
 Oprócz wbudowanych stylów OsmAnd obsługuje niestandardowe style map. Niestandardowe style oparte są na regułach renderowania i mogą być importowane, udostępniane oraz modyfikowane, aby podkreślić potrzebne informacje.
 
@@ -124,6 +124,6 @@ Możesz również przeglądać przykłady niestandardowych stylów map utworzony
 
 ## Powiązane artykuły {#related-articles}
 
-- [Konfiguruj mapę](../map/configure-map-menu.md)
+- [Skonfiguruj mapę](../map/configure-map-menu.md)
 - [Mapy wektorowe](../map/vector-maps.md)
 - [Zasoby i dostosowania](../troubleshooting/resources.md)

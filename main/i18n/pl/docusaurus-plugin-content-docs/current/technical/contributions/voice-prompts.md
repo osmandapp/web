@@ -19,16 +19,16 @@ sidebar_position: 4
 Pliki konfiguracyjne _tts.js_ powinny zawierać nagłówek w następujący sposób, śledząc, które konkretne funkcje zostały zaimplementowane i zweryfikowane dla danego pliku:
 
 ```
-// ZAINSTALOWANE (X) lub BRAKUJĄCE ( ) FUNKCJE, (N/A) jeśli nie są potrzebne w tym języku:
+// IMPLEMENTED (X) or MISSING ( ) FEATURES, (N/A) if not needed in this language:
 //
-// (X) Podstawowe komunikaty nawigacyjne: trasa (ponownie) obliczona (z obsługą odległości i czasu), zakręty, ronda, zawracanie, prosto/kontynuuj, przybycie
-// (X) Ogłaszanie nazw pobliskich punktów (cel / pośredni / punkt trasy GPX / ulubione / POI)
-// (X) Komunikaty ostrzegawcze: RADAR; OGRANICZENIE PRĘDKOŚCI; KONTROLA GRANICZNA; KOLEJ; ZMNIEJSZENIE RUCHU; BRAMKA POBORU OPŁAT; STOP; PIESZY; MAKSYMALNA; TUNEL
-// (X) Inne komunikaty: utrata GPS, poza trasą, powrót na trasę
-// (X) Obsługa nazw ulic i przyimków (na / do) oraz celu ulicy (w kierunku)
-// (X) Obsługa jednostek odległości (metry / stopy / jardy)
-// (N/A) Gramatyka specjalna: (proszę określić jaka)
-// (X) Obsługa ogłaszania zjazdów z autostrad
+// (X) Basic navigation prompts: route (re)calculated (with distance and time support), turns, roundabouts, u-turns, straight/follow, arrival
+// (X) Announce nearby point names (destination / intermediate / GPX waypoint / favorites / POI)
+// (X) Attention prompts: SPEED_CAMERA; SPEED_LIMIT; BORDER_CONTROL; RAILWAY; TRAFFIC_CALMING; TOLL_BOOTH; STOP; PEDESTRIAN; MAXIMUM; TUNNEL
+// (X) Other prompts: gps lost, off route, back to route
+// (X) Street name and prepositions (onto / on / to) and street destination (toward) support
+// (X) Distance unit support (meters / feet / yard)
+// (N/A) Special grammar: (please specify which)
+// (X) Support announcing highway exits
 ```
 
 ## 2. Języki i warianty głosowe {#2-voice-languages-and-variants}
@@ -39,7 +39,7 @@ Pliki konfiguracyjne _tts.js_ powinny zawierać nagłówek w następujący spos�
 
 ## 3. Testowanie komunikatów głosowych {#3-testing-of-voice-prompts}
 
-Możesz tymczasowo włączyć wtyczkę deweloperską OsmAnd, a następnie przejść do jej ustawień i użyć przycisku `Testuj komunikaty głosowe`. Udostępnia on kilka przykładów ogłoszeń dla każdego typu komunikatu OsmAnd, używając szerokiego zakresu liczb do testowania formatowania czasu/odległości i wymowy. Podpis przycisku określa podstawową treść komunikatu, dokładne sformułowanie jest określone w testowanym pliku tts.js.
+Możesz tymczasowo włączyć wtyczkę deweloperską OsmAnd, a następnie przejść do jej ustawień i użyć przycisku `Test voice prompts`. Udostępnia on kilka przykładów ogłoszeń dla każdego typu komunikatu OsmAnd, używając szerokiego zakresu liczb do testowania formatowania czasu/odległości i wymowy. Podpis przycisku określa podstawową treść komunikatu, dokładne sformułowanie jest określone w testowanym pliku tts.js.
 Istnieje również przycisk testowy pokazujący ustawienia urządzenia i możliwości językowe.
 
 Podczas nawigacji, bieżący komunikat głosowy można zawsze wywołać, dotykając widżetu strzałki skrętu.

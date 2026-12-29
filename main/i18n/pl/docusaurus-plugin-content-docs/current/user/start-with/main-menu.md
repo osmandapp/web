@@ -1,5 +1,5 @@
 ---
-source-hash: f1a828f975c96bbfda684d9dc28a964129f8890ae914445426256bb589a6171f
+source-hash: ccab9bdd2bc9b4c60077e206658bdc387e6fab50d6928208a75ca653bceea35a
 sidebar_position: 3
 title:  Menu główne
 ---
@@ -42,10 +42,10 @@ Ikona [Menu głównego](../widgets/map-buttons.md#main-menu) „&#8801;” znajd
 ### Funkcje {#features}
 
 - [Znaczniki na mapie](../personal/markers.md) to narzędzie, które pozwala zaznaczyć miejsce na mapie.
-- [Moje miejsca](../personal/myplaces.md) to menu, które domyślnie zawiera Ulubione i ślady, a dodatkowo może zawierać [Notatki A/V](../plugins/audio-video-notes.md) i [Edycje OSM](../plugins/osm-editing.md) (jeśli takie wtyczki są włączone).
+- [Moje miejsca](../personal/myplaces.md) to menu, które domyślnie zawiera Ulubione i ślady, a dodatkowo może zawierać [Media](../plugins/audio-video-notes.md) i [Edycje OSM](../plugins/osm-editing.md) (jeśli takie wtyczki są włączone).
 - [Szukaj](../search/index.md) (Android) to narzędzie, które pozwala znaleźć miejsce lub obiekt istniejący na mapie.
 - Przycisk [Wskazówki](../widgets/map-buttons.md#navigation) pozwala utworzyć trasę i rozpocząć nawigację.
-- [Konfiguruj mapę](../map/configure-map-menu.md) to menu, które pozwala skonfigurować widok mapy.
+- [Skonfiguruj mapę](../map/configure-map-menu.md) to menu, które pozwala skonfigurować widok mapy.
 - [Pobierz mapy](../start-with/download-maps.md) to menu zawierające wszystkie pliki, które można pobrać.
 - [Przewodniki turystyczne (Beta)](../plan-route/travel-guides.md) (*Android*) to narzędzie, które pozwala na korzystanie z przewodnika Wikivoyage podczas podróży.
 - [Planuj trasę](../plan-route/create-route.md) to narzędzie, które pozwala mierzyć odległości na mapie, tworzyć ślady GPX lub dodawać nowe segmenty do istniejących.
@@ -62,7 +62,7 @@ Ikona [Menu głównego](../widgets/map-buttons.md#main-menu) „&#8801;” znajd
 
 *Menu główne* zapewnia szybki dostęp do przełączania i [dostosowywania profilu](../personal/profiles.md). Głównym celem profili jest posiadanie różnego wyglądu i odczuć aplikacji do nawigacji. Można ich jednak używać do dostosowywania ekranu i widżetów oraz przełączania profili dla różnych celów widoku. Wszystkie [ustawienia](../personal/profiles.md) są konfigurowane oddzielnie dla każdego profilu.
 
-![profile_menu](@site/static/img/menu/profile_menu.png)
+![Menu profilu](@site/static/img/menu/profile_menu.png)
 
 W tym menu można **przełączyć** aktywny profil, **skonfigurować** (zmienić ustawienia) dla aktywnego profilu lub **zarządzać** wszystkimi profilami aplikacji.
 

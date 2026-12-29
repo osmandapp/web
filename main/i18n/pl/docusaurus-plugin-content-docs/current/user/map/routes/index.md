@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title:  Trasy
 sidebar_position: 11
 ---
@@ -29,9 +29,9 @@ OsmAnd ma wiele zaawansowanych funkcji do wyświetlania różnych [tras](./types
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
-![Configure Map Routes section](@site/static/img/map/configure_map_routes_android.png) ![Routes Classes](@site/static/img/map/routes_classes_android.webp)
+![Sekcja tras w menu Skonfiguruj mapę](@site/static/img/map/configure_map_routes_android.png) ![Klasy tras](@site/static/img/map/routes_classes_android.webp)
 
-- Aby wyświetlić wymagane trasy na mapie, włącz je na *liście Tras* w menu [Konfiguruj mapę](../../map/configure-map-menu.md).
+- Aby wyświetlić wymagane trasy na mapie, włącz je na *liście Tras* w menu [Skonfiguruj mapę](../../map/configure-map-menu.md).
 - OsmAnd może wyróżniać [trasy obecne w OpenStreetMap](https://wiki.openstreetmap.org/wiki/Relation:route). Można je wybrać, dotykając [symbolu na trasie](#save-as-a-track), a jeśli widoczny zestaw tras jest poprawnie skonfigurowany, można podążać za kolorem i ikonami.
 - Główne typy tras można również filtrować według klas i podklas, co pozwala wyświetlać tylko określone grupy w ramach każdego typu. Na przykład można wyświetlać trasy piesze według **symboli OSMC** jako klas oraz według sieci *międzynarodowych, krajowych, regionalnych* lub *lokalnych*, a także *tras niesklasyfikowanych* jako podklas. Podobne filtry klasyfikacji sieci są dostępne dla tras rowerowych. Te opcje są obecnie dostępne po włączeniu wtyczki [OsmAnd Development](../../plugins/development.md). Gdy wiele sieci tras nakłada się, można włączać lub wyłączać poszczególne klasyfikacje, aby wyświetlać tylko wybrane poziomy tras.
 - Możesz utworzyć ślad na podstawie tras za pomocą narzędzia [Zaplanuj trasę](../../plan-route/create-route.md). 
@@ -39,7 +39,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,re
 - Po dotknięciu miejsca, w którym nakładają się liczne trasy, wyświetlane jest menu kontekstowe ze wszystkimi trasami przechodzącymi przez ten punkt. 
 - Do wyświetlenia wszystkich elementów nowego schematu renderowania tras wymagane są zaktualizowane mapy wektorowe. 
 
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Trasy na mapie - szlaki piesze OSMC](@site/static/img/map/map-routes-hiking-osmc.png)![Trasy na mapie - sieci węzłów rowerowych](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 </TabItem>
 
@@ -47,14 +47,14 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,re
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
-![Track menu iOS](@site/static/img/map/configure_map_routes_ios.png)
+![Menu śladu iOS](@site/static/img/map/configure_map_routes_ios.png)
 
-- Aby wyświetlić wymagane trasy na mapie, włącz je na *liście Tras* w menu [Konfiguruj mapę](../../map/configure-map-menu.md).
+- Aby wyświetlić wymagane trasy na mapie, włącz je na *liście Tras* w menu [Skonfiguruj mapę](../../map/configure-map-menu.md).
 - OsmAnd może wyróżniać [trasy obecne w OpenStreetMap](https://wiki.openstreetmap.org/wiki/Relation:route). Można je wybrać, dotykając [symbolu na trasie](#save-as-a-track), a jeśli widoczny zestaw tras jest poprawnie skonfigurowany, można podążać za kolorem i ikonami.
 - Możesz utworzyć ślad na podstawie tras za pomocą narzędzia [Zaplanuj trasę](../../plan-route/create-route.md). 
 - Gdy kilka tras przebiega tą samą drogą, każda trasa jest wyświetlana jako oddzielna półprzezroczysta linia umieszczona nad innymi.   
 
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Trasy na mapie - szlaki piesze OSMC](@site/static/img/map/map-routes-hiking-osmc.png)![Trasy na mapie - sieci węzłów rowerowych](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 </TabItem>
 
@@ -67,13 +67,13 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,render
 
 <TabItem value="android" label="Android">
 
-![Route info](@site/static/img/map/routes_osm.png) ![Route info](@site/static/img/map/routes_osm_1.png)
+![Informacje o trasie](@site/static/img/map/routes_osm.png) ![Informacje o trasie](@site/static/img/map/routes_osm_1.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route info](@site/static/img/map/routes_osm_ios_new.png) ![Route info](@site/static/img/map/routes_osm_ios_new_2.png)
+![Informacje o trasie](@site/static/img/map/routes_osm_ios_new.png) ![Informacje o trasie](@site/static/img/map/routes_osm_ios_new_2.png)
 
 </TabItem>
 
@@ -95,7 +95,7 @@ W **menu kontekstowym** możesz:
 
 ### Szczegóły obszaru wspinaczkowego i skały {#climbing-area-and-crag-details}
 
-![Climbing details](@site/static/img/map/climbing_andr.png)
+![Szczegóły wspinaczki](@site/static/img/map/climbing_andr.png)
 
 Po wybraniu [obszaru wspinaczkowego lub skały](./types-of-routes.md#climbing-routes) OsmAnd udostępnia szczegółowe podsumowanie lokalizacji wspinaczkowej, w tym: nazwę i lokalizację, ocenę trudności wspinaczki (UIAA, francuska, YDS itp.), rodzaj skały, wysokość i długość trasy, jakość wspinaczki oraz warunki powierzchni.
 
@@ -105,13 +105,13 @@ Po wybraniu [obszaru wspinaczkowego lub skały](./types-of-routes.md#climbing-ro
 
 <TabItem value="android" label="Android">
 
-![Route info](@site/static/img/map/route_info_1_andr_new.png) ![Route info](@site/static/img/map/route_info_2_andr_new.png)
+![Informacje o trasie](@site/static/img/map/route_info_1_andr_new.png) ![Informacje o trasie](@site/static/img/map/route_info_2_andr_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route info](@site/static/img/map/route_info_1_ios_new.png) ![Route info](@site/static/img/map/route_info_2_ios_new.png)
+![Informacje o trasie](@site/static/img/map/route_info_1_ios_new.png) ![Informacje o trasie](@site/static/img/map/route_info_2_ios_new.png)
 
 </TabItem>
 
@@ -132,19 +132,48 @@ Możesz również otworzyć zakładkę *Ślad* i przełączyć się na widok *Wy
 
 **Uwaga:** Dane wysokościowe są generowane automatycznie i mogą nieznacznie różnić się w zależności od dostępnych danych.
 
+### Supertrasy {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Odcinek supertrasy na mapie Android](@site/static/img/map/super_route_map_andr.webp) ![Menu kontekstowe supertrasy Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Odcinek supertrasy na mapie iOS](@site/static/img/map/super_route_map_ios.webp) ![Menu kontekstowe supertrasy iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Niektóre długie trasy, takie jak *EuroVelo 11* czy *Tatranská magistrála*, to supertrasy: składają się z kilku osobnych tras. Supertrasa nie ma własnego śladu, dlatego otwiera się w zwykłym [menu kontekstowym mapy](../../map/map-context-menu.md), a nie w widoku śladu.
+
+W menu kontekstowym supertrasy lub jednego z jej odcinków poniższe wiersze łączą trasy ze sobą:
+
+- **<Translate android="true" ids="route_members"/>**. Odcinki, z których składa się supertrasa. Przy każdym odcinku widoczna jest odległość do niego od otwartego punktu.
+- **<Translate android="true" ids="route_part_of"/>**. Supertrasa, do której należy wybrana trasa.
+- **<Translate android="true" ids="multipoligon_related"/>**. Inne trasy powiązane z wybraną.
+
+Stuknij odcinek, aby otworzyć go jako ślad z takimi samymi [informacjami o trasie](#route-info-and-elevation) i działaniami jak w przypadku każdej innej trasy. Jeśli odcinek nie ma śladu w danych mapy, zamiast tego otworzy się jego zwykłe menu kontekstowe.
+
+
 ### Zapisz jako ślad {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/routes-4.png)   ![Routes on the ground](@site/static/img/map/routes-5.png)
+![Trasy w terenie](@site/static/img/map/routes-4.png)   ![Trasy w terenie](@site/static/img/map/routes-5.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/hiking.png)   ![Routes on the ground](@site/static/img/map/hiking_1.png)
+![Trasy w terenie](@site/static/img/map/hiking.png)   ![Trasy w terenie](@site/static/img/map/hiking_1.png)
 
 </TabItem>
 
@@ -159,13 +188,13 @@ Aby zapisać trasę jako *plik GPX*, dotknij przycisku **Zapisz (Pobierz)** w [p
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/routes_osm_3.png)
+![Trasy w terenie](@site/static/img/map/routes_osm_3.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/routes_osm_ios_3.png)
+![Trasy w terenie](@site/static/img/map/routes_osm_ios_3.png)
 
 </TabItem>
 
@@ -186,13 +215,13 @@ Możesz dostosować, czy trasy są włączone czy wyłączone, za pomocą widże
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/route_search.png) ![Routes on the ground](@site/static/img/map/route_search_1_new.png)
+![Trasy w terenie](@site/static/img/map/route_search.png) ![Trasy w terenie](@site/static/img/map/route_search_1_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/route_search_ios.png) ![Routes on the ground](@site/static/img/map/route_search_1_ios.png)
+![Trasy w terenie](@site/static/img/map/route_search_ios.png) ![Trasy w terenie](@site/static/img/map/route_search_1_ios.png)
 
 </TabItem>
 
@@ -204,19 +233,21 @@ Aby wyszukać, przejdź do menu *<Translate android="true" ids="search_button"/>
 
 Przejdź do *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* aby znaleźć żądane trasy. Wyniki wyszukiwania tras wyświetlają nazwę trasy, typ aktywności, długość, lokalizację, podjazd/zjazd (na Androidzie) oraz odległość do najbliższego punktu. 
 
+Wynik, który pokazuje długość trasy, otwiera tę trasę jako ślad, nawet jeśli trasa ma taką samą nazwę jak [supertrasa](#super-routes).
+
 ### Filtry tras {#routes-filters}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/route_search_2_new.png) ![Routes on the ground](@site/static/img/map/route_search_3_new.png)
+![Trasy w terenie](@site/static/img/map/route_search_2_new.png) ![Trasy w terenie](@site/static/img/map/route_search_3_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/route_search_2_ios.png) ![Routes on the ground](@site/static/img/map/route_search_3_ios.png)
+![Trasy w terenie](@site/static/img/map/route_search_2_ios.png) ![Trasy w terenie](@site/static/img/map/route_search_3_ios.png)
 
 </TabItem>
 
@@ -224,13 +255,13 @@ Przejdź do *<Translate android="true" ids="search_button,search_categories,poi_
 
 W wynikach wyszukiwania tras dotknij przycisku **Filtry** w prawym górnym rogu, aby zawęzić listę. Ekran filtrów zawiera pole **Filtruj według nazwy** oraz **dodatkowe kryteria**, które zależą od wybranej kategorii trasy lub aktywności, ponieważ każda kategoria może udostępniać własne cechy i wartości filtrów.
 
-Możesz włączać lub wyłączać filtry za pomocą przełączników, a niektóre sekcje zawierają opcję *Pokaż wszystko*, aby wyświetlić dodatkowe wartości.
+Możesz włączać lub wyłączać filtry za pomocą przełączników, a niektóre sekcje zawierają opcję *Wyświetl wszystko*, aby wyświetlić dodatkowe wartości.
 
 
 ## Powiązane artykuły {#related-articles}
 
 - [Menu kontekstowe mapy](../../map/map-context-menu.md)
-- [Konfiguruj mapę](../../map/configure-map-menu.md)
+- [Skonfiguruj mapę](../../map/configure-map-menu.md)
 - [Ślady](../../map/tracks/index.md)
 - [Menu kontekstowe śladów](../../map/tracks/track-context-menu.md)
 - [Transport publiczny](../public-transport.md)

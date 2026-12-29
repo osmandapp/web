@@ -1,5 +1,5 @@
 ---
-source-hash: e36caad58f36cfd88f8d8bd575e69fdf2d3e8f63a1d4a934dba6e473f1b95388
+source-hash: dce48129e9401bf13572038c4c9b6fc296eef8e75071154a1b42ef3022e5e1ed
 sidebar_position: 2
 title:  Wyszukiwanie adresu
 ---
@@ -19,13 +19,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Wyszukiwanie adresu działa offline przy użyciu pobranych map. Upewnij się, że mapa dla regionu, w którym wyszukujesz, jest zainstalowana. Wyniki zależą od danych adresowych dostępnych w OpenStreetMap.
 
-OsmAnd automatycznie sortuje wyniki wyszukiwania, dzięki czemu pobliskie i bardziej istotne wyniki pojawiają się wyżej na liście. W systemie Android możesz zmienić kolejność za pomocą chipa sortowania u góry listy wyników. Chip pokazuje wybraną opcję. Dotknij go i wybierz jedną z poniższych opcji w menu *Sortuj według*:
+OsmAnd automatycznie sortuje wyniki wyszukiwania, dzięki czemu pobliskie i bardziej istotne wyniki pojawiają się wyżej na liście. Możesz zmienić kolejność za pomocą chipa sortowania u góry listy wyników. Chip pokazuje wybraną opcję. Dotknij go i wybierz jedną z poniższych opcji w menu *Sortuj według*:
 - *Trafność* — Sortuje wyniki według tego, jak dokładnie pasują do zapytania.
 - *Najbliższe* — Sortuje wyniki według odległości, najpierw wyświetlając najbliższe.
 
-Również w systemie Android nad wynikami pojawiają się chipy z typami obiektów, takimi jak *Miasteczko*, *Miasto*, *Ulica* lub *Kod pocztowy*. Dotknij chipa, aby wyświetlić tylko wyniki danego typu. Więcej informacji w [Sortowanie wyników wyszukiwania](./search-all.md#sorting-search-results).
+Nad wynikami pojawiają się chipy z typami obiektów, takimi jak *Miasteczko*, *Miasto*, *Ulica* lub *Kod pocztowy*. Dotknij chipa, aby wyświetlić tylko wyniki danego typu. Więcej informacji w [Sortowanie wyników wyszukiwania](./search-all.md#sorting-search-results).
 
-W systemie Android, gdy środek mapy jest oddalony o więcej niż 50 m od Twojej lokalizacji, a mapa nie śledzi Twojej pozycji, wyszukiwanie odbywa się wokół środka mapy, a pole wyszukiwania pokazuje *Szukaj N km stąd*. Gdy środek mapy jest oddalony o więcej niż 70 km od Twojej lokalizacji, obok chipa sortowania pojawia się chip z obszarem wyszukiwania, *Środek mapy* lub *Moja lokalizacja*. Dotknij go, aby wybrać, gdzie szukać. Więcej informacji w [Wyszukiwanie w pobliżu](./search-all.md#search-around).
+Gdy środek mapy jest oddalony o więcej niż 50 m od Twojej lokalizacji, a mapa nie śledzi Twojej pozycji, wyszukiwanie odbywa się wokół środka mapy. W takim przypadku obok chipa sortowania może pojawić się chip z obszarem wyszukiwania. Dotknij go, aby wybrać, gdzie szukać: *Środek mapy*, *Moja lokalizacja* (*Android*) lub *W pobliżu mnie* (*iOS*). Więcej informacji w [Wyszukiwanie w pobliżu](./search-all.md#search-around).
 
 OsmAnd zapewnia kilka sposobów dotarcia do *narzędzia Wyszukiwania*, w którym znajduje się sekcja **Wyszukiwanie adresu**.
 
@@ -59,7 +59,11 @@ Karta *Adres* zawiera przyciski dla różnych sposobów wyszukiwania według adr
 - [**Wyszukiwanie według kodu pocztowego**](#postcode-search) — Zawsze dostępne. Przełącza pole wyszukiwania na wprowadzanie kodu pocztowego. Lista pozostaje pusta, dopóki nie wpiszesz co najmniej jednego znaku, po czym pojawiają się pasujące wyniki.
 - [**Wyszukiwanie według współrzędnych**](#coordinates-search) — Zawsze dostępne. Otwiera ekran wprowadzania współrzędnych.
 
-Lista **Najbliższe miasta** jest wyświetlana pod przyciskami i pokazuje do 15 miast i miasteczek wokół lokalizacji wyszukiwania, Twojej pozycji lub środka mapy. Każdy element pokazuje nazwę, jej typ, *Miasto* lub *Miasteczko*, oraz odległość i kierunek od lokalizacji wyszukiwania. W systemie Android wyświetlany jest także region.
+W systemie iOS przyciski są ułożone w dwie grupy: *Wybierz ulicę w &lt;city&gt;* i *Wybierz miasto* w pierwszej, *Wyszukiwanie według kodu pocztowego* i *Wyszukiwanie według współrzędnych* w drugiej.
+
+W systemie Android karta *Adres* pokazuje tylko wyniki adresowe: miasta, miasteczka, wsie, ulice, budynki i kody pocztowe. POI i artykuły z Wikipedii nie pojawiają się na jej listach.
+
+Lista **Najbliższe miasta** jest wyświetlana pod przyciskami i pokazuje do 15 miast i miasteczek wokół lokalizacji wyszukiwania, Twojej pozycji lub środka mapy. Każdy element pokazuje nazwę, jej typ, *Miasto* lub *Miasteczko*, odległość i kierunek od lokalizacji wyszukiwania oraz region. Dotknij miasta, aby otworzyć listę jego ulic.
 
 ## Wyszukiwanie pełnotekstowe {#full-text-search}
 
@@ -143,7 +147,7 @@ Silnik wyszukiwania toleruje również powszechne wariacje w formatowaniu adres�
 
 <TabItem value="ios" label="iOS">
 
-![Wyszukiwanie miasta iOS](@site/static/img/search/town_search_ios.png)
+![Wyszukiwanie miasta iOS](@site/static/img/search/town_search_ios.webp)
 
 </TabItem>
 
@@ -153,8 +157,8 @@ Ten sposób wyszukiwania ułatwia znajdowanie określonych lokalizacji w wybrane
 
 - Aby to zrobić, dotknij **Najpierw określ miasto/miejscowość** (Android) lub **Wybierz miasto** (iOS).
 - Na liście, która się otworzy, wybierz wymaganą miejscowość. [Tutaj](#full-text-search) opisano kolejność wyświetlania zapytań wyszukiwania i informacje dostępne dla każdego elementu.
-- W systemie Android dotknij chipa sortowania, aby wybrać *Trafność* lub *Najbliższe*. Gdy środek mapy jest oddalony o więcej niż 70 km od Twojej lokalizacji, użyj chipa obszaru wyszukiwania, aby wybrać między *Środek mapy* a *Moja lokalizacja*. Nad listą pojawiają się chipy z typami miejscowości znalezionych w wynikach, takimi jak *Miasto*, *Miasteczko* lub *Wieś*. Dotknij chipa, aby wyświetlić tylko wyniki danego typu.
-- Na następnym ekranie można kontynuować zawężanie adresu lub pokazać miejscowość na mapie. W systemie iOS dotknij *Pokaż na mapie* pod polem wyszukiwania. W systemie Android dotknij przycisku *Pokaż na mapie*, czyli pływającego przycisku w prawym dolnym rogu.
+- Dotknij chipa sortowania, aby wybrać *Trafność* lub *Najbliższe*. Użyj chipa obszaru wyszukiwania, aby wybrać, gdzie szukać. Nad listą pojawiają się chipy z typami miejscowości znalezionych w wynikach, takimi jak *Miasto*, *Miasteczko* lub *Wieś*. Dotknij chipa, aby wyświetlić tylko wyniki danego typu.
+- Na następnym ekranie można kontynuować zawężanie adresu lub pokazać miejscowość na mapie. Dotknij przycisku *Wyświetlanie na mapie* u dołu ekranu.
 - Aby sprecyzować wyszukiwanie, można wprowadzić całą lub tylko część nazwy miasta, miasteczka lub wsi, w której znajduje się szukany adres. Pozwala to zawęzić wyszukiwanie i uzyskać dokładniejszą listę.
 - Dotknięcie ostatniego elementu adresu, numeru domu lub nazwy skrzyżowania otwiera [menu kontekstowe mapy](../map/map-context-menu.md#select-an-object-single-tap) obiektu.  
 
@@ -176,7 +180,7 @@ Ten sposób wyszukiwania ułatwia znajdowanie określonych lokalizacji w wybrane
 
 <TabItem value="ios" label="iOS">
 
-![Wyszukiwanie ulicy iOS](@site/static/img/search/address_street_search_3_ios.png) ![Wyszukiwanie ulicy Android](@site/static/img/search/address_street_search_4_ios.png)
+![Wyszukiwanie ulicy iOS](@site/static/img/search/address_street_search_ios.webp) ![Wyszukiwanie ulicy iOS](@site/static/img/search/address_street_search_4_ios.png)
 
 </TabItem>
 
@@ -186,7 +190,7 @@ Wyszukiwanie ulic odbywa się w ostatnim wyszukiwanym mieście. Jego nazwa jest 
 
 - Aby skorzystać z tego typu wyszukiwania, dotknij **Wyszukaj ulicę w &lt;city&gt;** (*Android*) lub **Wybierz ulicę w &lt;city&gt;** (*iOS*).
 - Nazwa miasta jest już wpisana w polu wyszukiwania, a lista jego ulic otwiera się od razu. W polu wyszukiwania obok nazwy miasta możesz zacząć wpisywać nazwę ulicy, a lista zawęzi się, podając najbardziej odpowiednie wyniki.
-- W systemie Android dotknij chipa sortowania, aby wybrać *Trafność* lub *Najbliższe*. Gdy środek mapy jest oddalony o więcej niż 70 km od Twojej lokalizacji, użyj chipa obszaru wyszukiwania, aby wybrać między *Środek mapy* a *Moja lokalizacja*. Nad listą pojawiają się chipy z typami obiektów znalezionych w wynikach, takimi jak *Ulica* lub *Budynek*. Dotknij chipa, aby wyświetlić tylko wyniki danego typu.
+- Dotknij chipa sortowania, aby wybrać *Trafność* lub *Najbliższe*. Użyj chipa obszaru wyszukiwania, aby wybrać, gdzie szukać. Nad listą pojawiają się chipy z typami obiektów znalezionych w wynikach, takimi jak *Ulica* lub *Budynek*. Dotknij chipa, aby wyświetlić tylko wyniki danego typu.
 - Wybierz ulicę, aby otworzyć listę jej budynków. Wybierz wymagany numer domu, aby otworzyć [menu kontekstowe mapy](../map/map-context-menu.md#select-an-object-single-tap) adresu.
 - W pozostałych elementach wyszukiwanie ulic jest takie samo jak w [Wybierz miasto](#select-city).
 
@@ -204,28 +208,22 @@ Wyszukiwanie ulic odbywa się w ostatnim wyszukiwanym mieście. Jego nazwa jest 
 
 ![Wyszukiwanie kodu pocztowego Android](@site/static/img/search/postcode_android.webp)
 
-Dotknij **Wyszukiwanie według kodu pocztowego** na karcie *Adres*. Lista pozostaje pusta, dopóki nie zaczniesz pisać. Wpisz kod pocztowy, nawet jedną cyfrę, a aplikacja zaproponuje listę pasujących kodów pocztowych.
-
-- Dotknij chipa sortowania, aby wybrać *Trafność* lub *Najbliższe*. Gdy środek mapy jest oddalony o więcej niż 70 km od Twojej lokalizacji, użyj chipa obszaru wyszukiwania, aby wybrać między *Środek mapy* a *Moja lokalizacja*. Dotknij chipa *Kod pocztowy*, aby na liście wyświetlić tylko kody pocztowe.
-- Wybierz wymagany kod pocztowy. Otworzy się lista ulic z tym kodem pocztowym, a kod pozostanie w polu wyszukiwania.
-- Aby zawęzić adres, wybierz ulicę, a następnie numer domu. Otworzy to [menu kontekstowe mapy](../map/map-context-menu.md#select-an-object-single-tap) adresu.
-- Aby zobaczyć sam kod pocztowy na mapie, dotknij przycisku *Pokaż na mapie*, czyli pływającego przycisku w prawym dolnym rogu. Mapa otworzy się z [menu kontekstowym](../map/map-context-menu.md#select-an-object-single-tap) kodu pocztowego.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Wyszukiwanie kodu pocztowego iOS](@site/static/img/search/postcode_ios.png)
-
-**Aby skorzystać z *Wyszukiwania według kodu pocztowego*, wystarczy wpisać numer**, który może składać się nawet z jednej cyfry, a aplikacja zaproponuje listę dostępnych odpowiednich kodów pocztowych.
-
-- Wybierz wymagany kod i dotknij go.
-- Możesz użyć funkcji *Pokaż &lt;postcode&gt; na mapie*. Otworzy to [menu kontekstowe mapy](../map/map-context-menu.md#select-an-object-single-tap) z wybranym kodem pocztowym bez żadnych dodatkowych informacji o lokalizacji.
-- Możesz zawęzić wyszukiwanie według tego kodu, wybierając najpierw wymaganą ulicę z listy, a następnie numer.
+![Wyszukiwanie kodu pocztowego iOS](@site/static/img/search/postcode_ios.webp)
 
 </TabItem>
 
 </Tabs>
+
+Dotknij **Wyszukiwanie według kodu pocztowego** na karcie *Adres*. Lista pozostaje pusta, dopóki nie zaczniesz pisać. Wpisz kod pocztowy, nawet jedną cyfrę, a aplikacja zaproponuje listę pasujących kodów pocztowych.
+
+- Dotknij chipa sortowania, aby wybrać *Trafność* lub *Najbliższe*. Użyj chipa obszaru wyszukiwania, aby wybrać, gdzie szukać. Dotknij chipa *Kod pocztowy*, aby na liście wyświetlić tylko kody pocztowe.
+- Wybierz wymagany kod pocztowy. Otworzy się lista ulic z tym kodem pocztowym, a kod pozostanie w polu wyszukiwania.
+- Aby zawęzić adres, wybierz ulicę, a następnie numer domu. Otworzy to [menu kontekstowe mapy](../map/map-context-menu.md#select-an-object-single-tap) adresu.
+- Aby zobaczyć sam kod pocztowy na mapie, dotknij przycisku *Wyświetlanie na mapie* u dołu ekranu. Mapa otworzy się z [menu kontekstowym](../map/map-context-menu.md#select-an-object-single-tap) kodu pocztowego.
 
 **Wyszukiwanie według kodu pocztowego może być przydatne, gdy:**
 
@@ -249,7 +247,7 @@ Więcej informacji można znaleźć w **[Dane kodów pocztowych Wielkiej Brytani
 
 <TabItem value="ios" label="iOS">
 
-![Wyszukiwanie współrzędnych iOS](@site/static/img/search/coordinates_search_ios.png)
+![Wyszukiwanie współrzędnych iOS](@site/static/img/search/coordinates_search_ios.webp)
 
 </TabItem>
 
@@ -261,6 +259,6 @@ Więcej informacji można znaleźć w **[Dane kodów pocztowych Wielkiej Brytani
 ## Powiązane artykuły {#related-articles}
 
 - [Wyszukaj wszystko](./search-all.md)
-- [Eksploruj w wyszukiwaniu](./search-history.md)
+- [Przeglądaj w wyszukiwaniu](./search-history.md)
 - [Wyszukaj POI](./search-poi.md)
 - [Wyszukiwanie według współrzędnych](./search-coordinates.md)

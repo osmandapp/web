@@ -1,5 +1,5 @@
 ---
-source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
+source-hash: a69cc08b99dc5935c08ddf5bd346ccab023569d739e32c7b3c65e03f28947187
 sidebar_position: 4
 title:  Parametry pojazdu
 ---
@@ -16,7 +16,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 
-## Przegląd
+## Przegląd {#overview}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -228,7 +228,7 @@ Na przykład pozwala to na stworzenie trasy **oszczędzającej paliwo**, gdzie z
 
 Ustawienia *Szacowanego czasu przybycia* określają, jak OsmAnd oblicza czas przybycia podczas nawigacji.
 
-- **Dostosuj do mojej prędkości** — domyślnie wyłączone. Gdy ustawienie jest wyłączone, czas przybycia wynika z oczekiwanej prędkości na każdej drodze trasy. Gdy jest włączone, OsmAnd dzieli pozostałą odległość przez Twoją średnią prędkość z wybranego *Interwału*. Liczony jest tylko ruch podczas nawigacji, postoje są pomijane. Tuż po rozpoczęciu nawigacji czas przybycia łączy szacunek trasy z Twoją średnią prędkością, dopóki nie będziesz poruszać się przez cały *Interwał*.
+- **Dostosuj do mojej prędkości** — domyślnie wyłączone. Gdy ustawienie jest wyłączone, czas przybycia wynika z oczekiwanej prędkości na każdej drodze trasy. Gdy jest włączone, OsmAnd dzieli pozostałą odległość przez Twoją średnią prędkość z wybranego *Interwału*. Liczony jest tylko ruch podczas nawigacji, postoje są pomijane. Tuż po rozpoczęciu nawigacji czas przybycia łączy szacunek trasy z Twoją średnią prędkością, dopóki nie będziesz poruszać się przez cały *Interwał* lub przez 15 minut, w zależności od tego, co nastąpi wcześniej.
 - **Interwał** — okres, w którym mierzona jest Twoja średnia prędkość, od 15 sekund do 60 minut. Domyślna wartość to 15 minut. Ustawienie jest dostępne, gdy włączona jest opcja *Dostosuj do mojej prędkości*.
 
 Dostosowany czas przybycia jest wyświetlany w widżetach [*Czas do celu*](../../widgets/nav-widgets.md#time-to-destination) i [*Czas do punktu pośredniego*](../../widgets/nav-widgets.md#time-to-intermediate), w powiadomieniu nawigacyjnym oraz w [Android Auto](../auto-car.md). Czas do następnego zakrętu i komunikaty głosowe pozostają bez zmian.

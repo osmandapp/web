@@ -1,5 +1,5 @@
 ---
-source-hash: fe4113db0ceca0de38082d9504ed29de109b51547823235ea2036e5b59e91998
+source-hash: 262c9b3c37c9ae20469d501e59f631d954932ce86abb6ee05d9ff3fad6b73d1e
 sidebar_position: 9
 sidebar_label:  Planuj trasę
 title: Planowanie trasy na stronie internetowej
@@ -73,7 +73,7 @@ Jeśli masz już plik śladu, możesz zaimportować go do narzędzia Planuj tras
 
 ### Pliki lokalne {#local-files}
 
-Wszystkie trasy i ślady, które utworzysz lub zaimportujesz w narzędziu Planuj trasę, są dodawane do listy Lokalne w panelu po lewej stronie. Ułatwia to przechowywanie wielu plików GPX w jednym miejscu i przełączanie między nimi podczas planowania.
+Wszystkie trasy i ślady, które utworzysz lub zaimportujesz w narzędziu Planuj trasę, są dodawane do listy **Lokalne ślady** w panelu po lewej stronie. Ułatwia to przechowywanie wielu plików GPX w jednym miejscu i przełączanie między nimi podczas planowania.
 
 Każdy element na liście ma przełącznik, który pozwala szybko pokazywać lub ukrywać ślad na mapie. Wybierz ślad z listy, aby otworzyć go w planiście i kontynuować pracę z nim. 
 
@@ -86,11 +86,26 @@ Po utworzeniu lub zaimportowaniu trasy w narzędziu Planuj trasę otwiera się p
 
 Kliknij kontrolkę profilu, aby otworzyć okno dialogowe **Zmień profil**. Wybierz wymagany profil (na przykład Samochód, Rower lub Pieszy), a następnie wybierz, jak go zastosować: *Następne segmenty* stosuje profil tylko do nowych części dodanych od tego punktu wzwyż, natomiast *Wszystkie segmenty* przelicza całą trasę z wybranym profilem.
 
-Z panelu śladu możesz również **Usunąć** ślad z listy lokalnej.
+Z panelu śladu możesz również użyć opcji **Usuń**, aby usunąć ślad z listy lokalnej. Użyj **Cofnij**, aby anulować ostatnią zmianę śladu, taką jak dodanie punktów, wyczyszczenie punktów lub punktów orientacyjnych, przycięcie czy podział, oraz **Ponów**, aby ją powtórzyć. Panel Przegląd pokazuje wartości z poprzedniego kroku. Po użyciu *Cofnij* lub *Ponów* skorzystaj ponownie z *Wysokość (satelitarna) → przelicz ponownie*, aby zaktualizować satelitarne dane wysokości.
 
 W [panelu Przegląd](#overview-panel) możesz użyć opcji **Zapisz w chmurze**, aby zachować trasę do późniejszego użytku, oraz **Pobierz**, aby pobrać ją jako plik GPX.
 
 ![Zarządzanie śladem w OsmAnd Web](@site/static/img/web/manage_track_2_new.png) ![Zarządzanie śladem w OsmAnd Web](@site/static/img/web/change_profile.png)
+
+
+### Edytowanie punktów śladu {#edit-track-points}
+
+Aby edytować pojedynczy punkt, kliknij go prawym przyciskiem myszy na mapie. Menu pokazuje tylko czynności dostępne dla tego punktu:
+
+- **Usuń punkt** — usuwa punkt ze śladu.
+- **Przytnij przed / Przytnij po** — usuwa wszystkie punkty przed wybranym punktem lub po nim.
+- **Podziel przed / Podziel po** — dzieli ślad na osobne części w wybranym punkcie. Połączenie między częściami zostaje usunięte.
+- **Połącz przed / Połącz po** — ponownie łączy rozdzielone części. Dostępne na końcach rozdzielonych części.
+- **Profil przed / Profil po** — otwiera okno dialogowe *Zmień profil* dla segmentów przed punktem lub po nim. Opcja *Poprzedni segment* lub *Następny segment* zmienia tylko najbliższy segment, natomiast *Wszystkie poprzednie segmenty* lub *Wszystkie następne segmenty* zmienia każdy segment po tej stronie punktu.
+
+Gdy dodasz punkt z profilem routingu do zaimportowanego zarejestrowanego śladu, pojawi się okno dialogowe *Dodaj segment z wyznaczaniem trasy*. Po potwierdzeniu zarejestrowane punkty stają się jednym segmentem, którego geometrii nie można edytować. Opcje *Podziel* oraz *Profil przed / Profil po* nie są dostępne dla tego segmentu.
+
+![Edytowanie punktów śladu w OsmAnd Web](@site/static/img/web/edit_track_points.webp)
 
 
 ## Panele szczegółów śladu {#track-details-panels}
@@ -122,8 +137,8 @@ Możesz włączyć lub wyłączyć następujące opcje:
 
 Aby uzyskać dodatkowe szczegóły śladu, otwórz sekcje analizy:
 
-- Typ drogi — dzieli ślad na segmenty według klasyfikacji dróg.
-- Powierzchnia — pokazuje typy nawierzchni wzdłuż trasy na podstawie danych OSM.
+- Rodzaj drogi — dzieli ślad na segmenty według klasyfikacji dróg.
+- Nawierzchnia — pokazuje typy nawierzchni wzdłuż trasy na podstawie danych OSM.
 - Gładkość — pokazuje gładność segmentów na podstawie znaczników OSM.
 
 ![Panel Przegląd w OsmAnd Web](@site/static/img/web/overview_panel.png) 
@@ -136,7 +151,7 @@ Panel Ślad pokazuje listę punktów trasy użytych do zbudowania śladu. Użyj 
 
 ### Panel Punkty {#points-panel}
 
-Panel Punkty służy do wyświetlania i zarządzania punktami orientacyjnymi dla wybranego śladu. Punkty orientacyjne można dodać z menu kontekstowego mapy — kliknij prawym przyciskiem myszy na mapie i wybierz opcję **Dodaj punkt orientacyjny**, a następnie wypełnij szczegóły punktu orientacyjnego (takie jak nazwa, ikona i kolor) i zapisz go.
+Panel Punkty służy do wyświetlania i zarządzania punktami orientacyjnymi dla wybranego śladu. Punkty orientacyjne można dodać z menu kontekstowego mapy — kliknij prawym przyciskiem myszy na mapie i wybierz opcję **Dodaj punkt trasy**, a następnie wypełnij szczegóły punktu orientacyjnego (takie jak nazwa, ikona i kolor) i zapisz go.
 
 Edycja punktów orientacyjnych korzysta z tego samego interfejsu co [edycja Ulubionych](../web/web-favorites.md#edit-favorites). Możesz modyfikować właściwości punktu orientacyjnego, takie jak nazwa, adres, opis, ikona, kolor i kształt, korzystając ze zunifikowanego panelu edycji. Wybrany wygląd jest podglądany zarówno w panelu edycji, jak i bezpośrednio na mapie.
 

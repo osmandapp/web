@@ -1,5 +1,5 @@
 ---
-source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
+source-hash: 08b7dc41984ceb8233706355b4691209c15d17a0430de1562a11cb1adcc40045
 sidebar_position: 3
 sidebar_label: Mapa
 title: Globalna mapa na stronie internetowej
@@ -45,7 +45,7 @@ Aby je otworzyć, kliknij prawym przyciskiem myszy w dowolnym miejscu na mapie. 
 -->
 
 - **Otwórz pogodę** – Uzyskaj dostęp do [menu Pogoda](../web/web-weather.md), aby wyświetlić szczegóły pogody.
-- **Utwórz nową trasę** – Otwiera narzędzie [*Plan a route* tool](../web/web-navigation.md) z wybraną lokalizacją jako punktem początkowym lub docelowym.
+- **Utwórz nową trasę** – Otwiera narzędzie [*Planowanie trasy*](../web/web-navigation.md) z wybraną lokalizacją jako punktem początkowym lub docelowym.
 - **Dodaj ulubione** –  Umożliwia utworzenie i zapisanie [ulubionego](../web/web-favorites.md#favorites-actions) w dowolnym punkcie na mapie w celu łatwego dostępu.
 - **Trasa z** –  Ustawia wybrany punkt jako [lokalizację początkową](../web/web-navigation.md#start-a-route) dla nawigacji.
 - **Trasa do** – Ustawia wybrany punkt jako [cel nawigacji](../web/web-navigation.md#start-a-route).
@@ -73,7 +73,7 @@ Wybrany znacznik pozostaje widoczny podczas powiększania mapy.
 
 Pobliskie znaczniki mogą być ukryte, aby ułatwić zobaczenie wybranego obiektu.
 
-Gdy typ mapy [OsmAnd wektorowa (beta)](#map-type) jest włączony, możesz wybierać obiekty bezpośrednio na mapie, w tym POI, budynki, numery domów i przystanki transportu publicznego. Gdy najedziesz kursorem na obiekt, który można wybrać, wskaźnik zmienia się w dłoń ze wskazującym palcem. Obiektów bez nazwy lub ikony, takich jak drogi i ścieżki bez nazw, nie można wybrać.
+Gdy typ mapy [OsmAnd wektorowa (interaktywna)](#map-type) jest włączony, możesz wybierać obiekty bezpośrednio na mapie, w tym POI, budynki, numery domów i przystanki transportu publicznego. Gdy najedziesz kursorem na obiekt, który można wybrać, wskaźnik zmienia się w dłoń ze wskazującym palcem. Obiektów bez nazwy lub ikony, takich jak drogi i ścieżki bez nazw, nie można wybrać.
 
 Wybranie obiektu otwiera panel ze szczegółami:
 
@@ -87,31 +87,32 @@ Jeśli w wybranym punkcie znajduje się kilka obiektów, panel pokazuje je pojed
 
 
 
-## Menu Konfiguruj mapę {#configure-map-menu}
+## Menu Skonfiguruj mapę {#configure-map-menu}
 
-Menu Konfiguruj mapę umożliwia zarządzanie ustawieniami wyświetlania danych mapy, takich jak warstwy POI, ulubione, ślady, rzeźba terenu i typ mapy. To menu jest dostępne po zalogowaniu się na konto OsmAnd. Aby je otworzyć, kliknij przycisk w **lewym górnym rogu** lub uzyskaj dostęp przez **Menu**.
+Menu Skonfiguruj mapę umożliwia zarządzanie ustawieniami wyświetlania danych mapy, takich jak warstwy POI, ulubione, ślady, linie konturowe, rzeźba terenu i typ mapy. To menu jest dostępne po zalogowaniu się na konto OsmAnd. Aby je otworzyć, kliknij przycisk w **lewym górnym rogu** lub uzyskaj dostęp przez **Menu**.
 
 - [Nakładka POI...](#poi-overlay). Umożliwia wybór i wyświetlanie potrzebnych kategorii POI na mapie.
 - [Ulubione](#favorites). Przełączanie wyświetlania ulubionych na mapie.
 - [Ślady](#tracks). Zawiera ślady GPX widoczne na mapie.
 - [Przystanki transportu](#transport-stops). Przełączanie wyświetlania przystanków transportu publicznego na mapie. 
+- [Linie konturowe](#contour-lines). Przełączanie wyświetlania linii konturowych na mapie.
 - [Teren](#terrain). Włącz lub wyłącz schemat kolorów terenu na mapie.
-- [Raster (kafelki) / OsmAnd wektorowa (beta)](#map-type). Pokazuje aktualnie używany typ mapy i umożliwia przełączanie między mapą rastrową a wektorową.
+- [OsmAnd wektorowa (interaktywna) / OsmAnd rastrowa (kafelki)](#map-type). Pokazuje aktualnie używany typ mapy i umożliwia przełączanie między mapą wektorową a rastrową.
 
-![Menu POI](@site/static/img/web/configure_map_web_new.webp)
+![Menu Skonfiguruj mapę](@site/static/img/web/configure_map_web_new_2.webp)
 
 
 ### Nakładka POI {#poi-overlay}
 
 Funkcja nakładki POI umożliwia wyświetlanie punktów zainteresowania (POI) na mapie według wybranych kategorii. Jest to przydatne, gdy chcesz przeglądać miejsca bezpośrednio na mapie.
 
-Aby otworzyć nakładkę: *Menu Konfiguruj mapę → Nakładka POI*...Lista nakładek zawiera 18 kategorii. Możesz włączyć jedną kategorię lub wiele kategorii w dowolnej kombinacji. Gdy co najmniej jedna kategoria jest włączona, nakładka zapewnia działanie **Odznacz wszystko**, aby wyczyścić zaznaczenie naraz.
+Aby otworzyć nakładkę: *Menu Skonfiguruj mapę → Nakładka POI*...Lista nakładek zawiera 18 kategorii. Możesz włączyć jedną kategorię lub wiele kategorii w dowolnej kombinacji. Gdy co najmniej jedna kategoria jest włączona, nakładka zapewnia działanie **Odznacz wszystko**, aby wyczyścić zaznaczenie naraz.
 
 **Uwaga:** Jeśli szukasz konkretnego miejsca, możesz również użyć [**sekcji Wyszukaj**](web-search.md) na mapie.
 
 Gdy POI są wyświetlane, wybranie znacznika POI na mapie otwiera panel szczegółów, który pokazuje informacje dostępne dla tego obiektu. W zależności od POI, może zawierać: nazwę miejsca i typ, adres, pola kontaktowe, identyfikatory związane z OSM i współrzędne, linki referencyjne (Wikipedia, Wikidata), gdy są dostępne. 
 
-Dla POI z zdjęciami online, panel szczegółów pokazuje blok Zdjęcia online z miniaturkami. Pokaż wszystkie otwiera widok galerii z pełną listą zdjęć. W przeglądarce zdjęć OsmAnd Web wyświetla metadane zdjęcia, gdy są dostępne, w tym: datę, autora, licencję i opis.
+Dla POI z zdjęciami online, panel szczegółów pokazuje blok Zdjęcia online z miniaturkami. Wyświetl wszystko otwiera widok galerii z pełną listą zdjęć. W przeglądarce zdjęć OsmAnd Web wyświetla metadane zdjęcia, gdy są dostępne, w tym: datę, autora, licencję i opis.
 
 W panelu szczegółów POI dostępne są szybkie działania z przycisków akcji:
 - *Dodaj do ulubionych* — zapisuje POI do twoich Ulubionych.
@@ -124,7 +125,7 @@ W panelu szczegółów POI dostępne są szybkie działania z przycisków akcji:
 
 ### Ulubione {#favorites}
 
-Z jednym kliknięciem możesz przełączać ulubione włączone lub wyłączone na mapie. Jednak wyświetlane będą tylko ulubione z włączoną opcją [**Pokaż na mapie**](../web/web-favorites.md#manage-favorites).
+Z jednym kliknięciem możesz przełączać ulubione włączone lub wyłączone na mapie. Jednak wyświetlane będą tylko ulubione z włączoną opcją [**Wyświetlanie na mapie**](../web/web-favorites.md#manage-favorites).
 
 
 ### Ślady {#tracks}
@@ -138,13 +139,14 @@ Każdy ślad ma **Menu** (⋮) z następującymi poleceniami:
 
 - **Ukryj ślad**: Ukrywa aktualnie widoczny ślad na mapie.  
 - **Uczyń ślad widocznym**: Wyświetla ślad z listy Ostatnio widoczne na mapie.  
+- **Wygląd**: Otwiera panel Wygląd dla śladu z OsmAnd Cloud. Pod tą pozycją menu pokazuje ostatnio używane kolory. Kliknij kolor, aby zastosować go do śladu.
 - **Zmień nazwę**: Umożliwia zmianę nazwy śladu w celu łatwiejszej identyfikacji.  
 - **Duplikuj**: Tworzy kopię śladu.
 - **Udostępnij**: Otwiera ekran udostępniania (taki sam jak dla [Ulubionych](../web/web-favorites.md#share)).
 - **Pobierz**: Zapisuje ślad na urządzeniu lokalnym.  
 - **Usuń**: Trwale usuwa ślad z listy.
 
-Gdy otworzysz ślad, wyświetlany jest panel z górnym paskiem akcji. Pasek pokazuje nazwę śladu i zapewnia szybki dostęp do działań. Oprócz poleceń menu z trzema kropkami, górny pasek zawiera **Edytuj**. **Wygląd** jest obecnie nieaktywne.
+Gdy otworzysz ślad, wyświetlany jest panel z górnym paskiem akcji. Pasek pokazuje nazwę śladu i zapewnia szybki dostęp do działań. Oprócz poleceń menu z trzema kropkami, górny pasek zawiera **Edytuj** i **Wygląd**. W przypadku śladów z OsmAnd Cloud opcja Wygląd otwiera panel, w którym możesz zmienić kolor i szerokość śladu (*Cienka*, *Średnia*, *Gruba* lub *Niestandardowa* od 1 do 24) oraz włączyć lub wyłączyć *Strzałki kierunku* i *Ikony startu i mety*. Mapa pokazuje podgląd zmian. Kliknij **Zastosuj**, aby je zapisać. **Przywróć domyślne** przywraca wartości z pliku GPX; kliknij **Zastosuj**, aby je zapisać.
 
 Panel śladu zawiera następujące zakładki:
 
@@ -152,7 +154,7 @@ Panel śladu zawiera następujące zakładki:
 - Ślad — obecnie niezaimplementowane.
 - Punkty — pokazuje punkty trasy i punkty nawigacyjne pogrupowane według typu.
 
-![Menu Konfiguruj mapę — Ślady](@site/static/img/web/configure_map_track_new.png) ![Menu Konfiguruj mapę — Ślady](@site/static/img/web/configure_map_track_2_new.png)
+![Menu Skonfiguruj mapę — Ślady](@site/static/img/web/configure_map_track_new.webp) ![Menu Skonfiguruj mapę — Ślady](@site/static/img/web/configure_map_track_2_new.webp)
 
 ### Przystanki transportu {#transport-stops}
 
@@ -182,9 +184,27 @@ Sekcja Pobliskie trasy może wyświetlać dodatkowe trasy zlokalizowane blisko w
 
 ![Przystanki transportu](@site/static/img/web/configure_map_transport_stops.png)
 
+### Linie konturowe {#contour-lines}
+
+**Linie konturowe** pokazują ukształtowanie terenu i jego wysokość. To funkcja płatna, dostępna w [Maps+ lub OsmAnd Pro](https://osmand.net/docs/user/purchases/).
+
+Aby je wyświetlić, włącz przełącznik **Linie konturowe** w menu Skonfiguruj mapę. Przełącznik jest domyślnie wyłączony.
+
+Linie konturowe są dostępne na mapie [OsmAnd wektorowa (interaktywna)](#map-type). Jeśli wybrana jest mapa rastrowa, pozycja ta pokazuje podpowiedź *Dostępne z mapami wektorowymi*. Kliknij ją, aby zmienić typ mapy na wektorową, a następnie włącz przełącznik.
+
+Poziom szczegółowości zależy od powiększenia mapy, które jest pokazane w adresie URL strony po znaku `#`:
+
+- **Powiększenie 13** — na mapie pojawiają się linie konturowe.
+- **Powiększenie 14** — pojawiają się etykiety wysokości, z odstępami od 20 m lub 200 stóp.
+- **Powiększenie 15 i większe** — pojawiają się bardziej szczegółowe etykiety, z odstępami od 10 m lub 40 stóp.
+
+Wysokość jest pokazywana w stopach, jeśli wybrana opcja [Jednostki długości](#units) używa stóp, a w metrach dla wszystkich pozostałych opcji.
+
+![Menu Skonfiguruj mapę — Linie konturowe](@site/static/img/web/configure_map_contour_lines.webp)
+
 ### Teren {#terrain}
 
-Sekcja **Teren** jest funkcją płatną <ProFeature/>. Aby korzystać z tej funkcji, musisz najpierw zalogować się na swoje konto OsmAnd Pro.
+Sekcja **Teren** jest funkcją płatną, dostępną w [Maps+ lub OsmAnd Pro](https://osmand.net/docs/user/purchases/). Aby korzystać z tej funkcji, musisz najpierw zalogować się na swoje konto OsmAnd.
 
 W tej sekcji możesz:
 
@@ -194,18 +214,20 @@ W tej sekcji możesz:
   - **Wysokość**
 - Dostosować widoczność wybranej warstwy terenu od **0% do 100%**.
 
-![Menu Konfiguruj mapę — Teren](@site/static/img/web/configure_map_terrain.png)
+![Menu Skonfiguruj mapę — Teren](@site/static/img/web/configure_map_terrain.png)
 
 ### Typ mapy {#map-type}
 
-Wybierz element typu mapy w menu Konfiguruj mapę, aby wybrać jedną z następujących opcji:
+Wybierz element typu mapy w menu Skonfiguruj mapę, aby wybrać jedną z następujących opcji:
 
-- **Raster (kafelki)** — domyślny typ mapy. W tym typie mapy możesz wybierać tylko znaczniki wyświetlane nad mapą, takie jak wyniki [wyszukiwania](web-search.md), znaczniki [nakładki POI](#poi-overlay), [ulubione](#favorites) i [przystanki transportu](#transport-stops).
-- **OsmAnd wektorowa (beta)** — mapa wektorowa. W tym typie mapy możesz [wybierać obiekty bezpośrednio na mapie](#selected-object).
+- **OsmAnd wektorowa (interaktywna)** — domyślny typ mapy. Pokazuje szczegółowe dane mapy w stylu podobnym do aplikacji OsmAnd. W tym typie mapy możesz [wybierać obiekty bezpośrednio na mapie](#selected-object).
+- **OsmAnd rastrowa (kafelki)** — mapa wyświetlana w postaci gotowych obrazów. W tym typie mapy możesz wybierać tylko znaczniki wyświetlane nad mapą, takie jak wyniki [wyszukiwania](web-search.md), znaczniki [nakładki POI](#poi-overlay), [ulubione](#favorites) i [przystanki transportu](#transport-stops).
 
-Wybrany typ mapy jest zapisywany i stosowany przy następnym otwarciu mapy. **Przywróć domyślne** w nagłówku menu Konfiguruj mapę przełącza mapę z powrotem na **Raster (kafelki)**.
+Wybrany typ mapy jest zapisywany i stosowany przy następnym otwarciu mapy. **Przywróć domyślne** w nagłówku menu Skonfiguruj mapę przełącza mapę z powrotem na **OsmAnd wektorowa (interaktywna)**.
 
-Mapa wektorowa wymaga przeglądarki z obsługą WebGL. Jeśli WebGL jest niedostępny, mapa automatycznie przełącza się na **Raster (kafelki)**.
+Podczas wczytywania mapy wektorowej na przycisku Skonfiguruj mapę wyświetlany jest pierścień postępu.
+
+Mapa wektorowa wymaga przeglądarki z obsługą WebGL. Jeśli WebGL jest niedostępny, mapa automatycznie przełącza się na **OsmAnd rastrowa (kafelki)**.
 
 
 ## Ustawienia {#settings}
@@ -307,7 +329,7 @@ W zależności od określonych parametrów, ciągi URL mogą zawierać:
 
 5. **Konto**&nbsp; – &nbsp;`osmand.net/map/account`
 
-6. **Konfiguruj mapę**&nbsp; – &nbsp;`osmand.net/map/configure/`
+6. **Skonfiguruj mapę**&nbsp; – &nbsp;`osmand.net/map/configure/`
 
 7. **Ślady**&nbsp; – &nbsp;`osmand.net/map/mydata/tracks`
 

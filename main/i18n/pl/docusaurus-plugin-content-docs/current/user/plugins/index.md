@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title:  Wtyczki
 ---
@@ -36,7 +36,7 @@ Aby uzyskać dostęp do funkcjonalności wtyczki, należy ją najpierw [włączy
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Włącz*
 
-![Włącz wtyczki Android](@site/static/img/settings/plugins_enable_android.png) ![Przykład wtyczki Android](@site/static/img/settings/plugin_example_android.png)
+![Włącz wtyczki Android](@site/static/img/settings/plugins_enable_android.webp) ![Przykład wtyczki Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -78,10 +78,11 @@ Wtyczki OsmAnd mogą rozszerzać następujące grupy funkcji: **Warstwy**, **Wid
 | [Pogoda](../plugins/weather.md) | [Warstwa mapy](../plugins/weather.md#display-weather-on-the-map), [Widżet](../plugins/weather#weather-widgets), [Ekran](../plugins/weather.md#weather-forecast-screen) |
 | [Widok mapy morskiej](#nautical-map-view) | [Styl mapy](../plugins/nautical-charts.md#nautical-map-style), [Profil](../plugins/nautical-charts.md#nautical-profile)  |
 | [Widok mapy narciarskiej](#ski-map-view) | [Styl mapy](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Profil](../plugins/ski-maps.md#skiing-profile) |
-|[Notatki audio/wideo](#audiovideo-notes) 🤖  | [Warstwa mapy](../plugins/audio-video-notes.md#show-all-on-the-map), [Menu kontekstowe](../plugins/audio-video-notes.md#create-a-single-note), [Widżet](../plugins/audio-video-notes.md#recording-widget) |
+|[Media](#media) 🤖  | [Warstwa mapy](../plugins/audio-video-notes.md#show-all-on-the-map), [Menu kontekstowe](../plugins/audio-video-notes.md#create-a-single-note), [Widżet](../plugins/audio-video-notes.md#recording-widget) |
 |[Pozycja parkowania](#parking-position) | [Menu kontekstowe](../plugins/parking.md#set-a-spot), [Widżet](../plugins/parking.md#parking-widget) |
 |[Edycja OpenStreetMap](#openstreetmap-editing)| [Warstwa mapy](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Warstwa mapy](../plugins/mapillary.md#map-layer), [Menu kontekstowe](../plugins/mapillary.md#map-context-menu) , [Widżet](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Warstwa mapy](../plugins/panoramax.md#map-layer) |
 |[Czujniki zewnętrzne](#external-sensors) | [Widżet](../plugins/external-sensors.md#widgets) |
 |[Metryki pojazdu](#vehicle-metrics)  | [Ustawienia niestandardowe](../plugins/vehicle-metrics#scanner-settings), [Widżet](../plugins/vehicle-metrics#widgets) |
 |[Astronomia](#astronomy)  | [Ekran](../plugins/astronomy.md#star-map-screen), [Menu kontekstowe](../plugins/astronomy.md#context-menu) |
@@ -106,7 +107,7 @@ Większość wtyczek zapewnia określone ustawienia profilu lub ustawienia globa
 
 <TabItem value="android" label="Android">
 
-![Ustawienia wtyczki Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Ustawienia wtyczki Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Ustawienia wtyczki Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Ustawienia wtyczki Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -126,7 +127,7 @@ Następujące wtyczki zapewniają własne ustawienia:
 |:------------|:-------|
 | [Nagrywanie trasy](#trip-recording) | Skonfiguruj [tryby działania](../plugins/trip-recording.md#required-setup-parameters) nagrywania trasy |
 | [Pogoda](#weather) | Skonfiguruj jednostki miary do wyświetlania zdarzeń pogodowych |
-|[Notatki audio/wideo](#audiovideo-notes) 🤖  | Wybierz [format wideo, czas przechowywania itp.](../plugins/audio-video-notes.md#plugin-settings) |
+|[Media](#media) 🤖  | Wybierz [format wideo, czas przechowywania itp.](../plugins/audio-video-notes.md#plugin-settings) |
 |[Edycja OpenStreetMap](#openstreetmap-editing)| Określ [login](../plugins/osm-editing.md#settings) użytkownika  |
 |  [Czujniki zewnętrzne](#external-sensors) 🤖  | Połącz z urządzeniem zewnętrznym [Ustawienia](../plugins/external-sensors.md#required-setup-parameters) |
 |  [Dostępność](#accessibility) 🤖  | [Ustawienia](../plugins/accessibility.md#plugin-settings) pozwalają na używanie [funkcji Dostępności Androida](https://www.android.com/accessibility/) wewnątrz OsmAnd. |
@@ -170,9 +171,9 @@ Widok mapy morskiej zapewnia szczegółową graficzną reprezentację oceanów, 
 
 Widok mapy narciarskiej pokazuje zimowe kolory i trasy zjazdowe lub biegowe, a także kolejki linowe, wyciągi krzesełkowe, obiekty i usługi w pobliżu, co jest przydatne do nawigacji w miejscach takich jak tereny rekreacyjne, ośrodki narciarskie i snowparki.
 
-### [Notatki audio/wideo](./audio-video-notes.md) {#audiovideo-notes}
+### [Media](./audio-video-notes.md) {#media}
 
-Twórz notatki audio/wideo do wykorzystania w przyszłości, np. w celu zapamiętania wydarzenia, sceny lub interakcji. Utworzone notatki audio/wideo są dostępne z *Moich miejsc*, a także na mapie jako indywidualna warstwa stworzonych przez użytkownika historii i myśli powiązanych z geolokalizacją. Tylko dla Androida.  
+Twórz notatki audio, wideo i zdjęciowe do wykorzystania w przyszłości, np. w celu zapamiętania wydarzenia, sceny lub interakcji. Utworzone notatki są dostępne w [zakładce Media](../personal/myplaces.md#media) w *Moich miejscach*, a także na mapie jako indywidualna warstwa stworzonych przez użytkownika historii i myśli powiązanych z geolokalizacją. Tylko dla Androida.  
 
 ### [Pozycja parkowania](./parking.md) {#parking-position}
 
@@ -185,6 +186,10 @@ Wtyczka do edycji OpenStreetMap pozwala na wnoszenie wkładu w OpenStreetMap, gl
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 Zobacz widoki na poziomie ulicy swoich tras lub interesujących miejsc, dostarczane przez [Mapillary](https://www.mapillary.com/) (wymagane jest połączenie z Internetem).  
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Przeglądaj zdjęcia z poziomu ulicy z serwisu [Panoramax](https://panoramax.xyz/), federacyjnej platformy zdjęć na otwartych licencjach, i sprawdzaj, gdzie zdjęcia zostały już wykonane (wymagane jest połączenie z Internetem).  
 
 ### [Czujniki zewnętrzne](./external-sensors.md) {#external-sensors}
 
@@ -217,3 +222,8 @@ Wyświetlaj pozycje AIS i informacje o otaczających statkach. Dane AIS są odbi
 ## [Utwórz własną wtyczkę](./custom.md) {#create-a-custom-plugin}
 
 Możesz stworzyć własną wtyczkę, postępując zgodnie z artykułem *Pakiet niestandardowy*.
+
+
+_______
+
+

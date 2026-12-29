@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title:  Konfiguracja ekranu
 ---
@@ -615,6 +615,13 @@ Gdy **<Translate ios="true" ids="screen_elements"/>** jest ustawione na **<Trans
 
 Kopiowana jest tylko lista widżetów, a operacja dotyczy tego samego profilu.
 
+Na iPhone Duo ustawienie **<Translate ios="true" ids="unfolded_screen"/>** w *<Translate ios="true" ids="layer_map_appearance"/>* określa, czy po rozłożeniu urządzenia używany jest układ **<Translate ios="true" ids="map_orientation_portrait"/>**, czy **<Translate ios="true" ids="map_orientation_landscape"/>**. Ustawienie jest zapisywane osobno dla każdego profilu. Gdy urządzenie jest złożone, układ jak zwykle dostosowuje się do orientacji ekranu.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – na rozłożonym ekranie zawsze używany jest układ pionowy.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – układ poziomy jest używany, gdy urządzenie trzymasz pionowo, a układ pionowy, gdy trzymasz je bokiem.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – układ pionowy jest używany, gdy urządzenie trzymasz pionowo, a układ poziomy, gdy trzymasz je bokiem.
+- **<Translate ios="true" ids="shared_string_always"/>** – na rozłożonym ekranie zawsze używany jest układ poziomy. Ta opcja jest wybrana domyślnie.
+
 </TabItem>
 
 </Tabs>
@@ -716,7 +723,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance
     - [Kompas](../widgets/map-buttons.md#display-options). Wskazuje, jak mapa jest zorientowana na urządzeniu.  
     3 widoki: *Zawsze widoczny*, *Zawsze ukryty*, *Widoczny, jeśli mapa jest obrócona*.
 
-    - [Konfiguruj mapę](../map/configure-map-menu.md). Dostęp do opcji modyfikacji stylu mapy, warstw i dodatkowych ustawień.
+    - [Skonfiguruj mapę](../map/configure-map-menu.md). Dostęp do opcji modyfikacji stylu mapy, warstw i dodatkowych ustawień.
 
     - [Menu](../widgets/map-buttons.md#main-menu). Otwiera główne menu aplikacji, dając dostęp do wszystkich funkcji.
 

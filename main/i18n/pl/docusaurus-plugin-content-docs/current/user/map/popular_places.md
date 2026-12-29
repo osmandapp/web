@@ -1,5 +1,5 @@
 ---
-source-hash: ff258064d779b26129f3ed54a6c4982b439d96449a0d7c6d702aefdfb1ea57ae
+source-hash: f068bb5dc323d7b7970101a3c90698cfceebd7d73937c5a17768ba1d34afd5bf
 sidebar_position: 8
 title: Popularne miejsca
 ---
@@ -38,6 +38,12 @@ Obecnie wyselekcjonowana baza danych zawiera około **50 000 do 150 000 najwyże
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+![Popularne miejsca](@site/static/img/map/popular_places/popular_places.webp) ![Popularne miejsca](@site/static/img/map/popular_places/popular_places_1.webp)
+
+</TabItem>
+
 </Tabs>
 
 
@@ -62,22 +68,20 @@ Istnieją dwa główne sposoby dostępu do tej funkcji:
 
 - **Wersja bezpłatna**  
   Dostęp przez [Wyszukiwanie](#explore-in-search) w celu przeglądania pobliskich miejsc w widoku listy.  
-  *<Translate android="true" ids="android_button_seq"/> only*. Przejdź do: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
+  Przejdź do: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>* 
   
-  Ta lista Eksploruj pokazuje miejsca z Wikipedii/Wikidata uszeregowane według popularności w pobliżu i działa online. Wyświetla do 50 miejsc. Ponieważ wyniki Eksploruj/Wikipedia są uszeregowane według ocen, kolejność w tych wynikach może różnić się od zwykłego wyszukiwania POI.
+  Ta lista Przeglądaj pokazuje miejsca z Wikipedii/Wikidata uszeregowane według popularności w pobliżu i działa online. Na Androidzie wyświetla do 50 miejsc. Ponieważ wyniki Przeglądaj/Wikipedia są uszeregowane według ocen, kolejność w tych wynikach może różnić się od zwykłego wyszukiwania POI.
 
 - **Wersje płatne** *(Maps+ i OsmAnd Pro)*  
-  Włącz nakładkę wizualną w [Konfiguracji mapy](#enable-layer).  
-  *<Translate android="true" ids="android_button_seq"/> & iOS*. Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
+  Włącz nakładkę wizualną w [Skonfiguruj mapę](#enable-layer).  
+  Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
 
   W tym trybie popularne POI pojawiają się bezpośrednio na mapie z miniaturkami podglądu i treściami z Wikipedii.
 
   Możesz przełączać się między źródłami Wikipedii **online** i **offline** w ustawieniach nakładki. Dowiedz się więcej w sekcji [Włącz warstwę](#enable-layer).
 
 
-## Eksploruj w wyszukiwaniu {#explore-in-search}
-
-<InfoAndroidOnly/>
+## Przeglądaj w wyszukiwaniu {#explore-in-search}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -85,13 +89,21 @@ Istnieją dwa główne sposoby dostępu do tej funkcji:
 
 Przejdź do: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
 
-![Tryb Odkrywaj](@site/static/img/map/popular_places/popular_places_search.webp) ![Tryb Odkrywaj](@site/static/img/map/popular_places/popular_places_search_2.webp)
+![Tryb Przeglądaj](@site/static/img/map/popular_places/popular_places_search.webp) ![Tryb Przeglądaj](@site/static/img/map/popular_places/popular_places_search_2.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+Przejdź do: *<Translate ios="true" ids="shared_string_search,shared_string_explore,popular_places_nearby"/>*
+
+![Tryb Przeglądaj iOS](@site/static/img/search/history_search_new_ios.webp) ![Tryb Przeglądaj iOS](@site/static/img/search/popular_places_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-Sekcja **<Translate android="true" ids="popular_places_nearby"/>** wyświetla przewijaną listę najwyżej ocenianych punktów orientacyjnych w pobliżu Twojej bieżącej lokalizacji. Każdy element zawiera:
+Sekcja **<Translate android="true" ids="popular_places_nearby"/>** wyświetla najwyżej oceniane punktów orientacyjnych w pobliżu Twojej bieżącej lokalizacji. Każdy element zawiera:
 
 - Nazwa miejsca.
 - Krótki opis.
@@ -99,13 +111,15 @@ Sekcja **<Translate android="true" ids="popular_places_nearby"/>** wyświetla pr
 - Odległość i kierunek.
 - Miniatura obrazu (jeśli dostępna).
 
-Dotknij **Pokaż wszystko**, aby wyświetlić pełną listę, lub **Pokaż na mapie**, aby wyświetlić wszystkie wymienione POI na mapie.
+Na Androidzie sekcja wyświetla przewijaną listę. Dotknij **Wyświetl wszystko**, aby wyświetlić pełną listę, lub **Wyświetlanie na mapie**, aby wyświetlić wszystkie wymienione POI na mapie.
+
+Na iOS sekcja wyświetla 3 miejsca. Stuknij *Wyświetl wszystko*, aby otworzyć ekran *Popularne miejsca*. Możesz tam przeszukiwać listę według nazwy, sortować miejsca według opcji *Trafność* lub *Najbliższe* i stuknąć *Wyświetlanie na mapie*, aby wyświetlić miejsca na mapie. Karty na tym ekranie pokazują także adres, godziny otwarcia i opis.
 
 Dotknięcie dowolnego miejsca otwiera [menu kontekstowe POI](./map-context-menu.md), w którym można przeglądać zdjęcia i uzyskiwać dostęp do powiązanych [treści z Wikipedii](../plugins/wikipedia.md).
 
 :::tip
-Tryb eksploracji oparty na wyszukiwaniu działa **tylko online** w wersji bezpłatnej.  
-Aby korzystać z niego **offline**, potrzebujesz subskrypcji [Maps+ lub OsmAnd Pro](../purchases/android.md) oraz pobranych [map Wikipedii](../plugins/wikipedia.md).
+Tryb Przeglądaj oparty na wyszukiwaniu działa **tylko online** w wersji bezpłatnej.  
+Aby korzystać z niego **offline**, potrzebujesz subskrypcji [Maps+ lub OsmAnd Pro](../purchases/index.md) oraz pobranych [map Wikipedii](../plugins/wikipedia.md).
 :::
 
 
@@ -131,7 +145,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map"/> →
 
 </Tabs>
 
-Funkcja **Popularne miejsca (Wikipedia)** jest dostępna w menu [Konfiguracja mapy](./configure-map-menu.md). Aby wyświetlać popularne miejsca bezpośrednio na mapie, włącz warstwę POI z danymi z Wikipedii, używając obrazów z Wikidata.
+Funkcja **Popularne miejsca (Wikipedia)** jest dostępna w menu [Skonfiguruj mapę](./configure-map-menu.md). Aby wyświetlać popularne miejsca bezpośrednio na mapie, włącz warstwę POI z danymi z Wikipedii, używając obrazów z Wikidata.
 
 Przed użyciem tej funkcji:
 
@@ -175,7 +189,7 @@ Dotknięcie POI na mapie otwiera [menu kontekstowe POI](./map-context-menu.md), 
 
 </Tabs>
 
-Jest to sekcja w [menu kontekstowym POI](./map-context-menu.md), która wyświetla podgląd zdjęcia wybranego popularnego miejsca (Wikipedia) oraz zdjęcia powiązane z POI w OpenStreetMap. Zdjęcie z tagu [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) POI jest wyświetlane jako pierwsze, nawet gdy [wtyczka Mapillary](../plugins/mapillary.md) jest wyłączona. W systemie Android zdjęcia z tagu [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) są wyświetlane jako następne, więc kolejność jest taka: Mapillary, Panoramax, Wikimedia. Możesz przewijać w poziomie, aby przeglądać dostępne zdjęcia, lub dotknąć dowolnego obrazu, aby otworzyć go w [trybie pełnoekranowym](#gallery).
+Jest to sekcja w [menu kontekstowym POI](./map-context-menu.md), która wyświetla podgląd zdjęcia wybranego popularnego miejsca (Wikipedia) oraz zdjęcia powiązane z POI w OpenStreetMap. Zdjęcie z tagu [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) POI jest wyświetlane jako pierwsze, nawet gdy [wtyczka Mapillary](../plugins/mapillary.md) jest wyłączona. W systemie Android zdjęcia z tagu [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) są wyświetlane jako następne, więc kolejność jest taka: Mapillary, Panoramax, Wikimedia. Jeśli tag `panoramax` zawiera kilka zdjęć, wyświetlane jest każde z nich. Możesz przewijać w poziomie, aby przeglądać dostępne zdjęcia, lub dotknąć dowolnego obrazu, aby otworzyć go w [trybie pełnoekranowym](#gallery).
 
 Obrazy przeglądane online są automatycznie buforowane dla dostępu offline. Buforowane zdjęcia wyświetlają mały znacznik offline w rogu. Siatka podglądu dostosowuje się do rozmiaru ekranu na iPadOS i macOS, zapewniając wygodne rozmieszczenie obrazów na większych wyświetlaczach. OsmAnd unika również wyzwalania powtarzających się żądań sieciowych po zamknięciu sekcji Zdjęcia online oraz anuluje poprzednie żądania podczas szybkiego przełączania między różnymi POI.
 
@@ -199,7 +213,7 @@ Obrazy przeglądane online są automatycznie buforowane dla dostępu offline. Bu
 
 </Tabs>
 
-**Menu Galerii** może wyświetlić do **100 obrazów** związanych z wybranym punktem POI. Aby wyświetlić te obrazy, dotknij **Pokaż wszystko** (Android) / **Zobacz wszystko** (iOS). Możesz przesuwać palcem po wszystkich dostępnych zdjęciach. Krótkie dotknięcie zdjęcia otwiera szczegółowy widok pokazujący: *Opis (do dwóch linii, tylko Android)*, *Nazwa*, *Data dodania*, *Autor*, *Licencja*.
+**Menu Galerii** może wyświetlić do **100 obrazów** związanych z wybranym punktem POI. Aby wyświetlić te obrazy, dotknij **Wyświetl wszystko** (Android) / **Zobacz wszystko** (iOS). Możesz przesuwać palcem po wszystkich dostępnych zdjęciach. Krótkie dotknięcie zdjęcia otwiera szczegółowy widok pokazujący: *Opis (do dwóch linii, tylko Android)*, *Nazwa*, *Data dodania*, *Autor*, *Licencja*.
 
 Na iOS, iPadOS i macOS możesz nawigować po zdjęciach za pomocą klawiszy klawiatury (←/→ do poruszania się między obrazami, Enter/Spacja do otwierania).
 
@@ -209,12 +223,12 @@ Możesz także wykonać następujące czynności na każdym zdjęciu:
   Udostępnij wybrane zdjęcie za pomocą dowolnej kompatybilnej aplikacji zainstalowanej na urządzeniu (np. komunikatora, e-maila lub mediów społecznościowych). Udostępniona treść zawiera obraz i link do jego źródła (jeśli jest dostępny).
 
 - **Szczegóły**  
-  Otwórz szczegółowy widok pokazujący metadane obrazu, w tym: *Opis (pełny tekst)*, *Nazwa*, *Data dodania*, *Autor*, *Licencja*, *Źródło* i *Link bezpośredni*. Na Androidzie zdjęcia z Mapillary pokazują *Autor*, *Dodano* (data wykonania), *Źródło*, *Licencja* oraz *Link* do strony zdjęcia w serwisie [Mapillary](https://www.mapillary.com/).
+  Otwórz szczegółowy widok pokazujący metadane obrazu, w tym: *Opis (pełny tekst)*, *Nazwa*, *Data dodania*, *Autor*, *Licencja*, *Źródło* i *Link bezpośredni*. Na Androidzie zdjęcia z Mapillary i Panoramax pokazują *Autor*, *Dodano* (data wykonania), *Źródło*, *Licencja* oraz *Link* do strony zdjęcia w serwisie [Mapillary](https://www.mapillary.com/) lub [Panoramax](https://panoramax.xyz/). Zdjęcia 360° z Panoramax są w OsmAnd wyświetlane na płasko. Aby je obracać, otwórz stronę zdjęcia za pomocą *Link*.
 
   **Uwaga:** Język opisu zależy od języka wyświetlania aplikacji. Jeśli opis w wybranym języku nie jest dostępny, OsmAnd pokazuje wersję angielską lub pierwszą dostępną tłumaczenie.
 
 - **Otwórz w przeglądarce**  
-  Uruchom stronę źródłową obrazu (zwykle na [Wikimedia Commons](https://commons.wikimedia.org/) lub stronę przeglądarki zdjęć w przypadku zdjęć z Mapillary) w domyślnej przeglądarce. Pozwala to na wyświetlenie pełnego obrazu, informacji o licencji i powiązanych treści.
+  Uruchom stronę źródłową obrazu (zwykle na [Wikimedia Commons](https://commons.wikimedia.org/) lub stronę przeglądarki zdjęć w przypadku zdjęć z Mapillary i Panoramax) w domyślnej przeglądarce. Pozwala to na wyświetlenie pełnego obrazu, informacji o licencji i powiązanych treści.
 
 - **Pobierz**  
   Zapisz obraz w pamięci urządzenia. Pobrany obraz można znaleźć w domyślnym folderze Pobrane na urządzeniu i uzyskać do niego dostęp w trybie offline.
@@ -225,6 +239,6 @@ Możesz także wykonać następujące czynności na każdym zdjęciu:
 ## Powiązane artykuły {#related-articles}
 
 - [Menu kontekstowe mapy](./map-context-menu.md)
-- [Konfiguracja mapy](./configure-map-menu.md)
+- [Skonfiguruj mapę](./configure-map-menu.md)
 - [Wyszukiwanie POI](../search/search-poi.md)
 - [Wtyczka Wikipedia](../plugins/wikipedia.md)

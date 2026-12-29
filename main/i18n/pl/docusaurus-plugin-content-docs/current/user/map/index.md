@@ -15,9 +15,9 @@ Jak wchodzić w interakcje z mapą za pomocą przycisków i gestów, aby móc pr
 
 Menu kontekstowe mapy zawiera informacje o wybranym obiekcie na mapie i umożliwia udostępnianie, edytowanie, przenoszenie lub nawigowanie do tego miejsca.
 
-## [Konfiguruj mapę](./configure-map-menu.md) {#configure-map}
+## [Skonfiguruj mapę](./configure-map-menu.md) {#configure-map}
 
-Menu Konfiguruj mapę jest ważnym elementem *Menu Głównego* OsmAnd, w którym można dostosować wyświetlanie mapy do własnych potrzeb. Możesz wyróżnić swoje ulubione punkty, znaczniki nawigacyjne lub specjalne punkty zainteresowania na mapie; wyświetlić określone trasy lub pliki GPX innych firm; nałożyć informacje o terenie, obrazy satelitarne lub inne dostępne obrazy bitmapowe; wyświetlić informacje o transporcie publicznym; i zmienić styl mapy.
+Menu Skonfiguruj mapę jest ważnym elementem *Menu Głównego* OsmAnd, w którym można dostosować wyświetlanie mapy do własnych potrzeb. Możesz wyróżnić swoje ulubione punkty, znaczniki nawigacyjne lub specjalne punkty zainteresowania na mapie; wyświetlić określone trasy lub pliki GPX innych firm; nałożyć informacje o terenie, obrazy satelitarne lub inne dostępne obrazy bitmapowe; wyświetlić informacje o transporcie publicznym; i zmienić styl mapy.
 
 ## [Mapy wektorowe](./vector-maps.md) {#vector-maps}
 

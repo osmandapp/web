@@ -1,7 +1,7 @@
 ---
 source-hash: 34cdbd7faeeddcb957aff2e6c83967fb6111c3baa30d876cbad58ab2801cd0d1
 sidebar_position: 8
-title:  Boat routing
+title:  Nawigacja dla łodzi
 ---
 
 import Tabs from '@theme/Tabs';
@@ -78,7 +78,7 @@ Zwykle *Nawigacja dla łodzi* jest używana z profilem łodzi (ostatni włączon
 
 2. Profil Łódź obsługuje również **trasy promowe (`route=ferry`)**, gdy opcja **Zezwalaj na promy** jest włączona. Oznacza to, że jeśli trasy promowe są obecne na mapie, będą używane podczas obliczania tras dla łodzi.
 
-3. Jeśli w OSM nie są zmapowane odpowiednie drogi wodne lub trasy promowe, silnik nawigacji może nie być w stanie skonstruować właściwej trasy. W takich przypadkach możesz użyć narzędzia [Zaplanuj trasę](../../plan-route/create-route.md) i umieścić punkty trasy ręcznie.
+3. Jeśli w OSM nie są zmapowane odpowiednie drogi wodne lub trasy promowe, silnik nawigacji może nie być w stanie skonstruować właściwej trasy. W takich przypadkach możesz użyć narzędzia Zaplanuj trasę i umieścić punkty trasy ręcznie.
 
 :::
 
@@ -97,7 +97,7 @@ Te typy tras dla profilu łodzi można aktywować, korzystając z następującej
 ### Wyznaczanie tras bezpośrednio do punktu dla łodzi {#direct-to-point-routing-for-boat}
 
 :::note
-Podczas korzystania z typów nawigacji Bezpośrednio do punktu i Łódź, potrzebne będą [dane o izobatach głębokości](../../plugins/nautical-charts.md#nautical-map-style), które można włączyć i ustawić w *Konfiguruj mapę*.
+Podczas korzystania z typów nawigacji Bezpośrednio do punktu i Łódź, potrzebne będą [dane o izobatach głębokości](../../plugins/nautical-charts.md#nautical-map-style), które można włączyć i ustawić w *Skonfiguruj mapę*.
 :::
 
 Typ trasy [Bezpośrednio do punktu](./direct-to-point-routing.md) może być używany z profilem łodzi, gdy chcesz nawigować łodzią na otwartej wodzie bez podążania określoną trasą lub drogą wodną. Ten typ trasy pozwala ustawić punkt docelowy, a OsmAnd obliczy bezpośrednią ścieżkę do tego punktu z bieżącej lokalizacji. Ten typ wyznaczania tras nie uwzględnia charakterystyki łodzi, takiej jak minimalna i maksymalna prędkość, wysokość i szerokość. Trasa nie zostanie przeliczona w przypadku zboczenia z niej.

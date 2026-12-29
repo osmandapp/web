@@ -73,7 +73,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_se
 Styl mapy Zimowy i narciarski podświetla szlaki, trasy skiturowe, tory saneczkowe oraz informacje związane z zimą i narciarstwem. Aby wyświetlić styl na mapie, należy dokonać następujących ustawień:
 
 1. Wybierz wymagany [profil](../personal/profiles.md).  
-2. Otwórz [Konfiguruj mapę](../map/configure-map-menu.md).  
+2. Otwórz [Skonfiguruj mapę](../map/configure-map-menu.md).  
 3. Przewiż w dół do Styl mapy/Typ mapy, otwórz i zaznacz **Zimowy i narciarski**.
 
 :::tip konfiguracje
@@ -211,7 +211,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,map_wi
 
 </Tabs>
 
-Aby sprawdzić na mapie, czy dana trasa jest ratrakowana, należy włączyć opcję **<Translate android="true" ids="rendering_attr_pisteGrooming_name"/>** na liście **<Translate android="true" ids="rendering_category_details"/>** otwartej z menu [Konfiguruj mapę](../map/configure-map-menu.md).  
+Aby sprawdzić na mapie, czy dana trasa jest ratrakowana, należy włączyć opcję **<Translate android="true" ids="rendering_attr_pisteGrooming_name"/>** na liście **<Translate android="true" ids="rendering_category_details"/>** otwartej z menu [Skonfiguruj mapę](../map/configure-map-menu.md).  
 Specjalne maszyny (ratraki) przygotowują trasy do odpowiednich aktywności, takich jak łyżwiarstwo klasyczne, łyżwiarstwo i inne. Ta sama trasa może być ratrakowana w różny sposób na różnych obszarach.
 
 ### Trasy narciarskie {#ski-slope-routes}
@@ -237,7 +237,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,render
 
 </Tabs>
 
-Aby dowiedzieć się, po których trasach poza ośrodkiem narciarskim można nawigować, należy włączyć opcję **Stoki i trasy narciarskie** na liście [**<Translate android="true" ids="rendering_category_routes"/>**](../map/routes/types-of-routes.md), otwartej z menu [Konfiguruj mapę](../map/configure-map-menu.md).  
+Aby dowiedzieć się, po których trasach poza ośrodkiem narciarskim można nawigować, należy włączyć opcję **Stoki i trasy narciarskie** na liście [**<Translate android="true" ids="rendering_category_routes"/>**](../map/routes/types-of-routes.md), otwartej z menu [Skonfiguruj mapę](../map/configure-map-menu.md).  
 
 Przy włączonym profilu Narciarstwo, nawigacji narciarskiej i [stylu mapy Zimowy i narciarski](../map/map-styles.md#winter-and-ski), [stoki i trasy narciarskie](../map/routes/types-of-routes.md#ski-slopes-and-routes) pokazują wszystkie typy tras, których nawigacja narciarska może użyć do budowania tras nawigacyjnych. Takie trasy narciarskie, jeśli są włączone, są zaznaczone fioletowym kolorem, głównie poza granicami ośrodka narciarskiego.  
 Gdy włączysz opcję [Stoki i trasy narciarskie](../map/routes/types-of-routes.md#ski-slopes-and-routes) dla stylu mapy innego niż Zimowy i narciarski, wyświetlane są tylko stoki. Inne funkcje związane z narciarstwem mogą nie być pokazywane w tej warstwie stylizacji.  
@@ -264,7 +264,7 @@ _Stoki i trasy narciarskie_ [są klikalne](../map/routes/index.md#actions-with-r
 
 Styl **Zimowy i narciarski** może być używany z [trybem nocnym lub wschodu/zachodu słońca](../map/vector-maps.md#map-mode). To wygodny wybór dla tych, którzy preferują ciemne kolory lub przyciemnianie ekranu w nocy, a także dla tych, którzy uprawiają narciarstwo nocne. Wraz z trybem nocnym, mapy narciarskie OsmAnd mogą również pokazywać, które trasy mają oświetlenie za pomocą opcji [Oświetlenie uliczne](../map/vector-maps.md#details).  
 
-Obie opcje znajdują się w menu [Konfiguruj mapę](../map/configure-map-menu.md).  
+Obie opcje znajdują się w menu [Skonfiguruj mapę](../map/configure-map-menu.md).  
 
 - Aby włączyć opcję ***Tryb nocny***, przewiż listę w dół:  
 *<Translate android="true" ids="shared_string_menu,configure_map,map_mode"/>*  

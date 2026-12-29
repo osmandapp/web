@@ -1,5 +1,5 @@
 ---
-source-hash: a0e664d9019f9bb0ffdaf6b9ff9e93af1d9adfce16dee1876bc0696803ea64e7
+source-hash: 29ca47c0ccbaec7eec527d0e7bf1352685a825a985d82026501a94b92bfb66d2
 sidebar_position: 1
 title:  Przygotowanie trasy
 ---
@@ -477,6 +477,8 @@ Przejdź do: *<Translate android="true" ids="shared_string_navigation,shared_str
 </Tabs>
 
 Aby zbudować trasę, wszystkie **niezbędne mapy** muszą być pobrane i mieć tę samą datę wydania. Na Androidzie, jeśli wymagane mapy mają różne daty wydania, OsmAnd może przełączyć się na routing standardowy, gdy [Metoda obliczania trasy](../routing/car-based-routing.md#route-parameters---car) jest ustawiona na Auto.
+
+Jeśli mimo to z takich map zostanie zbudowana szybka trasa, może być niepełna i kończyć się przed celem. W takim przypadku OsmAnd na Androida wyświetla komunikat z nazwami map do zaktualizowania. Zaktualizuj je w *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*, a następnie ponownie zbuduj trasę.
 
 Należy pamiętać, że w niektórych sytuacjach komunikat o brakujących mapach może być ukryty w menu przygotowania trasy. Jeśli pociągniesz menu nawigacji w górę, zobaczysz możliwe przyczyny, dla których trasa nie mogła zostać obliczona.
 

@@ -21,7 +21,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 Przyciski na mapie, w tym *Powiększenie*, *Wyszukiwanie*, *Nawigacja*, *Kompas*, *Moja pozycja*, *Tryb 3D* i *Menu*, są głównymi elementami sterującymi interakcją z mapą. Każdy przycisk oferuje określone funkcje, które poprawiają komfort nawigacji i korzystania z mapy.
 
 
-## My Position and Zoom {#my-position-and-zoom}
+## Moja pozycja i powiększenie {#my-position-and-zoom}
 
 ![Menu ekranu Konfiguruj](@site/static/img/widgets/location_zoom_buttons.png)
 
@@ -32,7 +32,7 @@ Użyj tych przycisków, aby kontrolować sposób wyświetlania mapy na ekranie u
 Jeśli chcesz uzyskać więcej informacji na temat korzystania z tych przycisków, zapoznaj się z artykułem [Interakcja z mapą](../map/interact-with-map.md#my-position-and-zoom).
 
 
-## Navigation {#navigation}
+## Nawigacja {#navigation}
 
 ![Przycisk Wskazówki pozwala](@site/static/img/widgets/directions_button_allows.png)
 
@@ -49,33 +49,33 @@ Orientacyjne stany przycisku *Wskazówki*:
 - *Niebieska ikona strzałki* wskazuje, że nawigacja jest aktywna. Dotknięcie tej ikony otwiera [szczegóły bieżącej trasy](../navigation/setup/route-details.md).
 
 
-## Configure Map {#configure-map}
+## Skonfiguruj mapę {#configure-map}
 
-![Konfiguruj mapę](@site/static/img/widgets/configure_map.png)
+![Skonfiguruj mapę](@site/static/img/widgets/configure_map.png)
 
-Przycisk **Konfiguruj mapę** zapewnia dostęp do [menu Konfiguruj mapę](../map/configure-map-menu.md). Ikona odzwierciedla również [Bieżący profil aplikacji](../personal/profiles.md), umożliwiając identyfikację i przełączanie się między różnymi profilami.
+Przycisk **Skonfiguruj mapę** zapewnia dostęp do [menu Skonfiguruj mapę](../map/configure-map-menu.md). Ikona odzwierciedla również [Bieżący profil aplikacji](../personal/profiles.md), umożliwiając identyfikację i przełączanie się między różnymi profilami.
 
 
-## Main Menu {#main-menu}
+## Menu główne {#main-menu}
 
 ![Przycisk menu głównego](@site/static/img/widgets/main_menu_button.png)
 
 Przycisk [**Menu główne**](../start-with/main-menu.md) otwiera menu ogólne, zapewniając dostęp do [wszystkich funkcji aplikacji](../start-with/main-menu.md). W trybie nawigacji przycisk ten jest domyślnie ukryty i staje się widoczny po krótkim dotknięciu mapy.
 
 
-## Search {#search}
+## Wyszukaj {#search}
 
 ![Przycisk Wyszukaj](@site/static/img/widgets/search_button.png)
 
 Przycisk Wyszukaj oferuje szybki dostęp do [funkcji wyszukiwania](../search/index.md), umożliwiając znajdowanie lokalizacji, punktów POI i innych informacji bezpośrednio z mapy.
 
 
-## Compass {#compass}
+## Kompas {#compass}
 
 Przycisk Kompas wskazuje orientację mapy na ekranie urządzenia. Dodatkowe informacje można znaleźć w artykule [Interakcja z mapą](../map/interact-with-map.md#map-orientation-modes).
 
 
-### Map Orientation Modes {#map-orientation-modes}
+### Tryby orientacji mapy {#map-orientation-modes}
 
 - ![Kompas](@site/static/img/widgets/map_butt_manually_ios.png)  
 **Obracana ręcznie**. W tym trybie można ręcznie obracać mapę za pomocą [gestu dwoma palcami (dotknij i obróć dwoma palcami)](../map/interact-with-map.md#gestures) zgodnie z własnymi preferencjami. Orientacja mapy nie zależy od kierunku jazdy ani kompasu urządzenia, ale jest określana przez użytkownika. Tryb ręcznego obracania jest ustawiony domyślnie.
@@ -89,7 +89,7 @@ Przycisk Kompas wskazuje orientację mapy na ekranie urządzenia. Dodatkowe info
 - ![Kompas](@site/static/img/widgets/map_butt_north_up_ios.png)  
 **Północ na górze**. W tym trybie mapa jest zablokowana w kierunku północnym, który jest górną krawędzią urządzenia. Niezależnie od kierunku, w którym porusza się urządzenie, mapa pozostaje statyczna i można zobaczyć swoją pozycję w odniesieniu do otoczenia. Mapa nie ma automatycznego ani ręcznego obracania.
 
-### Compass Tapping Behavior {#compass-tapping-behavior}
+### Działanie po dotknięciu kompasu {#compass-tapping-behavior}
 
 Przycisk kompasu zapewnia wiele działań do kontrolowania orientacji mapy:
 
@@ -100,7 +100,7 @@ Przycisk kompasu zapewnia wiele działań do kontrolowania orientacji mapy:
 - **Długie dotknięcie**. *Długim dotknięciem* [przycisku Kompas](../widgets/map-buttons.md#compass) (gdy jest [widoczny](../widgets/map-buttons.md#display-options)) można otworzyć listę wszystkich trybów orientacji mapy i wybrać wymagany. Listę tę można również otworzyć w [Ustawieniach profilu](../personal/profiles.md#appearance).
 
 
-### Display Options {#display-options}
+### Opcje wyświetlania {#display-options}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -129,7 +129,7 @@ Ikona kompasu na przycisku zawsze wskazuje północ. Można wybrać sposób wyś
 - **Widoczny, jeśli mapa jest obrócona**. Przycisk nie jest widoczny, gdy kompas wskazuje północ na górnej krawędzi urządzenia.  
 
 
-## 3D Mode {#3d-mode}
+## Tryb 3D {#3d-mode}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -155,7 +155,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_confi
 - *<Translate android="true" ids="shared_string_visible"/>*. Przycisk jest zawsze wyświetlany na ekranie mapy.
 - *<Translate android="true" ids="visible_in_3d_mode"/>*. Przycisk jest wyświetlany na ekranie mapy po zmianie widoku mapy za pomocą gestu [*dwóch palców i przesunięcia*](../map/interact-with-map.md#gestures).  
 
-### Additional Settings {#additional-settings}
+### Dodatkowe ustawienia {#additional-settings}
 
 1. **Wyświetl przycisk**. (*Dla Androida*) Ustawienie przycisku *Tryb 3D* pojawia się na liście Konfiguruj ekran tylko wtedy, gdy wybrany jest silnik renderowania mapy [Wersja 2 (OpenGL)](../personal/global-settings.md#map-rendering-engine).
 
@@ -168,12 +168,12 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,map_widget_confi
 5. **Zalecenie**. Zaleca się pobranie i włączenie [mapy cieniowania wzgórz](../plugins/topography.md#hillshade-slope-and-altitude-layers) dla wybranego regionu.
 
 
-## Custom Buttons {#custom-buttons}
+## Przyciski niestandardowe {#custom-buttons}
 
 [Widżet Szybka akcja](./quick-action.md) to konfigurowalny przycisk z różnymi typami akcji, które można przypisać. Możliwe jest również posiadanie wielu [Przycisków niestandardowych](./quick-action.md#custom-buttons).
 
 
-## Map Button Appearance {#map-button-appearance}
+## Wygląd przycisków mapy {#map-button-appearance}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -212,7 +212,7 @@ Ikony przycisków można ustawić na:
 Ekran Wyglądu zawiera podgląd, umożliwiający zobaczenie, jak będą wyglądać zmiany na mapie przed opuszczeniem ustawień.
 
 
-## Related Articles {#related-articles}
+## Powiązane artykuły {#related-articles}
 
 - [Konfiguruj ekran](./configure-screen.md)
 - [Widżety informacyjne](./info-widgets.md)

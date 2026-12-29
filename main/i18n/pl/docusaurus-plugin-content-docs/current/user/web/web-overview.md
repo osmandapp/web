@@ -1,5 +1,5 @@
 ---
-source-hash: 1176bc70f0db3fedccaa5992751e310f41f9966db20541d5d42567f84fffd660
+source-hash: 66ff3ca9baff5df8c309c17dc828d896145c55452c6057b4ab0492ba928ec74a
 sidebar_position: 1
 sidebar_label: Wprowadzenie
 title: Wprowadzenie do planera internetowego
@@ -55,8 +55,8 @@ Portal map internetowych obsługuje kilka poziomów dostępu: bez logowania, z O
 | [Planer trasy](./planner.md) | Bez logowania |
 | [Nakładki pogodowe](./web-weather.md) | Bez logowania |
 | [Ustawienia](./web-map.md#settings) | Bez logowania |
-| [Konfiguracja menu mapy](./web-map.md#configure-map-menu) ([POI](./web-map.md#poi-overlay), [Ulubione](./web-map.md#favorites), [Ślady](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) lub [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [Konfiguracja menu mapy](./web-map.md#configure-map-menu) ([Teren](./web-map.md#terrain))| [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menu Skonfiguruj mapę](./web-map.md#configure-map-menu) ([POI](./web-map.md#poi-overlay), [Ulubione](./web-map.md#favorites), [Ślady](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) lub [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menu Skonfiguruj mapę](./web-map.md#configure-map-menu) ([Linie konturowe](./web-map.md#contour-lines), [Teren](./web-map.md#terrain))| [Maps+ lub OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Synchronizacja OsmAnd Cloud](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) lub [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Wyszukiwanie w sieci, popularne miejsca](./web-search.md) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) lub [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Foldery śladów i warstwa](./web-tracks.md) | [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |

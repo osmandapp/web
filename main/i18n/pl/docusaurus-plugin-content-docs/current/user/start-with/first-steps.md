@@ -226,13 +226,13 @@ Mapa jest podstawowym elementem OsmAnd i ważne jest, aby wiedzieć, [jak z niej
 
 <TabItem value="android" label="Android">
 
-![Konfiguracja mapy Android](@site/static/img/settings/configure_map_menu_android.png) ![Przykład konfiguracji mapy Android](@site/static/img/settings/configure_map_example_android.png)
+![Skonfiguruj mapę Android](@site/static/img/settings/configure_map_menu_android.png) ![Przykład menu Skonfiguruj mapę Android](@site/static/img/settings/configure_map_example_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Konfiguracja mapy iOS](@site/static/img/settings/configure_map_menu_ios.png) ![Przykład konfiguracji mapy iOS](@site/static/img/settings/configure_map_example_ios.png)
+![Skonfiguruj mapę iOS](@site/static/img/settings/configure_map_menu_ios.png) ![Przykład menu Skonfiguruj mapę iOS](@site/static/img/settings/configure_map_example_ios.png)
 
 </TabItem>
 

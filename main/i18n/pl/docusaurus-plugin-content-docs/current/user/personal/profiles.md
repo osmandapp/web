@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  Profile (Ustawienia)
 ---
@@ -292,7 +292,7 @@ Sekcja **Inne** zawiera dodatkowe ustawienia profilu umożliwiające dostosowani
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*tylko Android*) – Dotknij pustego miejsca na mapie, aby ukryć przyciski sterujące i widżety, maksymalizując widoczność mapy.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*tylko Android*) – Dotknij pustego miejsca na mapie, aby ukryć przyciski sterujące i widżety, maksymalizując widoczność mapy. Stuknij wiersz ustawienia, aby wybrać, które paski systemowe mają być również ukrywane: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; domyślnie wyłączone) i *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; domyślnie włączone). Przesuń palcem od krawędzi ekranu, aby na chwilę wyświetlić ukryte paski, i ponownie stuknij mapę, aby przywrócić wszystko. Gdy pasek stanu jest ukryty na urządzeniu z wycięciem na aparat, mapa wypełnia obszar wycięcia. Ustawienia dotyczą bieżącego profilu, a po ich zamknięciu możesz wybrać *<Translate android="true" ids="apply_to_all_profiles"/>*.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*tylko Android*) – Wyłącz animacje w trybie nawigacji, aby przyspieszyć przejścia między ekranami.
 
@@ -343,16 +343,16 @@ W profilu *Przeglądaj mapę* nie ma ustawień nawigacji.
 :::
 
 
-## Konfiguruj mapę {#configure-map}
+## Skonfiguruj mapę {#configure-map}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
 - *<Translate android="true" ids="shared_string_menu,configure_profile,configure_map"/>*  
-- *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>* *→ Konfiguruj mapę*
+- *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>* *→ Skonfiguruj mapę*
 
-![Ustawienia Konfiguruj mapę profili Android](@site/static/img/personal/profiles/profile_configure_map_1_andr.png)
+![Ustawienia Skonfiguruj mapę profili Android](@site/static/img/personal/profiles/profile_configure_map_1_andr.png)
 
 </TabItem>
 
@@ -360,7 +360,7 @@ W profilu *Przeglądaj mapę* nie ma ustawień nawigacji.
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,configure_map"/>*  
 
-![Ustawienia Konfiguruj mapę profili iOS](@site/static/img/personal/profiles/profile_configure_map_ios.png)
+![Ustawienia Skonfiguruj mapę profili iOS](@site/static/img/personal/profiles/profile_configure_map_ios.png)
 
 </TabItem>
 
@@ -522,18 +522,18 @@ Dzięki funkcji dostosowywania interfejsu użytkownika można dostosować liczb�
 
 ### Konfiguracja mapy {#configuring-the-map}
 
-![Menu Konfiguruj mapę profilu Android](@site/static/img/personal/profiles/profile_configure_map_visible_andr.png) ![Menu Konfiguruj mapę profilu Android](@site/static/img/personal/profiles/profile_configure_map_show_andr.png)
+![Menu Skonfiguruj mapę profilu Android](@site/static/img/personal/profiles/profile_configure_map_visible_andr.png) ![Menu Skonfiguruj mapę profilu Android](@site/static/img/personal/profiles/profile_configure_map_show_andr.png)
 
-- **Menu Konfiguruj mapę** - W sekcji *Dostosuj interfejs użytkownika* można *zmieniać kolejność lub ukrywać elementy* z menu [Konfiguruj mapę](../map/configure-map-menu.md), co pozwala na szybki dostęp do często używanych ustawień.
+- **Menu Skonfiguruj mapę** - W sekcji *Dostosuj interfejs użytkownika* można *zmieniać kolejność lub ukrywać elementy* z menu [Skonfiguruj mapę](../map/configure-map-menu.md), co pozwala na szybki dostęp do często używanych ustawień.
 
-- **<Translate android="true" ids="reset_to_default"/>** - Przywraca *oryginalną listę elementów* w menu Konfiguruj mapę, usuwając wszelkie zmiany.
+- **<Translate android="true" ids="reset_to_default"/>** - Przywraca *oryginalną listę elementów* w menu Skonfiguruj mapę, usuwając wszelkie zmiany.
 
-- **<Translate android="true" ids="copy_from_other_profile"/>** - Kopiuje *układ menu Konfiguruj mapę* z innego profilu OsmAnd.
+- **<Translate android="true" ids="copy_from_other_profile"/>** - Kopiuje *układ menu Skonfiguruj mapę* z innego profilu OsmAnd.
 
 
 ### Akcje menu kontekstowego {#context-menu-actions}
 
-![Menu kontekstowe profilu Android](@site/static/img/personal/profiles/profile_context_menu_visible_andr.png)  ![Resetowanie menu Konfiguruj mapę profilu Android](@site/static/img/personal/profiles/profile_context_menu_hidden_2_andr.png)
+![Menu kontekstowe profilu Android](@site/static/img/personal/profiles/profile_context_menu_visible_andr.png)  ![Resetowanie menu Skonfiguruj mapę profilu Android](@site/static/img/personal/profiles/profile_context_menu_hidden_2_andr.png)
 
 - **Menu kontekstowe mapy** - W sekcji Dostosuj interfejs użytkownika można zmieniać kolejność lub ukrywać elementy w [menu kontekstowym mapy](../map/map-context-menu.md), aby zoptymalizować dostęp do często używanych funkcji.
 

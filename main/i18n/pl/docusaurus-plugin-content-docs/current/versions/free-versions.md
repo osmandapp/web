@@ -1,5 +1,5 @@
 ---
-source-hash: cd041547a7f80045d462bbc7c5a375476089c6105d35475b185588517c4f7162
+source-hash: c606018725eb2cb8492e31cbe6759f997b7fc8e5917f570de5823c64da72feee
 sidebar_position: 2
 ---
 
@@ -18,6 +18,25 @@ Najnowszą bezpłatną wersję OsmAnd można pobrać z wymienionych sklepów z a
 Bezpośrednie linki do bezpłatnych wersji OsmAnd.
 
 ## Wersja 5 {#version-5}
+
+### Wersja 5.5 {#version-55}
+
+Data wydania 11/2026:
+
+- Darmowa wersja: wszystkie mapy jednego regionu.
+- Android Auto: bezpłatny dla wszystkich, poprzednia trasa i ostatnie cele na pulpicie, automatyczna Jazda dowolna, Asystent Google i Gemini, zjazdy z ronda na wyświetlaczu samochodu oraz własny tryb mapy.
+- Wyszukiwanie przestrzenne domyślnie włączone: wyszukiwanie wokół miejsca, lepszy ranking, synonimy i sugerowane poprawki.
+- Cienie słoneczne dla budynków 3D i terenu.
+- Wtyczka Panoramax: zdjęcia z poziomu ulicy na mapie.
+- Biblioteka multimediów: wszystkie zdjęcia, filmy i notatki audio w jednym miejscu.
+- Przerywane i kropkowane linie śladów.
+- Ustawienia prędkości podróży dla wyznaczania trasy i czasu przybycia.
+- Szybka akcja do pokazywania lub ukrywania śladów.
+- Etykiety linii konturowych skierowane w górę stoku.
+- Punkty pośrednie w szczegółach trasy.
+- Obsługa mierników mocy BLE.
+
+<DownloadRelease blog="osmand-android-5-5-released" release="net.osmand-5.5.4-5504.apk" />
 
 ### Wersja 5.4 {#version-54}
 
@@ -88,7 +107,7 @@ Data wydania 06/2025:
 
 Data wydania 04/2025:
 
-- Odkryj najwyżej oceniane POI dzięki nowemu trybowi Eksploruj
+- Odkryj najwyżej oceniane POI dzięki nowemu trybowi Przeglądaj
 - Wszystkie trasy OSM, teraz z możliwością wyszukiwania! Piesze, rowerowe, MTB i inne
 - Nowy widżet nawigacji łączy strzałkę skrętu i instrukcje nawigacji
 - Widżet informacji o bieżącej trasie: wyświetla ETA, czas przybycia i odległość
@@ -211,7 +230,7 @@ Data wydania 08/2023:
 
 Data wydania 03/2023:
 
-- Ulepszone menu „Ścieżki” w „Konfiguruj mapę”
+- Ulepszone menu „Ścieżki” w „Skonfiguruj mapę”
 - Menu kontekstowe wyświetla teraz zlokalizowane nazwy POI
 - Dodano opcję udostępniania trasy za pomocą linku
 - Dodano jednostkę długości „Mile morskie/stopy”
@@ -289,7 +308,7 @@ Data wydania 08/2021:
 - Zaktualizowano okno dialogowe „Nagrywanie podróży”
 - Odległość po dotknięciu przeniesiono z linijki promienia do osobnej opcji
 - Planowanie trasy w trybie poziomym: dodano zakładki do przełączania między punktami lub wykresami
-- Planowanie trasy: dodano możliwość zmiany opcji nawigacji, dostępu do konfiguracji mapy i wyszukiwania bez opuszczania planowania trasy
+- Planowanie trasy: dodano możliwość zmiany opcji nawigacji, dostępu do menu „Skonfiguruj mapę” i wyszukiwania bez opuszczania planowania trasy
 - Nowy ekran zakupu ze szczegółowymi informacjami o zakupie
 - Dodano nowe typy POI, kluby: muzyczne, społeczne, harcerskie, wolnomularskie
 - Przeprojektowano okno dialogowe wyboru języka dla instrukcji nawigacji
@@ -340,8 +359,8 @@ Data wydania 05/2020:
 
 - Nowe mapy offline nachylenia
 - Pełna personalizacja ulubionych i punktów trasy GPX – niestandardowe kolory, ikony, kształty
-- Dostosuj kolejność elementów w menu kontekstowym, konfiguracji mapy, szufladzie
-- Wikipedia jako osobna warstwa w konfiguracji mapy, wybierz tylko potrzebne języki
+- Dostosuj kolejność elementów w menu kontekstowym, menu „Skonfiguruj mapę” i szufladzie
+- Wikipedia jako osobna warstwa w menu „Skonfiguruj mapę”, wybierz tylko potrzebne języki
 - Twórz własne filtry/mapy POI z pełną elastycznością
 - Dodano opcje przywracania ustawień dla niestandardowych profili
 - Pełne trasy GPX z nawigacji obsługują pasy ruchu i kompletne instrukcje skrętu
@@ -362,7 +381,7 @@ Data wydania 02/2020:
 - Dodano opcję kopiowania ustawień z innego profilu
 - Dodano możliwość zmiany kolejności lub ukrywania kategorii POI w wyszukiwaniu
 - Poprawnie wyrównane ikony POI na mapie
-- Dodano dane o zachodzie/wschodzie słońca do konfiguracji mapy
+- Dodano dane o zachodzie/wschodzie słońca do menu „Skonfiguruj mapę”
 - Dodano ikony domu/pracy na mapie
 - Dodano obsługę wieloliniowego opisu w ustawieniach
 - Dodano poprawną transliterację do mapy Japonii
@@ -488,7 +507,7 @@ Data wydania: 02/2018
 
 ### Wersja 2.8 {#version-28}
 
-Release date 10/2017:
+Data wydania 10/2017:
 
 - Całkowicie przebudowane znaczniki mapy z wytycznymi i planowaniem trasy
 - Narzędzie do pomiaru odległości, oferujące funkcję przyciągania do drogi i zapisywania punktów jako ścieżkę
@@ -501,7 +520,7 @@ Release date 10/2017:
 
 ### Wersja 2.7 {#version-27}
 
-Release date 07/2017:
+Data wydania 07/2017:
   
 - Obrazy na poziomie ulicy w wtyczce Mapillary
 - Narzędzie linijki do pomiaru bezpośrednich odległości na mapie
@@ -514,7 +533,7 @@ Release date 07/2017:
 
 ### Wersja 2.6 {#version-26}
 
-Release date: 04/2017
+Data wydania: 04/2017
 
 - Przycisk szybkiej akcji. Dodaj wybrane funkcje do jednego paska narzędzi
 - Ulepszone menu wyszukiwania. Tradycyjne wyszukiwanie krok po kroku połącz z nowoczesnym
@@ -530,7 +549,7 @@ Release date: 04/2017
 
 ### Wersja 2.5 {#version-25}
 
-Release date: 11/2016
+Data wydania: 11/2016
   
 - Klikalne ikony na mapie. Uzyskaj informacje bez warstwy POI
 - Bardzo szczegółowe wyszukiwanie POI. Znajdź lokalizacje według wielu funkcji
@@ -544,7 +563,7 @@ Release date: 11/2016
 
 ### Wersja 2.4 {#version-24}
 
-Release date: 08/2016
+Data wydania: 08/2016
   
 - Szybkie wyszukiwanie. Wszystkie typy zapytań w jednym polu wyszukiwania
 - Integracja z systemem audio samochodu. Użyj systemu audio samochodu do nawigacji głosowej
@@ -557,7 +576,7 @@ Release date: 08/2016
 
 ### Wersja 2.3 {#version-23}
 
-Release date: 03/2016
+Data wydania: 03/2016
 
 - OSM Live beta. Nowy system zachęcający mapowiczów i zapewniający stałe aktualizacje
 - Całkowicie nowy interfejs znaczników mapy
@@ -572,14 +591,14 @@ Release date: 03/2016
 
 ### Wersja 2.2 {#version-22}
 
-Release date: 11/2015
+Data wydania: 11/2015
 
-- New, context-sensitive UI for tapping locations on the map and on other screens
-- Map screen is now launched directly unless 'Show Dashboard on app start' is selected
-- New Wikipedia data, now downloads per country, and with much more complete data
-- Better route recalculation (after repeated attempts engine now suggests a different route)
-- POI Search now supports more specific queries
-- Map data download structure and interface reworked
+- Nowy, kontekstowy interfejs po stuknięciu miejsc na mapie i na innych ekranach
+- Ekran mapy uruchamia się teraz od razu, chyba że wybrano opcję „Pokazuj pulpit przy starcie aplikacji”
+- Nowe dane Wikipedii, pobierane teraz dla poszczególnych krajów i znacznie pełniejsze
+- Lepsze przeliczanie trasy (po wielokrotnych próbach silnik proponuje teraz inną trasę)
+- Wyszukiwanie POI obsługuje teraz bardziej szczegółowe zapytania
+- Przebudowano strukturę i interfejs pobierania danych map
 
 <DownloadRelease blog="osmand-2-2" release="net.osmand-2.2.apk" />
 
@@ -716,7 +735,7 @@ Data wydania 10/2013:
 - Wyświetlanie pobranych map i ułatwianie pobierania brakujących map bezpośrednio z widoku mapy
 - Pliki mapy linii konturowych są teraz dołączane dla krajów/regionów
 - Nowa mapa bazowa świata z głównymi drogami, kolejami i głównymi obszarami, takimi jak lasy.
-- Funkcja lupy mapy (długie kliknięcie na przycisku powiększenia) - Przydatne zarówno dla map kafelkowych, jak i wektorowych  
+- Funkcja „Przybliżenie” (długie kliknięcie na przycisku powiększenia) - Przydatne zarówno dla map kafelkowych, jak i wektorowych  
 - Definiowanie/edycja niestandardowych źródeł kafelków online (i określanie czasu wygaśnięcia)
 - Obsługa czasowych ograniczeń prędkości (Holandia)
 - Szybsze wprowadzanie adresu wyszukiwania

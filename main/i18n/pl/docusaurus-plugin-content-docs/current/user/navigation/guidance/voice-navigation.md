@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title:  Komunikaty głosowe / Powiadomienia
 ---
@@ -128,7 +128,7 @@ W niektórych krajach lub regionach używanie aplikacji ostrzegających o fotora
 
 <TabItem value="ios" label="iOS">
 
-![Nawigacja głosowa](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Nawigacja głosowa](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -137,7 +137,9 @@ W niektórych krajach lub regionach używanie aplikacji ostrzegających o fotora
 Opcja **Ograniczenie prędkości** pozwala OsmAnd informować Cię, gdy Twoja aktualna prędkość przekroczy określony próg. Dane o maksymalnych legalnych ograniczeniach prędkości pochodzą z OpenStreetMap.
 
 **Ogłaszaj po przekroczeniu**  
-*Tolerancja ograniczenia prędkości* pozwala wybrać dopuszczalne odchylenie (np. od -10 km/h do +20 km/h) od [legalnego maksymalnego ograniczenia prędkości](https://wiki.openstreetmap.org/wiki/Key:maxspeed) na bieżącej drodze. Gdy Twoja prędkość przekroczy tę tolerancję, OsmAnd wyda komunikat głosowy.  
+*Tolerancja ograniczenia prędkości* pozwala wybrać za pomocą suwaka dopuszczalne odchylenie od [legalnego maksymalnego ograniczenia prędkości](https://wiki.openstreetmap.org/wiki/Key:maxspeed) na bieżącej drodze. Gdy Twoja prędkość przekroczy tę tolerancję, OsmAnd wyda komunikat głosowy.  
+
+Zakres suwaka zależy od ustawienia [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) w profilu i wynosi maksymalnie od -10 km/h do +20 km/h. Dla wolniejszych profili, takich jak *<Translate android="true" ids="app_mode_pedestrian" />*, zakres jest węższy, a wartość zmienia się co 0.1. Wartość jest wyświetlana w jednostkach prędkości wybranych dla profilu.  
 
 *Zasady aktywacji komunikatów głosowych* po przekroczeniu ograniczenia prędkości:
 
@@ -361,9 +363,13 @@ Możesz skonfigurować profil OsmAnd tak, aby wydawał sygnały dźwiękowe zami
 
 ## Powiadomienia tekstowe {#text-notifications}
 
-<InfoAndroidOnly />
+Po rozpoczęciu trasy możesz podążać nią bez otwierania aplikacji. OsmAnd pokazuje informacje nawigacyjne w powiadomieniu systemowym na Androidzie i w *Live Activity* na iOS.
 
-Po rozpoczęciu trasy możesz wyświetlić informacje w rozwijanym menu systemowym na liście powiadomień. Ciche powiadomienia OsmAnd zawierają informacje takie jak instrukcje zakręt po zakręcie, strzałki kierunku skrętu, czas przybycia i czas do celu, aktualną prędkość i odległość do celu.  
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Możesz wyświetlić informacje w rozwijanym menu systemowym na liście powiadomień. Ciche powiadomienia OsmAnd zawierają informacje takie jak instrukcje zakręt po zakręcie, strzałki kierunku skrętu, czas przybycia i czas do celu, aktualną prędkość i odległość do celu.
 
 ![Powiadomienie o trasie nawigacji Android](@site/static/img/navigation/route/navigation_notifications_android.png)
 
@@ -372,6 +378,20 @@ Aktywne przyciski w rozwijanym menu systemowym dla Twojej nawigacji:
 - *<Translate android="true" ids="stop_navigation_service"/>*. Pozwala zatrzymać nawigację.
 - *<Translate android="true" ids="shared_string_pause"/>*. Pozwala wstrzymać nawigację.
 - *<Translate android="true" ids="shared_string_resume"/>*. Pozwala wznowić nawigację.  
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+*Live Activity* jest wyświetlana na ekranie blokady i w [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Pokazuje następny zakręt z nazwą ulicy i odległością do niego oraz pozostałą odległość i czas do celu.
+
+![Live Activity nawigacji iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+*Live Activity* jest domyślnie włączona. Aby wyłączyć ją dla wybranego profilu, przejdź do *Menu → Ustawienia*, wybierz odpowiedni *Profil*, stuknij *Nawigacja* i wyłącz *Live Activity*. Jeśli *Live Activities* są wyłączone dla OsmAnd w [Ustawieniach iOS](https://support.apple.com/en-us/120684) (*Ustawienia → Aplikacje → OsmAnd → Live Activities*), przełącznik jest nieaktywny, a pod nim pojawia się wiersz *Otwórz ustawienia*.
+
+</TabItem>
+
+</Tabs>
 
 ### Konfiguruj powiadomienia {#configure-notifications}
 

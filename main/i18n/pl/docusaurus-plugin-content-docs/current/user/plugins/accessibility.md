@@ -1,5 +1,5 @@
 ---
-source-hash: 1e4aec6f72946e16539e16387ad515a3f9a679af93b952962603672526fc606e
+source-hash: 89b0308bdd98cc705da7d02015eb2f5c89e762c0c7d022da2740f234bb12eb33
 sidebar_position: 1
 title:  Ułatwienia dostępu
 ---
@@ -72,6 +72,7 @@ Wersja OsmAnd na iOS wykorzystuje **wbudowane w system narzędzia ułatwień dos
 
 2. **Obsługiwane funkcje**:
    - **Obsługa czytnika ekranu** dla interakcji z mapą.
+   - **Palety kolorów**. VoiceOver odczytuje nazwę koloru, jego przezroczystość (jeśli kolor jest półprzezroczysty) oraz to, czy kolor jest wybrany. Opcja *<Translate ios="true" ids="shared_string_duplicate_color"/>* jest dostępna dla każdego koloru jako akcja VoiceOver. Dla własnych kolorów dostępne są również opcje *<Translate ios="true" ids="shared_string_edit_color"/>* i *<Translate ios="true" ids="shared_string_delete_color"/>*.
    - **Konfigurowalne gesty** poprzez ustawienia iOS.
    - Dostępne są wszystkie standardowe [gesty OsmAnd](../map/interact-with-map.md#gestures).
 

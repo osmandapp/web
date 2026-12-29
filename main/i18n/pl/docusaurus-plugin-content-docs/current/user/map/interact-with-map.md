@@ -58,7 +58,7 @@ Przycisk *Moja pozycja* to okrągła ikona wskazująca, czy centrum mapy jest zs
 *Przyciski powiększenia* są zawsze widoczne obok *Mojej pozycji* i pozwalają kontrolować poziom powiększenia mapy.
 
 - Zmiana poziomu powiększenia nie wpływa na synchronizację mapy z lokalizacją.
-- **Długie naciśnięcie** *przycisków powiększenia* otwiera okno dialogowe *Powiększalnik mapy*, umożliwiając dostosowanie poziomów szczegółowości mapy.
+- **Długie naciśnięcie** *przycisków powiększenia* otwiera okno dialogowe *Przybliżenie*, umożliwiając dostosowanie poziomów szczegółowości mapy.
 - Pamiętaj, że podczas nawigacji powiększenie może być kontrolowane automatycznie przez ustawienie **Auto powiększenie**:
    - *<Translate android="true" ids="android_button_seq"/>:*&nbsp; *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,map_during_navigation_info,auto_zoom_map"/>*  
    - *<Translate ios="true" ids="ios_button_seq"/>:*&nbsp; *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,map_during_navigation,auto_zoom_map"/>*  
@@ -190,19 +190,19 @@ Możesz aktywować tę funkcję za pomocą *Menu → Ustawienia → Profile → 
 
 </Tabs>  
 
-Za pomocą nowego silnika renderowania map [../personal/global-settings.md#map-rendering-engine] możesz zmieniać [nachylenie kamery](../plugins/development.md#camera-tilt) od 90 (brak nachylenia) do 10 stopni. Około przy nachyleniu mapy mniejszym niż 20-22 stopnie (ten parametr zależy od poziomu powiększenia), staje się widoczna wyobrażona linia horyzontu. W przeciwieństwie do rzeczywistej, horyzont programu jest zawsze prosty.  
+Za pomocą nowego [silnika renderowania map](../personal/global-settings.md#map-rendering-engine) możesz zmieniać [nachylenie kamery](../plugins/development.md#camera-tilt) od 90 (brak nachylenia) do 10 stopni. Około przy nachyleniu mapy mniejszym niż 20-22 stopnie (ten parametr zależy od poziomu powiększenia), staje się widoczna wyobrażona linia horyzontu. W przeciwieństwie do rzeczywistej, horyzont programu jest zawsze prosty.  
 
 Pod horyzontem możesz zobaczyć tak zwaną *mgłę* lub *tuman*. Ten obszar mapy jest wypełniony szarym kolorem, tylko kilka szczegółów mapy można zaobserwować.  
-Użycie mgły jest konieczne, ponieważ wyświetlanie odległych obiektów na mapie wymaga znacznych zasobów obliczeniowych i nie zawsze jest uzasadnione z powodu zniekształceń mapy [../plugins/development.md#comparison-with-a-satellite-imagery] przy małych kątach widzenia. Dlatego widoczna odległość na mapie OsmAnd jest obecnie ograniczona do 35 kafelków.  
+Użycie mgły jest konieczne, ponieważ wyświetlanie odległych obiektów na mapie wymaga znacznych zasobów obliczeniowych i nie zawsze jest uzasadnione z powodu [zniekształceń](../plugins/development.md#comparison-with-a-satellite-imagery) mapy przy małych kątach widzenia. Dlatego widoczna odległość na mapie OsmAnd jest obecnie ograniczona do 35 kafelków.  
 
 :::info
 Nachylenie mapy można zmienić przez długie dotknięcie ekranu dwoma palcami i przesunięcie ich w górę/w dół. Możesz również zmienić nachylenie, dotykając ikony [Moja pozycja](#my-position-and-zoom) w prawym dolnym rogu ekranu (dostępne tylko pozycje 45 i 90 stopni).  
 Nie możesz zmienić nachylenia kamery, gdy stary [silnik renderowania mapy](../personal/global-settings.md#map-rendering-engine) (wersja 1) jest włączony.
 :::
 
-### Powiększalnik mapy {#map-magnifier}
+### Przybliżenie {#map-magnifier}
 
-*Powiększalnik mapy* to narzędzie, które poprawia widoczność mapy, podobne do lupy używanej z mapami papierowymi. Pozwala powiększyć mapę, aby zobaczyć tekst i szczegóły wyraźniej lub dostosować poziom szczegółowości przy zachowaniu tej samej skali. Więcej informacji znajdziesz w artykule [Mapy wektorowe](../map/vector-maps.md#map-magnifier).
+*Przybliżenie* to narzędzie, które poprawia widoczność mapy, podobne do lupy używanej z mapami papierowymi. Pozwala powiększyć mapę, aby zobaczyć tekst i szczegóły wyraźniej lub dostosować poziom szczegółowości przy zachowaniu tej samej skali. Więcej informacji znajdziesz w artykule [Mapy wektorowe](../map/vector-maps.md#map-magnifier).
 
 ### Widok globu {#globe-view}
 
@@ -393,7 +393,7 @@ Możesz usunąć wiele niepotrzebanych akcji za pomocą przycisku **Edytuj** (*w
 ## Powiązane artykuły {#related-articles}
 
 - [Menu kontekstowe mapy](./map-context-menu.md)
-- [Konfiguruj mapę](./configure-map-menu.md)
+- [Skonfiguruj mapę](./configure-map-menu.md)
 - [Mapy wektorowe (Style map)](./vector-maps.md)
 - [Mapy rastrowe (Online / Offline)](./raster-maps.md)
 - [Punkty na mapie](./point-layers-on-map.md)

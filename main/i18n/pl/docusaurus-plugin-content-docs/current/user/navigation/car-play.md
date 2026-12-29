@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -47,6 +47,8 @@ Gdy urządzenie jest podłączone do *CarPlay*, mapa na ekranie aplikacji jest z
 
 - [Moja lokalizacja](../widgets/map-buttons.md#my-position-and-zoom). Przesuwa widoczną część mapy tak, aby Twoja bieżąca lokalizacja znalazła się na środku ekranu.
 - [Powiększenie](../widgets/map-buttons.md#my-position-and-zoom). Umożliwia powiększanie i pomniejszanie widocznej części mapy.
+
+Aby mapa pozostawała płynna i responsywna podczas długich przejazdów, OsmAnd automatycznie ogranicza liczbę klatek mapy w *CarPlay* do 20 FPS (15 FPS na ekranach pojazdów o częstotliwości odświeżania 30 Hz). Dotyczy to również [Wielofunkcyjnego pulpitu](#multifunction-dashboard).
 
 
 ## Wymagane parametry konfiguracyjne {#required-setup-parameters}
@@ -148,13 +150,15 @@ Aby wyznaczyć trasę do *POI* w *CarPlay*, wykonaj następujące kroki:
 
 ### Ulubione {#favorites}
 
-![Ekran CarPlay](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![Ekran CarPlay](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **Ulubione** to jedna z funkcji OsmAnd, która pozwala na tworzenie swego rodzaju notatek na mapie.
 
 - Podczas korzystania z **CarPlay** nie można dodawać ani modyfikować *Ulubionych*, a jedynie korzystać z istniejących.
 - Listę [Ulubionych](../personal/favorites.md#manage-favorites) można znaleźć w aplikacji OsmAnd *Menu → Moje miejsca → Ulubione*.
 - Jeśli chcesz ich używać do nawigacji, skonfiguruj wszystko, czego potrzebujesz, przed podłączeniem urządzenia do systemu multimedialnego pojazdu.  
+
+Lista *Ulubione* w *CarPlay* zaczyna się od punktu [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal), jeśli jest ustawiony. Stuknij go, aby jednym krokiem zbudować trasę do domu. Pod nim znajdują się folder [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified), folder *<Translate ios="true" ids="personal_category_name"/>*, a następnie wszystkie pozostałe foldery w kolejności alfabetycznej.
 
 
 ### Znaczniki mapy {#map-markers}

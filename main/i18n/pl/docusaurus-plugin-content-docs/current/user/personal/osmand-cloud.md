@@ -1,5 +1,5 @@
 ---
-source-hash: 7ab1b7c975524abc4cbcb3957975026e9c46aff353e0f442c1228dc360748218
+source-hash: 0bc81eafff7150743637316f7738ae435973dfc6235d1a4c588fd8797364a379
 sidebar_position: 11
 title:  Chmura OsmAnd
 ---
@@ -20,7 +20,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ## Przegląd {#overview}
 
 :::info Funkcja Pro
-Chmura OsmAnd to płatna funkcja [**OsmAnd Pro**](../purchases/index.md) <ProFeature />.
+Pełny dostęp do Chmury OsmAnd jest częścią [**OsmAnd Pro**](../purchases/index.md) <ProFeature />. Bezpłatne kopie zapasowe obsługiwanych typów danych są dostępne w ramach [OsmAnd Start](#osmand-start).
 :::
 
 :::note wieloplatformowość  
@@ -41,7 +41,7 @@ OsmAnd obsługuje **użycie wieloplatformowe** na *([Android](../purchases/andro
     1.1 **Zasubskrybuj OsmAnd Pro, aby uzyskać pełny dostęp do Chmury.**  
    Dowiedz się więcej o zakupach dla [Androida](../purchases/android.md#how-to-buy) lub [iOS](../purchases/ios.md#how-to-buy).
 
-    2.1 **Użyj darmowego planu OsmAnd Start** do tworzenia kopii zapasowych w chmurze ulubionych, ustawień i edycji/notatek OSM.  
+    2.1 **Użyj darmowego planu OsmAnd Start** do tworzenia kopii zapasowych w chmurze ulubionych, ustawień, edycji/notatek OSM, historii wyszukiwania i nawigacji, aktywnych znaczników, historii znaczników, grup planu podróży (Android) i Szybkich działań.
    Darmowy limit przestrzeni dyskowej wynosi **5 MB**.
 
 2. **Użyj zarejestrowanego adresu e-mail** jako loginu do aktywacji [OsmAnd Pro](../purchases/cross.md), [OsmAnd Maps+](../purchases/cross.md) lub OsmAnd Start na innych platformach.
@@ -119,13 +119,19 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settin
 
 </Tabs>  
 
-Plan **OsmAnd Start** zapewnia bezpłatny dostęp do **Chmury OsmAnd** z ograniczonymi podstawowymi funkcjami i 5 MB przestrzeni dyskowej do przechowywania i synchronizowania **Ulubionych, Ustawień oraz edycji i notatek OpenStreetMap (OSM)**. Ten plan jest dostępny dla użytkowników [OsmAnd Free lub Maps+](../purchases/index.md).  
+Plan **OsmAnd Start** zapewnia bezpłatny dostęp do **Chmury OsmAnd** z **5 MB** przestrzeni dyskowej wspólnej dla wszystkich wymienionych niżej obsługiwanych typów kopii zapasowych. Ten plan jest dostępny dla użytkowników [OsmAnd Free lub Maps+](../purchases/index.md).
 
 Funkcje zawarte w OsmAnd Start:
 
 - [Darmowa kopia zapasowa ulubionych](../personal/favorites.md#free-cloud-backup) – Przechowuj ważne lokalizacje i trasy w Ulubionych i uzyskuj do nich dostęp z dowolnego urządzenia podłączonego do Chmury OsmAnd.  
 - [Darmowa kopia zapasowa ustawień](../personal/profiles.md#free-cloud-backup) – Zapisuj ustawienia aplikacji OsmAnd w Chmurze OsmAnd i przywracaj je na innych urządzeniach, aby zapewnić płynne działanie.  
 - [Edycje/notatki OSM](../plugins/osm-editing.md) – Wnoś wkład w OpenStreetMap, tworząc i edytując dane mapy, dodając notatki i zapisując zmiany bezpośrednio w Chmurze OsmAnd.
+- [Historia wyszukiwania i nawigacji](../search/search-history.md) – Twórz kopię zapasową historii wyszukiwania i wcześniej używanych celów nawigacji.
+- [Znaczniki na mapie](../personal/markers.md) – Twórz kopię zapasową aktywnych znaczników i historii znaczników.
+- [Grupy planu podróży](../personal/markers.md) – Twórz kopię zapasową grup znaczników i ich punktów (tylko Android).
+- [Szybkie działania](../widgets/quick-action.md) – Twórz kopię zapasową przycisków Szybkiego działania i skonfigurowanych w nich działań.
+
+Każdy skompresowany plik może mieć do **2 MB** w ramach wspólnego limitu **5 MB**.
 
 ### Jak aktywować OsmAnd Start {#how-to-activate-osmand-start}
 
@@ -193,6 +199,8 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settin
 - *Synchronizuj teraz*. Wybierz tę opcję, aby zsynchronizować wszystkie wybrane sekcje danych w menu [ustawień](#settings), które zostały zmienione na tym urządzeniu i w chmurze.  
 
 **Synchronizuj teraz** łączy przyciski *Prześlij wszystko* i *Pobierz wszystko* w menu Zmiany, w sekcjach [Lokalne i Chmura](#local-and-cloud). **Konflikty** nie są synchronizowane w ten sposób.
+
+**Uwaga:** Jeśli nazwa pliku w Chmurze OsmAnd jest zbyt długa dla twojego urządzenia, ten plik nie zostanie pobrany, a reszta danych zsynchronizuje się jak zwykle. Podczas ręcznej synchronizacji OsmAnd wyświetla komunikat *<Translate android="true" ids="cloud_file_name_too_long"/>*. Aby pobrać plik, zmień jego nazwę w Chmurze OsmAnd, na przykład w [witrynie OsmAnd](../web/web-tracks.md).
 
 <!--
 #### Syncing GPX Collections {#syncing-gpx-collections}

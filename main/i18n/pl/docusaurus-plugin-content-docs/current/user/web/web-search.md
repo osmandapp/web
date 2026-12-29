@@ -1,5 +1,5 @@
 ---
-source-hash: 67e24e2d76639e1ba3e1dbe3fc8cff417ee3ff06770c41d09f400cac219c9cdf
+source-hash: 49218729ce88664e35e76195c919dbc5fc8f3c67e025fbb2cf049843c2190bc8
 sidebar_position: 10
 sidebar_label:  Wyszukiwanie
 title: Wyszukiwanie na stronie internetowej
@@ -40,7 +40,7 @@ Jeśli wyszukujesz według nazwy kategorii, pierwszy wynik może pokazać odpowi
 
 ### Kategorie {#categories}
 
-Użyj **Kategorii**, aby przeglądać POI według typu i wyświetlać je na mapie. Menu pokazuje sześć popularnych kategorii dla szybkiego dostępu. Jeśli potrzebujesz więcej opcji, kliknij Pokaż wszystko, aby otworzyć pełną listę 18 dostępnych kategorii. Wybranie kategorii wyświetla pasujące POI na mapie; wybranie POI otwiera [menu kontekstowe POI](#poi-context-menu).
+Użyj **Kategorii**, aby przeglądać POI według typu i wyświetlać je na mapie. Menu pokazuje sześć popularnych kategorii dla szybkiego dostępu. Jeśli potrzebujesz więcej opcji, kliknij Wyświetl wszystko, aby otworzyć pełną listę 18 dostępnych kategorii. Wybranie kategorii wyświetla pasujące POI na mapie; wybranie POI otwiera [menu kontekstowe POI](#poi-context-menu).
 
 ![Opcje wyszukiwania](@site/static/img/web/search_categories.png)
 
@@ -48,7 +48,7 @@ Użyj **Kategorii**, aby przeglądać POI według typu i wyświetlać je na mapi
 
 Sekcja **Eksploruj** pokazuje [popularne miejsca](https://osmand.net/docs/user/map/popular_places) ze zdjęciami bezpośrednio na mapie. Tworzy listę POI dla bieżącego centrum mapy (posortowaną według popularności) i wyświetla te same miejsca jako znaczniki ze zdjęciami na mapie. Podgląd obrazów i informacje POI oparte są na Wikidata/Wikimedia i powiązanych źródłach, jeśli są dostępne.
 
-Otwórz kartę Wyszukiwania, aby uzyskać dostęp do Eksploruj — wyniki Eksploruj są wyświetlane na mapie automatycznie. Użyj Pokaż wszystko, aby otworzyć pełną listę kategorii Odkrywaj. Możesz udoskonalić to, co pojawia się na liście i na mapie, używając Filtr, który otwiera menu kategorii Odkrywaj. Wybranie POI z listy lub na mapie otwiera [menu kontekstowe POI](#poi-context-menu).
+Otwórz kartę Wyszukiwania, aby uzyskać dostęp do Eksploruj — wyniki Eksploruj są wyświetlane na mapie automatycznie. Użyj Wyświetl wszystko, aby otworzyć pełną listę kategorii Eksploruj. Możesz udoskonalić to, co pojawia się na liście i na mapie, używając Filtr, który otwiera menu kategorii Eksploruj. Wybranie POI z listy lub na mapie otwiera [menu kontekstowe POI](#poi-context-menu).
 
 ![Opcje wyszukiwania](@site/static/img/web/search_explore.png) ![Opcje wyszukiwania](@site/static/img/web/explore_filters.png)
 
@@ -64,9 +64,10 @@ Aby wrócić do listy wyników, kliknij *Wstecz*. Aby zamknąć menu, kliknij *Z
 - **Nazwa i ikona** — pokazuje nazwę POI i jego ikonę.
 - **Odległość i kierunek** — pokazuje odległość i kierunek do POI.
 - **Lokalizacja** — wyświetla współrzędne POI.
-- **Godziny otwarcia** — pokazuje sparsowane godziny otwarcia z [danych OSM](https://wiki.openstreetmap.org/wiki/Key:opening_hours). Aktualny status jest wyświetlany dynamicznie w zależności na bieżący czas (na przykład, *Otwarte teraz*, *Zamknięte* lub *Otwiera się o 10:00*), a pełny harmonogram jest pokazany poniżej.
+- **Godziny otwarcia** — pokazuje sparsowane godziny otwarcia z [danych OSM](https://wiki.openstreetmap.org/wiki/Key:opening_hours). Aktualny status i wszystkie godziny są pokazywane w czasie lokalnym danego miejsca, niezależnie od strefy czasowej Twojej przeglądarki. Status jest aktualizowany przy każdym otwarciu menu kontekstowego POI (na przykład `Open until 19:00`, `Opens at 14:00` lub `Opens tomorrow at 08:30`), a pełny harmonogram jest pokazany poniżej.
+- **Boże Narodzenie: godziny otwarcia** — pokazuje godziny otwarcia wydarzenia świątecznego, takiego jak jarmark bożonarodzeniowy, a w następnym wierszu okres jego trwania. Jeśli godzin nie da się w pełni rozpoznać, są pokazywane tak, jak zapisano je w [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:xmas:opening_hours). Te godziny nie wpływają na status otwarcia lub zamknięcia miejsca.
 - **Opis** — dostarcza dodatkowych informacji o POI, jeśli są dostępne (na przykład z Wikipedii).
-- **Zdjęcia online** — pokazuje zdjęcia Wikimedia związane z POI, jeśli są dostępne. Wybierz Pokaż wszystko, aby otworzyć Galerię zdjęć. Wybierz zdjęcie, aby otworzyć je w galerii (tryb Otwórz zdjęcie).
+- **Zdjęcia online** — pokazuje zdjęcia Wikimedia związane z POI, jeśli są dostępne. Wybierz Wyświetl wszystko, aby otworzyć Galerię zdjęć. Wybierz zdjęcie, aby otworzyć je w galerii (tryb Otwórz zdjęcie).
 - **Dane obiektu** — dodatkowe informacje o POI, w tym tagi OSM i inne szczegóły, takie jak kontakty, linki społecznościowe, linki do Wikipedii i Wikivoyage, opisy i inskrypcje (jeśli są dostępne).
 - **OSM ID** — identyfikator OpenStreetMap POI.
 - **Współrzędne** — wybierz współrzędne, aby je skopiować.
@@ -83,7 +84,7 @@ Aby wrócić do listy wyników, kliknij *Wstecz*. Aby zamknąć menu, kliknij *Z
 
 ### Galeria zdjęć {#photo-gallery}
 
-Kliknij ***Pokaż wszystko*** w sekcji **Zdjęcia online** menu kontekstowego POI, aby otworzyć *Galerię zdjęć* dla wybranego POI. Galeria pozwala przeglądać wszystkie dostępne zdjęcia. Kliknij zdjęcie, aby otworzyć je w większym widoku (tryb Otwórz zdjęcie). Użyj Powrót, aby wrócić do menu kontekstowego POI.
+Kliknij ***Wyświetl wszystko*** w sekcji **Zdjęcia online** menu kontekstowego POI, aby otworzyć *Galerię zdjęć* dla wybranego POI. Galeria pozwala przeglądać wszystkie dostępne zdjęcia. Kliknij zdjęcie, aby otworzyć je w większym widoku (tryb Otwórz zdjęcie). Użyj Powrót, aby wrócić do menu kontekstowego POI.
 
 Szczegóły zdjęcia zawierają:
 - **Data**. Data wykonania lub przesłania zdjęcia.  

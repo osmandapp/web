@@ -1,5 +1,5 @@
 ---
-source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
+source-hash: d42f7501a0b6bab8d26355d55d1445bb8085360cd004088dfb22a56389cce3b0
 sidebar_position: 2
 sidebar_label: Konto
 title: Konto OsmAnd
@@ -49,7 +49,7 @@ Jeśli masz już konto OsmAnd, możesz się zalogować na [**Portalu map OsmAnd*
 ### Moje dane {#my-data}
 
 Możesz pobrać kopie zapasowe utworzone i zsynchronizowane z urządzenia mobilnego za pośrednictwem **OsmAnd Cloud**.  
-Przejdź do: *Menu Główne → Konto → Moje dane (OsmAnd Cloud) → Pobierz wszystko*
+Przejdź do: *Menu → Konto → Moje dane (OsmAnd Cloud) → Pobierz wszystkie*
 
 Ta sekcja wyświetla:
 
@@ -59,7 +59,7 @@ Ta sekcja wyświetla:
 
 > 💡 Pojawią się tutaj tylko kopie zapasowe utworzone na urządzeniach, na których włączono **OsmAnd Cloud**.
 
-Jeśli chcesz zapisać kopię wszystkich swoich danych, użyj **Pobierz wszystko**. Otworzy się okno dialogowe, w którym możesz:
+Jeśli chcesz zapisać kopię wszystkich swoich danych, użyj **Pobierz wszystkie**. Otworzy się okno dialogowe, w którym możesz:
 
 - Wybrać, które dane wyeksportować (na przykład *Moje miejsca, Ustawienia, Zasoby, Mapy*),
 - Wybrać format eksportu (*ZIP lub OSF*).
@@ -72,12 +72,14 @@ Kliknij **Pobierz kopię zapasową**, aby rozpocząć eksport i zapisać archiwu
 ### Płatności i zakupy {#payments-and-purchases}
 
 Ta sekcja pokazuje wszystkie produkty i subskrypcje powiązane z Twoim kontem OsmAnd. Aby ją otworzyć,  
-Przejdź do: *Menu Główne → Konto → Płatności i zakupy*
+Przejdź do: *Menu → Konto → Płatności i zakupy*
 
 Tutaj możesz zobaczyć listę wszystkich zakupów powiązanych z Twoim adresem e-mail:
 - Darmowe i płatne plany (takie jak OsmAnd Start lub OsmAnd Pro).
 - Produkty jednorazowe (np. Maps+ lub edycje specjalne).
 - Subskrypcje odnawiane miesięcznie lub rocznie.
+
+Na liście nie są wyświetlane produkty jednorazowe, które nie są już ważne, na przykład zakupy ze zwróconą płatnością, ani subskrypcje, które wygasły ponad miesiąc temu.
 
 Dla każdego elementu lista pokazuje:
 - Nazwę produktu i ikonę.
@@ -100,7 +102,7 @@ Synchronizacja w chmurze pozwala na dostęp do danych zsynchronizowanych z OsmAn
 Te elementy stają się widoczne w menu zaraz po zalogowaniu się na stronie. Aby zaktualizować te informacje, musisz zsynchronizować dane z urządzeń za pomocą akcji [Synchronizuj teraz](https://osmand.net/docs/user/personal/osmand-cloud#last-sync) w aplikacji mobilnej.
 
 Dostępność synchronizacji w chmurze zależy od typu konta:
-- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchronizuje [Ulubione](../web/web-favorites.md) i wyświetla je w sieci.
+- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchronizuje [Ulubione](../web/web-favorites.md) i wyświetla je w sieci. Kopie zapasowe pozostałych [obsługiwanych typów danych](../personal/osmand-cloud.md#osmand-start), w tym historię, znaczniki, grupy planu podróży (Android) i szybkie akcje, można pobrać w sekcji [Moje dane](#my-data).
 - OsmAnd Pro – synchronizuje [Ślady](../web/web-tracks.md), Ulubione i [Kopie zapasowe](#my-data), oraz odblokowuje pełny dostęp w sieci do danych chmurowych.
 
 ![Ślad w wersji internetowej](@site/static/img/web/web_track_start.png) ![Ślad w wersji internetowej](@site/static/img/web/web_track_pro.png)
@@ -115,9 +117,9 @@ Opcja **Kosz** zawiera pliki usunięte z OsmAnd Cloud. Lista jest również pogr
 
 ![Chmura w wersji internetowej](@site/static/img/web/web_changes.png) ![Chmura w wersji internetowej](@site/static/img/web/web_trash.png)
 
-### Połączone aplikacje {#connected-apps}
+### Połączone aplikacje — Garmin Connect {#connected-apps}
 
-Sekcja **Połączone aplikacje** umożliwia łączenie usług zewnętrznych z kontem OsmAnd. Obecnie obsługuje integrację z [Garmin Connect™](https://connect.garmin.com/app/), która pozwala na automatyczną synchronizację aktywności Garmin. Aby ją otworzyć, przejdź do: *OsmAnd Web Map → Konto → Połączone aplikacje*.
+Sekcja **Połączone aplikacje** umożliwia łączenie usług zewnętrznych z kontem OsmAnd. Integracja z [Garmin Connect™](https://connect.garmin.com/app/) zapewnia automatyczną synchronizację aktywności Garmin. Aby ją otworzyć, przejdź do: *OsmAnd Web Map → Konto → Połączone aplikacje*.
 
 Integracja z Garmin Connect jest dostępna tylko dla użytkowników [OsmAnd Pro](https://osmand.net/docs/user/purchases/). Jeśli nie masz aktywnej subskrypcji Pro, wybranie elementu Garmin Connect otwiera stronę z cennikiem.
 
@@ -127,11 +129,43 @@ Po połączeniu OsmAnd tworzy dedykowany folder Garmin Connect w sekcji [Ślady]
 
 Menu Garmin Connect zawiera dwie sekcje: **Moje dane** i **Ustawienia**. W sekcji Moje dane możesz wyświetlić liczbę zsynchronizowanych aktywności, otworzyć ostatnio pobraną aktywność lub otworzyć stronę Aktywności Garmin Connect™ za pomocą przycisku **Zobacz w Garmin Connect™**. W sekcji Ustawienia możesz skonfigurować, które typy aktywności mają być synchronizowane za pomocą opcji Aktywności do synchronizacji.
 
-Aktywności są pogrupowane w kategorie takie jak Cycling, Walking & Running, Water Sports oraz Winter & Other Sports. Poszczególne typy aktywności można włączać lub wyłączać. Domyślnie po połączeniu wybrane są wszystkie obsługiwane typy aktywności.
+Aktywności są pogrupowane w kategorie takie jak Jazda rowerem, Chodzenie i bieganie, Sporty wodne oraz Zima i inne sporty. Poszczególne typy aktywności można włączać lub wyłączać. Domyślnie po połączeniu wybrane są wszystkie obsługiwane typy aktywności.
 
 Aby odłączyć konto Garmin Connect™, przejdź do *Ustawienia → Rozłącz* i potwierdź czynność. Wcześniej zaimportowane ślady pozostają w folderze Garmin Connect, ale nowe aktywności nie będą już synchronizowane.
 
-![Garmin Connect](@site/static/img/web/garmin_connect_new.png) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+
+
+### Połączone aplikacje — asystenci AI {#ai-assistants}
+
+Asystenci AI, tacy jak Claude, mogą na Twoją prośbę pracować z Twoimi danymi w OsmAnd Cloud. Asystent może na przykład znaleźć ulubione miejsce, przeanalizować zarejestrowany ślad, wyznaczyć trasę między punktami lub zapisać nowy ślad w OsmAnd Cloud. Asystent nigdy nie otrzymuje Twojego hasła do OsmAnd.
+
+Asystenci AI są dostępni tylko dla użytkowników [OsmAnd Pro](https://osmand.net/docs/user/purchases/). Jeśli nie masz aktywnej subskrypcji Pro, element **Asystenci AI** wyświetla przycisk Pro.
+
+Dostęp jest domyślnie wyłączony. Aby na niego zezwolić, przejdź do *OsmAnd Web Map → Konto → Połączone aplikacje* i włącz przełącznik **Asystenci AI**.
+
+Aby połączyć asystenta:
+
+1. W asystencie dodaj niestandardowy łącznik z adresem URL serwera `https://osmand.net/mcp`.
+2. Zaloguj się na swoje konto OsmAnd, gdy asystent otworzy stronę OsmAnd.
+3. Na stronie uprawnień wybierz **Podgląd** lub **Edytuj** dla każdej grupy danych i zatwierdź dostęp. Edytuj obejmuje Podgląd i na początku jest zawsze wyłączone.
+
+Grupy danych:
+
+- **Konto** — e-mail i status OsmAnd Pro (tylko podgląd).
+- **Ulubione** — zapisane miejsca i ich grupy.
+- **Ślady** — ślady GPX i foldery śladów.
+- **Znaczniki mapy** — znaczniki i plany podróży.
+- **Edycje OSM** — Twoje edycje i uwagi w OpenStreetMap.
+- **Historia** — historia wyszukiwania i nawigacji.
+- **Ustawienia** — profile, wtyczki, szybkie akcje, źródła map.
+- **Inne pliki** — style map, pliki wyznaczania tras, notatki multimedialne, mapy.
+
+Ślady i inne pliki zapisane przez asystenta pojawiają się w OsmAnd Cloud i są synchronizowane z aplikacjami mobilnymi OsmAnd.
+
+Połączeni asystenci są wymienieni pod przełącznikiem **Asystenci AI**, każdy z podsumowaniem swoich uprawnień. Wybierz asystenta, aby otworzyć okno dialogowe **Uprawnienia**, w którym możesz zmienić Podgląd i Edytuj dla każdej grupy, a następnie wybrać **Zapisz**. Zmiany obowiązują od następnego żądania asystenta. Aby odebrać asystentowi dostęp, wybierz **Rozłącz**. Wyłączenie przełącznika **Asystenci AI** rozłącza wszystkich asystentów.
+
+![Uprawnienia asystentów AI](@site/static/img/web/ai_assistants_permissions.webp)
 
 
 ## Rozwiązywanie problemów {#troubleshooting}
@@ -145,9 +179,9 @@ Jeśli nie pamiętasz hasła, użyj linku **Nie mam lub zapomniałem hasła** w 
 ### Zmiana adresu e-mail {#change-email-address}
 
 Aby zaktualizować adres e-mail,  
-Przejdź do *Menu Główne → Konto → E-mail → ⋮ → Zmień adres e-mail*
+Przejdź do *Menu → Konto → E-mail → ⋮ → Zmień adres e-mail*
 
-Pojawia się okno dialogowe Zmień adres e-mail. Kod weryfikacyjny zostanie wysłany na aktualny adres e-mail. Wprowadź ten kod w polu **Kod ze starego e-maila**, podaj nowy adres w **Nowy adres e-mail**, a następnie wybierz **Dalej**. Drugi kod weryfikacyjny zostanie wysłany na nowy adres e-mail. Wprowadź go w polu **Kod z nowego e-maila** i wybierz **Zakończ**. Gdy kod zostanie zaakceptowany, pojawi się komunikat *Adres e-mail został zmieniony*. Z powodów bezpieczeństwa powiadomienie zostanie również wysłane na poprzedni adres e-mail.
+Pojawia się okno dialogowe Zmień adres e-mail. Kod weryfikacyjny zostanie wysłany na aktualny adres e-mail. Wprowadź ten kod w polu **Kod ze starego e-maila**, podaj nowy adres w **Nowy e-mail**, a następnie wybierz **Dalej**. Drugi kod weryfikacyjny zostanie wysłany na nowy adres e-mail. Wprowadź go w polu **Kod z nowego e-maila** i wybierz **Zakończ**. Gdy kod zostanie zaakceptowany, pojawi się komunikat *Adres e-mail został zmieniony*. Z powodów bezpieczeństwa powiadomienie zostanie również wysłane na poprzedni adres e-mail.
 
 ![Konto w wersji internetowej](@site/static/img/web/web_email_new.png)
 

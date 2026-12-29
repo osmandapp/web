@@ -1,5 +1,5 @@
 ---
-source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
+source-hash: e3185cc0dd7a30911f8f99336c4333d0222988a1572d29d70c27254a410a0ffa
 sidebar_position: 4
 ---
 
@@ -39,7 +39,7 @@ OsmAnd codziennie udostępnia kilka gotowych do użycia kompilacji, co pozwala �
 - Nowa **wtyczka Panoramax** ze zdjęciami z poziomu ulicy jako warstwą mapy, filtrowanymi według autora, daty i typu.
 - Realistyczne **[cienie słoneczne](https://osmand.net/docs/user/plugins/topography#sun-position)** rzucane przez budynki 3D i teren oraz regulowane **[Cienie terenu](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** dla Rzeźby 3D.
 - Biblioteka multimediów w **[Moich miejscach](https://osmand.net/docs/user/personal/myplaces)**, która gromadzi Twoje zdjęcia, filmy i notatki audio w jednym miejscu.
-- Linie przerywane i kropkowane w **[wyglądzie śladu](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**, dostępne także jako domyślny wygląd folderu.
+- Linie przerywane i kropkowane w **[wyglądzie śladu](https://osmand.net/docs/user/map/tracks/appearance#line-style)**, dostępne także jako domyślny wygląd folderu.
 - Nowe ustawienia prędkości podróży z zakresem prędkości do obliczania trasy i czasem przybycia opartym na Twojej rzeczywistej prędkości w **[parametrach pojazdu](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
 - Nowa **[Szybka akcja](https://osmand.net/docs/user/widgets/quick-action#my-places)** do pokazywania lub ukrywania jednego lub kilku śladów jednym dotknięciem.
 - Etykiety **[warstwic](https://osmand.net/docs/user/plugins/topography#contour-lines)** mogą być skierowane w górę stoku, jak na papierowych mapach topograficznych.

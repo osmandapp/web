@@ -1,5 +1,5 @@
 ---
-source-hash: b2b4863468543cee690b0a3568b81ee3415698752aaf50fecc63c1797c031476
+source-hash: 77d22ffefb6b8805dd03443fcc0f77d07f7dc5e276b1798f0f3b1e0d70fdff20
 sidebar_position: 4
 title:  Mapy i dane
 ---
@@ -108,13 +108,13 @@ Other header variants:
 
 Aby rozwiązać problem powolnego renderowania map, zwłaszcza podczas korzystania z wektorowych map offline, należy podjąć następujące kroki:
 
-1. **Wyłącz niepotrzebne funkcje mapy.** Wyłącz relief 3D, linie konturowe, cieniowanie wzgórz i stoki, które mogą znacznie zwiększyć moc obliczeniową potrzebną do renderowania map. Można to zrobić w *Menu → Konfiguruj mapę*.
+1. **Wyłącz niepotrzebne funkcje mapy.** Wyłącz relief 3D, linie konturowe, cieniowanie wzgórz i stoki, które mogą znacznie zwiększyć moc obliczeniową potrzebną do renderowania map. Można to zrobić w *Menu → Skonfiguruj mapę*.
 
-2. **Uprość szczegóły mapy.** Ukryj mniej istotne elementy, takie jak granice, POI, notatki OSM, warstwy pogodowe, dodatkowe szczegóły (*Menu → Konfiguruj mapę → Renderowanie mapy*), aby usprawnić wyświetlanie mapy i poprawić szybkość.
+2. **Uprość szczegóły mapy.** Ukryj mniej istotne elementy, takie jak granice, POI, notatki OSM, warstwy pogodowe, dodatkowe szczegóły (*Menu → Skonfiguruj mapę → Renderowanie mapy*), aby usprawnić wyświetlanie mapy i poprawić szybkość.
 
 3. **Ogranicz liczbę wyświetlanych POI.** Wyświetlaj tylko główne POI lub ogranicz kategorie wyświetlane podczas nawigacji, co może pomóc przyspieszyć renderowanie mapy. Dostęp do tych ustawień można uzyskać w *Menu → Nawigacja → Ustawienia*.
 
-4. **Dostosuj lupę mapy.** Ustawienie lupy mapy może być kluczowym czynnikiem spowalniającym mapę. Ustaw lupę na 100%, naciskając długo przycisk **„+”** lub **„-”** na ekranie mapy, aby zoptymalizować wyświetlanie.
+4. **Dostosuj przybliżenie mapy.** Ustawienie *Przybliżenie* może być kluczowym czynnikiem spowalniającym mapę. Ustaw je na 100%, naciskając długo przycisk **„+”** lub **„-”** na ekranie mapy, aby zoptymalizować wyświetlanie.
 
 5. **Wyłącz automatyczne powiększanie.** Automatyczne powiększanie może powodować częste przerysowywanie mapy podczas nawigacji, powodując opóźnienia. Wyłącz automatyczne powiększanie w *Menu → Ustawienia → Profil → Ustawienia nawigacji → [Mapa podczas nawigacji](../navigation/guidance/map-during-navigation.md)*.
 
@@ -157,7 +157,7 @@ Tak, linie konturowe mogą być wyświetlane w stopach zamiast w metrach. Przed 
 
 - Sprawdź, czy dane dla właściwego regionu zostały pobrane. Przejdź do ***Menu → Mapy i zasoby → Pobrane → Twój region***. [Jak pobierać mapy](../start-with/first-steps.md#how-to-download-maps).
 - Sprawdź, czy [wtyczka](../plugins/topography.md#required-setup-parameters) jest włączona i widoczna w ***Menu → Wtyczki → Topografia***.
-- Sprawdź, czy elementy w sekcji Topografia są włączone w ***Menu → Konfiguruj mapę → Topografia → Linie konturowe / Teren / Relief 3D***.
+- Sprawdź, czy elementy w sekcji Topografia są włączone w ***Menu → Skonfiguruj mapę → Topografia → Linie konturowe / Teren / Relief 3D***.
 - Sprawdź swoje zakupy: [Android](../purchases/android.md#free-and-paid-features) / [iOS](../purchases/ios.md#free-and-paid-features).
 - Zaktualizuj aplikację do najnowszej wersji.
 - Usuń i pobierz ponownie wymagane mapy, aby upewnić się, że nie ma uszkodzonych plików.
@@ -212,10 +212,10 @@ Możesz zostawiać notatki i oznaczać lokalizacje na mapie w różnych formach,
 
 - *[Punkty trasy](../map/tracks/index.md#types-of-tracks)*. Punkty trasy są umieszczane wzdłuż tworzonych tras, pomagając oznaczyć określone przystanki lub lokalizacje na trasie. Do tych punktów można również dodawać opisy. Aby dodać punkt trasy, wykonaj *długie dotknięcie na mapie → Wskazówki → dodaj jako punkt pośredni*.
 
-- *[Notatki audio/wideo](../plugins/audio-video-notes.md)*. Notatki te pozwalają na dołączanie plików audio, wideo lub zdjęć do określonych lokalizacji na mapie. Aby włączyć, aktywuj wtyczkę Notatki audio/wideo w *Menu OsmAnd → Wtyczki*. Aby dodać notatkę, wykonaj *długie dotknięcie → Akcje → wybierz wymagany plik do dołączenia*.
+- *[Notatki audio/wideo](../plugins/audio-video-notes.md)*. Notatki te pozwalają na dołączanie plików audio, wideo lub zdjęć do określonych lokalizacji na mapie. Aby włączyć, aktywuj wtyczkę Media w *Menu OsmAnd → Wtyczki*. Aby dodać notatkę, wykonaj *długie dotknięcie → Akcje → Zrób uwagę audio, Zrób uwagę wideo lub Zrób zdjęcie*.
 
 - *[Notatki OSM](../plugins/osm-editing.md#create--modify-osm-note)*. Są to raporty, które można tworzyć w celu podkreślenia błędów lub brakujących informacji w OpenStreetMap. Włącz wtyczkę Edycja OSM w *Menu OsmAnd → Wtyczki*. Aby dodać notatkę OSM, wykonaj *długie dotknięcie → Akcje → Dodaj notatkę OSM*.
 
-- *[POI (Użyteczne miejsca)](../map/point-layers-on-map.md#points-of-interest-pois)*. Są to predefiniowane punkty ze źródła danych OpenStreetMap, takie jak restauracje, parki czy zabytki. Możesz wyświetlić POI, włączając nakładkę POI w menu *Konfiguruj mapę* lub wybierając kategorię.
+- *[POI (Użyteczne miejsca)](../map/point-layers-on-map.md#points-of-interest-pois)*. Są to predefiniowane punkty ze źródła danych OpenStreetMap, takie jak restauracje, parki czy zabytki. Możesz wyświetlić POI, włączając nakładkę POI w menu *Skonfiguruj mapę* lub wybierając kategorię.
 
 - *[Wyszukiwanie](../search/index.md)*. Możesz również użyć funkcji wyszukiwania, aby znaleźć i oznaczać miejsca na mapie.

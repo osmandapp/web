@@ -180,7 +180,7 @@ Jeśli podczas próby wykonania skryptu Pythona w następnym kroku wystąpi bł�
 
 _Traceback (ostatnie wywołanie):_
 
-_Plik ```<console>```, linia 1, w ```<module>```_
+_File ```<console>```, line 1, in ```<module>```_
 
 _ImportError: Brak modułu o nazwie PIL_
 
@@ -259,7 +259,7 @@ Konwersja pliku PDF ze wszystkimi jego warstwami na geotiff w domyślnej rozdzie
 
 &nbsp;<i>gdal_translate geo_sample_map.pdf output_sample_map.tif -of gtiff</i>&nbsp;
 
-Wykluczanie kilku warstw z konwersji za pomocą parametru _gdal_pdf_layers_off_ , po którym następuje lista nazw warstw oddzielonych przecinkami. Plik wyjściowy to geotiff o określonej rozdzielczości 600 DPI:
+Wykluczanie kilku warstw z konwersji za pomocą parametru <i>gdal_pdf_layers_off</i>, po którym następuje lista nazw warstw oddzielonych przecinkami. Plik wyjściowy to geotiff o określonej rozdzielczości 600 DPI:
 
 &nbsp;<i>gdal_translate geo_sample_map.pdf output_sample_map.tif -of gtiff --config gdal_pdf_layers_off “Map_Collar, Map_Frame.Projections_and_Grids, Map_Frame.Terrain.Shaded_Relief, Images.Orthoimage” --config gdal_pdf_dpi 600</i>&nbsp;
 
