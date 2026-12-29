@@ -298,13 +298,13 @@ Om toegang te krijgen tot de instellingen van een extern invoerapparaat, moet u 
 |**&#8594;**| *Toetsenbord*   | Verplaatsen - Kaart naar rechts  |
 |**&#43;** **=**| *Toetsenbord*  | Kaart - [Inzoomen](#my-position-and-zoom) |
 |**&#8722;**| *Toetsenbord*  | Kaart - [Uitzoomen](#my-position-and-zoom) |
-|**Press back**| *Toetsenbord*   | Navigeren – Vorig scherm  |
+|**Terug-toets**| *Toetsenbord*   | Navigeren – Vorig scherm  |
 |**&#8595;**| *Wunderlinq*  | Kaart - [Uitzoomen](#my-position-and-zoom) |
 |**&#8593;**| *Wunderlinq*  | Kaart - [Inzoomen](#my-position-and-zoom) |
 | **ESC** | *Wunderlinq*  | Open WunderLINQ Datagrid |
 | **M** | *Toetsenbord*  | Tonen / Verbergen - [Zijmenu](../start-with/main-menu.md#main-menu-side-menu) |
-| **Joystick press** <br/> (*legacy Android*) | *Toetsenbord*  | Verplaatsen - [Naar Mijn positie](#my-position-and-zoom) |
-| **Media button** <br/> (*alleen Android*)| *Toetsenbord*  | Tonen / Verbergen - [AV-notities](../plugins/audio-video-notes.md#manage-a-single-note) |
+| **Joystick indrukken** <br/> (*oudere Android-versies*) | *Toetsenbord*  | Verplaatsen - [Naar Mijn positie](#my-position-and-zoom) |
+| **Mediaknop** <br/> (*alleen Android*)| *Toetsenbord*  | Tonen / Verbergen - [AV-notities](../plugins/audio-video-notes.md#manage-a-single-note) |
 | **&#8592;** <br/> (*alleen Android*)| *Parrot*  | Kaart - [Uitzoomen](#my-position-and-zoom) |
 | **&#8594;** <br/> (*alleen Android*) | *Parrot*  | Kaart - [Inzoomen](#my-position-and-zoom) |
 

@@ -36,7 +36,7 @@ OsmAnd offline kaartgegevens zijn opgenomen in 'obf'-bestanden. 'obf'-bestanden 
 >
 > Het laatste deel is erg onnauwkeurig. Daarom worden veel straten aan een naburige stad gekoppeld.
 >
-> In de voorkeuren van MapCreator heb je nog vijf instellingen voor straatachtervoegsels, zoom, vloeiendheid en rendering ... wat zijn de gedetailleerde effecten die je met elk ervan kunt bereiken? Worden die instellingen daadwerkelijk gebruikt?
+> In de voorkeuren van MapCreator hebt u nog vijf instellingen voor straatachtervoegsels, zoom, vloeiendheid en rendering ... wat zijn de gedetailleerde effecten die u met elk ervan kunt bereiken? Worden die instellingen daadwerkelijk gebruikt?
 >
 > Hulpmiddelen
 >

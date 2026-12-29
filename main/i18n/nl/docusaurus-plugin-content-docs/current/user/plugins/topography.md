@@ -335,7 +335,7 @@ Zoomniveaus zijn niet beschikbaar voor Terreinschaduwen op iOS omdat deze visual
 **Het wissen van de cache** is soms nodig om ruimte op uw apparaat vrij te maken of om mogelijke prestatieproblemen op te lossen. Om de cache te wissen, moet u naar de *Systeeminstellingen* van het apparaat gaan, waarna het pad als volgt kan zijn: *Applicaties → OsmAnd → Opslag → Cache wissen*.
 
 
-### Rendering Engine (Android) {#rendering-engine-android}
+### Weergave-engine (Android) {#rendering-engine-android}
 
 **Schaduwreliëf** en **Helling** worden weergegeven en aangepast in elke geselecteerde [Kaartweergave-engine](../personal/global-settings.md#map-rendering-engine).
 

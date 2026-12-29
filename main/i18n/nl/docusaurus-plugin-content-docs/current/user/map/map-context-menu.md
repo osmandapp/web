@@ -1,5 +1,5 @@
 ---
-source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
+source-hash: a6cd3dbcbd312d43d13d99d876349a26864ac70f12cc789f0364cfba67d67459
 sidebar_position: 3
 title: Kaart Contextmenu
 ---
@@ -152,7 +152,7 @@ Daarnaast kan het paneel [OpenStreetMap Details](https://wiki.openstreetmap.org/
 
 - [Website](https://wiki.openstreetmap.org/wiki/Key:website)
 - [Telefoonnummer](https://wiki.openstreetmap.org/wiki/Key:contact) — nummers met een [landcode](https://wiki.openstreetmap.org/wiki/Key:phone) worden in groepen cijfers weergegeven, zodat ze gemakkelijker te lezen zijn, bijvoorbeeld `+33 6 12 34 56 78`. Wanneer u een nummer belt of kopieert, gebruikt OsmAnd de waarde die in [OpenStreetMap](https://www.openstreetmap.org/) is opgeslagen.
-- [Werktijden](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — weergegeven in de taal van de app, inclusief dagen van de week, maanden, feestdagen en schoolvakanties. Dagen waarop de plaats niet open is, worden gemarkeerd als *gesloten*. Als OpenStreetMap de datum bevat waarop de openingstijden voor het laatst zijn gecontroleerd ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), tik dan op de rij om deze uit te vouwen. De *<Translate android="true" ids="poi_check_date"/>* wordt onder de tijden getoond in het korte datumformaat van de taal van de app.
+- [Werktijden](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — weergegeven in de taal van de app, inclusief dagen van de week, maanden, feestdagen en schoolvakanties. Dagen waarop de plaats niet open is, worden gemarkeerd als *gesloten*. Als OpenStreetMap de datum bevat waarop de openingstijden voor het laatst zijn gecontroleerd ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), tik dan op de rij om deze uit te vouwen. De *<Translate android="true" ids="poi_check_date"/>* wordt onder de tijden getoond in het korte datumformaat van de taal van de app (Android) of van de regio-instellingen van het apparaat (iOS).
 - **<Translate android="true" ids="poi_xmas_opening_hours"/>** — de openingstijden van een kerstevenement, zoals een kerstmarkt, met de periode van het evenement op de volgende regel. Als de tijden niet volledig kunnen worden herkend, worden ze getoond zoals ze in OpenStreetMap zijn opgeslagen. Deze tijden hebben geen invloed op de status open of gesloten van de plaats.
 - [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — de datum waarop de gegevens van het object voor het laatst in OpenStreetMap zijn gecontroleerd.
 - [Kosten](https://wiki.openstreetmap.org/wiki/Key:fee)
@@ -185,7 +185,7 @@ Naast de hierboven genoemde velden kan OsmAnd ook extra beschrijvende informatie
 
 Dit deel bevat een deel van de beschrijving uit een [Wikipedia-artikel](../plugins/wikipedia.md#wikipedia-article), [Favoriet](../personal/favorites.md) of Waypoint-beschrijving. Door te tikken kunt u de volledige beschrijving openen.
 
-Als de geselecteerde plaats een Wikipedia-artikel heeft, wordt een korte preview weergegeven in deze sectie. Wanneer het volledige artikel niet offline beschikbaar is, verschijnt de knop *Lezen op Wikipedia*. Door erop te tikken, opent zich een dialoog met opties afhankelijk van de toegang van de gebruiker: gebruikers met een gekocht abonnement kunnen de regionale Wikipedia-gegevens downloaden of het artikel in een browser openen, terwijl gratis gebruikers het artikel online kunnen openen of naar het scherm kunnen gaan dat offline toegang aanbiedt.
+Als de geselecteerde plaats een Wikipedia-artikel heeft, wordt een korte preview weergegeven in deze sectie. Wanneer het volledige artikel niet offline beschikbaar is, verschijnt de knop *Lezen op Wikipedia*. Door erop te tikken, opent zich een dialoog met opties afhankelijk van de toegang van de gebruiker: gebruikers met een gekocht abonnement kunnen de regionale Wikipedia-gegevens downloaden of het artikel in een browser openen, terwijl gratis gebruikers het artikel online kunnen openen of naar het scherm kunnen gaan dat offline toegang aanbiedt. Op Android wordt, als de plaats ook een eigen beschrijving in OpenStreetMap heeft, deze onder het Wikipedia-artikel getoond. Een korte beschrijving wordt volledig getoond, en de knop *<Translate android="true" ids="context_menu_read_full"/>* verschijnt alleen wanneer de tekst niet past. Tik lang op de beschrijving om de tekst te kopiëren.
 
 
 
@@ -408,7 +408,7 @@ De OpenStreetMap-link biedt een directe link naar het OpenStreetMap-object waar 
 
 </Tabs>
 
-Wanneer u op een Populaire Plaats op de kaart tikt, toont de sectie **Online foto's** in het *POI-contextmenu* voorbeeldafbeeldingen afkomstig van [Wikipedia](https://www.wikipedia.org/) en [Wikimedia Commons](https://www.wikimedia.org/). Als een POI een [Mapillary](../plugins/mapillary.md)-afbeelding heeft die in OpenStreetMap is gekoppeld (de tag `mapillary`), wordt deze afbeelding als eerste getoond in de sectie **Online foto's**. De Mapillary-plugin hoeft niet te zijn ingeschakeld.
+Wanneer u op een Populaire Plaats op de kaart tikt, toont de sectie **Online foto's** in het *POI-contextmenu* voorbeeldafbeeldingen afkomstig van [Wikipedia](https://www.wikipedia.org/) en [Wikimedia Commons](https://www.wikimedia.org/). Als een POI een [Mapillary](../plugins/mapillary.md)-afbeelding heeft die in OpenStreetMap is gekoppeld (de tag `mapillary`), wordt deze afbeelding als eerste getoond in de sectie **Online foto's**. De Mapillary-plugin hoeft niet te zijn ingeschakeld. Op Android volgen daarna foto's die zijn gekoppeld met de tag [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax), vóór de foto's van Wikimedia. Ook de [Panoramax-plugin](../plugins/panoramax.md) hoeft niet te zijn ingeschakeld.
 
 Door op een foto te tikken, wordt de **Galerij**-weergave geopend, waar u kunt:
 
@@ -449,6 +449,10 @@ U kunt:
 - Op de knop **Foto's toevoegen** tikken om uw eigen foto's bij te dragen aan het Mapillary-platform.
 
 > *Lees meer over hoe u deze functie kunt activeren en gebruiken in de [Mapillary-plugingids](../plugins/mapillary.md).*
+
+Op Android kunt u ook straatbeelden bekijken van [Panoramax](https://panoramax.xyz/), een fotoplatform met een open licentie. De fotoreeksen verschijnen als een aparte laag op de kaart, en door op een fotopunt te tikken opent u de foto boven de kaart.
+
+> *Lees meer in de [Panoramax-plugingids](../plugins/panoramax.md).*
 
 
 ### * Audio-/videonotitie {#-audiovideo-note}
@@ -893,16 +897,16 @@ Als u de *Offline-modus* gebruikt om een POI of OSM-notitie toe te voegen / te b
 <InfoAndroidOnly />
 
 :::note
-Om audio-/videonotities op te nemen, schakelt u de OsmAnd [**Audio-/Videonotities-plugin**](../plugins/audio-video-notes.md) in.
+Om audio-/videonotities op te nemen, schakelt u de OsmAnd [**Media-plugin**](../plugins/audio-video-notes.md) in.
 :::
 
 ![Actie audio/video Android](@site/static/img/map/action_av_note_android.png)
 
 Neemt een medianotitie op of maakt er een op een geselecteerd punt op de kaart.
 
-- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - maakt een [audionotitie](../map/point-layers-on-map.md#-audio--video-points-android) op het geselecteerde punt (maakt een nieuw punt op de overlay met een audio-icoon).
-- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - maakt een [videonotitie](../map/point-layers-on-map.md#-audio--video-points-android) op het geselecteerde punt (maakt een nieuw punt op de overlay met een video-icoon).
-- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - maakt een [fotopunt](../map/point-layers-on-map.md#-audio--video-points-android) op de kaart.
+- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - maakt een [audionotitie](../map/point-layers-on-map.md#-media-points-android) op het geselecteerde punt (maakt een nieuw punt op de overlay met een audio-icoon).
+- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - maakt een [videonotitie](../map/point-layers-on-map.md#-media-points-android) op het geselecteerde punt (maakt een nieuw punt op de overlay met een video-icoon).
+- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - maakt een [fotopunt](../map/point-layers-on-map.md#-media-points-android) op de kaart.
 
 
 ## Aanpassen {#customize}

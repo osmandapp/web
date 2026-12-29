@@ -1,5 +1,5 @@
 ---
-source-hash: bf407399cdc5546133d08abd4e5c9fb3226abf61b6a07f922fcb5088bb047056
+source-hash: 557d0786f6663c4a73be356408d625cbb541a0370db4fc2c555f15942e184055
 sidebar_position: 5
 title: Zoeken
 ---
@@ -29,7 +29,7 @@ Adres zoeken helpt u een exact adres te vinden door het volledig in te typen, do
 
 ### [Zoeken verkennen](./search-history.md) {#search-explore}
 
-Het tabblad Verkennen helpt u populaire plaatsen in uw omgeving te ontdekken en terug te keren naar plaatsen uit uw geschiedenis. Op Android heeft het tabblad twee secties. Populaire plaatsen in de buurt toont bekende bezienswaardigheden en attracties in de buurt van uw locatie, en Geschiedenis toont uw eerdere zoekopdrachten en navigatiebestemmingen. Op iOS is alleen de zoekgeschiedenis beschikbaar, op het tabblad Geschiedenis.
+Het tabblad Verkennen helpt u populaire plaatsen in uw omgeving te ontdekken en terug te keren naar plaatsen uit uw geschiedenis. Het tabblad heeft twee secties. Populaire plaatsen in de buurt toont bekende bezienswaardigheden en attracties in de buurt van uw locatie, en Geschiedenis toont uw eerdere zoekopdrachten en navigatiebestemmingen. 
 
 
 ### [POI zoeken](./search-poi.md) {#search-poi}

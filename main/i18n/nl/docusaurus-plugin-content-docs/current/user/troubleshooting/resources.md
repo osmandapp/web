@@ -1,5 +1,5 @@
 ---
-source-hash: 09518f7c9f30ff95cf4ee3c22d11fc8d1867a10a1fa6a3ea3d7b5c046dd047c7
+source-hash: d43da7ec67660145b04965d60d0c3de99861b40e2580df01e41f994efe7f173f
 sidebar_position: 9
 title: Hulpbronnen en Aanpassingen
 ---
@@ -94,6 +94,7 @@ Hieronder volgt een lijst van [aangepaste plugins](../plugins/custom.md) die zij
 | 🇺🇸US Lands & Trails | Een verzameling van gespecialiseerde Amerikaanse kaarten, geconverteerd naar OsmAnd OBF-formaat, met:<ul><li>[USGS Openbare gronden en beschermde gebieden (PAD-US 3.0), per staat](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview),</li><li>[USFS Paden en Wegen, landelijk](https://www.fs.usda.gov/visit/maps),</li><li>[BLM Wegen en Paden, landelijk](https://www.blm.gov/maps),</li><li>[BLM Recreatieactiviteit POI's, landelijk](https://www.blm.gov/maps),</li><li>[Privégronden (perceelgegevens), voor sommige staten](https://www.usgs.gov/core-science-systems/ngp/tnm-corps/authoritative-source-parcel-viewer)</li></ul>Meer info op [Reddit](https://www.reddit.com/r/OsmAnd/comments/19erp5z/padus_usgs_topo_usgs_national_map_arcgis_world/). | [🇺🇸US Lands & Trails](https://osmand.net/uploads/plugins/us.maps/2/us.maps-2.osf)  |
 | 🇵🇱Poland UMP Map | [UMP](https://ump.waw.pl/) dekt het grootste deel van Polen met een doorlopende ontwikkelingsinspanning. Lange tijd werd de naam UMP-pcPL (mapą prawie gehele Polski) gebruikt. | [🇵🇱Poland UMP Map](https://osmand.net/uploads/plugins/UMP_map.plugin/1/UMP_map.plugin-1.osf)  |
 | Outdoor Explorer  |  Deze plugin bevat een lichtgewicht kaartstijl die de zichtbaarheid van onverharde wegen en paden in OsmAnd verbetert.  | [Outdoor Explorer](https://osmand.net/uploads/plugins/outdoor-explorer.plugin/1/outdoor-explorer.plugin-1.osf)  |
+| 🇺🇸GeOsm Colorado Geology | Een offline geologische kaart van Colorado: aantikbare gesteente-eenheden met beschrijvingen, breuken, samenvattingen van fossielen, mijnen en strekking- en hellingssymbolen, met een kaartstijl "GeOsm geology" en optionele referentiepunten met afbeeldingen. Gegevens van [Macrostrat](https://macrostrat.org), USGS, de National Park Service en de Paleobiology Database. [Installatie-instructies en broncode](https://github.com/Ogrueb/GeOsmAnd). | [🇺🇸GeOsm Colorado Geology](https://github.com/Ogrueb/GeOsmAnd/releases/latest/download/GeOsm_Colorado.osf) |
 
 
 ### Kaartstijlen {#map-styles}
@@ -109,9 +110,11 @@ Het standaard [render.xml](https://github.com/osmandapp/OsmAnd-resources/blob/ma
 | OsmAndRailwayStyles | Offline kaartstijlen gericht op spoorwegen, met een kleurenschema vergelijkbaar met [OpenRailwayMap](https://www.openrailwaymap.org/). |[OsmAndRailwayStyles GitHub](https://github.com/fuzzysolutions/OsmAndRailwayStyles)|
 | Gemarkeerde Administratieve Grenzen | De kaartweergavestijl is gebaseerd op de standaard van OsmAnd, met meer gemarkeerde Administratieve Grenzen voor een betere zichtbaarheid. |[Gemarkeerde Administratieve Grenzen](https://github.com/Max1234-Ita/GuidaOsmand/blob/main/risorse/rendering/en_highlighted_boundaries.md)|
 | Open Fiets map | [De Openfietsmap](https://sites.google.com/site/openfietsmap/home?authuser=0) is een op fietsen gerichte kaartstijl, die fietspaden (in rood), fietsroutes (blauw gestippeld), fietspaden (rood gestippeld) en wegen met beperkt autoverkeer, zoals fietsstraten (doorgetrokken rode randen), markeert.  |[OpenFietsMap-style GitHub](https://github.com/ligfietser/OFM_Osmand)|
-| Selectie Kaartstijl | ["Selectie" Kaartstijl](https://groups.google.com/g/osmand/c/DS7WywdgsDA) is een kaartstijl van Holder Tamm waarmee u kunt kiezen of u bepaalde objecten wilt verbergen of niet.  |["Selectie" Kaartstijl](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
+| Selectie Kaartstijl | ["Selectie" Kaartstijl](https://groups.google.com/g/osmand/c/DS7WywdgsDA) is een kaartstijl van Holder Tamm waarmee je kunt kiezen of je bepaalde objecten wilt verbergen of niet.  |["Selectie" Kaartstijl](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
+| Slate coast | Een opnieuw ingekleurde standaardstijl in de geest van kaarten uit openwereldgames: overdag grijze huizenblokken en blauwgroen water, 's nachts een neonpalet. Gemaakt door het OsmAnd-team en beschreven in het [blogartikel](https://osmand.net/blog/slate-coast-style). |[slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=docs&utm_medium=website&utm_campaign=slate_coast_style)|
 | ExplorerRS | [De ExplorerRS-weergavestijl](https://github.com/sykoram/OsmAnd-ExplorerRS) is voornamelijk gebaseerd op UniMap en routes.addon.render.xml  |["ExplorerRS" Kaartstijl](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
 | Storm Chasing | [Dit is een OsmAnd-weergavestijl geoptimaliseerd voor stormjagen](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing weergavestijl](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Forest and Wildlife Sanctuaries | Markeert de bos- en wildreservaten in de Beierse Alpen met gekleurde grenzen of gearceerde vlakken. | [ProtectedAreasRendering](https://github.com/Chefche/OsmandProtectedAreasRendering) |
 
 
 ### Routing

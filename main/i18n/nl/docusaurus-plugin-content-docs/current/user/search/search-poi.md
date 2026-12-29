@@ -1,5 +1,5 @@
 ---
-source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
+source-hash: a7447cd8882de6d02aef7b67d1f8447bdfcc0bbf3bbd7e3ff86e48b6391b7e96
 sidebar_position: 4
 title:  POI zoeken
 ---
@@ -144,7 +144,7 @@ Deze plaats kan verschijnen bij het zoeken naar:
 
 <TabItem value="ios" label="iOS">
 
-![POI zoeken iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![POI zoeken iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -162,6 +162,8 @@ Hoe het werkt:
 - *Kenmerkfilters* - Na het selecteren van een categorie toont de applicatie extra kenmerken die kunnen worden gebruikt om de zoekopdracht te verfijnen. Voor de categorie Restaurants kunt u bijvoorbeeld filters selecteren zoals type keuken (Italiaans, Chinees, enz.), prijsklasse, beoordeling en beschikbaarheid van parkeergelegenheid.
 - *Filters toepassen* - U selecteert de vereiste waarden in de filters, en vervolgens past de applicatie deze filters toe op de zoekresultaten om alleen die eigenschappen te tonen die overeenkomen met de opgegeven kenmerken.
 - *Resultaten weergeven* - Na het toepassen van filters toont OsmAnd een lijst met beknopte informatie die overeenkomt met de ingestelde categorie en kenmerken.
+
+Op iOS staan de acties *Eigen categorie toevoegen*, *Herschik categorieën* en *Aangepaste categorieën verwijderen* aan het einde van de categorielijst. *Aangepaste categorieën verwijderen* verschijnt alleen als u aangepaste categorieën hebt gemaakt.
 
 <!--
 Benefits:
@@ -198,8 +200,9 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 Met de **Filter**-functie kunt u de nodige kenmerken selecteren en als resultaat een lijst krijgen met alleen relevante objecten. Om het filter te gebruiken:
 
 - Selecteer de categorie waarin u geïnteresseerd bent uit de categorielijst.
-- Op het scherm dat wordt geopend, tikt u op het pictogram dat het filter weergeeft. Het bevindt zich onder het invoerveld, naast de *Sorteren op*-chip op Android en naast *Toon op de kaart* op iOS.
+- Op het scherm dat wordt geopend, tikt u op de filterchip onder het invoerveld, naast de *Sorteren op*-chip. Op iOS heet de chip *Filters* en toont deze het aantal toegepaste filters.
 - Selecteer in het filter het type kenmerken.
+- Om de resultaten te tonen, tikt u op Android op *<Translate android="true" ids="apply_filters"/>* onderaan het filterscherm, of op iOS op de knop met het vinkje in de rechterbovenhoek.
 
 ![POI zoeken Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -207,6 +210,8 @@ Kenmerken worden op twee manieren in het filter getoond:
 
 - *Kenmerk met één waarde* — een schakelaar, bijvoorbeeld *Fiets*. Schakel deze in om alleen de plaatsen te tonen die dit kenmerk hebben.
 - *Kenmerk met meerdere waarden* — een groep met de naam van het kenmerk als kop. Vouw deze uit en selecteer de waarden die u nodig hebt, bijvoorbeeld *Toegang voor caravans* → *Aangewezen*, *Ja*.
+
+Elk kenmerk toont het aantal plaatsen rond de zoeklocatie dat het heeft, en groepen en waarden worden op dit aantal gesorteerd. Een groep toont maximaal 5 waarden met plaatsen; tik op *Toon alles* om de rest te zien. Groepen zonder plaatsen in de buurt zijn samengevouwen onder *Andere*.
 
 Een filter kan uit een groot aantal items bestaan, waarvan de aanwezigheid afhangt van de geselecteerde categorie. Elke categorie heeft een aantal specifieke filters, georganiseerd in mappen per type. Er zijn in totaal *21 standaardcategorieën*. Enkele daarvan worden hier vermeld:
 
@@ -486,7 +491,7 @@ Een andere manier om **op te slaan**:
 
 <TabItem value="ios" label="iOS">
 
-![Aangepaste POI verwijderen iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Aangepaste POI verwijderen iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -497,7 +502,7 @@ Vanaf het hoofdscherm:
 - Tik op de knop *Vergrootglas* in de linkerbovenhoek van het apparaatscherm om het *Zoekmenu* te openen.
 - Selecteer het tabblad *Categorieën*.
 - Selecteer een opgeslagen aangepaste categorie en het scherm met zoekresultaten verschijnt.
-- Tik op het *Filter*-pictogram naast *Toon op kaart* om het *Filters*-scherm te openen.
+- Tik op de filterchip naast de chip *Sorteren op* om het scherm *Filters* te openen.
 - Tik op het *driepuntsmenu*.
 - Selecteer in het vervolgkeuzemenu **Filter bewerken**.
 - Om een aangepaste POI-zoekopdracht na het bewerken op te slaan:
@@ -516,7 +521,7 @@ Vanaf het hoofdscherm:
 
 <TabItem value="ios" label="iOS">
 
-![Aangepaste POI verwijderen iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Aangepaste POI verwijderen iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -525,7 +530,7 @@ Vanaf het hoofdscherm:
 U kunt alleen categorieën verwijderen die zijn gemaakt met filters of aangepast zoeken.
 
 - Ga naar het tabblad [Categorieën](#poi-search-by-categories) en selecteer de gewenste categorie.
-- Tik in het veld naast *Toon op kaart* op het pictogram dat het *filter* voorstelt.
+- Tik op de filterchip naast de chip *Sorteren op*.
 - Tik in het *Filters*-menu op het *driepuntsmenu* ( &#8285; ) in de rechterbovenhoek van het scherm.
 - Selecteer **Filter verwijderen**.
 - ***U kunt het verwijderen niet ongedaan maken.***

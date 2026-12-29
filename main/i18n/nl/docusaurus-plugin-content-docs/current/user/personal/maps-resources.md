@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title:  Kaarten & Bronnen
 ---
@@ -126,7 +126,7 @@ Via het tabblad **Downloaden** kunt u verschillende kaarttypes downloaden van de
 ***Het downloadtabblad bestaat uit kaartgroepen:***
 
 - **Apparaatgeheugeninfo**. Visualiseer de hoeveelheid bezette en vrije ruimte op uw apparaat.
-- **Kaartenteller** (***Gratis versie***). Toont hoeveel kaarten u nog kunt downloaden.
+- **Banner <Translate android="true" ids="free_version_title"/>** (*alleen gratis versie*). Toont uw gratis regio en de knop *<Translate android="true" ids="get_unlimited_downloads"/>*. [Lees meer](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Extra kaarten](#extra-maps). Toont de kaartgegevens voor het [Aangepaste pakket](../plugins/custom.md).
 - **Regio's**. Lijst per continent en wereldregio: *Afrika, Antarctica, Azië, Australië en Oceanië, Midden-Amerika, Europa, Noord-Amerika, Rusland en Zuid-Amerika.*
 - [Wereldkaarten](#world-maps). Een lijst met kaarten van de hele wereld: *Wereldhoogtecorrectie (alleen Android)*, *Wereldoverzichtskaart*, *Hele wereld (Weersvoorspelling)*
@@ -135,7 +135,7 @@ Via het tabblad **Downloaden** kunt u verschillende kaarttypes downloaden van de
 - **Andere kaarten**. Kaarten die niet kunnen worden toegewezen aan de huidige kaarthiërarchie omdat ze niet worden ondersteund of in toekomstige versies beschikbaar zullen zijn.
 - [Steminstructies](../navigation/guidance/voice-navigation.md) (*alleen Android*). Stempakketten voor het uitspreken van navigatie-instructies.
 - [Kaartlettertypen](../map/vector-maps.md#map-fonts-android) (*alleen Android*). Extra lettertypebestanden om tekst op de kaart weer te geven.
-- **Zoek stad of regio** (*alleen Android*). Een snelle zoekfunctie bovenaan het downloadtabblad (vergrootglaspictogram) om de benodigde stad of regio te vinden.
+- **Zoek stad of regio**. Een snelle zoekfunctie in het downloadtabblad om de benodigde stad of regio te vinden.
 
 ### Wereldkaarten {#world-maps}
 

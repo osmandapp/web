@@ -1,5 +1,5 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
 title:  Uiterlijk van de track
 ---
@@ -18,19 +18,19 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Overzicht {#overview}
 
-De functie **Uiterlijk van de track** stelt gebruikers in staat om aan te passen hoe tracks op de kaart worden weergegeven. Dit omvat het aanpassen van kleur, breedte, richtingaanwijzers en andere visuele elementen. Het aanpassen van het uiterlijk van de track helpt bij het onderscheiden van meerdere tracks, het markeren van specifieke routes en het verbeteren van de leesbaarheid van de kaart.
+De functie **Uiterlijk van de track** stelt gebruikers in staat om aan te passen hoe tracks op de kaart worden weergegeven. Dit omvat het aanpassen van kleur, breedte, lijnstijl (alleen Android), richtingaanwijzers en andere visuele elementen. Het aanpassen van het uiterlijk van de track helpt bij het onderscheiden van meerdere tracks, het markeren van specifieke routes en het verbeteren van de leesbaarheid van de kaart.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-![Track Appearance overview Android](@site/static/img/map/track-appear-and-1.png)  ![Track menu Appearance Android](@site/static/img/map/track_appearence_1_andr.png)  
+![Overzicht uiterlijk van de track Android](@site/static/img/map/track-appear-and-1.png)  ![Trackmenu Uiterlijk Android](@site/static/img/map/track_appearence_1_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance iOS](@site/static/img/map/track_appearence_1_ios.png) ![Track menu Appearance iOS](@site/static/img/map/track_appearence_2_ios.png)  
+![Trackmenu Uiterlijk iOS](@site/static/img/map/track_appearence_1_ios.png) ![Trackmenu Uiterlijk iOS](@site/static/img/map/track_appearence_2_ios.png)  
 
 </TabItem>
 
@@ -55,7 +55,7 @@ U kunt het uiterlijk van de track op een van de volgende manieren wijzigen:
 Sommige instellingen kunt u alleen gebruiken met *OsmAnd Pro*. <a href="https://osmand.net/docs/user/purchases/android#free-and-paid-features">Android</a> en <a href="https://osmand.net/docs/user/purchases/ios#free-and-paid-features">iOS</a> Gratis en betaalde functies.
 :::
 
-![Appearance](@site/static/img/map/appearance_color_andr.png) ![Coloring Context Menu IOS](@site/static/img/map/colorisation_ios.png)
+![Uiterlijk](@site/static/img/map/appearance_color_andr.png) ![Contextmenu kleuren iOS](@site/static/img/map/colorisation_ios.png)
 
 U kunt de kleur van de track handmatig instellen of **kleurgebaseerde datavisualisatie** gebruiken (bijv. snelheid, hoogte, helling). Als een track bepaalde gegevens mist, geeft OsmAnd ontbrekende secties in grijs weer.
 
@@ -77,13 +77,13 @@ Voor meer details over het aanpassen van het uiterlijk van de routelijn, zie [Ka
 
 <TabItem value="android" label="Android"> 
 
-![Color Palettes Editor](@site/static/img/map/gradient_palettes_1.png) ![Color Palettes Editor ](@site/static/img/map/gradient_palettes_2.png) 
+![Editor voor kleurenpaletten](@site/static/img/map/gradient_palettes_1.png) ![Editor voor kleurenpaletten ](@site/static/img/map/gradient_palettes_2.png) 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Color Palettes Editor](@site/static/img/map/gradient_palettes_1_ios.png) ![Color Palettes Editor ](@site/static/img/map/gradient_palettes_2_ios.png)  
+![Editor voor kleurenpaletten](@site/static/img/map/gradient_palettes_1_ios.png) ![Editor voor kleurenpaletten ](@site/static/img/map/gradient_palettes_2_ios.png)  
 
 </TabItem>
 
@@ -121,7 +121,7 @@ Gebruik het ongedaan maken-pictogram in de app-balk om de laatste actie ongedaan
 
 ### Breedte {#width}
 
-![Track menu Appearance Track Thickness Android](@site/static/img/map/track_appearance_menu_track_thickness_android.png)   ![Track Appearance](@site/static/img/map/track_appearance_width_andr.png)  
+![Trackmenu Uiterlijk trackdikte Android](@site/static/img/map/track_appearance_menu_track_thickness_android.png)   ![Uiterlijk van de track](@site/static/img/map/track_appearance_width_andr.png)  
 
 U kunt het uiterlijk van de track in verschillende menu's van de applicatie aanpassen:
 
@@ -138,18 +138,37 @@ Pas de breedte van de track aan om de zichtbaarheid op de kaart te verbeteren.
 - **Breedte op basis van profiel**: Kan worden ingesteld via *Navigatie-instellingen → [Routelijn aanpassen](../../navigation/guidance/navigation-settings.md#customize-route-line)*.
 
 
+### Lijnstijl {#line-style}
+
+<InfoAndroidOnly />
+
+![Uiterlijk van de track Lijnstijl Android](@site/static/img/map/line_style_map.webp) ![Uiterlijk van de track Lijnstijl Android](@site/static/img/map/line_style_andr.webp)  
+
+De lijnstijl bepaalt hoe de tracklijn op de kaart wordt getekend.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — een doorlopende lijn. Dit is de standaard.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — een lijn van streepjes.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — een lijn van puntjes.
+
+De lengte van de streepjes en puntjes past zich aan de geselecteerde trackbreedte aan. De geselecteerde lijnstijl wordt in het GPX-bestand opgeslagen, zodat de track deze behoudt na delen of importeren.
+
+*<Translate android="true" ids="gpx_line_style"/>* is ook beschikbaar wanneer u [het uiterlijk van meerdere tracks wijzigt](#change-appearance-for-multiple-tracks) en in *<Translate android="true" ids="default_appearance"/>* van de map.
+
+**Opmerking:** *<Translate android="true" ids="gpx_line_style_dashed"/>* en *<Translate android="true" ids="gpx_line_style_dotted"/>* zijn alleen beschikbaar voor een track met een effen kleur en zonder [3D-track](#3d-track)-visualisatie. Wanneer de track op basis van gegevens is gekleurd (bijvoorbeeld Snelheid, Hoogte of Helling) of 3D-track is ingeschakeld, wordt de track als een doorlopende lijn getekend. Nadat u weer een effen kleur hebt gekozen of 3D-track hebt uitgeschakeld, wordt de geselecteerde lijnstijl opnieuw toegepast. Zolang *<Translate android="true" ids="gpx_line_style_dashed"/>* of *<Translate android="true" ids="gpx_line_style_dotted"/>* wordt toegepast, zijn in de lijst *Kleur* alleen effen kleuren beschikbaar.
+
+
 ### Interval splitsen {#split-interval}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Track menu Appearance Split interval Android](@site/static/img/map/split_interval_android.png)  ![Split interval Android](@site/static/img/map/split_interval_2_android.png)
+![Trackmenu Uiterlijk interval splitsen Android](@site/static/img/map/split_interval_android.png)  ![Interval splitsen Android](@site/static/img/map/split_interval_2_android.png)
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance Split interval](@site/static/img/map/track_appearance_menu_split_interval_android.png)  ![Split interval](@site/static/img/map/track_appearance_menu_split_interval_ios.png)
+![Trackmenu Uiterlijk interval splitsen](@site/static/img/map/track_appearance_menu_split_interval_android.png)  ![Interval splitsen](@site/static/img/map/track_appearance_menu_split_interval_ios.png)
 
 </TabItem>
 
@@ -160,13 +179,13 @@ Selecteer of het interval op de track moet worden gesplitst **op afstand**, **ti
 
 ### Richtingpijlen {#direction-arrows}
 
-![Track menu Appearance direction arrows Android](@site/static/img/map/track_appearance_menu_direction_arrows_android.png)  
+![Trackmenu Uiterlijk richtingpijlen Android](@site/static/img/map/track_appearance_menu_direction_arrows_android.png)  
 
 Voegt **pijlmarkeringen** toe langs de track om de bewegingsrichting aan te geven.
 
 ### Start- en finishpictogrammen {#start-and-finish-icons}
 
-![Track menu Appearance start and finish icons Android](@site/static/img/map/track_appearance_menu_sf_icons_android.png)  
+![Trackmenu Uiterlijk start- en finishpictogrammen Android](@site/static/img/map/track_appearance_menu_sf_icons_android.png)  
 
 Hiermee kunt u selecteren of de **start- en finishpictogrammen** voor tracksegmenten moeten worden weergegeven. Voor tracks met een groot aantal segmenten kunnen deze pictogrammen automatisch worden uitgeschakeld om de prestaties van de kaartweergave te verbeteren. In dat geval kunt u ze handmatig inschakelen indien nodig.
 
@@ -189,13 +208,13 @@ Herstelt alle **instellingen voor het uiterlijk van de track** naar hun standaar
 
 <TabItem value="android" label="Android">
 
-![Track menu Appearance 3D visualisation](@site/static/img/map/3d_track_appearance_android.png)
+![Trackmenu Uiterlijk 3D-visualisatie](@site/static/img/map/3d_track_appearance_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance 3D visualisation](@site/static/img/map/3d_track_appearance_ios.png)
+![Trackmenu Uiterlijk 3D-visualisatie](@site/static/img/map/3d_track_appearance_ios.png)
 
 </TabItem>
 
@@ -252,13 +271,13 @@ De 3D-trackfunctie is zeer nuttig voor activiteiten zoals paragliden, waar het v
 
 <TabItem value="android" label="Android">
 
-![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Uiterlijk Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Uiterlijk Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Change Appearance](@site/static/img/map/tracks_change_appear_3_ios_new.png)  ![Change Appearance](@site/static/img/map/tracks_change_appear_default.png)
+![Uiterlijk wijzigen](@site/static/img/map/tracks_change_appear_3_ios_new.png)  ![Uiterlijk wijzigen](@site/static/img/map/tracks_change_appear_default.png)
 
 </TabItem>
 
@@ -286,6 +305,9 @@ Opties voor bulkaanpassing van het uiterlijk:
 - **Kleur** – Pas handmatige of datagebaseerde [kleuring](#color) toe.
 
 - **Breedte** – Pas de [breedte van de tracklijn](#width) aan met voorinstellingen of handmatig.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – Stel de [lijnstijl](#line-style) van de track in (alleen Android).  
+    Staten: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Interval splitsen** – [Stel interval in](#split-interval) voor afstands-/tijdmarkeringen.  
     Staten: *Onveranderd*, &nbsp;*Origineel*, &nbsp;*Selecteer*: *Tijd* of *Afstand*.

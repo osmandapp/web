@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title: Astronomie
 unlistead: true
@@ -329,7 +329,7 @@ Dit gedeelte regelt de belangrijkste weergavemodi van de Sterrenkaart.
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Schakelt tussen een hemelbaanweergave (2D), die de hemel toont als een geprojecteerde koepel met objectbanen, en een bolvormige hemelweergave (3D) die de hemelbol vertegenwoordigt.
 - **<Translate android="true" ids="shared_string_map"/>**. Schakelt een aanvullende Aardekaart-weergave in die onder de Sterrenkaart wordt weergegeven, zodat je hemellichamen kunt relateren aan je echte geografische omgeving.
-- **<Translate android="true" ids="red_filter"/>**. Past een rood kleurfilter toe op het gehele scherm om lichtvervuiling te verminderen en nachtzicht te behouden tijdens waarnemingen in donkere hemels.
+- **<Translate android="true" ids="red_filter"/>**. Past een rood kleurfilter toe op het gehele scherm om lichtvervuiling te verminderen en nachtzicht te behouden tijdens waarnemingen in donkere hemels. Op Android worden de statusbalk en de navigatiebalk verborgen zolang het filter aan staat, behalve in Zoeken. Veeg vanaf de rand van het scherm om ze even te tonen.
 
 ### Zichtbare objecten {#visible-objects}
 

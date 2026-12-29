@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title:  Informatieve Widgets
 ---
@@ -201,7 +201,7 @@ Na het resetten wordt de gemiddelde snelheid opnieuw berekend op basis van de ni
 
 <TabItem value="android" label="Android">
 
-|Widgets| Widgets on the screen|
+|Widgets| Widgets op het scherm|
 |:--------|:---------|
 |![Glijgetal](@site/static/img/widgets/glide_ratio_3.png)|![Glijgetal](@site/static/img/widgets/glide_ratio_2.webp)|
 
@@ -209,7 +209,7 @@ Na het resetten wordt de gemiddelde snelheid opnieuw berekend op basis van de ni
 
 <TabItem value="ios" label="iOS">
 
-|Widgets| Widgets on the screen|
+|Widgets| Widgets op het scherm|
 |:--------|:---------|
 |![Glijgetal](@site/static/img/widgets/glide_ratio_1_widget_ios.png)|![Glijgetal](@site/static/img/widgets/glide_ratio_widget_ios.png)|
 
@@ -583,11 +583,11 @@ Widgets verwijzen naar de [Externe sensoren plugin](../plugins/external-sensors.
 | Lang tikken | Opent het [Contextmenu van de widget](../widgets/configure-screen.md#widget-context-menu) |
 
 
-### Voertuigstatistieken Widgets {#vehicle-metrics-widgets}
+### Voertuigdiagnostiek-widgets {#vehicle-metrics-widgets}
 
 
 :::note
-Om Voertuigstatistieken Widgets aan het kaartscherm toe te voegen, schakelt u de OsmAnd [Voertuigstatistieken plugin](../plugins/vehicle-metrics.md) in.
+Om Voertuigdiagnostiek-widgets aan het kaartscherm toe te voegen, schakelt u de OsmAnd [Voertuigdiagnostiek-plugin](../plugins/vehicle-metrics.md) in.
 :::
 
 
@@ -595,22 +595,22 @@ Om Voertuigstatistieken Widgets aan het kaartscherm toe te voegen, schakelt u de
 
 <TabItem value="android" label="Android">  
 
-![Voertuigstatistieken widgets Android](@site/static/img/widgets/vehicle_metrics_1.png)
+![Voertuigdiagnostiek-widgets Android](@site/static/img/widgets/vehicle_metrics_1.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Voertuigstatistieken widgets Android](@site/static/img/widgets/vehicle_metrics_ios.png)
+![Voertuigdiagnostiek-widgets Android](@site/static/img/widgets/vehicle_metrics_ios.png)
 
 </TabItem>
 
 </Tabs>
 
 
-De widgets behoren tot de [Voertuigstatistieken plugin](../plugins/vehicle-metrics.md#widgets). U kunt ze gebruiken om informatie van een aangesloten OBD-II scanner te bekijken, zoals (*14 statistieken*): **Adapterspanning**,&nbsp; **Omgevingstemperatuur**,&nbsp; **Batterijspanning**,&nbsp; **Berekende motorbelasting**,&nbsp; **Koelvloeistoftemperatuur**,&nbsp; **Motorolietemperatuur**,&nbsp; **Motorlooptijd**,&nbsp; **Motortoerental** (*gratis*),&nbsp; **Brandstofverbruik**,&nbsp; **Brandstofdruk**,&nbsp; **Inlaattemperatuur**,&nbsp; **Resterende brandstof**,&nbsp; **Gaskleppositie**, en **Voertuigsnelheid** (*gratis*).  
+De widgets behoren tot de [Voertuigdiagnostiek-plugin](../plugins/vehicle-metrics.md#widgets). U kunt ze gebruiken om informatie van een aangesloten OBD-II scanner te bekijken, zoals (*14 statistieken*): **Adapterspanning**,&nbsp; **Omgevingstemperatuur**,&nbsp; **Batterijspanning**,&nbsp; **Berekende motorbelasting**,&nbsp; **Koelvloeistoftemperatuur**,&nbsp; **Motorolietemperatuur**,&nbsp; **Motorlooptijd**,&nbsp; **Motortoerental** (*gratis*),&nbsp; **Brandstofverbruik**,&nbsp; **Brandstofdruk**,&nbsp; **Inlaattemperatuur**,&nbsp; **Resterende brandstof**,&nbsp; **Gaskleppositie**, en **Voertuigsnelheid** (*gratis*).  
 
-- Om voertuigstatistieken widgets aan het kaartscherm toe te voegen, [schakel](../plugins/index.md#enable--disable) de **Voertuigstatistieken plugin** in.
+- Om Voertuigdiagnostiek-widgets aan het kaartscherm toe te voegen, [schakel](../plugins/index.md#enable--disable) de **Voertuigdiagnostiek-plugin** in.
 - U kunt widgets toevoegen, zelfs als er geen OBD-II scanner is aangesloten.
 - Alle toegevoegde widgets zijn zichtbaar, ongeacht of er een OBD-II scanner is aangesloten of niet.
 - Voor nauwkeurige **Brandstofverbruik** waarden, specificeert u de _[Brandstoftankcapaciteit](../navigation/guidance/vehicle-parameters.md#overview)_ van het voertuig in de profielinstellingen. Verbruiksmodi op basis van afstand vereisen ook GPS-gegevens.
@@ -707,12 +707,12 @@ Dit is een Mapillary-plugin widget die snelle toegang biedt tot de Mapillary-app
 <InfoAndroidOnly />
 
 :::note
-Om Audio/Video Notities widgets aan het kaartscherm toe te voegen, schakelt u de OsmAnd [Audio/Video Notities plugin](../plugins/audio-video-notes.md) in.
+Om Audio/Video Notities widgets aan het kaartscherm toe te voegen, schakelt u de OsmAnd [Media-plugin](../plugins/audio-video-notes.md) in.
 :::
 
 ![Audio-video notities widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-Dit zijn Audio/video notities plugin widgets die snelle toegang bieden tot het starten/stoppen van het opnemen van audio-, video- of fotonotities.  
+Dit zijn widgets van de Media-plugin die snelle toegang bieden tot het starten/stoppen van het opnemen van audio-, video- of fotonotities.  
 
 U kunt configureren welke actie standaard is geselecteerd:
 

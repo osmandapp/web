@@ -38,7 +38,7 @@ Om de *OpenStreetMap bewerken* plugin te gebruiken, moet u de volgende instellin
 - *<Translate android="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name,shared_string_settings"/>*  
 - *<Translate android="true" ids="shared_string_menu,configure_profile,plugins_settings,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
+![Instellingen van de plugin OpenStreetMap bewerken op Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
 
 </TabItem>
 
@@ -47,7 +47,7 @@ Om de *OpenStreetMap bewerken* plugin te gebruiken, moet u de volgende instellin
 - *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name"/>*
 - *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
+![Instellingen van de plugin OpenStreetMap bewerken op Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
 
 </TabItem>
 
@@ -74,13 +74,13 @@ Als u een [OsmAnd Pro](../purchases/android.md#pro-features) abonnement heeft, v
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_andr.png)
+![OsmAnd Live voor mappers](@site/static/img/personal/maps/osm_authorization_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_ios.png)
+![OsmAnd Live voor mappers](@site/static/img/personal/maps/osm_authorization_ios.png)
 
 </TabItem>
 
@@ -98,13 +98,13 @@ Log in om wijzigingen en GPX-bestanden bij te dragen.
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers.png)
+![OsmAnd Live voor mappers](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd Live voor mappers](@site/static/img/personal/maps/map_updates_mappers.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
+![OsmAnd Live voor mappers](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd Live voor mappers](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
 
 </TabItem>
 
@@ -121,7 +121,7 @@ De instelling <Translate android="true" ids="map_updates_for_mappers"/> stelt u 
 
 Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![OSM editing layer Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
+![Laag OSM-bewerkingen op Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![Laag OSM-bewerkingen op Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
 
 </TabItem>
 
@@ -129,7 +129,7 @@ Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,shared
 
 Ga naar: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
+![Laag OSM-bewerkingen op iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
 
 </TabItem>
 
@@ -137,15 +137,15 @@ Ga naar: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_str
 
 U kunt de weergave van OSM-wijzigingen als een afzonderlijke laag in- of uitschakelen in de sectie [Kaart configureren](../map/configure-map-menu) van het *Hoofdmenu*.  OSM-wijzigingen omvatten het volgende:  
 - **OSM-notities (online)**. Toont openbare OpenStreetMap-notities gemaakt door gebruikers om mappingproblemen te markeren of updates aan te vragen. Notities worden weergegeven als interactieve markers die kunnen worden beoordeeld, geopend en opgelost door mappers.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
+![Laag OSM-bewerkingen](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
 - **OSM-bewerkingen**. Toont uw eigen lokale OSM-bewerkingen die op het apparaat zijn opgeslagen voordat ze worden geüpload naar de OpenStreetMap-server. Deze laag helpt bij het beoordelen van de geometrie en attributen van objecten die u heeft gewijzigd of toegevoegd.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
+![Laag OSM-bewerkingen](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
 - **Fixme-tags**. Markeert objecten die zijn getagd met fixme=* in OSM. Deze elementen bevatten opmerkingen van mappers die aangeven dat de informatie incompleet, onzeker is of veldverificatie nodig heeft.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
+![Laag OSM-bewerkingen](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
 - **Note-tags**. Toont objecten die note=* tags bevatten — opmerkingen van mappers die direct in de OSM-gegevens zijn ingebed. Deze tags beschrijven meestal tijdelijke omstandigheden of aanvullende context voor toekomstige bewerkingen.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
+![Laag OSM-bewerkingen](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
 - **Pictogrammen bij lage zoomniveaus**. Schakelt vereenvoudigde icoonachtige weergaven van OSM-objecten in met behulp van korte afkortingen afgeleid van hun primaire tag-sleutels. De betekenis wordt beschreven [hier](https://osmand.net/docs/user/map-legend/osmand#icons-for-low-zooms-option-simplified-icons-). Deze functie maakt meer objecten zichtbaar op lage zoomniveaus zonder de kaart te overbelasten of icoonoverlap te veroorzaken.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
+![Laag OSM-bewerkingen](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
 
 
 ## POI aanmaken / wijzigen {#create--modify-poi}
@@ -164,13 +164,13 @@ De OpenStreetMap bewerkingsplugin stelt u in staat om nieuwe objecten op de kaar
 
 <TabItem value="android" label="Android">  
 
-![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
+![POI-tag toevoegen op Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![POI-tag toevoegen op Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Add POI tag ios](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
+![POI-tag toevoegen op iOS](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
 
 </TabItem>
 
@@ -206,7 +206,7 @@ Onthoud dat bij het toevoegen van niet-ondersteunde POI-types het belangrijk is 
 
 Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_bugs"/>*  
 
-![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
+![OSM-notitie openen op Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![OSM-notitie openen op Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
 
 </TabItem>
 
@@ -214,7 +214,7 @@ Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,layer_
 
 Ga naar: *<Translate ios="true" ids="shared_string_menu,configure_map,osm_notes_online_layer"/>*  
 
-![Open OSM Note iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
+![OSM-notitie openen op iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
 
 </TabItem>
 
@@ -257,13 +257,13 @@ Uw tracks worden binnen een uur toegevoegd aan [OSM-sporen](https://www.openstre
 
 <TabItem value="android" label="Android">
 
-![OpenStretMap editing plugin GPX to OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
+![GPX naar OSM met de bewerkingsplugin op Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OpenStretMap editing plugin GPX to OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
+![GPX naar OSM met de bewerkingsplugin op iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
 
 </TabItem>
 
@@ -271,7 +271,7 @@ Uw tracks worden binnen een uur toegevoegd aan [OSM-sporen](https://www.openstre
 
 Volg de onderstaande stappen om de [GPS-track te uploaden](https://wiki.openstreetmap.org/wiki/Upload_GPS_tracks):  
 
-- Zoek de vereiste track in het tabblad *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*](../personal/tracks/manage-tracks.md).  
+- Zoek de vereiste track in [*tabblad <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*](../personal/tracks/manage-tracks.md).  
 - Tik op het *menu met drie stippen* naast de tracknaam en selecteer *Exporteren*.
 
 **Instellingen:**

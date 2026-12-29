@@ -70,10 +70,10 @@ Hier zijn enkele uitgelichte voorbeelden uit onze videocollectie. Deze video's b
 
 ### Italiaans: Motorreisgids {#italian-motorcycle-travel-guide}
 
-- **Video**: _TUTORIAL: Osmand voor motorreizigers en alles wat je moet weten om er het beste uit te halen!_
+- **Video**: _TUTORIAL: Osmand voor motorreizigers en alles wat u moet weten om er het beste uit te halen!_
 - Van [PARTIREper - Gionata Nencini](https://www.youtube.com/@partire_per)
 
-<iframe width="770" height="433" src="https://www.youtube.com/embed/ulcEj46rgOw?list=PL2sj0drrh65G3W23XOVLtRFHwIEFV9zwX" title="TUTORIAL: Osmand voor motorreizigers en alles wat je moet weten om er het beste uit te halen!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="770" height="433" src="https://www.youtube.com/embed/ulcEj46rgOw?list=PL2sj0drrh65G3W23XOVLtRFHwIEFV9zwX" title="TUTORIAL: Osmand voor motorreizigers en alles wat u moet weten om er het beste uit te halen!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Spaans: Off-road rit op de motor {#spanish-off-road-ride-on-the-motorcycle}
 

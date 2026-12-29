@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  OsmAnd Ontwikkeling
 ---
@@ -47,7 +47,7 @@ Gebruik een van de volgende paden om de plugin-instellingen te openen:
 
 <TabItem value="android" label="Android">  
 
-![Ontwikkelingsinstellingen Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Ontwikkelingsinstellingen 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Ontwikkelingsinstellingen Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Ontwikkelingsinstellingen 2 Android](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ Gebruik een van de volgende paden om de plugin-instellingen te openen:
 ### Probleemoplossing {#troubleshooting}
 
 - **Simuleer uw positie** (*Android* / *iOS*). [Simuleer](#gpx-track-simulation) de locatie en beweging met behulp van een GPX-track.
-- **Batterijbesparingsmodus** (*Android* / *iOS*). Deze instelling verlaagt [de verversingssnelheid van het scherm](#map-rendering-fps-widget) met 20 frames per seconde om de batterij te sparen tijdens het gebruik van applicaties. Ook schakelt het de vloeiende fade-in en fade-out van kaartpictogrammen en -labels uit.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). Deze instelling beperkt [de verversingssnelheid van de kaart](#map-rendering-fps-widget) tot 20 frames per seconde om batterijverbruik en opwarming van het apparaat te verminderen. De kaartbewegingen worden minder vloeiend. Ook schakelt het de vloeiende fade-in en fade-out van kaartpictogrammen en -labels uit. Op Android staat deze instelling in [Algemene instellingen](../personal/global-settings.md#battery-saving-mode).
 - **Gebruik 3D-locatiepositiepictogrammen** (*iOS*). Hiermee kunt u een 3D-pictogram selecteren voor het [Mijn Locatie-pictogram](../personal/profiles.md#my-location-appearance).
 - **Simuleer obd-gegevens** (*Android* / *iOS*). Maakt simulatie van het gebruik van een [OBD-scanner](./vehicle-metrics.md) mogelijk.
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Toont weergave- en navigatieprestaties.
@@ -94,11 +94,8 @@ Gebruik een van de volgende paden om de plugin-instellingen te openen:
 
 ### Interne Algoritmen {#internal-algorithms}
 
-:::caution Alleen Android
-:::
-
-- **Safe mode**. Voert OsmAnd uit zonder de native C++-bibliotheek, met Java-implementaties voor kaartweergave en routeberekening in plaats daarvan. De app schakelt automatisch over naar deze modus als de native bibliotheek tijdens het opstarten faalt, zodat de app kan starten en bruikbaar blijft. Kaartweergave en routeberekening zijn merkbaar langzamer terwijl de veilige modus actief is.  
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **Veilige modus** (*Android*). Voert OsmAnd uit zonder de native C++-bibliotheek, met Java-implementaties voor kaartweergave en routeberekening in plaats daarvan. De app schakelt automatisch over naar deze modus als de native bibliotheek tijdens het opstarten faalt, zodat de app kan starten en bruikbaar blijft. Kaartweergave en routeberekening zijn merkbaar langzamer terwijl de veilige modus actief is.  
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). Gebruikt [Ruimtelijk zoeken](../search/search-all.md#spatial-search) voor POI- en adreszoekopdrachten. Deze optie is standaard ingeschakeld. Schakel deze uit om de standaard zoekmachine te gebruiken. Op iOS staat deze optie in het gedeelte *<Translate ios="true" ids="shared_string_search"/>*.
 
 
 ### Geheugeninstellingen {#memory-settings}
@@ -113,7 +110,7 @@ Gebruik een van de volgende paden om de plugin-instellingen te openen:
 - Een hogere geheugentoewijzing kan de prestaties van andere apps beïnvloeden.
 - [Berekening van 50 km routes voor voetgangers](../troubleshooting/navigation.md#calculation-of-50-km-routes-for-pedestrians)
 
-- **Java memory** toont hoeveel Java-geheugen de app gebruikt en opent de heap-histogramhulpmiddelen: *Collect & analyze now*, *Share report* en *Collect on high usage* (standaard uitgeschakeld). Zie [Heap Histogram for Memory Problems](../troubleshooting/crash-logs.md#heap-histogram-for-memory-problems-android) voor wanneer u deze moet gebruiken.
+- **Java-geheugen** toont hoeveel Java-geheugen de app gebruikt en opent de heap-histogramhulpmiddelen: *Nu verzamelen en analyseren*, *Rapport delen* en *Verzamelen over groot gebruik* (standaard uitgeschakeld). Zie [Heap-histogram voor geheugenproblemen](../troubleshooting/crash-logs.md#heap-histogram-for-memory-problems-android) voor wanneer u deze moet gebruiken.
 
 
 ### Info en Statistieken {#info-and-statistics}

@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -49,10 +49,11 @@ Bij het importeren van een GPX-bestand maakt OsmAnd één trackobject aan op bas
 
 Deze sectie beschrijft hoe OsmAnd tracks op de kaart weergeeft en de aanpassingsopties die beschikbaar zijn om hun uiterlijk aan te passen. De hieronder beschreven parameters worden toegepast binnen de `<gpx>`-tag en hebben invloed op alle tracks in een GPX-bestand.
 
-| Tag Name  | Description / Values |
+| Tagnaam  | Beschrijving / waarden |
 |:----------------------------------------|:---------|
 | `<color>`                                 | - Definieert de kleur van de tracklijn op de kaart.  <br/>  - *String:* HEX-kleurcode `#RRGGBB` of `#AARRGGBB` |
 | `<width>`                                 | - Specificeert de breedte van de tracklijn. <br/>  - *String:* `“thin”`, `“medium"`, `“bold”` (gedefinieerd door het `“currentTrackWidth”`-attribuut), of een geheel getal (1-24) |
+| `<line_style>`                            | - Definieert de stijl van de tracklijn (alleen Android). <br/> - *String:* `"solid"` (standaard), `"dashed"`, `"dotted"` |
 | `<show_arrows>`                           | - Schakelt richtingspijlen langs de track in of uit. <br/> - *Bool:* `"true"` / `"false"` |
 | `<show_start_finish>`                     | - Toont of verbergt markeringen voor het begin en einde van de track. <br/> - *Bool:* `"true"` / `"false"` |
 | `<split_type>`                            | - Specificeert het type segmentatie voor de track. <br/> - *String:* `"no_split"`, `"distance"`, `"time"` |
@@ -65,7 +66,7 @@ Deze sectie beschrijft hoe OsmAnd tracks op de kaart weergeeft en de aanpassings
 | `<coloring_type>`                         | - Bepaalt de kleurmethode voor de track. <br/> - *String:* `"solid"`, `"speed"`, `"altitude"`, `"slope"`, `"routeInfo_roadClass`, `"routeInfo_surface"`, `"routeInfo_smoothness"` |
 | `<color_palette>`                         | - Specificeert het kleurenschema voor de track. <br/> - *String:* `"default"` / [door gebruiker gedefinieerde schema's](/docs/user/personal/color-palette-schemes) |
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <gpx version="1.1" creator="OsmAnd~ 5.0.0" xmlns="https://www.topografix.com/GPX/1/1" xmlns:osmand="https://osmand.net/docs/technical/osmand-file-formats/osmand-gpx" xmlns:gpxtpx="https://www8.garmin.com/xmlschemas/TrackPointExtensionv1.xsd" xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.topografix.com/GPX/1/1 https://www.topografix.com/GPX/1/1/gpx.xsd">
@@ -84,7 +85,7 @@ Deze sectie beschrijft hoe OsmAnd tracks op de kaart weergeeft en de aanpassings
 
 De `<coloring_type>`-tag in OsmAnd stelt gebruikers in staat om de trackkleuring aan te passen op basis van specifieke data-attributen, wat een visuele manier biedt om belangrijke informatie langs de track te interpreteren.
 
-| Type | Description | Use Case |
+| Type | Beschrijving | Toepassing |
 |:-----------------------|:--------|:--------|
 | `<solid>`                | De hele track wordt weergegeven met een enkele, effen kleur die is gespecificeerd door de `color`-tag. | Gebruik wanneer een uniforme kleur nodig is voor duidelijke zichtbaarheid. |
 | `<speed>`                | De track wordt gekleurd in een verloop op basis van de snelheden bij elk trackpunt (`<trkpt>`). Hogere snelheden worden weergegeven door verschillende kleuren. | Ideaal voor activiteiten zoals fietsen of autorijden om snelheidsveranderingen te visualiseren. |
@@ -94,12 +95,12 @@ De `<coloring_type>`-tag in OsmAnd stelt gebruikers in staat om de trackkleuring
 | `<routeInfo_surface>`    | Kleurt de tracksegmenten op basis van het OSM-oppervlaktetype (bijv. verhard, grind, onverhard). | Handig voor het bepalen van de trackcondities tijdens activiteiten zoals off-road rijden. |
 | `<routeInfo_smoothness>` | Kleurt de track volgens de OSM-gladheidsclassificaties, die de ruwheid of gladheid van het pad aangeven (bijv. uitstekend, slecht). | Nuttig voor het evalueren van de begaanbaarheid van de track voor specifieke voertuigen. |
 
-### GPX tags in UI {#gpx-tags-in-ui}
+### GPX-tags in de UI {#gpx-tags-in-ui}
 
-GPX extensions tags displayed at the bottom of Track context menu.
-Both `<metadata>` and `<gpx>` `<extensions>` are listed.
-Appearance tags are excluded from the listing.
-Supported since OsmAnd Android 5.0.
+GPX-extensietags worden onderaan het contextmenu van de track weergegeven.
+Zowel de `<extensions>` van `<metadata>` als die van `<gpx>` worden vermeld.
+Weergavetags worden niet in de lijst opgenomen.
+Ondersteund sinds OsmAnd Android 5.0.
 
 ## Waypointaanpassing {#waypoints-customization}
 
@@ -109,13 +110,13 @@ Deze sectie legt uit hoe OsmAnd het aanpassen van waypoints in GPX-bestanden mog
 
 De volgende tags bepalen het uiterlijk van waypoint-iconen in OsmAnd:
 
-| GPX tag      | Default   | Purpose    |
+| GPX-tag      | Standaard   | Doel    |
 |:-------------|:----------|:-----------|
 | `<icon>`       | *(none)*    | Specificeert het icoon voor het waypoint (bijv. `historic_castle`). |
 | `<color>`      | `"red"`     | Stelt de kleur van het icoon in met een HEX-code (bijv. `#FF0000`) of kleurnaam (bijv. `"blue"`). |
 | `<background>` | `"circle"`  | Definieert de achtergrondvorm van het icoon. Mogelijke waarden: `"circle"`, `"square"`, `"octagon"`. |
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <wpt lat="52.5163" lon="13.3779">
@@ -135,7 +136,7 @@ Waypoints in OsmAnd kunnen worden gesorteerd in groepen op basis van hun type. D
 - **Definitie van puntgroep.** De `<type>`-tag binnen het `<wpt>`-element specificeert de groep van het punt (bijv. `"castle"`, `"aqueduct"`).
 - **Groepsconfiguratie.** De `<osmand:points_groups>`-extensie in het `<gpx>`-element definieert de instellingen voor elke groep, inclusief de `name`, `color`, `icon` en `background` voor alle waypoints in die groep.
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <gpx>
@@ -170,7 +171,7 @@ Vanaf OsmAnd [versie 4.9](/blog/osmand-android-4-9-released/#gpx-track-activitie
 De lijst met ondersteunde activiteitstypes is beschikbaar in het [activities.json](https://github.com/osmandapp/OsmAnd-resources/blob/master/poi/activities.json)-bestand. Elke activiteit wordt geïdentificeerd door zijn unieke `ID` en opgeslagen binnen de `<metadata>`-extensies van het GPX-bestand.
 
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
   <metadata>
@@ -190,7 +191,7 @@ Om conflicten met de XML-syntaxis te vermijden, vervangt u speciale tekens als v
 - `>` *→* `&gt;`
 - `&` *→* `&amp;`
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <metadata>
@@ -210,7 +211,7 @@ Om conflicten met de XML-syntaxis te vermijden, vervangt u speciale tekens als v
 </metadata>
 ```
 
-***Important notes:***
+***Belangrijke opmerkingen:***
 
 - OsmAnd verwijdert alle HTML-tags bij het genereren van korte beschrijvingen, waardoor alleen platte tekst overblijft.
 - U kunt tags zoals `<b>`, `<i>`, `<p>`, `<br/>`, `<a>`, `<img>` en meer gebruiken voor aanpassing.
@@ -220,7 +221,7 @@ Om conflicten met de XML-syntaxis te vermijden, vervangt u speciale tekens als v
 
 Gebruik de `<link>`-tag om URL's te koppelen aan metadata, auteursinformatie of waypoints in OsmAnd GPX-bestanden. Deze tag kan ook een afbeelding weergeven wanneer de URL naar een afbeeldingsbestand verwijst.
 
-***Examples (Metadata link with image):***
+***Voorbeelden (metadatalink met afbeelding):***
 
 ```xml
 <metadata>
@@ -230,7 +231,7 @@ Gebruik de `<link>`-tag om URL's te koppelen aan metadata, auteursinformatie of 
 </metadata>
 ```
 
-***Examples (Waypoint link with image):***
+***Voorbeelden (waypointlink met afbeelding):***
 
 ```xml
 <wpt lat="52.5163" lon="13.3779">
@@ -242,14 +243,14 @@ Gebruik de `<link>`-tag om URL's te koppelen aan metadata, auteursinformatie of 
 
 U kunt uw tracks verrijken met gegevens van fitnesssensoren, zoals hartslagmeters of temperatuursensoren. OsmAnd gebruikt het [TrackPointExtension](https://www8.garmin.com/xmlschemas/TrackPointExtensionv1.xsd)-schema van Garmin om deze gegevens op te slaan, waardoor het compatibel is met platforms zoals **Strava** en **Garmin Basecamp**.
 
-*Supported Sensor Data Tags:*
+*Ondersteunde tags voor sensorgegevens:*
 
 - **hr** - hartslag (in slagen per minuut).
 - **cad** - fietscadans (in omwentelingen per minuut).
 - **atemp** - omgevingstemperatuur (in graden Celsius).
 - **power** - fietsvermogen (in watt).
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <extensions>
@@ -266,14 +267,14 @@ U kunt uw tracks verrijken met gegevens van fitnesssensoren, zoals hartslagmeter
 
 Elk `<trkpt>` (trackpunt) in het GPX-bestand kan extra attributen bevatten om gegevens zoals snelheid, koers en hoogte vast te leggen.
 
-*Supported attributes:*
+*Ondersteunde attributen:*
 
 - **speed** - snelheid op het trackpunt (in meters per seconde).
 - **heading** - bewegingsrichting (0-359 graden).
 - **ele** - hoogte boven zeeniveau (in meters).
 - **time** - tijdstempel voor het trackpunt.
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
   <trkpt lat="52.397799" lon="4.575998">
@@ -337,23 +338,23 @@ Een GPX-bestand kan meerdere routes bevatten. Elk daarvan bevindt zich in een sp
 
 #### Belangrijke eigenschappen: {#important-properties}
 
-* **trkpt_idx** of first **rtept** in **trkseg** is 0. So, if there are two **trkseg**s, there will be two **rtept**s with **trkpt_idx** = 0
-* **trkpt_idx** of last **rtept** in **trkseg** is equal to number of **trkpt**s in **trkseg** minus 1. For example, if **trkseg** has 12 **trkpt**s, **trkpt_idx** of last **rtept** should be 11
-* Neighbouring route **segments** of are overlapping: the end of previous **segment** and start of next **segment** is the one and same **trkpt**.
-* There is exception when neighbouring route **segments** don't overlap (don't share the same **trkpt**). It happens when there is **rtept** "between" route **segment**s. End of previous route **segment** is one **trkpt**, and start of next route **segment** is another **rtept**. But these two **trkpt**s are totally equal by lat, lon and other params.
-* Route **segment** overlapping can be detected via **length** and **startTrkptIdx** (the latter is used only for convenience of human reading):
-  - If sum of **startTrkptIdx** and **length** of prevous route **segment** equals **startTrkptIdx** of next route **segment**, route **segment**s are not overlapping
-  - If sum is less by one, then route **segment**s are overlapping
-* There can be straight route **segment**s. They are marked with **id="-1"**. They can appear in two cases:
-  - It is multiprofile route, and user selected straight line
-  - User placed **rtept** too far away from closest road, so osmand made straight line between **rtept** and road
-* trkpts = length - (segments - 1) + (rtepts - 2), where:
-  - trkpts - amount of **trkpt**s inside **trkseg**
-  - length - sum of all **length**s of route **segment**s inside **trkseg**
-  - segments - amount of route **segment**s inside **trkseg**
-  - rtepts - amount of **rtept**s owned by **trkseg**
+* **trkpt_idx** van de eerste **rtept** in een **trkseg** is 0. Als er dus twee **trkseg**s zijn, zijn er twee **rtept**s met **trkpt_idx** = 0
+* **trkpt_idx** van de laatste **rtept** in een **trkseg** is gelijk aan het aantal **trkpt**s in de **trkseg** min 1. Als een **trkseg** bijvoorbeeld 12 **trkpt**s heeft, moet **trkpt_idx** van de laatste **rtept** 11 zijn
+* Aangrenzende route-**segmenten** overlappen elkaar: het einde van het vorige **segment** en het begin van het volgende **segment** zijn een en dezelfde **trkpt**.
+* Er is een uitzondering waarbij aangrenzende route-**segmenten** niet overlappen (niet dezelfde **trkpt** delen). Dit gebeurt wanneer er een **rtept** "tussen" route-**segment**en ligt. Het einde van het vorige route-**segment** is de ene **trkpt** en het begin van het volgende route-**segment** is een andere **rtept**. Deze twee **trkpt**s zijn echter volledig gelijk qua lat, lon en andere parameters.
+* Overlapping van route-**segmenten** kan worden vastgesteld aan de hand van **length** en **startTrkptIdx** (de laatste wordt alleen gebruikt voor de leesbaarheid voor mensen):
+  - Als de som van **startTrkptIdx** en **length** van het vorige route-**segment** gelijk is aan **startTrkptIdx** van het volgende route-**segment**, overlappen de route-**segment**en niet
+  - Als de som één minder is, overlappen de route-**segment**en
+* Er kunnen rechte route-**segment**en zijn. Deze zijn gemarkeerd met **id="-1"**. Ze kunnen in twee gevallen voorkomen:
+  - Het is een route met meerdere profielen en de gebruiker heeft een rechte lijn geselecteerd
+  - De gebruiker heeft een **rtept** te ver van de dichtstbijzijnde weg geplaatst, waardoor osmand een rechte lijn tussen de **rtept** en de weg heeft getrokken
+* trkpts = length - (segments - 1) + (rtepts - 2), waarbij:
+  - trkpts - aantal **trkpt**s binnen de **trkseg**
+  - length - som van alle **length**s van de route-**segment**en binnen de **trkseg**
+  - segments - aantal route-**segment**en binnen de **trkseg**
+  - rtepts - aantal **rtept**s dat bij de **trkseg** hoort
 
-#### Example: {#example}
+#### Voorbeeld: {#example}
 
 ```xml
 <gpx version="1.1" creator="OsmAndRouterV2" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
@@ -445,7 +446,7 @@ Stappen om GPX naar OBF te converteren:
 
 Pas tracklijnen aan met de volgende tags:
 
-| GPX tag                   | Default | Purpose  |
+| GPX-tag                   | Standaard | Doel  |
 |:--------------------------|:--------|:---------|
 | `<name>`                  | *(none)*  | Naam die over de tracklijn wordt weergegeven.  |
 | `color`                   | `red`   | Primaire kleur (HEX of tekst). |
@@ -456,7 +457,7 @@ Pas tracklijnen aan met de volgende tags:
 
 **Ondersteunde kleuren:** black, blue, brown, darkyellow, gray, green, lightblue, lightgreen, orange, purple, red, white, yellow.
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <gpx>
@@ -488,7 +489,7 @@ Als er geen schildeigenschappen zijn gedefinieerd, gebruikt OsmAnd een automatis
 
 ***Tags voor schilden:***
 
-| GPX tag            | Purpose                                                                |
+| GPX-tag            | Doel                                                                |
 |:-------------------|:-----------------------------------------------------------------------|
 | `shield_bg`        | Definieert het achtergrondicoon voor het schild.                            |
 | `shield_fg`        | Specificeert het eerste voorgrondicoon (bijv. een pijl of stip).           |
@@ -498,7 +499,7 @@ Als er geen schildeigenschappen zijn gedefinieerd, gebruikt OsmAnd een automatis
 | `shield_waycolor`  | Overschrijft de standaard trackkleur voor de lijn van het schild (optioneel).   |
 | `ref`              | Wordt gebruikt als fallback-tekst als `shield_text` niet is opgegeven.                |
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <gpx>
@@ -519,13 +520,13 @@ Als er geen schildeigenschappen zijn gedefinieerd, gebruikt OsmAnd een automatis
 
 Waypoint-iconen kunnen worden aangepast met de volgende tags:
 
-| GPX tag      | Default  | Purpose                                   |
+| GPX-tag      | Standaard  | Doel                                   |
 |:-------------|:---------|:---------------------------------------------------|
 | `icon`       | *(none)*   | Specificeert het icoon voor het waypoint (gebruikt standaard OsmAnd waypoint-editor iconen). |
 | `color`      | `red`    | Stelt de icoonkleur in met een HEX-code (bijv. `#ffaa00`) of een ondersteunde kleurnaam (beperkte opties). |
 | `background` | `circle` | Definieert de vorm van het icoon. Ondersteunde waarden: `circle`, `square`, `octagon`. |
 
-***Behavior of `background` shapes:***
+***Gedrag van de `background`-vormen:***
 
 - `circle` - toont het icoon met een cirkelvormige achtergrond.
 - `square` - toont het icoon met een vierkante achtergrond, standaard rood als er geen kleur is opgegeven.
@@ -533,12 +534,12 @@ Waypoint-iconen kunnen worden aangepast met de volgende tags:
 
 **Ondersteunde kleuren voor** `background=circle`: blue, gray, green, lightblue, lightgreen, orange, purple, yellow.
 
-***Enhancements with additional elements:***
+***Uitbreidingen met extra elementen:***
 
 - U kunt opgemaakte beschrijvingen toevoegen aan waypoints met behulp van [HTML-code](#html-in-descriptions). Hiermee kunt u gestileerde tekst, links of zelfs afbeeldingen opnemen.
 - Waypoints kunnen gekoppelde afbeeldingen weergeven met [Link-als-Afbeelding](#link-tag).
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <wpt lat="3.1415926" lon="42">
@@ -556,7 +557,7 @@ Waypoint-iconen kunnen worden aangepast met de volgende tags:
 
 Tracks en waypoints kunnen worden gevonden met behulp van verschillende GPX-tags.
 
-| GPX tag       | Location               | Purpose                                                                     |
+| GPX-tag       | Locatie               | Doel                                                                     |
 |:--------------|:-----------------------|:----------------------------------------------------------------------------|
 | `<name>`      | `<metadata>`           | De primaire naam van de GPX-track.                                          |
 | `ref`         | GPX `<extensions>`     | Een korte identificatie, vaak afgeleid van de OSM `ref`-tag.                   |
@@ -564,7 +565,7 @@ Tracks en waypoints kunnen worden gevonden met behulp van verschillende GPX-tags
 | `name_-_lang` | GPX/WPT `<extensions>` | Gelokaliseerde `name:lang` (bijv. `name_-_en` voor Engels, vervang `:` -> `_-_`) |
 | `<name>`      | `<wpt>`                | De naam van het waypoint.                                                   |
 
-***Example:***
+***Voorbeeld:***
 
 ```xml
 <gpx>
@@ -593,13 +594,13 @@ Hoe activiteitstypes werken:
 - OsmAnd gebruikt `osmand:activity`- of `osmand:route`-tags om activiteiten in GPX-bestanden te classificeren.
 
 
-| GPX tag           | Location | Purpose                                          |
+| GPX-tag           | Locatie | Doel                                          |
 |:------------------|:---------|:-------------------------------------------------|
 | `osmand:activity` | `<metadata>` | Hoofdtag van OsmAnd om het activiteitstype (ID) op te slaan. |
 | `osmand:route`    | GPX `<extensions>` | Alternatieve OSM-manier om het activiteitstype te definiëren. |
 
 
-***Examples of organizing tracks by activity type:***
+***Voorbeelden van het ordenen van tracks op activiteitstype:***
 
 1. Dit classificeert de track onder de groep **Motorrijden** met het type **Off-Road Motorrijden (Dirt Biking)**.
 
@@ -625,7 +626,7 @@ Hoe activiteitstypes werken:
 
 OBF-bestanden genereren en slaan automatisch kritieke trackstatistieken en -analyses op.
 
-| OBF tag                               | Purpose                                                               |
+| OBF-tag                               | Doel                                                               |
 |:--------------------------------------|:----------------------------------------------------------------------|
 | `distance`                            | Totale afstand afgelegd door alle tracksegmenten.                         |
 | `start_ele`, `ele_graph`              | Hoogtegegevens uit GPX, verpakt in een compacte binaire array.           |
@@ -639,7 +640,7 @@ OBF-bestanden genereren en slaan automatisch kritieke trackstatistieken en -anal
 
 Sommige GPX-tags worden indirect gebruikt of opgeslagen in OBF-bestanden. Raadpleeg [OsmGpxWriteContext.java](https://github.com/osmandapp/OsmAnd-tools/blob/master/java-tools/OsmAndMapCreatorUtilities/src/main/java/net/osmand/obf/OsmGpxWriteContext.java) voor details over de implementatie.
 
-| OBF tag                      | Purpose                                                                                                    |
+| OBF-tag                      | Doel                                                                                                    |
 |:-----------------------------|:-----------------------------------------------------------------------------------------------------------|
 | `route_id`                   | Een unieke identificatie voor het GPX-bestand, die kaart- en POI-gegevens koppelt (formaat: `/[A-Z]+[0-9]+/` bijv. `OSM12345`). |
 | `route_type`                 | Identificatie van de activiteitengroep (`id`) afgeleid van `poi/activities.json`                                        |

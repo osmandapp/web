@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  Profielen (Instellingen)
 ---
@@ -292,7 +292,7 @@ Het gedeelte **Overig** biedt extra profielinstellingen om de interface en invoe
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Alleen Android*) – Tik op een lege ruimte op de kaart om bedieningsknoppen en widgets te verbergen, waardoor de kaart maximaal zichtbaar wordt.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Alleen Android*) – Tik op een lege ruimte op de kaart om bedieningsknoppen en widgets te verbergen, waardoor de kaart maximaal zichtbaar wordt. Tik op de instellingsrij om te kiezen welke systeembalken ook worden verborgen: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; standaard uit) en *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; standaard aan). Veeg vanaf de rand van het scherm om verborgen balken even te tonen en tik opnieuw op de kaart om alles terug te halen. Wanneer de statusbalk verborgen is op een apparaat met een camera-uitsparing, vult de kaart het gebied van de uitsparing. De instellingen gelden voor het huidige profiel en na het sluiten ervan kunt u *<Translate android="true" ids="apply_to_all_profiles"/>* selecteren.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*Alleen Android*) – Schakel animaties in de navigatiemodus uit voor snellere schermovergangen.
 

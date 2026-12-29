@@ -23,7 +23,7 @@ Crash logs zijn waardevolle diagnostische hulpmiddelen die ontwikkelaars helpen 
 Met OsmAnd kunt u twee soorten gegevens naar ontwikkelaars sturen:
 
 - **Crash logs**. Worden gegenereerd wanneer de OsmAnd-app een kritieke fout of uitzondering tegenkomt die ervoor zorgt dat deze crasht. Deze logs bieden gedetailleerde informatie over de status van de applicatie tijdens de storing, inclusief buildgegevens, stack traces, foutmeldingen en andere relevante details.
-- **Current session/app logs**. Een record van de OsmAnd-logstroom die verschillende gebeurtenissen en berichten vastlegt. Deze logs helpen ontwikkelaars het gedrag van de app te monitoren, de uitvoeringsstroom te volgen, specifieke acties te traceren en niet-crashgerelateerde problemen te onderzoeken. Logcat logs bevatten meestal records van activiteit vanaf het moment dat de app voor het laatst is gestart.
+- **Logs van de huidige sessie/app-logs**. Een registratie van de OsmAnd-logstroom die verschillende gebeurtenissen en berichten vastlegt. Deze logs helpen ontwikkelaars het gedrag van de app te monitoren, de uitvoeringsstroom te volgen, specifieke acties te traceren en niet-crashgerelateerde problemen te onderzoeken. Logcat logs bevatten meestal registraties van activiteit vanaf het moment dat de app voor het laatst is gestart.
 
 :::caution Uw privé-informatie
 Wees voorzichtig bij het verzenden van app-logs, aangezien deze privé-informatie kunnen bevatten, zoals apparaatlocatie, zoekopdrachten, routebouwresultaten en navigatiegegevens.
@@ -48,7 +48,7 @@ Wees voorzichtig bij het verzenden van app-logs, aangezien deze privé-informati
 
 </Tabs>
 
-1. Ga naar *<Translate android="true" ids="shared_string_menu,shared_string_help,send_crash_log"/>* of *<Translate android="true" ids="send_logcat_log"/>* (Android)/*Send current app log* (iOS). Afhankelijk van uw situatie, selecteert u het juiste type log. U kunt de sectie [Crash and App Logs](#crash-and-app-logs) raadplegen voor details over de verschillen tussen de logtypen.
+1. Ga naar *<Translate android="true" ids="shared_string_menu,shared_string_help,send_crash_log"/>* of *<Translate android="true" ids="send_logcat_log"/>* (Android)/*Huidig app-log verzenden* (iOS). Afhankelijk van uw situatie, selecteert u het juiste type log. U kunt de sectie [Crash- en App-logs](#crash-and-app-logs) raadplegen voor details over de verschillen tussen de logtypen.
 2. Kies in het pop-upmenu waar u de logs naartoe wilt sturen of waar u ze wilt opslaan: een e-mailapp, een cloudopslagapp of een bestandsbeheerder om ze op uw apparaat op te slaan. We raden aan de logs naar `support@osmand.net` te verzenden.
 3. Als u de logs per e-mail verstuurt, tik dan op de knop *Verzenden*.
 

@@ -64,9 +64,9 @@ Het is mogelijk om een punt of een object te markeren om het plannen van de navi
 ***Acties***:
 
 - **<Translate android="true" ids="shared_string_marker"/>** / **<Translate android="true" ids="edit_map_marker"/>**. Plaatst een nieuwe markering op het geselecteerde punt.
-- **Mark passed** (*Android*) / Verwijderen (iOS). Deactiveert de markering en plaatst deze in de Geschiedenis.
-- **Make active** (*Android*). Verplaatst de markering naar de bovenste positie (op het bovenste paneel).
-- **Restore marker** (*Android*). Verplaatst de markering van Geschiedenis naar de actieve lijst.
+- **Markering gepasseerd** (*Android*) / Verwijderen (iOS). Deactiveert de markering en plaatst deze in de Geschiedenis.
+- **Activeren** (*Android*). Verplaatst de markering naar de bovenste positie (op het bovenste paneel).
+- **Markering herstellen** (*Android*). Verplaatst de markering van Geschiedenis naar de actieve lijst.
 
 :::note
 U kunt een markering niet onmiddellijk verwijderen, u moet deze eerst deactiveren (markeren als gepasseerd), zodat deze wordt verplaatst naar [Geschiedenis](#history) en dan kunt u deze permanent uit de geschiedenis verwijderen. Zodra de markering is gedeactiveerd, wordt deze van de kaart en de routebeschrijvingslijst verwijderd.

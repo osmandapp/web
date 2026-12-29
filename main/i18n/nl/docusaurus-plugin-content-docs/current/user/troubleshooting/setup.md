@@ -117,13 +117,13 @@ errors (e.g. if the SD card is too full).
 
 <TabItem value="android" label="Android">
 
-![Import sqlitedb Android](@site/static/img/plugins/online-maps/import-sqlitedb-android.png)
+![SQLiteDB importeren op Android](@site/static/img/plugins/online-maps/import-sqlitedb-android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Import sqlitedb iOS](@site/static/img/plugins/online-maps/import-sqlitedb-ios.png)  
+![SQLiteDB importeren op iOS](@site/static/img/plugins/online-maps/import-sqlitedb-ios.png)  
 
 </TabItem>
 

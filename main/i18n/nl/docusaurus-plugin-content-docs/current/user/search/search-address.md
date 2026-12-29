@@ -1,5 +1,5 @@
 ---
-source-hash: e36caad58f36cfd88f8d8bd575e69fdf2d3e8f63a1d4a934dba6e473f1b95388
+source-hash: dce48129e9401bf13572038c4c9b6fc296eef8e75071154a1b42ef3022e5e1ed
 sidebar_position: 2
 title:  Adres zoeken
 ---
@@ -20,13 +20,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Adres zoeken werkt offline met gedownloade kaarten. Zorg ervoor dat de kaart voor de regio waarin u zoekt is geïnstalleerd. Resultaten hangen af van de adresgegevens die beschikbaar zijn in OpenStreetMap.
 
-OsmAnd sorteert zoekresultaten automatisch, zodat nabijgelegen en relevantere resultaten hoger in de lijst verschijnen. Op Android kunt u de volgorde wijzigen met de sorteerchip bovenaan de resultatenlijst. De chip toont de geselecteerde optie. Tik erop en kies in het menu *Sorteren op* een van de volgende opties:
+OsmAnd sorteert zoekresultaten automatisch, zodat nabijgelegen en relevantere resultaten hoger in de lijst verschijnen. U kunt de volgorde wijzigen met de sorteerchip bovenaan de resultatenlijst. De chip toont de geselecteerde optie. Tik erop en kies in het menu *Sorteren op* een van de volgende opties:
 - *Relevantie* — Sorteert de resultaten op hoe goed ze overeenkomen met uw zoekopdracht.
 - *Dichtstbijzijnde* — Sorteert de resultaten op afstand, waarbij de dichtstbijzijnde resultaten als eerste worden getoond.
 
-Ook op Android verschijnen boven de resultaten chips met objecttypen, zoals *Stad*, *Plaats*, *Straat* of *Postcode*. Tik op een chip om alleen resultaten van dat type te tonen. Lees meer in [Zoekresultaten sorteren](./search-all.md#sorting-search-results).
+Boven de resultaten verschijnen chips met objecttypen, zoals *Stad*, *Plaats*, *Straat* of *Postcode*. Tik op een chip om alleen resultaten van dat type te tonen. Lees meer in [Zoekresultaten sorteren](./search-all.md#sorting-search-results).
 
-Op Android wordt, wanneer het kaartcentrum meer dan 50 m van uw locatie verwijderd is en de kaart uw positie niet volgt, rond het kaartcentrum gezocht en toont het zoekveld *Zoek N km verderop*. Wanneer het kaartcentrum meer dan 70 km van uw locatie verwijderd is, verschijnt naast de sorteerchip een chip met het zoekgebied, *Kaartcentrum* of *Mijn locatie*. Tik erop om te kiezen waar u wilt zoeken. Lees meer in [Zoeken in de omgeving](./search-all.md#search-around).
+Wanneer het kaartcentrum meer dan 50 m van uw locatie verwijderd is en de kaart uw positie niet volgt, wordt rond het kaartcentrum gezocht. In dat geval kan naast de sorteerchip een chip met het zoekgebied verschijnen. Tik erop om te kiezen waar u wilt zoeken: *Midden van de kaart*, *Mijn locatie* (*Android*) of *In de buurt* (*iOS*). Lees meer in [Zoeken in de omgeving](./search-all.md#search-around).
 
 OsmAnd biedt verschillende manieren om naar de *Zoektool* te gaan waar de sectie **Adres zoeken** zich bevindt.
 
@@ -60,7 +60,11 @@ Het tabblad *Adres* bevat knoppen voor verschillende manieren om op adres te zoe
 - [**Zoeken op postcode**](#postcode-search) — Altijd beschikbaar. Schakelt het zoekveld over naar postcode-invoer. De lijst blijft leeg totdat u minstens één teken typt, daarna verschijnen overeenkomende resultaten.
 - [**Coördinaten zoeken**](#coordinates-search) — Altijd beschikbaar. Opent het invoerscherm voor coördinaten.
 
-De lijst **Dichtstbijzijnde steden** wordt onder de knoppen weergegeven en toont maximaal 15 steden en plaatsen rond de zoeklocatie, uw positie of het kaartcentrum. Elk item toont de naam, het type, *Stad* of *Plaats*, en de afstand en richting vanaf de zoeklocatie. Op Android wordt ook de regio getoond.
+Op iOS zijn de knoppen in twee groepen ingedeeld: *Straat selecteren in &lt;stad&gt;* en *Stad selecteren* in de eerste groep, *Zoeken op postcode* en *Coördinaten zoeken* in de tweede.
+
+Op Android toont het tabblad *Adres* alleen adresresultaten: steden, plaatsen, dorpen, straten, gebouwen en postcodes. POI's en Wikipedia-artikelen verschijnen niet in de lijsten ervan.
+
+De lijst **Dichtstbijzijnde steden** wordt onder de knoppen weergegeven en toont maximaal 15 steden en plaatsen rond de zoeklocatie, uw positie of het kaartcentrum. Elk item toont de naam, het type, *Stad* of *Plaats*, de afstand en richting vanaf de zoeklocatie, en de regio. Tik op een stad om de lijst met straten ervan te openen.
 
 ## Volledige tekst zoeken {#full-text-search}
 
@@ -144,7 +148,7 @@ De zoekmachine tolereert ook veelvoorkomende variaties in adresformattering zoal
 
 <TabItem value="ios" label="iOS">
 
-![Stad zoeken iOS](@site/static/img/search/town_search_ios.png)
+![Stad zoeken iOS](@site/static/img/search/town_search_ios.webp)
 
 </TabItem>
 
@@ -154,8 +158,8 @@ Deze manier van zoeken maakt het gemakkelijk om specifieke locaties binnen een g
 
 - Tik hiervoor op **Eerst stad/plaats/localiteit opgeven** (Android) of **Stad selecteren** (iOS).
 - Selecteer in de lijst die wordt geopend de gewenste plaats. [Hier](#full-text-search) wordt de volgorde beschreven waarin zoekopdrachten worden weergegeven en welke informatie over elk item beschikbaar is.
-- Tik op Android op de sorteerchip om *Relevantie* of *Dichtstbijzijnde* te kiezen. Wanneer het kaartcentrum meer dan 70 km van uw locatie verwijderd is, gebruikt u de chip voor het zoekgebied om te kiezen tussen *Kaartcentrum* en *Mijn locatie*. Boven de lijst verschijnen chips met de plaatstypen die in de resultaten zijn gevonden, zoals *Stad*, *Plaats* of *Dorp*. Tik op een chip om alleen resultaten van dat type te tonen.
-- Op het volgende scherm kunt u het adres verder verfijnen of de plaats op de kaart tonen. Tik op iOS op *Toon op de kaart* onder het zoekveld. Tik op Android op de knop *Toon op kaart*, de zwevende knop rechtsonder.
+- Tik op de sorteerchip om *Relevantie* of *Dichtstbijzijnde* te kiezen. Gebruik de chip voor het zoekgebied om te kiezen waar u wilt zoeken. Boven de lijst verschijnen chips met de plaatstypen die in de resultaten zijn gevonden, zoals *Stad*, *Plaats* of *Dorp*. Tik op een chip om alleen resultaten van dat type te tonen.
+- Op het volgende scherm kunt u het adres verder verfijnen of de plaats op de kaart tonen. Tik op de knop *Toon op de kaart* onderaan het scherm.
 - Om uw zoekopdracht te specificeren, kunt u de volledige of slechts een deel van de naam van de stad, het dorp of de gemeente invoeren waar het adres dat u zoekt zich bevindt. Hiermee kunt u uw zoekopdracht verfijnen en een nauwkeuriger lijst krijgen.
 - Als u op het laatste item in het adres, huisnummer of de naam van de kruising tikt, wordt het [contextmenu van de kaart](../map/map-context-menu.md#select-an-object-single-tap) van het object geopend.  
 
@@ -177,7 +181,7 @@ Deze manier van zoeken maakt het gemakkelijk om specifieke locaties binnen een g
 
 <TabItem value="ios" label="iOS">
 
-![Straat zoeken iOS](@site/static/img/search/address_street_search_3_ios.png) ![Straat zoeken Android](@site/static/img/search/address_street_search_4_ios.png)
+![Straat zoeken iOS](@site/static/img/search/address_street_search_ios.webp) ![Straat zoeken iOS](@site/static/img/search/address_street_search_4_ios.png)
 
 </TabItem>
 
@@ -187,7 +191,7 @@ Het zoeken naar straten wordt uitgevoerd in de laatste stad waarnaar u hebt gezo
 
 - Om dit type zoekopdracht te gebruiken, tikt u op **Straat zoeken in &lt;stad&gt;** (*Android*) of **Straat selecteren in &lt;stad&gt;** (*iOS*).
 - De stadsnaam is al ingevoerd in het zoekveld en de lijst met straten wordt direct geopend. In het zoekveld naast de stadsnaam kunt u beginnen met het typen van de straatnaam en de lijst zal zich verfijnen, waardoor u de meest geschikte resultaten krijgt.
-- Tik op Android op de sorteerchip om *Relevantie* of *Dichtstbijzijnde* te kiezen. Wanneer het kaartcentrum meer dan 70 km van uw locatie verwijderd is, gebruikt u de chip voor het zoekgebied om te kiezen tussen *Kaartcentrum* en *Mijn locatie*. Boven de lijst verschijnen chips met de objecttypen die in de resultaten zijn gevonden, zoals *Straat* of *Gebouw*. Tik op een chip om alleen resultaten van dat type te tonen.
+- Tik op de sorteerchip om *Relevantie* of *Dichtstbijzijnde* te kiezen. Gebruik de chip voor het zoekgebied om te kiezen waar u wilt zoeken. Boven de lijst verschijnen chips met de objecttypen die in de resultaten zijn gevonden, zoals *Straat* of *Gebouw*. Tik op een chip om alleen resultaten van dat type te tonen.
 - Selecteer een straat om de lijst met gebouwen te openen. Selecteer het gewenste huisnummer om het [contextmenu van de kaart](../map/map-context-menu.md#select-an-object-single-tap) van het adres te openen.
 - Bij andere items is het zoeken naar straten hetzelfde als in [Stad selecteren](#select-city).
 
@@ -205,28 +209,22 @@ Het zoeken naar straten wordt uitgevoerd in de laatste stad waarnaar u hebt gezo
 
 ![Postcode zoeken Android](@site/static/img/search/postcode_android.webp)
 
-Tik op het tabblad *Adres* op **Zoeken op postcode**. De lijst blijft leeg totdat u begint te typen. Voer de postcode in, zelfs een enkel cijfer, en de app biedt een lijst met overeenkomende postcodes.
-
-- Tik op de sorteerchip om *Relevantie* of *Dichtstbijzijnde* te kiezen. Wanneer het kaartcentrum meer dan 70 km van uw locatie verwijderd is, gebruikt u de chip voor het zoekgebied om te kiezen tussen *Kaartcentrum* en *Mijn locatie*. Tik op de chip *Postcode* om alleen postcodes in de lijst te tonen.
-- Selecteer de gewenste postcode. De lijst met straten met deze postcode wordt geopend en de postcode blijft in het zoekveld staan.
-- Om het adres te verfijnen, selecteert u een straat en vervolgens het huisnummer. Dit opent het [contextmenu van de kaart](../map/map-context-menu.md#select-an-object-single-tap) van het adres.
-- Om de postcode zelf op de kaart te zien, tikt u op de knop *Toon op kaart*, de zwevende knop rechtsonder. De kaart wordt geopend met het [contextmenu](../map/map-context-menu.md#select-an-object-single-tap) van de postcode.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Postcode zoeken iOS](@site/static/img/search/postcode_ios.png)
-
-**Om de *Postcode zoeken* te gebruiken, hoeft u alleen maar het nummer in te voeren**, dat zelfs uit een enkel cijfer kan bestaan, en de applicatie biedt een lijst met beschikbare relevante postcodes.
-
-- Selecteer de gewenste code en tik erop.
-- U kunt de functie *Toon &lt;postcode&gt; op de kaart* gebruiken. Dit opent een [contextmenu van de kaart](../map/map-context-menu.md#select-an-object-single-tap) met de geselecteerde postcode zonder enige aanvullende informatie over de locatie.
-- U kunt uw zoekopdracht verfijnen op basis van deze code door eerst de gewenste straat uit de lijst te selecteren en vervolgens het nummer.
+![Postcode zoeken iOS](@site/static/img/search/postcode_ios.webp)
 
 </TabItem>
 
 </Tabs>
+
+Tik op het tabblad *Adres* op **Zoeken op postcode**. De lijst blijft leeg totdat u begint te typen. Voer de postcode in, zelfs een enkel cijfer, en de app biedt een lijst met overeenkomende postcodes.
+
+- Tik op de sorteerchip om *Relevantie* of *Dichtstbijzijnde* te kiezen. Gebruik de chip voor het zoekgebied om te kiezen waar u wilt zoeken. Tik op de chip *Postcode* om alleen postcodes in de lijst te tonen.
+- Selecteer de gewenste postcode. De lijst met straten met deze postcode wordt geopend en de postcode blijft in het zoekveld staan.
+- Om het adres te verfijnen, selecteert u een straat en vervolgens het huisnummer. Dit opent het [contextmenu van de kaart](../map/map-context-menu.md#select-an-object-single-tap) van het adres.
+- Om de postcode zelf op de kaart te zien, tikt u op de knop *Toon op de kaart* onderaan het scherm. De kaart wordt geopend met het [contextmenu](../map/map-context-menu.md#select-an-object-single-tap) van de postcode.
 
 **Zoeken op postcode kan nuttig zijn wanneer:**
 
@@ -250,7 +248,7 @@ Lees voor meer informatie de **[Postcodegegevens van het Verenigd Koninkrijk](ht
 
 <TabItem value="ios" label="iOS">
 
-![Coördinaten zoeken iOS](@site/static/img/search/coordinates_search_ios.png)
+![Coördinaten zoeken iOS](@site/static/img/search/coordinates_search_ios.webp)
 
 </TabItem>
 

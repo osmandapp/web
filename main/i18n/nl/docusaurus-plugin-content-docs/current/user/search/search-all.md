@@ -1,5 +1,5 @@
 ---
-source-hash: 83c6b3cc35441b3510683f9cda657be179761027b2c6e5d5aac6777b74251f2f
+source-hash: d87b1741585c35fa39f8bc1e8d1cc99637b5755bd9068e0f5c28a2f2409f8270
 sidebar_position: 1
 title:  Alles Zoeken
 ---
@@ -35,7 +35,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-![Zoek POI lijst iOS](@site/static/img/search/poi_list_1_ios.png)  
+![Zoek POI lijst iOS](@site/static/img/search/poi_list_1_ios.webp)  
 
 </TabItem>
 
@@ -82,7 +82,7 @@ Belangrijke informatie:
 - Zoekgeschiedenis.
 
 <!--
-***Supported formats*:**  
+***Ondersteunde formaten*:**  
 
 ***Tags*** can be used as a search query. They consist of ***a key and a value***, for example:
 *addr:street=StreetName*.  
@@ -96,6 +96,16 @@ To avoid confusion, sometimes the key or value is surrounded by quotation marks:
 <TabItem value="android" label="Android">
 
 ![Zoek POI lijst Android](@site/static/img/search/search_sort_by.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Zoek POI lijst iOS](@site/static/img/search/search_sort_by_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 OsmAnd sorteert zoekresultaten automatisch op verschillende criteria:
 
@@ -113,34 +123,6 @@ U kunt de sorteervolgorde van zoekresultaten ook handmatig wijzigen met de sorte
 - **Relevantie** — Sorteert de zoekresultaten op relevantie voor de zoekopdracht.
 - **Dichtstbijzijnde** — Sorteert de zoekresultaten op afstand, waarbij de dichtstbijzijnde resultaten als eerste worden getoond.
 
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-OsmAnd sorteert zoekresultaten automatisch op verschillende criteria:
-
-1. **Overeenkomende zoekopdrachten** — Resultaten die exacte of gedeeltelijke overeenkomsten bevatten met de woorden die u hebt ingevoerd, worden hoger weergegeven.
-
-2. **Relevantie** — Objecten waarvan de namen nauw aansluiten bij de zoekopdracht worden meestal hoger in de resultaten weergegeven.
-
-3. **Objecttype** — Afhankelijk van de zoekopdracht kunnen resultaten verschillende typen objecten bevatten, zoals steden, straten, adressen of POI's.
-
-4. **Afstand** — Wanneer resultaten vergelijkbare overeenkomstcriteria en objecttypes hebben, worden de resultaten die het dichtst bij de huidige locatie van de gebruiker liggen als eerste getoond.
-
-5. **Belang** — Bekende bezienswaardigheden of vaak genoemde plaatsen kunnen hoger in de resultaten verschijnen wanneer ze nauw aansluiten bij de zoekopdracht.
-
-***Bijvoorbeeld***, een zoekopdracht *postkantoor* zal eerst de dichtstbijzijnde postkantoren tonen, zelfs als er andere items met vergelijkbare namen op grotere afstand zijn.  
-
-***Huidige beperkingen:***
-
-- Er is geen handmatige instelling om de sorteervolgorde van zoekresultaten te wijzigen.
-- Het sorteerproces wordt **automatisch beheerd** door OsmAnd, op basis van de hierboven genoemde criteria.
-- In gevallen waar zoekresultaten te breed zijn, kan OsmAnd **de weergegeven resultaten beperken** tot die met de hoogste woordovereenkomst.
-
-</TabItem>
-
-</Tabs>
-
 
 ### Volledige tekst zoeken {#full-text-search}
 
@@ -154,7 +136,7 @@ OsmAnd sorteert zoekresultaten automatisch op verschillende criteria:
 
 <TabItem value="ios" label="iOS">
 
-![Favorieten zoeken iOS](@site/static/img/search/favorite_search_ios.png)  
+![Favorieten zoeken iOS](@site/static/img/search/favorite_search_ios.webp)  
 
 </TabItem>
 
@@ -166,11 +148,13 @@ U kunt de vereiste locatie op de kaart vinden in de lijst met punten die verschi
 
 2. Terwijl u typt, toont de lijst de resultaten die overeenkomen met uw zoekopdracht. De resultaten worden gesorteerd zoals beschreven in de sectie [Zoekresultaten sorteren](#sorting-search-results).
 
-3. Bij het zoeken op naam op Android toont OsmAnd POI-typechips op basis van de typen die in de zoekresultaten voorkomen. Tik op een chip om de resultaten te filteren op het geselecteerde POI-type. U kunt meerdere POI-types selecteren. Een geselecteerde chip verplaatst zich naar de eerste positie in de lijst. Tik nogmaals op een geselecteerde chip om deze te deselecteren en terug te keren naar de volledige zoekresultaten.
+3. Bij het zoeken op naam toont OsmAnd POI-typechips op basis van de typen die in de zoekresultaten voorkomen. Tik op een chip om de resultaten te filteren op het geselecteerde POI-type. U kunt meerdere POI-types selecteren. Een geselecteerde chip verplaatst zich naar de eerste positie in de lijst. Tik nogmaals op een geselecteerde chip om deze te deselecteren en terug te keren naar de volledige zoekresultaten.
 
 4. Als u een [merknaam](../search/search-poi.md#how-to-use) invoert, begint de lijst met resultaten op deze naam, gesorteerd op de dichtstbijzijnde afstand.
 
 5. De zoekresultaten kunnen ook een [reisgidsartikel](../plan-route/travel-guides.md#travel-article) bevatten. Als u erop tikt, wordt het artikel direct geopend in plaats van een locatie op de kaart weer te geven.
+
+Als er niets wordt gevonden, tonen de zoekresultaten het bericht *Geen resultaten voor* met uw zoekopdracht en de zoekradius. Tik op *Straal vergroten* om in een groter gebied te zoeken. Als er filters op een POI-categorie zijn toegepast, tikt u op *Filters wissen* om ze te resetten.
 
 :::note Beperkingen van TIGER-data bij het zoeken naar adressen
 OsmAnd heeft [**TIGER-data**](../../technical/algorithms/trace-address-search-issues.md#us-address-search-and-tiger-data) geïntegreerd in de kaarten van de VS om informatie over Amerikaanse adressen te verstrekken. De TIGER-dataset is **bereikgebaseerd** en bevat geen precieze huisnummers, dus sommige adressen kunnen ontbreken of onnauwkeurig zijn.
@@ -178,13 +162,27 @@ OsmAnd heeft [**TIGER-data**](../../technical/algorithms/trace-address-search-is
 
 ### Ruimtelijk zoeken {#spatial-search}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
 
-![Ruimtelijk zoeken](@site/static/img/search/spatial_search.webp)
+<TabItem value="android" label="Android">
 
-Ruimtelijk zoeken is een experimentele zoekmachine die rekening houdt met waar objecten zich ten opzichte van elkaar bevinden, en niet alleen met hoe hun namen overeenkomen met uw zoekopdracht. Het helpt OsmAnd om zoekopdrachten die uit meerdere delen bestaan, zoals een plaatsnaam en een POI-categorie, correct te interpreteren.
+![Ruimtelijk zoeken Android](@site/static/img/search/spatial_search.webp)
 
-Ruimtelijk zoeken is standaard uitgeschakeld. Om het in te schakelen, gaat u naar de instellingen van de [OsmAnd Development-plug-in](../plugins/development.md#internal-algorithms) en schakelt u *Ruimtelijke tekstzoekopdracht gebruiken* in. Wanneer het is ingeschakeld, vervangt Ruimtelijk zoeken de standaard zoekmachine voor POI- en adreszoekopdrachten.
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Ruimtelijk zoeken iOS](@site/static/img/search/spatial_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Ruimtelijk zoeken is een zoekmachine die rekening houdt met waar objecten zich ten opzichte van elkaar bevinden, en niet alleen met hoe hun namen overeenkomen met uw zoekopdracht. Het helpt OsmAnd om zoekopdrachten die uit meerdere delen bestaan, zoals een plaatsnaam en een POI-categorie, correct te interpreteren.
+
+Ruimtelijk zoeken is standaard ingeschakeld en wordt gebruikt voor POI- en adreszoekopdrachten. Om in plaats daarvan de standaard zoekmachine te gebruiken, gaat u naar de instellingen van de [OsmAnd Development-plugin](../plugins/development.md#internal-algorithms) en schakelt u *<Translate android="true" ids="use_spatial_search"/>* uit. Op iOS staat deze optie in de sectie *<Translate ios="true" ids="shared_string_search"/>*.
+
+**Opmerking:** Ruimtelijk zoeken werkt met kaarten van de editie van juli 2026 of nieuwer. Als u na het bijwerken van OsmAnd vanaf een versie ouder dan 5.5 oudere kaarten hebt, wordt het bericht *<Translate android="true" ids="outdated_maps_warning_title"/>* één keer getoond. Tik op *<Translate android="true" ids="shared_string_update"/>* om de lijst met kaartupdates te openen. Als er binnen 100 km van de zoeklocatie een kaart van een oudere editie is gedownload, wordt de standaard zoekmachine gebruikt en biedt een rij bovenaan de zoekresultaten aan om uw kaarten bij te werken. Tik erop om *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>* te openen. Na de update wordt Ruimtelijk zoeken vanaf uw volgende zoekopdracht gebruikt.
 
 Met Ruimtelijk zoeken kunt u:
 - Zoeken naar een POI op een specifieke plaats. Voer een categorie en een plaatsnaam in één zoekopdracht in, bijvoorbeeld Hotel Berlijn. De plaatsnaam wordt gebruikt als zoekgebied en de categorie wordt daarbinnen gezocht.
@@ -193,21 +191,41 @@ Met Ruimtelijk zoeken kunt u:
 - Verschillende notaties van straatnamen en vertaalde categorienamen in uw zoekopdrachten gebruiken. Categorieën worden gevonden op hun namen in de app-taal, in het Engels, in de [kaarttaal](../map/vector-maps.md#map-language) en in de hoofdtaal van de regio waarin u zoekt. Als de app bijvoorbeeld in het Oekraïens staat, vindt `schule` in Leipzig de categorie School.
 - Een categorie vinden via andere woorden die mensen er vaak voor gebruiken. `RV park` vindt bijvoorbeeld Caravanterrein.
 - Sneller resultaten krijgen bij het zoeken op populaire POI-categorieën, zoals apotheek, parkeerplaats of restaurant.
+- Adresresultaten in twee regels zien. De eerste regel toont het huisnummer en de straat, en de tweede regel toont de stad. Tik in de resultaten op een straat om een lijst van de gebouwen te zien.
+- Gebieden vinden, zoals administratieve grenzen. Ze verschijnen in de resultaten met het type *<Translate android="true" ids="city_type_boundary"/>*.
+- Wikipedia-artikelen en adressen met dezelfde naam als afzonderlijke resultaten zien.
+- Plaatsen vinden op een eigenschap die meerdere POI-types delen, zoals een medisch specialisme. De rij `Paediatrics` toont bijvoorbeeld de types die dit specialisme hebben (*Ziekenhuis, Artsen…*). Tik erop om alle plaatsen met dit specialisme te zien, inclusief artsen, klinieken en ziekenhuizen.
+- Winkels vinden die postdiensten aanbieden. Voer `Post partner` in om ze in de resultaten te zien. De categorie `Post office` toont alleen postkantoren.
+- Een gecorrigeerde zoekopdracht krijgen wanneer een woord een typfout bevat. Als bij een woord van vier of meer letters één letter ontbreekt, te veel is, verkeerd is of verwisseld is, verschijnt in de resultaten een rij met de gecorrigeerde zoekopdracht en een oranje zoekpictogram. Tik erop om naar de gecorrigeerde zoekopdracht te zoeken. `dersden` stelt bijvoorbeeld `dresden` voor.
 
 Terwijl u een woord typt, tonen de zoekresultaten overeenkomende POI-categorieën als rijen en plaatsen met overeenkomende namen. Plaatsen van een categorie verschijnen in de resultaten nadat u een woord van de categorienaam volledig hebt getypt. `ca` toont bijvoorbeeld categorierijen en overeenkomende namen, en `cafe` toont cafés.
+
+Als de plaats die u zoekt ver van de zoeklocatie ligt, tikt u op *<Translate android="true" ids="show_more"/>* totdat alle resultaten worden getoond, en tikt u daarna op *<Translate android="true" ids="increase_search_radius"/>* onder de lijst. U kunt de radius twee keer vergroten, tot 700 km. Daarna wordt de knop niet meer getoond.
 
 **Opmerking:** Als een kort woord overeenkomt met een zeer groot aantal objecten in uw gedownloade kaarten, wordt het alleen als heel woord gematcht. Typ meer letters om resultaten te zien die ermee beginnen.
 
 ### Zoeken in de buurt {#search-around}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Zoeken in de buurt](@site/static/img/search/search_around_berlin.webp)
 
-Wanneer het kaartcentrum meer dan 50 m van uw locatie verwijderd is en de kaart uw positie niet volgt, wordt er rond het kaartcentrum gezocht en toont het zoekveld *Zoeken N km verderop*. Wanneer het kaartcentrum meer dan 70 km van uw locatie verwijderd is, verschijnt naast de sorteerchip een chip met het zoekgebied. De chip toont de geselecteerde optie. Tik erop en kies een van de volgende opties in het menu *Zoeken in de buurt*:
-- **Kaartcentrum** — Zoekt rond het huidige centrum van de kaart. Deze optie is standaard geselecteerd.
-- **Mijn locatie** — Zoekt rond uw huidige locatie.
-- **Plaatsnaam** — Zoekt rond een plaats die u hebt gevonden met [Ruimtelijk zoeken](#spatial-search). Voer bijvoorbeeld *Hotel Berlijn* in en tik vervolgens bovenaan de zoekresultaten op *Hotel bij Berlijn*. *Berlijn* verschijnt op de chip en hotels rond Berlijn worden getoond. Deze optie is alleen beschikbaar wanneer Ruimtelijk zoeken is ingeschakeld. 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Favorieten zoeken iOS](@site/static/img/search/search_around_ios.webp)  
+
+</TabItem>
+
+</Tabs>
+
+Wanneer het kaartcentrum meer dan 50 m van uw locatie verwijderd is en de kaart uw positie niet volgt, wordt er rond het kaartcentrum gezocht en toont het zoekveld *Zoeken N km verderop*. Naast de sorteerchip verschijnt een chip met het zoekgebied. Op Android verschijnt deze wanneer het kaartcentrum meer dan 70 km van uw locatie verwijderd is. Op iOS verschijnt deze altijd wanneer er rond het kaartcentrum wordt gezocht. De chip toont de geselecteerde optie. Tik erop en kies een van de volgende opties:
+- **Midden van de kaart** — Zoekt rond het huidige centrum van de kaart. Deze optie is standaard geselecteerd. Op iOS toont de optie de afstand van het midden van de kaart tot uw locatie.
+- **Mijn locatie** (*Android*) / **In de buurt** (*iOS*) — Zoekt rond uw huidige locatie.
+- **Plaatsnaam** — Zoekt rond een plaats die u hebt gevonden met [Ruimtelijk zoeken](#spatial-search). Voer bijvoorbeeld *Hotel Berlijn* in en tik vervolgens bovenaan de zoekresultaten op *Hotel bij Berlijn*. *Berlijn* verschijnt op de chip en hotels rond Berlijn worden getoond. Deze optie is niet beschikbaar wanneer de standaard zoekmachine wordt gebruikt. 
 
 ### Zoeken op de kaart {#search-on-the-map}
 
@@ -229,11 +247,15 @@ Wanneer het kaartcentrum meer dan 50 m van uw locatie verwijderd is en de kaart 
 
 Met OsmAnd kunt u zoeken naar punten die op een kaart op het scherm van uw apparaat worden weergegeven. Om dit te doen:
 
-- Gebruik [een van de manieren](#how-to-use) om naar de Zoekfunctie te gaan.
+- Gebruik [een van de manieren](#how-to-use) om naar de Zoekfunctie te gaan. Op iOS wordt Zoeken geopend als zijpaneel en kunt u de kaart verplaatsen en zoomen terwijl het geopend is.
 - Begin met het typen van de naam of het adres in het zoekvak.
-- Onder het zoekveld verschijnt een vak met de knop *Toon op kaart*. Op Android verschijnt de zwevende actieknop (FAB) *Toon op kaart* onderaan het zoekresultatenscherm.
-- Tik op deze knop om naar de kaart te gaan.
+- De knop *Toon op de kaart* verschijnt wanneer de resultaten ten minste één straat, POI of ander kaartobject bevatten. Het is een zwevende actieknop (FAB) onderaan het zoekresultatenscherm. Als de resultaten alleen categorieën, coördinaten, Favorieten of zoeksuggesties bevatten, is de knop verborgen.
+- Tik op deze knop om naar de kaart te gaan. De gevonden plaatsen worden op de kaart getoond. Tik op een plaats om het [contextmenu](../map/map-context-menu.md) ervan te openen.
 - U kunt doorgaan met het typen van uw zoekopdracht bovenaan het scherm.
+- Om de gevonden plaatsen als lijst te zien, tikt u op de knop *Lijst* in de zoekwerkbalk. De lijst wordt geopend in een paneel boven de kaart.
+- Tik op iOS op het pictogram *<Translate ios="true" ids="poi_filter_keep_on_map"/>* in de zoekwerkbalk om de gevonden categorie als [POI-overlay](../map/point-layers-on-map.md#points-of-interest-pois) op de kaart te houden nadat u het zoeken hebt gesloten. Het pictogram verschijnt voor POI-categorieën en opgeslagen aangepaste filters die nog niet in de overlay staan.
+
+Wanneer u terugkeert van de kaart, wordt het vorige zoekscherm weer geopend.
 
 
 ### Zoeken in de buurt {#search-nearby}
@@ -255,7 +277,7 @@ U kunt de zoekfunctie gebruiken in de buurt van een specifieke locatie. Selectee
 
 <TabItem value="ios" label="iOS">
 
-![Zoeken iOS](@site/static/img/search/street_search_ios.png)  
+![Zoeken iOS](@site/static/img/search/street_search_ios_2.webp)  
 
 </TabItem>
 
@@ -276,13 +298,13 @@ U kunt de zoekfunctie gebruiken in de buurt van een specifieke locatie. Selectee
 
 <TabItem value="ios" label="iOS">
 
-![Geschiedenis zoeken](@site/static/img/search/history_search_ios.png)
+![Geschiedenis zoeken](@site/static/img/search/history_search_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-Op Android helpt het tabblad **Verkennen** in de Zoektool u snel plaatsen te ontdekken in de buurt van uw huidige locatie en toegang te krijgen tot uw geschiedenis. Op iOS kunt u met het tabblad **Geschiedenis** opnieuw zoeken naar eerder gevonden plaatsen, adressen of vaak bezochte plaatsen zonder de zoekopdracht opnieuw in te voeren. Voor meer informatie, zie het artikel [Zoeken verkennen](./search-history.md).
+Het tabblad **Verkennen** in de Zoektool helpt u snel plaatsen te ontdekken in de buurt van uw huidige locatie en toegang te krijgen tot uw geschiedenis. Voor meer informatie, zie het artikel [Zoeken verkennen](./search-history.md).
 
 
 ## POI zoeken {#search-poi}
@@ -297,7 +319,7 @@ Op Android helpt het tabblad **Verkennen** in de Zoektool u snel plaatsen te ont
 
 <TabItem value="ios" label="iOS">
 
-![Zoek POI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Zoek POI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 

@@ -1,5 +1,5 @@
 ---
-source-hash: f1a828f975c96bbfda684d9dc28a964129f8890ae914445426256bb589a6171f
+source-hash: ccab9bdd2bc9b4c60077e206658bdc387e6fab50d6928208a75ca653bceea35a
 sidebar_position: 3
 title:  Hoofdmenu
 ---
@@ -42,7 +42,7 @@ Het [Hoofdmenu](../widgets/map-buttons.md#main-menu) icoon '&#8801;' bevindt zic
 ### Functies {#features}
 
 - [Kaartmarkeringen](../personal/markers.md) is een hulpmiddel waarmee u een plaats op de kaart kunt markeren.
-- [Mijn plaatsen](../personal/myplaces.md) is een menu dat standaard Favorieten en tracks bevat en daarnaast [A/V-notities](../plugins/audio-video-notes.md) en [OSM-bewerkingen](../plugins/osm-editing.md) kan bevatten (als dergelijke plug-ins zijn ingeschakeld).
+- [Mijn plaatsen](../personal/myplaces.md) is een menu dat standaard Favorieten en tracks bevat en daarnaast [Media](../plugins/audio-video-notes.md) en [OSM-bewerkingen](../plugins/osm-editing.md) kan bevatten (als dergelijke plug-ins zijn ingeschakeld).
 - [Zoeken](../search/index.md) (Android) is een hulpmiddel waarmee u de plaats of het object kunt vinden dat op de kaart bestaat.
 - De knop [Routebeschrijving](../widgets/map-buttons.md#navigation) maakt het mogelijk om een route te creëren en de navigatie te starten.
 - [Kaart configureren](../map/configure-map-menu.md) is een menu waarmee u de kaartweergave kunt configureren.

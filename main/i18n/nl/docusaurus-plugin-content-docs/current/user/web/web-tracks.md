@@ -1,5 +1,5 @@
 ---
-source-hash: 0c19d193401abb84484ff5570c24cad44445840c466f64041a7446ed6afebfa6
+source-hash: 691acdae756813975ca88fcb3e5fbca82e793e2046cb84c4dd634c1119a51b49
 sidebar_position: 5
 sidebar_label: Tracks
 title: Tracks
@@ -38,7 +38,7 @@ De Tracks-sectie bevat alle track-gerelateerde tools en acties. De volgende opti
 - Tracks wijzigen en toevoegen aan Cloud.
 - Tracks downloaden en verwijderen.
 - Nieuwe mappen aanmaken of verwijderen.
-- Mappen downloaden als OSF- of OBF-verzameling.
+- Mappen downloaden als OSF- of OBF-collectie.
 
 
 ## Tracks importeren {#import-tracks}
@@ -79,8 +79,8 @@ Onder de hoofdlijst toont de sectie **Recent zichtbaar** tracks die eerder op de
 Klik op de driepunt-knop (⋮) om het menu *Track-map* te openen. Van hieruit kunt u:
 
  - Downloaden als OSF.
- - Downloaden als OBF-verzameling. Exporteer de map in OsmAnd Binary Format, waarbij u kiest voor een [OBF file](https://osmand.net/docs/technical/osmand-file-formats/osmand-obf/) of een [Travel OBF](https://osmand.net/blog/routes#generated-travel-routes).
-      -  **OBF file**. U kunt een offline OBF-kaart downloaden en openen met OsmAnd op uw apparaat. Het is geschikt voor het weergeven van een groot aantal tracks op de kaart.
+ - Downloaden als OBF-collectie. Exporteer de map in OsmAnd Binary Format, waarbij u kiest voor een [OBF-bestand](https://osmand.net/docs/technical/osmand-file-formats/osmand-obf/) of een [Travel OBF](https://osmand.net/blog/routes#generated-travel-routes).
+      -  **OBF-bestand**. U kunt een offline OBF-kaart downloaden en openen met OsmAnd op uw apparaat. Het is geschikt voor het weergeven van een groot aantal tracks op de kaart.
       -  **Travel OBF**. U kunt ook een kaart van tracks importeren als een reisboek, waarmee u individuele tracks op de kaart kunt selecteren en gebruiken zoals normale GPX-bestanden. Een reisboek ondersteunt ook functies zoals het weergeven van tracks als punten, filteren van tracks op activiteitstype en filteren van waypoints.
  - Hernoemen. Opent een dialoog waarin u een nieuwe naam voor de geselecteerde map kunt invoeren. De wijziging wordt gesynchroniseerd met OsmAnd Cloud en verschijnt op alle verbonden apparaten.
  - Verwijderen. Opent een bevestigingsdialoog. Het verwijderen van een map verwijdert deze permanent samen met alle tracks die het bevat. Deze actie wordt ook gesynchroniseerd via OsmAnd Cloud.
@@ -100,7 +100,7 @@ Tracks worden alleen weergegeven als de configuratie van de Slimme map wordt ond
 
 De synchronisatie van Slimme mappen kan variëren afhankelijk van het platform en de synchronisatieconfiguratie. Voor de meest consistente resultaten, zorg ervoor dat Cloud-synchronisatie is ingeschakeld en up-to-date op alle apparaten.
 
-Het drie-puntenmenu (⋮) biedt extra acties voor de Slimme map. U kunt de map *Downloaden als OSF*, *Downloaden als OBF-verzameling*, *Hernoemen* of *Verwijderen*.
+Het drie-puntenmenu (⋮) biedt extra acties voor de Slimme map. U kunt de map *Downloaden als OSF*, *Downloaden als OBF-collectie*, *Hernoemen* of *Verwijderen*.
 
 ![Slimme mappen](@site/static/img/web/smart_folder_new.png) ![Slimme mappen](@site/static/img/web/smart_folder_menu_new.png)
 
@@ -111,7 +111,9 @@ GPX-tracks die u hebt in [OsmAnd Cloud](../personal/osmand-cloud.md) zijn na inl
 
 Wanneer u een track selecteert, centreert de kaart automatisch en past het zoomniveau aan om de volledige track binnen het zichtbare kaartgebied weer te geven.
 
-U kunt ook de knop **Focus** gebruiken om alle andere favorieten en tracks op de kaart te verbergen, zodat u de geselecteerde track gemakkelijker kunt bekijken. Schakel de Focus-modus uit om de zichtbaarheid van andere kaartobjecten te herstellen.
+U kunt een zichtbare track ook rechtstreeks vanaf de kaart openen. Houd de aanwijzer boven de tracklijn om de tracknaam te zien en klik vervolgens op de lijn of vlak ernaast om het trackpaneel te openen. Het aangeklikte punt wordt zowel op de tracklijn als in de grafiek gemarkeerd. Beweeg de aanwijzer over de grafiek om andere punten van de track te zien, of klik ergens anders op de kaart om de markering te wissen.
+
+Gebruik de knop **Focus** om alle andere favorieten en tracks op de kaart te verbergen, zodat u de geselecteerde track gemakkelijker kunt bekijken. Schakel de Focus-modus uit om de zichtbaarheid van andere kaartobjecten te herstellen.
 
 De volgende functies zijn beschikbaar na het kiezen van een cloud-track:
 - *Informatie* - weergeven van track-gegevens.
@@ -128,6 +130,6 @@ De volgende functies zijn beschikbaar na het kiezen van een cloud-track:
 
 ## Gerelateerde artikelen {#related-articles}
 
-- [Manage Tracks](../personal/tracks/manage-tracks.md)
+- [Tracks beheren](../personal/tracks/manage-tracks.md)
 - [Tracks-analysator](../web/web-tracks-analyzer.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)

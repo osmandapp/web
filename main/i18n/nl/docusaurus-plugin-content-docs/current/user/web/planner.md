@@ -1,5 +1,5 @@
 ---
-source-hash: fe4113db0ceca0de38082d9504ed29de109b51547823235ea2036e5b59e91998
+source-hash: 262c9b3c37c9ae20469d501e59f631d954932ce86abb6ee05d9ff3fad6b73d1e
 sidebar_position: 9
 sidebar_label:  Route Plannen
 title: Route Plannen op de Website
@@ -86,11 +86,26 @@ Wanneer u een route aanmaakt of importeert in Route plannen, opent een verticaal
 
 Klik op de profielbesturing om het dialoogvenster **Profiel wijzigen** te openen. Selecteer het vereiste profiel (bijvoorbeeld Auto, Fiets of Voetganger), kies vervolgens hoe u het wilt toepassen: *Volgende segmenten* past het profiel alleen toe op nieuwe delen die vanaf dit punt worden toegevoegd, terwijl *Alle segmenten* de gehele route herberekent met het geselecteerde profiel.
 
-Vanuit het trackpaneel kunt u ook de track **Verwijderen** uit uw lokale lijst.
+Vanuit het trackpaneel kunt u ook de track **Verwijderen** uit uw lokale lijst. Gebruik **Ongedaan maken** om de laatste wijziging aan de track te annuleren, zoals het toevoegen van punten, het wissen van punten of waypoints, bijsnijden of splitsen, en **Opnieuw uitvoeren** om deze te herhalen. Het Overzichtspaneel toont de waarden van de vorige stap. Gebruik na *Ongedaan maken* of *Opnieuw uitvoeren* opnieuw *Hoogte (Satelliet) → herberekenen* om de satelliethoogtegegevens bij te werken.
 
 In het [Overzichtspaneel](#overview-panel) kunt u **Opslaan in cloud** om de route voor later gebruik te bewaren en het **Downloaden** als GPX-bestand.
 
 ![OsmAnd Web Track beheren](@site/static/img/web/manage_track_2_new.png) ![OsmAnd Web Track beheren](@site/static/img/web/change_profile.png)
+
+
+### Trackpunten bewerken {#edit-track-points}
+
+Om één punt te bewerken, klikt u er met de rechtermuisknop op de kaart op. Het menu toont alleen de acties die voor dit punt beschikbaar zijn:
+
+- **Verwijder punt** — verwijdert het punt uit de track.
+- **Alles wegknippen voor dit punt / Alles wegknippen na dit punt** — verwijdert alle punten voor of na het geselecteerde punt.
+- **Hiervoor splitsen / Hierna splitsen** — splitst de track bij het geselecteerde punt in afzonderlijke delen. De verbinding tussen de delen wordt verwijderd.
+- **Hiervoor samenvoegen / Hierna samenvoegen** — verbindt de gesplitste delen weer. Beschikbaar aan de uiteinden van de gesplitste delen.
+- **Profiel hiervoor / Profiel hierna** — opent het dialoogvenster *Profiel wijzigen* voor de segmenten voor of na het punt. *Vorig segment* of *Volgende segment* wijzigt alleen het dichtstbijzijnde segment, terwijl *Alle voorgaande segmenten* of *Alle volgende segmenten* elk segment aan die kant van het punt wijzigt.
+
+Wanneer u met een routeringsprofiel een punt toevoegt aan een geïmporteerde opgenomen track, verschijnt het dialoogvenster *Segment met routering toevoegen*. Na uw bevestiging worden de opgenomen punten één segment, waarvan de geometrie niet kan worden bewerkt. *Splitsen* en *Profiel hiervoor / Profiel hierna* zijn niet beschikbaar voor dit segment.
+
+![OsmAnd Web Trackpunten bewerken](@site/static/img/web/edit_track_points.webp)
 
 
 ## Trackdetails Panelen {#track-details-panels}

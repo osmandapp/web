@@ -23,7 +23,7 @@ Dit artikel behandelt problemen met de opname van GPX-tracks die al lange tijd w
 
 - Let op dat de nieuwe bewoordingen van Android misleidend kunnen zijn:
 
-  - **Toestaan bij gebruik van de app** betekent dat de app continu locatiegegevens kan ontvangen zolang deze op het scherm wordt weergegeven of een zichtbare melding heeft in de *Android*-notificatiebalk, zoals OsmAnd heeft tijdens navigatie of het opnemen van een trip. (Technisch gezien wordt dit de *voorgrondmodus* genoemd).
+  - **Toestaan bij gebruik van de app** betekent dat de app continu locatiegegevens kan ontvangen zolang deze op het scherm wordt weergegeven of een zichtbare melding heeft in de *Android*-notificatiebalk, zoals OsmAnd heeft tijdens navigatie of het opnemen van een rit. (Technisch gezien wordt dit de *voorgrondmodus* genoemd).
 
   - **Altijd toestaan**, daarentegen, betekent dat de app in principe uw locatie 'ongemerkt' kan verkrijgen zonder dat een van deze voorwaarden van toepassing is. Maar *Android* beperkt de frequentie van locatietoegang in deze (*achtergrond*) modus tot ongeveer eens per uur, wat zeker niet de juiste modus is voor een navigatie-app.
 
@@ -45,14 +45,14 @@ Maatregelen om dit te verminderen:
   - Punten met slechte precisie (GPS 'hdop').
   - Punten die dichterbij zijn dan een drempelwaarde in meters.
 
-- **Google Services API of Android API**. U kunt verder wijzigen hoe OsmAnd locatiegegevens ontvangt op Android-apparaten. In [OsmAnd Settings → Location Source](../personal/global-settings.md#location-source) kunt u kiezen tussen **Google Play Services** en **Android API**, in veel gevallen helpt het overschakelen naar **Android API** om de opgenomen tracks te verbeteren en ze minder ruisig te maken.
+- **Google Services API of Android API**. U kunt verder wijzigen hoe OsmAnd locatiegegevens ontvangt op Android-apparaten. In [OsmAnd-instellingen → Locatiebron](../personal/global-settings.md#location-source) kunt u kiezen tussen **Google Play Services** en **Android API**, in veel gevallen helpt het overschakelen naar **Android API** om de opgenomen tracks te verbeteren en ze minder ruisig te maken.
 
 
 ## Opgenomen tracks hebben hiaten {#recorded-tracks-have-gaps}
 
 ### OsmAnd configureren voor trackopname {#configuring-osmand-for-track-recording}
 
-- **Voorkom zelfstandig loggen**. Zorg ervoor dat de instelling *Voorkom zelfstandig loggen* onder Plugins/Trip Recording is gedeactiveerd, zodat OsmAnd tracks kan opnemen met het scherm uit.
+- **Voorkom zelfstandig loggen**. Zorg ervoor dat de instelling *Voorkom zelfstandig loggen* onder Plugins/Tripopname is gedeactiveerd, zodat OsmAnd tracks kan opnemen met het scherm uit.
 - **Update OsmAnd**. Android-versies gebruiken verschillende strategieën om het stroomverbruik te verminderen door [applicaties die op de achtergrond draaien te beëindigen](https://dontkillmyapp.com/). Versie 3.9 of hoger gebruikt een Voorgrondservice, zichtbaar in de notificatiebalk, [om de app op de achtergrond te laten draaien](https://dontkillmyapp.com/) op de meeste Android-versies. Dit is met name effectief op Android 8+ ([Issue #5255](https://github.com/osmandapp/Osmand/issues/5255), [Issue #5587](https://github.com/osmandapp/Osmand/issues/5587)).
 
 ### Android optimaliseren voor trackopname {#optimizing-android-for-track-recording}
@@ -110,7 +110,7 @@ Google Play heeft zijn beleid gewijzigd en om hieraan te voldoen, is OsmAnd vana
 
 Na deze wijziging lijkt er een probleem te zijn met de hoogte-opname: blijkbaar interpoleert Google Play Services de hoogtemeting zeer agressief, zie [GitHub issue #10864](https://github.com/osmandapp/OsmAnd/issues/10864). Dit probleem treft Android 10, mogelijk niet Android 11. Het [probleem](https://issuetracker.google.com/issues/180218747) is al gemeld op de website van Google en zal waarschijnlijk op 09-03-2021 worden opgelost.  
 
-Als tijdelijke oplossing kunt u in [*OsmAnd Settings → Location Source*](../personal/global-settings.md#location-source) de locatiebron overschakelen van **Google Play Services** naar **Android API**.
+Als tijdelijke oplossing kunt u in [*OsmAnd-instellingen → Locatiebron*](../personal/global-settings.md#location-source) de locatiebron overschakelen van **Google Play Services** naar **Android API**.
 
 
 ## OsmAnd 3.9: GPS Wake-up nu vervangen door continue voorgrondservice (2020/12) {#osmand-39-gps-wake-up-now-replaced-by-continuous-foreground-service-202012}

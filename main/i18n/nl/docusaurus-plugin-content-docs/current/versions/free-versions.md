@@ -1,5 +1,5 @@
 ---
-source-hash: cd041547a7f80045d462bbc7c5a375476089c6105d35475b185588517c4f7162
+source-hash: c606018725eb2cb8492e31cbe6759f997b7fc8e5917f570de5823c64da72feee
 sidebar_position: 2
 ---
 
@@ -19,6 +19,25 @@ Je kunt de nieuwste versie van OsmAnd gratis downloaden via de vermelde appstore
 Directe links naar gratis OsmAnd-versies.
 
 ## Versie 5 {#version-5}
+
+### Versie 5.5 {#version-55}
+
+Releasedatum 11/2026:
+
+- Gratis versie: alle kaarten van één regio.
+- Android Auto: gratis voor iedereen, vorige route en recente bestemmingen op het dashboard, automatisch Vrij rijden, Google Assistant en Gemini, afritten van rotondes op het autoscherm en een eigen kaartmodus.
+- Ruimtelijk zoeken standaard ingeschakeld: zoeken rond een plaats, betere rangschikking, synoniemen en voorgestelde correcties.
+- Zonneschaduwen voor 3D-gebouwen en terrein.
+- Panoramax-plugin: straatbeelden op de kaart.
+- Mediabibliotheek: alle foto's, video's en audionotities op één plek.
+- Gestreepte en gestippelde tracklijnen.
+- Instellingen voor reissnelheid voor routeberekening en aankomsttijd.
+- Snelle actie om tracks te tonen of te verbergen.
+- Labels van hoogtelijnen zijn bergopwaarts gericht.
+- Tussenbestemmingen in de routedetails.
+- Ondersteuning voor BLE-vermogensmeters.
+
+<DownloadRelease blog="osmand-android-5-5-released" release="net.osmand-5.5.4-5504.apk" />
 
 ### Versie 5.4 {#version-54}
 
@@ -113,7 +132,7 @@ Releasedatum 04/2025:
 Releasedatum 11/2024:
 
 - Een full-screen galerijviewer voor Wikimedia-afbeeldingen toegevoegd.
-- Een nieuwe plug-in "Voertuigstatistieken" geïntroduceerd om voertuigprestaties te monitoren met behulp van het OBD-II-protocol.
+- Een nieuwe plug-in "Voertuigdiagnostiek" geïntroduceerd om voertuigprestaties te monitoren met behulp van het OBD-II-protocol.
 - De mogelijkheid toegevoegd om activiteiten aan tracks toe te wijzen en deze dienovereenkomstig te filteren.
 - Nieuwe snelle acties geïmplementeerd voor het opnemen van ritten en het vergrendelen van het touchscreen.
 - Aanpasbare weergave van kaartknoppen en een nauwkeurig raster geïntroduceerd.
@@ -394,7 +413,7 @@ Releasedatum: 11/2019
 
 Releasedatum: 07/2019
 
-- Applicatieprofielen: maak een aangepast profiel voor uw eigen behoeften, met een aangepast pictogram en kleur
+- Applicatieprofielen: maak een aangepast profiel voor je eigen behoeften, met een aangepast pictogram en kleur
 - Instellingen toevoegen voor standaard en min/max snelheid voor profielen
 - Een widget toegevoegd voor de huidige coördinaten
 - Opties toegevoegd om het kompas en een radiusliniaal op de kaart weer te geven
@@ -548,7 +567,7 @@ Releasedatum: 11/2016
 Releasedatum: 08/2016
   
 - Snel zoeken. Alle soorten zoekopdrachten in één zoekveld
-- Integratie met auto-audiosysteem. Gebruik het audiosysteem van uw auto voor stemnavigatie
+- Integratie met auto-audiosysteem. Gebruik het audiosysteem van je auto voor stemnavigatie
 - Betere informatie over openbaar vervoer. Bekijk volledige openbaarvervoerroutes gekoppeld aan haltes
 - Andere verbeteringen. Betere stembegeleiding, nieuwe rijstrookaanduiding en opslagfixes
 
@@ -629,7 +648,7 @@ Navigatie:
 - Wegen als onbegaanbaar markeren (per sessie)
 - Ondersteuning van rijstroken
 - Berekening van langere routes, nu tot 500 km
-- Spraakmelding toegevoegd voor wanneer u terugkeert op de route
+- Spraakmelding toegevoegd voor wanneer je terugkeert op de route
 - Navigatie houdt rekening met verkeerslichten
 - Verkeerswaarschuwingen kunnen nu per type worden aangekondigd, zoals stopborden of verkeersdrempels (alleen TTS-stemmen).
 

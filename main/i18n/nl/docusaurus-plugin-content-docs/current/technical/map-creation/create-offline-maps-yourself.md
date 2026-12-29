@@ -168,7 +168,7 @@ Om _tif/pdf_ naar _mbtiles_ te converteren, voert u uit (vervang _tif/pdf_ en _m
 
 &nbsp;<i>gdaladdo -r nearest map_1.mbtiles</i>&nbsp;
 
-Het eerste commando laat _GDAL_ de maximale zoom bepalen die het kan genereren op basis van de afbeeldingsresolutie. En converteert _tif/pdf_-bestand naar _mbtiles_ met de opgegeven DPI. Voel je vrij om met deze instelling te experimenteren, maar wees voorzichtig, want hoge DPI-waarden zullen het conversieproces erg lang maken en de resulterende bestandsgrootte erg groot.
+Het eerste commando laat _GDAL_ de maximale zoom bepalen die het kan genereren op basis van de afbeeldingsresolutie. En converteert _tif/pdf_-bestand naar _mbtiles_ met de opgegeven DPI. U kunt gerust met deze instelling experimenteren, maar wees voorzichtig, want hoge DPI-waarden zullen het conversieproces erg lang maken en de resulterende bestandsgrootte erg groot.
 
 Het tweede commando laat _GDAL_ de lagere zoomniveaus bepalen en genereren op basis van het reeds bestaande maximale zoomniveau. Het is niet ongebruikelijk dat deze twee commando's enige tijd in beslag nemen.
 

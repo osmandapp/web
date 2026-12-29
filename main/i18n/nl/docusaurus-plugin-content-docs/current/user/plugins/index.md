@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title:  Plugins
 ---
@@ -36,7 +36,7 @@ Om toegang te krijgen tot de functionaliteit van een plugin, moet deze eerst wor
 
 Ga naar: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Inschakelen*
 
-![Plugins inschakelen Android](@site/static/img/settings/plugins_enable_android.png) ![Plugin-voorbeeld Android](@site/static/img/settings/plugin_example_android.png)
+![Plugins inschakelen Android](@site/static/img/settings/plugins_enable_android.webp) ![Plugin-voorbeeld Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -78,12 +78,13 @@ OsmAnd Plugins kunnen deze functiegroepen uitbreiden: **Lagen**, **Widgets**, **
 | [Weer](../plugins/weather.md) | [Kaartlaag](../plugins/weather.md#display-weather-on-the-map), [Widget](../plugins/weather#weather-widgets), [Scherm](../plugins/weather.md#weather-forecast-screen) |
 | [Nautische kaartweergave](#nautical-map-view) | [Kaartstijl](../plugins/nautical-charts.md#nautical-map-style), [Profiel](../plugins/nautical-charts.md#nautical-profile)  |
 | [Skikaartweergave](#ski-map-view) | [Kaartstijl](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Profiel](../plugins/ski-maps.md#skiing-profile) |
-|[Audio-/videonotities](#audiovideo-notes) 🤖  | [Kaartlaag](../plugins/audio-video-notes.md#show-all-on-the-map), [Contextmenu](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
+|[Media](#media) 🤖  | [Kaartlaag](../plugins/audio-video-notes.md#show-all-on-the-map), [Contextmenu](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
 |[Parkeerpositie](#parking-position) | [Contextmenu](../plugins/parking.md#set-a-spot), [Widget](../plugins/parking.md#parking-widget) |
 |[OpenStreetMap bewerken](#openstreetmap-editing)| [Kaartlaag](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Kaartlaag](../plugins/mapillary.md#map-layer), [Contextmenu](../plugins/mapillary.md#map-context-menu) , [Widget](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Kaartlaag](../plugins/panoramax.md#map-layer) |
 |[Externe sensoren](#external-sensors) | [Widget](../plugins/external-sensors.md#widgets) |
-|[Voertuigstatistieken](#vehicle-metrics)  | [Aangepaste instellingen](../plugins/vehicle-metrics#scanner-settings), [Widget](../plugins/vehicle-metrics#widgets) |
+|[Voertuigdiagnostiek](#vehicle-metrics)  | [Aangepaste instellingen](../plugins/vehicle-metrics#scanner-settings), [Widget](../plugins/vehicle-metrics#widgets) |
 |[Astronomie](#astronomy)  | [Scherm](../plugins/astronomy.md#star-map-screen), [Contextmenu](../plugins/astronomy.md#context-menu) |
 |[Toegankelijkheid](#accessibility) 🤖  | [Aangepaste instellingen](../plugins/accessibility.md#plugin-settings) |
 |[OsmAnd ontwikkeling](#osmand-development) | [Aangepaste instellingen](../plugins/development.md#plugin-settings) |
@@ -106,7 +107,7 @@ De meeste plugins bieden specifieke profiel- of algemene instellingen, die toega
 
 <TabItem value="android" label="Android">
 
-![Instellingen plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Instellingen plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Instellingen plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Instellingen plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -126,7 +127,7 @@ De volgende plugins bieden hun eigen instellingen:
 |:------------|:-------|
 | [Ritregistratie](#trip-recording) | Configureer de ritregistratie [bedrijfsmodi](../plugins/trip-recording.md#required-setup-parameters) |
 | [Weer](#weather) | Configureer meeteenheden voor het weergeven van weersgebeurtenissen |
-|[Audio-/videonotities](#audiovideo-notes) 🤖  | Selecteer [videoformaat, hoe lang op te slaan, etc.](../plugins/audio-video-notes.md#plugin-settings) |
+|[Media](#media) 🤖  | Selecteer [videoformaat, hoe lang op te slaan, etc.](../plugins/audio-video-notes.md#plugin-settings) |
 |[OpenStreetMap bewerken](#openstreetmap-editing)| Specificeer gebruikers[login](../plugins/osm-editing.md#settings)  |
 |  [Externe sensoren](#external-sensors) 🤖  | Verbind met extern apparaat [Instellingen](../plugins/external-sensors.md#required-setup-parameters) |
 |  [Toegankelijkheid](#accessibility) 🤖  | [Instellingen](../plugins/accessibility.md#plugin-settings) stellen u in staat om Toegankelijkheid [Android-functies](https://www.android.com/accessibility/) binnen OsmAnd te gebruiken. |
@@ -170,9 +171,9 @@ Nautische kaartweergave biedt een gedetailleerde grafische weergave van oceanen,
 
 Skikaartweergave toont winterkleuren en pistes voor afdalingen of langlaufen, evenals kabelbanen, stoeltjesliften, faciliteiten en diensten in de buurt, wat handig is voor het navigeren naar bestemmingen zoals recreatiegebieden, skigebieden en terreinparken.
 
-### [Audio-/videonotities](./audio-video-notes.md) {#audiovideo-notes}
+### [Media](./audio-video-notes.md) {#media}
 
-Maak audio-/videonotities voor toekomstig gebruik, bijvoorbeeld om een gebeurtenis, scène of interactie te onthouden. Gemaakte audio-/videonotities zijn beschikbaar via *Mijn plaatsen* en op de kaart als een individuele laag van door de gebruiker gemaakte verhalen en gedachten die aan een geolocatie zijn gekoppeld. Alleen voor Android.  
+Maak audio-, video- en fotonotities om later te raadplegen, bijvoorbeeld om een gebeurtenis, tafereel of ontmoeting te onthouden. Gemaakte notities zijn beschikbaar op het [tabblad Media](../personal/myplaces.md#media) in *Mijn Plaatsen* en op de kaart als een aparte laag met door de gebruiker gemaakte verhalen en gedachten die aan een geografische locatie zijn gekoppeld. Alleen voor Android.  
 
 ### [Parkeerpositie](./parking.md) {#parking-position}
 
@@ -186,11 +187,15 @@ De OpenStreetMap bewerkingsplugin stelt u in staat bij te dragen aan OpenStreetM
 
 Bekijk straatbeelden van uw routes of interessante plaatsen, geleverd door [Mapillary](https://www.mapillary.com/) (een internetverbinding is vereist).  
 
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Verken straatbeelden van [Panoramax](https://panoramax.xyz/), een gefedereerd platform voor beeldmateriaal met een open licentie, en zie waar al foto's zijn gemaakt (een internetverbinding is vereist).  
+
 ### [Externe sensoren](./external-sensors.md) {#external-sensors}
 
 Verbind externe sensoren om hun gegevens in OsmAnd weer te geven en de informatie op te slaan in ritregistraties.  
 
-### [Voertuigstatistieken](./vehicle-metrics.md) {#vehicle-metrics}
+### [Voertuigdiagnostiek](./vehicle-metrics.md) {#vehicle-metrics}
 
 Verbind een OBD-II-scanner om voertuiggegevens in OsmAnd weer te geven en de informatie op te slaan in ritregistraties.  
 

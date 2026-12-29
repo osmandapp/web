@@ -1,5 +1,5 @@
 ---
-source-hash: 1e4aec6f72946e16539e16387ad515a3f9a679af93b952962603672526fc606e
+source-hash: 89b0308bdd98cc705da7d02015eb2f5c89e762c0c7d022da2740f234bb12eb33
 sidebar_position: 1
 title:  Toegankelijkheid
 ---
@@ -14,16 +14,16 @@ import Translate from '@site/src/components/Translate.js';
 import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
-:::caution Note
+:::caution Opmerking
 De Toegankelijkheidsplugin is alleen beschikbaar op de **Android-versie** van OsmAnd. De [iOS-versie](#how-to-use-ios) maakt gebruik van de standaard toegankelijkheidsinstellingen van het systeem.
 :::
 
-## Overview {#overview}
+## Overzicht {#overview}
 
 Toegankelijkheid verbetert de bruikbaarheid voor blinde en visueel beperkte gebruikers door integratie met [Android Toegankelijkheid](https://www.android.com/accessibility/) tools. De plugin biedt **tekst-naar-spraak, gebarenbediening, automatische aankondigingen** en **haptische feedback** om navigatie toegankelijker te maken. Op iOS maakt OsmAnd gebruik van de ingebouwde toegankelijkheidsfuncties van Apple, zoals VoiceOver.
 
 
-### How To Use (Android) {#how-to-use-android}
+### Gebruik (Android) {#how-to-use-android}
 
 ![Toegankelijkheid](@site/static/img/plugins/Accessibility/access_turned_off.png)
 
@@ -62,7 +62,7 @@ Toegankelijkheid verbetert de bruikbaarheid voor blinde en visueel beperkte gebr
 | **Dubbel tikken** | *Niet beschikbaar in Toegankelijkheidsmodus* | *Niet ondersteund* |
 
 
-### How To Use (iOS) {#how-to-use-ios}
+### Gebruik (iOS) {#how-to-use-ios}
 
 De iOS-versie van OsmAnd maakt gebruik van de **ingebouwde toegankelijkheidstools** van het systeem.
 
@@ -72,6 +72,7 @@ De iOS-versie van OsmAnd maakt gebruik van de **ingebouwde toegankelijkheidstool
 
 2. **Ondersteunde functies**:
    - **Ondersteuning voor schermlezers** voor kaartinteracties.
+   - **Kleurenpaletten**. VoiceOver leest de kleurnaam, de transparantie (als de kleur halftransparant is) en of de kleur geselecteerd is voor. De optie *<Translate ios="true" ids="shared_string_duplicate_color"/>* is voor elke kleur beschikbaar als VoiceOver-actie. Voor aangepaste kleuren zijn ook de opties *<Translate ios="true" ids="shared_string_edit_color"/>* en *<Translate ios="true" ids="shared_string_delete_color"/>* beschikbaar.
    - **Aanpasbare gebaren** via iOS-instellingen.
    - Alle standaard [OsmAnd-gebaren](../map/interact-with-map.md#gestures) zijn beschikbaar.
 
@@ -80,7 +81,7 @@ De iOS-versie van OsmAnd maakt gebruik van de **ingebouwde toegankelijkheidstool
    - Verken VoiceOver-gebaren voor de iPhone [hier](https://support.apple.com/en-gb/guide/iphone/iph3e2e2281/ios).
 
 
-## Required Setup Parameters {#required-setup-parameters}
+## Vereiste instellingsparameters {#required-setup-parameters}
 
 Om de toegankelijkheidsfuncties van het apparaat in OsmAnd te activeren, moet u de volgende instellingen maken:
 
@@ -89,7 +90,7 @@ Om de toegankelijkheidsfuncties van het apparaat in OsmAnd te activeren, moet u 
 3. Configureer de [instellingen](#plugin-settings) van de Toegankelijkheidsplugin.
 
 
-## Autoannounce {#autoannounce}
+## Automatische aankondiging {#autoannounce}
 
 Om in te schakelen:  
 *Mijn locatie* (Lang tikken) → *Toon details* → *Start/Stop automatische aankondiging*
@@ -98,7 +99,7 @@ Om in te schakelen:
 - Stel de **Periode voor automatische aankondiging** in (bijv. *10 seconden*) om de frequentie van de aankondigingen te regelen.
 - Met **TalkBack** ingeschakeld worden deze meldingen hardop voorgelezen. Als **TalkBack** niet is ingeschakeld in de systeeminstellingen van het apparaat, zal OsmAnd geen *spraakmeldingen* bieden en alleen *tekstmeldingen* op het scherm weergeven.  
 
-### Smart Autoannounce {#smart-autoannounce}
+### Slimme automatische aankondiging {#smart-autoannounce}
 
 Om in te schakelen:  
 *Plugins* → *Toegankelijkheid* → *Instellingen* → *Slimme automatische aankondiging*
@@ -110,7 +111,7 @@ Wanneer Slimme automatische aankondiging is ingeschakeld, worden aankondigingen 
 **Opmerking:** Alleen de Periode voor automatische aankondiging kan worden aangepast. De trigger voor 'sectorverandering' is niet configureerbaar in de app-instellingen.  
 
 
-## Plugin Settings {#plugin-settings}
+## Plugin-instellingen {#plugin-settings}
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_accessibility,shared_string_settings"/>*
 
@@ -136,7 +137,7 @@ De Toegankelijkheidsplugin biedt verschillende instellingen om navigatie en inte
 - **Haptische feedback** - Ideaal voor omgevingen met weinig zicht of wanneer audio-aanwijzingen onpraktisch zijn.
 
 
-### Direction Style {#direction-style}
+### Richtingsstijl {#direction-style}
 
 De instelling **Richtingsstijl** definieert hoe navigatie-instructies worden gepresenteerd:
 
@@ -148,11 +149,11 @@ Deze functie is ontworpen om het ruimtelijk bewustzijn te verbeteren, vooral voo
 Om in te schakelen:
 *Menu* → *Plugins* → *Toegankelijkheid* → *Instellingen* → *Richtingsstijl* → kies **Zijdelings** of **Kloksgewijs**.
 
-:::info note
+:::info Opmerking
 Richtingsstijl is een onafhankelijke optie. Het is niet gekoppeld aan Slimme automatische aankondiging en werkt ongeacht of Slimme automatische aankondiging is ingeschakeld.
 :::
 
-## Related Articles {#related-articles}
+## Gerelateerde artikelen {#related-articles}
 
 - [Interactie met de kaart](../../user/map/interact-with-map.md)
 - [Algemene instellingen](../../user/personal/global-settings.md)
