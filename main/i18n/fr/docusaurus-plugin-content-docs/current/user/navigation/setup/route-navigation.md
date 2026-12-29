@@ -1,5 +1,5 @@
 ---
-source-hash: a0e664d9019f9bb0ffdaf6b9ff9e93af1d9adfce16dee1876bc0696803ea64e7
+source-hash: 29ca47c0ccbaec7eec527d0e7bf1352685a825a985d82026501a94b92bfb66d2
 sidebar_position: 1
 title:  Préparation de l'itinéraire
 ---
@@ -477,6 +477,8 @@ Allez à : *<Translate android="true" ids="shared_string_navigation,shared_strin
 </Tabs>
 
 Pour construire un itinéraire, toutes les **cartes nécessaires** doivent être téléchargées et avoir la même date de publication. Sur Android, si les cartes requises ont des dates de publication différentes, OsmAnd peut passer au routage standard lorsque la [méthode de calcul d'itinéraire](../routing/car-based-routing.md#route-parameters---car) est définie sur Auto.
+
+Si un itinéraire rapide est tout de même construit à partir de telles cartes, il peut être incomplet et se terminer avant la destination. Dans ce cas, OsmAnd pour Android affiche un message avec les noms des cartes à mettre à jour. Mettez-les à jour dans *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*, puis construisez à nouveau l'itinéraire.
 
 Veuillez noter que dans certaines situations, le message de cartes manquantes peut être caché dans le menu de préparation de l'itinéraire. Si vous tirez le menu de navigation vers le haut, vous verrez les raisons possibles pour lesquelles votre itinéraire n'a pas pu être calculé.
 

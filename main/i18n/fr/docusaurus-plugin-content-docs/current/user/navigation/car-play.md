@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -47,6 +47,8 @@ Lorsque votre appareil est connecté à *CarPlay*, la carte sur l'écran de l'ap
 
 - [Ma position](../widgets/map-buttons.md#my-position-and-zoom). Déplace la partie visible de la carte pour que votre position actuelle soit au centre de l'écran.
 - [Zoom](../widgets/map-buttons.md#my-position-and-zoom). Permet de zoomer en avant et en arrière sur la partie visible de la carte.
+
+Pour que la carte reste fluide et réactive pendant les longs trajets, OsmAnd limite automatiquement la fréquence d'images de la carte dans *CarPlay* à 20 FPS (15 FPS sur les écrans de véhicule dont la fréquence de rafraîchissement est de 30 Hz). Cela s'applique également au [Tableau de bord multifonction](#multifunction-dashboard).
 
 
 ## Paramètres de configuration requis {#required-setup-parameters}
@@ -148,13 +150,15 @@ Pour construire un itinéraire vers un *POI* dans *CarPlay*, suivez ces étapes�
 
 ### Favoris {#favorites}
 
-![Écran CarPlay](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![Écran CarPlay](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 Les **Favoris** sont l'une des fonctionnalités d'OsmAnd qui vous permettent de prendre une sorte de notes sur la carte.
 
 - En utilisant **CarPlay**, vous ne pouvez pas ajouter ou modifier des *Favoris*, seulement utiliser ceux qui existent déjà.
 - La liste des [Favoris](../personal/favorites.md#manage-favorites) se trouve dans l'application OsmAnd *Menu → Mes lieux → Favoris*.
 - Si vous souhaitez les utiliser pour la navigation, configurez tout ce dont vous avez besoin avant de connecter l'appareil à votre système multimédia de véhicule.  
+
+La liste *Favoris* dans *CarPlay* commence par le point [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal), s'il est défini. Appuyez dessus pour créer un itinéraire vers le domicile en une seule étape. En dessous se trouvent le dossier [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified), le dossier *<Translate ios="true" ids="personal_category_name"/>*, puis tous les autres dossiers par ordre alphabétique.
 
 
 ### Marqueurs sur la carte {#map-markers}

@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -53,6 +53,7 @@ Cette section décrit comment OsmAnd affiche les traces sur la carte et les opti
 |:----------------------------------------|:---------|
 | `<color>` | - Définit la couleur de la ligne de la trace sur la carte. <br/> - *Chaîne :* Code couleur HEX `#RRGGBB` ou `#AARRGGBB` |
 | `<width>` | - Spécifie la largeur de la ligne de la trace. <br/> - *Chaîne :* `“thin”`, `“medium"`, `“bold”` (défini par l'attribut `“currentTrackWidth”`), ou un entier (1-24) |
+| `<line_style>`                            | - Définit le style de la ligne de la trace (Android uniquement). <br/> - *Chaîne :* `"solid"` (par défaut), `"dashed"`, `"dotted"` |
 | `<show_arrows>` | - Active ou désactive les flèches de direction le long de la trace. <br/> - *Booléen :* `"true"` / `"false"` |
 | `<show_start_finish>` | - Affiche ou masque les marqueurs de début et de fin de la trace. <br/> - *Booléen :* `"true"` / `"false"` |
 | `<split_type>` | - Spécifie le type de segmentation pour la trace. <br/> - *Chaîne :* `"no_split"`, `"distance"`, `"time"` |
@@ -302,16 +303,16 @@ La fonction [**Planifier un itinéraire**](../../user/plan-route/create-route.md
 ```xml
 <trk>
   <trkseg>
-    // Liste des points du segment. L'ordre des points correspond à l'ordre et à la longueur des segments de l'itinéraire (<route><segment length="x" ... />).
-    // La valeur de l'attribut "length" correspond au nombre de points dans ce segment de l'itinéraire.
+    // List of segment points. The order of the points corresponds to the order and length of the route segments (<route><segment length="x" ... />).
+    // The value of the "length" attribute corresponds to the number of points in this segment of the route.
     <trkpt ... ></trkpt>
     <extensions>
-      // Liste des segments de l'itinéraire
+      // List of route segments
       <route>
         <segment ... />
       </route>
-      // Propriétés des segments inclus dans l'itinéraire.
-      // Ces données sont extraites des cartes hors ligne lors de la construction initiale d'un itinéraire.
+      // Properties of segments included in the route.
+      // This data is taken from offline maps during the initial construction of a route.
       <types>
         <type ... />
       </types>
@@ -319,16 +320,16 @@ La fonction [**Planifier un itinéraire**](../../user/plan-route/create-route.md
   </trkseg>
 </trk>
 
-// Liste des points intermédiaires de l'itinéraire. S'il y a plusieurs itinéraires, l'ordre de la liste rte correspond à l'ordre des segments de l'itinéraire.
+// List of intermediate route points. If there are multiple routes, the order of the rte list matches the order of the route segments.
 <rte>
   <rtept ... />
-    // Pour les itinéraires construits avec "Planifier un itinéraire", les paramètres des points clés sont enregistrés.
-    // Si rtept n'est pas le premier et le dernier, avant lui (avec le même idx) trkpt aura les mêmes données.
+    // For routes built with the "Plan route", the parameters of key points are saved.
+    // If rtept is not first and last, before it (with the same idx) trkpt will be with the same data.
     <extensions>
-      // Type de profil d'itinéraire pour le segment suivant (voiture, vélo, piéton, etc.).
+      // Route profile type for next segment (car, bicycle, pedestrian, etc.).
       <profile>...</profile>
-      // L'index du point dans le segment gpx qui correspond au premier point de l'itinéraire calculé pour ce segment.
-      // Si rtept n'est pas le premier et le dernier, avant lui (avec le même idx) trkpt aura les mêmes données.
+      // The index of the point in the gpx segment that corresponds to the first point of the calculated route for this segment.
+      // If rtept is not first and last, before it (with the same idx) trkpt will be with the same data.
       <trkpt_idx>...</trkpt_idx>
     </extensions>
   </rtept>

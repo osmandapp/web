@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title:  Configurer l'écran
 ---
@@ -616,6 +616,13 @@ Lorsque **<Translate ios="true" ids="screen_elements"/>** est réglé sur **<Tra
 - **<Translate ios="true" ids="copy_from_portrait_layout"/>** – disponible sur l'onglet Paysage. Copie la liste de widgets du panneau depuis la mise en page Portrait.
 
 Seule la liste de widgets est copiée, et l'opération s'applique au sein du même profil.
+
+Sur iPhone Duo, le paramètre **<Translate ios="true" ids="unfolded_screen"/>** dans *<Translate ios="true" ids="layer_map_appearance"/>* détermine si la mise en page **<Translate ios="true" ids="map_orientation_portrait"/>** ou **<Translate ios="true" ids="map_orientation_landscape"/>** est utilisée lorsque l'appareil est déplié. Le paramètre est enregistré séparément pour chaque profil. Lorsque l'appareil est plié, la mise en page suit l'orientation de l'écran, comme d'habitude.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – la mise en page Portrait est toujours utilisée sur l'écran déplié.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – la mise en page Paysage est utilisée lorsque l'appareil est tenu à la verticale, et la mise en page Portrait lorsqu'il est tenu à l'horizontale.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – la mise en page Portrait est utilisée lorsque l'appareil est tenu à la verticale, et la mise en page Paysage lorsqu'il est tenu à l'horizontale.
+- **<Translate ios="true" ids="shared_string_always"/>** – la mise en page Paysage est toujours utilisée sur l'écran déplié. Cette option est sélectionnée par défaut.
 
 </TabItem>
 

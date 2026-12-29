@@ -1,5 +1,5 @@
 ---
-source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
+source-hash: aa2df187c6dd39cf02f3e15f514a0294bb46ae718ca466032c89d18b0501ab53
 sidebar_position: 9
 title:  Android Auto
 ios: false
@@ -388,7 +388,9 @@ OsmAnd dans *Android Auto* dispose de son propre paramètre de mode carte, disti
 
 ![Loupe de carte Android Auto](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-La *loupe de carte* modifie le grossissement de la carte sur l'écran *Android Auto*. Pour la modifier, allez dans *Android Auto (OsmAnd) → Bouton Paramètres → Loupe de carte*, sélectionnez une valeur, puis appuyez sur *Appliquer*. La valeur actuelle est affichée sous *Loupe de carte* dans la liste des paramètres.  
+La *loupe de carte* modifie le grossissement de la carte sur l'écran *Android Auto*. Pour la modifier, allez dans *Android Auto (OsmAnd) → Bouton Paramètres → Loupe de carte*, sélectionnez une valeur, puis appuyez sur *Appliquer*. Pendant la navigation, la valeur sélectionnée est appliquée immédiatement, et la liste des paramètres s'ouvre de nouveau. La valeur actuelle est affichée sous *Loupe de carte* dans la liste des paramètres. 
+
+Tant que vous n'avez pas modifié la valeur dans *Android Auto*, la carte utilise la valeur de *Loupe de carte* définie dans l'application OsmAnd sur votre appareil. Après avoir appliqué une valeur sur l'écran du véhicule, celle-ci est enregistrée séparément, et les modifications effectuées sur votre appareil ne l'affectent pas.
 
 Pour savoir comment le grossissement affecte l'affichage de la carte, consultez [Loupe de carte](../map/vector-maps.md#map-magnifier).
 

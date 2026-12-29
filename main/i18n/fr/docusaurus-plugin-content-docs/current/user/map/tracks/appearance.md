@@ -1,5 +1,5 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
 title:  Apparence de la trace
 ---
@@ -18,19 +18,19 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Aperçu {#overview}
 
-La fonctionnalité **Apparence de la trace** permet aux utilisateurs de personnaliser l'affichage des traces sur la carte. Cela inclut l'ajustement de la couleur, de la largeur, des indicateurs de direction et d'autres éléments visuels. La personnalisation de l'apparence des traces aide à différencier plusieurs traces, à mettre en évidence des itinéraires spécifiques et à améliorer la lisibilité de la carte.
+La fonctionnalité **Apparence de la trace** permet aux utilisateurs de personnaliser l'affichage des traces sur la carte. Cela inclut l'ajustement de la couleur, de la largeur, du style de ligne (Android uniquement), des indicateurs de direction et d'autres éléments visuels. La personnalisation de l'apparence des traces aide à différencier plusieurs traces, à mettre en évidence des itinéraires spécifiques et à améliorer la lisibilité de la carte.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-![Track Appearance overview Android](@site/static/img/map/track-appear-and-1.png)  ![Track menu Appearance Android](@site/static/img/map/track_appearence_1_andr.png)  
+![Aperçu de l'apparence de la trace Android](@site/static/img/map/track-appear-and-1.png)  ![Menu Apparence de la trace Android](@site/static/img/map/track_appearence_1_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance iOS](@site/static/img/map/track_appearence_1_ios.png) ![Track menu Appearance iOS](@site/static/img/map/track_appearence_2_ios.png)  
+![Menu Apparence de la trace iOS](@site/static/img/map/track_appearence_1_ios.png) ![Menu Apparence de la trace iOS](@site/static/img/map/track_appearence_2_ios.png)  
 
 </TabItem>
 
@@ -41,7 +41,7 @@ La fonctionnalité **Apparence de la trace** permet aux utilisateurs de personna
 
 Vous pouvez modifier l'apparence de la trace en utilisant l'une des méthodes suivantes :
 
-- **Depuis Mes Lieux**. Ouvrez *Menu → Mes Lieux → Traces*, sélectionnez une trace, appuyez sur l'icône *Apparence* dans le [menu contextuel de la trace](../../map/tracks/track-context-menu.md#overview).
+- **Depuis Mes lieux**. Ouvrez *Menu → Mes lieux → Traces*, sélectionnez une trace, appuyez sur l'icône *Apparence* dans le [menu contextuel de la trace](../../map/tracks/track-context-menu.md#overview).
 - **Depuis la carte**. Appuyez directement sur une trace sur la carte, puis appuyez sur l'icône *Apparence* dans la section *Aperçu*.
 - **Depuis l'enregistrement de la trace**. Modifiez l'apparence de la trace en cours d'enregistrement via le [menu contextuel de l'enregistrement de la trace](../../plugins/trip-recording.md#current-track-recording).  
 - **Depuis le menu Configurer la carte**. Allez à *<Translate android="true" ids="shared_string_menu,configure_map,show_gpx"/> →* **&#8942;** *→ <Translate android="true" ids="change_appearance"/>* pour les traces affichées.
@@ -51,11 +51,11 @@ Vous pouvez modifier l'apparence de la trace en utilisant l'une des méthodes su
 
 ### Couleur {#color}
 
-:::tip purchases
+:::tip Achats
 Certains paramètres ne peuvent être utilisés qu'avec *OsmAnd Pro*. <a href="https://osmand.net/docs/user/purchases/android#free-and-paid-features">Android</a> et <a href="https://osmand.net/docs/user/purchases/ios#free-and-paid-features">iOS</a> Fonctionnalités gratuites et payantes.
 :::
 
-![Appearance](@site/static/img/map/appearance_color_andr.png) ![Coloring Context Menu IOS](@site/static/img/map/colorisation_ios.png)
+![Apparence](@site/static/img/map/appearance_color_andr.png) ![Menu contextuel de coloration iOS](@site/static/img/map/colorisation_ios.png)
 
 Vous pouvez définir la couleur de la trace manuellement ou utiliser la **visualisation des données par couleur** (par exemple, vitesse, altitude, pente). Si une trace manque de certaines données, OsmAnd affiche les sections manquantes en gris.
 
@@ -77,13 +77,13 @@ Pour plus de détails sur la personnalisation de l'apparence de la ligne d'itin�
 
 <TabItem value="android" label="Android"> 
 
-![Color Palettes Editor](@site/static/img/map/gradient_palettes_1.png) ![Color Palettes Editor ](@site/static/img/map/gradient_palettes_2.png) 
+![Éditeur de palettes de couleurs](@site/static/img/map/gradient_palettes_1.png) ![Éditeur de palettes de couleurs ](@site/static/img/map/gradient_palettes_2.png) 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Color Palettes Editor](@site/static/img/map/gradient_palettes_1_ios.png) ![Color Palettes Editor ](@site/static/img/map/gradient_palettes_2_ios.png)  
+![Éditeur de palettes de couleurs](@site/static/img/map/gradient_palettes_1_ios.png) ![Éditeur de palettes de couleurs ](@site/static/img/map/gradient_palettes_2_ios.png)  
 
 </TabItem>
 
@@ -101,7 +101,7 @@ Appuyez sur le bouton + dans l'écran Toutes les couleurs. Deux types de palette
 - **<Translate android="true" ids="gradient_range_type_relative"/>** — les couleurs s'adaptent automatiquement en fonction des valeurs minimales, moyennes et maximales de la trace.
 - **<Translate android="true" ids="gradient_range_type_fixed"/>** — les couleurs sont assignées à des nombres absolus spécifiques (par exemple, 50 km/h). Les valeurs peuvent être modifiées manuellement. Les unités suivent les [paramètres système](../../personal/profiles.md#units--formats). L'échelle de couleurs ne se redimensionne pas automatiquement lors de l'application à différentes traces.
 
-:::info Pro feature
+:::info Fonctionnalité Pro
 La création de palettes personnalisées est une fonctionnalité payante [**OsmAnd Pro**](../../purchases/index.md) <ProFeature />.
 :::
 
@@ -121,13 +121,13 @@ Utilisez l'icône de retour en arrière dans la barre d'application pour annuler
 
 ### Largeur {#width}
 
-![Track menu Appearance Track Thickness Android](@site/static/img/map/track_appearance_menu_track_thickness_android.png)   ![Track Appearance](@site/static/img/map/track_appearance_width_andr.png)  
+![Menu Apparence, épaisseur de la trace Android](@site/static/img/map/track_appearance_menu_track_thickness_android.png)   ![Apparence de la trace](@site/static/img/map/track_appearance_width_andr.png)  
 
 Vous pouvez personnaliser l'apparence de la trace dans plusieurs menus de l'application :
 
 - [*Trace → Apparence*](../../personal/tracks/manage-tracks.md#track-folder).
 - [*Paramètres de navigation → Personnaliser la ligne d'itinéraire*](../../navigation/guidance/navigation-settings.md#customize-route-line).
-- [*Mes Lieux → Onglet Traces → n'importe quel dossier → Apparence par défaut*](../../personal/tracks/manage-tracks.md#track-folder).
+- [*Mes lieux → Onglet Traces → n'importe quel dossier → Apparence par défaut*](../../personal/tracks/manage-tracks.md#track-folder).
 
 Ajustez la largeur de la trace pour améliorer la visibilité sur la carte.
 
@@ -138,18 +138,37 @@ Ajustez la largeur de la trace pour améliorer la visibilité sur la carte.
 - **Largeur basée sur le profil** : Peut être définie via *Paramètres de navigation → [Personnaliser la ligne d'itinéraire](../../navigation/guidance/navigation-settings.md#customize-route-line)*.
 
 
+### Style de ligne {#line-style}
+
+<InfoAndroidOnly />
+
+![Style de ligne dans l'apparence de la trace Android](@site/static/img/map/line_style_map.webp) ![Style de ligne dans l'apparence de la trace Android](@site/static/img/map/line_style_andr.webp)  
+
+Le style de ligne définit la manière dont la ligne de la trace est dessinée sur la carte.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — une ligne continue. Utilisé par défaut.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — une ligne composée de tirets.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — une ligne composée de points.
+
+La longueur des tirets et des points s'adapte à la largeur de trace sélectionnée. Le style de ligne sélectionné est enregistré dans le fichier GPX, de sorte que la trace le conserve après un partage ou une importation.
+
+*<Translate android="true" ids="gpx_line_style"/>* est également disponible lorsque vous [modifiez l'apparence de plusieurs traces](#change-appearance-for-multiple-tracks) et dans *<Translate android="true" ids="default_appearance"/>* du dossier.
+
+**Remarque :** *<Translate android="true" ids="gpx_line_style_dashed"/>* et *<Translate android="true" ids="gpx_line_style_dotted"/>* ne sont disponibles que pour une trace avec une couleur unie et sans visualisation [Trace 3D](#3d-track). Lorsque la trace est colorée selon des données (par exemple, Vitesse, Altitude ou Pente) ou que la Trace 3D est activée, la trace est dessinée avec une ligne continue. Après être revenu à une couleur unie ou avoir désactivé la Trace 3D, le style de ligne sélectionné est de nouveau appliqué. Tant que *<Translate android="true" ids="gpx_line_style_dashed"/>* ou *<Translate android="true" ids="gpx_line_style_dotted"/>* est appliqué, seules les couleurs unies sont disponibles dans la liste *Couleur*.
+
+
 ### Intervalle de division {#split-interval}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Track menu Appearance Split interval Android](@site/static/img/map/split_interval_android.png)  ![Split interval Android](@site/static/img/map/split_interval_2_android.png)
+![Menu Apparence, intervalle de division Android](@site/static/img/map/split_interval_android.png)  ![Intervalle de division Android](@site/static/img/map/split_interval_2_android.png)
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance Split interval](@site/static/img/map/track_appearance_menu_split_interval_android.png)  ![Split interval](@site/static/img/map/track_appearance_menu_split_interval_ios.png)
+![Menu Apparence, intervalle de division](@site/static/img/map/track_appearance_menu_split_interval_android.png)  ![Intervalle de division](@site/static/img/map/track_appearance_menu_split_interval_ios.png)
 
 </TabItem>
 
@@ -160,13 +179,13 @@ Sélectionnez si vous souhaitez diviser la trace en intervalles par **distance**
 
 ### Flèches de direction {#direction-arrows}
 
-![Track menu Appearance direction arrows Android](@site/static/img/map/track_appearance_menu_direction_arrows_android.png)  
+![Menu Apparence, flèches de direction Android](@site/static/img/map/track_appearance_menu_direction_arrows_android.png)  
 
 Ajoute des **marqueurs fléchés** le long de la trace pour indiquer la direction du mouvement.
 
 ### Icônes de départ et d'arrivée {#start-and-finish-icons}
 
-![Track menu Appearance start and finish icons Android](@site/static/img/map/track_appearance_menu_sf_icons_android.png)  
+![Menu Apparence, icônes de départ et d'arrivée Android](@site/static/img/map/track_appearance_menu_sf_icons_android.png)  
 
 Permet de sélectionner si vous souhaitez afficher les **icônes de départ et d'arrivée** pour les segments de trace. Pour les traces avec un grand nombre de segments, ces icônes peuvent être automatiquement désactivées pour améliorer les performances de rendu de la carte. Dans ce cas, vous pouvez les activer manuellement si nécessaire.
 
@@ -189,13 +208,13 @@ La visualisation de trace 3D est une [fonctionnalité payante](../../purchases/i
 
 <TabItem value="android" label="Android">
 
-![Track menu Appearance 3D visualisation](@site/static/img/map/3d_track_appearance_android.png)
+![Menu Apparence, visualisation 3D](@site/static/img/map/3d_track_appearance_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance 3D visualisation](@site/static/img/map/3d_track_appearance_ios.png)
+![Menu Apparence, visualisation 3D](@site/static/img/map/3d_track_appearance_ios.png)
 
 </TabItem>
 
@@ -252,13 +271,13 @@ La fonctionnalité de trace 3D est très bénéfique pour des activités comme l
 
 <TabItem value="android" label="Android">
 
-![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Apparence Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Apparence Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Change Appearance](@site/static/img/map/tracks_change_appear_3_ios_new.png)  ![Change Appearance](@site/static/img/map/tracks_change_appear_default.png)
+![Modifier l'apparence](@site/static/img/map/tracks_change_appear_3_ios_new.png)  ![Modifier l'apparence](@site/static/img/map/tracks_change_appear_default.png)
 
 </TabItem>
 
@@ -266,7 +285,7 @@ La fonctionnalité de trace 3D est très bénéfique pour des activités comme l
 
 L'onglet [Traces](../../personal/tracks/manage-tracks.md) affiche automatiquement toutes les traces jamais enregistrées, créées ou importées. Elles sont organisées par dossier ou affichées sous forme de liste en dessous.  
 
-Modifiez l'apparence de plusieurs traces dans *Mes Lieux → Traces* :
+Modifiez l'apparence de plusieurs traces dans *Mes lieux → Traces* :
 
 - **Modifier l'apparence par défaut** - Permet de configurer les paramètres par défaut qui seront appliqués une fois que la trace est ajoutée au [dossier](../../personal/tracks/manage-tracks.md#track-folder).
 - **Réinitialiser à l'original** - Restaure les paramètres individuels de la trace.
@@ -286,6 +305,9 @@ Options de personnalisation de l'apparence en masse :
 - **Couleur** – Appliquez une [coloration](#color) manuelle ou basée sur les données.
 
 - **Largeur** – Ajustez la [largeur de la ligne de trace](#width) à l'aide de préréglages ou manuellement.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – Définissez le [style de ligne](#line-style) de la trace (Android uniquement).  
+    États : *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Intervalle de division** – [Définissez l'intervalle](#split-interval) pour les marqueurs de distance / temps.  
     États : *Inchangé*, &nbsp;*Original*, &nbsp;*Sélectionner* : *Temps* ou *Distance*.

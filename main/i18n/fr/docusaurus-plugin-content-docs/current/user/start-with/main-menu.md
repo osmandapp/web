@@ -1,5 +1,5 @@
 ---
-source-hash: f1a828f975c96bbfda684d9dc28a964129f8890ae914445426256bb589a6171f
+source-hash: ccab9bdd2bc9b4c60077e206658bdc387e6fab50d6928208a75ca653bceea35a
 sidebar_position: 3
 title:  Menu principal
 ---
@@ -42,7 +42,7 @@ L'icône du [Menu principal](../widgets/map-buttons.md#main-menu) '&#8801;' est 
 ### Fonctionnalités {#features}
 
 - Les [Marqueurs de carte](../personal/markers.md) sont un outil qui permet de marquer un lieu sur la carte.
-- [Mes lieux](../personal/myplaces.md) est un menu qui inclut par défaut les Favoris et les traces et peut en plus inclure des [Notes A/V](../plugins/audio-video-notes.md) et des [Éditions OSM](../plugins/osm-editing.md) (si ces plugins sont activés).
+- [Mes lieux](../personal/myplaces.md) est un menu qui inclut par défaut les Favoris et les traces et peut en plus inclure des [Médias](../plugins/audio-video-notes.md) et des [Éditions OSM](../plugins/osm-editing.md) (si ces plugins sont activés).
 - La [Recherche](../search/index.md) (Android) est un outil qui vous permet de trouver le lieu ou l'objet qui existe sur la carte.
 - Le bouton [Itinéraire](../widgets/map-buttons.md#navigation) permet de créer un itinéraire et de démarrer la navigation.
 - [Configurer la carte](../map/configure-map-menu.md) est un menu qui permet de configurer l'affichage de la carte.

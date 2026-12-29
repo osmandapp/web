@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title:  Cartes et ressources
 ---
@@ -127,7 +127,7 @@ L'onglet **Télécharger** vous permet de télécharger divers types de cartes d
 ***L'onglet Téléchargements se compose de groupes de cartes :***
 
 - **Infos mémoire appareil**. Visualisez la quantité d'espace occupé et libre sur votre appareil.
-- **Compteur de cartes** (***Version gratuite***). Affiche le nombre de cartes qu'il vous reste à télécharger.
+- **Bannière <Translate android="true" ids="free_version_title"/>** (*version gratuite uniquement*). Affiche votre région gratuite et le bouton *<Translate android="true" ids="get_unlimited_downloads"/>*. [En savoir plus](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Cartes supplémentaires](#extra-maps). Affiche les données cartographiques pour le [paquetage personnalisé](../plugins/custom.md).
 - **Régions**. Liste par continent et région du monde : *Afrique, Antarctique, Asie, Australie et Océanie, Amérique centrale, Europe, Amérique du Nord, Russie et Amérique du Sud.*
 - [Cartes du monde](#world-maps). Une liste de cartes du monde entier : *Correction d'altitude mondiale (Android uniquement)*, *Carte générale du monde*, *Carte météo mondiale*
@@ -136,7 +136,7 @@ L'onglet **Télécharger** vous permet de télécharger divers types de cartes d
 - **Autres cartes**. Cartes qui ne peuvent pas être assignées à la hiérarchie de cartes actuelle car elles ne sont pas prises en charge ou seront disponibles dans les versions futures.
 - [Instructions vocales](../navigation/guidance/voice-navigation.md) (*Android uniquement*). Paquets de voix pour les instructions de navigation vocale.
 - [Polices de carte](../map/vector-maps.md#map-fonts-android) (*Android uniquement*). Fichiers de polices supplémentaires pour afficher du texte sur la carte.
-- **Rechercher une ville ou une région** (*Android uniquement*). Un outil de recherche rapide en haut de l'onglet des téléchargements (icône de loupe) pour trouver la ville ou la région souhaitée.
+- **Rechercher une ville ou une région**. Un outil de recherche rapide dans l'onglet des téléchargements pour trouver la ville ou la région souhaitée.
 
 ### Cartes du monde {#world-maps}
 

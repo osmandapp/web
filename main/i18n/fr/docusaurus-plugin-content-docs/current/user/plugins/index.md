@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title:  Greffons
 ---
@@ -36,7 +36,7 @@ Pour accéder aux fonctionnalités d'un greffon, il doit d'abord être [activé]
 
 Allez à : *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Activer*
 
-![Activer les greffons Android](@site/static/img/settings/plugins_enable_android.png) ![Exemple de greffon Android](@site/static/img/settings/plugin_example_android.png)
+![Activer les greffons Android](@site/static/img/settings/plugins_enable_android.webp) ![Exemple de greffon Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -78,10 +78,11 @@ Les greffons OsmAnd peuvent augmenter ces groupes de fonctionnalités : **Calque
 | [Météo](../plugins/weather.md) | [Calque de carte](../plugins/weather.md#display-weather-on-the-map), [Widget](../plugins/weather#weather-widgets), [Écran](../plugins/weather.md#weather-forecast-screen) |
 | [Vue carte marine](#nautical-map-view) | [Style de carte](../plugins/nautical-charts.md#nautical-map-style), [Profil](../plugins/nautical-charts.md#nautical-profile)  |
 | [Vue carte de ski](#ski-map-view) | [Style de carte](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Profil](../plugins/ski-maps.md#skiing-profile) |
-|[Notes audio/vidéo](#audiovideo-notes) 🤖  | [Calque de carte](../plugins/audio-video-notes.md#show-all-on-the-map), [Menu contextuel](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
+|[Médias](#media) 🤖  | [Calque de carte](../plugins/audio-video-notes.md#show-all-on-the-map), [Menu contextuel](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
 |[Position de stationnement](#parking-position) | [Menu contextuel](../plugins/parking.md#set-a-spot), [Widget](../plugins/parking.md#parking-widget) |
 |[Édition OpenStreetMap](#openstreetmap-editing)| [Calque de carte](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Calque de carte](../plugins/mapillary.md#map-layer), [Menu contextuel](../plugins/mapillary.md#map-context-menu) , [Widget](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Calque de carte](../plugins/panoramax.md#map-layer) |
 |[Capteurs externes](#external-sensors) | [Widget](../plugins/external-sensors.md#widgets) |
 |[Métriques du véhicule](#vehicle-metrics)  | [Paramètres personnalisés](../plugins/vehicle-metrics#scanner-settings), [Widget](../plugins/vehicle-metrics#widgets) |
 |[Astronomie](#astronomy)  | [Écran](../plugins/astronomy.md#star-map-screen), [Menu contextuel](../plugins/astronomy.md#context-menu) |
@@ -93,7 +94,7 @@ Les greffons OsmAnd peuvent augmenter ces groupes de fonctionnalités : **Calque
 
 ### Paramètres des greffons {#plugin-settings}
 
-:::caution NOTE
+:::caution REMARQUE
 Seul le greffon de développement OsmAnd et le greffon d'édition OSM modifient les paramètres pour tous les profils. Les greffons restants sont configurés pour chaque profil séparément.  
 :::
 
@@ -106,7 +107,7 @@ La plupart des greffons fournissent des paramètres de profil spécifiques ou de
 
 <TabItem value="android" label="Android">
 
-![Paramètres greffon Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Paramètres greffon Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Paramètres greffon Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Paramètres greffon Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -126,7 +127,7 @@ Les greffons suivants fournissent leurs propres paramètres :
 |:------------|:-------|
 | [Enregistrement de trajet](#trip-recording) | Configurer les [modes de fonctionnement](../plugins/trip-recording.md#required-setup-parameters) de l'enregistrement de trajet |
 | [Météo](#weather) | Configurer les unités de mesure pour l'affichage des événements météorologiques |
-|[Notes audio/vidéo](#audiovideo-notes) 🤖  | Sélectionner le [format vidéo, la durée de stockage, etc.](../plugins/audio-video-notes.md#plugin-settings) |
+|[Médias](#media) 🤖  | Sélectionner le [format vidéo, la durée de stockage, etc.](../plugins/audio-video-notes.md#plugin-settings) |
 |[Édition OpenStreetMap](#openstreetmap-editing)| Spécifier l'[identifiant](../plugins/osm-editing.md#settings) de l'utilisateur  |
 |  [Capteurs externes](#external-sensors) 🤖  | Se connecter aux [paramètres](../plugins/external-sensors.md#required-setup-parameters) de l'appareil externe |
 |  [Accessibilité](#accessibility) 🤖  | Les [paramètres](../plugins/accessibility.md#plugin-settings) vous permettent d'utiliser les [fonctionnalités d'accessibilité d'Android](https://www.android.com/accessibility/) dans OsmAnd. |
@@ -170,9 +171,9 @@ La vue carte marine fournit une représentation graphique détaillée des océan
 
 La vue carte de ski affiche les couleurs d'hiver et les pistes de ski alpin ou de fond, ainsi que les téléphériques, les télésièges, les installations et les services à proximité, ce qui est utile pour naviguer dans des destinations telles que les zones de loisirs, les stations de ski et les parcs à neige.
 
-### [Notes audio/vidéo](./audio-video-notes.md) {#audiovideo-notes}
+### [Médias](./audio-video-notes.md) {#media}
 
-Créez des notes audio/vidéo pour référence future, par exemple pour vous souvenir d'un événement, d'une scène ou d'une interaction. Les notes audio/vidéo créées sont disponibles depuis *Mes lieux* ainsi que sur la carte en tant que calque individuel d'histoires et de pensées créées par l'utilisateur et liées à une géolocalisation. Pour Android uniquement.  
+Créez des notes audio, vidéo et photo pour référence future, par exemple pour vous souvenir d'un événement, d'une scène ou d'une interaction. Les notes créées sont disponibles depuis l'[onglet Médias](../personal/myplaces.md#media) dans *Mes lieux* ainsi que sur la carte en tant que calque individuel d'histoires et de pensées créées par l'utilisateur et liées à une géolocalisation. Pour Android uniquement.  
 
 ### [Position de stationnement](./parking.md) {#parking-position}
 
@@ -185,6 +186,10 @@ Le greffon d'édition OpenStreetMap vous permet de contribuer à OpenStreetMap, 
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 Visualisez des vues au niveau de la rue de vos itinéraires ou de vos lieux d'intérêt, fournies par [Mapillary](https://www.mapillary.com/) (une connexion Internet est requise).  
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Explorez les photos au niveau de la rue de [Panoramax](https://panoramax.xyz/), une plateforme fédérée d'imagerie sous licence libre, et voyez où des photos ont déjà été prises (une connexion Internet est requise).  
 
 ### [Capteurs externes](./external-sensors.md) {#external-sensors}
 

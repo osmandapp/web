@@ -23,7 +23,7 @@ sidebar_position: 7
     **Note** : ne sélectionnez pas le dossier supérieur java-tools et sélectionnez plutôt les projets spécifiés ci-dessus.    
 4. **IntelliJ IDEA**
     - 'File' > 'New' > 'Project from existing sources...' et naviguez jusqu'à `java-tools`
-    - Select 'Import project from existing model' and pick 'gradle' from the list
+    - Sélectionnez 'Import project from existing model' et choisissez 'gradle' dans la liste
 5. Classes principales à exécuter depuis l'IDE :
    - net.osmand.MainUtilities - représente utilities.sh et mène à toutes les utilités possibles.
    - net.osmand.obf.BinaryInspector - utilitaire inspector.sh pour lire les fichiers OBF et donne des informations à leur sujet.

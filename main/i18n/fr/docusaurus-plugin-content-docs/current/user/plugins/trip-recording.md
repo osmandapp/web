@@ -1,5 +1,5 @@
 ---
-source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
+source-hash: 0dfa29c7ba867f4cb085a934550cb6dd23523943d48ba27f0b2d339caa631757
 sidebar_position: 17
 title:  Enregistrement de trajet
 ---
@@ -134,7 +134,7 @@ Pour *Arrêter / Enregistrer / Mettre en pause* :
 
 - Pour **Enregistrer, Mettre en pause, Démarrer** un nouveau segment, ou **Terminer** l'enregistrement, utilisez les boutons d'[Action rapide](../widgets/quick-action.md#add-and-delete-actions). Allez dans *Menu → Configurer l'écran → Boutons personnalisés → Action rapide → Ajouter une action → [Mes lieux](../widgets/quick-action.md#my-places)* et ajoutez un ou plusieurs boutons d'action rapide.
 
-- (*Android uniquement*) Pour **Mettre en pause** ou **Enregistrer** une trace en cours d'enregistrement, utilisez la [notification](#notifications) système dans la zone de notification de votre appareil.<br/><br/> ![stop-save-pause](@site/static/img/plugins/trip-recording/stop-save-pause_andr.png)
+- (*Android uniquement*) Pour **Mettre en pause** ou **Enregistrer** une trace en cours d'enregistrement, utilisez la [notification](#notifications) système dans la zone de notification de votre appareil.<br/><br/> ![Boutons de pause et d'enregistrement dans la notification](@site/static/img/plugins/trip-recording/stop-save-pause_andr.png)
 
 
 ### Écran d'aperçu {#overview-screen}
@@ -195,13 +195,13 @@ Pour plus de détails, vous pouvez explorer le [**Menu contextuel des traces**](
 
 <TabItem value="android" label="Android">
 
-![show_tr_onmap_andr_1](@site/static/img/plugins/trip-recording/show_tr_onmap_andr_1.png) ![Configurer les traces sur la carte Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_1_andr.png)
+![Afficher la trace sur la carte Android](@site/static/img/plugins/trip-recording/show_tr_onmap_andr_1.png) ![Configurer les traces sur la carte Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_1_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![sshow_tr_onmap_ios_1](@site/static/img/plugins/trip-recording/show_tr_onmap_ios_1.png) ![Configurer les traces sur la carte iOS](@site/static/img/personal/tracks/follow_track_1_ios.png)
+![Afficher la trace sur la carte iOS](@site/static/img/plugins/trip-recording/show_tr_onmap_ios_1.png) ![Configurer les traces sur la carte iOS](@site/static/img/personal/tracks/follow_track_1_ios.png)
 </TabItem>
 
 </Tabs>
@@ -274,7 +274,7 @@ Avant de commencer à suivre vos trajets, vous devez configurer correctement le 
 
 <TabItem value="ios" label="iOS">
 
-![Configuration de l'enregistrement de trajet sur iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.png)  ![Configuration de l'enregistrement de trajet sur iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.png)
+![Configuration de l'enregistrement de trajet sur iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.webp)  ![Configuration de l'enregistrement de trajet sur iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.webp)
 
 </TabItem>
 
@@ -297,6 +297,7 @@ Avant de commencer à suivre vos trajets, vous devez configurer correctement le 
 | **Métriques du véhicule** <br/> *Nécessite l'activation du plugin* | Les données du [scanner OBD-II](../plugins/vehicle-metrics.md#trip-recording) sont enregistrées dans le fichier GPX. Affiché uniquement lorsque le [plugin Métriques du véhicule](../plugins/vehicle-metrics.md) est activé.<br />*Note* : Vous pouvez ajouter les métriques à enregistrer dans le fichier GPX depuis la liste : *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Dossier de stockage des traces** (*Android*) | Définit où les traces enregistrées sont stockées dans l'onglet *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. Les options incluent le stockage de toutes les traces dans le dossier Rec ou leur organisation par mois, comme Rec/aaaa-mm. |
 | **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Contrôle l'affichage d'une notification système d'[enregistrement de trajet](#notifications) dans la zone de notification de l'appareil qui vous permet de démarrer l'enregistrement de trajets. Désactivé par défaut. |
+| **Live Activity** (*iOS*) | Affiche l'état de l'enregistrement dans une [*Live Activity*](#notifications) sur l'écran verrouillé et dans la Dynamic Island. Activé par défaut. |
 | **Suivi en ligne** (*Android*) | Permet le suivi en temps réel de votre position en envoyant les points enregistrés à une URL spécifiée. L'intervalle de suivi détermine la fréquence d'envoi des points, et le tampon temporel stocke les points en l'absence de connexion Internet.<details><summary>*Remarque*</summary>Si cette option est activée et que l'enregistrement de la trace est en cours, le widget Distance/Démarrer-Arrêter (REC) devient **vert** au lieu de **rouge**, indiquant que chaque point enregistré est transmis à une URL spécifiée. Le champ **Adresse Web** vous permet de saisir l'URL en utilisant le format de paramètre suivant :<ul><li>`lat={0}` : Latitude</li><li>`lon={1}` : Longitude</li><li>`timestamp={2}` : Horodatage (temps Unix)</li><li>`hdop={3}` : Dilution horizontale de la précision</li><li>`altitude={4}` : Altitude</li><li>`speed={5}` : Vitesse</li><li>`bearing={6}` : Relèvement (direction du mouvement)</li><li>`eta={7}` : Heure d'arrivée estimée (temps Unix)</li><li>`etfa={8}` : Temps estimé jusqu'au premier point intermédiaire ou point d'arrivée (temps Unix)</li><li>`eda={9}` : Distance estimée jusqu'à l'arrivée ou un marqueur (en mètres)</li><li>`edfa={10}` : Distance estimée jusqu'au premier point intermédiaire ou point d'arrivée (en mètres)</li><li>`batproc={11}` : Niveau de batterie de l'appareil (pourcentage)</li></ul>Vous pouvez définir l'**Intervalle de suivi** pour spécifier la fréquence d'envoi des points de localisation, avec des options allant de 0 seconde à 5 minutes. De plus, le paramètre **Tampon temporel** détermine la durée de stockage des points de localisation en l'absence de connexion Internet, garantissant que les données sont sauvegardées et transmises lorsque la connexion est rétablie.<br />OsmAnd stocke les points de localisation non envoyés uniquement dans la mémoire temporaire de l'application tant que l'application est en cours d'exécution. Cela signifie que le tampon n'est pas écrit dans un stockage permanent. Si l'application est fermée, arrêtée de force ou si l'appareil redémarre, tous les points tamponnés sont perdus.<br />Le paramètre Tampon temporel ne définit pas la durée pendant laquelle les points sont conservés en mémoire — il ne fonctionne que comme un filtre au moment du téléchargement. Lorsque OsmAnd tente d'envoyer les points tamponnés, chaque point est vérifié par rapport à la limite du Tampon temporel. Les points plus anciens que la limite sélectionnée (par exemple, 24 heures) sont supprimés au lieu d'être téléchargés. En conséquence, le tampon peut temporairement contenir des points plus anciens que la valeur du Tampon temporel choisie, mais ces points seront supprimés pendant le processus de téléchargement.</details> |
 | **Traces** | Une référence rapide vers le dossier où les traces sont sauvegardées dans l'onglet *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. |
 | **Réinitialiser les paramètres du plugin par défaut** | Réinitialise tous les paramètres d'enregistrement de trajet pour le profil actuel à leurs valeurs par défaut. |
@@ -317,6 +318,12 @@ Cette fonctionnalité vous permet de gérer les paramètres d'optimisation de la
 
 
 ### Notifications {#notifications}
+
+Pendant qu'un enregistrement est actif, OsmAnd affiche son état en dehors de l'application : dans une notification système sur Android et dans une *Live Activity* sur iOS.
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Notification d'enregistrement de trajet](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
@@ -352,6 +359,21 @@ Le badge de l'icône de l'application apparaît à côté de l'icône OsmAnd lor
 - Cette icône disparaît lorsque l'enregistrement de la trace est terminée. Pour vérifier si un enregistrement est actif, vous pouvez aller dans *Menu → Mes lieux → Onglet Traces* ou appuyer sur le widget pour gérer l'enregistrement.  
 - S'il n'y a pas d'enregistrement en cours et que le badge est toujours affiché, cela peut signifier qu'un message d'OsmAnd a été laissé dans le panneau de notification de l'appareil.  
 - Pour désactiver les badges dans les paramètres Android, allez dans *Paramètres de l'appareil → Applications → OsmAnd → Notifications* et désactivez l'option d'affichage du badge pour cette application.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Live Activity d'enregistrement de trajet sur iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
+
+L'état de l'enregistrement est affiché dans une *Live Activity* sur l'écran verrouillé et dans la [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Elle indique la vitesse actuelle, la distance, la durée et le dénivelé positif/négatif de la trace enregistrée.
+
+- La *Live Activity* est activée par défaut. Pour la désactiver pour le profil sélectionné, désactivez *Live Activity* dans les [paramètres du plugin](#recording-settings). Cela n'arrête pas l'enregistrement.
+- Si les *Live Activities* sont désactivées pour OsmAnd dans les [Réglages iOS](https://support.apple.com/en-us/120684) (*Réglages → Apps → OsmAnd → Live Activities*), l'interrupteur est inactif et la ligne *Ouvrir les réglages* apparaît en dessous.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Widgets {#widgets}
@@ -471,19 +493,19 @@ In addition to the *Distance/Start-Stop* widget, the **Trip Recording plugin** i
 | |
 |------------|
 |**Pente moyenne**. Affiche la pente moyenne pour la dernière section de montée ou de descente du trajet actuel, en fonction du mode sélectionné. |
-|![widgets](@site/static/img/widgets/tr_rec_wid_average_slope.png)|
+|![Widget Pente moyenne](@site/static/img/widgets/tr_rec_wid_average_slope.png)|
 |**Vitesse moyenne** *(Android uniquement)*. Affiche la vitesse moyenne pour le trajet enregistré actuellement, ou la vitesse moyenne pendant la dernière section de montée ou de descente, en fonction du mode sélectionné. |
-|![widgets](@site/static/img/widgets/tr_rec_wid_average_speed.png)|
+|![Widget Vitesse moyenne](@site/static/img/widgets/tr_rec_wid_average_speed.png)|
 |**Dénivelé négatif**. Indique la descente totale ou la section de descente la plus récente, en fonction du mode sélectionné. |
-|![widgets](@site/static/img/widgets/tr_rec_wid_dow_new.png)|
+|![Widget Dénivelé négatif](@site/static/img/widgets/tr_rec_wid_dow_new.png)|
 |**Durée**. Affiche la durée totale de l'enregistrement du trajet en cours en heures et minutes. |
-|![widgets](@site/static/img/widgets/tr_rec_wid_dur_new.png)|
+|![Widget Durée](@site/static/img/widgets/tr_rec_wid_dur_new.png)|
 |**Vitesse max.** . Affiche la vitesse maximale pour le trajet enregistré actuellement dans le mode sélectionné. |
-|![widgets](@site/static/img/widgets/tr_rec_wid_max_speed.png)|
+|![Widget Vitesse maximale](@site/static/img/widgets/tr_rec_wid_max_speed.png)|
 |**Temps en mouvement**. Affiche le temps en mouvement pour le trajet enregistré actuellement, ou le temps pour la dernière montée et descente, en fonction du mode sélectionné. |
-|![widgets](@site/static/img/widgets/tr_rec_wid_moving_time.png)|  
+|![Widget Temps en mouvement](@site/static/img/widgets/tr_rec_wid_moving_time.png)|  
 |**Dénivelé positif**. Affiche le gain d'altitude total ou la section de montée la plus récente, en fonction du mode sélectionné. |
-|![widgets](@site/static/img/widgets/tr_rec_wid_up_new.png)|
+|![Widget Dénivelé positif](@site/static/img/widgets/tr_rec_wid_up_new.png)|
 
 Si vous avez sélectionné plusieurs widgets, vous pouvez accéder à la même boîte de dialogue pour chacun sans avoir besoin de changer ou de la fermer. Cette interface unifiée facilite la visualisation et la gestion de toutes les informations connexes de manière transparente.
 

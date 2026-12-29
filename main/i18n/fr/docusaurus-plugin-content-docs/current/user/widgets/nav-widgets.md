@@ -1,5 +1,5 @@
 ---
-source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
+source-hash: dcc408166901d6767055a854ed1439657840a5f42648508a4f8eabf9e4f977f7
 sidebar_position: 4
 title:  Widgets de navigation
 ---
@@ -98,7 +98,7 @@ Lorsque vous sélectionnez un itinéraire et appuyez sur le bouton **Démarrer**
 |:------------|
 | ***Épingle de localisation*** |
 | Votre ***Position actuelle*** sur le graphique inclut une icône de localisation, l'altitude et la valeur en pourcentage de la pente. Le côté droit du widget contient l'altitude et le gradient les plus élevés, leur valeur moyenne et la valeur la plus basse sur la section de l'itinéraire sélectionnée visible sur le graphique. |
-| ![point](@site/static/img/widgets/sch_1-1.png)|
+| ![Point sur le graphique](@site/static/img/widgets/sch_1-1.png)|
 | ***Informations supplémentaires*** |
 | Le côté droit du widget contient des données sur l'altitude et la pente les plus élevées, la valeur moyenne pour les deux, et l'altitude et la pente les plus basses sur la section de l'itinéraire sélectionnée visible sur le graphique. |
 |  ![données](@site/static/img/widgets/sch_1-2.png)|
@@ -332,7 +332,7 @@ Les widgets de *Guidage d'itinéraire* contiennent des informations sur :
 
 Le widget **Voies** met en évidence la voie actuelle lorsque la navigation est active et affiche la disposition des voies pour la route réelle lorsque la navigation est passive. Un indicateur de distance est également affiché sous le diagramme des voies, représentant la distance restante jusqu'à la manœuvre à laquelle s'applique le guidage des voies. Ce widget est disponible uniquement pour les panneaux Haut et Bas. Les données sont extraites du [projet OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:turn). Si les données cartographiques ne spécifient pas de direction pour chaque voie, OsmAnd complète les directions manquantes en fonction de la disposition de l'intersection.
 
-Sur Android, les paramètres du widget incluent l'option *Afficher aux intersections mineures lors d'une navigation en ligne droite*, activée par défaut. Avec cette option, le widget affiche les voies à chaque intersection que vous franchissez en conduisant tout droit, même s'il n'y a pas d'instruction vocale pour cette intersection.
+Les paramètres du widget incluent l'option *Afficher aux intersections mineures lors d'une navigation en ligne droite*, activée par défaut. Avec cette option, le widget affiche les voies à chaque intersection que vous franchissez en conduisant tout droit, même s'il n'y a pas d'instruction vocale pour cette intersection.
 
 
 ### Prochain virage {#next-turn}
@@ -423,8 +423,9 @@ Les types d'alertes ont un design visuel différent, qui dépend de la **<Transl
 | *<Translate android="true" ids="show_cameras"/>* | Les [radars de contrôle routier](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) et les [radars de vitesse](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera) enregistrent les infractions au code de la route, y compris les excès de vitesse, le non-respect des feux rouges et d'autres types de comportements illégaux. <br />**NOTE :** Les alertes de radars de vitesse sont interdites ou illégales dans certains pays. Pour [supprimer complètement les radars de vitesse](../personal/global-settings.md#legal) d'OsmAnd, allez dans le menu principal *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  | ![Widgets d'alerte ralentisseurs](@site/static/img/widgets/warnings_speed_camera.png)   |
 | *<Translate android="true" ids="traffic_warning_stop"/>* | Un [panneau stop](https://en.wikipedia.org/wiki/Stop_sign) est un panneau de signalisation conçu pour notifier aux conducteurs qu'ils doivent s'arrêter complètement et s'assurer que l'intersection est dégale de véhicules et de piétons avant de continuer au-delà du panneau.  | ![Widgets d'alerte stop](@site/static/img/widgets/warnings_stop.png) |
 | *<Translate android="true" ids="show_railway_warnings"/>* |Cet avertissement signifie qu'il y a un [passage à niveau](https://en.wikipedia.org/wiki/Crossbuck) devant. | ![Widgets d'alerte warnings_railways](@site/static/img/widgets/warnings_railways.png) ![Widgets d'alerte warnings_railways_ca](@site/static/img/widgets/warnings_railways_ca.png)  ![Widgets d'alerte warnings_railways_us](@site/static/img/widgets/warnings_railways_us.png)  |
+| *<Translate android="true" ids="traffic_warning_tram"/>* | Cet avertissement signifie qu'il y a un [passage de tramway](https://wiki.openstreetmap.org/wiki/Tag:railway%3Dtram_level_crossing) devant, là où une route croise des voies de tramway. | ![Widgets d'alerte warnings_tram](@site/static/img/widgets/warnings_tram.webp) |
 | *<Translate android="true" ids="traffic_warning_border_control"/>* |Cet avertissement indique qu'un contrôle frontalier est à venir.| ![Widgets d'alerte border control](@site/static/img/widgets/warnings_border_control.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* | Les [symboles de danger ou symboles d'avertissement](https://en.wikipedia.org/wiki/Hazard_symbol) sont des symboles reconnaissables conçus pour avertir des matières, des lieux ou des objets dangereux, y compris les courants électriques, les poisons et la radioactivité. | ![Widgets d'alerte warnings_hazard](@site/static/img/widgets/warnings_hazard.png)  ![Widgets d'alerte warnings_hazard_us](@site/static/img/widgets/warnings_hazard_us.png) |
+| *<Translate android="true" ids="traffic_warning_hazard"/>* | Les [symboles de danger ou symboles d'avertissement](https://en.wikipedia.org/wiki/Hazard_symbol) sont des symboles reconnaissables conçus pour avertir des matières, des lieux ou des objets dangereux, y compris les courants électriques, les poisons et la radioactivité. | ![Widgets d'alerte warnings_hazard](@site/static/img/widgets/warnings_hazard.png)  ![Widgets d'alerte warnings_hazard_us](@site/static/img/widgets/warnings_hazard_us.png) |
 | *<Translate android="true" ids="traffic_warning_payment"/>* | Cet avertissement indique qu'un péage pour une route à péage est à venir.   ![Widgets d'alerte toll_booth](@site/static/img/widgets/ex_toll_booth.png) | ![Widgets d'alerte speed_limit](@site/static/img/widgets/warnings_limit.png) |
 
 
@@ -434,7 +435,6 @@ Le widget Nom de la rue affiche **le nom de la rue actuelle** avec une flèche d
 
 Dans les **Paramètres** du widget, vous pouvez choisir d'afficher toujours **le nom de la rue actuelle** et de l'utiliser avec le widget [**Prochain virage**](#next-turn). **Informations sur le prochain virage** est DÉSACTIVÉ par défaut. Si vous l'activez, le basculement entre le nom de la rue actuelle et le nom de la prochaine rue se produit lorsque vous approchez de l'endroit où vous voulez effectuer la manœuvre (~20 secondes), de la même manière que l'instruction vocale [Tournez dans X m](../../technical/algorithms/voice-prompt-triggering.md#trigger-table).
 
-- Lorsque vous conduisez le long d'une rue ou d'une autoroute, le widget affiche le nom ou la désignation de la rue (route) actuelle avec une flèche bleue.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

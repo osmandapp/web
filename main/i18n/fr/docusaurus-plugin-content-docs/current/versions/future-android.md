@@ -1,5 +1,5 @@
 ---
-source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
+source-hash: e3185cc0dd7a30911f8f99336c4333d0222988a1572d29d70c27254a410a0ffa
 sidebar_position: 4
 ---
 
@@ -39,7 +39,7 @@ OsmAnd publie quotidiennement plusieurs constructions prêtes à l'emploi, ce qu
 - Nouveau **plugin Panoramax** avec des images au niveau de la rue comme couche cartographique, filtrées par contributeur, date et type.
 - **[Ombres du soleil](https://osmand.net/docs/user/plugins/topography#sun-position)** réalistes projetées par les bâtiments 3D et le relief, et **[ombres du terrain](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** réglables pour le relief 3D.
 - Médiathèque dans **[Mes lieux](https://osmand.net/docs/user/personal/myplaces)** qui rassemble vos photos, vidéos et notes audio au même endroit.
-- Lignes en tirets et en pointillés dans l'**[apparence des traces](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**, également disponibles comme apparence par défaut d'un dossier.
+- Lignes en tirets et en pointillés dans l'**[apparence des traces](https://osmand.net/docs/user/map/tracks/appearance#line-style)**, également disponibles comme apparence par défaut d'un dossier.
 - Nouveaux paramètres de vitesse de déplacement avec une plage de vitesse pour le calcul de l'itinéraire et une heure d'arrivée basée sur votre vitesse réelle dans les **[paramètres du véhicule](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
 - Nouvelle **[action rapide](https://osmand.net/docs/user/widgets/quick-action#my-places)** pour afficher ou masquer une ou plusieurs traces d'un seul appui.
 - Les étiquettes des **[courbes de niveau](https://osmand.net/docs/user/plugins/topography#contour-lines)** peuvent être orientées vers le haut de la pente, comme sur les cartes topographiques papier.

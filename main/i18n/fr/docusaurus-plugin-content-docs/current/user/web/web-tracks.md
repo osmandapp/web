@@ -1,5 +1,5 @@
 ---
-source-hash: 0c19d193401abb84484ff5570c24cad44445840c466f64041a7446ed6afebfa6
+source-hash: 691acdae756813975ca88fcb3e5fbca82e793e2046cb84c4dd634c1119a51b49
 sidebar_position: 5
 sidebar_label: Traces
 title: Traces
@@ -81,7 +81,7 @@ Cliquez sur le bouton à trois points (⋮) pour ouvrir le menu *Dossier de trac
  - Télécharger en tant que OSF.
  - Télécharger en tant que collection OBF. Exportez le dossier au format binaire OsmAnd, en choisissant soit un [fichier OBF](https://osmand.net/docs/technical/osmand-file-formats/osmand-obf/), soit un [Travel OBF](https://osmand.net/blog/routes#generated-travel-routes).
       -  **Fichier OBF**. Vous pouvez télécharger une carte OBF hors ligne et l'ouvrir avec OsmAnd sur votre appareil. Elle convient pour afficher un grand nombre de traces sur la carte.
-      -  **Travel OBF**. Vous pouvez également importer une carte de traces sous forme de guide de voyage (Travel), ce qui vous permet de sélectionner individuellement des traces sur la carte et de les utiliser comme de simples fichiers GPX. Un guide de voyage prend également en charge des fonctions telles que l'affichage des traces sous forme de points, le filtrage des traces par type d'activité et le filtrage des points de cheminement.
+      -  **Travel OBF**. Vous pouvez également importer une carte de traces sous forme de guide de voyage (Travel), ce qui vous permet de sélectionner individuellement des traces sur la carte et de les utiliser comme de simples fichiers GPX. Un guide de voyage prend également en charge des fonctions telles que l'affichage des traces sous forme de points, le filtrage des traces par type d'activité et le filtrage des points de passage.
  - Renommer. Ouvre une boîte de dialogue où vous pouvez saisir un nouveau nom pour le dossier sélectionné. La modification est synchronisée avec OsmAnd Cloud et apparaîtra sur tous les appareils connectés.
  - Supprimer. Ouvre une boîte de dialogue de confirmation. La suppression d'un dossier l'efface définitivement ainsi que toutes les traces qu'il contient. Cette action est également synchronisée via OsmAnd Cloud.
 
@@ -111,7 +111,9 @@ Les traces GPX que vous avez dans [OsmAnd Cloud](../personal/osmand-cloud.md) se
 
 Lorsque vous sélectionnez une trace, la carte se centre automatiquement et ajuste le niveau de zoom pour afficher la trace entière dans la zone visible de la carte.
 
-Vous pouvez également utiliser le bouton **Focus** pour masquer tous les autres favoris et traces sur la carte, ce qui facilite la consultation de la trace sélectionnée. Désactivez le mode Focus pour restaurer la visibilité des autres objets de la carte.
+Vous pouvez aussi ouvrir une trace visible directement depuis la carte. Survolez la ligne de la trace pour voir son nom, puis cliquez sur la ligne ou juste à côté pour ouvrir le panneau de la trace. Le point cliqué est marqué à la fois sur la ligne de la trace et sur le graphique. Déplacez le pointeur sur le graphique pour voir d'autres points de la trace, ou cliquez ailleurs sur la carte pour effacer le repère.
+
+Utilisez le bouton **Focus** pour masquer tous les autres favoris et traces sur la carte, ce qui facilite la consultation de la trace sélectionnée. Désactivez le mode Focus pour restaurer la visibilité des autres objets de la carte.
 
 Les fonctionnalités suivantes sont disponibles après avoir choisi une trace du cloud :
 - *Informations* - affichage des données de la trace.
@@ -120,7 +122,7 @@ Les fonctionnalités suivantes sont disponibles après avoir choisi une trace du
 - *Pente* - graphique de pente.
 - *Recalculer l'altitude (satellite)* - recalcule les valeurs d'altitude de la trace sélectionnée et les affiche sur le graphique d'altitude.
 - *Type de route* - découpe la trace en segments selon la classification des routes.
-- *Revêtement* - affiche les types de revêtement de la trace le long de l'itinéraire.
+- *Surface* - affiche les types de surface de la trace le long de l'itinéraire.
 - *Régularité* - affiche la régularité des segments d'après les tags OSM.
 
 ![Modification GPX dans OsmAnd Web Cloud](@site/static/img/web/cloud_track_new.png) ![Modification GPX dans OsmAnd Web Cloud](@site/static/img/web/cloud_track_details_new.png)

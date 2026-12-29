@@ -1,5 +1,5 @@
 ---
-source-hash: 767578704635d01030c776c1a29804d758e70785b56523fd818befdf7a58df10
+source-hash: 5817f269d9e628fcc7b7d03378650cc9a52f08177b4b21ca5f933a03a0e887bd
 sidebar_position: 5
 ---
 
@@ -30,12 +30,13 @@ Les versions bêta d'iOS (TestFlight) sont généralement fournies chaque semain
 
 - **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** est gratuit pour tous les utilisateurs et propose de nouveaux [paramètres](https://osmand.net/docs/user/navigation/car-play#settings) pour l'orientation de la carte et la fréquence d'images, avec Accueil accessible d'un seul appui depuis le menu Navigation.
 - La **[version gratuite](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** inclut toutes les cartes d'une région.
+- La **[Recherche](https://osmand.net/docs/user/search/search-all)** repensée s'ouvre sous forme de panneau latéral sur la carte, avec des puces pour le tri, la zone de recherche et les types de POI, ainsi qu'un nouvel onglet **[Explorer](https://osmand.net/docs/user/search/search-history)** avec les lieux populaires à proximité et votre historique.
 - Nouveaux **[formats de coordonnées](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, y compris les systèmes EPSG, le localisateur Maidenhead et la grille suisse, avec un format principal et une liste de formats préférés.
 - **[Dispositions des widgets](https://osmand.net/docs/user/widgets/configure-screen#single-and-separate-layouts)** distinctes pour les modes Portrait et Paysage, ainsi que des panneaux supérieur et inférieur **[Larges ou Compacts](https://osmand.net/docs/user/widgets/configure-screen#panels-layout)**.
 - **[Apparence du panneau de widgets](https://osmand.net/docs/user/widgets/configure-screen#widget-panel-appearance)** personnalisable avec la taille des widgets, les icônes et les couleurs du texte et de l'arrière-plan.
 - Nouveau paramètre **[Garder l'écran allumé](https://osmand.net/docs/user/personal/profiles#appearance)** pour chaque profil : suivre le délai d'expiration du système, garder l'écran allumé uniquement pendant la navigation, ou le garder toujours allumé.
 - Les étiquettes des **[courbes de niveau](https://osmand.net/docs/user/plugins/topography#contour-lines)** peuvent être orientées vers le haut de la pente, comme sur les cartes topographiques papier.
-- Paramètres d'apparence complets lorsque vous **[modifiez plusieurs Favoris](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** à la fois.
+- Paramètres d'apparence complets lorsque vous **[modifiez plusieurs Favoris](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** à la fois et dans les actions rapides **[Ajouter un favori et Ajouter un point de cheminement](https://osmand.net/docs/user/widgets/quick-action#my-places)**.
 - Les **[destinations intermédiaires](https://osmand.net/docs/user/navigation/setup/route-details#turn-by-turn-information)** apparaissent dans les détails de l'itinéraire avec leur numéro, leur nom, ainsi que la distance et le temps depuis le départ.
 
 

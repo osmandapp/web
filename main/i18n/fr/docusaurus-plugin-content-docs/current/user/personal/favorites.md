@@ -1,5 +1,5 @@
 ---
-source-hash: e98c351cba570a3605d5821b0bfecb95cb14ab0ee196bea305605c28b70da756
+source-hash: 5f0c40dafc071f723cf3e409a25e2160e91c3a7a655a401e44f1a51a32852653
 sidebar_position: 7
 title:  Favoris
 ---
@@ -171,7 +171,7 @@ La section Médias vous permet de joindre des photos, des vidéos, des enregistr
 
 Une fois le média joint, il apparaît dans la carte Médias du menu contextuel du favori. Si aucun média n'est joint, la carte affiche *Aucun média* et un bouton *Ajouter*. La même carte Médias est également disponible pour les [Points de cheminement](../map/tracks/track-context-menu.md#points--waypoints).
 
-Les notes audio, vidéo et photo créées avec le [plugin Audio/Vidéo Notes](../plugins/audio-video-notes.md) sont également enregistrées comme favoris avec des médias joints.
+Les notes audio, vidéo et photo créées avec le [plugin Médias](../plugins/audio-video-notes.md) sont également enregistrées comme favoris avec des médias joints. Tous les médias joints aux favoris sont également disponibles dans l'[onglet Médias](../personal/myplaces.md#media) de Mes lieux.
 
 La carte Médias affiche les aperçus des éléments joints. Les éléments affichés suivent l'ordre de tri sélectionné. Appuyez sur *Afficher tout* pour ouvrir la galerie complète. La galerie affiche tous les médias joints au favori sélectionné.
 
@@ -274,7 +274,7 @@ Les actions disponibles pour les points favoris sélectionnés sont les suivante
 
 - **Partager** — Exporter les points sélectionnés sous forme de fichier Favorites.gpx.
 - **Déplacer** — Déplacer les points favoris sélectionnés vers un autre dossier.
-- **Changer l'apparence** — Modifier l'apparence des points favoris sélectionnés.
+- **Changer l'apparence** — Modifiez la couleur, l'icône et la forme des points favoris sélectionnés. Sélectionnez *<Translate ios="true" ids="shared_string_unchanged"/>* pour conserver le style individuel de chaque point.
 - **Ajouter aux marqueurs de carte** — Ajouter les points sélectionnés à la liste des marqueurs de carte.
 - **Ajouter à une trace** — Ajouter les points sélectionnés à une trace.
 - **Ajouter à la navigation** — Ajouter les points sélectionnés à la navigation.
@@ -318,7 +318,7 @@ Sur Android, utilisez le ***menu à trois points*** à côté de chaque dossier 
 - **<Translate android="true" ids="shared_string_move"/>** — Déplacez le dossier sélectionné, y compris tous les points favoris et les sous-dossiers imbriqués, vers un autre dossier. Le dossier actuel et ses sous-dossiers ne peuvent pas être sélectionnés comme destination.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Retirer des marqueurs de carte** — Ajoutez tous les points favoris du dossier à la *liste des marqueurs de carte* ou retirez-les selon vos besoins pour une référence facile.
 - **<Translate android="true" ids="add_to_a_track"/>** — Ajoutez tous les points favoris du dossier sélectionné à une trace. Cela ouvre l'écran de sélection de trace où vous pouvez choisir ou créer une trace.
-- **Ajouter à la navigation** (*iOS uniquement*) — Ajoutez tous les points favoris du dossier sélectionné à la navigation.
+- **<Translate android="true" ids="add_to_navigation"/>** — Ajoutez tous les points favoris du dossier sélectionné, y compris ceux des sous-dossiers, à la navigation.
 - **<Translate android="true" ids="shared_string_delete"/>** — Supprimez définitivement le dossier de favoris sélectionné et tous les points qu'il contient.
 
 ### Modifier l'apparence du groupe {#change-group-appearance}
@@ -352,8 +352,10 @@ L'option **Modifier l'apparence du groupe** vous permet de définir un style par
 Si les favoris d'un dossier ont déjà des icônes, couleurs ou formes différentes, l'*État original* est affiché. Cela signifie que chaque favori conserve son style actuel sauf si vous en sélectionnez un nouveau. Lors de la sauvegarde, vous serez également invité à choisir comment appliquer les modifications :
 
 - **Appliquer uniquement aux nouveaux points** — Les favoris existants restent inchangés ; les nouveaux favoris hériteront de l'apparence par défaut.
-- **Appliquer aux points existants** — Mettez à jour uniquement les favoris déjà présents dans le dossier.
+- **<Translate android="true" ids="apply_to_existing"/>** (*Android uniquement*) — Mettez à jour uniquement les favoris déjà présents dans le dossier.
 - **Appliquer à tous les points** — Appliquez le nouveau style aux favoris existants et futurs.
+
+Sur iOS, pour mettre à jour uniquement les favoris déjà présents dans le dossier, appuyez sur *<Translate ios="true" ids="apply_to_existing"/>* en bas de l'écran *<Translate ios="true" ids="default_appearance"/>*. Les modifications sont appliquées immédiatement.
 
 Cette flexibilité vous permet de standardiser l'apparence d'un dossier ou de conserver des personnalisations uniques tout en définissant des valeurs par défaut pour les nouveaux points.
 

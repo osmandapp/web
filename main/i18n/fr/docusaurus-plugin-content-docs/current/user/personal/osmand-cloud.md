@@ -1,5 +1,5 @@
 ---
-source-hash: 7ab1b7c975524abc4cbcb3957975026e9c46aff353e0f442c1228dc360748218
+source-hash: 0bc81eafff7150743637316f7738ae435973dfc6235d1a4c588fd8797364a379
 sidebar_position: 11
 title:  OsmAnd Cloud
 ---
@@ -20,10 +20,10 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ## Aperçu {#overview}
 
 :::info Fonctionnalité Pro
-OsmAnd Cloud est une fonctionnalité payante [**OsmAnd Pro**](../purchases/index.md) <ProFeature />.
+L'accès complet à OsmAnd Cloud est inclus avec [**OsmAnd Pro**](../purchases/index.md) <ProFeature />. Des sauvegardes gratuites des types de données pris en charge sont disponibles avec [OsmAnd Start](#osmand-start).
 :::
 
-:::note cross-platform  
+:::note Multiplateforme  
 OsmAnd Cloud est un service de stockage en nuage indépendant et n'est *pas lié* à une version spécifique de la plateforme Android, iOS ou web.  
 :::  
 
@@ -41,7 +41,7 @@ OsmAnd prend en charge l'**utilisation multiplateforme** sur *([Android](../purc
     1.1 **Abonnez-vous à OsmAnd Pro pour un accès complet au Cloud.**  
    Apprenez-en plus sur l'achat pour [Android](../purchases/android.md#how-to-buy) ou [iOS](../purchases/ios.md#how-to-buy).
 
-    2.1 **Utilisez le plan gratuit OsmAnd Start** pour les sauvegardes dans le cloud des favoris, des paramètres et des éditions/notes OSM.  
+    2.1 **Utilisez le plan gratuit OsmAnd Start** pour les sauvegardes dans le cloud des favoris, des paramètres, des éditions/notes OSM, de l'historique de recherche et de navigation, des marqueurs actifs, de l'historique des marqueurs, des groupes d'itinéraire (Android) et des Actions rapides.  
    La limite de stockage gratuit est de **5 Mo**.
 
 2. **Utilisez l'e-mail enregistré** comme identifiant pour activer [OsmAnd Pro](../purchases/cross.md), [OsmAnd Maps+](../purchases/cross.md) ou OsmAnd Start sur d'autres plateformes.
@@ -119,13 +119,19 @@ Allez à : *<Translate ios="true" ids="shared_string_menu,shared_string_settings
 
 </Tabs>  
 
-Le plan **OsmAnd Start** offre un accès gratuit à **OsmAnd Cloud** avec des fonctionnalités de base limitées et 5 Mo de stockage pour stocker et synchroniser vos **Favoris, Paramètres et éditions et notes OpenStreetMap (OSM)**. Ce plan est disponible pour les utilisateurs de [OsmAnd Free ou Maps+](../purchases/index.md).  
+Le plan **OsmAnd Start** offre un accès gratuit à **OsmAnd Cloud** avec **5 Mo** de stockage partagés entre tous les types de sauvegarde pris en charge listés ci-dessous. Ce plan est disponible pour les utilisateurs de [OsmAnd Free ou Maps+](../purchases/index.md).
 
 Fonctionnalités incluses dans OsmAnd Start :
 
 - [Sauvegarde gratuite des favoris](../personal/favorites.md#free-cloud-backup) – Stockez les lieux et itinéraires importants dans vos Favoris et accédez-y depuis n'importe quel appareil connecté à OsmAnd Cloud.  
 - [Sauvegarde gratuite des paramètres](../personal/profiles.md#free-cloud-backup) – Enregistrez les paramètres de votre application OsmAnd sur OsmAnd Cloud et restaurez-les sur d'autres appareils pour une expérience transparente.  
 - [Éditions/Notes OSM](../plugins/osm-editing.md) – Contribuez à OpenStreetMap en créant et en modifiant des données cartographiques, en ajoutant des notes et en enregistrant les modifications directement sur OsmAnd Cloud.
+- [Historique de recherche et de navigation](../search/search-history.md) – Sauvegardez votre historique de recherche et les destinations de navigation précédemment utilisées.
+- [Marqueurs](../personal/markers.md) – Sauvegardez les marqueurs actifs et l'historique des marqueurs.
+- [Groupes d'itinéraire](../personal/markers.md) – Sauvegardez les groupes de marqueurs et leurs points (Android uniquement).
+- [Actions rapides](../widgets/quick-action.md) – Sauvegardez les boutons d'Action rapide et les actions qui y sont configurées.
+
+Chaque fichier compressé peut atteindre **2 Mo**, dans la limite de stockage partagée de **5 Mo**.
 
 ### Comment activer OsmAnd Start {#how-to-activate-osmand-start}
 
@@ -193,6 +199,8 @@ Allez à : *<Translate ios="true" ids="shared_string_menu,shared_string_settings
 - *Synchroniser maintenant*. Sélectionnez cette option pour synchroniser toutes les sections de données sélectionnées dans le menu [paramètres](#settings) que vous avez modifiées sur cet appareil et dans le cloud.  
 
 **Synchroniser maintenant** combine les boutons *Tout téléverser* et *Tout télécharger* dans le menu Modifications, dans les sections [Local et Cloud](#local-and-cloud). Les **conflits** ne sont pas synchronisés de cette manière.
+
+**Remarque :** Si le nom d'un fichier dans OsmAnd Cloud est trop long pour votre appareil, ce fichier n'est pas téléchargé, et le reste de vos données est synchronisé comme d'habitude. Lorsque vous synchronisez manuellement, OsmAnd affiche le message *<Translate android="true" ids="cloud_file_name_too_long"/>*. Pour télécharger le fichier, renommez-le dans OsmAnd Cloud, par exemple sur le [site web OsmAnd](../web/web-tracks.md).
 
 <!--
 #### Syncing GPX Collections {#syncing-gpx-collections}

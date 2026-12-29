@@ -1,5 +1,5 @@
 ---
-source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
+source-hash: b51b1a5cdf74e4faf7fc1d4da9898bf7f5e51b592186c1a5a9a33df08a2cb51f
 sidebar_position: 3
 title:  Paramètres généraux
 ---
@@ -27,7 +27,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Allez à : *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
-![Paramètres généraux des profils Android](@site/static/img/personal/profiles/global_sett_1_andr.png)  ![Paramètres généraux des profils Android](@site/static/img/personal/profiles/global_sett_2_andr.png)
+![Paramètres généraux des profils Android](@site/static/img/personal/profiles/global_sett_1_andr.webp)  ![Paramètres généraux des profils Android](@site/static/img/personal/profiles/global_sett_2_andr.webp)
 
 </TabItem>
 
@@ -176,6 +176,17 @@ L'image pour la vue 3D de la carte est chargée tuile par tuile, puis tous les s
 </table>
 
 
+### Mode économie d'énergie {#battery-saving-mode}
+
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,battery_saving_mode"/> (Android uniquement)*
+
+![Paramètres généraux Mode économie d'énergie](@site/static/img/personal/global-settings/battery_saving_mode_andr.webp)
+
+**<Translate android="true" ids="battery_saving_mode"/>** limite la carte à 20 images par seconde pour réduire la consommation de la batterie et l'échauffement de l'appareil. Les mouvements de la carte deviennent moins fluides. Ce paramètre désactive également le fondu progressif à l'apparition et à la disparition des icônes et des étiquettes de la carte.
+
+Ce paramètre n'est disponible que lorsque la [Version 2 (OpenGL)](#map-rendering-engine) est sélectionnée comme moteur de rendu de la carte. Sur iOS, le Mode économie d'énergie se trouve dans les paramètres du [plugin de développement](../plugins/development.md#troubleshooting).
+
+
 ## Confidentialité et sécurité {#privacy-and-security}
 
 OsmAnd vous permet de choisir de *[partager votre activité dans l'application](#analytics)* et vos [identifiants](#identifiers) (*Android uniquement*), de modifier votre *[historique](#history)* et d'utiliser un *[proxy](#proxy)* (*Android uniquement*) de votre choix.  
@@ -206,7 +217,7 @@ Allez à : *<Translate ios="true" ids="shared_string_menu,shared_string_settings
 
 </Tabs>
 
-Le paramètre **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) ou **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) vous permet de choisir de fournir ou non des données anonymes sur les *Cartes téléchargées* et les *Écrans visités* (*Android*). Sur iOS, ce paramètre contrôle également si l'application envoie des informations sur la campagne Apple Ads qui a conduit à l'installation de l'application.  
+Le paramètre **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) ou **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) vous permet de choisir de fournir ou non des données anonymes sur les *Cartes téléchargées* et les *Écrans visités* (*Android*). Sur iOS, ce paramètre contrôle également si l'application envoie des informations sur la campagne Apple Ads qui a conduit à l'installation de l'application (campagne, groupe d'annonces, mot-clé, et si l'installation provient d'un clic sur une annonce) avec les requêtes de messages intégrés à l'application et les requêtes d'achat. Lorsque le paramètre est désactivé, ces informations ne sont ni lues ni envoyées.  
 
 :::note
 Les données sur votre emplacement ou les lieux que vous consultez sur la carte ne sont pas collectées.
@@ -225,7 +236,7 @@ Un **UUID** (*Identifiant unique d'utilisateur*) est généré pour chaque insta
 - Un UUID aléatoire est utilisé pour télécharger des cartes hors ligne depuis les serveurs OsmAnd afin de contrôler l'utilisation rationnelle des ressources du serveur, de prédire l'utilisation du trafic et de fournir des rapports mensuels généraux sur les téléchargements de cartes.
 - L'UUID change tous les 3 mois.  
 - À partir de la version 4.3 d'OsmAnd, vous pouvez désactiver la collecte de données utilisateur lors de l'utilisation de l'application OsmAnd. L'UUID ne sera alors envoyé avec aucune demande de téléchargement.
-- Pour les installations depuis Google Play, l'application envoie également la campagne publicitaire qui a conduit à l'installation (source, support et nom de la campagne, et si l'installation provient d'un clic sur une annonce) avec les requêtes de vérification de mise à jour et d'achat. Lorsque l'envoi de l'UUID est désactivé, ces informations ne sont ni lues ni envoyées.
+- Pour les installations depuis Google Play, l'application envoie également la campagne publicitaire qui a conduit à l'installation (source, support et nom de la campagne, et si l'installation provient d'un clic sur une annonce) avec les requêtes de messages intégrés à l'application et les requêtes d'achat. Lorsque l'envoi de l'UUID est désactivé, ces informations ne sont ni lues ni envoyées.
 - Vous pouvez lire plus d'informations dans les [Conditions d'utilisation (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier).
 
 

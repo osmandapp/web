@@ -1,5 +1,5 @@
 ---
-source-hash: 1e4aec6f72946e16539e16387ad515a3f9a679af93b952962603672526fc606e
+source-hash: 89b0308bdd98cc705da7d02015eb2f5c89e762c0c7d022da2740f234bb12eb33
 sidebar_position: 1
 title:  Accessibilité
 ---
@@ -25,7 +25,7 @@ L'accessibilité améliore l'ergonomie pour les utilisateurs aveugles et malvoya
 
 ### Comment utiliser (Android) {#how-to-use-android}
 
-![Accessibility](@site/static/img/plugins/Accessibility/access_turned_off.png)
+![Accessibilité](@site/static/img/plugins/Accessibility/access_turned_off.png)
 
 ***Activer le plugin Accessibilité :***  
 
@@ -72,6 +72,7 @@ La version iOS d'OsmAnd utilise les **outils d'accessibilité intégrés** du sy
 
 2. **Fonctionnalités prises en charge** :
    - **Prise en charge du lecteur d'écran** pour les interactions avec la carte.
+   - **Palettes de couleurs**. VoiceOver lit le nom de la couleur, sa transparence (si la couleur est semi-transparente) et indique si la couleur est sélectionnée. L'option *<Translate ios="true" ids="shared_string_duplicate_color"/>* est disponible pour toute couleur en tant qu'action VoiceOver. Pour les couleurs personnalisées, les options *<Translate ios="true" ids="shared_string_edit_color"/>* et *<Translate ios="true" ids="shared_string_delete_color"/>* sont également disponibles.
    - **Gestes personnalisables** via les réglages iOS.
    - Tous les [gestes OsmAnd](../map/interact-with-map.md#gestures) standards sont disponibles.
 
@@ -114,7 +115,7 @@ Lorsque l'Annonce automatique intelligente est activée, les annonces sont décl
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_accessibility,shared_string_settings"/>*
 
-![Accessibility](@site/static/img/plugins/accessibility/access_new.png)  
+![Accessibilité](@site/static/img/plugins/accessibility/access_new.png)  
 
 Le plugin Accessibilité offre divers paramètres pour personnaliser la navigation et l'interaction pour les utilisateurs en situation de handicap. Ces paramètres sont appliqués par [profil](../personal/profiles.md) dans OsmAnd.
 
@@ -148,7 +149,7 @@ Cette fonctionnalité est conçue pour améliorer la conscience spatiale, en par
 Pour activer :
 *Menu* → *Plugins* → *Accessibilité* → *Paramètres* → *Style de direction* → choisissez **Latéral** ou **Horaire**.
 
-:::info note
+:::info Remarque
 Le Style de direction est une option indépendante. Il n'est pas lié à l'Annonce automatique intelligente et fonctionne indépendamment de son activation.
 :::
 
