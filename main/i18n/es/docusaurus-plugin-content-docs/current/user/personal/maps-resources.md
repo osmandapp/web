@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title:  Mapas y Recursos
 ---
@@ -127,7 +127,7 @@ La pestaña **Descargar** le permite descargar varios tipos de mapas de los serv
 ***La pestaña de descargas consta de grupos de mapas:***
 
 - **Información de la memoria del dispositivo**. Visualice la cantidad de espacio ocupado y libre en su dispositivo.
-- **Contador de mapas** (***Versión gratuita***). Muestra cuántos mapas le quedan por descargar.
+- **Banner <Translate android="true" ids="free_version_title"/>** (*solo versión gratuita*). Muestra su región gratuita y el botón *<Translate android="true" ids="get_unlimited_downloads"/>*. [Más información](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Mapas adicionales](#extra-maps). Muestra los datos del mapa para el [Paquete personalizado](../plugins/custom.md).
 - **Regiones**. Lista por continente y región del mundo: *África, Antártida, Asia, Australia y Oceanía, América Central, Europa, América del Norte, Rusia y América del Sur.*
 - [Mapas del mundo](#world-maps). Una lista de mapas de todo el mundo: *Corrección de altitud del mundo (solo Android)*, *Mapa general del mundo*, *Mapa meteorológico mundial*
@@ -136,7 +136,7 @@ La pestaña **Descargar** le permite descargar varios tipos de mapas de los serv
 - **Otros mapas**. Mapas que no se pueden asignar a la jerarquía de mapas actual porque no son compatibles o estarán disponibles en futuras versiones.
 - [Indicaciones de voz](../navigation/guidance/voice-navigation.md) (*solo Android*). Paquetes de voz para las indicaciones de navegación.
 - [Fuentes de mapa](../map/vector-maps.md#map-fonts-android) (*solo Android*). Archivos de fuentes adicionales para mostrar texto en el mapa.
-- **Buscar ciudad o región** (*solo Android*). Una herramienta de búsqueda rápida en la parte superior de la pestaña de descargas (icono de lupa) para encontrar la ciudad o región necesaria.
+- **Buscar ciudad o región**. Una herramienta de búsqueda rápida en la pestaña de descargas para encontrar la ciudad o región necesaria.
 
 ### Mapas del mundo {#world-maps}
 
@@ -270,7 +270,7 @@ Toque cualquier elemento sin conexión en la pestaña **Local** para abrir sus d
 
 - **Tipo**. El tipo del elemento de datos como **Mapa estándar**, **Wikipedia**, **Curvas de nivel**, etc.
 - **Tamaño**. El tamaño del elemento en MB.
-- **Creado el**. La fecha en que se agregó el elemento.
+- **Creado el**. La fecha en que se añadió el elemento.
 
 Para los mapas en línea, solo se muestra el tipo y el tamaño de los datos en caché.
 
@@ -298,7 +298,7 @@ Cada elemento en la lista de [Fuente de mapa](../map/raster-maps.md) proporciona
 Al ver un elemento de datos local, verá:
 
 - **Tipo**. El tipo de datos de la lista **Local**.
-- **Creado**. La fecha en que se agregó el elemento.
+- **Creado**. La fecha en que se añadió el elemento.
 - **Tamaño**. El tamaño del elemento en MB.
 
 Las **Acciones** disponibles dependen del tipo de datos y pueden incluir **Desactivar**, **Actualizar**, **Renombrar**, **Exportar** y **Eliminar**.

@@ -157,7 +157,7 @@ Solo las rutas con waypoints se pueden añadir a la *Lista de marcadores del map
 
 </Tabs>
 
-Presionando en la esquina izquierda (*Android*) o en la esquina derecha (*iOS*) de una pestaña de *Marcador del mapa* en la *[Lista de marcadores del mapa](../../personal/markers.md#itinerary-list)* y moviéndola hacia arriba o hacia abajo, puede cambiar su orden en la *Lista de navegación* (mientras mueve una tarjeta de marcador, verá una línea que indica dónde se colocará el marcador).
+Pulsando en la esquina izquierda (*Android*) o en la esquina derecha (*iOS*) de una pestaña de *Marcador del mapa* en la *[Lista de marcadores del mapa](../../personal/markers.md#itinerary-list)* y moviéndola hacia arriba o hacia abajo, puede cambiar su orden en la *Lista de navegación* (mientras mueve una tarjeta de marcador, verá una línea que indica dónde se colocará el marcador).
 
 En la versión de Android de la aplicación OsmAnd, hay otras opciones de ordenación para los *Marcadores del mapa* (*<Translate android="true" ids="shared_string_menu,map_markers,shared_string_more"/> →* *Ordenar por* o *Planificar una ruta*).
 

@@ -15,7 +15,7 @@ sidebar_position: 5
 - haz clic derecho en el mapa para establecer los puntos de inicio y fin y los diferentes motores de enrutamiento.
 
 Encuentra el nombre del lugar al que está asociada una calle en los mapas OBF sin conexión
-- Ten un framework Java instalado en tu computadora de escritorio.
+- Ten un framework Java instalado en tu ordenador de escritorio.
 - Descarga OsmAndMapCreator, por ejemplo desde [download.osmand.net/releases](https://download.osmand.net/releases/) y descomprímelo en tu PC.
 - Toma cualquier archivo de mapa con extensión OBF y colócalo en la misma carpeta donde se encuentran todos los archivos de mapcreator.
 - Inicia OsmAndMapCreator en tu PC ejecutando `OsmAndMapCreator.bat` o `OsmAndMapCreator.sh`.

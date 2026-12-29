@@ -138,7 +138,7 @@ Realizar el volcado **congela la aplicación durante 5–10 segundos**. Si toca 
 
 ## Enviar archivos Tombstone (Android) {#send-tombstone-files-android}
 
-:::caution Crucial
+:::caution Importante
 ¡Solo para usuarios avanzados!
 :::
 

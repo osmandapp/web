@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title:  Widgets informativos
 ---
@@ -242,7 +242,7 @@ Los widgets [simples](../widgets/configure-screen.md#widget-panels) de *Ratio de
 
 - Valor **≤ 0.1**:  
   - "0.05" se muestra como "0".
-- Valor **> 0.1 and < 100**:  
+- Valor **> 0.1 y < 100**:  
   - por ejemplo, "50.7643" se muestra como "50.8:1".
 - Valor **> 100:**  
   - "102.35" se muestra como "102:1."
@@ -709,12 +709,12 @@ Este es un widget del complemento Mapillary que proporciona acceso rápido a la 
 <InfoAndroidOnly />
 
 :::note
-Para añadir widgets de Notes de audio/vídeo a la pantalla del mapa, active el [complemento Notes de audio/vídeo](../plugins/audio-video-notes.md) de OsmAnd.
+Para añadir widgets de Notas de audio/vídeo a la pantalla del mapa, active el [complemento Multimedia](../plugins/audio-video-notes.md) de OsmAnd.
 :::
 
 ![Widget de notas de audio y vídeo](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-Estos son widgets del complemento Notas de audio/vídeo que proporcionan acceso rápido para iniciar/detener la toma de notas de audio, vídeo o fotos.  
+Estos son widgets del complemento Multimedia que proporcionan acceso rápido para iniciar/detener la toma de notas de audio, vídeo o fotos.  
 
 Puede configurar qué acción se selecciona por defecto:
 

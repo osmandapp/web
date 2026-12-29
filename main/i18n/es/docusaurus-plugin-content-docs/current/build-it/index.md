@@ -16,7 +16,7 @@ La API de OsmAnd le permite controlar la aplicación OsmAnd instalada. Comenzar 
 
 * Añadir favoritos y marcadores al mapa
 * Navegación entre ubicaciones
-* Creación de notas de audio, video y fotos
+* Creación de notas de audio, vídeo y fotos
 * Inicio y detención de la grabación de pistas GPX
 * Importación de pistas GPX a OsmAnd y navegación a lo largo de ellas
 * Muchas otras características ya están presentes o pueden implementarse bajo petición

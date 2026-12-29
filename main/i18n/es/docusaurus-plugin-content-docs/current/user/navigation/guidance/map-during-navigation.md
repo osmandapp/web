@@ -1,7 +1,7 @@
 ---
 source-hash: 968394db45647827e95cb32f776ef7f818433675c6fb40f6ba7071f88e7d270d
 sidebar_position: 2
-title: Map Screen During Navigation
+title: Pantalla del mapa durante la navegación
 ---
 
 import Tabs from '@theme/Tabs';
@@ -16,12 +16,12 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 
-## Overview {#overview}
+## Resumen {#overview}
 
 Este artículo describe cómo configurar la apariencia del mapa durante la navegación. Esto incluye características como mostrar [PDI a lo largo de la ruta](#show-points-along-the-route), usar [alertas en pantalla](#screen-alerts), [apariencia de la línea de ruta](#route-line-appearance) incluyendo color, ancho y flechas de giro. Estas características están estrechamente relacionadas con los [ajustes de navegación de ruta](../setup/route-navigation.md#settings).
 
 
-## Map During Navigation {#map-during-navigation}
+## Mapa durante la navegación {#map-during-navigation}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -57,7 +57,7 @@ Durante la navegación, la apariencia del mapa se ajusta según el perfil de nav
 
 
 
-## Show Points Along the Route {#show-points-along-the-route}
+## Mostrar puntos a lo largo de la ruta {#show-points-along-the-route}
 
 El ajuste *Mostrar a lo largo de la ruta* le permite configurar parámetros de ruta adicionales y es necesario para el funcionamiento de widgets como el [Nombre de la calle](../../widgets/nav-widgets#street-name) y el [Widget de alertas](../../widgets/nav-widgets.md#alert-widget). Las opciones incluyen mostrar [**PDI**](#points-of-interest-pois) y [**Mis Favoritos**](#my-favorites) a lo largo de la ruta o usarlos como un complemento a los ya configurados para el perfil, así como mostrar una lista completa de [**Advertencias de tráfico**](#traffic-warnings) a lo largo de la ruta.  
 
@@ -65,12 +65,12 @@ El ajuste *Mostrar a lo largo de la ruta* le permite configurar parámetros de r
 - Para el ajuste *Mostrar a lo largo de la ruta*, se recomienda usar [Indicaciones de voz](../guidance/voice-navigation.md) para la navegación.
 - *PDI, Favorito y Advertencias de tráfico* no se muestran en la lista de una ruta que ya ha recorrido.
 
-:::info note
+:::info Nota
 La opción **Mostrar a lo largo de la ruta** afecta solo a las listas de PDI y Mis Favoritos, no al mapa en sí. Los iconos de PDI y Favoritos se muestran en todas partes del mapa independientemente de su distancia de la ruta.
 :::
 
 
-### View and Select Points {#view-and-select-points}
+### Ver y seleccionar puntos {#view-and-select-points}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -95,7 +95,7 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,shared_string_navigation,sh
 Cuando crea una ruta, puede establecer los tipos de puntos que se mostrarán a lo largo de la ruta en la sección *Navegación*.
 
 
-### Points of Interest (POIs) {#points-of-interest-pois}
+### Puntos de interés (PDI) {#points-of-interest-pois}
 
 ![Superposición de PDI en Android](@site/static/img/map/poi_overlay_android.png) ![Superposición de PDI en iOS](@site/static/img/map/poi_overlay_ios.png)
 
@@ -112,20 +112,20 @@ Cuando especifica la visualización de ciertos PDI en *Configurar mapa*, todos s
 - La lista contiene los [tipos de PDI](../../map/point-layers-on-map.md#poi-types) seleccionados e información breve sobre cada uno de ellos, como el *icono de tipo, nombre, distancia desde el punto de ubicación actual hasta el PDI a lo largo de la ruta*, e *indicaciones de a qué lado de la ruta en línea recta y a qué distancia se encuentra el PDI*.  
 
 
-### My Favorites {#my-favorites}
+### Mis Favoritos {#my-favorites}
 
-La lista contiene todos los puntos [Favorito](../../personal/favorites.md#favorite-point) agregados previamente cerca de la ruta que ha creado. Al igual que con los PDI, puede seleccionar la distancia a la que se encuentran estos puntos.  
+La lista contiene todos los puntos [Favorito](../../personal/favorites.md#favorite-point) añadidos previamente cerca de la ruta que ha creado. Al igual que con los PDI, puede seleccionar la distancia a la que se encuentran estos puntos.  
 
 - Si [desactiva la visualización de Favoritos en el mapa](../../map/configure-map-menu.md), no desaparecen de la lista y continúan mostrándose en el [widget](../../widgets/nav-widgets.md#street-name) y anunciándose cuando se acerca a ellos.
 
-- Puede agregar sus *puntos Favoritos* al mapa no solo con anticipación, sino también mientras navega por una ruta.
+- Puede añadir sus *puntos Favoritos* al mapa no solo con anticipación, sino también mientras navega por una ruta.
 
 - *Para actualizar la lista*, desactive Mis Favoritos y luego vuelva a activarlos.
 
 - Cada punto contiene un nombre o coordenadas, un grupo, la distancia desde el punto de ubicación actual hasta el *Favorito* directamente en la línea de la ruta, información sobre qué tan lejos a la derecha o a la izquierda está el punto de la línea, y la dirección de la ruta.
 
 
-### Traffic Warnings {#traffic-warnings}
+### Advertencias de tráfico {#traffic-warnings}
 
 *Las advertencias de tráfico* no se muestran directamente en el mapa como los *PDI* o *Mis Favoritos*.
 
@@ -136,7 +136,7 @@ La lista contiene todos los puntos [Favorito](../../personal/favorites.md#favori
 - Puede eliminar alertas innecesarias de la lista, o tocar el nombre de la alerta para [editar la ubicación](../../map/map-context-menu.md#avoid-road).
 
 
-## Screen Alerts {#screen-alerts}
+## Alertas en pantalla {#screen-alerts}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -159,9 +159,9 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,appl
 | **<Translate android="true" ids="screen_alerts"/>** | Las notificaciones, como advertencias de tráfico o límites de velocidad, aparecerán en la pantalla como un widget. Aparecen en la esquina inferior izquierda mientras navega. | [Tipos de widgets de alerta](../../widgets/nav-widgets.md#alert-widget)   |
 
 
-## Route Line Appearance {#route-line-appearance}
+## Apariencia de la línea de ruta {#route-line-appearance}
 
-:::info Pro feature
+:::info Función Pro
 La personalización de la línea de ruta es una función de pago de [**OsmAnd Pro**](../../purchases/index.md) <ProFeature />.
 :::
 
@@ -197,7 +197,7 @@ El ajuste **Color** cambia los tonos de color de las líneas de ruta. Su color g
 - ***<Translate android="true" id="map_widget_renderer"/>***. Se utiliza con los colores predeterminados. Para una descripción completa de los colores, vaya a [Estilos de mapa predeterminados](../../map/map-styles.md#default-map-styles).  
     ![estilo de mapa](@site/static/img/navigation/route/map_st_2.png)
 
-- ***Personalizado***. Le permite seleccionar una línea en cualquier color y transparencia preferidos. Puede seleccionar diferentes configuraciones para el mapa diurno y por separado para el mapa nocturno. La paleta de colores incluye colores de acceso rápido, una opción para agregar un color personalizado (*+*), y una lista completa de colores disponibles (*Todos los colores*).            
+- ***Personalizado***. Le permite seleccionar una línea en cualquier color y transparencia preferidos. Puede seleccionar diferentes configuraciones para el mapa diurno y por separado para el mapa nocturno. La paleta de colores incluye colores de acceso rápido, una opción para añadir un color personalizado (*+*), y una lista completa de colores disponibles (*Todos los colores*).            
     ![personalizado](@site/static/img/navigation/route/custom_new.png)   ![personalizado](@site/static/img/navigation/route/custom_ios_new.png)
 
 - ***<Translate android="true" id="altitude"/>***. Muestra la altura del punto de la ruta como un gradiente **verde-amarillo-rojo**. El **verde** indica el punto más bajo de la ruta, el **amarillo** indica la altura promedio del punto y el **rojo** es el más alto. Si la diferencia de altitud de la ruta es < 100 metros, el gradiente se aplica parcialmente o no se aplica, por ejemplo, para una subida simple de 100 metros a 150 metros, el gradiente será **verde-amarillo**. Tenga en cuenta que el color no representa el valor absoluto de la altitud.  
@@ -225,7 +225,7 @@ El ajuste **Color** cambia los tonos de color de las líneas de ruta. Su color g
     ![Altitud](@site/static/img/navigation/route/firmness.png)
 
 
-### Width {#width}
+### Ancho {#width}
 
 Puede ajustar el ancho de la línea de la ruta para alinearla con la carretera o el camino que se muestra en el mapa. Para una identificación visual más clara, puede aumentar o disminuir manualmente el ancho de la línea según sea necesario. Para más detalles, consulte el artículo *Tracks y Rutas — [Apariencia](../../map/tracks/appearance.md)*.
 
@@ -239,7 +239,7 @@ Puede ajustar el ancho de la línea de la ruta para alinearla con la carretera o
     ![personalizado](@site/static/img/navigation/route/custom_2.png)  
 
 
-### Turn Arrows {#turn-arrows}
+### Flechas de giro {#turn-arrows}
 
 El ajuste Flechas de giro le permite seleccionar si se muestran flechas de giro en la línea de la ruta.  
 
@@ -250,7 +250,7 @@ El ajuste Flechas de giro le permite seleccionar si se muestran flechas de giro 
     ![Flechas de giro](@site/static/img/navigation/route/turn_arr.png)   ![Flechas de giro iOS](@site/static/img/navigation/route/turn_arr_ios.png)
 
 
-## Related Articles {#related-articles}
+## Artículos relacionados {#related-articles}
 
 - [Parámetros de ruta](../routing/osmand-routing.md#routing-types)
 - [Preparación de la ruta](../setup/route-navigation.md)

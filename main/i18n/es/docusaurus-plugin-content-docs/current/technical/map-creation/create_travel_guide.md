@@ -40,7 +40,7 @@ No recomendamos ubicar tus archivos en la propia carpeta *OsmAnd MapCreator*. Co
 
 ### Importar archivos {#import-files}
 
-Tu archivo debería crearse en segundos. Por defecto, se llamará *travel_guide.sqlite*, pero puedes renombrarlo como quieras. Asegúrate de guardarlo con la extensión de archivo *sqlite*. Por ejemplo, *Milan_weekend_tour.sqlite*. Después de eso, transfiérelo a tu dispositivo. Específicamente, a la carpeta donde se almacenan las guías de viaje de OsmAnd. Puedes verificar la ruta a esa carpeta en *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,application_dir"/>*. Copia el archivo allí usando cualquier administrador de archivos móvil o conectando tu teléfono a la computadora. Reinicia la aplicación.
+Tu archivo debería crearse en segundos. Por defecto, se llamará *travel_guide.sqlite*, pero puedes renombrarlo como quieras. Asegúrate de guardarlo con la extensión de archivo *sqlite*. Por ejemplo, *Milan_weekend_tour.sqlite*. Después de eso, transfiérelo a tu dispositivo. Específicamente, a la carpeta donde se almacenan las guías de viaje de OsmAnd. Puedes verificar la ruta a esa carpeta en *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,application_dir"/>*. Copia el archivo allí usando cualquier administrador de archivos móvil o conectando tu teléfono a el ordenador. Reinicia la aplicación.
 
 ### Usar tu guía {#use-your-guide}
 

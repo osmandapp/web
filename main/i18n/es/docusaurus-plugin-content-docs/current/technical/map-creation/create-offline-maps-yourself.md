@@ -62,7 +62,7 @@ Todos los parámetros adicionales se pueden encontrar en el código en caso de q
 
 | Parámetros | Descripción |
 |---|---|
-| `--add-region-tags` | Ralentiza el proceso de creación de mapas al agregar a cada vía una etiqueta de nombre de región donde se procesó. Solo es necesario para el mapa base mundial o cuando se procesan regiones multinacionales, en todos los demás casos es más fácil tener un nombre adecuado para su archivo, es decir, germany_..., us_.... Si no tiene este parámetro y no lo especifica, es probable que vea insignias de rutas de carreteras / transporte público no localizadas en OsmAnd. |
+| `--add-region-tags` | Ralentiza el proceso de creación de mapas al añadir a cada vía una etiqueta de nombre de región donde se procesó. Solo es necesario para el mapa base mundial o cuando se procesan regiones multinacionales, en todos los demás casos es más fácil tener un nombre adecuado para su archivo, es decir, germany_..., us_.... Si no tiene este parámetro y no lo especifica, es probable que vea insignias de rutas de carreteras / transporte público no localizadas en OsmAnd. |
 | `--keep-only-sea-objects` | Elimina objetos que no forman parte del océano / mar, se utiliza para producir mapas náuticos |
 | `--ram-process` | Especifica que la creación utilizará la base de datos SQLite en RAM en lugar del disco - [más información](#ram-to-process-maps). |
 | `--srtm=<FOLDER>` | Especifica la carpeta con imágenes TIF-DEM, de modo que la información sobre la altura y la pendiente se codificará en las carreteras |
@@ -141,7 +141,7 @@ Después de eso, puedes crear tu archivo SQLite: 'Atlas' -> 'Crear Atlas'.
 
 Por ejemplo, puedes convertir y calibrar cualquier formato de imagen y mapas PDF a mapas en línea de OsmAnd.
 
-[Tutorial en video](https://www.youtube.com/watch?v=Y_fekLfcUOc) sobre el uso del programa.
+[Tutorial en vídeo](https://www.youtube.com/watch?v=Y_fekLfcUOc) sobre el uso del programa.
 
 ### SASPlanet {#sasplanet}
 
@@ -246,7 +246,7 @@ Si lo necesitas, puedes encontrar el archivo de script unite_osmand.py en [GitHu
 
 7. **EXTRA: Convertir un solo GeoPDF a GeoTIFF**
 
-Si, por cualquier motivo, deseas convertir un solo _geopdf_ a _geotiff_, usa el comando _gdal_translate_ e ingresa tus propios parámetros donde se indique con < >. Puedes usar _gdal_translate_ con o sin parámetros opcionales. Puede tardar mucho tiempo en procesarse y el tiff resultante puede ser realmente grande, especialmente al incluir la ortoimagen y el terreno sombreado. Por lo tanto, podría ser una buena idea excluir algunas de las capas PDF (ver el segundo ejemplo).
+Si, por cualquier motivo, deseas convertir un solo _geopdf_ a _geotiff_, usa el comando _gdal_translate_ e introduce tus propios parámetros donde se indique con < >. Puedes usar _gdal_translate_ con o sin parámetros opcionales. Puede tardar mucho tiempo en procesarse y el tiff resultante puede ser realmente grande, especialmente al incluir la ortoimagen y el terreno sombreado. Por lo tanto, podría ser una buena idea excluir algunas de las capas PDF (ver el segundo ejemplo).
 
 **Uso:**
 
@@ -266,7 +266,7 @@ Excluir varias capas de la conversión mediante el parámetro _gdal_pdf_layers_o
 8. **Fuentes:**
 
 - [Gdal2mbtiles](https://github.com/tarwirdur/mbtiles2osmandhttps://gist.github.com/jbaranski/0073f7b98bdf1f64f49988853daed67bhttps://github.com/ecometrica/gdal2mbtiles) (solo como referencia),
-- [Cómo convertir geopdf a geotiff usando GDAL](https://opengislab.com/blog/2016/4/2/usgs-geopdf-to-geotif-con-gdal),
+- [Cómo convertir geopdf a geotiff usando GDAL](https://opengislab.com/blog/2016/4/2/usgs-geopdf-to-geotif-with-gdal),
 - Ver también [Creación de mapas superpuestos para OsmAnd en Linux](https://shallowsky.com/blog/mapping/osmand-making-overlay-maps.html).
 
 ## Problemas comunes {#common-issues}

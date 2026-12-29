@@ -1,5 +1,5 @@
 ---
-source-hash: e36caad58f36cfd88f8d8bd575e69fdf2d3e8f63a1d4a934dba6e473f1b95388
+source-hash: dce48129e9401bf13572038c4c9b6fc296eef8e75071154a1b42ef3022e5e1ed
 sidebar_position: 2
 title:  Búsqueda de Dirección
 ---
@@ -19,13 +19,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 La búsqueda de direcciones funciona sin conexión utilizando mapas descargados. Asegúrese de que el mapa de la región en la que está buscando esté instalado. Los resultados dependen de los datos de direcciones disponibles en OpenStreetMap.
 
-OsmAnd ordena automáticamente los resultados de búsqueda, por lo que los resultados cercanos y más relevantes aparecen más arriba en la lista. En Android, puede cambiar el orden con el chip de ordenación en la parte superior de la lista de resultados. El chip muestra la opción seleccionada. Tóquelo y elija una de las siguientes opciones en el menú *Ordenar por*:
+OsmAnd ordena automáticamente los resultados de búsqueda, por lo que los resultados cercanos y más relevantes aparecen más arriba en la lista. Puede cambiar el orden con el chip de ordenación en la parte superior de la lista de resultados. El chip muestra la opción seleccionada. Tóquelo y elija una de las siguientes opciones en el menú *Ordenar por*:
 - *Relevancia* — Ordena los resultados según su coincidencia con su consulta.
 - *Más cercano* — Ordena los resultados por distancia, mostrando primero los más cercanos.
 
-Además, en Android, aparecen chips con tipos de objetos, como *Pueblo*, *Ciudad*, *Calle* o *Código postal*, encima de los resultados. Toque un chip para mostrar solo los resultados de ese tipo. Lea más en [Ordenar resultados de búsqueda](./search-all.md#sorting-search-results).
+Además, aparecen chips con tipos de objetos, como *Pueblo*, *Ciudad*, *Calle* o *Código postal*, encima de los resultados. Toque un chip para mostrar solo los resultados de ese tipo. Lea más en [Ordenar resultados de búsqueda](./search-all.md#sorting-search-results).
 
-En Android, cuando el centro del mapa está a más de 50 m de su ubicación y el mapa no sigue su posición, la búsqueda se realiza alrededor del centro del mapa, y el campo de búsqueda muestra *Buscar a N km de distancia*. Cuando el centro del mapa está a más de 70 km de su ubicación, aparece un chip con el área de búsqueda, *Centro del mapa* o *Mi ubicación*, junto al chip de ordenación. Tóquelo para elegir dónde buscar. Lea más en [Buscar alrededor](./search-all.md#search-around).
+Cuando el centro del mapa está a más de 50 m de su ubicación y el mapa no sigue su posición, la búsqueda se realiza alrededor del centro del mapa. En este caso, puede aparecer un chip con el área de búsqueda junto al chip de ordenación. Tóquelo para elegir dónde buscar: *Centro del mapa*, *Mi ubicación* (*Android*) o *Cerca de mí* (*iOS*). Lea más en [Buscar alrededor](./search-all.md#search-around).
 
 OsmAnd proporciona varias formas de llegar a la herramienta de *Búsqueda*, donde se encuentra la sección **Búsqueda de Dirección**.
 
@@ -59,7 +59,11 @@ La pestaña *Dirección* contiene botones para diferentes formas de buscar por d
 - [**Búsqueda por código postal**](#postcode-search) — Siempre disponible. Cambia el campo de búsqueda a la entrada de código postal. La lista permanece vacía hasta que escriba al menos un carácter, luego aparecen los resultados coincidentes.
 - [**Búsqueda por coordenadas**](#coordinates-search) — Siempre disponible. Abre la pantalla de entrada de coordenadas.
 
-La lista **Ciudades más cercanas** se muestra debajo de los botones y muestra hasta 15 ciudades y pueblos alrededor de la ubicación de búsqueda, su posición o el centro del mapa. Cada elemento muestra el nombre, su tipo, *Ciudad* o *Pueblo*, y la distancia y dirección desde la ubicación de búsqueda. En Android, también se muestra la región.
+En iOS, los botones se organizan en dos grupos: *Seleccionar calle en &lt;ciudad&gt;* y *Seleccionar ciudad* en el primer grupo, y *Búsqueda por código postal* y *Búsqueda por coordenadas* en el segundo.
+
+En Android, la pestaña *Dirección* solo muestra resultados de direcciones: ciudades, pueblos, aldeas, calles, edificios y códigos postales. Los PDI y los artículos de Wikipedia no aparecen en sus listas.
+
+La lista **Ciudades más cercanas** se muestra debajo de los botones y muestra hasta 15 ciudades y pueblos alrededor de la ubicación de búsqueda, su posición o el centro del mapa. Cada elemento muestra el nombre, su tipo, *Ciudad* o *Pueblo*, la distancia y dirección desde la ubicación de búsqueda y la región. Toque una ciudad para abrir la lista de sus calles.
 
 ## Búsqueda de texto completo {#full-text-search}
 
@@ -116,7 +120,7 @@ La búsqueda de direcciones en OsmAnd es tolerante a diferentes formatos de entr
 - eliminar información extra;
 - buscar solo por nombre de calle.
 
-Sin embargo, las consultas muy cortas o generales (por ejemplo, “Apple”) pueden devolver una mezcla de direcciones y PDIs, incluyendo una marca, nombre de calle o localidad con el mismo nombre. Para mejorar la precisión, intente agregar más detalles como el nombre de la ciudad, la calle o el nombre del PDI.
+Sin embargo, las consultas muy cortas o generales (por ejemplo, “Apple”) pueden devolver una mezcla de direcciones y PDIs, incluyendo una marca, nombre de calle o localidad con el mismo nombre. Para mejorar la precisión, intente añadir más detalles como el nombre de la ciudad, la calle o el nombre del PDI.
 
 El motor de búsqueda también tolera variaciones comunes en el formato de direcciones como diferentes órdenes de palabras, diferencias de ortografía, abreviaturas o formatos de números de casa. La tabla a continuación muestra variaciones típicas de búsqueda que pueden devolver la misma dirección.
 
@@ -143,7 +147,7 @@ El motor de búsqueda también tolera variaciones comunes en el formato de direc
 
 <TabItem value="ios" label="iOS">
 
-![Búsqueda de Calle iOS](@site/static/img/search/town_search_ios.png)
+![Búsqueda de Calle iOS](@site/static/img/search/town_search_ios.webp)
 
 </TabItem>
 
@@ -153,8 +157,8 @@ Esta forma de búsqueda facilita la localización de lugares específicos dentro
 
 - Para ello, toque **Primero especificar ciudad/pueblo/localidad** (Android) o **Seleccionar ciudad** (iOS).
 - En la lista que se abre, seleccione la localidad requerida. [Aquí](#full-text-search) se describe el orden en que se muestran las consultas de búsqueda y qué información está disponible sobre cada elemento.
-- En Android, toque el chip de ordenación para elegir *Relevancia* o *Más cercano*. Cuando el centro del mapa está a más de 70 km de su ubicación, utilice el chip de área de búsqueda para elegir entre *Centro del mapa* y *Mi ubicación*. Los chips con tipos de localidad encontrados en los resultados, como *Ciudad*, *Pueblo* o *Aldea*, aparecen encima de la lista. Toque un chip para mostrar solo los resultados de ese tipo.
-- En la siguiente pantalla, puede continuar refinando la dirección o mostrar la localidad en el mapa. En iOS, toque *Mostrar en el mapa* debajo del campo de búsqueda. En Android, toque el botón *Mostrar en el mapa*, el botón flotante en la esquina inferior derecha.
+- Toque el chip de ordenación para elegir *Relevancia* o *Más cercano*. Utilice el chip de área de búsqueda para elegir dónde buscar. Los chips con tipos de localidad encontrados en los resultados, como *Ciudad*, *Pueblo* o *Aldea*, aparecen encima de la lista. Toque un chip para mostrar solo los resultados de ese tipo.
+- En la siguiente pantalla, puede continuar refinando la dirección o mostrar la localidad en el mapa. Toque el botón *Mostrar en el mapa* en la parte inferior de la pantalla.
 - Para especificar su búsqueda, puede introducir todo o sólo parte del nombre de la ciudad, pueblo o aldea donde se encuentra la dirección que busca. Esto le permite acotar la búsqueda y obtener una lista más precisa.
 - Al tocar el último elemento de la dirección, el número de la casa o el nombre de la intersección, se abre el [menú contextual del mapa](../map/map-context-menu.md#select-an-object-single-tap) del objeto.  
 
@@ -176,7 +180,7 @@ Esta forma de búsqueda facilita la localización de lugares específicos dentro
 
 <TabItem value="ios" label="iOS">
 
-![Búsqueda de Calle iOS](@site/static/img/search/address_street_search_3_ios.png) ![Búsqueda de Calle iOS](@site/static/img/search/address_street_search_4_ios.png)
+![Búsqueda de Calle iOS](@site/static/img/search/address_street_search_ios.webp) ![Búsqueda de Calle iOS](@site/static/img/search/address_street_search_4_ios.png)
 
 </TabItem>
 
@@ -186,7 +190,7 @@ La búsqueda de calles se realiza en la última ciudad que buscó. Su nombre se 
 
 - Para utilizar este tipo de búsqueda, toque **Buscar calle en &lt;ciudad&gt;** (*Android*) o **Seleccionar calle en &lt;ciudad&gt;** (*iOS*).
 - El nombre de la ciudad ya está introducido en el campo de búsqueda, y la lista de sus calles se abre inmediatamente. En el campo de búsqueda junto al nombre de la ciudad, puede empezar a escribir el nombre de la calle y la lista se irá refinando, ofreciéndole los resultados más apropiados.
-- En Android, toque el chip de ordenación para elegir *Relevancia* o *Más cercano*. Cuando el centro del mapa está a más de 70 km de su ubicación, utilice el chip de área de búsqueda para elegir entre *Centro del mapa* y *Mi ubicación*. Los chips con tipos de objetos encontrados en los resultados, como *Calle* o *Edificio*, aparecen encima de la lista. Toque un chip para mostrar solo los resultados de ese tipo.
+- Toque el chip de ordenación para elegir *Relevancia* o *Más cercano*. Utilice el chip de área de búsqueda para elegir dónde buscar. Los chips con tipos de objetos encontrados en los resultados, como *Calle* o *Edificio*, aparecen encima de la lista. Toque un chip para mostrar solo los resultados de ese tipo.
 - Seleccione una calle para abrir la lista de sus edificios. Seleccione el número de casa requerido para abrir el [menú contextual del mapa](../map/map-context-menu.md#select-an-object-single-tap) de la dirección.
 - En otros aspectos, la búsqueda de calles es la misma que en [Seleccionar Ciudad](#select-city).
 
@@ -204,28 +208,22 @@ La búsqueda de calles se realiza en la última ciudad que buscó. Su nombre se 
 
 ![Búsqueda por Código Postal Android](@site/static/img/search/postcode_android.webp)
 
-Toque **Búsqueda por código postal** en la pestaña *Dirección*. La lista permanece vacía hasta que empiece a escribir. Introduzca el código postal, incluso un solo dígito, y la aplicación ofrece una lista de códigos postales coincidentes.
-
-- Toque el chip de ordenación para elegir *Relevancia* o *Más cercano*. Cuando el centro del mapa está a más de 70 km de su ubicación, utilice el chip de área de búsqueda para elegir entre *Centro del mapa* y *Mi ubicación*. Toque el chip *Código postal* para mostrar solo los códigos postales en la lista.
-- Seleccione el código postal requerido. Se abre la lista de calles con este código postal, y el código postal permanece en el campo de búsqueda.
-- Para refinar la dirección, seleccione una calle y luego el número de casa. Esto abre el [menú contextual del mapa](../map/map-context-menu.md#select-an-object-single-tap) de la dirección.
-- Para ver el propio código postal en el mapa, toque el botón *Mostrar en el mapa*, el botón flotante en la esquina inferior derecha. El mapa se abre con el [menú contextual](../map/map-context-menu.md#select-an-object-single-tap) del código postal.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Búsqueda por Código Postal iOS](@site/static/img/search/postcode_ios.png)
-
-**Para utilizar la *Búsqueda por código postal*, sólo tiene que introducir el número**, que puede constar incluso de un solo dígito, y la aplicación le ofrecerá una lista de los códigos postales pertinentes disponibles.
-
-- Seleccione el código requerido y tóquelo.
-- Puede utilizar la función *Mostrar &lt;código postal&gt; en el mapa*. Esto abre un [menú contextual del mapa](../map/map-context-menu.md#select-an-object-single-tap) con el código postal seleccionado sin ninguna información adicional sobre la ubicación.
-- Puede refinar su búsqueda por este código seleccionando primero la calle requerida de la lista y luego el número.
+![Búsqueda por Código Postal iOS](@site/static/img/search/postcode_ios.webp)
 
 </TabItem>
 
 </Tabs>
+
+Toque **Búsqueda por código postal** en la pestaña *Dirección*. La lista permanece vacía hasta que empiece a escribir. Introduzca el código postal, incluso un solo dígito, y la aplicación ofrece una lista de códigos postales coincidentes.
+
+- Toque el chip de ordenación para elegir *Relevancia* o *Más cercano*. Utilice el chip de área de búsqueda para elegir dónde buscar. Toque el chip *Código postal* para mostrar solo los códigos postales en la lista.
+- Seleccione el código postal requerido. Se abre la lista de calles con este código postal, y el código postal permanece en el campo de búsqueda.
+- Para refinar la dirección, seleccione una calle y luego el número de casa. Esto abre el [menú contextual del mapa](../map/map-context-menu.md#select-an-object-single-tap) de la dirección.
+- Para ver el propio código postal en el mapa, toque el botón *Mostrar en el mapa* en la parte inferior de la pantalla. El mapa se abre con el [menú contextual](../map/map-context-menu.md#select-an-object-single-tap) del código postal.
 
 **La búsqueda por código postal puede ser útil cuando:**
 
@@ -249,7 +247,7 @@ Para más información, lea los **[datos de códigos postales del Reino Unido](h
 
 <TabItem value="ios" label="iOS">
 
-![Búsqueda por Coordenadas iOS](@site/static/img/search/coordinates_search_ios.png)
+![Búsqueda por Coordenadas iOS](@site/static/img/search/coordinates_search_ios.webp)
 
 </TabItem>
 

@@ -475,7 +475,7 @@ Es posible que deba realizar los siguientes pasos antes de hacerlo, de lo contra
 
 <InfoAndroidOnly/>
 
-Los [Atajos de la aplicación](https://support.google.com/android/answer/9450271) están disponibles para el icono de OsmAnd. Simplemente toque prolongadamente el icono de OsmAnd en la pantalla de su dispositivo para abrir el menú de atajos de la aplicación. Aquí, puede presionar brevemente para seleccionar las siguientes acciones: *Navegar a Casa*, *Navegar al Trabajo*, *Iniciar Grabación*, *Buscar*, *Mis lugares*, *Navegar a*. Un toque prolongado en una acción le permite añadir un nuevo icono de acción a la pantalla de su dispositivo.
+Los [Atajos de la aplicación](https://support.google.com/android/answer/9450271) están disponibles para el icono de OsmAnd. Simplemente toque prolongadamente el icono de OsmAnd en la pantalla de su dispositivo para abrir el menú de atajos de la aplicación. Aquí, puede pulsar brevemente para seleccionar las siguientes acciones: *Navegar a Casa*, *Navegar al Trabajo*, *Iniciar Grabación*, *Buscar*, *Mis lugares*, *Navegar a*. Un toque prolongado en una acción le permite añadir un nuevo icono de acción a la pantalla de su dispositivo.
 
 Toque un icono de acción para iniciar inmediatamente la aplicación con la acción seleccionada.
 

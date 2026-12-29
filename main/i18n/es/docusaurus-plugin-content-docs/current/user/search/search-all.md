@@ -1,5 +1,5 @@
 ---
-source-hash: 83c6b3cc35441b3510683f9cda657be179761027b2c6e5d5aac6777b74251f2f
+source-hash: d87b1741585c35fa39f8bc1e8d1cc99637b5755bd9068e0f5c28a2f2409f8270
 sidebar_position: 1
 title:  Buscar todo
 ---
@@ -35,7 +35,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-![Lista de PDI de búsqueda iOS](@site/static/img/search/poi_list_1_ios.png)  
+![Lista de PDI de búsqueda iOS](@site/static/img/search/poi_list_1_ios.webp)  
 
 </TabItem>
 
@@ -97,6 +97,16 @@ To avoid confusion, sometimes the key or value is surrounded by quotation marks:
 
 ![Lista de PDI de búsqueda Android](@site/static/img/search/search_sort_by.webp)
 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Lista de PDI de búsqueda iOS](@site/static/img/search/search_sort_by_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
 OsmAnd ordena automáticamente los resultados de la búsqueda según varios criterios:
 
 1. **Coincidencia de consultas** — Los resultados que contienen coincidencias exactas o parciales con las palabras que introdujo se muestran más arriba.
@@ -113,34 +123,6 @@ También puede cambiar manualmente el orden de clasificación de los resultados 
 - **Relevancia** — Ordena los resultados de búsqueda por relevancia con respecto a la consulta de búsqueda.
 - **Más cercano** — Ordena los resultados de búsqueda por distancia, mostrando primero los resultados más cercanos.
 
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-OsmAnd ordena automáticamente los resultados de la búsqueda según varios criterios:
-
-1. **Coincidencia de consultas** — Los resultados que contienen coincidencias exactas o parciales con las palabras que introdujo se muestran más arriba.
-
-2. **Relevancia** — Los objetos cuyos nombres coinciden estrechamente con la consulta de búsqueda suelen mostrarse más arriba en los resultados.
-
-3. **Tipo de objeto** — Dependiendo de la consulta, los resultados pueden incluir diferentes tipos de objetos como ciudades, calles, direcciones o PDI.
-
-4. **Distancia** — Cuando los resultados tienen criterios de coincidencia y tipos de objeto similares, los resultados más cercanos a la ubicación actual del usuario se muestran primero.
-
-5. **Importancia** — Los lugares emblemáticos conocidos o lugares referenciados con frecuencia pueden aparecer más arriba en los resultados cuando coinciden estrechamente con la consulta de búsqueda.
-
-***Por ejemplo***, una consulta de búsqueda *oficina de correos* mostrará primero las oficinas de correos más cercanas, incluso si hay otros elementos con nombres similares a una distancia mayor.  
-
-***Limitaciones actuales:***
-
-- No hay una configuración manual para cambiar el orden de clasificación de los resultados de búsqueda.
-- El proceso de clasificación es **gestionado automáticamente** por OsmAnd, basándose en los criterios enumerados anteriormente.
-- En los casos en que los resultados de la búsqueda son demasiado amplios, OsmAnd puede **limitar los resultados mostrados** a aquellos con la mayor precisión de coincidencia de palabras.
-
-</TabItem>
-
-</Tabs>
-
 
 ### Búsqueda de texto completo {#full-text-search}
 
@@ -154,7 +136,7 @@ OsmAnd ordena automáticamente los resultados de la búsqueda según varios crit
 
 <TabItem value="ios" label="iOS">
 
-![Búsqueda de favoritos iOS](@site/static/img/search/favorite_search_ios.png)  
+![Búsqueda de favoritos iOS](@site/static/img/search/favorite_search_ios.webp)  
 
 </TabItem>
 
@@ -166,11 +148,13 @@ Puede encontrar la ubicación requerida en el mapa a partir de la lista de punto
 
 2. A medida que escribe, la lista muestra los resultados que coinciden con su consulta. Los resultados se ordenan tal como se describe en la sección [Ordenar resultados de búsqueda](#sorting-search-results).
 
-3. Al buscar por nombre en Android, OsmAnd muestra chips de tipo de PDI según los tipos representados en los resultados de búsqueda. Toque un chip para filtrar los resultados por el tipo de PDI seleccionado. Puede seleccionar varios tipos de PDI. Una vez seleccionado, un chip se mueve a la primera posición de la lista. Toque de nuevo un chip seleccionado para anular la selección y volver a los resultados de búsqueda completos.
+3. Al buscar por nombre, OsmAnd muestra chips de tipo de PDI según los tipos representados en los resultados de búsqueda. Toque un chip para filtrar los resultados por el tipo de PDI seleccionado. Puede seleccionar varios tipos de PDI. Una vez seleccionado, un chip se mueve a la primera posición de la lista. Toque de nuevo un chip seleccionado para anular la selección y volver a los resultados de búsqueda completos.
 
 4. Si introduce un [nombre de marca](../search/search-poi.md#how-to-use), la lista comenzará con los resultados por este nombre, ordenados por la distancia más cercana.
 
 5. Los resultados de la búsqueda también pueden incluir un [artículo de la Guía de viaje](../plan-route/travel-guides.md#travel-article). Al tocarlo se abre directamente el artículo, en lugar de mostrar una ubicación en el mapa.
+
+Si no se encuentra nada, los resultados de búsqueda muestran el mensaje *No hay resultados para* con su consulta y el radio de búsqueda. Toque *Aumentar radio* para buscar en un área más amplia. Si se han aplicado filtros a una categoría de PDI, toque *Quitar filtros* para restablecerlos.
 
 :::note Limitaciones de los datos TIGER en las búsquedas de direcciones
 OsmAnd ha integrado los [**datos TIGER**](../../technical/algorithms/trace-address-search-issues.md#us-address-search-and-tiger-data) en los mapas de EE. UU. para proporcionar información sobre las direcciones de EE. UU. El conjunto de datos TIGER se basa en **rangos** y no contiene números de casa precisos, por lo que algunas direcciones pueden faltar o ser inexactas.
@@ -178,13 +162,27 @@ OsmAnd ha integrado los [**datos TIGER**](../../technical/algorithms/trace-addre
 
 ### Búsqueda espacial {#spatial-search}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
 
-![Búsqueda espacial](@site/static/img/search/spatial_search.webp)
+<TabItem value="android" label="Android">
 
-La Búsqueda espacial es un motor de búsqueda experimental que tiene en cuenta la ubicación relativa de los objetos entre sí, no solo la coincidencia de sus nombres con la consulta. Ayuda a OsmAnd a interpretar correctamente las consultas que combinan varias partes, como un nombre de lugar y una categoría de PDI.
+![Búsqueda espacial Android](@site/static/img/search/spatial_search.webp)
 
-La Búsqueda espacial está desactivada de forma predeterminada. Para activarla, vaya a los ajustes del [complemento de Desarrollo de OsmAnd](../plugins/development.md#internal-algorithms) y active *Usar búsqueda de texto espacial*. Cuando está activada, la Búsqueda espacial reemplaza al motor de búsqueda estándar para consultas de PDI y direcciones.
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Búsqueda espacial iOS](@site/static/img/search/spatial_search_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+La Búsqueda espacial es un motor de búsqueda que tiene en cuenta la ubicación relativa de los objetos entre sí, no solo la coincidencia de sus nombres con la consulta. Ayuda a OsmAnd a interpretar correctamente las consultas que combinan varias partes, como un nombre de lugar y una categoría de PDI.
+
+La Búsqueda espacial está activada de forma predeterminada y se utiliza para consultas de PDI y direcciones. Para usar en su lugar el motor de búsqueda estándar, vaya a los ajustes del [complemento de Desarrollo de OsmAnd](../plugins/development.md#internal-algorithms) y desactive *<Translate android="true" ids="use_spatial_search"/>*. En iOS, esta opción se encuentra en la sección *<Translate ios="true" ids="shared_string_search"/>*.
+
+**Nota:** La Búsqueda espacial funciona con mapas de la edición de julio de 2026 o posteriores. Si tiene mapas más antiguos después de actualizar OsmAnd desde una versión anterior a la 5.5, el mensaje *<Translate android="true" ids="outdated_maps_warning_title"/>* se muestra una vez. Toque *<Translate android="true" ids="shared_string_update"/>* para abrir la lista de actualizaciones de mapas. Si hay un mapa de una edición anterior descargado a menos de 100 km de la ubicación de búsqueda, se utiliza el motor de búsqueda estándar y una fila en la parte superior de los resultados de búsqueda le ofrece actualizar sus mapas. Tóquela para abrir *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>*. Tras la actualización, la Búsqueda espacial se utiliza a partir de su siguiente consulta.
 
 Con la Búsqueda espacial puede:
 - Buscar un PDI en un lugar específico. Introduzca una categoría y un nombre de lugar en una sola consulta, por ejemplo, Hotel Berlín. El nombre del lugar se utiliza como área de búsqueda y la categoría se busca dentro de él.
@@ -193,21 +191,41 @@ Con la Búsqueda espacial puede:
 - Utilizar diferentes formatos de nombres de calles y nombres de categorías traducidos en sus consultas. Las categorías se encuentran por sus nombres en el idioma de la aplicación, en inglés, en el [idioma del mapa](../map/vector-maps.md#map-language) y en el idioma principal de la región donde busca. Por ejemplo, con la aplicación en ucraniano, `schule` en Leipzig encuentra la categoría Escuela.
 - Encontrar una categoría por otras palabras que la gente usa habitualmente para referirse a ella. Por ejemplo, `RV park` encuentra Zona de caravanas.
 - Obtener resultados más rápidos al buscar por categorías de PDI populares, como farmacia, aparcamiento o restaurante.
+- Ver los resultados de direcciones en dos líneas. La primera línea muestra el número de casa y la calle, y la segunda, la ciudad. Toque una calle en los resultados para ver una lista de sus edificios.
+- Encontrar áreas, como límites administrativos. Aparecen en los resultados con el tipo *<Translate android="true" ids="city_type_boundary"/>*.
+- Ver como resultados separados los artículos de Wikipedia y las direcciones con el mismo nombre.
+- Encontrar lugares por una propiedad que comparten varios tipos de PDI, como una especialidad médica. Por ejemplo, la fila `Paediatrics` enumera los tipos que tienen esta especialidad (*Hospital, Médicos…*). Tóquela para ver todos los lugares con esta especialidad, incluidos médicos, clínicas y hospitales.
+- Encontrar tiendas que ofrecen servicios postales. Introduzca `Post partner` para verlas en los resultados. La categoría `Post office` muestra solo las oficinas de correos.
+- Obtener una consulta corregida cuando una palabra tiene una errata. Si a una palabra de cuatro o más letras le falta una letra, le sobra una, tiene una incorrecta o dos intercambiadas, aparece en los resultados una fila con la consulta corregida y un icono de búsqueda naranja. Tóquela para buscar la consulta corregida. Por ejemplo, `dersden` sugiere `dresden`.
 
 Mientras escribe una palabra, los resultados de búsqueda muestran las categorías de PDI coincidentes como filas y los lugares con nombres coincidentes. Los lugares de una categoría aparecen en los resultados cuando escribe completa una palabra del nombre de la categoría. Por ejemplo, `ca` muestra filas de categorías y nombres coincidentes, y `cafe` lista cafeterías.
+
+Si el lugar que busca está lejos de la ubicación de búsqueda, toque *<Translate android="true" ids="show_more"/>* hasta que se muestren todos los resultados y, a continuación, toque *<Translate android="true" ids="increase_search_radius"/>* debajo de la lista. Puede aumentar el radio dos veces, hasta 700 km. Después, el botón deja de mostrarse.
 
 **Nota:** Si una palabra corta coincide con un número muy grande de objetos en sus mapas descargados, solo se busca como palabra completa. Escriba más letras para ver los resultados que empiezan por ella.
 
 ### Buscar alrededor {#search-around}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Buscar alrededor](@site/static/img/search/search_around_berlin.webp)
 
-Cuando el centro del mapa está a más de 50 m de su ubicación y el mapa no sigue su posición, la búsqueda se realiza alrededor del centro del mapa y el campo de búsqueda muestra *Buscar a N km*. Cuando el centro del mapa está a más de 70 km de su ubicación, aparece un chip con el área de búsqueda junto al chip de ordenación. El chip muestra la opción seleccionada. Toque el chip y elija una de las siguientes opciones en el menú *Buscar alrededor*:
-- **Centro del mapa** — Busca alrededor del centro actual del mapa. Esta opción está seleccionada de forma predeterminada.
-- **Mi ubicación** — Busca alrededor de su ubicación actual.
-- **Nombre del lugar** — Busca alrededor de un lugar que haya encontrado con la [Búsqueda espacial](#spatial-search). Por ejemplo, introduzca *Hotel Berlín* y luego toque *Hotel cerca de Berlín* en la parte superior de los resultados de búsqueda. *Berlín* aparece en el chip y se muestran hoteles alrededor de Berlín. Esta opción solo está disponible cuando la Búsqueda espacial está activada. 
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Búsqueda de favoritos iOS](@site/static/img/search/search_around_ios.webp)  
+
+</TabItem>
+
+</Tabs>
+
+Cuando el centro del mapa está a más de 50 m de su ubicación y el mapa no sigue su posición, la búsqueda se realiza alrededor del centro del mapa y el campo de búsqueda muestra *Buscar a N km*. Aparece un chip con el área de búsqueda junto al chip de ordenación. En Android, aparece cuando el centro del mapa está a más de 70 km de su ubicación. En iOS, aparece siempre que la búsqueda se realiza alrededor del centro del mapa. El chip muestra la opción seleccionada. Tóquelo y elija una de las siguientes opciones:
+- **Centro del mapa** — Busca alrededor del centro actual del mapa. Esta opción está seleccionada de forma predeterminada. En iOS, la opción muestra la distancia desde el centro del mapa hasta su ubicación.
+- **Mi ubicación** (*Android*) / **Cerca de mí** (*iOS*) — Busca alrededor de su ubicación actual.
+- **Nombre del lugar** — Busca alrededor de un lugar que haya encontrado con la [Búsqueda espacial](#spatial-search). Por ejemplo, introduzca *Hotel Berlín* y luego toque *Hotel cerca de Berlín* en la parte superior de los resultados de búsqueda. *Berlín* aparece en el chip y se muestran hoteles alrededor de Berlín. Esta opción no está disponible cuando se utiliza el motor de búsqueda estándar. 
 
 ### Buscar en el mapa {#search-on-the-map}
 
@@ -229,11 +247,15 @@ Cuando el centro del mapa está a más de 50 m de su ubicación y el mapa no sig
 
 OsmAnd le permite buscar puntos que se muestran en un mapa en la pantalla de su dispositivo. Para hacer esto:
 
-- Utilice [una de las formas](#how-to-use) para acceder a la herramienta de Búsqueda.
+- Utilice [una de las formas](#how-to-use) para acceder a la herramienta de Búsqueda. En iOS, la Búsqueda se abre como un panel lateral, y puede mover y ampliar el mapa mientras está abierta.
 - Comience a escribir el nombre o la dirección en el cuadro de búsqueda.
-- Aparecerá un cuadro con el botón *Mostrar en el mapa* debajo del campo de entrada de búsqueda. En Android, el botón de acción flotante (FAB) *Mostrar en el mapa* aparece en la parte inferior de la pantalla de resultados de búsqueda.
-- Toque este botón para ir al mapa.
+- El botón *Mostrar en el mapa* aparece cuando los resultados incluyen al menos una calle, un PDI u otro objeto del mapa. Es un botón de acción flotante (FAB) en la parte inferior de la pantalla de resultados de búsqueda. Si los resultados solo contienen categorías, coordenadas, Favoritos o sugerencias de búsqueda, el botón está oculto.
+- Toque este botón para ir al mapa. Los lugares encontrados se muestran en el mapa. Toque un lugar para abrir su [menú contextual](../map/map-context-menu.md).
 - Puede continuar escribiendo su consulta en la parte superior de la pantalla.
+- Para ver los lugares encontrados como lista, toque el botón *Lista* en la barra de herramientas de búsqueda. La lista se abre en un panel sobre el mapa.
+- En iOS, toque el icono *<Translate ios="true" ids="poi_filter_keep_on_map"/>* en la barra de herramientas de búsqueda para mantener la categoría encontrada en el mapa como una [capa de PDI](../map/point-layers-on-map.md#points-of-interest-pois) después de cerrar la búsqueda. El icono aparece para las categorías de PDI y los filtros personalizados guardados que aún no están en la capa.
+
+Cuando vuelve del mapa, se abre de nuevo la pantalla de búsqueda anterior.
 
 
 ### Buscar cerca {#search-nearby}
@@ -255,7 +277,7 @@ Puede utilizar la búsqueda en las proximidades de una ubicación específica. P
 
 <TabItem value="ios" label="iOS">
 
-![Búsqueda iOS](@site/static/img/search/street_search_ios.png)  
+![Búsqueda iOS](@site/static/img/search/street_search_ios_2.webp)  
 
 </TabItem>
 
@@ -276,13 +298,13 @@ La **Búsqueda de dirección** utiliza datos de OpenStreetMap. Este tipo de bús
 
 <TabItem value="ios" label="iOS">
 
-![Búsqueda en el historial](@site/static/img/search/history_search_ios.png)
+![Búsqueda en el historial](@site/static/img/search/history_search_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-En Android, la pestaña **Explorar** en la herramienta de Búsqueda le ayuda a descubrir rápidamente lugares cerca de su ubicación actual y acceder a su historial. En iOS, la pestaña **Historial** le permite buscar de nuevo lugares, direcciones o lugares visitados con frecuencia encontrados anteriormente sin volver a introducir la consulta. Para más información, consulte el artículo [Búsqueda Explorar](./search-history.md).
+La pestaña **Explorar** en la herramienta de Búsqueda le ayuda a descubrir rápidamente lugares cerca de su ubicación actual y acceder a su historial. Para más información, consulte el artículo [Búsqueda Explorar](./search-history.md).
 
 
 ## Búsqueda de PDI {#search-poi}
@@ -297,7 +319,7 @@ En Android, la pestaña **Explorar** en la herramienta de Búsqueda le ayuda a d
 
 <TabItem value="ios" label="iOS">
 
-![Buscar PDI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Buscar PDI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 

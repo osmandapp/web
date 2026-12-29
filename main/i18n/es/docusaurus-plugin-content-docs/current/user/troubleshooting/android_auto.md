@@ -34,4 +34,4 @@ La orientación del mapa en dirección de movimiento está [invertida y se tamba
 
 En la mayoría de los casos, todos los tipos de **señales** permanecen a un volumen máximo constante, que no se ve afectado por la configuración de reproducción de audio simultánea. Para cambiar el volumen de las indicaciones de navegación de OsmAnd al usar Android Auto, vaya a *Configuración → Voz → Volumen de voz* en la pantalla del sistema multimedia del vehículo.
 
-Si este método no funciona, hay otra opción. Para ajustar el volumen de las notificaciones, debe activar el Asistente de Google durante una llamada. Mantenga presionado el botón del volante que activa el Asistente de Google y, durante la llamada, ajuste el volumen usando el tablero o el volante.
+Si este método no funciona, hay otra opción. Para ajustar el volumen de las notificaciones, debe activar el Asistente de Google durante una llamada. Mantenga pulsado el botón del volante que activa el Asistente de Google y, durante la llamada, ajuste el volumen usando el tablero o el volante.

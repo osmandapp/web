@@ -95,7 +95,7 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_re
 
 </Tabs>
 
-Configuraciones especiales para carreteras, donde puedes cambiar los colores para que coincidan con el atlas de carreteras o agregar carreteras de alto contraste o contornos audaces para las carreteras.
+Configuraciones especiales para carreteras, donde puedes cambiar los colores para que coincidan con el atlas de carreteras o añadir carreteras de alto contraste o contornos audaces para las carreteras.
 
 - **<Translate android="true" ids="rendering_value_default_name"/>**. Estilo predeterminado para autopistas. Mira la [Leyenda del mapa](../map-legend/index.md).  
 ![Estilo de carretera de mapa predeterminado](@site/static/img/map/map-road-style-default.png)
@@ -237,14 +237,14 @@ Al navegar por las ciudades, necesitas una vista más contrastada del transporte
 
 <TabItem value="android" label="Android">  
 
-Puedes elegir esta configuración manteniendo presionado el botón "+" o "-" en la pantalla o:  
+Puedes elegir esta configuración manteniendo pulsado el botón "+" o "-" en la pantalla o:  
 *<Translate android="true" ids="shared_string_menu,configure_map,map_widget_map_rendering,map_magnifier"/>*  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-Puedes elegir esta configuración manteniendo presionado el botón "+" o "-" en la pantalla o:  
+Puedes elegir esta configuración manteniendo pulsado el botón "+" o "-" en la pantalla o:  
 *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_renderer,map_magnifier"/>*
 
 </TabItem>
@@ -535,7 +535,7 @@ La sección **Recientes** muestra los sistemas de coordenadas utilizados recient
 
 Por defecto, la cuadrícula utiliza el formato DDD.DDDDD. El formato que selecciones en este menú se aplica solo a la cuadrícula de coordenadas.
 
-[Acción rápida](../widgets/quick-action.md#overview): También puedes agregar un interruptor rápido *Mostrar/Ocultar Cuadrícula de coordenadas* al grupo [Configurar mapa](../widgets/quick-action.md#configure-map) para un acceso rápido.
+[Acción rápida](../widgets/quick-action.md#overview): También puedes añadir un interruptor rápido *Mostrar/Ocultar Cuadrícula de coordenadas* al grupo [Configurar mapa](../widgets/quick-action.md#configure-map) para un acceso rápido.
 
 
 ## Rutas {#routes}

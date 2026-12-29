@@ -221,7 +221,7 @@ Los atributos de la carretera son accesibles en los [Detalles de la ruta](#how-t
 
 - [**Pendiente**](https://wiki.openstreetmap.org/wiki/Key:incline).  Indica qué porcentaje de pendientes hay en su ruta.
 
-- [**Lisura**](https://wiki.openstreetmap.org/wiki/Key:smoothness). Aplicable a todo tipo de caminos y áreas, como autopistas, estacionamientos, playas y senderos, e indica la usabilidad de la ruta. Le brinda información de que puede conducir sin un riesgo significativo de daños, como en los bajos del vehículo, o lesiones, como una caída.  
+- [**Lisura**](https://wiki.openstreetmap.org/wiki/Key:smoothness). Aplicable a todo tipo de caminos y áreas, como autopistas, aparcamientos, playas y senderos, e indica la usabilidad de la ruta. Le brinda información de que puede conducir sin un riesgo significativo de daños, como en los bajos del vehículo, o lesiones, como una caída.  
 
 - [**Carreteras de invierno y hielo**](https://wiki.openstreetmap.org/wiki/Proposed_features/Winter_roads). Muestra el esquema de color de la ruta según la clasificación de [carreteras de invierno](../../map/map-styles.md#winter-and-ski).  
 

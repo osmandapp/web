@@ -77,7 +77,7 @@ El estilo de mapa de invierno y esquí resalta senderos, rutas de esquí de trav
 3. Desplácese hacia abajo hasta Estilo de mapa/Tipo de mapa, ábralo y marque **Invierno y Esquí**.
 
 :::tip configuraciones
-El perfil de Esquí está diseñado para usarse en combinación con los estilos de Invierno y Esquí. However, the navigation type for each specific profile can be changed and set individually, so the final configuration of the profile, map style, and navigation completely depends on your settings.
+El perfil de Esquí está diseñado para usarse en combinación con los estilos de Invierno y Esquí. Sin embargo, el tipo de navegación de cada perfil se puede cambiar y establecer de forma individual, por lo que la configuración final del perfil, el estilo de mapa y la navegación depende por completo de sus ajustes.
 :::
 
 
@@ -99,7 +99,7 @@ El perfil de Esquí está diseñado para usarse en combinación con los estilos 
 
 </Tabs>
 
-El [mapa vectorial](../map/vector-maps.md) con el [estilo de mapa de Invierno y Esquí](../map/map-styles.md#winter-and-ski) incluido se puede completar con [Líneas de contorno](../plugins/topography.md#contour-lines) y [Sombreado de relieve](../plugins/topography.md#hillshade-slope-and-altitude-layers). A continuación se muestran dos ejemplos. Las pistas en el mapa vectorial predeterminado se muestran a la izquierda, y las pistas en el mapa vectorial combinado con el mapa ráster de *Líneas de contorno* y *Sombreado de relieve* se muestran a la derecha. In the second case, the map shows more elevation data to help estimate difficulty, risk, and distance.  
+El [mapa vectorial](../map/vector-maps.md) con el [estilo de mapa de Invierno y Esquí](../map/map-styles.md#winter-and-ski) incluido se puede completar con [Líneas de contorno](../plugins/topography.md#contour-lines) y [Sombreado de relieve](../plugins/topography.md#hillshade-slope-and-altitude-layers). A continuación se muestran dos ejemplos. Las pistas en el mapa vectorial predeterminado se muestran a la izquierda, y las pistas en el mapa vectorial combinado con el mapa ráster de *Líneas de contorno* y *Sombreado de relieve* se muestran a la derecha. En el segundo caso, el mapa muestra más datos de elevación que ayudan a estimar la dificultad, el riesgo y la distancia.  
 
 
 ### Desactivar el estilo de mapa de esquí {#disable-ski-map-style}
@@ -112,7 +112,7 @@ Si prefiere eliminar los senderos y los colores de invierno del mapa, o si la te
 
 
 :::info desinstalar complemento
-El complemento Visor de mapas de esquí es una aplicación independiente, and disabling its display does not remove it. If you need to uninstall it, go to the Android settings using *Open Settings* in the plugin menu.  
+El complemento Visor de mapas de esquí es una aplicación independiente, y desactivar su visualización no lo elimina. Si necesita desinstalarlo, vaya a los ajustes de Android mediante *Abrir configuración* en el menú del complemento.  
 :::
 
 
@@ -138,7 +138,7 @@ Vaya a: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,ap
 
 </Tabs>
 
-Los estilos de mapa de invierno y esquí se pueden habilitar en cualquier perfil. But it is most valuable in the [Skiing profile](../personal/profiles.md), where it is set by default. The Skiing profile is very comfortable for the [Skiing navigation](../navigation/routing/ski-routing.md).
+Los estilos de mapa de invierno y esquí se pueden habilitar en cualquier perfil. Sin embargo, resultan más útiles en el [perfil de Esquí](../personal/profiles.md), donde están establecidos por defecto. El perfil de Esquí es muy cómodo para la [navegación de esquí](../navigation/routing/ski-routing.md).
 
 
 ## Estilo de mapa de esquí {#ski-map-style}
@@ -147,11 +147,11 @@ Utilice la [leyenda del mapa de esquí](../../user/map-legend/ski-map.md) para c
 
 Al leer el mapa, puede averiguar los detalles que son importantes para usted, como la dificultad de una pista en particular, el tipo de pista, si se realiza la preparación y si la pista está iluminada por la noche.
 
-Las opciones descritas aquí están disponibles en la [navegación de esquí](../navigation/setup/route-navigation.md). The **Skiing navigation** sets the individual route options, which apply only to skiing.
+Las opciones descritas aquí están disponibles en la [navegación de esquí](../navigation/setup/route-navigation.md). La **navegación de esquí** establece las opciones de ruta individuales, que se aplican solo al esquí.
 
 
 :::info estilo de renderizado
-El mapa de esquí de OsmAnd está construido como uno de los estilos de renderizado, that determines which objects to show on the map and the appearance of objects. All rendering styles are described in the [Rendering.xml](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/skimap.render.xml) file. For the rules that define the internal structure of the XML file, see the [Rendering documentation](../../technical/osmand-file-formats/osmand-rendering-style.md).
+El mapa de esquí de OsmAnd está construido como uno de los estilos de renderizado, que determina qué objetos se muestran en el mapa y su apariencia. Todos los estilos de renderizado se describen en el archivo [Rendering.xml](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/skimap.render.xml). Para conocer las reglas que definen la estructura interna del archivo XML, consulte la [documentación de renderizado](../../technical/osmand-file-formats/osmand-rendering-style.md).
 :::
 
 
@@ -165,25 +165,25 @@ El mapa de esquí de OsmAnd está construido como uno de los estilos de renderiz
 | ![Dificultad avanzada](@site/static/img/plugins/ski-maps/4c_black_1.png) | Gris - Pistas de dificultad avanzada |
 | ![Dificultad experta](@site/static/img/plugins/ski-maps/5c_yellow_1.png) | Amarillo - Pistas de dificultad experta |
 
-La dificultad de las pistas generalmente se indica con colores específicos. The colors may be different in different countries and resorts. Below are some practical guidelines.
+La dificultad de las pistas generalmente se indica con colores específicos. Los colores pueden variar según el país y la estación de esquí. A continuación se ofrecen algunas pautas prácticas.
 
 :::tip orientación
-For more specific guidance for each trail difficulty type, see the [OSM piste difficulty reference](https://wiki.openstreetmap.org/wiki/Key:piste:difficulty) or any other source that also considers slopes, obstacles, and hazards. In Winter and Ski map style, certain mapped hazards (for example avalanche-prone areas tagged as hazard=avalanche) may be shown as hazard POI on the map and should be taken into account together with piste difficulty. 
+Para obtener una orientación más específica sobre cada tipo de dificultad, consulte la [referencia de dificultad de pistas de OSM](https://wiki.openstreetmap.org/wiki/Key:piste:difficulty) o cualquier otra fuente que también tenga en cuenta las pendientes, los obstáculos y los peligros. En el estilo de mapa Invierno y Esquí, ciertos peligros cartografiados (por ejemplo, zonas propensas a aludes etiquetadas como hazard=avalanche) pueden mostrarse en el mapa como PDI de peligro y deben tenerse en cuenta junto con la dificultad de la pista. 
 :::
 
 
 ### Pistas por tipo {#piste-by-types}
 
-Las pistas difieren por tipo. A type represents different characteristics for a piste to meet the requirements of different winter-related activities: alpine skiing, classic skating, snowboarding, sled riding, backcountry skiing, ski touring, mogul skiing, night skiing, etc. Understanding the [type of the piste](https://wiki.openstreetmap.org/wiki/Key:piste:type) on the map helps to build an optimal navigation route.
+Las pistas difieren por tipo. El tipo representa las características que debe tener una pista para cumplir los requisitos de distintas actividades de invierno: esquí alpino, patinaje clásico, snowboard, trineo, esquí fuera de pista, esquí de travesía, esquí de baches, esquí nocturno, etc. Conocer el [tipo de pista](https://wiki.openstreetmap.org/wiki/Key:piste:type) en el mapa ayuda a crear una ruta de navegación óptima.
 
 - **Pista de esquí alpino/descenso.**  
-Utilizado para la navegación de esquí. This [piste type](https://wiki.openstreetmap.org/wiki/Tag:piste:type%3Ddownhill) has direction and difficulty, and most often it is surrounded by the boundaries of the ski resort. When a downhill piste is selected for Ski navigation, the direction of the piste is taken into consideration. If the Departure and the Destination points are established opposite to the direction of the piste, the navigation goes along the nearest aerial way.
+Utilizado para la navegación de esquí. Este [tipo de pista](https://wiki.openstreetmap.org/wiki/Tag:piste:type%3Ddownhill) tiene dirección y dificultad, y lo más habitual es que se encuentre dentro de los límites de la estación de esquí. Cuando se selecciona una pista de descenso para la navegación de esquí, se tiene en cuenta la dirección de la pista. Si los puntos de salida y de destino se establecen en sentido contrario a la dirección de la pista, la navegación sigue la vía aérea más cercana.
 
 - **Pista de esquí nórdico/de fondo.**  
-También se utiliza para la navegación de esquí. This [piste type](https://wiki.openstreetmap.org/wiki/Tag:piste:type%3Dnordic) has no difficulty, may or may not have a direction, and most often goes beyond the boundaries of the ski resort. When navigating along this type of pistes, the Departure and Destination points often can be switched.
+También se utiliza para la navegación de esquí. Este [tipo de pista](https://wiki.openstreetmap.org/wiki/Tag:piste:type%3Dnordic) no tiene dificultad, puede tener dirección o no, y lo más habitual es que se extienda más allá de los límites de la estación de esquí. Al navegar por este tipo de pistas, los puntos de salida y de destino a menudo se pueden intercambiar.
 
 - **Pista de esquí de travesía.**  
-A menudo utilizada por los esquiadores para un ascenso nórdico y un descenso. The difficulty of a ski touring piste is often marked with the respective color. The Ski navigation can build a route along this type of piste, which allows you to combine the piste types.
+A menudo utilizada por los esquiadores para un ascenso nórdico y un descenso. La dificultad de una pista de esquí de travesía suele indicarse con el color correspondiente. La navegación de esquí puede crear una ruta por este tipo de pista, lo que le permite combinar los tipos de pistas.
 
 - **Otras pistas de esquí.**  
 Tipos de pistas como *Senderos de senderismo* o *Pistas de trineo* se pueden utilizar para perfiles de esquí o senderismo.
@@ -212,7 +212,7 @@ Vaya a: *<Translate ios="true" ids="shared_string_menu,configure_map,map_widget_
 </Tabs>
 
 Para comprobar en el mapa si una pista en particular está preparada, debe habilitar la opción **<Translate android="true" ids="rendering_attr_pisteGrooming_name"/>** en la lista **<Translate android="true" ids="rendering_category_details"/>** abierta desde el menú [Configurar mapa](../map/configure-map-menu.md).  
-Special machines groom the tracks to prepare them for the appropriate activity, such as classic skating, ice skating, and others. The same piste can be groomed differently in different areas.
+Unas máquinas especiales preparan las pistas para la actividad correspondiente, como el patinaje clásico, el patinaje sobre hielo y otras. Una misma pista puede estar preparada de forma diferente en distintas zonas.
 
 ### Rutas de pistas de esquí {#ski-slope-routes}
 
@@ -239,8 +239,8 @@ Vaya a: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_c
 
 Para saber por qué pistas fuera de la estación de esquí puede navegar, debe habilitar la opción **Pistas y rutas de esquí** en la lista [**<Translate android="true" ids="rendering_category_routes"/>**](../map/routes/types-of-routes.md), abierta desde el menú [Configurar mapa](../map/configure-map-menu.md).  
 
-With the Skiing profile, the ski navigation and the [Winter and Ski map style](../map/map-styles.md#winter-and-ski) enabled, the [Ski slopes and routes](../map/routes/types-of-routes.md#ski-slopes-and-routes) show all types of pistes that the Ski navigation can use to build navigation routes along. Such ski slope routes, if enabled, are outlined with the violet color mostly outside ski resort boundaries.  
-When enabling the option [Ski slopes and routes](../map/routes/types-of-routes.md#ski-slopes-and-routes) for a map style other than Winter and Ski, only the slopes are displayed. Other ski-related features might not be shown in this styling layer.  
+Con el perfil de Esquí, la navegación de esquí y el [estilo de mapa Invierno y Esquí](../map/map-styles.md#winter-and-ski) habilitados, las [Pistas y rutas de esquí](../map/routes/types-of-routes.md#ski-slopes-and-routes) muestran todos los tipos de pistas que la navegación de esquí puede utilizar para crear rutas. Estas rutas de pistas de esquí, si están habilitadas, se delinean en color violeta, sobre todo fuera de los límites de las estaciones de esquí.  
+Al habilitar la opción [Pistas y rutas de esquí](../map/routes/types-of-routes.md#ski-slopes-and-routes) en un estilo de mapa distinto de Invierno y Esquí, solo se muestran las pistas. Es posible que otras características relacionadas con el esquí no se muestren en esta capa de estilo.  
 Las _Pistas y rutas de esquí_ [son clicables](../map/routes/index.md#actions-with-routes).
 
 
@@ -250,26 +250,26 @@ Las _Pistas y rutas de esquí_ [son clicables](../map/routes/index.md#actions-wi
 
 <TabItem value="android" label="Android">
 
-![Habilitar modo Noche e Iluminación en Android](@site/static/img/plugins/ski-maps/and_night_and_lighting1.png) ![Noche e iluminación en Android](@site/static/img/plugins/ski-maps/and_yes_lighting.png)
+![Habilitar modo nocturno e Iluminación en Android](@site/static/img/plugins/ski-maps/and_night_and_lighting1.png) ![Noche e iluminación en Android](@site/static/img/plugins/ski-maps/and_yes_lighting.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Habilitar modo Noche e Iluminación en iOS](@site/static/img/plugins/ski-maps/ios_night_lighting1.png) ![Noche e Iluminación en iOS](@site/static/img/plugins/ski-maps/ios_yes_lighting.png)
+![Habilitar modo nocturno e Iluminación en iOS](@site/static/img/plugins/ski-maps/ios_night_lighting1.png) ![Noche e Iluminación en iOS](@site/static/img/plugins/ski-maps/ios_yes_lighting.png)
 
 </TabItem>
 
 </Tabs>
 
-El estilo **Invierno y esquí** se puede usar con el [modo Noche o Amanecer/atardecer](../map/vector-maps.md#map-mode). A comfortable choice for those who prefer dark colors, or darkening the screen at night, as well as for those who practice night skiing. Together with the Night mode, OsmAnd Ski Maps also can show which pistes have lighting with the [Street Lighting](../map/vector-maps.md#details) option.  
+El estilo **Invierno y esquí** se puede usar con el [modo nocturno o Amanecer/atardecer](../map/vector-maps.md#map-mode). Es una opción cómoda para quienes prefieren los colores oscuros u oscurecer la pantalla por la noche, así como para quienes practican esquí nocturno. Junto con el modo nocturno, los mapas de esquí de OsmAnd también pueden mostrar qué pistas tienen iluminación mediante la opción [Alumbrado público](../map/vector-maps.md#details).  
 
-Both options are in the [Configure map](../map/configure-map-menu.md) menu.  
+Ambas opciones se encuentran en el menú [Configurar mapa](../map/configure-map-menu.md).  
 
-- To enable the ***Night mode*** option, scroll down the list:  
+- Para habilitar la opción ***Modo nocturno***, desplácese hacia abajo por la lista:  
 *<Translate android="true" ids="shared_string_menu,configure_map,map_mode"/>*  
 
-- To enable the ***Street Lighting*** option, open the list **<Translate android="true" ids="rendering_category_details"/>** and activate the option:  
+- Para habilitar la opción ***Alumbrado público***, abra la lista **<Translate android="true" ids="rendering_category_details"/>** y active la opción:  
 *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_details,rendering_attr_streetLighting_name"/>*
 
 

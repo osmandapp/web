@@ -27,7 +27,7 @@ Utilice solo **una expresión** para una determinada función, no mezcle dos pos
 * Intente reutilizar las constantes de cadena existentes tanto como sea posible, es bueno para la memoria y el rendimiento.
 * Para cadenas 'XXX' altamente reutilizables, a menudo tenemos un `shared_string_XXX`
 * ¡Las cadenas a menudo se reutilizan! Al cambiar cadenas existentes, verifique _todas_ sus ocurrencias en el código.
-* El texto innecesario abarrota las pantallas sin ayudar mucho. Sea breve y preciso, solo agregue palabras que transmitan información _necesaria_.
+* El texto innecesario abarrota las pantallas sin ayudar mucho. Sea breve y preciso, solo añada palabras que transmitan información _necesaria_.
 * Verifique la apariencia de la redacción en la aplicación, en particular en dispositivos de baja densidad. Demasiados saltos de línea, texto cortado o botones de menú inflados pueden hacer que una pantalla o un diálogo sean inutilizables.
 * En algunos casos existen convenciones, que pueden valer la pena verificar, en lugar de "inventar algo". Así que si el 99% de los sistemas de navegación comerciales en su idioma anuncian "ha llegado a su destino", entonces usar "ha llegado a donde quería ir" puede no ser la mejor opción... :)
 * Marque claramente todas las funciones que requieren acceso a Internet con la expresión "en línea".

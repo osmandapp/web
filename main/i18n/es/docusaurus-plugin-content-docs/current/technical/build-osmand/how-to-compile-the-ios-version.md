@@ -18,8 +18,8 @@ sidebar_position: 6
   ```
   Preferencias -> Cuentas
   ```
-  Presione el botón `+`. Puede iniciar sesión con su AppleID (nombre de usuario y contraseña de sus dispositivos iOS/macOS). Siga las instrucciones de Xcode.
-  Para los miembros del equipo de OsmAnd: envíe su nombre de usuario de AppleID para que se le agregue a la lista de desarrolladores. Cuando reciba un correo electrónico con el mensaje de invitación, actívelo.
+  Pulse el botón `+`. Puede iniciar sesión con su AppleID (nombre de usuario y contraseña de sus dispositivos iOS/macOS). Siga las instrucciones de Xcode.
+  Para los miembros del equipo de OsmAnd: envíe su nombre de usuario de AppleID para que se le añada a la lista de desarrolladores. Cuando reciba un correo electrónico con el mensaje de invitación, actívelo.
   Cierre Xcode.
 
 5. Instale las herramientas de línea de comandos: cmake y svn
@@ -53,7 +53,7 @@ sidebar_position: 6
   $ nano ~/.gradle/gradle.properties
   ```
 
-  Pegue este contenido en él. Guarde el archivo y reinicie la computadora.
+  Pegue este contenido en él. Guarde el archivo y reinicie el ordenador.
 
 ```
 ## Configuración de Gradle en todo el proyecto. {#project-wide-gradle-settings}
@@ -129,20 +129,20 @@ org.gradle.caching=true
 
 ## Solución de problemas {#troubleshooting}
 ### Limpieza de archivos temporales. {#cleaning-temp-files}
-  - En caso de errores de compilación, puede presionar en Xcode: ```Producto -> Limpiar carpeta de compilación```
+  - En caso de errores de compilación, puede pulsar en Xcode: ```Producto -> Limpiar carpeta de compilación```
   - Cierre Xcode.
   - Elimine las carpetas `baked` y `binaries` en el directorio `OsmAnd` (si ya existe).
   - Vaya a la carpeta ```core/external/qtbase-ios/``` y elimine todas las carpetas que comienzan con ```upstream```.
   - Elimine la carpeta Xcode DerivedData: ``` rm -rf ~/Library/Developer/Xcode/DerivedData ```
   - Verifique que todos los repositorios estén actualizados y en las ramas correctas.
-  - Reinicie su computadora. (Sí, puede ayudar).
+  - Reinicie su ordenador. (Sí, puede ayudar).
   - Luego ejecute `$ ./prepare.sh`
   - Abra XCode e intente compilar el proyecto nuevamente.
 
 ### Mac M1 {#m1-mac}
   - En caso de ```ld: library not found for -lOsmAndCore_static_standalone```:
   - Navegador de proyectos -> OsmAnd_projects -> OsmAnd_projects (en la lista de Proyectos/Objetivos) -> Configuración de compilación -> Todo -> Arquitecturas -> Arquitecturas excluidas -> Depuración
-  - Agregue un campo de cadena de tipo ```Cualquier SDK de simulador de IOS``` con el valor ```arm64```. (deberá agregarlo después de cada ejecución de prepare.sh)
+  - Añada un campo de cadena de tipo ```Cualquier SDK de simulador de IOS``` con el valor ```arm64```. (deberá añadirlo después de cada ejecución de prepare.sh)
   - Compile el proyecto. En caso de errores, siga todas las instrucciones de ```11. Solución de problemas - limpieza de archivos temporales.``` y ```prepare.sh``` una vez más.
 
 ## Complemento de depuración de Kotlin (opcional) {#kotlin-debug-addon-optional}
@@ -166,4 +166,4 @@ $ echo "command script import ~/qtlldb/both.py" >> ~/.lldbinit-Xcode
 ## Archivo de inicialización de LLDB (opcional) {#lldb-init-file-optional}
 XCode 16+ no carga `~/.lldbinit-Xcode` automáticamente, así que configúrelo manualmente usando el menú `Producto - Esquema - Editar esquema - Ejecutar - Archivo de inicialización de LLDB`.
 
-Después de configurar estos parámetros, reinicie su computadora.
+Después de configurar estos parámetros, reinicie su ordenador.

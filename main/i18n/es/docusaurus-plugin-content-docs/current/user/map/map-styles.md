@@ -1,7 +1,7 @@
 ---
 source-hash: 383e9a6814a4fe9dfbefeb9e426313df17c79d317898ed48ee3cdc95f7de4d54
 sidebar_position: 6
-title:  Map Styles (Vector Maps)
+title:  Estilos de mapa (Mapas vectoriales)
 ---
 
 import Tabs from '@theme/Tabs';
@@ -76,9 +76,9 @@ Este es un estilo de mapa náutico avanzado con sectores de luz, característica
 
 ![Estilo de mapa Invierno y Esquí](@site/static/img/map/map-style-winter-ski.png)
 
-Este es un estilo para deportes de esquí que describe las pistas, elevadores y senderos de esquí de fondo, así como oscurece objetos secundarios del mapa. El **estilo Invierno y Esquí** está diseñado para ayudarte con la navegación en deportes de invierno.  
+Este es un estilo para deportes de esquí que describe las pistas, remontes y senderos de esquí de fondo, así como oscurece objetos secundarios del mapa. El **estilo Invierno y Esquí** está diseñado para ayudarte con la navegación en deportes de invierno.  
 
-Puedes ver las pendientes de esquí y otros detalles como la dificultad de las pendientes y marcadores de elevadores. Los beneficios clave incluyen la visualización conveniente de pendientes, elevadores y otras características de esquí. Menos de los objetos secundarios distractores del mapa. Lee más en el artículo [Mapas de esquí](../plugins/ski-maps.md).
+Puedes ver las pendientes de esquí y otros detalles como la dificultad de las pendientes y marcadores de remontes. Los beneficios clave incluyen la visualización conveniente de pendientes, remontes y otras características de esquí. Menos de los objetos secundarios distractores del mapa. Lee más en el artículo [Mapas de esquí](../plugins/ski-maps.md).
 
 ### Topo {#topo}
 

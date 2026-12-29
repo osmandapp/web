@@ -1,5 +1,5 @@
 ---
-source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
+source-hash: b51b1a5cdf74e4faf7fc1d4da9898bf7f5e51b592186c1a5a9a33df08a2cb51f
 sidebar_position: 3
 title:  Ajustes globales
 ---
@@ -27,7 +27,7 @@ Los **Ajustes globales** son los [ajustes](../personal/profiles.md) generales pa
 
 Ir a: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
-![Ajustes generales de perfiles Android](@site/static/img/personal/profiles/global_sett_1_andr.png)  ![Ajustes generales de perfiles Android](@site/static/img/personal/profiles/global_sett_2_andr.png)
+![Ajustes generales de perfiles Android](@site/static/img/personal/profiles/global_sett_1_andr.webp)  ![Ajustes generales de perfiles Android](@site/static/img/personal/profiles/global_sett_2_andr.webp)
 
 </TabItem>
 
@@ -81,7 +81,7 @@ Esta función está disponible para la versión de iOS de la aplicación OsmAnd.
 
 ![Ajustes generales Perfil de CarPlay iOS](@site/static/img/personal/profiles/CarPlay_ios.png)  
 
-El [**<Translate ios="true" ids="carplay_profile"/>**](../navigation/car-play.md) se utiliza cuando se conecta al [software CarPlay](https://support.apple.com/en-gb/HT205634) de su vehículo y le ayuda a aprovechar al máximo la versión optimizada de la aplicación OsmAnd utilizando los sistemas de audio y video para mostrar datos en su teléfono.
+El [**<Translate ios="true" ids="carplay_profile"/>**](../navigation/car-play.md) se utiliza cuando se conecta al [software CarPlay](https://support.apple.com/en-gb/HT205634) de su vehículo y le ayuda a aprovechar al máximo la versión optimizada de la aplicación OsmAnd utilizando los sistemas de audio y vídeo para mostrar datos en su teléfono.
 
 
 ### Almacenamiento de datos {#data-storage}
@@ -178,6 +178,17 @@ La imagen para la vista 3D del mapa se carga tesela por tesela, y luego todos lo
 </table>
 
 
+### Modo ahorro de batería {#battery-saving-mode}
+
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,battery_saving_mode"/> (Solo Android)*
+
+![Ajustes generales Modo ahorro de batería](@site/static/img/personal/global-settings/battery_saving_mode_andr.webp)
+
+El **<Translate android="true" ids="battery_saving_mode"/>** limita el mapa a 20 fotogramas por segundo para reducir el consumo de batería y el calentamiento del dispositivo. El movimiento del mapa se vuelve menos fluido. Este ajuste también desactiva la aparición y desaparición gradual de los iconos y las etiquetas del mapa.
+
+El ajuste solo está disponible cuando se selecciona [Versión 2 (OpenGL)](#map-rendering-engine) como motor de renderizado de mapas. En iOS, el Modo ahorro de batería se encuentra en los ajustes del [plugin de desarrollo](../plugins/development.md#troubleshooting).
+
+
 ## Privacidad y Seguridad {#privacy-and-security}
 
 OsmAnd le permite elegir si desea *[compartir su actividad en la aplicación](#analytics)* e [identificadores](#identifiers) (*solo Android*) en la aplicación, la capacidad de editar su *[historial](#history)* y usar un *[proxy](#proxy)* (*solo Android*) de su elección.  
@@ -208,7 +219,7 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osma
 
 </Tabs>
 
-El ajuste **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) o **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) le permite elegir si desea proporcionar datos anónimos sobre *Mapas descargados* y *Pantallas visitadas* (*Android*). En iOS, este ajuste también controla si la aplicación envía información sobre la campaña de Apple Ads que condujo a la instalación de la aplicación.  
+El ajuste **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) o **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) le permite elegir si desea proporcionar datos anónimos sobre *Mapas descargados* y *Pantallas visitadas* (*Android*). En iOS, este ajuste también controla si la aplicación envía información sobre la campaña de Apple Ads que condujo a la instalación de la aplicación (campaña, grupo de anuncios, palabra clave y si la instalación procede de un clic en un anuncio) con las solicitudes de mensajes dentro de la aplicación y las solicitudes de compra. Cuando el ajuste está desactivado, esta información no se lee ni se envía.  
 
 :::note
 No se recopilan datos sobre su ubicación o los lugares que ve en el mapa.
@@ -227,7 +238,7 @@ Se genera un **UUID** (*Identificador Único de Usuario*) para cada instalación
 - Se utiliza un UUID aleatorio para descargar mapas sin conexión desde los servidores de OsmAnd para controlar el uso racional de los recursos del servidor, predecir el uso del tráfico y proporcionar informes mensuales generales sobre las descargas de mapas.
 - El UUID cambia cada 3 meses.  
 - A partir de la versión 4.3 de OsmAnd, puede desactivar la recopilación de datos de usuario al usar la aplicación OsmAnd. Entonces, el UUID no se enviará con ninguna solicitud de descarga.
-- En las instalaciones desde Google Play, la aplicación también envía la campaña publicitaria que condujo a la instalación (origen, medio y nombre de la campaña, y si la instalación procede de un clic en un anuncio) con las solicitudes de comprobación de actualizaciones y de compra. Cuando el envío del UUID está desactivado, esta información no se lee ni se envía.
+- En las instalaciones desde Google Play, la aplicación también envía la campaña publicitaria que condujo a la instalación (origen, medio y nombre de la campaña, y si la instalación procede de un clic en un anuncio) con las solicitudes de mensajes dentro de la aplicación y las solicitudes de compra. Cuando el envío del UUID está desactivado, esta información no se lee ni se envía.
 - Puede leer más información en los [Términos de uso (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier).
 
 

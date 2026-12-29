@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title:  Configurar pantalla
 ---
@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Resumen {#overview}
 
-El menú **Configurar pantalla** en OsmAnd le permite personalizar la interfaz del mapa agregando y organizando widgets, botones y acciones rápidas en múltiples paneles.
+El menú **Configurar pantalla** en OsmAnd le permite personalizar la interfaz del mapa añadiendo y organizando widgets, botones y acciones rápidas en múltiples paneles.
 
 Usted puede:
 
@@ -76,7 +76,7 @@ Ir a: *<Translate android="true" ids="shared_string_menu,map_widget_config,share
 </Tabs>
 
 OsmAnd le permite organizar la interfaz del mapa utilizando paneles de widgets personalizables.  
-Puede agregar, reordenar, agrupar y eliminar widgets en los siguientes paneles:
+Puede añadir, reordenar, agrupar y eliminar widgets en los siguientes paneles:
 
 - **Panel superior**
 - **Panel inferior**
@@ -85,7 +85,7 @@ Puede agregar, reordenar, agrupar y eliminar widgets en los siguientes paneles:
 
 Cada panel admite diferentes comportamientos de diseño:
 
-- Los **paneles superior e inferior** muestran los widgets en filas. Puede colocar uno o dos widgets por fila y agregar varias filas si es necesario.
+- Los **paneles superior e inferior** muestran los widgets en filas. Puede colocar uno o dos widgets por fila y añadir varias filas si es necesario.
 - Los **paneles izquierdo y derecho** admiten varias páginas. Puede agrupar widgets en páginas separadas y cambiar entre ellas.
 
 
@@ -244,7 +244,7 @@ Cada panel admite diferentes comportamientos de diseño:
 
 
 
-La función **Modo de fila** le permite agregar tantas filas como sea necesario a los paneles superior e inferior. Puede mostrar varios widgets por fila, aumentando la cantidad de información visible.
+La función **Modo de fila** le permite añadir tantas filas como sea necesario a los paneles superior e inferior. Puede mostrar varios widgets por fila, aumentando la cantidad de información visible.
 
 ***Cómo configurar filas:***
 
@@ -258,9 +258,9 @@ La función **Modo de fila** le permite agregar tantas filas como sea necesario 
 
 #### Tipos de widgets y restricciones {#widget-types-and-restrictions}
 
-El modo le permite agregar **más de un widget en una sola fila** en los paneles superior e inferior para mostrar tanta información como sea necesario.  
+El modo le permite añadir **más de un widget en una sola fila** en los paneles superior e inferior para mostrar tanta información como sea necesario.  
 
-- **Widgets complejos**. Solo se puede agregar un widget complejo por fila. Estos incluyen:
+- **Widgets complejos**. Solo se puede añadir un widget complejo por fila. Estos incluyen:
     - [Barra de marcadores de mapa (*Solo Android*)](../widgets/markers.md#configure-marker-widgets)
     - [Nombre de la calle](../widgets/nav-widgets#street-name)
     - [Widgets de coordenadas](../widgets/info-widgets#coordinates-widget)
@@ -268,7 +268,7 @@ El modo le permite agregar **más de un widget en una sola fila** en los paneles
     - [Perfil de elevación (*Solo Android*)](../widgets/nav-widgets#elevation-widget)
     - [Maniobras de ruta](../widgets/nav-widgets.md#next-turn)
 
-- **Widgets simples**. Se pueden agregar varios widgets simples a una sola fila. Estos widgets pueden mostrar *Nombre*, *Unidades de medida*, *Valor* e *Icono*. 
+- **Widgets simples**. Se pueden añadir varios widgets simples a una sola fila. Estos widgets pueden mostrar *Nombre*, *Unidades de medida*, *Valor* e *Icono*. 
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -309,7 +309,7 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,map_wi
 
 </Tabs>
 
-Los widgets en los paneles derecho e izquierdo se pueden agrupar en **Páginas**. La función **Modo de páginas** le permite agregar 5 páginas a los paneles izquierdo y derecho.
+Los widgets en los paneles derecho e izquierdo se pueden agrupar en **Páginas**. La función **Modo de páginas** le permite añadir 5 páginas a los paneles izquierdo y derecho.
 
 ***Cómo configurar filas:***
 
@@ -356,7 +356,7 @@ Estos ajustes se aplican solo al widget seleccionado.
 
 5. **Para cambiar el tamaño del widget y la visibilidad del icono:**
 
-    - Seleccione un widget que ya haya agregado al panel.  
+    - Seleccione un widget que ya haya añadido al panel.  
     - Toque el icono de *Ajustes* en el lado derecho del campo del widget.
     - Toque el ajuste *Tamaño* y seleccione uno de los tamaños disponibles.
     - Cambie a la posición de apagado, en el campo *Mostrar icono*.
@@ -434,7 +434,7 @@ El color de fondo personalizado es una [función de pago](../purchases/index.md)
 
 </Tabs>
 
-El **menú contextual del widget** proporciona una forma rápida de administrar y configurar widgets directamente desde la pantalla del mapa. Puede acceder a él ***manteniendo presionado*** cualquier widget para personalizar el diseño de los widgets sin salir del mapa.
+El **menú contextual del widget** proporciona una forma rápida de administrar y configurar widgets directamente desde la pantalla del mapa. Puede acceder a él ***manteniendo pulsado*** cualquier widget para personalizar el diseño de los widgets sin salir del mapa.
 
 
 - **Añadir widget a la derecha/izquierda** (solo para *paneles superior e inferior*)
@@ -443,7 +443,7 @@ El **menú contextual del widget** proporciona una forma rápida de administrar 
 
 - **Añadir widget arriba/abajo** (solo para *paneles izquierdo y derecho*)
     - Seleccione si desea colocar el nuevo widget arriba o abajo del widget actual.
-    - Toque el widget requerido en la lista para agregarlo a la posición especificada.
+    - Toque el widget requerido en la lista para añadirlo a la posición especificada.
 
 - **Ajustes**
     - Acceda a la configuración del widget (si está disponible) para personalizar su apariencia o comportamiento.
@@ -458,7 +458,7 @@ El **menú contextual del widget** proporciona una forma rápida de administrar 
 
 - **Restablecer velocidad media** (ejemplo de *Acciones específicas del widget*)
     - Disponible para el widget [Velocidad media](../widgets/info-widgets.md#average-speed).
-    - Mantenga presionado para restablecer instantáneamente el valor de la velocidad durante un viaje.
+    - Mantenga pulsado para restablecer instantáneamente el valor de la velocidad durante un viaje.
 
 
 ### Copias de widgets {#copies-of-widgets}
@@ -467,7 +467,7 @@ El **menú contextual del widget** proporciona una forma rápida de administrar 
 
 ![Duplicado de widget](@site/static/img/widgets/widget_dublicate.png)  
 
-OsmAnd le permite agregar múltiples instancias del mismo widget a diferentes paneles o páginas. Esta función es particularmente útil cuando necesita información consistente en diferentes vistas o perfiles.  
+OsmAnd le permite añadir múltiples instancias del mismo widget a diferentes paneles o páginas. Esta función es particularmente útil cuando necesita información consistente en diferentes vistas o perfiles.  
 
 ***Cómo duplicar widgets:***
 
@@ -503,7 +503,7 @@ Puede reorganizar o eliminar widgets de la pantalla de la aplicación utilizando
 ***Cómo mover un widget:***
 
 - Vaya a: *Menú de OsmAnd → Configurar pantalla → Widgets → Panel → Botón Editar*.
-- Mantenga presionado el **icono a la derecha** del widget.
+- Mantenga pulsado el **icono a la derecha** del widget.
 - Arrástrelo a la posición requerida en la lista de widgets.
 
 ***Cómo eliminar un widget:***  
@@ -619,6 +619,13 @@ Cuando **<Translate ios="true" ids="screen_elements"/>** está establecido en **
 
 Solo se copia la lista de widgets, y la operación se aplica dentro del mismo perfil.
 
+En el iPhone Duo, el ajuste **<Translate ios="true" ids="unfolded_screen"/>** de *<Translate ios="true" ids="layer_map_appearance"/>* define si se usa el diseño **<Translate ios="true" ids="map_orientation_portrait"/>** o **<Translate ios="true" ids="map_orientation_landscape"/>** cuando el dispositivo está desplegado. El ajuste se guarda por separado para cada perfil. Cuando el dispositivo está plegado, el diseño sigue la orientación de la pantalla como de costumbre.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – el diseño Vertical se usa siempre en la pantalla desplegada.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – el diseño Horizontal se usa cuando el dispositivo se sostiene en vertical, y el diseño Vertical cuando se sostiene de lado.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – el diseño Vertical se usa cuando el dispositivo se sostiene en vertical, y el diseño Horizontal cuando se sostiene de lado.
+- **<Translate ios="true" ids="shared_string_always"/>** – el diseño Horizontal se usa siempre en la pantalla desplegada. Esta opción está seleccionada de forma predeterminada.
+
 </TabItem>
 
 </Tabs>
@@ -689,7 +696,7 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared
 
 </Tabs>
 
-**Acción rápida (Botones personalizados)** le permite agregar una lista de acciones individuales de todas las [Acciones rápidas](../widgets/quick-action.md#custom-buttons) disponibles. Estas acciones se pueden asignar a uno o más botones de widget en la pantalla del mapa. Los botones personalizados proporcionan un acceso rápido a las acciones de uso frecuente.
+**Acción rápida (Botones personalizados)** le permite añadir una lista de acciones individuales de todas las [Acciones rápidas](../widgets/quick-action.md#custom-buttons) disponibles. Estas acciones se pueden asignar a uno o más botones de widget en la pantalla del mapa. Los botones personalizados proporcionan un acceso rápido a las acciones de uso frecuente.
 
 ### Botones predeterminados {#default-buttons}
 
@@ -768,7 +775,7 @@ La función *Apariencia del botón* le permite personalizar completamente el asp
 
 ***Opciones de personalización***:
 
-- **Icono**. Seleccione de una lista de iconos que representan acciones que ya ha agregado, lo que facilita la identificación de funciones de un vistazo.
+- **Icono**. Seleccione de una lista de iconos que representan acciones que ya ha añadido, lo que facilita la identificación de funciones de un vistazo.
 - **Radio de esquina**. Ajuste esta configuración para cambiar la forma del botón, desde esquinas afiladas y cuadradas hasta bordes suaves y redondeados.
 - **Tamaño**. Elija el tamaño del botón que mejor se adapte a su pantalla y se destaque según sea necesario. 
 - **Opacidad del fondo** (Android) / **Fondo** (iOS). Controle la visibilidad del fondo del botón. Puede configurarlo para que sea completamente visible o parcialmente transparente, o mostrar solo la sombra del marco y el icono.

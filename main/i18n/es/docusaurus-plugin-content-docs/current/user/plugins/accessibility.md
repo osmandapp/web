@@ -1,5 +1,5 @@
 ---
-source-hash: 1e4aec6f72946e16539e16387ad515a3f9a679af93b952962603672526fc606e
+source-hash: 89b0308bdd98cc705da7d02015eb2f5c89e762c0c7d022da2740f234bb12eb33
 sidebar_position: 1
 title:  Accesibilidad
 ---
@@ -25,7 +25,7 @@ La accesibilidad mejora la usabilidad para usuarios ciegos y con discapacidad vi
 
 ### Cómo usar (Android) {#how-to-use-android}
 
-![Accessibility](@site/static/img/plugins/Accessibility/access_turned_off.png)
+![Accesibilidad](@site/static/img/plugins/Accessibility/access_turned_off.png)
 
 ***Activar el plugin de Accesibilidad:***  
 
@@ -44,7 +44,7 @@ La accesibilidad mejora la usabilidad para usuarios ciegos y con discapacidad vi
 ***Características y funcionalidades:***
 
 - **Controles por gestos**:
-   - Soporta todos los [gestos estándar de OsmAnd](../map/interact-with-map.md#gestos).
+   - Soporta todos los [gestos estándar de OsmAnd](../map/interact-with-map.md#gestures).
    - Ajusta los gestos para alinearlos con las instrucciones de **TalkBack** de Android.
 
 - **Integración con TalkBack**:
@@ -72,8 +72,9 @@ La versión para iOS de OsmAnd utiliza las **herramientas de accesibilidad integ
 
 2. **Funciones compatibles**:
    - **Soporte de lector de pantalla** para interacciones con el mapa.
+   - **Paletas de colores**. VoiceOver lee el nombre del color, su transparencia (si el color es semitransparente) y si el color está seleccionado. La opción *<Translate ios="true" ids="shared_string_duplicate_color"/>* está disponible para cualquier color como acción de VoiceOver. Para los colores personalizados, también están disponibles las opciones *<Translate ios="true" ids="shared_string_edit_color"/>* y *<Translate ios="true" ids="shared_string_delete_color"/>*.
    - **Gestos personalizables** a través de los ajustes de iOS.
-   - Todos los [gestos estándar de OsmAnd](../map/interact-with-map.md#gestos) están disponibles.
+   - Todos los [gestos estándar de OsmAnd](../map/interact-with-map.md#gestures) están disponibles.
 
 3. **Aprenda más**:
    - Lea sobre las funciones de Accesibilidad Visual de iOS [aquí](https://www.apple.com/accessibility/vision/).
@@ -114,7 +115,7 @@ Cuando el Anuncio automático inteligente está activado, los anuncios se activa
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_accessibility,shared_string_settings"/>*
 
-![Accessibility](@site/static/img/plugins/accessibility/access_new.png)  
+![Accesibilidad](@site/static/img/plugins/accessibility/access_new.png)  
 
 El plugin de Accesibilidad ofrece varios ajustes para personalizar la navegación y la interacción para usuarios con discapacidades. Estos ajustes se aplican por [perfil](../personal/profiles.md) en OsmAnd.
 
@@ -148,7 +149,7 @@ Esta función está diseñada para mejorar la conciencia espacial, especialmente
 Para activar:
 *Menú* → *Plugins* → *Accesibilidad* → *Ajustes* → *Estilo de dirección* → elija **Lateral** o **Sentido horario**.
 
-:::info note
+:::info Nota
 El Estilo de dirección es una opción independiente. No está vinculado al Anuncio automático inteligente y funciona independientemente de si el Anuncio automático inteligente está activado.
 :::
 

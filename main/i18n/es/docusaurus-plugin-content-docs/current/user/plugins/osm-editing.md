@@ -244,7 +244,7 @@ Los tracks GPS que ha grabado son útiles para:
 - **Navegación**. Basándose en los datos del archivo GPX que ha subido, las aplicaciones de navegación y los dispositivos especiales pueden calcular tracks.
 - **Para compartir información** sobre los tracks y rutas que ha grabado en [mapas basados en OpenStreetMap](https://wiki.openstreetmap.org/wiki/Track_drawing_websites).  
 
-:::info NOTE
+:::info NOTA
 Sus tracks se añadirán a los [trazados de OSM](https://www.openstreetmap.org/traces) en una hora, donde estarán disponibles para que usted y otros los vean, busquen y utilicen.
 :::  
 

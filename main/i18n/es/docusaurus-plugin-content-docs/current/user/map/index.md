@@ -33,7 +33,7 @@ Los mapas ráster son una extensa adición a los mapas vectoriales sin conexión
 
 ## [Puntos en el mapa](./point-layers-on-map.md) {#points-on-the-map}
 
-En el mapa puede mostrar puntos como Favoritos, PDI, Marcadores, Wikipedia, Resultados de búsqueda, Notas de audio y video, Ediciones de OSM y otros.
+En el mapa puede mostrar puntos como Favoritos, PDI, Marcadores, Wikipedia, Resultados de búsqueda, Notas de audio y vídeo, Ediciones de OSM y otros.
 
 ## [Rutas](./tracks) {#tracks}
 

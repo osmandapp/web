@@ -1,5 +1,5 @@
 ---
-source-hash: 29bdd243541ba71672a98f665c28b4b283eea00e13f6b91be2c4dfc1d4a6bfd3
+source-hash: 95d7b481780f235f84194554d56792e2297df65897a0882939589fe8832a02d5
 sidebar_position: 7
 title:  Acción rápida (Botones personalizados)
 ---
@@ -120,7 +120,7 @@ Las acciones asignadas a un botón de acción rápida se agrupan en pantallas. E
 
 2. A través del menú de acción rápida:
 
-    - Abra el menú de acción rápida, luego mantenga presionado *Añadir Acción*.
+    - Abra el menú de acción rápida, luego mantenga pulsado *Añadir Acción*.
     - Use *Mantener y Arrastrar* en el icono de dos líneas verticales para reorganizar las acciones.  
 
 **Para iOS**.
@@ -128,7 +128,7 @@ Las acciones asignadas a un botón de acción rápida se agrupan en pantallas. E
 - Navegue a *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,configure_screen_quick_action"/>*.
 - Toque *Editar* (icono de lápiz), luego *Mantener y Arrastrar* en el icono de tres líneas verticales para reorganizar las acciones.
 
-:::info note
+:::info Nota
 Algunas acciones como *Fuente del mapa*, *Estilo del mapa*, *Superposición*, *Subyacente*, *Esquema de color del terreno* y *Añadir perfil* pueden asignarse como un bucle. Cada toque en el botón recorre cíclicamente las capas seleccionadas. Se puede mostrar un diálogo intermedio para seleccionar manualmente de la lista, o ocultarlo para cambiar en el orden definido.
 :::
 
@@ -173,13 +173,13 @@ Para obtener configuraciones de personalización detalladas, consulte el artícu
 
 ### Cambiar posición del botón {#change-button-position}
 
-El widget de *Acción Rápida* aparece en la esquina inferior de la pantalla del mapa la primera vez que lo habilita. Puede mover el widget a cualquier parte de la pantalla manteniéndolo presionado y arrastrándolo. Para una colocación precisa y exacta de los botones en la pantalla del mapa, se alinean automáticamente a la posición de la cuadrícula invisible más cercana al arrastrarlos.
+El widget de *Acción Rápida* aparece en la esquina inferior de la pantalla del mapa la primera vez que lo habilita. Puede mover el widget a cualquier parte de la pantalla manteniéndolo pulsado y arrastrándolo. Para una colocación precisa y exacta de los botones en la pantalla del mapa, se alinean automáticamente a la posición de la cuadrícula invisible más cercana al arrastrarlos.
 
 - **Apariencia inicial**. Por defecto, el widget de acción rápida se coloca en la esquina inferior derecha de la interfaz del mapa.
 
     ![Vista del widget de acción rápida](@site/static/img/widgets/quick_action_widget_view.png)
 
-- **Mover el widget**. Al presionar prolongadamente y arrastrar el widget, puede reposicionarlo en la pantalla, con alineación automática de columnas y filas.  
+- **Mover el widget**. Al pulsar prolongadamente y arrastrar el widget, puede reposicionarlo en la pantalla, con alineación automática de columnas y filas.  
 
     ![Toque del widget de acción rápida](@site/static/img/widgets/quick_action_widget_tap.png)
 
@@ -234,7 +234,8 @@ Los [perfiles importados](https://osmand.net/docs/user/personal/import-export#ex
 | Mostrar / Ocultar <br/> [**Capas meteorológicas**](../plugins/weather.md#weather-layers) | Todos los datos meteorológicos se presentan como capas de mapa separadas. Con Acción Rápida, puede obtener acceso rápido para cambiar la visibilidad de estas capas en el mapa. <br/> - ***Capa de precipitación*** <br/> - ***Capa de nubes*** <br/> - ***Capa de presión*** <br/> - ***Capa de viento*** <br/> - ***Capa de animación de viento*** <br/> - ***Capa de temperatura*** <br/> También hay **Capas meteorológicas** — un interruptor maestro para todas las capas meteorológicas activas. Apaga todas las capas meteorológicas habilitadas actualmente de una vez. Cuando se enciende de nuevo, restaura exactamente el mismo conjunto de capas que estaban activas antes. |
 | Abrir <br/> [**Pantalla del tiempo**](../plugins/weather.md) | Abre la pantalla de pronóstico del [*Tiempo*](../plugins/weather.md#weather-forecast-screen) con la información detallada. |
 | Mostrar / Ocultar <br/> [**Favoritos**](../map/point-layers-on-map.md#favorites) | Mostrar u ocultar los puntos favoritos en el mapa. |
-| Mostrar / Ocultar <br/> [**Pistas**](../personal/tracks/manage-tracks.md#track-menu) | Mostrar u ocultar las últimas pistas visibles en el mapa. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="quick_action_all_tracks"/>**](../personal/tracks/manage-tracks.md#track-menu) | Mostrar u ocultar las últimas pistas visibles en el mapa. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="shared_string_tracks"/>**](../personal/tracks/manage-tracks.md#track-menu) | Mostrar u ocultar una o varias pistas en el mapa. <br/> - *<Translate android="true" ids="confirm_every_run"/>*. Al tocar la acción se abre la lista de pistas, donde puede mostrar u ocultar una o varias de ellas. <br/> - *<Translate android="true" ids="shared_string_select"/>*. Toque *<Translate android="true" ids="select_tracks"/>* y elija una o más pistas, incluida la que se está grabando actualmente. Un toque muestra las pistas seleccionadas en el mapa y el siguiente las oculta. Si no queda ninguna de las pistas seleccionadas, al tocar la acción se abre la lista de pistas. <br/> - El nombre de la acción se genera a partir del nombre de la primera pista seleccionada y del número de las demás pistas, por ejemplo *Nombre de la pista +2*. Puede cambiarlo. <br/> - Las pistas eliminadas se quitan de la acción automáticamente. |
 | Mostrar / Ocultar <br/> [**PDI**](../map/point-layers-on-map.md#points-of-interest-pois) | Activar o desactivar la visualización de capas de PDI con categorías seleccionadas en el mapa.<br/>Puede seleccionar múltiples categorías de PDI. La acción reemplaza las categorías de PDI seleccionadas en Configurar mapa sin usar Acciones Rápidas.  |
 | Cambiar <br/> [**Modo de mapa**](../map/vector-maps.md#map-mode) | Acceso rápido para cambiar entre los modos diurno y nocturno. |
 | Cambiar <br/> [**<Translate ios="true" ids="quick_action_map_source_title"/>**](../map/raster-maps.md) | El botón le permite asignar una única fuente de mapa o una lista de fuentes que cambian circularmente al tocar o con un diálogo intermedio. <br/> - *Mostrar un diálogo intermedio*. Muestra un diálogo con una lista de mapas. <br/> - *No mostrar un diálogo intermedio*. Las fuentes del mapa cambian en un orden definido. <br/> - *Nombre mostrado* - *Fuente del mapa* >. ">" después del nombre del mapa indica qué fuente de mapa está seleccionada actualmente. <br/> - *Nombre mostrado* - > *Siguiente fuente de mapa*. ">" antes del nombre del mapa indica cuál será la siguiente fuente de mapa seleccionada si se ejecuta la acción. <br/> - *Nota*. Para cambiar las fuentes de mapa en OsmAnd, puede configurar una única acción rápida que le permita cambiar entre múltiples fuentes de mapa, o crear varias acciones rápidas separadas, cada una para una fuente de mapa específica. |
@@ -243,6 +244,7 @@ Los [perfiles importados](https://osmand.net/docs/user/personal/import-export#ex
 | Cambiar <br/> [**<Translate ios="true" ids="map_settings_under"/>**](../map/raster-maps.md) | Crear una lista de fuentes de mapa como subyacente de mapa y alternar entre ellas. <br /> - *Nota*. Para cambiar las subyacentes de mapa en OsmAnd, puede configurar una única acción rápida que le permita cambiar entre múltiples subyacentes de mapa, o crear varias acciones rápidas separadas, cada una para un subyacente de mapa específico.  |
 | Cambiar <br/> [**<Translate android="true" ids="quick_action_map_style"/>**](../map/map-styles.md#default-map-styles) | Crear una lista de estilos de mapa para mapas vectoriales y alternar entre ellos. Puede mostrar u ocultar el diálogo de selección: <br /> - *Si se muestra el diálogo*, puede seleccionar cualquier estilo de la lista. <br /> - *Si se oculta el diálogo*, la acción funciona como un interruptor de un solo toque (ciclo únicamente). <br /> Al ciclar, la etiqueta de acción rápida con una flecha (por ejemplo, > Náutico) muestra el siguiente estilo de mapa que se aplicará en el siguiente toque, no el actualmente activo. <br /> - *Nota*. Para cambiar los estilos de mapa en OsmAnd, puede configurar una única acción rápida que le permita cambiar entre múltiples estilos de mapa, o crear varias acciones rápidas separadas, cada una para un estilo de mapa específico. |
 | Mostrar / Ocultar <br/> [**Capa de Mapillary**](../plugins/mapillary.md) | Le permite ver capas de mapa con imágenes a nivel de calle proporcionadas por Mapillary. |
+| <Translate android="true" ids="quick_action_verb_show_hide"/> <br/> [**<Translate android="true" ids="panoramax"/>**](../plugins/panoramax.md#quick-action) | Muestra u oculta la capa de Panoramax con imágenes a nivel de calle en el mapa (solo Android). |
 | Mostrar / Ocultar <br/> [**<Translate android="true" ids="osm_notes"/>**](../plugins/osm-editing.md) | Puede seleccionar mostrar u ocultar todas las notas de OSM en el mapa con un solo toque del botón. |
 
 
@@ -279,13 +281,13 @@ Los [perfiles importados](https://osmand.net/docs/user/personal/import-export#ex
 | Iniciar  <br/> [**Nuevo segmento de viaje**](../plugins/trip-recording.md#overview-screen) | Inicia un nuevo segmento del viaje sin detener la grabación general. |
 | Guardar <br/> [**Viaje grabado y continuar**](../plugins/trip-recording.md#current-track-recording) | Guarda la grabación del viaje actual y continúa grabando sin interrupción. |
 | Finalizar <br/> [**Grabación de viaje**](../plugins/trip-recording.md#current-track-recording) | Finaliza la sesión de grabación del viaje actual. |
-| Añadir <br/> [**Favorito**](../map/configure-map-menu.md#map-layers) | Añade un favorito a la ubicación seleccionada (central) del mapa. <br /> - *Mostrar un diálogo intermedio*. Muestra un diálogo de confirmación. <br /> - *Grupo*. Añade un favorito al grupo seleccionado. <br /> - *Color*. Añade un favorito con un color preseleccionado <br /> - *Nombre*. Añade un favorito con el prefijo de nombre especificado.  |
-| Añadir <br/> [**Waypoint de pista**](../map/point-layers-on-map.md#track-waypoints) | Añade un nuevo waypoint de pista a la [pista que se está grabando actualmente](../plugins/trip-recording.md) o a [cualquier pista en Mis Lugares](../personal/tracks/manage-tracks.md). <br /> - *Mostrar un diálogo intermedio*. Muestra un diálogo de confirmación. <br /> - *Grupo*. Añade un favorito al grupo seleccionado. <br /> - *Color*. Añade un favorito con un color preseleccionado <br /> - *Nombre*. Añade un favorito con el prefijo de nombre especificado.  |
+| Añadir <br/> [**Favorito**](../map/configure-map-menu.md#map-layers) | Añade un favorito a la ubicación seleccionada (central) del mapa. <br /> - *Mostrar un diálogo intermedio*. Muestra un diálogo de confirmación. <br /> - *Grupo*. Añade un favorito al grupo seleccionado. <br /> - *Aspecto*. Añade un favorito con un color, un icono y una forma preseleccionados. Estos ajustes tienen prioridad sobre el aspecto predeterminado de la carpeta. <br /> - *Nombre*. Añade un favorito con el prefijo de nombre especificado.  |
+| Añadir <br/> [**Waypoint de pista**](../map/point-layers-on-map.md#track-waypoints) | Añade un nuevo waypoint de pista a la [pista que se está grabando actualmente](../plugins/trip-recording.md) o a [cualquier pista en Mis Lugares](../personal/tracks/manage-tracks.md). <br /> - *Mostrar un diálogo intermedio*. Muestra un diálogo de confirmación. <br /> - *Grupo*. Añade un favorito al grupo seleccionado. <br /> - *Aspecto*. Añade un waypoint con un color, un icono y una forma preseleccionados. <br /> - *Nombre*. Añade un favorito con el prefijo de nombre especificado.  |
 | Añadir <br/> [**Marcador de mapa**](../map/configure-map-menu.md#map-layers) | Añade un marcador a una ubicación seleccionada (central) del mapa. |
-| Añadir <br/> [**Lugar de estacionamiento**](../plugins/parking.md) | Añade un estacionamiento a una ubicación seleccionada (central) del mapa. La posición de estacionamiento anterior se elimina. |
+| Añadir <br/> [**Lugar de aparcamiento**](../plugins/parking.md) | Añade un aparcamiento a una ubicación seleccionada (central) del mapa. La posición de aparcamiento anterior se elimina. |
 | Añadir <br/> [**PDI**](../map/point-layers-on-map.md#points-of-interest-pois) | Añade un PDI a una ubicación seleccionada (central) del mapa (igual que la acción del menú contextual). <br /> - *Mostrar un diálogo intermedio*. Muestra un diálogo de confirmación. <br /> - *Tipo de PDI* (opcional). Preselecciona el tipo de PDI de OSM. <br /> - *Etiqueta/Valor* (múltiple). Añade etiquetas / valores de [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features) |
 | Añadir <br/> [**Nota OSM**](../plugins/osm-editing.md#create--modify-osm-note) | Añade una [nota de OSM](https://wiki.openstreetmap.org/wiki/Notes)  <br /> - *Mostrar un diálogo intermedio*. Muestra un diálogo de confirmación. <br /> - *Mensaje*. Añade un mensaje predeterminado a la nota. |
-| Añadir <br/> [**Notas multimedia**](../plugins/audio-video-notes.md) | Inicia la grabación de notas de audio / foto / video para una ubicación seleccionada (central) del mapa; una presión repetida detiene la grabación. |
+| Añadir <br/> [**Notas multimedia**](../plugins/audio-video-notes.md) | Inicia la grabación de notas de audio / foto / vídeo para una ubicación seleccionada (central) del mapa; una pulsación repetida detiene la grabación. |
 | Crear <br/> [**Nueva ruta**](../plan-route/create-route.md) <br /> *Solo Android* | Abre la herramienta [Planificar una ruta](../plan-route/create-route.md) y crea una ruta para la ubicación seleccionada (central) en el mapa. |
 
 

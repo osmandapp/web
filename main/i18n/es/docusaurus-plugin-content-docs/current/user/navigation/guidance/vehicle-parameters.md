@@ -1,5 +1,5 @@
 ---
-source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
+source-hash: a69cc08b99dc5935c08ddf5bd346ccab023569d739e32c7b3c65e03f28947187
 sidebar_position: 4
 title:  Parámetros del vehículo
 ---
@@ -16,7 +16,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 
-## Descripción general
+## Descripción general {#overview}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -227,7 +227,7 @@ El *Rango de velocidad* no está disponible para los perfiles con enrutamiento e
 
 Los ajustes de *Hora estimada de llegada* definen cómo calcula OsmAnd la hora de llegada durante la navegación.
 
-- **Adaptar a mi velocidad** — desactivado por defecto. Cuando el ajuste está desactivado, la hora de llegada se obtiene de la velocidad prevista en cada carretera de la ruta. Cuando está activado, OsmAnd divide la distancia restante por su velocidad media durante el *Intervalo* seleccionado. Solo se cuenta el movimiento durante la navegación, las paradas se omiten. Justo después de iniciar la navegación, la hora de llegada combina la estimación de la ruta con su velocidad media hasta que se haya movido durante todo el *Intervalo*.
+- **Adaptar a mi velocidad** — desactivado por defecto. Cuando el ajuste está desactivado, la hora de llegada se obtiene de la velocidad prevista en cada carretera de la ruta. Cuando está activado, OsmAnd divide la distancia restante por su velocidad media durante el *Intervalo* seleccionado. Solo se cuenta el movimiento durante la navegación, las paradas se omiten. Justo después de iniciar la navegación, la hora de llegada combina la estimación de la ruta con su velocidad media hasta que se haya movido durante todo el *Intervalo* o durante 15 minutos, lo que sea más corto.
 - **Intervalo** — el periodo durante el cual se mide su velocidad media, de 15 segundos a 60 minutos. El valor por defecto es de 15 minutos. El ajuste está disponible cuando *Adaptar a mi velocidad* está activado.
 
 La hora de llegada adaptada se muestra en los widgets [*Tiempo hasta el destino*](../../widgets/nav-widgets.md#time-to-destination) y [*Tiempo hasta el intermedio*](../../widgets/nav-widgets.md#time-to-intermediate), en la notificación de navegación y en [Android Auto](../auto-car.md). El tiempo hasta el próximo giro y las indicaciones de voz no se ven afectados.

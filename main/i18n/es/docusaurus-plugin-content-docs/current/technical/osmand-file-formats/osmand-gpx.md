@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -53,6 +53,7 @@ Esta sección describe cómo OsmAnd muestra las trazas en el mapa y las opciones
 |:----------------------------------------|:---------|
 | `<color>`                                 | - Define el color de la línea de la traza en el mapa.  <br/>  - *String:* Código de color HEX `#RRGGBB` o `#AARRGGBB` |
 | `<width>`                                 | - Especifica el ancho de la línea de la traza. <br/>  - *String:* `“thin”`, `“medium"`, `“bold”` (definido por el atributo `“currentTrackWidth”`), o entero (1-24) |
+| `<line_style>`                            | - Define el estilo de la línea de la traza (solo Android). <br/> - *String:* `"solid"` (predeterminado), `"dashed"`, `"dotted"` |
 | `<show_arrows>`                           | - Habilita o deshabilita las flechas de dirección a lo largo de la traza. <br/> - *Bool:* `"true"` / `"false"` |
 | `<show_start_finish>`                     | - Muestra u oculta los marcadores de inicio y fin de la traza. <br/> - *Bool:* `"true"` / `"false"` |
 | `<split_type>`                            | - Especifica el tipo de segmentación para la traza. <br/> - *String:* `"no_split"`, `"distance"`, `"time"` |

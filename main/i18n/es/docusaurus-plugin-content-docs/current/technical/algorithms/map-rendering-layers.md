@@ -59,7 +59,7 @@ Otras capas pueden instanciarse en complementos.
 | Texto Fixme (OsmBugsLayer)         | 200 000      | Texto    | Texto fixme de OSM                    |
 | POIMapLayer (icono)                | 300 000      | Puntos   | Superposición de POI                       |
 | POIMapLayer (nombre)                | 300 000      | Texto    | Nombre de la superposición de POI                  |
-| AudioNotesLayer                   | 350 000      | Puntos   | Complemento de notas de audio/video          |
+| AudioNotesLayer                   | 350 000      | Puntos   | Complemento de notas de audio/vídeo          |
 | OsmEditsLayer                     | 350 000      | Puntos   | Complemento de edición de OSM                   |
 | FavoritesLayer                    | 400 000      | Puntos   | Superposición de favoritos                 |
 | TransportStopsLayer               | 500 000      | Líneas    | Líneas de transporte público            |

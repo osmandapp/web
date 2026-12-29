@@ -68,29 +68,29 @@ Las secciones típicas incluyen:
 ![Navegación web](@site/static/img/web/navigation_settings.png) ![Navegación web](@site/static/img/web/navigation_settings_2.png)
 
 
-## Adjuntar pista {#attaching-track}
+## Adjuntar ruta {#attaching-track}
 
-El bloque **[Adjuntar a carreteras](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)** le permite usar una pista GPX existente como base para la navegación. OsmAnd Web empareja la pista con carreteras cercanas para proporcionar guía paso a paso.
+El bloque **[Adjuntar a carreteras](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)** le permite usar una ruta GPX existente como base para la navegación. OsmAnd Web empareja la ruta GPX con carreteras cercanas para proporcionar guía paso a paso.
 
-Cuando haga clic en *Seleccionar ruta*, el navegador abre un selector de archivos donde puede elegir un archivo .gpx de su ordenador. Después de seleccionar una pista:
-- La pista se muestra en el mapa y se utiliza para calcular la ruta.
+Cuando haga clic en *Seleccionar ruta*, el navegador abre un selector de archivos donde puede elegir un archivo .gpx de su ordenador. Después de seleccionar una ruta GPX:
+- La ruta GPX se muestra en el mapa y se utiliza para calcular la ruta de navegación.
 - El resumen de la ruta (distancia y tiempo) se muestra en el panel de Ruta.
-- El archivo seleccionado aparece debajo de *Ruta seleccionada* (con el nombre del archivo de la pista).
-- Puede eliminar la pista adjunta utilizando el botón de menos (–) junto a *Ruta seleccionada*.
+- El archivo seleccionado aparece debajo de *Ruta seleccionada* (con el nombre del archivo GPX).
+- Puede eliminar la ruta GPX adjunta utilizando el botón de menos (–) junto a *Ruta seleccionada*.
 
 
 ## Detalles de la ruta {#route-details}
 
 ![Navegación web](@site/static/img/web/navigation_overview.png) ![Navegación web](@site/static/img/web/navigation_turns_new.png)
 
-Cuando se calcula una ruta, el panel muestra un resumen básico (distancia, tiempo, subida/bajada) y un botón **Detalles**. Utilice Detalles para abrir la vista de la ruta con múltiples pestañas. Las pestañas principales incluyen Resumen, Pista y Puntos. La pestaña Curvas está disponible a través de la flecha (›) en la barra de pestañas.
+Cuando se calcula una ruta, el panel muestra un resumen básico (distancia, tiempo, subida/bajada) y un botón **Detalles**. Utilice Detalles para abrir la vista de la ruta con múltiples pestañas. Las pestañas principales incluyen Resumen, Ruta y Puntos. La pestaña Curvas está disponible a través de la flecha (›) en la barra de pestañas.
 
 Resumen resume la ruta y los datos de elevación:
 - **Puntos** — el número de puntos de ruta utilizados para construir la ruta.
 - **Ruta** — distancia y tiempo.
 - **Subida/Bajada** — ascenso y descenso totales.
 - **Elevación (mín/prom/máx)** — estadísticas de elevación para la ruta.
-- **Elevación (Satélite)** — recalcula los datos de elevación de la pista utilizando datos de terreno (DEM) y actualiza el gráfico de elevación.
+- **Elevación (Satélite)** — recalcula los datos de elevación de la ruta GPX utilizando datos de terreno (DEM) y actualiza el gráfico de elevación.
 
 Debajo del resumen, el gráfico de elevación le ayuda a inspeccionar el perfil de la ruta. Puede alternar Elevación y Pendiente, y utilizar el deslizador debajo del gráfico para enfocarse en una parte específica de la ruta.
 
@@ -102,23 +102,23 @@ Puede ajustar finamente la ruta directamente en el mapa arrastrando los marcador
 - OsmAnd Web recalcula la ruta para pasar por la nueva posición.
 - El marcador movido se convierte en un nuevo punto intermedio.
 - El nuevo punto intermedio aparece en el panel de Ruta como un punto adicional insertado encima del Destino, y el resumen de la ruta se actualiza en consecuencia.
-- Puede administrar el punto vía añadido de la misma manera que otros [puntos intermedios](#manage-route-points).
+- Puede administrar el punto intermedio añadido de la misma manera que otros [puntos intermedios](#manage-route-points).
 
 ![Navegación web](@site/static/img/web/navigation_on_map.png)
 
 ### Descargar y guardar {#download-and-save}
 
-Utilice *Descargar* para exportar la ruta como una pista. El diálogo de descarga ofrece dos opciones:
+Utilice *Descargar* para exportar la ruta como ruta GPX. El diálogo de descarga ofrece dos opciones:
 **Datos completos de la ruta** — incluye datos completos, incluidas las instrucciones de navegación.
 **[Ruta simplificada](https://osmand.net/docs/user/plan-route/create-route/?current-os=ios&#save-route)** — una versión más ligera que es más adecuada para usar con otras aplicaciones.
 
 Si planea abrir el GPX en aplicaciones de terceros, elija Ruta simplificada para una mejor compatibilidad. Esto ayuda a evitar casos en los que otra aplicación pueda mostrar un segmento incorrecto después de la importación.
 
-¿Cuál es la diferencia:
-- Los datos completos de la ruta pueden incluir información de ruta/navegación además de la geometría de la pista (útil si desea mantener las instrucciones de navegación o volver a editar la ruta en OsmAnd).
-- La ruta simplificada exporta un GPX más limpio destinado a otras aplicaciones al eliminar los datos de ruta/navegación y dejar solo la forma de la pista. Los puntos de referencia se preservan al exportar una ruta simplificada.
+Cuál es la diferencia:
+- Los datos completos de la ruta pueden incluir información de ruta/navegación además de la geometría de la ruta GPX (útil si desea mantener las instrucciones de navegación o volver a editar la ruta en OsmAnd).
+- La ruta simplificada exporta un GPX más limpio destinado a otras aplicaciones al eliminar los datos de ruta/navegación y dejar solo la forma de la ruta GPX. Los waypoints se conservan al exportar una ruta simplificada.
 
-Puede guardar la ruta como una pista utilizando *Guardar en la nube / Guardar en OsmAnd Cloud*. Esto abre un diálogo donde puede confirmar el guardado en pistas de la nube, editar el Nombre, opcionalmente elegir una Carpeta, luego Guardar o Cancelar. Si no ha iniciado sesión, *Guardar en la nube / Guardar en OsmAnd Cloud* abre la página de Precios.
+Puede guardar la ruta como ruta GPX utilizando *Guardar en la nube / Guardar en OsmAnd Cloud*. Esto abre un diálogo donde puede confirmar el guardado en rutas de la nube, editar el Nombre, opcionalmente elegir una Carpeta, luego Guardar o Cancelar. Si no ha iniciado sesión, *Guardar en la nube / Guardar en OsmAnd Cloud* abre la página de Precios.
 
 ![Navegación web](@site/static/img/web/download_options.png)
 

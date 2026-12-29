@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -48,6 +48,8 @@ Mientras su dispositivo está conectado a *CarPlay*, el mapa en la pantalla de l
 - [Mi ubicación](../widgets/map-buttons.md#my-position-and-zoom). Mueve la parte visible del mapa para que su ubicación actual esté en el centro de la pantalla.
 - [Zoom](../widgets/map-buttons.md#my-position-and-zoom). Le permite acercar y alejar la parte visible del mapa.
 
+Para mantener el mapa fluido y con buena respuesta durante los viajes largos, OsmAnd limita automáticamente la frecuencia de fotogramas del mapa en *CarPlay* a 20 FPS (15 FPS en las pantallas de vehículo con una frecuencia de actualización de 30 Hz). Esto también se aplica al [Panel multifunción](#multifunction-dashboard).
+
 
 ## Parámetros de configuración requeridos {#required-setup-parameters}
 
@@ -70,10 +72,10 @@ Es posible que necesite una conexión a Internet para usar OsmAnd en *CarPlay*. 
 
 1. Para crear una ruta, debe elegir el [punto final de la ruta](#select-a-route-endpoint) en la *pantalla de CarPlay* o en la [aplicación OsmAnd](../navigation/setup/route-navigation.md).
 2. Puede usar [indicaciones de voz](#voice-prompts) para escuchar las direcciones o los mensajes sobre problemas en la carretera.  
-3. Después de seleccionar una ubicación, presione **Iniciar** para seguir la ruta.
+3. Después de seleccionar una ubicación, pulse **Iniciar** para seguir la ruta.
 4. Mientras conduce, la pantalla del vehículo mostrará información de OsmAnd sobre su ubicación actual en el mapa, indicaciones de conducción, distancia hasta el próximo giro, carriles, hora de llegada y distancia a su destino.
     ![Pantalla de CarPlay](@site/static/img/navigation/auto-car/car_play_navmode.png)  
-5. Si desea cambiar su ruta o seleccionar una ubicación diferente, puede presionar el botón apropiado en la pantalla.
+5. Si desea cambiar su ruta o seleccionar una ubicación diferente, puede pulsar el botón apropiado en la pantalla.
 6. Una vez que haya completado su ruta, puede desactivar *CarPlay* desconectando el dispositivo del sistema multimedia de su vehículo.
 
 :::note
@@ -86,7 +88,7 @@ Todas las categorías para la selección del **punto final de la ruta**, *[Histo
 *<Translate ios="true" ids="shared_string_menu,shared_string_settings,carplay_profile"/>*  
 ![Ajustes generales Perfil predeterminado Android](@site/static/img/personal/profiles/CarPlay_ios.png)
 
-El **Perfil de CarPlay** es un perfil específico en la aplicación OsmAnd para un uso conveniente del sistema de audio y video de su coche para la posterior visualización de estos datos en su teléfono.  
+El **Perfil de CarPlay** es un perfil específico en la aplicación OsmAnd para un uso conveniente del sistema de audio y vídeo de su coche para la posterior visualización de estos datos en su teléfono.  
 
 Este perfil se utiliza mientras su dispositivo esté conectado a *CarPlay*. Toque el campo *Perfil de CarPlay* en el menú de *Ajustes de OsmAnd* y, de la lista de [perfiles habilitados para su uso](../personal/profiles.md), seleccione el perfil con el que se activará *CarPlay*.  
 
@@ -148,13 +150,15 @@ Para construir una ruta a un *PDI* en *CarPlay*, siga estos pasos:
 
 ### Favoritos {#favorites}
 
-![Pantalla de CarPlay](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![Pantalla de CarPlay](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **Favoritos** es una de las características de OsmAnd que le permite hacer una especie de notas en el mapa.
 
 - Mientras usa **CarPlay**, usted no puede añadir o modificar *Favoritos*, solo usar los existentes.
 - La lista de [Favoritos](../personal/favorites.md#manage-favorites) se puede encontrar en la aplicación OsmAnd *Menú → Mis lugares → Favoritos*.
 - Si desea usarlos para la navegación, configure todo lo que necesite antes de conectar el dispositivo al sistema multimedia de su vehículo.  
+
+La lista *Favoritos* en *CarPlay* comienza con el punto [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal), si está establecido. Tóquelo para crear una ruta a casa en un solo paso. Debajo aparecen la carpeta [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified), la carpeta *<Translate ios="true" ids="personal_category_name"/>* y, a continuación, todas las demás carpetas en orden alfabético.
 
 
 ### Marcadores de mapa {#map-markers}
@@ -293,8 +297,8 @@ La aplicación OsmAnd se puede abrir y usar para navegar en *CarPlay* en la pant
 Cuando la navegación se completa en CarPlay, OsmAnd muestra un diálogo **“Ha llegado”** en la pantalla del vehículo. Este diálogo utiliza la misma lógica de detección de llegada que la aplicación móvil y proporciona acceso rápido a acciones comunes después de llegar a su destino.
 
 Acciones disponibles:
-- **<Translate ios="true" ids="context_menu_item_add_parking_point"/>**. Guarda su posición actual como una ubicación de estacionamiento y coloca un marcador de estacionamiento en el mapa.
-- **<Translate ios="true" ids="find_parking"/>**. Abre la pantalla de Búsqueda con la categoría de Estacionamiento preseleccionada para ayudarle a encontrar opciones de estacionamiento cercanas.
+- **<Translate ios="true" ids="context_menu_item_add_parking_point"/>**. Guarda su posición actual como una ubicación de aparcamiento y coloca un marcador de aparcamiento en el mapa.
+- **<Translate ios="true" ids="find_parking"/>**. Abre la pantalla de Búsqueda con la categoría de Aparcamiento preseleccionada para ayudarle a encontrar opciones de aparcamiento cercanas.
 - **<Translate ios="true" ids="recalculate_route"/>**. Construye una nueva ruta al destino original si desea continuar la navegación.
 - **<Translate ios="true" ids="finish_navigation"/>**. Termina la ruta actual y devuelve OsmAnd al estado predeterminado del mapa.
 

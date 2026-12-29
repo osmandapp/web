@@ -19,17 +19,17 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Resumen {#overview}
 
-**Analizador de rutas** es una herramienta web que ayuda a analizar segmentos de pistas repetidos entre puntos seleccionados en el mapa. Por ejemplo, puedes usarla para comparar tus recorridos en la misma subida o tus desplazamientos diarios. Para usar esta función con tus propios datos, necesitas una cuenta de OsmAnd Pro con pistas sincronizadas a OsmAnd Cloud; de lo contrario, tus pistas no estarán disponibles en el Planificador Web. Escanea tus pistas y encuentra todos los segmentos que pasan por la(s) ubicación(es) elegida(s), permitiéndote comparar velocidad, elevación, distancia y tiempo en múltiples actividades.
+**Analizador de rutas** es una herramienta web que ayuda a analizar segmentos de rutas repetidos entre puntos seleccionados en el mapa. Por ejemplo, puedes usarla para comparar tus recorridos en la misma subida o tus desplazamientos diarios. Para usar esta función con tus propios datos, necesitas una cuenta de OsmAnd Pro con rutas sincronizadas a OsmAnd Cloud; de lo contrario, tus rutas no estarán disponibles en el Planificador Web. Escanea tus rutas y encuentra todos los segmentos que pasan por la(s) ubicación(es) elegida(s), permitiéndote comparar velocidad, elevación, distancia y tiempo en múltiples actividades.
 
 ## Cómo usar {#how-to-use}
 
-1. [Inicia sesión](./web-cloud.md#login) en tu cuenta de OsmAnd Pro en el Portal de mapas web. Tus pistas deben estar sincronizadas con [OsmAnd Cloud](./web-cloud.md#cloud-sync).
+1. [Inicia sesión](./web-cloud.md#login) en tu cuenta de OsmAnd Pro en el Portal de mapas web. Tus rutas deben estar sincronizadas con [OsmAnd Cloud](./web-cloud.md#cloud-sync).
 2. Abre *Menú → Analizador de rutas* (el icono de gráfico con una lupa).
-3. En el panel **Seleccionar rutas**, elige **Todas las pistas** o solo las carpetas que necesites.
+3. En el panel **Seleccionar rutas**, elige **Todas las rutas** o solo las carpetas que necesites.
 4. Haz clic derecho en el mapa y selecciona **Punto A**. Para analizar un segmento entre dos puntos, también establece **Punto B**.
 5. Revisa la lista de segmentos encontrados, [ordénala y elige qué parámetros mostrar](#sorting-and-visible-parameters).
 
-Con un punto, el analizador encuentra segmentos de pistas que pasan por la ubicación seleccionada. Con dos puntos, encuentra y analiza segmentos entre el Punto A y el Punto B.
+Con un punto, el analizador encuentra segmentos de rutas que pasan por la ubicación seleccionada. Con dos puntos, encuentra y analiza segmentos entre el Punto A y el Punto B.
 
 ![Analizador de rutas](@site/static/img/web/web_analyzer_select.png) ![Analizador de rutas](@site/static/img/web/web_analyzer_points_new.png)
 
@@ -39,8 +39,8 @@ Después de que el analizador encuentre segmentos coincidentes, los resultados s
 
 Los parámetros disponibles incluyen:
 
-- Vel. máx., Vel. media y Vel. mín.
-- Alt. máx., Alt. media y Alt. mín.
+- Velocidad máx., Velocidad media y Velocidad mín.
+- Altitud máxima, Altitud media y Altitud mínima.
 - Subida y Bajada.
 - Fecha.
 - Período de tiempo, Hora de inicio, Hora de fin, Duración y Tiempo en movimiento.
@@ -53,15 +53,15 @@ Los parámetros disponibles incluyen:
 Cada segmento coincidente se muestra en la lista de resultados a la izquierda. Para cada segmento, se muestra un conjunto de parámetros calculados, dependiendo de qué Parámetros visibles estén habilitados.
 
 Cada segmento también tiene un menú de tres puntos (⋮) con las siguientes acciones:
-- Abrir pista — abre la pista completa relacionada con el segmento seleccionado.
-- Ocultar ruta / Hacer ruta visible — controla si la pista se muestra en el mapa.
+- Abrir ruta — abre la ruta completa relacionada con el segmento seleccionado.
+- Ocultar ruta / Hacer ruta visible — controla si la ruta se muestra en el mapa.
 - Excluir — elimina el segmento de los resultados actuales del análisis.
 
 ![Analizador de rutas](@site/static/img/web/web_analyzer_menu.png)
 
 ### Gráficos {#graphs}
 
-Debajo del mapa, el analizador muestra un gráfico que visualiza los segmentos seleccionados. El gráfico representa datos solo para los segmentos encontrados entre los puntos seleccionados, no para las pistas completas.
+Debajo del mapa, el analizador muestra un gráfico que visualiza los segmentos seleccionados. El gráfico representa datos solo para los segmentos encontrados entre los puntos seleccionados, no para las rutas completas.
 
 El gráfico soporta cambiar entre diferentes tipos de datos:
 - Altitud.
@@ -75,6 +75,6 @@ Cuando hay múltiples segmentos, el gráfico muestra datos para varios segmentos
 
 ## Artículos relacionados {#related-articles}
 
-- [Pistas](../web/web-tracks.md)
+- [Rutas](../web/web-tracks.md)
 - [Administrar pistas](../personal/tracks/manage-tracks.md)
 - [OsmAnd Cloud](../personal/osmand-cloud.md)

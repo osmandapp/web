@@ -123,7 +123,7 @@ Los datos de mapas sin conexión de OsmAnd están contenidos en archivos 'obf'. 
 > encontrarOregistrar calle
 >
 > - encontrar ciudades cercanas a la calle
-> - si la calle está en el límite de la ciudad, agregar la ciudad para la búsqueda
+> - si la calle está en el límite de la ciudad, añadir la ciudad para la búsqueda
 > - si no se encontró ninguna ciudad, usando el límite, encontrar la ciudad más cercana para la calle
 > - registrar calle: para las ciudades encontradas
 >

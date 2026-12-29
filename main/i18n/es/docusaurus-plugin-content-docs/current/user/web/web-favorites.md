@@ -1,5 +1,5 @@
 ---
-source-hash: d8e3ac6bca80bf8500f62a33f57fa32a0ee54679443c3fba0d0abe6058494828
+source-hash: 569be238e877b1459090e0a4874d670d25d04a368d9fc2b71e876222031379d9
 sidebar_position: 6
 sidebar_label: Favoritos
 title: Favoritos
@@ -39,6 +39,22 @@ Las siguientes acciones están disponibles:
 Al seleccionar una carpeta de favoritos, el mapa se centra automáticamente y ajusta el nivel de zoom para mostrar todos los puntos de favoritos de esa carpeta dentro del área visible del mapa.
 
 También puedes usar el botón **Enfoque** para ocultar todos los demás favoritos y trazados en el mapa, lo que facilita la revisión de la carpeta seleccionada. Desactiva el modo Enfoque para restaurar la visibilidad de otros objetos del mapa.
+
+### Ordenar favoritos {#sort-favorites}
+
+Usa el botón Ordenar para cambiar el orden de las carpetas de favoritos en la lista de Favoritos y de los puntos de favoritos dentro de una carpeta. La ordenación seleccionada se guarda por separado para la lista de Favoritos y para cada carpeta.
+
+- *Carpetas de favoritos* — Última modificación, Nombre: A-Z, Nombre: Z-A, La fecha más reciente primero, La fecha más antigua primero.
+- *Puntos de favoritos* — Más cercano a la ubicación actual, Cercano al centro del mapa, Última modificación, Nombre: A-Z, Nombre: Z-A.
+
+Cada punto de favorito de la lista muestra la distancia y una flecha de dirección. Son azules cuando se miden desde tu ubicación actual y naranjas cuando se miden desde el centro de la zona visible del mapa.
+
+- *Más cercano a la ubicación actual* — ordena los puntos por distancia desde tu ubicación actual. Si tu ubicación no está disponible, por ejemplo, cuando el acceso a la ubicación está bloqueado en el navegador, se usa el centro del mapa.
+- *Cercano al centro del mapa* — ordena los puntos por distancia desde el centro de la zona visible del mapa.
+
+El orden se calcula al abrir una carpeta o al seleccionar una opción de ordenación. Cuando mueves el mapa o cambia tu ubicación, se actualizan las distancias y las flechas, pero el orden se mantiene. Para volver a ordenar los puntos desde la nueva posición, selecciona de nuevo la misma opción.
+
+![Ordenación de favoritos](@site/static/img/web/favorites_sort.webp) ![Ordenación de favoritos](@site/static/img/web/favorites_sort_map_center.webp)
 
 ### Compartir {#share}
 
@@ -98,9 +114,9 @@ El diálogo también incluye una sección Avanzado, donde se pueden configurar l
 
 ![Editar carpeta web](@site/static/img/web/edit_folder.png)
 
-### Apariencia {#appearance}
+### Aspecto {#appearance}
 
-La sección **Apariencia** permite personalizar cómo se muestra el favorito en el mapa. Las siguientes propiedades están disponibles: icono, color y forma. 
+La sección **Aspecto** permite personalizar cómo se muestra el favorito en el mapa. Las siguientes propiedades están disponibles: icono, color y forma. 
 
 Al seleccionar **Icono** se abre un panel secundario con grupos de iconos categorizados.
 

@@ -1,5 +1,5 @@
 ---
-source-hash: bf407399cdc5546133d08abd4e5c9fb3226abf61b6a07f922fcb5088bb047056
+source-hash: 557d0786f6663c4a73be356408d625cbb541a0370db4fc2c555f15942e184055
 sidebar_position: 5
 title: Búsqueda
 ---
@@ -19,7 +19,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ### [Buscar todo](./search-all.md) {#search-all}
 
-La herramienta de Búsqueda encuentra direcciones, puntos de interés, coordenadas y nombres de lugares ingresados en un solo campo de búsqueda. El artículo también cubre la clasificación de los resultados de búsqueda, Buscar alrededor y Buscar en el mapa.
+La herramienta de Búsqueda encuentra direcciones, puntos de interés, coordenadas y nombres de lugares introducidos en un solo campo de búsqueda. El artículo también cubre la clasificación de los resultados de búsqueda, Buscar alrededor y Buscar en el mapa.
 
 
 ### [Buscar dirección](./search-address.md) {#search-address}
@@ -29,7 +29,7 @@ La búsqueda de direcciones le ayuda a encontrar una dirección exacta escribié
 
 ### [Explorar búsqueda](./search-history.md) {#search-explore}
 
-La pestaña Explorar le ayuda a descubrir lugares populares a su alrededor y volver a lugares de su historial. En Android, la pestaña tiene dos secciones. Lugares populares cercanos muestra puntos de referencia y atracciones conocidos cerca de su ubicación, e Historial enumera sus búsquedas anteriores y destinos de navegación. En iOS, solo está disponible el historial de búsqueda, en la pestaña Historial.
+La pestaña Explorar le ayuda a descubrir lugares populares a su alrededor y volver a lugares de su historial. La pestaña tiene dos secciones. Lugares populares cercanos muestra puntos de referencia y atracciones conocidos cerca de su ubicación, e Historial enumera sus búsquedas anteriores y destinos de navegación. 
 
 
 ### [Buscar PDI](./search-poi.md) {#search-poi}

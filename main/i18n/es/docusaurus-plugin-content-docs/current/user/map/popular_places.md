@@ -1,5 +1,5 @@
 ---
-source-hash: ff258064d779b26129f3ed54a6c4982b439d96449a0d7c6d702aefdfb1ea57ae
+source-hash: f068bb5dc323d7b7970101a3c90698cfceebd7d73937c5a17768ba1d34afd5bf
 sidebar_position: 8
 title: Lugares populares
 ---
@@ -38,6 +38,12 @@ Actualmente, la base de datos seleccionada incluye aproximadamente **50.000 a 15
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+![Lugares populares](@site/static/img/map/popular_places/popular_places.webp) ![Lugares populares](@site/static/img/map/popular_places/popular_places_1.webp)
+
+</TabItem>
+
 </Tabs>
 
 
@@ -62,13 +68,13 @@ Hay dos formas principales de acceder a esta función:
 
 - **Versión gratuita**  
   Acceda a través de [Búsqueda](#explore-in-search) para explorar lugares cercanos en una vista de lista.  
-  *<Translate android="true" ids="android_button_seq"/> only*. Ir a: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
+  Ir a: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>* 
   
-  Esta lista Explorar muestra lugares Wikipedia/Wikidata clasificados por popularidad cerca de usted y funciona en línea. Muestra hasta 50 lugares. Dado que los resultados de Explorar/Wikipedia están clasificados por calificación, el orden en estos resultados puede diferir de la búsqueda regular de PDI.
+  Esta lista Explorar muestra lugares Wikipedia/Wikidata clasificados por popularidad cerca de usted y funciona en línea. En Android, muestra hasta 50 lugares. Dado que los resultados de Explorar/Wikipedia están clasificados por calificación, el orden en estos resultados puede diferir de la búsqueda regular de PDI.
 
 - **Versiones de pago** *(Maps+ y OsmAnd Pro)*  
   Active la superposición visual en [Configurar mapa](#enable-layer).  
-  *<Translate android="true" ids="android_button_seq"/> & IOS*. Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
+  Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*
 
   En este modo, los PDI populares aparecen directamente en el mapa con vistas previas en miniatura y contenido de Wikipedia.
 
@@ -76,8 +82,6 @@ Hay dos formas principales de acceder a esta función:
 
 
 ## Explorar en Búsqueda {#explore-in-search}
-
-<InfoAndroidOnly/>
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -89,9 +93,17 @@ Ir a: *<Translate android="true" ids="map_widget_search,shared_string_explore,po
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+Ir a: *<Translate ios="true" ids="shared_string_search,shared_string_explore,popular_places_nearby"/>*
+
+![Modo Explorar iOS](@site/static/img/search/history_search_new_ios.webp) ![Modo Explorar iOS](@site/static/img/search/popular_places_ios.webp)
+
+</TabItem>
+
 </Tabs>
 
-La sección **<Translate android="true" ids="popular_places_nearby"/>** muestra una lista desplazable de los puntos de referencia mejor valorados cerca de su ubicación actual. Cada elemento incluye:
+La sección **<Translate android="true" ids="popular_places_nearby"/>** muestra los puntos de referencia mejor valorados cerca de su ubicación actual. Cada elemento incluye:
 
 - Nombre del lugar.
 - Descripción breve.
@@ -99,13 +111,15 @@ La sección **<Translate android="true" ids="popular_places_nearby"/>** muestra 
 - Distancia y dirección.
 - Imagen en miniatura (si está disponible).
 
-Toque **Mostrar todo** para ver la lista completa, o **Mostrar en el mapa** para mostrar todos los PDI de la lista en el mapa.
+En Android, la sección muestra una lista desplazable. Toque **Mostrar todo** para ver la lista completa, o **Mostrar en el mapa** para mostrar todos los PDI de la lista en el mapa.
+
+En iOS, la sección muestra 3 lugares. Toque *Mostrar todo* para abrir la pantalla *Lugares populares*. Allí puede buscar en la lista por nombre, ordenar los lugares por *Relevancia* o *Más cercano* y tocar *Mostrar en el mapa* para mostrar los lugares en el mapa. Las tarjetas de esta pantalla también muestran la dirección, el horario de apertura y una descripción.
 
 Al tocar cualquier lugar se abre el [menú contextual de PDI](./map-context-menu.md), donde puede previsualizar fotos y acceder al [contenido de Wikipedia](../plugins/wikipedia.md) relacionado.
 
 :::tip
 El modo Explorar basado en la búsqueda funciona **solo en línea** en la versión gratuita.  
-Para usarlo **fuera de línea**, necesita una suscripción a [Maps+ u OsmAnd Pro](../purchases/android.md) y haber descargado los [mapas de Wikipedia](../plugins/wikipedia.md).
+Para usarlo **fuera de línea**, necesita una suscripción a [Maps+ u OsmAnd Pro](../purchases/index.md) y haber descargado los [mapas de Wikipedia](../plugins/wikipedia.md).
 :::
 
 
@@ -175,7 +189,7 @@ Al tocar un PDI en el mapa se abre el [menú contextual de PDI](./map-context-me
 
 </Tabs>
 
-Esta es una sección dentro del [menú contextual de PDI](./map-context-menu.md) que muestra una vista previa de la foto del Lugar Popular (Wikipedia) seleccionado y fotos enlazadas al PDI en OpenStreetMap. Una foto de la etiqueta [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) del PDI se muestra primero, incluso cuando el [plugin de Mapillary](../plugins/mapillary.md) está desactivado. En Android, las fotos de la etiqueta [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) vienen a continuación, por lo que el orden es Mapillary, Panoramax, Wikimedia. Puede desplazarse horizontalmente para navegar por las fotos disponibles, o tocar cualquier imagen para abrirla en [modo de pantalla completa](#gallery).
+Esta es una sección dentro del [menú contextual de PDI](./map-context-menu.md) que muestra una vista previa de la foto del Lugar Popular (Wikipedia) seleccionado y fotos enlazadas al PDI en OpenStreetMap. Una foto de la etiqueta [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) del PDI se muestra primero, incluso cuando el [plugin de Mapillary](../plugins/mapillary.md) está desactivado. En Android, las fotos de la etiqueta [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax) vienen a continuación, por lo que el orden es Mapillary, Panoramax, Wikimedia. Si la etiqueta `panoramax` incluye varias fotos, se muestran todas. Puede desplazarse horizontalmente para navegar por las fotos disponibles, o tocar cualquier imagen para abrirla en [modo de pantalla completa](#gallery).
 
 Las imágenes vistas en línea se almacenan en caché automáticamente para acceso sin conexión. Las fotos en caché muestran una pequeña insignia de modo sin conexión en la esquina. La cuadrícula de vista previa se adapta al tamaño de la pantalla en iPadOS y macOS, asegurando un diseño de imagen cómodo en pantallas más grandes. OsmAnd también evita activar solicitudes de red repetidas cuando se cierra la sección de Fotos en línea, y cancela solicitudes anteriores al cambiar rápidamente entre diferentes PDI.
 
@@ -209,12 +223,12 @@ También puede realizar las siguientes acciones en cada foto:
   Comparta la imagen seleccionada utilizando cualquier aplicación compatible instalada en su dispositivo (por ejemplo, mensajería, correo electrónico o redes sociales). El contenido compartido incluye la imagen y su enlace de origen (si está disponible).
 
 - **Detalles**  
-    Abre una vista detallada que muestra metadatos sobre la imagen, incluyendo: *Descripción (texto completo)*, *Nombre*, *Fecha de adición*, *Autor*, *Licencia*, *Fuente* y *Enlace directo*. En Android, las fotos de Mapillary muestran *Autor*, *Añadida* (la fecha de captura), *Fuente*, *Licencia* y un *Enlace* a la página de la foto en [Mapillary](https://www.mapillary.com/).
+  Abre una vista detallada que muestra metadatos sobre la imagen, incluyendo: *Descripción (texto completo)*, *Nombre*, *Fecha de adición*, *Autor*, *Licencia*, *Fuente* y *Enlace directo*. En Android, las fotos de Mapillary y Panoramax muestran *Autor*, *Añadida* (la fecha de captura), *Fuente*, *Licencia* y un *Enlace* a la página de la foto en [Mapillary](https://www.mapillary.com/) o [Panoramax](https://panoramax.xyz/). Las fotos 360° de Panoramax se muestran planas en OsmAnd. Para girarlas, abra la página de la foto con el *Enlace*.
 
   **Nota:** El idioma de la descripción depende del idioma de visualización de la aplicación. Si la descripción en el idioma seleccionado no está disponible, OsmAnd muestra la versión en inglés o la primera traducción disponible.
 
 - **Abrir en el navegador**  
-  Abre la página de origen de la imagen (generalmente en [Wikimedia Commons](https://commons.wikimedia.org/), o la página del visor de fotos para las fotos de Mapillary) en su navegador predeterminado. Esto le permite ver la imagen completa, la información de licencia y el contenido relacionado.
+  Abre la página de origen de la imagen (generalmente en [Wikimedia Commons](https://commons.wikimedia.org/), o la página del visor de fotos para las fotos de Mapillary y Panoramax) en su navegador predeterminado. Esto le permite ver la imagen completa, la información de licencia y el contenido relacionado.
 
 - **Descargar**  
   Guarda la imagen en el almacenamiento de su dispositivo. La imagen descargada se puede encontrar en la carpeta de descargas predeterminada de su dispositivo y se puede acceder a ella sin conexión.

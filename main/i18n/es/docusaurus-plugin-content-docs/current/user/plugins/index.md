@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title:  Plugins
 ---
@@ -36,7 +36,7 @@ Para acceder a la funcionalidad de un plugin, primero debe ser [activado](#enabl
 
 Ir a: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Activar*
 
-![Activar plugins Android](@site/static/img/settings/plugins_enable_android.png) ![Ejemplo de plugin Android](@site/static/img/settings/plugin_example_android.png)
+![Activar plugins Android](@site/static/img/settings/plugins_enable_android.webp) ![Ejemplo de plugin Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -78,10 +78,11 @@ Los plugins de OsmAnd pueden aumentar estos grupos de características: **Capas*
 | [Tiempo](../plugins/weather.md) | [Capa de mapa](../plugins/weather.md#display-weather-on-the-map), [Widget](../plugins/weather#weather-widgets), [Pantalla](../plugins/weather.md#weather-forecast-screen) |
 | [Vista de mapa náutico](#nautical-map-view) | [Estilo de mapa](../plugins/nautical-charts.md#nautical-map-style), [Perfil](../plugins/nautical-charts.md#nautical-profile)  |
 | [Vista de mapa de esquí](#ski-map-view) | [Estilo de mapa](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Perfil](../plugins/ski-maps.md#skiing-profile) |
-|[Notas de audio/vídeo](#audiovideo-notes) 🤖  | [Capa de mapa](../plugins/audio-video-notes.md#show-all-on-the-map), [Menú contextual](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
+|[Multimedia](#media) 🤖  | [Capa de mapa](../plugins/audio-video-notes.md#show-all-on-the-map), [Menú contextual](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
 |[Posición de aparcamiento](#parking-position) | [Menú contextual](../plugins/parking.md#set-a-spot), [Widget](../plugins/parking.md#parking-widget) |
 |[Edición de OpenStreetMap](#openstreetmap-editing)| [Capa de mapa](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Capa de mapa](../plugins/mapillary.md#map-layer), [Menú contextual](../plugins/mapillary.md#map-context-menu) , [Widget](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Capa de mapa](../plugins/panoramax.md#map-layer) |
 |[Sensores externos](#external-sensors)  | [Widget](../plugins/external-sensors.md#widgets) |
 |[Métricas del vehículo](#vehicle-metrics)  | [Ajustes personalizados](../plugins/vehicle-metrics#scanner-settings), [Widget](../plugins/vehicle-metrics#widgets) |
 |[Astronomía](#astronomy)  | [Pantalla](../plugins/astronomy.md#star-map-screen), [Menú contextual](../plugins/astronomy.md#context-menu) |
@@ -106,7 +107,7 @@ La mayoría de los plugins proporcionan ajustes de perfil específicos o globale
 
 <TabItem value="android" label="Android">
 
-![Ajustes del plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Ajustes del plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Ajustes del plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Ajustes del plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -126,7 +127,7 @@ Los siguientes plugins proporcionan sus propios ajustes:
 |:------------|:-------|
 | [Grabación de viaje](#trip-recording) | Configurar los [modos de operación](../plugins/trip-recording.md#required-setup-parameters) de la grabación de viaje |
 | [Tiempo](#weather) | Configurar las unidades de medida para mostrar los eventos meteorológicos |
-|[Notas de audio/vídeo](#audiovideo-notes) 🤖  | Seleccionar [formato de vídeo, tiempo de almacenamiento, etc.](../plugins/audio-video-notes.md#plugin-settings) |
+|[Multimedia](#media) 🤖  | Seleccionar [formato de vídeo, tiempo de almacenamiento, etc.](../plugins/audio-video-notes.md#plugin-settings) |
 |[Edición de OpenStreetMap](#openstreetmap-editing)| Especificar el [inicio de sesión](../plugins/osm-editing.md#settings) del usuario  |
 |  [Sensores externos](#external-sensors) 🤖  | Conectar a un dispositivo externo [Ajustes](../plugins/external-sensors.md#required-setup-parameters) |
 |  [Accesibilidad](#accessibility) 🤖  | Los [Ajustes](../plugins/accessibility.md#plugin-settings) le permiten usar las [características de accesibilidad de Android](https://www.android.com/accessibility/) dentro de OsmAnd. |
@@ -148,7 +149,7 @@ Tener Wikipedia en su viaje le ayuda a aprender más sobre los lugares que visit
 
 ### [Mapas en línea](./online-map.md) {#online-maps}
 
-Los mapas en línea de OsmAnd son una amplia adición a la base de datos de OpenStreetMap ya presente en la aplicación. Con este plugin, puede agregar capas a su mapa con información de diversas fuentes.  
+Los mapas en línea de OsmAnd son una amplia adición a la base de datos de OpenStreetMap ya presente en la aplicación. Con este plugin, puede añadir capas a su mapa con información de diversas fuentes.  
 
 ### [Grabación de viaje](./trip-recording.md) {#trip-recording}
 
@@ -170,13 +171,13 @@ La vista de mapa náutico proporciona una representación gráfica detallada de 
 
 La vista de mapa de esquí muestra colores de invierno y pistas de esquí alpino o de fondo, así como teleféricos, telesillas, instalaciones y servicios cercanos, lo que es útil para navegar en destinos como áreas de recreo, estaciones de esquí y parques de terreno.
 
-### [Notas de audio/vídeo](./audio-video-notes.md) {#audiovideo-notes}
+### [Multimedia](./audio-video-notes.md) {#media}
 
-Cree notas de audio/vídeo para referencia futura, por ejemplo, para recordar un evento, una escena o una interacción. Las notas de audio/vídeo creadas están disponibles desde *Mis lugares*, así como en el mapa como una capa individual de historias y pensamientos creados por el usuario y vinculados a una geolocalización. Solo para Android.  
+Cree notas de audio, vídeo y foto para referencia futura, por ejemplo, para recordar un evento, una escena o una interacción. Las notas creadas están disponibles desde la [pestaña Multimedia](../personal/myplaces.md#media) de *Mis lugares*, así como en el mapa como una capa individual de historias y pensamientos creados por el usuario y vinculados a una geolocalización. Solo para Android.  
 
 ### [Posición de aparcamiento](./parking.md) {#parking-position}
 
-Establezca un punto en el mapa donde dejó su coche en la calle y notifique a su calendario cuándo termina el tiempo de estacionamiento. Esto le facilitará el seguimiento del tiempo y la ubicación de su coche.
+Establezca un punto en el mapa donde dejó su coche en la calle y notifique a su calendario cuándo termina el tiempo de aparcamiento. Esto le facilitará el seguimiento del tiempo y la ubicación de su coche.
 
 ### [Edición de OpenStreetMap](./osm-editing.md) {#openstreetmap-editing}
 
@@ -185,6 +186,10 @@ El plugin de edición de OpenStreetMap le permite contribuir a OpenStreetMap, un
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 Vea vistas a nivel de calle de sus rutas o lugares de interés, proporcionadas por [Mapillary](https://www.mapillary.com/) (se requiere una conexión a internet).  
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Explore fotos a nivel de calle de [Panoramax](https://panoramax.xyz/), una plataforma federada de imágenes con licencia abierta, y vea dónde ya se han tomado fotos (se requiere una conexión a internet).  
 
 ### [Sensores externos](./external-sensors.md) {#external-sensors}
 

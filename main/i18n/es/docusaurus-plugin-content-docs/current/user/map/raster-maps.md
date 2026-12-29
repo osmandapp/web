@@ -84,13 +84,13 @@ También puede cambiar [la fuente principal](#main) de mapas de mapas vectoriale
 
 En OsmAnd, los mapas ráster pueden servir como una fuente de mapa adicional junto con los mapas vectoriales predeterminados, que están optimizados para su uso sin conexión.  
 
-Tiene la flexibilidad de agregar una o dos capas de teselas en línea para complementar su mapa base. Esto le permite ver hasta tres capas de mapa simultáneamente en su pantalla (más Terreno). Piense en ellas como un pastel: [**Subcapa**](#underlay) (base ráster debajo), [**Principal**](#main) (núcleo vectorial o ráster), [**Superposición**](#overlay) (ráster encima), con sombreado de [**Terreno**](#terrain) sobre todo. Por ejemplo, puede usar imágenes de satélite como Subcapa, el mapa vectorial sin conexión de OsmAnd como capa Principal con visibilidad reducida y un mapa de carriles bici como Superposición.
+Tiene la flexibilidad de añadir una o dos capas de teselas en línea para complementar su mapa base. Esto le permite ver hasta tres capas de mapa simultáneamente en su pantalla (más Terreno). Piense en ellas como un pastel: [**Subcapa**](#underlay) (base ráster debajo), [**Principal**](#main) (núcleo vectorial o ráster), [**Superposición**](#overlay) (ráster encima), con sombreado de [**Terreno**](#terrain) sobre todo. Por ejemplo, puede usar imágenes de satélite como Subcapa, el mapa vectorial sin conexión de OsmAnd como capa Principal con visibilidad reducida y un mapa de carriles bici como Superposición.
 
 >[Los mapas vectoriales](./vector-maps.md) están disponibles **solo** en la capa [Principal](#main) (y son los predeterminados allí). Los mapas ráster se pueden usar en las tres capas: Principal, Subcapa y Superposición.
 
 
 
-Si desea cambiar estas capas más rápido ([Fuente de mapa principal](#main), [Superposición](#overlay), [Subcapa](#underlay) y [Terreno](#terrain)), puede agregar una [Acción rápida (Botón personalizado)](../widgets/quick-action.md) a la pantalla del mapa y asignar las acciones de mapa correspondientes a ella.
+Si desea cambiar estas capas más rápido ([Fuente de mapa principal](#main), [Superposición](#overlay), [Subcapa](#underlay) y [Terreno](#terrain)), puede añadir una [Acción rápida (Botón personalizado)](../widgets/quick-action.md) a la pantalla del mapa y asignar las acciones de mapa correspondientes a ella.
 
 También puede ajustar la visibilidad del mapa base para mezclarlo con sus capas. Si es necesario, puede habilitar un control deslizante en la pantalla principal para ajustes rápidos.
 
@@ -116,7 +116,7 @@ Vaya a: *<Translate ios="true" ids="shared_string_menu,configure_map,map_setting
 
 </Tabs>
 
-Por defecto, el mapa principal está configurado en [Mapas vectoriales sin conexión](./vector-maps.md) (mapas de OsmAnd), optimizados para uso sin conexión. Puede elegir una fuente de mapa diferente de la lista (_Agregar más_(Android) o _Instalar más_ (iOS)) o [agregar](#add-new-online-source) la suya propia.
+Por defecto, el mapa principal está configurado en [Mapas vectoriales sin conexión](./vector-maps.md) (mapas de OsmAnd), optimizados para uso sin conexión. Puede elegir una fuente de mapa diferente de la lista (_Agregar más_(Android) o _Instalar más_ (iOS)) o [añadir](#add-new-online-source) la suya propia.
 
 ### Superposición {#overlay}
 
@@ -143,9 +143,9 @@ Vaya a: *<Translate ios="true" ids="shared_string_menu,configure_map,map_setting
 1. *Activar/desactivar* la capa de mapa de Superposición.
 2. *<Translate android="true" ids="overlay_transparency"/>* (*Android*) / *<Translate ios="true" ids="visibility"/>* (*iOS*). Al 0%, el mapa de Superposición está oculto; al 100%, es totalmente visible.
 3. *<Translate android="true" ids="show_transparency_seekbar"/>* (*Android*) / *<Translate ios="true" ids="map_settings_show_slider_map"/>* (*iOS*). Acceso rápido a la configuración de visibilidad.
-4. *Fuente del mapa de superposición* (*Android*) / *Capas disponibles* (*iOS*). Seleccione un mapa de teselas en línea de la lista para agregarlo directamente como su capa de Superposición.
+4. *Fuente del mapa de superposición* (*Android*) / *Capas disponibles* (*iOS*). Seleccione un mapa de teselas en línea de la lista para añadirlo directamente como su capa de Superposición.
 5. *Mostrar símbolos del mapa* - como texto, señales de tráfico y otros.  
-6. *Agregar fuente en línea* (*iOS*). [Agregar nueva fuente en línea](#add-new-online-source).
+6. *Añadir fuente en línea* (*iOS*). [Añadir nueva fuente en línea](#add-new-online-source).
 7. *Importar desde documentos* (*iOS*).
 
 ### Subcapa {#underlay}
@@ -173,9 +173,9 @@ Vaya a: *<Translate ios="true" ids="shared_string_menu,configure_map,map_setting
 1. *Activar/desactivar* la Subcapa.
 2. *<Translate android="true" ids="map_transparency"/>*. Al 100%, el mapa base es totalmente visible; al 0%, solo se muestra el mapa de Subcapa.
 3. *<Translate android="true" ids="show_transparency_seekbar"/>* (*Android*) / *<Translate ios="true" ids="map_settings_show_slider_map"/>* (*iOS*). Acceso rápido a la configuración de visibilidad.
-4. *Fuente del mapa de subcapa* (*Android*) / *Capas disponibles* (*iOS*). Seleccione un mapa de teselas en línea de la lista para agregarlo directamente como su capa de Subcapa.
+4. *Fuente del mapa de subcapa* (*Android*) / *Capas disponibles* (*iOS*). Seleccione un mapa de teselas en línea de la lista para añadirlo directamente como su capa de Subcapa.
 5. *Mostrar/Ocultar polígonos*.
-6. *Agregar fuente en línea* (*iOS*). [Agregar nueva fuente en línea](#add-new-online-source).
+6. *Añadir fuente en línea* (*iOS*). [Añadir nueva fuente en línea](#add-new-online-source).
 7. *Importar desde documentos* (*iOS*).
 
 ### Terreno {#terrain}
@@ -202,9 +202,9 @@ Funciones de terreno más avanzadas, incluyendo relieve 3D (solo Pro) y opciones
 
 ## Preparar/Copiar mapas {#preparecopy-maps}
 
-Hay múltiples formas de agregar un nuevo mapa ráster, copiarlo desde otro dispositivo, prepararlo en un PC y pre-descargar teselas para usarlas sin conexión. Por ejemplo, puede crear su propio paquete de mapas en un PC utilizando software especial como [MOBAC, OsmAndMapCreator, etc](../../technical/map-creation/index.md). Típicamente, los mapas ráster se distribuyen como archivos con la extensión `.sqlitedb`.
+Hay múltiples formas de añadir un nuevo mapa ráster, copiarlo desde otro dispositivo, prepararlo en un PC y pre-descargar teselas para usarlas sin conexión. Por ejemplo, puede crear su propio paquete de mapas en un PC utilizando software especial como [MOBAC, OsmAndMapCreator, etc](../../technical/map-creation/index.md). Típicamente, los mapas ráster se distribuyen como archivos con la extensión `.sqlitedb`.
 
-Aquí están los métodos principales para agregar una nueva fuente de mapa ráster que aún no está definida en OsmAnd:
+Aquí están los métodos principales para añadir una nueva fuente de mapa ráster que aún no está definida en OsmAnd:
 
 - Abrir un archivo `.sqlitedb` listo para usar con OsmAnd.
 - Importar un paquete con mapas en línea preparados desde otra aplicación de OsmAnd como un **paquete** especial `.osf` a través de la [funcionalidad de Importar / exportar](../personal/import-export.md).
@@ -212,7 +212,7 @@ Aquí están los métodos principales para agregar una nueva fuente de mapa rás
 - Preparar una URL mágica con los parámetros de la fuente del mapa en línea y abrirla con OsmAnd.
 
 
-### Agregar nueva fuente en línea {#add-new-online-source}
+### Añadir nueva fuente en línea {#add-new-online-source}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -220,7 +220,7 @@ Aquí están los métodos principales para agregar una nueva fuente de mapa rás
 
 Vaya a: *<Translate android="true" ids="shared_string_menu,configure_map,layer_map,shared_string_add_manually"/>*
 
-![Agregar fuente en línea](@site/static/img/plugins/online-maps/add-online-source-2.png)
+![Añadir fuente en línea](@site/static/img/plugins/online-maps/add-online-source-2.png)
 
 </TabItem>
 
@@ -228,7 +228,7 @@ Vaya a: *<Translate android="true" ids="shared_string_menu,configure_map,layer_m
 
 Vaya a: *<Translate ios="true" ids="shared_string_menu,configure_map,map_settings_overunder,add_online_source"/>*
 
-![Agregar fuente en línea](@site/static/img/plugins/online-maps/add-online-source-2_ios.png)
+![Añadir fuente en línea](@site/static/img/plugins/online-maps/add-online-source-2_ios.png)
 
 </TabItem>
 
@@ -250,7 +250,7 @@ Aquí están los parámetros clave para configurar al establecer una nueva fuent
 
 ### URL mágica para instalar la fuente del mapa {#magic-url-to-install-map-source}
 
-Los mapas en línea se pueden agregar con un enlace especial a la lista de mapas ráster de OsmAnd. Haga clic en este enlace y elija OsmAnd para abrirlo:
+Los mapas en línea se pueden añadir con un enlace especial a la lista de mapas ráster de OsmAnd. Haga clic en este enlace y elija OsmAnd para abrirlo:
 
 `https://osmand.net/add-tile-source?name=TEST&min_zoom=9&max_zoom=15&url_template=https://a.tile.opentopomap.org/{0}/{1}/{2}.png`
 
@@ -262,7 +262,7 @@ Los mapas en línea se pueden agregar con un enlace especial a la lista de mapas
 |[URL]|url_template=https://a.tile.opentopomap.org/{0}/{1}/{2}.png|
 |[Niveles de zoom]|min_zoom=9 / max_zoom=15|
 
-Encontrará un mapa en línea agregado en la lista del menú [Capa principal / Subcapa / Superposición](#layers).
+Encontrará un mapa en línea añadido en la lista del menú [Capa principal / Subcapa / Superposición](#layers).
 
 
 ## Gestionar datos de mapas {#manage-map-data}

@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  Puntos en el mapa
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Resumen {#overview}
 
-El mapa puede mostrar puntos como [Favoritos](#favorites), [Puntos de Interés](#points-of-interest-pois), [Marcadores](#markers), [Wikipedia](#-wikipedia), [Resultados de búsqueda](#search-results-poi), [Notas de audio y vídeo](#-audio--video-points-android) y [Edición OSM](#-osm-edit-points).
+El mapa puede mostrar puntos como [Favoritos](#favorites), [Puntos de Interés](#points-of-interest-pois), [Marcadores](#markers), [Wikipedia](#-wikipedia), [Resultados de búsqueda](#search-results-poi), [Notas multimedia](#-media-points-android) y [Edición OSM](#-osm-edit-points).
 
 
 ## Favoritos {#favorites}
@@ -109,6 +109,8 @@ Puede seleccionar uno o varios de los tipos de PDI estándar de OsmAnd, o crear 
 
 **Android**. Toque el botón inferior izquierdo para cambiar entre la selección de uno o más puntos de interés.
 
+**iOS**. Toque una categoría para mostrarla en el mapa. Puede seleccionar varias categorías, que pasan al grupo *<Translate ios="true" ids="shared_string_visible_on_map"/>* en la parte superior de la lista. Toque de nuevo una categoría seleccionada para ocultarla, o toque *<Translate ios="true" ids="shared_string_clear_all"/>* para ocultarlas todas. Para encontrar un tipo de PDI, introduzca su nombre en el campo de búsqueda.
+
 
 ### PDI de estilo de mapa {#map-style-poi}
 
@@ -170,7 +172,7 @@ Puede leer más sobre la apariencia de los marcadores en este [artículo](../per
 
 ![Ruta en el mapa](@site/static/img/map/track_point_on_map.png)
 
-Los puntos de ruta (waypoints) forman parte de los archivos de Ruta (GPX). Estos puntos se muestran automáticamente si la ruta está en el mapa. Se ven y se pueden configurar de forma similar a los [Favoritos](#favorites): icono, nombres, color, forma. Cómo crear y agregar un Waypoint, lea en el [artículo](../map/tracks/track-context-menu.md#add-waypoint-to-a-track).  
+Los puntos de ruta (waypoints) forman parte de los archivos de Ruta (GPX). Estos puntos se muestran automáticamente si la ruta está en el mapa. Se ven y se pueden configurar de forma similar a los [Favoritos](#favorites): icono, nombres, color, forma. Cómo crear y añadir un Waypoint, lea en el [artículo](../map/tracks/track-context-menu.md#add-waypoint-to-a-track).  
 
 [Leer más](../map/tracks/index.md) sobre las rutas en el mapa.
 
@@ -181,7 +183,7 @@ Los puntos de ruta (waypoints) forman parte de los archivos de Ruta (GPX). Estos
 
 Los resultados de la búsqueda se pueden mostrar en el mapa como una capa especial de PDI. Durante la búsqueda, toque una fila especial (**<Translate android="true" ids="shared_string_show_on_map"/>**) para mostrar los PDI en el mapa.  
 
-Para desactivar los PDI, presione **X** en la esquina superior derecha.  
+Para desactivar los PDI, pulse **X** en la esquina superior derecha.  
 
 Leer más sobre la [búsqueda](../search/index.md).
 
@@ -212,14 +214,20 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,configure_map,street_level_
 
 Requiere el [plugin de Mapillary](../plugins/mapillary.md).
 
+En Android, las imágenes a nivel de calle de [Panoramax](../plugins/panoramax.md) se muestran como líneas moradas y puntos de foto. Puede [filtrar](../plugins/panoramax.md#data-filtering) las fotos por colaborador, fecha o tipo. Para abrir una foto, toque un punto de foto.
 
-## * Punto de estacionamiento {#-parking-point}
+Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
 
-![Estacionamiento limitado](@site/static/img/map/context_menu_limited_parking.png) ![Estacionamiento ilimitado](@site/static/img/map/context_menu_unlimited_parking.png)
+Requiere el [plugin Panoramax](../plugins/panoramax.md).
 
-Un [Punto de estacionamiento](../plugins/parking.md) es un punto marcado por los usuarios en el mapa para almacenar información sobre la ubicación exacta del vehículo. Se puede dividir en zonas de estacionamiento sin restricciones y restringidas.  
 
-Requiere el [plugin de Posición de estacionamiento](../plugins/parking.md).
+## * Punto de aparcamiento {#-parking-point}
+
+![Aparcamiento limitado](@site/static/img/map/context_menu_limited_parking.png) ![Aparcamiento ilimitado](@site/static/img/map/context_menu_unlimited_parking.png)
+
+Un [Punto de aparcamiento](../plugins/parking.md) es un punto marcado por los usuarios en el mapa para almacenar información sobre la ubicación exacta del vehículo. Se puede dividir en zonas de aparcamiento sin restricciones y restringidas.  
+
+Requiere el [plugin de Posición de aparcamiento](../plugins/parking.md).
 
 
 ## * Wikipedia {#-wikipedia}
@@ -249,13 +257,13 @@ OsmAnd tiene puntos de interés especiales marcados con un logotipo "W" y vincul
 [Leer más](../plugins/wikipedia.md) sobre cómo descargar y usar la función de Wikipedia en OsmAnd.
 
 
-## * Puntos de audio / vídeo (Android) {#-audio--video-points-android}
+## * Puntos multimedia (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![PDI AV](@site/static/img/map/av_poi.png)
 
@@ -263,9 +271,9 @@ Ir a: *<Translate android="true" ids="shared_string_menu,configure_map,layer_rec
 
 </Tabs>
 
-Las notas de audio/vídeo son puntos con datos de audio, foto y vídeo en el mapa creados por los usuarios.  
+Los puntos multimedia son notas de audio, vídeo y foto creadas por los usuarios y mostradas en el mapa.  
 
-Requiere el [plugin de notas de audio/vídeo](../plugins/audio-video-notes.md).
+Requiere el [plugin Multimedia](../plugins/audio-video-notes.md).
 
 
 ## * Puntos de edición OSM {#-osm-edit-points}
@@ -290,7 +298,7 @@ Ir a: *<Translate ios="true" ids="shared_string_menu,configure_map,configure_map
 
 </Tabs>
 
-Los puntos de edición de OSM son PDI creados por los usuarios para ser agregados al [proyecto OpenStreetMap](https://www.openstreetmap.org/).  
+Los puntos de edición de OSM son PDI creados por los usuarios para ser añadidos al [proyecto OpenStreetMap](https://www.openstreetmap.org/).  
 
 Requiere el [plugin de edición de OSM](../plugins/osm-editing.md).
 
@@ -332,7 +340,7 @@ Los [Waypoints](#track-waypoints) son puntos individuales en un mapa o ruta. Se 
 
 [Los puntos Favoritos](#favorites) son lugares que los usuarios consideran particularmente importantes o interesantes y que guardan en su lista de lugares favoritos. Los lugares pueden incluir cualquier ubicación que desee encontrar y a la que desee volver más tarde.
 
-[Notas de audio/vídeo](#-audio--video-points-android). En formato GPX, puede guardar grabaciones de audio y vídeo como waypoints. Esto le permite asociar archivos multimedia a ubicaciones específicas en el mapa o la ruta.  
+[Notas multimedia](#-media-points-android). En formato GPX, puede guardar grabaciones de audio y vídeo como waypoints. Esto le permite asociar archivos multimedia a ubicaciones específicas en el mapa o la ruta.  
 
 Todos estos tipos de puntos se pueden guardar en formato GPX para proporcionarle información de ubicación y ayudarle con la navegación y la planificación de rutas. Sirven para diferentes propósitos, pero la idea general es almacenar y transmitir información geográfica para que pueda usarla en sus tareas de navegación.
 
