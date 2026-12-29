@@ -1,7 +1,7 @@
 ---
-source-hash: 2c0a6908a74d63cbb4449e258729df822d9ac3927942ad52a8271ce7c951c29c
-sidebar_position: 4
-title:  Notatki audio/wideo
+source-hash: 18ab7cd88e1b301db254b1847eff3a240a537517c7ce80a1a3b0c3940f2efdf4
+sidebar_position: 7
+title:  Media
 ---
 
 import Tabs from '@theme/Tabs';
@@ -18,11 +18,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Przegląd {#overview}
 
-Twoje nagrania audio i wideo mogą być przydatne w przyszłości, na przykład jako wspomnienia z miejsc, w których byłeś. Są one dostępne w menu [Moje miejsca](../personal/myplaces.md) i są widoczne, gdy włączona jest wtyczka Notatki audio/wideo.
+Twoje nagrania audio i wideo mogą być przydatne w przyszłości, na przykład jako wspomnienia z miejsc, w których byłeś. Są one dostępne w menu [Moje miejsca](../personal/myplaces.md) i są widoczne, gdy włączona jest wtyczka Media.
 
-Wtyczka Notatki audio/wideo rozszerza funkcjonalność OsmAnd, umożliwiając tworzenie własnych notatek w różnych formatach, takich jak zdjęcia, wideo lub audio, i powiązanie ich z lokalizacją geograficzną lub bieżącą pozycją. Nagrania można tworzyć tylko wtedy, gdy wtyczka jest włączona, za pomocą [widżetu Notatki audio/wideo](../widgets/info-widgets.md#audiovideo-notes-widget) i/lub [menu kontekstowego mapy](../map/map-context-menu.md#-audiovideo-note). Otrzymane dane są automatycznie zapisywane w [Moich miejscach](../personal/myplaces.md), skąd można nimi wygodnie zarządzać i je udostępniać.  
+Wtyczka Media rozszerza funkcjonalność OsmAnd, umożliwiając tworzenie własnych notatek w różnych formatach, takich jak zdjęcia, wideo lub audio, i powiązanie ich z lokalizacją geograficzną lub bieżącą pozycją. Nagrania można tworzyć tylko wtedy, gdy wtyczka jest włączona, za pomocą [widżetu Notatki audio/wideo](../widgets/info-widgets.md#audiovideo-notes-widget) i/lub [menu kontekstowego mapy](../map/map-context-menu.md#-audiovideo-note). Otrzymane dane są automatycznie zapisywane w [zakładce Media](../personal/myplaces.md#media) w Moich miejscach, skąd można nimi wygodnie zarządzać i je udostępniać.  
 
-Wszystkie utworzone notatki audio i wideo tworzą warstwę Nagrania. Po włączeniu na mapie zmienia ona widok zarejestrowanych danych i pojawia się więcej ustawień do zarządzania nagraniami. W warstwie Nagrania notatki audio i wideo są umieszczane na mapie jako POI, tworząc w ten sposób narrację użytkownika widoczną tylko dla właściciela urządzenia.
+Wszystkie utworzone notatki audio i wideo tworzą warstwę Media. Po włączeniu na mapie zmienia ona widok zarejestrowanych danych i pojawia się więcej ustawień do zarządzania nagraniami. W warstwie Media notatki audio i wideo są umieszczane na mapie jako POI, tworząc w ten sposób narrację użytkownika widoczną tylko dla właściciela urządzenia.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -37,9 +37,9 @@ Wszystkie utworzone notatki audio i wideo tworzą warstwę Nagrania. Po włącze
 
 ## Wymagane parametry konfiguracyjne {#required-setup-parameters}
 
-Notatki audio/wideo są dostarczane z wtyczką Notatki audio/wideo i wymagają następującej konfiguracji:
+Notatki audio/wideo są dostarczane z wtyczką Media i wymagają następującej konfiguracji:
 
-1. Włącz [wtyczkę Notatki audio/wideo](../plugins/index.md#enable--disable) w sekcji Wtyczki *Menu głównego*.  
+1. Włącz [wtyczkę Media](../plugins/index.md#enable--disable) w sekcji Wtyczki *Menu głównego*.  
 2. Dodaj [widżet](../widgets/info-widgets.md#audiovideo-notes-widget) do ekranu mapy, aby zapewnić najwygodniejsze użytkowanie.
 3. Dostosuj [ustawienia nagrywania](#plugin-settings) dla każdego profilu, jeśli jest to konieczne.  
 
@@ -50,9 +50,9 @@ Notatki audio/wideo są dostarczane z wtyczką Notatki audio/wideo i wymagają n
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,plugins_menu_group,audionotes_plugin_name,shared_string_settings"/>*  
+*<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_media,shared_string_settings"/>*  
 
-![Ustawienia wtyczki audio/wideo Zdjęcie Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.png)
+![Ustawienia wtyczki audio/wideo Zdjęcie Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.webp)
 
 </TabItem>
 
@@ -73,9 +73,9 @@ Dla każdego profilu można skonfigurować *opcje nagrywania audio i wideo*.
 | **<Translate android="true" ids="multimedia_rec_split_title"/>** | Jeśli ta opcja jest włączona, stare nagrania wideo będą automatycznie nadpisywane i zastępowane nowymi nagraniami wideo, jeśli rozmiar pamięci osiągnie limit.  |
 | **<Translate android="true" ids="rec_split_clip_length"/>** | Określa górny limit czasu dla nagranych klipów wideo. Dostępne są opcje w zakresie od 1 minuty do 30 minut.|
 | **<Translate android="true" ids="rec_split_storage_size"/>** | Określa rozmiar pamięci przeznaczonej na nagrane wideo. Dostępne są opcje w zakresie od 1024 MB do 62 GB. Konkretny zakres opcji i opcja domyślna są określane na podstawie parametrów konkretnego urządzenia. Komunikat systemowy przypomni o osiągnięciu ustalonego limitu pamięci. |
-| **<Translate android="true" ids="notes"/>** | Ta opcja przekierowuje do [Notatek audio/wideo w Moich miejscach](../personal/myplaces.md) - centralnego magazynu wszystkich notatek audio/wideo kiedykolwiek utworzonych w aplikacji. |
-| **<Translate android="true" ids="reset_plugin_to_default"/>** | Możesz przywrócić domyślne wartości dla wszystkich ustawień notatek audio/wideo.  |
-| **<Translate android="true" ids="copy_from_other_profile"/>** | Otwiera okno dialogowe umożliwiające wybranie profilu, z którego ma zostać skopiowana konfiguracja nagrywania notatek audio/wideo, i ustawienie jej dla bieżącego profilu. |
+| **<Translate android="true" ids="shared_string_media"/>** | Otwiera [zakładkę Media](../personal/myplaces.md#media) w Moich miejscach, czyli centralny magazyn wszystkich zdjęć, filmów i notatek audio w aplikacji. |
+| **<Translate android="true" ids="reset_plugin_to_default"/>** | Możesz przywrócić domyślne wartości dla wszystkich ustawień wtyczki Media.  |
+| **<Translate android="true" ids="copy_from_other_profile"/>** | Otwiera okno dialogowe umożliwiające wybranie profilu, z którego mają zostać skopiowane ustawienia wtyczki Media, i ustawienie ich dla bieżącego profilu. |
 
 
 ## Tworzenie pojedynczej notatki {#create-a-single-note}
@@ -148,7 +148,7 @@ W przypadku *notatek audio i wideo* wyświetlany jest odpowiednio rejestrator au
 Możliwe jest zatrzymanie nagrywania poprzez dotknięcie widżetu <Translate android="true" ids="map_widget_av_notes"/>, niezależnie od tego, czy nagrywanie zostało rozpoczęte z menu kontekstowego, czy z widżetu. W przypadku *notatki zdjęciowej* pojawia się funkcja aparatu, za pomocą której można zrobić zdjęcie, wyświetlić wynik, zaakceptować i zapisać je lub zrobić nowe zdjęcie.
 
 :::info Uwaga
-Automatycznie wszystkie nagrania zdjęciowe, audio i wideo są zapisywane w zakładce: <Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>. Każda notatka jest również zapisywana jako ulubiony w folderze **media**. Zobacz [Notatki A/V jako ulubione](#av-notes-as-favorites).
+Automatycznie wszystkie nagrania zdjęciowe, audio i wideo są zapisywane w zakładce: <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>. Każda notatka jest również zapisywana jako ulubiony w folderze **media**. Zobacz [Notatki jako ulubione](#notes-as-favorites).
 :::
 
 
@@ -171,15 +171,15 @@ Możesz zarządzać swoimi informacjami, przemyśleniami, pomysłami itp. powią
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Menu Moje miejsca wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu.png)
+![Menu Moje miejsca wtyczki audio/wideo](@site/static/img/personal/my_places_media_android.webp)
 
 </TabItem>
 
 </Tabs>
 
-[Moje miejsca](../personal/myplaces.md) to centralne repozytorium wszystkich Twoich notatek. Pozwala na przeglądanie wszystkich notatek na posortowanej liście, wyświetlanie konkretnej notatki na mapie i zarządzanie całą listą notatek.
+[Moje miejsca](../personal/myplaces.md) to centralne repozytorium wszystkich Twoich notatek. Zakładka Media pozwala na przeglądanie wszystkich notatek na posortowanej liście lub w siatce, wyświetlanie konkretnej notatki na mapie i zarządzanie całą listą notatek. Pełny opis tej zakładki znajdziesz w artykule [Moje miejsca](../personal/myplaces.md#media).
 
 
 ### Pokaż na mapie {#show-on-the-map}
@@ -194,7 +194,7 @@ Możesz zarządzać swoimi informacjami, przemyśleniami, pomysłami itp. powią
 
 </Tabs>
 
-Aby pokazać konkretną notatkę na mapie, użyj listy notatek w Moich miejscach, znajdź potrzebną i dotknij jej. W rezultacie pojawi się mapa, podświetli lokalizację notatki i otworzy menu kontekstowe. Można pracować z notatką, wybierając opcje w menu kontekstowym.
+Aby pokazać konkretną notatkę na mapie, znajdź ją w zakładce Media w Moich miejscach, dotknij **⋮** obok niej i wybierz **<Translate android="true" ids="shared_string_show_on_map"/>**. W rezultacie pojawi się mapa, podświetli lokalizację notatki i otworzy menu kontekstowe. Można pracować z notatką, wybierając opcje w menu kontekstowym.
 
 
 ### Odtwórz {#play}
@@ -203,17 +203,16 @@ Aby pokazać konkretną notatkę na mapie, użyj listy notatek w Moich miejscach
 
 <TabItem value="android" label="Android">
 
-![Menu kontekstowe wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png)  
-![Akcje menu Moje miejsca wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Menu kontekstowe wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png) ![Akcje menu Moje miejsca wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Aby odtworzyć notatkę, użyj odpowiedniej opcji w [menu kontekstowym](../map/map-context-menu#overview) otwartym dla notatki:
+Aby odtworzyć notatkę, użyj jednej z następujących opcji:
 
-- na mapie;
-- w Moich miejscach.
+- opcji **<Translate android="true" ids="recording_context_menu_play"/>** w [menu kontekstowym](../map/map-context-menu#overview) notatki na mapie;
+- dotknij notatki w zakładce Media w Moich miejscach. Otworzy się ona w przeglądarce pełnoekranowej i zacznie się odtwarzać.
 
 Sekcja [Szczegóły](../map/map-context-menu#details) zawiera więcej danych o notatkach, takich jak szerokość i długość geograficzna, data i godzina notatki oraz zdjęcia.
 
@@ -224,20 +223,21 @@ Sekcja [Szczegóły](../map/map-context-menu#details) zawiera więcej danych o n
 
 <TabItem value="android" label="Android">
 
-![Akcje menu Moje miejsca wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Akcje menu Moje miejsca wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Aby zarządzać notatką w Moich miejscach, dotknij trzech pionowych kropek notatki na liście, a pojawią się dostępne opcje:
+Aby zarządzać notatką w zakładce Media w Moich miejscach, dotknij **⋮** obok notatki na liście, a pojawią się dostępne opcje:
 
-- **<Translate android="true" ids="recording_context_menu_play"/>** / **<Translate android="true" ids="watch"/>**. Otwórz i wyświetl wybrane wideo lub odtwórz notatkę audio.
+- **<Translate android="true" ids="shared_string_view"/>**. Otwiera notatkę w przeglądarce pełnoekranowej. Dźwięk zaczyna się odtwarzać.
 - **<Translate android="true" ids="shared_string_share"/>**. Łatwo udostępniaj wybraną notatkę innym za pośrednictwem różnych platform.
 - **<Translate android="true" ids="shared_string_show_on_map"/>**. Pokazuje dokładną lokalizację i menu kontekstowe notatki na mapie.
-- **<Translate android="true" ids="shared_string_rename"/>**. Zmień nazwę notatki w celu łatwiejszej identyfikacji.
-- **<Translate android="true" ids="shared_string_delete"/>**. Trwale usuwa notatki z aplikacji.
+- **<Translate android="true" ids="shared_string_rename"/>**. Zmień nazwę notatki w celu łatwiejszej identyfikacji. Nowa nazwa jest dodawana przed wygenerowaną częścią nazwy pliku, dzięki czemu notatka zachowuje datę, godzinę i lokalizację.
+- **<Translate android="true" ids="shared_string_delete"/>**. Trwale usuwa notatki z urządzenia.
 
+Wszystkie opcje tego menu opisano w artykule [Moje miejsca](../personal/myplaces.md#media).
 
 ## Widżet nagrywania {#recording-widget}
 
@@ -245,7 +245,7 @@ Aby zarządzać notatką w Moich miejscach, dotknij trzech pionowych kropek nota
 
 <TabItem value="android" label="Android">
 
-![Widżet](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![Widżet](@site/static/img/plugins/audio-video-notes/widget.png) 
+![Widżet](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![Widżet](@site/static/img/plugins/audio-video-notes/widget.webp) 
 
 </TabItem>
 
@@ -292,33 +292,13 @@ Gdy nagrywanie jest zatrzymywane za pomocą zewnętrznego urządzenia wejściowe
 
 <TabItem value="android" label="Android">
 
-![Trzy akcje menu Moje miejsca wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.png)
+![Trzy akcje menu Moje miejsca wtyczki audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Opcje na dolnym pasku mogą być używane do zarządzania listą notatek w menu [Moje miejsca](../personal/myplaces.md#audiovideo-notes).
-
-
-### Udostępnianie z punktami trasy GPX {#share-with-gpx-waypoints}
-
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
-
-![Udostępnij](@site/static/img/plugins/audio-video-notes/my_places_a-v_share_gpx.png)
-
-</TabItem>
-
-</Tabs>
-
-Możesz udostępnić wszystkie notatki, w tym [GPX](../plugins/audio-video-notes.md#waypoints-created-from-notes), który ma wybrane notatki jako punkty trasy na ekranie [Moje miejsca](../personal/myplaces.md#audiovideo-notes), klikając przycisk udostępniania w dolnym menu. Obok każdej notatki pojawi się pole wyboru, aby wybrać określone notatki. Nad notatkami znajdują się dwa pola wyboru: *Notatki A/V wg daty*, aby zaznaczyć wszystkie notatki, oraz pole wyboru *Lokalizacje*. Pole wyboru *Lokalizacje* umożliwia dodanie osobnego pliku GPX ze współrzędnymi i danymi.  
-
-Każda notatka zawiera czas jej utworzenia, ilość danych, a jeśli jest to nagranie, czas nagrania i dane o lokalizacji, można dodać dane GPX.  
-Obsługiwane formaty plików: audio - **3gp**, wideo - **mp4**, zdjęcie -**jpg**.
+Aby zarządzać kilkoma notatkami jednocześnie w zakładce Media w [Moich miejscach](../personal/myplaces.md#media), dotknij długo notatki, aby przejść do trybu wyboru. Zaznacz notatki lub dotknij **<Translate android="true" ids="shared_string_select_all"/>**, a następnie dotknij **⋮** i wybierz **<Translate android="true" ids="shared_string_share"/>** lub **<Translate android="true" ids="shared_string_delete"/>**.
 
 
 ### Pokaż wszystko na mapie {#show-all-on-the-map}
@@ -327,9 +307,9 @@ Obsługiwane formaty plików: audio - **3gp**, wideo - **mp4**, zdjęcie -**jpg*
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+*<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
-![Pokaż notatki na mapie](@site/static/img/plugins/audio-video-notes/recording_layer.png)
+![Pokaż notatki na mapie](@site/static/img/plugins/audio-video-notes/media_layer.webp)
 
 </TabItem>
 
@@ -337,14 +317,14 @@ Obsługiwane formaty plików: audio - **3gp**, wideo - **mp4**, zdjęcie -**jpg*
 
 Wyświetlone na mapie notatki mogą opowiedzieć Twoją historię, gdzie zauważyłeś znaki, które drzwi musiałeś otworzyć, gdzie jest wyjście, optymalna ścieżka i wiele więcej. Możesz pokazywać notatki [pojedynczo](#show-on-the-map) lub wszystkie naraz.
 
-Użyj warstwy mapy [Nagrania](../map/point-layers-on-map#-audio--video-points-android), aby pokazać lub ukryć wszystkie notatki. Jeśli włączysz ją w menu [Konfiguruj mapę](../map/configure-map-menu), warstwa Nagrania pokaże wszystkie notatki na mapie.
+Użyj warstwy mapy [Media](../map/point-layers-on-map#-media-points-android), aby pokazać lub ukryć wszystkie notatki. Jeśli włączysz ją w menu [Skonfiguruj mapę](../map/configure-map-menu), warstwa Media pokaże wszystkie notatki na mapie.
 
-![Brak notatek na mapie](@site/static/img/plugins/audio-video-notes/no_notes_on_map.png) ![Notatki na mapie](@site/static/img/plugins/audio-video-notes/notes_on_map.png)
+![Brak notatek na mapie](@site/static/img/plugins/audio-video-notes/no_notes_on_map.webp) ![Notatki na mapie](@site/static/img/plugins/audio-video-notes/notes_on_map.webp)
 
 
-## Notatki A/V jako ulubione {#av-notes-as-favorites}
+## Notatki jako ulubione {#notes-as-favorites}
 
-Notatki audio, wideo i zdjęciowe są powiązane z Ulubionymi. Każda notatka ma odpowiadający jej punkt ulubiony w folderze **media** w *Moje miejsca → Ulubione*, umieszczony w lokalizacji notatki i nazwany według typu notatki i czasu utworzenia, na przykład *Photo Oct 1, 2026 09:45*. Plik notatki jest dołączony do tego ulubionego i pojawia się w jego [karcie Multimedia](../personal/favorites.md#media). Sama notatka pozostaje również dostępna w zakładce *Notatki A/V*.
+Notatki audio, wideo i zdjęciowe są powiązane z Ulubionymi. Każda notatka ma odpowiadający jej punkt ulubiony w folderze **media** w *Moje miejsca → Ulubione*, umieszczony w lokalizacji notatki i nazwany według typu notatki i czasu utworzenia, na przykład *Photo Oct 1, 2026 09:45*. Plik notatki jest dołączony do tego ulubionego i pojawia się w jego [karcie Multimedia](../personal/favorites.md#media). Sama notatka pozostaje również dostępna w zakładce [Media](../personal/myplaces.md#media).
 
 - Po aktualizacji OsmAnd do wersji 5.4 z wcześniejszej wersji dla każdej istniejącej notatki automatycznie tworzony jest ulubiony.
 - Nowe notatki nagrane za pomocą widżetu lub menu kontekstowego mapy są automatycznie dodawane do folderu **media**.
@@ -356,8 +336,7 @@ Notatki audio, wideo i zdjęciowe są powiązane z Ulubionymi. Każda notatka ma
 
 <TabItem value="android" label="Android">
 
-![Notatki i punkty trasy na mapie](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png)  
-![Punkty trasy na śladzie](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
+![Notatki i punkty trasy na mapie](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png) ![Punkty trasy na śladzie](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
 
 </TabItem>
 
@@ -404,18 +383,18 @@ Możesz określić nazwy dla każdego ręcznie utworzonego punktu trasy.
 
 - Punkt trasy jest dostępny do przeglądania jako punkt trasy na mapie oraz na liście [punktów określonego śladu](../map/tracks/track-context-menu.md#points--waypoints). Usunięcie punktu trasy nie usuwa odpowiedniej notatki audio/wideo/zdjęciowej.
 
-- Notatka audio, wideo lub zdjęciowa jest dostępna do przeglądania na mapie i na liście notatek A/V w [Moich miejscach](../plugins/audio-video-notes#view-in-my-places). Usunięcie notatki audio, wideo lub zdjęciowej nie usuwa odpowiedniego punktu trasy.
+- Notatka audio, wideo lub zdjęciowa jest dostępna do przeglądania na mapie i w [zakładce Media](../personal/myplaces.md#media) w Moich miejscach. Usunięcie notatki audio, wideo lub zdjęciowej nie usuwa odpowiedniego punktu trasy.
 
 - Na mapie punkt trasy i notatka audio, wideo lub zdjęciowa mogą być widoczne lub nie. Zależy to od tego, która warstwa jest aktualnie włączona dla profilu.
 
-- Gdy ani warstwa Ślady, ani warstwa Nagrania nie jest włączona, zarówno punkty trasy, jak i notatki można wyświetlić, dotykając ich w Moich miejscach. W takim przypadku mapa pokazuje lokalizacje dotkniętej notatki lub odpowiednio lokalizacje wszystkich punktów trasy dotkniętego śladu.
+- Gdy ani warstwa Ślady, ani warstwa Media nie jest włączona, zarówno punkty trasy, jak i notatki można wyświetlić, dotykając ich w Moich miejscach. W takim przypadku mapa pokazuje lokalizacje dotkniętej notatki lub odpowiednio lokalizacje wszystkich punktów trasy dotkniętego śladu.
 
 | Widoczne | Włączona warstwa |
 | --- | --- |
 | Tylko punkty trasy | Warstwa Ślady |
-| Punkty trasy i notatki | Warstwa Ślady i Nagrania |
-| Tylko notatki | Warstwa Nagrania |
-| Brak | Ani warstwa Ślady, ani Nagrania. |
+| Punkty trasy i notatki | Warstwa Ślady i Media |
+| Tylko notatki | Warstwa Media |
+| Brak | Ani warstwa Ślady, ani Media. |
 
 
 ### Plik GPX z punktami trasy {#gpx-file-with-waypoints}
@@ -429,7 +408,7 @@ Jeśli przeglądasz plik GPX śladu dodanego z punktem trasy z notatki audio/wid
 
 ### Szczegóły nazwy pliku {#file-name-details}
 
-Wtyczka <Translate android="true" ids="audionotes_plugin_name"/> nazywa pliki audio, wideo i zdjęciowe według wzorca `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, na przykład `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. Część `location` zawiera szerokość i długość geograficzną notatki, zakodowane zgodnie ze specyfikacją [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
+Wtyczka <Translate android="true" ids="shared_string_media"/> nazywa pliki audio, wideo i zdjęciowe według wzorca `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, na przykład `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. Część `location` zawiera szerokość i długość geograficzną notatki, zakodowane zgodnie ze specyfikacją [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
 
 
 ### Eksport do JOSM {#export-to-josm}

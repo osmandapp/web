@@ -33,9 +33,9 @@ OsmAnd może tworzyć ślady z 1–3 kombinacji. [Planowanie trasy](../../plan-r
 
 ## Wyświetlanie śladów na mapie {#display-tracks-on-the-map}
 
-Możesz zarządzać widocznością śladów, wybierając, które z nich mają być wyświetlane lub ukryte w kilku menu: [menu Moje miejsca](#my-places), [menu Konfiguruj mapę](#configure-map) oraz [menu kontekstowe Śladu](#track-context-menu). Ta elastyczność pozwala na szybkie przełączanie się między różnymi śladami, zapewniając, że na mapie w danym momencie widoczne są tylko te istotne.
+Możesz zarządzać widocznością śladów, wybierając, które z nich mają być wyświetlane lub ukryte w kilku menu: [menu Moje miejsca](#my-places), [menu Skonfiguruj mapę](#configure-map) oraz [menu kontekstowe Śladu](#track-context-menu). Ta elastyczność pozwala na szybkie przełączanie się między różnymi śladami, zapewniając, że na mapie w danym momencie widoczne są tylko te istotne.
 
-### Konfiguruj mapę {#configure-map}
+### Skonfiguruj mapę {#configure-map}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -43,7 +43,7 @@ Możesz zarządzać widocznością śladów, wybierając, które z nich mają by
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_show,show_gpx"/>*
 
-![Konfiguracja mapy śladów Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_1_andr.webp)   ![Konfiguracja mapy śladów Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_andr.webp)  
+![Skonfiguruj mapę — ślady, Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_1_andr.webp)   ![Skonfiguruj mapę — ślady, Android](@site/static/img/map/tracks_and_routes/tracks_and_routes_display_andr.webp)  
 
 </TabItem>
 
@@ -51,13 +51,13 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,sh
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_gpx_tracks"/>*
 
-![Konfiguracja mapy śladów iOS](@site/static/img/personal/tracks/follow_track_1_ios.webp)  ![Konfiguracja mapy śladów iOS](@site/static/img/personal/tracks/configure_map_track_menu_ios.webp)
+![Skonfiguruj mapę — ślady, iOS](@site/static/img/personal/tracks/follow_track_1_ios.webp)  ![Skonfiguruj mapę — ślady, iOS](@site/static/img/personal/tracks/configure_map_track_menu_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
-Opcja *Konfiguruj mapę* umożliwia szybkie zarządzanie wyświetlaniem wszystkich ostatnio wyświetlanych śladów, pozwalając na przełączanie widoczności dla grupy śladów. Sortowanie śladów odbywa się zgodnie z kolejnością skonfigurowaną w zakładce *Moje miejsca → Ślady*. Możesz uzyskać dostęp do [Menu śladu](../../personal/tracks/manage-tracks.md#track-menu), długo dotykając elementu śladu. Dodatkowo w tym menu można jednocześnie modyfikować wygląd wielu zaznaczonych śladów.
+Opcja *Skonfiguruj mapę* umożliwia szybkie zarządzanie wyświetlaniem wszystkich ostatnio wyświetlanych śladów, pozwalając na przełączanie widoczności dla grupy śladów. Sortowanie śladów odbywa się zgodnie z kolejnością skonfigurowaną w zakładce *Moje miejsca → Ślady*. Możesz uzyskać dostęp do [Menu śladu](../../personal/tracks/manage-tracks.md#track-menu), długo dotykając elementu śladu. Dodatkowo w tym menu można jednocześnie modyfikować wygląd wielu zaznaczonych śladów.
 
 ### Moje miejsca {#my-places}
 
@@ -73,7 +73,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_my
 
 <TabItem value="ios" label="iOS">
 
-Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> → długie dotknięcie wybranego śladu GPX → Pokaż na mapie*
+Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> → długie dotknięcie wybranego śladu GPX → Wyświetlanie na mapie*
 
 ![Menu kontekstowe śladu w iOS](@site/static/img/personal/tracks/one_track_menu_ios.png)
 
@@ -171,7 +171,7 @@ Dotknij przycisku [Moja pozycja](../../map/interact-with-map.md#my-position-and-
 - [Menu kontekstowe śladu](./track-context-menu.md)
 - [Nawiguj po śladzie](../../navigation/setup/gpx-navigation.md)
 - [Trasy na mapie](https://osmand.net/blog/routes) artykuł na blogu
-- [Konfiguruj mapę](../../map/configure-map-menu.md)  
+- [Skonfiguruj mapę](../../map/configure-map-menu.md)  
 - [Ślady GPX](../../personal/tracks/index.md)  
 - [Planowanie trasy](../../plan-route/index.md)  
 - [Nagrywanie podróży](../../plugins/trip-recording.md)

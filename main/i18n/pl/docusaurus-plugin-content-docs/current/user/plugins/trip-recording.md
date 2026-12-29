@@ -1,5 +1,5 @@
 ---
-source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
+source-hash: 0dfa29c7ba867f4cb085a934550cb6dd23523943d48ba27f0b2d339caa631757
 sidebar_position: 17
 title:  Nagrywanie trasy
 ---
@@ -206,7 +206,7 @@ Więcej szczegółów można znaleźć w [**Menu kontekstowym tras**](../map/tra
 
 </Tabs>
 
-Zarządzaj widocznością tras na mapie, korzystając z jednej z dwóch opcji. Przejdź do *<Translate ios="true" ids="shared_string_menu,shared_string_my_places"/>* *→* [zakładka *<Translate ios="true" ids="shared_string_gpx_tracks"/>*](../map/tracks/index.md#my-places) i włącz opcję *Pokaż na mapie* dla każdej trasy, którą chcesz wyświetlić lub ukryć. Alternatywnie możesz przejść do *<Translate android="true" ids="shared_string_menu,configure_map"/>* *→* [*<Translate android="true" ids="shared_string_gpx_files"/>*](../map/tracks/index.md#configure-map), aby szybko dostosować widoczność wszystkich tras w jednym miejscu.
+Zarządzaj widocznością tras na mapie, korzystając z jednej z dwóch opcji. Przejdź do *<Translate ios="true" ids="shared_string_menu,shared_string_my_places"/>* *→* [zakładka *<Translate ios="true" ids="shared_string_gpx_tracks"/>*](../map/tracks/index.md#my-places) i włącz opcję *Wyświetlanie na mapie* dla każdej trasy, którą chcesz wyświetlić lub ukryć. Alternatywnie możesz przejść do *<Translate android="true" ids="shared_string_menu,configure_map"/>* *→* [*<Translate android="true" ids="shared_string_gpx_files"/>*](../map/tracks/index.md#configure-map), aby szybko dostosować widoczność wszystkich tras w jednym miejscu.
 
 
 ### Zarejestrowany plik GPX {#recorded-gpx-file}
@@ -274,7 +274,7 @@ Przed rozpoczęciem śledzenia podróży należy odpowiednio skonfigurować **wt
 
 <TabItem value="ios" label="iOS">
 
-![Konfiguracja nagrywania trasy w iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.png)  ![Konfiguracja nagrywania trasy w iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.png)
+![Konfiguracja nagrywania trasy w iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.webp)  ![Konfiguracja nagrywania trasy w iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.webp)
 
 </TabItem>
 
@@ -297,6 +297,7 @@ Przed rozpoczęciem śledzenia podróży należy odpowiednio skonfigurować **wt
 | **Metryki pojazdu** <br/> *Wymaga włączonej wtyczki* | Dane ze [skanera OBD-II](../plugins/vehicle-metrics.md#trip-recording) są zapisywane w pliku GPX. Wyświetlane tylko wtedy, gdy włączona jest [wtyczka Metryki pojazdu](../plugins/vehicle-metrics.md).<br />*Uwaga*: Możesz dodać, które metryki mają być rejestrowane w pliku GPX z listy: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Folder przechowywania tras** (*Android*) | Określa, gdzie w zakładce *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>* przechowywane są zarejestrowane trasy. Opcje obejmują przechowywanie wszystkich tras w folderze Rec lub organizowanie ich według miesięcy, np. Rec/rrrr-mm. |
 | **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Kontroluje wyświetlanie powiadomienia systemowego [nagrywania trasy](#notifications) w obszarze powiadomień urządzenia, które pozwala na rozpoczęcie nagrywania podróży. Domyślnie wyłączone. |
+| **Live Activity** (*iOS*) | Pokazuje stan nagrywania w [*Live Activity*](#notifications) na ekranie blokady i w Dynamic Island. Domyślnie włączone. |
 | **Śledzenie online** (*Android*) | Umożliwia śledzenie lokalizacji w czasie rzeczywistym poprzez wysyłanie zarejestrowanych punktów na określony adres URL. Interwał śledzenia określa, jak często wysyłane są punkty, a bufor czasowy przechowuje punkty, gdy nie ma połączenia z Internetem.<details><summary>*Uwaga*</summary>Jeśli ta opcja jest włączona, a nagrywanie trasy jest w toku, widżet Dystans/Start-Stop (REC) zmienia kolor na **zielony** zamiast **czerwony**, wskazując, że każdy zarejestrowany punkt jest przesyłany na określony adres URL. Pole **Adres internetowy** umożliwia wprowadzenie adresu URL przy użyciu następującego formatu parametrów:<ul><li>`lat={0}`: Szerokość geograficzna</li><li>`lon={1}`: Długość geograficzna</li><li>`timestamp={2}`: Znacznik czasu (czas uniksowy)</li><li>`hdop={3}`: Horyzontalne rozmycie precyzji</li><li>`altitude={4}`: Wysokość</li><li>`speed={5}`: Prędkość</li><li>`bearing={6}`: Namiar (kierunek ruchu)</li><li>`eta={7}`: Szacowany czas przybycia (czas uniksowy)</li><li>`etfa={8}`: Szacowany czas do pierwszego punktu pośredniego lub punktu końcowego (czas uniksowy)</li><li>`eda={9}`: Szacowana odległość do przybycia lub znacznika (w metrach)</li><li>`edfa={10}`: Szacowana odległość do pierwszego punktu pośredniego lub punktu końcowego (w metrach)</li><li>`batproc={11}`: Poziom baterii urządzenia (w procentach)</li></ul>Można ustawić **Interwał śledzenia**, aby określić, jak często wysyłane są punkty lokalizacji, z opcjami od 0 sekund do 5 minut. Dodatkowo parametr **Bufor czasu** określa, jak długo punkty lokalizacji są przechowywane w przypadku braku połączenia z Internetem, zapewniając zapisanie i przesłanie danych po przywróceniu połączenia.<br />OsmAnd przechowuje niesłane punkty lokalizacji tylko w tymczasowej pamięci aplikacji podczas działania aplikacji. Oznacza to, że bufor nie jest zapisywany na stałym nośniku. Jeśli aplikacja zostanie zamknięta, wymuszona do zatrzymania lub urządzenie zrestartowane, wszystkie buforowane punkty zostaną utracone.<br />Ustawienie Bufor czasu nie określa, jak długo punkty są przechowywane w pamięci — działa tylko jako filtr w momencie przesyłania. Gdy OsmAnd próbuje wysłać buforowane punkty, każdy punkt jest sprawdzany pod kątem limitu Buforu czasu. Punkty starsze niż wybrany limit (np. 24 godziny) są usuwane zamiast być przesłane. W rezultacie bufor może tymczasowo zawierać punkty starsze niż wybrana wartość Buforu czasu, ale te punkty zostaną odrzucone podczas procesu przesyłania.</details> |
 | **Trasy** | Szybkie odniesienie do folderu, w którym zapisywane są trasy w zakładce *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. |
 | **Zresetuj ustawienia wtyczki do domyślnych** | Resetuje wszystkie ustawienia nagrywania trasy dla bieżącego profilu do wartości domyślnych. |
@@ -317,6 +318,12 @@ Ta funkcja pozwala zarządzać ustawieniami optymalizacji baterii dla OsmAnd, ab
 
 
 ### Powiadomienia {#notifications}
+
+Gdy nagrywanie jest aktywne, OsmAnd pokazuje jego stan poza aplikacją: w powiadomieniu systemowym na Androidzie i w *Live Activity* na iOS.
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Powiadomienie o nagrywaniu trasy](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
@@ -352,6 +359,21 @@ Plakietka ikony aplikacji pojawia się obok ikony OsmAnd, gdy nagrywanie trasy j
 - Ikona ta znika po zakończeniu nagrywania trasy. Aby sprawdzić, czy nagrywanie jest aktywne, można przejść do *Menu → Moje miejsca → zakładka Trasy* lub stuknąć widżet, aby zarządzać nagrywaniem.  
 - Jeśli nagrywanie nie jest w toku, a plakietka jest nadal wyświetlana, może to oznaczać, że w panelu powiadomień urządzenia pozostała wiadomość z OsmAnd.  
 - Aby wyłączyć plakietki w ustawieniach Androida, przejdź do *Ustawienia urządzenia → Aplikacje → OsmAnd → Powiadomienia* i wyłącz opcję wyświetlania plakietek dla tej aplikacji.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Live Activity nagrywania trasy w iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
+
+Stan nagrywania jest wyświetlany w *Live Activity* na ekranie blokady i w [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Pokazuje bieżącą prędkość, dystans, czas trwania oraz podjazd/zjazd nagrywanego śladu.
+
+- *Live Activity* jest domyślnie włączona. Aby wyłączyć ją dla wybranego profilu, wyłącz *Live Activity* w [ustawieniach wtyczki](#recording-settings). Nie zatrzymuje to nagrywania.
+- Jeśli *Live Activities* są wyłączone dla OsmAnd w [Ustawieniach iOS](https://support.apple.com/en-us/120684) (*Ustawienia → Aplikacje → OsmAnd → Live Activities*), przełącznik jest nieaktywny, a pod nim pojawia się wiersz *Otwórz ustawienia*.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Widżety {#widgets}

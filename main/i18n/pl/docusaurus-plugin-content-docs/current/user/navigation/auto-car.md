@@ -1,5 +1,5 @@
 ---
-source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
+source-hash: aa2df187c6dd39cf02f3e15f514a0294bb46ae718ca466032c89d18b0501ab53
 sidebar_position: 9
 title:  Android Auto
 ios: false
@@ -384,13 +384,15 @@ OsmAnd w *Android Auto* ma własne ustawienie trybu mapy, niezależne od [opcji 
 - Jeśli chcesz, aby tryb wyświetlania mapy przełączał się automatycznie na podstawie sygnałów z pojazdu, wybierz *Automatyczny* (domyślnie).  
  
 
-### Powiększenie mapy {#map-magnifier}
+### Przybliżenie {#map-magnifier}
 
-![Powiększenie mapy Android Auto](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
+![Przybliżenie Android Auto](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-*Powiększenie mapy* zmienia powiększenie mapy na ekranie *Android Auto*. Aby je zmienić, przejdź do *Android Auto (OsmAnd) → przycisk Ustawienia → Powiększenie mapy*, wybierz wartość i dotknij *Zastosuj*. Bieżąca wartość jest wyświetlana pod pozycją *Powiększenie mapy* na liście ustawień.  
+*Przybliżenie* zmienia powiększenie mapy na ekranie *Android Auto*. Aby je zmienić, przejdź do *Android Auto (OsmAnd) → przycisk Ustawienia → Przybliżenie*, wybierz wartość i dotknij *Zastosuj*. Podczas nawigacji wybrana wartość jest stosowana natychmiast, a lista ustawień otwiera się ponownie. Bieżąca wartość jest wyświetlana pod pozycją *Przybliżenie* na liście ustawień. 
 
-Aby dowiedzieć się, jak powiększenie wpływa na wyświetlanie mapy, zobacz [Powiększenie mapy](../map/vector-maps.md#map-magnifier).
+Dopóki nie zmienisz wartości w *Android Auto*, mapa używa wartości *Przybliżenie* ustawionej w aplikacji OsmAnd na Twoim urządzeniu. Po zastosowaniu wartości na ekranie pojazdu jest ona zapisywana osobno i zmiany na urządzeniu nie mają na nią wpływu.
+
+Aby dowiedzieć się, jak powiększenie wpływa na wyświetlanie mapy, zobacz [Przybliżenie](../map/vector-maps.md#map-magnifier).
 
 
 ### Podzielony ekran {#split-screen}

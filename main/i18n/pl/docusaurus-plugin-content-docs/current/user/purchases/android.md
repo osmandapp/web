@@ -1,5 +1,5 @@
 ---
-source-hash: e0c18098e22e7ff020fd15511b7790d4f4a1c00cd0da7eb0148c8a01309bf2bc
+source-hash: 1722ba60e05f0a533f19dfdeba26ff4047ac14bb547b7536fd1c06118a5087db
 sidebar_position: 1
 title:  Zakupy w systemie Android
 ---
@@ -56,7 +56,7 @@ Na urządzenia z systemem Android można pobrać **darmową** i **płatną** wer
 
 | Plan | Opis | Dostępność | Uwagi |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | **Darmowy plan** zapewniający dostęp do [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) dla *Ulubionych*, *Ustawień* i *edycji/notatek OSM*. | Dostępny dla wszystkich użytkowników darmowej wersji OsmAnd. | Ograniczony do podstawowych funkcji chmury i **5MB** pamięci. |
+| **OsmAnd Start** | **Darmowy plan** zapewniający dostęp do [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) dla *Ulubionych*, *Ustawień*, *edycji/notatek OSM*, *historii wyszukiwania i nawigacji*, *aktywnych znaczników i historii znaczników*, *grup planu podróży* oraz *szybkich akcji*. | Dostępny dla wszystkich użytkowników darmowej wersji OsmAnd. | **5 MB** współdzielonej pamięci; **2 MB** na skompresowany plik. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **OsmAnd+** | **Oddzielna płatna aplikacja**, która zawiera zaawansowane funkcje. | Dostępna w [Google Play](https://play.google.com/store/apps/details?id=net.osmand.plus). | Można dodać do [Biblioteki rodzinnej Google Play](https://support.google.com/googleplay/answer/7007852?hl=en). |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | **Zakup w aplikacji** lub **subskrypcja** dla darmowej aplikacji OsmAnd, odblokowująca te same funkcje co OsmAnd+. | Dostępna w [Google Play](https://play.google.com/store/apps/details?id=net.osmand) i [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Identyczna pod względem funkcji i ceny z OsmAnd+. |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | **Plan subskrypcyjny**, który odblokowuje dodatkowe zaawansowane i [funkcje Pro](#pro-features). | Dostępna w [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) i [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Zapewnia pełny dostęp do funkcji OsmAnd Cloud. |
@@ -124,10 +124,9 @@ Poniższa tabela szczegółowo opisuje funkcje zawarte zarówno w darmowych, jak
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Wszystkie funkcje Pro](#pro-features) | **-** | **-** | ✔ |
 | [Rzeźba terenu 3D](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
-| [Nielimitowane pobieranie map](../start-with/download-maps.md) | <details><summary>**7 pobrań map**</summary>  - Pobranie lub aktualizacja mapy oznacza tylko pobranie-aktualizację mapy kraju (regionu). <br/> - **Mapa przeglądowa świata**, **Korekta wysokości na świecie**, **Czcionki map** i **Komunikaty głosowe** nie są wliczane do 7 możliwości pobierania. </details> | ✔ | ✔ |
-| [Miesięczne aktualizacje map](../personal/maps-resources.md#updates-menu)<br/>Raz w miesiącu (z 2-dniowym opóźnieniem) | <details><summary>**7 pobrań map**</summary> Aktualizacja mapy liczy się jako pobranie.</details> | ✔ | ✔ |
+| [Nielimitowane pobieranie map](../start-with/download-maps.md) | <details><summary>**Ograniczone pobieranie map**<br/>(1 wybrany region)</summary> - Region to kraj albo stan w USA, Kanadzie, Rosji, Brazylii, Indiach, Chinach i Australii. <br/> - Pierwsza pobrana mapa wyznacza Twój darmowy region. <br/> - Mapa przeglądowa świata i mapy wtyczek, takie jak linie konturowe i Wikipedia, nie są wliczane. <br/> - [Dowiedz się więcej](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Miesięczne aktualizacje map](../personal/maps-resources.md#updates-menu)<br/>Raz w miesiącu (z 2-dniowym opóźnieniem) | <details><summary>**✔**</summary> Aktualizacje map, które masz już na urządzeniu, są bezpłatne.</details> | ✔ | ✔ |
 | [Godzinowe aktualizacje map](../personal/maps-resources.md#live-updates)<br/>Aktualizacje na żywo (opóźnienie 1 godzina) - [**](#-map-updates) | **-** | **-** | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | **-** | ✔ | ✔ |
 | [Obsługa zewnętrznych czujników](../plugins/external-sensors.md) | **-** | ✔ | ✔ |
 | [Dane topograficzne](../plugins/topography.md#overview)<br/>(Poziomice i rzeźba terenu) | **-** | ✔ | ✔ |
 | [Siatka współrzędnych — Dostosowanie kolorów](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -140,8 +139,9 @@ Poniższa tabela szczegółowo opisuje funkcje zawarte zarówno w darmowych, jak
 | [Wtyczka Astronomia](../plugins/astronomy.md) — [Interaktywny tryb AR](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Wtyczka Astronomia](../plugins/astronomy.md) — [Mapa nieba offline](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Wtyczka Astronomia](../plugins/astronomy.md) — [Eksplorator zaćmień](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
-| [Niestandardowe kolory widżetów](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
+| [Niestandardowy kolor tła widżetów](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Nawigacja offline i online](../navigation/index.md)<br/>ze wskazówkami zakręt po zakręt | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
 | [Błyskawiczne wyszukiwanie offline](../search/index.md) | ✔ | ✔ | ✔ |
 | [Nagrywanie podróży](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Eksport tras GPX](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -251,7 +251,7 @@ Aby przywrócić zakup, sprawdź, który plan OsmAnd kupiłeś.
 
 ### Inne przypadki {#other-cases}
 
-**If none of the methods worked:**
+**Jeśli żadna z metod nie zadziałała:**
 
 1. Wyczyść pamięć podręczną dla Google Play (Huawei AppGallery).
 2. Wyczyść pamięć podręczną dla OsmAnd.

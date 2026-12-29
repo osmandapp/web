@@ -47,7 +47,7 @@ Informacje z Wikivoyage obejmują główne fakty o danym miejscu, transport, atr
 
 - [Pobierz](#download-articles) *Przewodniki turystyczne*.
 - Przeglądaj [artykuły](#browse-articles) o kraju, regionie, mieście, atrakcji.
-    - Alternatywnie, [wyświetl artykuły i/lub punkty z przewodników turystycznych na mapie](#travel-routes) za pomocą menu Konfiguruj mapę.
+    - Alternatywnie, [wyświetl artykuły i/lub punkty z przewodników turystycznych na mapie](#travel-routes) za pomocą menu Skonfiguruj mapę.
     - Przeglądaj atrakcje na mapie, dodawaj je do *[Znaczników na mapie](../personal/markers.md#add--edit-markers)* lub *[Ulubionych](../personal/favorites.md#favorite-group-actions)*.
     - Używając przycisku *[Czytaj całość](#manage-as-gpx-track)*, przejdź do *[artykułu](#travel-article)* w *Przewodnikach turystycznych*.
 - [Dodawaj do zakładek](#explore-and-bookmark) artykuły, aby przeczytać je później.
@@ -94,7 +94,7 @@ Istnieją również specjalistyczne przewodniki, takie jak lista Globalnej Sieci
 Ekran *Przewodniki turystyczne* składa się z dwóch głównych części: [*pola wyszukiwania*](#search) oraz listy *przewodników turystycznych* z dwiema zakładkami: *[<Translate android="true" ids="shared_string_explore"/> i <Translate android="true" ids="saved_articles"/>](#explore-and-bookmark)*. Możesz przełączać się między nimi jednym dotknięciem zakładki.
 Po otwarciu *Przewodników turystycznych* (*<Translate android="true" ids="shared_string_menu,shared_string_travel_guides"/>*), OsmAnd pokaże Ci artykuły o interesujących miejscach znajdujących się w pobliżu współrzędnych geograficznych aktualnego centrum mapy. Po dotknięciu elementu z listy, otworzy się [Artykuł podróżniczy](#travel-article). Na dole ekranu znajduje się przełącznik do zakładki *Zakładki*.  
 
-### Odkrywaj i dodawaj do zakładek {#explore-and-bookmark}
+### Przeglądaj i dodawaj do zakładek {#explore-and-bookmark}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -112,7 +112,7 @@ Po otwarciu *Przewodników turystycznych* (*<Translate android="true" ids="share
 
 </Tabs>
 
-Na zakładce **Odkrywaj** lub **<Translate android="true" ids="popular_destinations"/>** znajduje się lista 30 najpopularniejszych artykułów o miejscach docelowych w pobliżu centrum ekranu (niezależnie od lokalizacji). Dotykając elementu z listy z tytułem i krótkim opisem artykułu, możesz wyświetlić pełny tekst tego artykułu.  
+Na zakładce **Przeglądaj** lub **<Translate android="true" ids="popular_destinations"/>** znajduje się lista 30 najpopularniejszych artykułów o miejscach docelowych w pobliżu centrum ekranu (niezależnie od lokalizacji). Dotykając elementu z listy z tytułem i krótkim opisem artykułu, możesz wyświetlić pełny tekst tego artykułu.  
 Jeśli dotkniesz przycisku *Zakładka*, artykuł zostanie zapisany do późniejszego przeczytania i będzie dostępny w zakładce Zakładki. W zakładce *Artykuły w zakładkach* artykuły są ułożone w kolejności ich zapisywania, z najnowszymi na górze.
 
 - &nbsp;**<Translate android="true" ids="shared_string_read"/>**. Otwiera [Artykuł podróżniczy](#travel-article).
@@ -192,7 +192,7 @@ W menu Opcje można wybrać, czy zapisywać obrazy w przeglądanych artykułach,
 
 </Tabs>
 
-Możesz otworzyć artykuł z sugerowanych opcji na karcie *[Odkrywaj](#explore-and-bookmark)* lub za pomocą opcji *[Wyszukaj](#search)*. Po dodaniu atrakcji turystycznych zwanych *[Punktami](#points)* z *Artykułu przewodnika turystycznego* do mapy OsmAnd, możesz również otworzyć artykuł za pomocą przycisku *Czytaj całość* w sekcji [opis](../map/tracks/track-context-menu.md#description-and-info) punktu trasy.
+Możesz otworzyć artykuł z sugerowanych opcji na karcie *[Przeglądaj](#explore-and-bookmark)* lub za pomocą opcji *[Wyszukaj](#search)*. Po dodaniu atrakcji turystycznych zwanych *[Punktami](#points)* z *Artykułu przewodnika turystycznego* do mapy OsmAnd, możesz również otworzyć artykuł za pomocą przycisku *Czytaj całość* w sekcji [opis](../map/tracks/track-context-menu.md#description-and-info) punktu trasy.
 
 Następujące elementy sterujące znajdują się na górze ekranu:
 
@@ -226,7 +226,7 @@ Na dole ekranu znajdują się przyciski takie jak:
 </Tabs>
 
 Aby przejść z jednego artykułu do drugiego w *Artykułach przewodników turystycznych*, użyj **Menu nawigacji**. Możesz do niego uzyskać dostęp, dotykając pola adresu nad obrazem. UWAGA, że artykuły w Przewodnikach turystycznych są pogrupowane w następujący sposób: *Kontynent → Region → Kraj → Prowincja (region) → Miasto*.
-Jeśli dotkniesz strzałki w lewym górnym rogu ekranu, przejdziesz bezpośrednio do karty *Odkrywaj* lub *Artykuły w zakładkach* (w zależności od tego, którą kartę otworzyłeś wcześniej).
+Jeśli dotkniesz strzałki w lewym górnym rogu ekranu, przejdziesz bezpośrednio do karty *Przeglądaj* lub *Artykuły w zakładkach* (w zależności od tego, którą kartę otworzyłeś wcześniej).
 
 
 ### Spis treści {#table-of-contents}
@@ -283,7 +283,7 @@ Domyślnie grupy atrakcji są oznaczone określonymi ikonami: kategorie *Jedz i 
 
 :::note
 Punkty w *Artykułach podróżniczych* odnoszą się do punktów trasy na śladzie GPX.  
-Możesz również *[dodać punkty do mapy](#travel-routes)* w menu *Konfiguruj mapę*. Możesz wyświetlić je wszystkie lub wybrać określoną kategorię.  
+Możesz również *[dodać punkty do mapy](#travel-routes)* w menu *Skonfiguruj mapę*. Możesz wyświetlić je wszystkie lub wybrać określoną kategorię.  
 :::
 
 
@@ -291,7 +291,7 @@ Możesz również *[dodać punkty do mapy](#travel-routes)* w menu *Konfiguruj m
 
 *<Translate android="true" ids="shared_string_menu,configure_map,travel_routes"/>*
 
-Alternatywnym sposobem przeglądania *Przewodników turystycznych* jest wyświetlanie ich na mapie za pomocą menu *Konfiguruj mapę*. Ta funkcja nie dotyczy możliwości oferowanej przez OsmAnd do korzystania z Wikivoyage, dotyczy ona tylko śladów. Więcej można przeczytać na naszym [blogu](https://osmand.net/blog/routes#generated-travel-routes).
+Alternatywnym sposobem przeglądania *Przewodników turystycznych* jest wyświetlanie ich na mapie za pomocą menu *Skonfiguruj mapę*. Ta funkcja nie dotyczy możliwości oferowanej przez OsmAnd do korzystania z Wikivoyage, dotyczy ona tylko śladów. Więcej można przeczytać na naszym [blogu](https://osmand.net/blog/routes#generated-travel-routes).
 
 ![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_travel_routes_path.png) ![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_travel_routes_view.png)
 
@@ -300,7 +300,7 @@ Alternatywnym sposobem przeglądania *Przewodników turystycznych* jest wyświet
 
 ![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_articles_routes_on_the_map.png) ![Menu punktów przewodnika turystycznego](@site/static/img/guides/travel_guides_articles_routes_context_menu.png)  
 
-Po włączeniu wyświetlania *Tras podróży* w menu *Konfiguruj mapę*, na mapie pojawią się okręgi w różnych kolorach. Pomarańczowe reprezentują ślady tras, artykuły o trasach i niektóre punkty trasy. Dotknij określonej trasy, artykułu lub punktu, a następnie dotknij przycisku *Pobierz* (&#9047;), a będziesz mógł [zarządzać nimi jako śladem](#manage-as-gpx-track).
+Po włączeniu wyświetlania *Tras podróży* w menu *Skonfiguruj mapę*, na mapie pojawią się okręgi w różnych kolorach. Pomarańczowe reprezentują ślady tras, artykuły o trasach i niektóre punkty trasy. Dotknij określonej trasy, artykułu lub punktu, a następnie dotknij przycisku *Pobierz* (&#9047;), a będziesz mógł [zarządzać nimi jako śladem](#manage-as-gpx-track).
 
 ### Niestandardowe przewodniki turystyczne {#custom-travel-guides}
 

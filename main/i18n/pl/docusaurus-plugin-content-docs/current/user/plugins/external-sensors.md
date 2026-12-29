@@ -1,6 +1,6 @@
 ---
-source-hash: 863d3df7ebcb8f1a0a362a1a56c188f42daa47139cbfa9d9825346e82b510df5
-sidebar_position: 6
+source-hash: a7f0156f5f76e8dbf2fbe73e054c2b1b2d2fd2350449af3fd872902e976707b8
+sidebar_position: 5
 title:  Czujniki zewnętrzne
 ---
 

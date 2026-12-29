@@ -1,7 +1,7 @@
 ---
-source-hash: f790174db079e7201b2947913d3a0d224ce27c6741666d1a3964ee54c47c6f3e
+source-hash: f736fa6f9a132ad30c83656b385f838fd6b8a151376ed7d03b7db6b93f111c79
 sidebar_position: 3
-title:  Eksploruj w wyszukiwaniu
+title:  Przeglądaj w wyszukiwaniu
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
@@ -16,38 +16,17 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Przegląd {#overview}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-Zakładka **Eksploruj** w narzędziu Wyszukaj pomaga odkrywać popularne miejsca wokół Ciebie i szybko wracać do miejsc, których wcześniej szukałeś lub do których nawigowałeś. Zawiera dwie sekcje: [Popularne miejsca w pobliżu](#popular-places-nearby) i [Historia](#history-items).
+Zakładka **Przeglądaj** w narzędziu Wyszukaj pomaga odkrywać popularne miejsca wokół Ciebie i szybko wracać do miejsc, których wcześniej szukałeś lub do których nawigowałeś. Zawiera dwie sekcje: [Popularne miejsca w pobliżu](#popular-places-nearby) i [Historia](#history-items).
 
 *Historia* to zapis wszystkich wyszukiwań i celów nawigacji, które zostały wprowadzone lub wyszukane w aplikacji w okresie jej użytkowania. Narzędzie to pozwala na łatwe odnalezienie i dostęp do wcześniej wyszukiwanych lokalizacji, co ułatwia nawigację i oszczędza czas.
 
 OsmAnd zapewnia kilka sposobów przeglądania historii.
 
 - Przycisk [Szukaj](../widgets/map-buttons.md#search) jest zawsze wyświetlany na mapie, a jego dotknięcie przeniesie Cię do [ekranu ogólnego](#how-to-use) narzędzia.
-- Przejdź do głównego *Menu → Szukaj → zakładka Eksploruj*.
+- Na Androidzie przejdź do głównego *Menu → Szukaj → zakładka Przeglądaj*.
 - Przygotowując się do rozpoczęcia trasy, dotknij *Nawigacja → Ustaw cel → Pole wyszukiwania*.
 - Blok informacyjny w menu nawigacyjnym [przygotowania trasy](../navigation/setup/route-navigation.md#navigation-menu) wyświetla listę ostatnich punktów docelowych, które również są częścią historii wyszukiwania.
-- Historia wyszukiwania jest dostępna w [Android Auto](../navigation/auto-car.md#search).
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-*Historia wyszukiwania* to zapis wszystkich wyszukiwań i lokalizacji, które zostały wprowadzone lub wyszukane w aplikacji w okresie jej użytkowania. Narzędzie to pozwala na łatwe odnalezienie i dostęp do wcześniej wyszukiwanych lokalizacji, co ułatwia nawigację i oszczędza czas.
-
-OsmAnd zapewnia kilka sposobów przeglądania historii wyszukiwania.
-
-- Przycisk [Szukaj](../widgets/map-buttons.md#search) jest zawsze wyświetlany na mapie. Dotknij go, aby otworzyć [ekran ogólny](#how-to-use) narzędzia, a następnie wybierz zakładkę *Historia*.
-- Przygotowując się do rozpoczęcia trasy, dotknij *Nawigacja → Ustaw cel → Pole wyszukiwania*.
-- Blok informacyjny w menu nawigacyjnym [przygotowania trasy](../navigation/setup/route-navigation.md#navigation-menu) wyświetla listę ostatnich punktów docelowych, które również są częścią historii wyszukiwania.
-- Historia wyszukiwania jest dostępna w [CarPlay](../navigation/car-play.md#search).
-
-</TabItem>
-
-</Tabs>
+- Historia wyszukiwania jest dostępna w [Android Auto](../navigation/auto-car.md#search) i [CarPlay](../navigation/car-play.md#search).
 
 
 ## Jak używać {#how-to-use}
@@ -56,43 +35,52 @@ OsmAnd zapewnia kilka sposobów przeglądania historii wyszukiwania.
 
 <TabItem value="android" label="Android">
 
-![Eksploruj w wyszukiwaniu](@site/static/img/search/explore_search_android.webp)
-
-Zakładka **Eksploruj** otwiera się po otwarciu narzędzia Wyszukaj. Zakładka Eksploruj dostarcza istotnych informacji o miejscach wokół Ciebie i Twoich poprzednich działaniach.
-
-- *Odkrywanie miejsc w pobliżu*. Sekcja [Popularne miejsca w pobliżu](#popular-places-nearby) pokazuje znane punkty orientacyjne i atrakcje wokół Ciebie, dzięki czemu możesz znaleźć interesujące miejsca bez wprowadzania zapytania.
-- *Ponowne wyszukiwanie*. Możesz użyć historii wyszukiwania, aby ponownie wyszukać wcześniej wyszukiwane miejsca lub adresy bez konieczności ponownego wprowadzania zapytania.
-- *Szybki dostęp do często odwiedzanych miejsc*. Jeśli często odwiedzasz określone miejsca, takie jak dom, praca lub ulubione miejsca, Historia wyszukiwania zapisuje te miejsca, zapewniając szybki dostęp do nich.
-- *Śledzenie poprzednich podróży*. Historia wyszukiwania może być przydatna do śledzenia poprzednich podróży i tras. Możesz śledzić trasy, które przebyłeś wcześniej, lub [planować następną trasę](../plan-route/create-route.md) na podstawie poprzednich.
-- *Wyszukiwanie miejsc w określonym okresie*. Na ekranie Historii elementy posortowane według *Ostatnie* są grupowane według okresów: *Dziś*, *Wczoraj*, *Ostatni tydzień*, a następnie według miesięcy. Aby znaleźć konkretny element, dotknij tytułu *Historia* u góry ekranu i wprowadź jego nazwę.
-- *Usuwanie wpisów*. Historia wyszukiwania zapewnia możliwość [usuwania](#delete) poprzednich wpisów, co może być przydatne dla zachowania poufności lub utrzymania porządku w historii.
+![Przeglądaj w wyszukiwaniu](@site/static/img/search/explore_search_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Historia wyszukiwania](@site/static/img/search/history_search_ios.png)
-
-Historia wyszukiwania służy do dostarczania istotnych informacji o poprzednich działaniach.
-
-- *Ponowne wyszukiwanie*. Możesz użyć historii wyszukiwania, aby ponownie wyszukać wcześniej wyszukiwane miejsca lub adresy bez konieczności ponownego wprowadzania zapytania.
-- *Szybki dostęp do często odwiedzanych miejsc*. Jeśli często odwiedzasz określone miejsca, takie jak dom, praca lub ulubione miejsca, Historia wyszukiwania zapisuje te miejsca, zapewniając szybki dostęp do nich.  
-- *Śledzenie poprzednich podróży*. Historia wyszukiwania może być przydatna do śledzenia poprzednich podróży i tras. Możesz śledzić trasy, które przebyłeś wcześniej, lub [planować następną trasę](../plan-route/create-route.md) na podstawie poprzednich.  
-- *Wyszukiwanie miejsc w określonym okresie*. Lista historii wyszukiwania jest już podzielona na bloki według miesięcy.
-- *Usuwanie wpisów*. Historia wyszukiwania zapewnia możliwość [usuwania](#delete) poprzednich wpisów, co może być przydatne dla zachowania poufności lub utrzymania porządku w historii.
+![Historia wyszukiwania](@site/static/img/search/history_search_ios.webp)
 
 </TabItem>
 
 </Tabs>
 
+Zakładka **Przeglądaj** otwiera się po otwarciu narzędzia Wyszukaj. Zakładka Przeglądaj dostarcza istotnych informacji o miejscach wokół Ciebie i Twoich poprzednich działaniach.
+
+- *Odkrywanie miejsc w pobliżu*. Sekcja [Popularne miejsca w pobliżu](#popular-places-nearby) pokazuje znane punkty orientacyjne i atrakcje wokół Ciebie, dzięki czemu możesz znaleźć interesujące miejsca bez wprowadzania zapytania.
+- *Ponowne wyszukiwanie*. Możesz użyć historii wyszukiwania, aby ponownie wyszukać wcześniej wyszukiwane miejsca lub adresy bez konieczności ponownego wprowadzania zapytania.
+- *Szybki dostęp do często odwiedzanych miejsc*. Jeśli często odwiedzasz określone miejsca, takie jak dom, praca lub ulubione miejsca, Historia wyszukiwania zapisuje te miejsca, zapewniając szybki dostęp do nich.
+- *Śledzenie poprzednich podróży*. Historia wyszukiwania może być przydatna do śledzenia poprzednich podróży i tras. Możesz śledzić trasy, które przebyłeś wcześniej, lub [planować następną trasę](../plan-route/create-route.md) na podstawie poprzednich.
+- *Wyszukiwanie miejsc w określonym okresie*. Na ekranie Historii elementy posortowane według *Ostatnie* są grupowane według okresów: *Dziś*, *Wczoraj*, *Ostatni tydzień*, a następnie według miesięcy. Aby znaleźć konkretny element, na Androidzie dotknij tytułu *Historia* u góry ekranu i wprowadź jego nazwę. Na iOS wpisz nazwę, typ lub kategorię elementu w polu wyszukiwania u góry ekranu.
+- *Usuwanie wpisów*. Historia wyszukiwania zapewnia możliwość [usuwania](#delete) poprzednich wpisów, co może być przydatne dla zachowania poufności lub utrzymania porządku w historii.
+
 
 ## Popularne miejsca w pobliżu {#popular-places-nearby}
 
-<InfoAndroidOnly/>
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Popularne miejsca w pobliżu](@site/static/img/search/popular_places_nearby.webp)
 
-Sekcja **Popularne miejsca w pobliżu** wyświetla przewijaną listę dobrze znanych punktów orientacyjnych i atrakcji w pobliżu lokalizacji. Każdy element może zawierać nazwę miejsca, jego kategorię, odległość i kierunek oraz obrazek podglądu, jeśli jest dostępny. Dotknij *Pokaż wszystko*, aby otworzyć pełną listę lub *Pokaż na mapie*, aby wyświetlić te miejsca na mapie.
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Historia wyszukiwania](@site/static/img/search/popular_places_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Sekcja **Popularne miejsca w pobliżu** wyświetla dobrze znane punkty orientacyjne i atrakcje w pobliżu lokalizacji. Każdy element może zawierać nazwę miejsca, jego kategorię, odległość i kierunek oraz obrazek podglądu, jeśli jest dostępny.
+
+- Na Androidzie sekcja wyświetla przewijaną listę. Dotknij *Wyświetl wszystko*, aby otworzyć pełną listę, lub *Wyświetlanie na mapie*, aby wyświetlić te miejsca na mapie.
+- Na iOS sekcja wyświetla 3 miejsca. Sekcja jest domyślnie rozwinięta. Dotknij tytułu sekcji, aby ją zwinąć lub rozwinąć; OsmAnd zapamiętuje Twój wybór. Dotknij *Wyświetl wszystko*, aby otworzyć ekran *Popularne miejsca*, na którym możesz przeszukiwać listę według nazwy, sortować miejsca według opcji *Trafność* lub *Najbliższe* oraz dotknąć *Wyświetlanie na mapie*, aby wyświetlić te miejsca na mapie.
+
+Jeśli nie ma połączenia z Internetem, sekcja wyświetla kartę *Brak połączenia z Internetem*. Dotknij *Spróbuj ponownie*, aby ponownie załadować listę. Jeśli nie ma miejsc do pokazania, sekcja wyświetla listę [map Wikipedii](../plugins/wikipedia.md) dostępnych do pobrania lub komunikat *Brak miejsc w widocznym regionie*.
 
 Więcej szczegółów znajdziesz w artykule [Popularne miejsca](../map/popular_places.md#explore-in-search).
 
@@ -105,7 +93,17 @@ Więcej szczegółów znajdziesz w artykule [Popularne miejsca](../map/popular_p
 
 ![Sekcja historii](@site/static/img/search/history_section_list.webp)
 
-Sekcja **Historia** zakładki Eksploruj wyświetla do 25 najnowszych elementów. Sekcja jest domyślnie rozwinięta. Dotknij tytułu sekcji, aby ją zwinąć lub rozwinąć; OsmAnd zapamiętuje Twój wybór. Dotknij *Zobacz wszystko*, aby otworzyć pełny ekran *Historia*.
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Historia wyszukiwania](@site/static/img/search/history_search.webp)
+
+</TabItem>
+
+</Tabs>
+
+Sekcja **Historia** zakładki Przeglądaj wyświetla do 25 najnowszych elementów. Sekcja jest domyślnie rozwinięta. Dotknij tytułu sekcji, aby ją zwinąć lub rozwinąć; OsmAnd zapamiętuje Twój wybór. Dotknij *Zobacz wszystko*, aby otworzyć pełny ekran *Historia*.
 
 Jeśli zarówno *Historia wyszukiwania*, jak i *Historia nawigacji* są wyłączone, w sekcji wyświetlana jest karta *Historia jest wyłączona*. Dotknij *Otwórz ustawienia Historii*, aby je włączyć.
 
@@ -113,22 +111,7 @@ Każde pole na liście Historii zawiera niektóre z **informacji** dostępnych d
 
 - Ikona identyfikująca typ lub kategorię znalezionego obiektu.
 - Nazwa obiektu, lokalizacja, adres lub typ zapytania. W przypadku śladów wyświetlane są informacje o odległości, liczbie punktów trasy i czasie.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-![Historia wyszukiwania](@site/static/img/search/history_search_ios.png)
-
-Każde pole na liście Historii wyszukiwania zawiera niektóre z **informacji** dostępnych dla aplikacji.
-
-- Ikona identyfikująca typ lub kategorię znalezionego obiektu.
-- Nazwa obiektu, lokalizacja, adres lub typ zapytania. W przypadku śladów wyświetlane są informacje o odległości, liczbie punktów trasy i czasie.
 - Odległość od bieżącej lokalizacji do punktu i kierunek według kompasu.
-
-</TabItem>
-
-</Tabs>
 
 
 ### Sortowanie i filtrowanie {#sort-and-filter}
@@ -138,6 +121,16 @@ Każde pole na liście Historii wyszukiwania zawiera niektóre z **informacji** 
 <TabItem value="android" label="Android">
 
 ![Sekcja historii](@site/static/img/search/history_section_android.webp) ![Sekcja historii](@site/static/img/search/history_section_2_android.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Sekcja historii](@site/static/img/search/history_section_ios.webp) ![Sekcja historii](@site/static/img/search/history_section_2_ios.webp)
+
+</TabItem>
+
+</Tabs>
 
 Na pełnym ekranie *Historia* możesz sortować i filtrować elementy historii za pomocą następujących opcji:
 
@@ -151,56 +144,29 @@ Na pełnym ekranie *Historia* możesz sortować i filtrować elementy historii z
     - *Wyszukiwanie* — wyświetla elementy z historii wyszukiwania.
     - *Nawigacja* — wyświetla elementy z historii nawigacji.
 
-Jeśli *Historia wyszukiwania* lub *Historia nawigacji* jest wyłączona w ustawieniach Historii, filtr *Typ* jest niedostępny.
+    Jeśli *Historia wyszukiwania* lub *Historia nawigacji* jest wyłączona w ustawieniach Historii, filtr *Typ* jest niedostępny.
 
 3. **Filtry kategorii** — filtrują elementy historii według kategorii. Dostępne filtry kategorii zależą od typów elementów dostępnych w Historii. Na przykład możesz zobaczyć kategorie takie jak POI, Ślad, Lokalizacja, Ulubione lub Adres. Możesz wybrać kilka kategorii jednocześnie.
 
-4. **Ustawienia** — dotknij ikony koła zębatego w prawym górnym rogu, aby otworzyć ustawienia Historii, gdzie możesz włączyć lub wyłączyć *Historię wyszukiwania*, *Historię nawigacji* i *Historię znaczników mapy*, wykonać kopię zapasową historii jako plik lub wyczyścić całą historię.
+4. **Ustawienia** — dotknij ikony koła zębatego w prawym górnym rogu, aby otworzyć ustawienia Historii, gdzie możesz włączyć lub wyłączyć *Historię wyszukiwania*, *Historię nawigacji* i *Historię znaczników mapy*, wykonać kopię zapasową historii jako plik (*Android*) lub ją wyeksportować (*iOS*) oraz wyczyścić całą historię.
 
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-- **Ostatnie elementy**. Najnowsze żądania lub lokalizacje są wyświetlane na górze listy. Umożliwia to szybki dostęp do ostatnio używanych elementów.
-- **Porządek chronologiczny**. Elementy na liście Historii wyszukiwania są ułożone w porządku chronologicznym, zaczynając od najstarszych lub najwcześniejszych wpisów, a kończąc na najnowszych. Stare elementy stopniowo przesuwają się w dół listy w miarę dodawania nowych wpisów, chyba że stare elementy w historii wyszukiwania zostały użyte, w którym to przypadku zostaną przeniesione na górę listy.
-- Lista jest sortowana według miesięcy.
-
-</TabItem>
-
-</Tabs>
 
 ### Typy obiektów {#type-of-objects}
 
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
 Na listę Historii wyszukiwania trafiają następujące **typy obiektów**:
 
 - **Lokalizacje**. Może to być adres, nazwa firmy, numer trasy, współrzędne, znaczniki, użyteczne miejsca publiczne (POI), notatki OSM lub miejsca, które dotknięto na mapie.
-- **Ślady i punkty trasy**. Lista zawiera utworzone, zarejestrowane lub pobrane ślady, które były używane na poprzednich trasach, oraz punkty trasy, jeśli nawigowano do nich osobno.
-- **Ulubione i zdjęcia**. Ulubione punkty i notatki ze zdjęciami, które zostały otwarte.
+- **Ślady i punkty trasy**. Lista zawiera utworzone, zarejestrowane lub pobrane ślady, które były używane na poprzednich trasach, ślady otwarte z poziomu wyszukiwania oraz punkty trasy, jeśli nawigowano do nich osobno.
+- **Ulubione i zdjęcia**. Ulubione punkty i notatki ze zdjęciami (*Android*), które zostały otwarte.
 - **Cele**. Punkty, do których nawigowano.
-
-</TabItem>
-
-<TabItem value="ios" label="iOS">
-
-Na listę Historii wyszukiwania trafiają następujące **typy obiektów**:
-
-- **Lokalizacje**. Może to być adres, nazwa firmy, numer trasy, współrzędne, znaczniki, użyteczne miejsca publiczne (POI), notatki OSM lub miejsca, które dotknięto na mapie.
-- **Ślady i punkty trasy**. Lista zawiera utworzone, zarejestrowane lub pobrane ślady, które były używane na poprzednich trasach, oraz punkty trasy, jeśli nawigowano do nich osobno.
-
-</TabItem>
-
-</Tabs>
+- **Kategorie i filtry POI**. Kategorie i [filtry niestandardowe](./search-poi.md#custom-poi-filter) otwarte z poziomu wyszukiwania.
 
 
 ## Akcje {#actions}
 
 W narzędziu Historia wyszukiwania można [usunąć](#delete) niepotrzebne zapytania, wszystkie naraz lub pojedynczo. Możesz użyć [eksportu](#export-and-share) historii. Aplikacja na Androida zapewnia dodatkową akcję [udostępniania](#share-android) elementów wyszukiwania jako plik [GPX](../../technical/osmand-file-formats/osmand-gpx.md).
 
-Możesz **wyłączyć lub włączyć** wyświetlanie całej historii wyszukiwania. W takim przypadku zapytania nie są usuwane z urządzenia. W systemie Android przełącznik znajduje się u góry ekranu [usuwania](#delete) oraz w ustawieniach Historii, które można otworzyć ikoną koła zębatego na ekranie [Historia](#sort-and-filter). W systemie iOS znajduje się on w *Menu → Ustawienia → Ustawienia OsmAnd → Historia → Historia wyszukiwania*.
+Możesz **wyłączyć lub włączyć** wyświetlanie całej historii wyszukiwania. W takim przypadku zapytania nie są usuwane z urządzenia. Przełącznik znajduje się w ustawieniach Historii, które można otworzyć ikoną koła zębatego na ekranie [Historia](#sort-and-filter) lub z *Menu → Ustawienia → Ustawienia OsmAnd → Historia*. Na Androidzie przełącznik znajduje się również u góry ekranu [usuwania](#delete).
 
 
 ### Usuwanie {#delete}
@@ -292,5 +258,5 @@ Na ekranie [usuwania](#delete) wybierz wymagane elementy z listy Historii wyszuk
 
 - [Wyszukaj wszystko](./search-all.md)
 - [Wyszukaj adres](./search-address.md)
-- [Wyszukaj UŻY](./search-poi.md)
+- [Wyszukaj POI](./search-poi.md)
 - [Wyszukaj współrzędne](./search-coordinates.md)

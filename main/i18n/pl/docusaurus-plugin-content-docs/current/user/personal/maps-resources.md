@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title:  Mapy i zasoby
 ---
@@ -127,7 +127,7 @@ Zakładka **Pobrane** umożliwia pobieranie różnych typów map z serwerów Osm
 ***Zakładka Pobrane składa się z grup map:***
 
 - **Informacje o pamięci urządzenia**. Wizualizacja ilości zajętego i wolnego miejsca na urządzeniu.
-- **Licznik map** (***Wersja bezpłatna***). Wyświetla, ile map pozostało do pobrania.
+- **Baner <Translate android="true" ids="free_version_title"/>** (*tylko wersja bezpłatna*). Pokazuje Twój bezpłatny region i przycisk *<Translate android="true" ids="get_unlimited_downloads"/>*. [Więcej informacji](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Dodatkowe mapy](#extra-maps). Wyświetla dane map dla [pakietu niestandardowego](../plugins/custom.md).
 - **Regiony**. Lista według kontynentów i regionów świata: *Afryka, Antarktyda, Azja, Australia i Oceania, Ameryka Środkowa, Europa, Ameryka Północna, Rosja i Ameryka Południowa.*
 - [Mapy świata](#world-maps). Lista map całego świata: *Korekta wysokości dla świata (tylko Android)*, *Mapa przeglądowa świata*, *Cały świat (Prognoza pogody)*
@@ -136,7 +136,7 @@ Zakładka **Pobrane** umożliwia pobieranie różnych typów map z serwerów Osm
 - **Inne mapy**. Mapy, których nie można przypisać do bieżącej hierarchii map, ponieważ nie są obsługiwane lub będą dostępne w przyszłych wersjach.
 - [Komunikaty głosowe](../navigation/guidance/voice-navigation.md) (*tylko Android*). Pakiety głosowe do odtwarzania komunikatów nawigacyjnych.
 - [Czcionki mapy](../map/vector-maps.md#map-fonts-android) (*tylko Android*). Dodatkowe pliki czcionek wyświetlające tekst na mapie.
-- **Wyszukaj miasto lub region** (*tylko Android*). Narzędzie szybkiego wyszukiwania na górze zakładki pobierania (ikona lupy) do znajdowania potrzebnego miasta lub regionu.
+- **Wyszukaj miasto lub region**. Narzędzie szybkiego wyszukiwania w zakładce pobierania do znajdowania potrzebnego miasta lub regionu.
 
 ### Mapy świata {#world-maps}
 

@@ -37,7 +37,7 @@ Następujące ustawienia są *wymagane* do wyświetlania pogody na mapie OsmAnd:
 
 **3.** [Wybierz **jednostki miary**](#weather-settings) dla zjawisk pogodowych.
 
-**4.** [Wyświetl **warstwy pogodowe**](#customize-weather-layers) na mapie, używając pozycji menu Pogoda w menu Konfiguruj mapę (pamiętaj, aby oddalić widok).
+**4.** [Wyświetl **warstwy pogodowe**](#customize-weather-layers) na mapie, używając pozycji menu Pogoda w menu Skonfiguruj mapę (pamiętaj, aby oddalić widok).
 
 **5.** [Wyświetl **prognozę pogody**](#weather-forecast-screen) dla wybranego obszaru (to menu pozwala uniknąć zaśmiecania głównego ekranu mapy OsmAnd warstwami pogodowymi).
 
@@ -137,7 +137,7 @@ Przejdź do: *Włączona wtyczka → <Translate ios="true" ids="shared_string_me
 
 </Tabs>
 
-Aby wyświetlić warstwy pogodowe na ekranie mapy OsmAnd, należy użyć menu *Konfiguruj mapę*. Przejdź do menu, znajdź na liście pozycję *Pogoda* (dostępną tylko wtedy, gdy wtyczka jest włączona) i dotknij jej.  
+Aby wyświetlić warstwy pogodowe na ekranie mapy OsmAnd, należy użyć menu *Skonfiguruj mapę*. Przejdź do menu, znajdź na liście pozycję *Pogoda* (dostępną tylko wtedy, gdy wtyczka jest włączona) i dotknij jej.  
 
 W tym menu można zmienić **widoczność** i [ustawienia](#weather-settings) dla każdej warstwy, wybrać typ izoliniii oraz pobrać [7-dniową prognozę pogody offline](#offline-forecast) (*dostępne tylko dla Androida w tym miejscu*). Przy widoczności 0% warstwa jest ukryta, przy 100% jest w pełni widoczna.
 
@@ -218,7 +218,7 @@ Aby uzyskać kompleksowe informacje o pogodzie, można używać warstw mapy osob
 
 Aby przełączać widoczność warstw pogodowych, można użyć przycisków *Szybkie działanie* na ekranie mapy. Ogólne ustawienia pokazywania lub ukrywania warstw można znaleźć w oddzielnej sekcji [Pogoda](#weather-forecast-screen) w *Menu głównym*. W artykule [Szybkie działanie](../widgets/quick-action.md#configure-map) znajduje się lista warstw dostępnych do wyświetlenia. Jeśli potrzebujesz szybkiego dostępu do tej konfiguracji mapy, użyj narzędzia *Przycisk niestandardowy*.
 
-- Przejdź do [Dodaj działanie](../widgets/quick-action.md#custom-buttons): *Menu → Konfiguruj ekran → Przyciski niestandardowe → Szybkie działanie → Dodaj działanie → Konfiguruj mapę*.
+- Przejdź do [Dodaj działanie](../widgets/quick-action.md#custom-buttons): *Menu → Konfiguruj ekran → Przyciski niestandardowe → Szybkie działanie → Dodaj działanie → Skonfiguruj mapę*.
 - Dodaj jeden lub więcej przycisków szybkiego działania, aby zmienić widoczność określonej warstwy pogodowej.
 
 

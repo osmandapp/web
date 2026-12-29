@@ -26,7 +26,7 @@ Aby korzystać z wtyczki *Edycja OpenStreetMap*, należy dokonać następującyc
 
 1. Włącz [wtyczkę](../plugins/index.md#enable--disable).  
 2. Ustaw edycję OpenStreetMap w dowolnym [profilu](../personal/profiles.md).
-3. Włącz wyświetlanie *notatek OSM (online)* lub *edycji OSM* na mapie w menu [Konfiguracja mapy](../map/configure-map-menu).
+3. Włącz wyświetlanie *notatek OSM (online)* lub *edycji OSM* na mapie w menu [Skonfiguruj mapę](../map/configure-map-menu).
 
 
 ## Ustawienia {#settings}
@@ -38,7 +38,7 @@ Aby korzystać z wtyczki *Edycja OpenStreetMap*, należy dokonać następującyc
 - *<Translate android="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name,shared_string_settings"/>*  
 - *<Translate android="true" ids="shared_string_menu,configure_profile,plugins_settings,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
+![Ustawienia wtyczki edycji OpenStreetMap Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
 
 </TabItem>
 
@@ -47,7 +47,7 @@ Aby korzystać z wtyczki *Edycja OpenStreetMap*, należy dokonać następującyc
 - *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name"/>*
 - *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
+![Ustawienia wtyczki edycji OpenStreetMap iOS](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
 
 </TabItem>
 
@@ -61,7 +61,7 @@ Ustawienia wtyczki są globalne i dotyczą wszystkich profili.
 - **<Translate android="true" ids="offline_edition"/>**. Jeśli to ustawienie jest włączone, zmiany są najpierw zapisywane lokalnie (przycisk *Zapisz*) i przesyłane na żądanie. Jeśli ustawienie jest wyłączone, zmiany są przesyłane natychmiast (przycisk *Prześlij*).
 - **<Translate android="true" ids="use_dev_url"/>** *(tylko Android)*. Pozwala włączyć [dev.openstreetmap.org](https://dev.openstreetmap.org/) zamiast [openstreetmap.org](http://openstreetmap.org/) w celu przetestowania przesyłania notatek OSM, POI lub śladów GPS. Po włączeniu następuje automatyczne wylogowanie z OpenStreetMap.org. To ustawienie jest dostępne na liście tylko wtedy, gdy włączona jest *wtyczka deweloperska OsmAnd*.
 - [<Translate android="true" ids="map_updates_for_mappers"/>](#free-map-updates-for-mappers).
-- **<Translate android="true" ids="layer_osm_edits"/>**. Dotknij, aby otworzyć [*Menu → Moje miejsca → Edycje OSM*](../personal/myplaces.md). Ta karta zawiera listę nieedytowanych notatek OSM. Dostępne są następujące działania z notatką: *Prześlij*, *Pokaż na mapie*, *Modyfikuj notatkę OSM*, *Usuń*. Przesłane lub usunięte notatki nie są już wyświetlane na liście. Na iOS możesz także użyć trybu wyboru, aby zaznaczyć wiele elementów i przesłać je lub usunąć jednocześnie. 
+- **<Translate android="true" ids="layer_osm_edits"/>**. Dotknij, aby otworzyć [*Menu → Moje miejsca → Edycje OSM*](../personal/myplaces.md). Ta karta zawiera listę nieedytowanych notatek OSM. Dostępne są następujące działania z notatką: *Prześlij*, *Wyświetlanie na mapie*, *Modyfikuj notatkę OSM*, *Usuń*. Przesłane lub usunięte notatki nie są już wyświetlane na liście. Na iOS możesz także użyć trybu wyboru, aby zaznaczyć wiele elementów i przesłać je lub usunąć jednocześnie. 
 
 :::note
 Jeśli masz subskrypcję [OsmAnd Pro](../purchases/android.md#pro-features), zmiany wprowadzone w OSM pojawią się na mapie OsmAnd w ciągu godziny. Upewnij się, że [Aktualizacje na żywo](../personal/maps-resources.md#live-updates) są włączone.
@@ -74,13 +74,13 @@ Jeśli masz subskrypcję [OsmAnd Pro](../purchases/android.md#pro-features), zmi
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_andr.png)
+![OsmAnd live dla maperów](@site/static/img/personal/maps/osm_authorization_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_ios.png)
+![OsmAnd live dla maperów](@site/static/img/personal/maps/osm_authorization_ios.png)
 
 </TabItem>
 
@@ -98,13 +98,13 @@ Zaloguj się, aby wnosić zmiany i pliki GPX.
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers.png)
+![OsmAnd live dla maperów](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd live dla maperów](@site/static/img/personal/maps/map_updates_mappers.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
+![OsmAnd live dla maperów](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd live dla maperów](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
 
 </TabItem>
 
@@ -121,7 +121,7 @@ Ustawienie <Translate android="true" ids="map_updates_for_mappers"/> pozwala wł
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![OSM editing layer Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
+![Warstwa edycji OSM Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![Warstwa edycji OSM Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
 
 </TabItem>
 
@@ -129,23 +129,23 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,sh
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
+![Warstwa edycji OSM iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
 
 </TabItem>
 
 </Tabs>
 
-Możesz włączyć lub wyłączyć jako osobną warstwę wyświetlanie modyfikacji OSM w sekcji [Konfiguracja mapy](../map/configure-map-menu.md) w *Menu głównym*. Modyfikacje OSM obejmują następujące elementy:  
+Możesz włączyć lub wyłączyć jako osobną warstwę wyświetlanie modyfikacji OSM w sekcji [Skonfiguruj mapę](../map/configure-map-menu.md) w *Menu głównym*. Modyfikacje OSM obejmują następujące elementy:  
 - **Notatki OSM (online)**. Wyświetla publiczne notatki OpenStreetMap utworzone przez użytkowników w celu podkreślenia problemów z mapowaniem lub zgłoszenia prośby o aktualizacje. Notatki są pokazywane jako interaktywne znaczniki, które można przeglądać, otwierać i rozwiązywać przez maperów.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
+![Warstwa edycji OSM](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
 - **Edycje OSM**. Pokazuje Twoje własne lokalne edycje OSM przechowywane na urządzeniu przed przesłaniem ich na serwer OpenStreetMap. Ta warstwa pomaga w przeglądaniu geometrii i atrybutów obiektów, które zostały zmodyfikowane lub dodane.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
+![Warstwa edycji OSM](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
 - **Tagi Fixme**. Podkreśla obiekty oznaczone tagiem fixme=* w OSM. Te elementy zawierają komentarze maperów wskazujące, że informacje są niekompletne, niepewne lub wymagają weryfikacji w terenie.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
+![Warstwa edycji OSM](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
 - **Tagi Note**. Wyświetla obiekty zawierające tagi note=* — komentarze maperów osadzone bezpośrednio w danych OSM. Te tagi zazwyczaj opisują tymczasowe warunki lub dodatkowy kontekst dla przyszłych edycji.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
+![Warstwa edycji OSM](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
 - **Ikony przy niskim powiększeniu**. Włącza uproszczone, ikona-podobne reprezentacje obiektów OSM za pomocą krótkich skrótów pochodzących z ich głównych kluczy tagów. Ich znaczenie jest opisane [tutaj](https://osmand.net/docs/user/map-legend/osmand#icons-for-low-zooms-option-simplified-icons-). Ta funkcja sprawia, że więcej obiektów jest widocznych przy niskim poziomie powiększenia bez przeciążania mapy lub nakładania się ikon.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
+![Warstwa edycji OSM](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
 
 
 ## Tworzenie / Modyfikacja POI {#create--modify-poi}
@@ -163,13 +163,13 @@ Wtyczka do edycji OpenStreetMap umożliwia tworzenie na mapie nowych obiektów z
 
 <TabItem value="android" label="Android">  
 
-![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
+![Dodawanie tagu POI Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![Dodawanie tagu POI Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Add POI tag ios](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
+![Dodawanie tagu POI iOS](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
 
 </TabItem>
 
@@ -205,7 +205,7 @@ Pamiętaj, że dodając nieobsługiwane typy POI, należy upewnić się, że dan
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_bugs"/>*  
 
-![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
+![Otwieranie notatki OSM Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![Otwieranie notatki OSM Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
 
 </TabItem>
 
@@ -213,13 +213,13 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,la
 
 Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,osm_notes_online_layer"/>*  
 
-![Open OSM Note iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
+![Otwieranie notatki OSM iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
 
 </TabItem>
 
 </Tabs>
 
-Aby edytować, komentować lub zamykać notatki OSM, włącz ich wyświetlanie na mapie w menu [Konfiguracja mapy](../map/configure-map-menu.md).
+Aby edytować, komentować lub zamykać notatki OSM, włącz ich wyświetlanie na mapie w menu [Skonfiguruj mapę](../map/configure-map-menu.md).
 
 - Funkcja Notatki OSM pozwala na dodawanie notatek do mapy. W notatkach tych można opisywać błędy lub pisać o brakujących informacjach w danych OpenStreetMap. Ty i inni użytkownicy możecie zostawiać komentarze do swoich notatek.
 - Możesz pomóc innym użytkownikom, sprawdzając ich pytania lub problemy, dodając komentarze, a następnie zamykając rozwiązane notatki.
@@ -244,7 +244,7 @@ Zarejestrowane ślady GPS są przydatne dla:
 - **Nawigacji**. Na podstawie przesłanych danych z plików GPX aplikacje nawigacyjne i specjalne urządzenia mogą obliczać ślady.
 - **Do udostępniania informacji** o zarejestrowanych śladach i trasach na [mapach opartych na OpenStreetMap](https://wiki.openstreetmap.org/wiki/Track_drawing_websites).  
 
-:::info NOTE
+:::info UWAGA
 Twoje ślady zostaną dodane do [śladów OSM](https://www.openstreetmap.org/traces) w ciągu godziny, gdzie będą dostępne do przeglądania, wyszukiwania i używania przez Ciebie i innych.
 :::  
 
@@ -256,13 +256,13 @@ Twoje ślady zostaną dodane do [śladów OSM](https://www.openstreetmap.org/tra
 
 <TabItem value="android" label="Android">
 
-![OpenStretMap editing plugin GPX to OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
+![Wtyczka edycji OpenStreetMap – GPX do OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OpenStretMap editing plugin GPX to OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
+![Wtyczka edycji OpenStreetMap – GPX do OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
 
 </TabItem>
 
@@ -270,7 +270,7 @@ Twoje ślady zostaną dodane do [śladów OSM](https://www.openstreetmap.org/tra
 
 Aby [przesłać ślad GPS](https://wiki.openstreetmap.org/wiki/Upload_GPS_tracks), wykonaj poniższe kroki:  
 
-- Znajdź wymagany ślad w zakładce *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*](../personal/tracks/manage-tracks.md).  
+- Znajdź wymagany ślad w [zakładce *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*](../personal/tracks/manage-tracks.md).  
 - Dotknij *menu z trzema kropkami* obok nazwy śladu i wybierz *Eksportuj*.
 
 **Ustawienia:**
@@ -278,8 +278,8 @@ Aby [przesłać ślad GPS](https://wiki.openstreetmap.org/wiki/Upload_GPS_tracks
 - **<Translate android="true" ids="shared_string_description"/>**. Umożliwia dodanie opisu do śladu. Opis dotyczy wszystkich wybronych śladów. Jeśli nic nie wpiszesz w tym polu, jako opisy zostaną użyte nazwy poszczególnych śladów.  
 - **<Translate android="true" ids="gpx_tags_txt"/>**. Ta pozycja w sekcji ustawień pozwala na dodanie tagów w celu identyfikacji śladu. Domyślnym tagiem jest "osmand". Jeśli ślad został zarejestrowany z określoną aktywnością na podstawie wybranego profilu, ta aktywność jest również automatycznie dodawana jako tag podczas przesyłania. Dla przesyłanych grup śladów każdy ślad otrzymuje swój własny tag aktywności. Dla niektórych profili (np. Transport publiczny) tag aktywności nie jest dodawany. Możesz wprowadzić dodatkowe tagi ręcznie, oddzielone przecinkami.  
 - **<Translate android="true" ids="gpx_visibility_txt"/>**. Widoczność śladu dla użytkowników OSM:  
-      - *Identifiable* oznacza, że ślad będzie publicznie wyświetlany w Twoich punktach śladów GPS i publicznych listach śladów GPS, co oznacza, że inni użytkownicy będą mogli pobrać surowy ślad i powiązać go z Twoją nazwą użytkownika. Publiczne dane punktów śladu ze znacznikami czasu z API GPS przekazywane przez API punktów śladu będą prowadzić do Twojej oryginalnej strony śladu. Ta opcja jest domyślna.
-      - *Trackable* oznacza, że ślad nie jest wyświetlany na publicznych listach, ale przetworzone punkty śladu ze znacznikami czasu (które nie mogą być bezpośrednio z Tobą powiązane) są ładowane z publicznego API GPS.
+      - *Identyfikowalny* oznacza, że ślad będzie publicznie wyświetlany w Twoich punktach śladów GPS i publicznych listach śladów GPS, co oznacza, że inni użytkownicy będą mogli pobrać surowy ślad i powiązać go z Twoją nazwą użytkownika. Publiczne dane punktów śladu ze znacznikami czasu z API GPS przekazywane przez API punktów śladu będą prowadzić do Twojej oryginalnej strony śladu. Ta opcja jest domyślna.
+      - *Z opcją śledzenia* oznacza, że ślad nie jest wyświetlany na publicznych listach, ale przetworzone punkty śladu ze znacznikami czasu (które nie mogą być bezpośrednio z Tobą powiązane) są ładowane z publicznego API GPS.
       {/* *Private* oznacza that the track is not displayed in public lists, but the track points from it in non-chronological order are available through the public GPS API without timestamps. *Public* means that the track is publicly available and displayed in raw form in your GPS tracks, GPS track lists, and timestamped track lists. The data transmitted through the API is not referenced with your track page. Trace point timestamps are unavailable through the public GPS API and track points are not ordered chronologically.*/}
 - **<Translate android="true" ids="login_account"/>** - [Konto OSM](https://www.openstreetmap.org/login).
 

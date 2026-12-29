@@ -1,5 +1,5 @@
 ---
-source-hash: 767578704635d01030c776c1a29804d758e70785b56523fd818befdf7a58df10
+source-hash: 5817f269d9e628fcc7b7d03378650cc9a52f08177b4b21ca5f933a03a0e887bd
 sidebar_position: 5
 ---
 
@@ -30,12 +30,13 @@ Wersje beta iOS (TestFlight) są zazwyczaj udostępniane co tydzień (po demo Te
 
 - **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** jest bezpłatny dla wszystkich użytkowników i oferuje nowe [ustawienia](https://osmand.net/docs/user/navigation/car-play#settings) orientacji mapy i liczby klatek na sekundę, a ekran główny jest dostępny jednym dotknięciem z menu Nawigacja.
 - **[Darmowa wersja](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** zawiera wszystkie mapy jednego regionu.
+- Przeprojektowane **[wyszukiwanie](https://osmand.net/docs/user/search/search-all)** otwiera się jako panel boczny nad mapą, z przyciskami sortowania, obszaru wyszukiwania i typów POI oraz nową kartą **[Przeglądaj](https://osmand.net/docs/user/search/search-history)** z popularnymi miejscami w pobliżu i Twoją historią.
 - Nowe **[formaty współrzędnych](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, w tym systemy EPSG, lokalizator Maidenhead i siatka szwajcarska, z formatem podstawowym i listą preferowanych formatów.
 - Osobne **[układy widżetów](https://osmand.net/docs/user/widgets/configure-screen#single-and-separate-layouts)** dla orientacji pionowej i poziomej, a także **[szerokie lub kompaktowe](https://osmand.net/docs/user/widgets/configure-screen#panels-layout)** panele górne i dolne.
 - Konfigurowalny **[wygląd panelu widżetów](https://osmand.net/docs/user/widgets/configure-screen#widget-panel-appearance)** z rozmiarem widżetów, ikonami oraz kolorami tekstu i tła.
 - Nowe ustawienie **[Utrzymuj ekran włączony](https://osmand.net/docs/user/personal/profiles#appearance)** dla każdego profilu: zgodnie z limitem czasu systemu, włączony tylko podczas nawigacji lub zawsze włączony.
 - Etykiety **[warstwic](https://osmand.net/docs/user/plugins/topography#contour-lines)** mogą być skierowane w górę stoku, jak na papierowych mapach topograficznych.
-- Pełne ustawienia wyglądu przy **[zmianie kilku Ulubionych](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** jednocześnie.
+- Pełne ustawienia wyglądu przy **[zmianie kilku Ulubionych](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** jednocześnie oraz w szybkich akcjach **[Dodaj ulubione i Dodaj punkt trasy](https://osmand.net/docs/user/widgets/quick-action#my-places)**.
 - **[Punkty pośrednie](https://osmand.net/docs/user/navigation/setup/route-details#turn-by-turn-information)** pojawiają się w szczegółach trasy z numerem, nazwą oraz odległością i czasem od startu.
 
 ## Poprawki błędów {#bug-fixes}

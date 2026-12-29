@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title:  Widżety informacyjne
 ---
@@ -709,12 +709,12 @@ Jest to widżet wtyczki Mapillary, który zapewnia szybki dostęp do aplikacji M
 <InfoAndroidOnly />
 
 :::note
-Aby dodać widżety notatek audio/wideo do ekranu mapy, włącz wtyczkę OsmAnd [Notatki audio/wideo](../plugins/audio-video-notes.md).
+Aby dodać widżety notatek audio/wideo do ekranu mapy, włącz [wtyczkę Media](../plugins/audio-video-notes.md) OsmAnd.
 :::
 
 ![Widżet notatek audio/wideo](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-Są to widżety wtyczki Notatki audio/wideo, które zapewniają szybki dostęp do rozpoczynania/zatrzymywania nagrywania notatek audio, wideo lub zdjęć.  
+Są to widżety wtyczki Media, które zapewniają szybki dostęp do rozpoczynania/zatrzymywania nagrywania notatek audio, wideo lub zdjęć.  
 
 Możesz skonfigurować, która akcja jest domyślnie wybrana:
 

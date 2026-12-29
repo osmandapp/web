@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title:  Astronomia
 unlistead: true
@@ -329,7 +329,7 @@ Ta sekcja kontroluje główne tryby wyświetlania Mapy gwiazdowej.
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Przełącza między widokiem ścieżki niebieskiej (2D), który pokazuje niebo jako projekcję kopuły z ścieżkami obiektów, a widokiem nieba w stylu globusa (3D) reprezentującym sferę niebieską.
 - **<Translate android="true" ids="shared_string_map"/>**. Włącza dodatkowy widok mapy Ziemi wyświetlany poniżej Mapy gwiazdowej, pomagając powiązać obiekty niebieskie z twoimi rzeczywistymi otoczeniami geograficznymi.
-- **<Translate android="true" ids="red_filter"/>**. Nakłada czerwony filtr koloru na cały ekran, aby zmniejszyć zanieczyszczenie światłem i zachować widzenie nocne podczas obserwacji ciemnego nieba.
+- **<Translate android="true" ids="red_filter"/>**. Nakłada czerwony filtr koloru na cały ekran, aby zmniejszyć zanieczyszczenie światłem i zachować widzenie nocne podczas obserwacji ciemnego nieba. Na Androidzie pasek stanu i pasek nawigacyjny są ukryte, gdy filtr jest włączony, z wyjątkiem wyszukiwania. Przesuń palcem od krawędzi ekranu, aby wyświetlić je na chwilę.
 
 ### Widoczne obiekty {#visible-objects}
 
@@ -422,7 +422,7 @@ All astronomical data appears as map overlays, visible at zoom scales 5-15. Laye
 
 </Tabs>
 
-Funkcja **Wyszukiwania** (**Odkrywaj** na iOS) w wtyczce Astronomia pozwala na znajdowanie obiektów niebieskich, eksplorowanie kategorii nieba oraz dostęp do danych obserwacyjnych. Aby otworzyć Wyszukiwanie, dotknij przycisku Wyszukiwania na Mapie gwiazdowej. Otwiera to ekran Wyszukiwania, który oferuje kilka sekcji do odkrywania i organizowania obiektów niebieskich. Ekran Wyszukiwania zawiera następujące sekcje:
+Funkcja **Wyszukiwania** (**Przeglądaj** na iOS) w wtyczce Astronomia pozwala na znajdowanie obiektów niebieskich, eksplorowanie kategorii nieba oraz dostęp do danych obserwacyjnych. Aby otworzyć Wyszukiwanie, dotknij przycisku Wyszukiwania na Mapie gwiazdowej. Otwiera to ekran Wyszukiwania, który oferuje kilka sekcji do odkrywania i organizowania obiektów niebieskich. Ekran Wyszukiwania zawiera następujące sekcje:
 
 **1. Obserwuj teraz**
 

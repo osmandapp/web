@@ -55,8 +55,8 @@ Wykonaj ten krok na **urządzeniu, na którym dokonałeś zakupu** (Android lub 
 
 ### Aktywuj na innym urządzeniu lub platformie {#activate-on-another-device-or-platform}
 
-![Maps+ cross](@site/static/img/purchases/cross_purchase.png)
-![Maps+ cross](@site/static/img/purchases/cross_purchase_1.png)
+![Maps+ na różnych platformach](@site/static/img/purchases/cross_purchase.png)
+![Maps+ na różnych platformach](@site/static/img/purchases/cross_purchase_1.png)
 
 1. Przejdź do swojego konta [OsmAnd Cloud](../personal/osmand-cloud.md#login):  
    *Menu → Ustawienia → OsmAnd Cloud →* ***Zaloguj się na to samo konto***

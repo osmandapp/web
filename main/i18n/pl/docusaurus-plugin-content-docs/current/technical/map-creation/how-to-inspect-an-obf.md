@@ -15,7 +15,7 @@ Przykład i instrukcja krok po kroku dla użytkowników systemu Windows:
 - przejdź do folderu, w którym rozpakowałeś Osmand-Mapcreator za pomocą polecenia cd i nazwy folderu
 - wpisz `dir`, aby sprawdzić, czy jesteś w odpowiednim folderze z plikiem inspector.bat
 - wpisz `inspector -h`, aby zobaczyć tekst pomocy
-- wpisz `inspector -vaddress nazwa_twojej_mapy.obf \>output.csv`
+- wpisz `inspector -vaddress name_of_your_map.obf \>output.csv`
 - jeśli otrzymasz błąd konsoli Java dotyczący braku pamięci lub podobny, edytuj plik inspector.bat, zwiększając liczbę przy parametrze -Xmx512M (lub podobnym) krok po kroku do wyższej wartości
 - spróbuj załadować ten (ewentualnie bardzo duży) plik tekstowy CSV do dowolnego edytora lub programu, który może ładować bardzo duże pliki, takiego jak Notepad++... lub spróbuj zaimportować go do dowolnego programu arkusza kalkulacyjnego, takiego jak Excel lub LibreOffice Calc (wybierz TAB jako separator pól)
 - użyj dowolnej funkcji wyszukiwania, aby znaleźć nazwy miejsc lub nazwy ulic

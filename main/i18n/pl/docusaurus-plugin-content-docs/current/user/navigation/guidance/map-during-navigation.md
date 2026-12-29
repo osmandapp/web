@@ -64,7 +64,7 @@ Ustawienie *Pokaż na trasie* pozwala skonfigurować dodatkowe parametry trasy i
 - W przypadku ustawienia *Pokaż na trasie* zaleca się używanie [komunikatów głosowych](../guidance/voice-navigation.md) do nawigacji.
 - *POI, Ulubione i Ostrzeżenia drogowe* nie są wyświetlane na liście dla już przebytej trasy.
 
-:::info note
+:::info Uwaga
 Opcja **Pokaż na trasie** wpływa tylko na listy POI i Moich ulubionych, nie na samą mapę. Ikony POI i Ulubionych są wyświetlane wszędzie na mapie niezależnie od ich odległości od trasy.
 :::
 
@@ -100,7 +100,7 @@ Podczas tworzenia trasy można ustawić typy punktów, które mają być wyświe
 
 Ustawienia POI w [*<Translate android="true" ids="shared_string_menu,configure_map,shared_string_shows,layer_poi"/>*](../../map/point-layers-on-map.md#points-of-interest-pois) są powiązane z ustawieniem **Pokaż na trasie**. 
 
-Gdy określisz wyświetlanie określonych POI w menu *Konfiguruj mapę*, wszystkie z nich są wyświetlane na pobranych mapach, niezależnie od tego, czy wybrano kategorie, czy też, jeśli nie ma znaczenia, która kategoria, wybrano pobliskie POI.  
+Gdy określisz wyświetlanie określonych POI w menu *Skonfiguruj mapę*, wszystkie z nich są wyświetlane na pobranych mapach, niezależnie od tego, czy wybrano kategorie, czy też, jeśli nie ma znaczenia, która kategoria, wybrano pobliskie POI.  
 
 - Liczba i identyfikacja POI jest *zależna od skali*.
 
@@ -160,7 +160,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_settin
 
 ## Wygląd linii trasy {#route-line-appearance}
 
-:::info Pro feature
+:::info Funkcja Pro
 Dostosowanie linii trasy to płatna funkcja [**OsmAnd Pro**](../../purchases/index.md) <ProFeature />.
 :::
 

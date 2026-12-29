@@ -18,8 +18,8 @@ Dziękujemy za pomoc!
 
 #### P1: Które ciągi znaków powinienem przetłumaczyć? {#q1-which-strings-should-i-translate}
 Narzędzie Weblate jest intuicyjne. Tylko jeśli spróbujesz edytować pliki bezpośrednio:
-* W `strings.xml` ciągi znaków wyglądają tak: `<string name="shared_string_save_as_gpx">Zapisz jako ślad GPX</string>`. Przetłumacz tylko część `Zapisz trasę jako ślad GPX`.
-* W `swing_messages.properties` ciągi znaków wyglądają tak: `IndexCreator.INDEX_CITIES=Indeksowanie miast...`. Przetłumacz tylko prawą część `Indeksowanie miast...`.
+* W `strings.xml` ciągi znaków wyglądają tak: `<string name="shared_string_save_as_gpx">Save as GPX track</string>`. Przetłumacz tylko część `Save route as GPX track`.
+* W `swing_messages.properties` ciągi znaków wyglądają tak: `IndexCreator.INDEX_CITIES=Indexing cities...`. Przetłumacz tylko prawą część `Indexing cities...`.
 
 #### P2: Nie chcę tworzyć w Weblate ani github, czy mogę po prostu wysłać Wam plik? {#q2-i-dont-want-to-create-in-weblate-or-github-can-i-simply-post-you-the-file}
 Tak, możesz wysłać plik e-mailem, ale spróbuj preferowanych sposobów, to proste.

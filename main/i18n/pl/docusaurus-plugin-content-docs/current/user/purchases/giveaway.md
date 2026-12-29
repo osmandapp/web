@@ -1,7 +1,7 @@
 ---
 source-hash: 3dec85df69c420226b8c54879684140abadd0d8245c7f1124584d502de7a8674
 sidebar_position: 5
-title: Giveaway
+title: Konkurs
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

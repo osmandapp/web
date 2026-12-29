@@ -26,7 +26,7 @@ Użyj **Nawigacji na stronie internetowej**, aby utworzyć trasę na mapie i pod
 
 W stanie pustym Nawigacja prosi o dodanie punktów trasy: *Kliknij na mapie, aby ustawić punkty Startu i Celu*.
 
-Punkty trasy można podać z panelu Trasy. Gdy wybierzesz **Ustaw punkt startowy** lub **Ustaw cel**, pole pokazuje sugestie, takie jak *Aktualna lokalizacja* i wcześniej używane punkty z historii. Możesz usunąć zapisane sugestie za pomocą *Wyczyść historię*.
+Punkty trasy można podać z panelu Trasa. Gdy wybierzesz **Ustaw punkt startowy** lub **Ustaw cel**, pole pokazuje sugestie, takie jak *Aktualna lokalizacja* i wcześniej używane punkty z historii. Możesz usunąć zapisane sugestie za pomocą *Wyczyść historię*.
 
 Możesz również wprowadzić współrzędne bezpośrednio w polach punktów trasy, używając formatu szerokość geograficzna, długość geograficzna (na przykład, 48.23737, 24.40830). Inne formaty współrzędnych lub udostępnione linki mogą nie zawsze być rozpoznawane. Jeśli lokalizacja nie zostanie poprawnie sparsowana, spróbuj przekonwertować ją na lat,lon lub znajdź miejsce za pomocą wyszukiwania.
 
@@ -45,9 +45,9 @@ Zamień Start i Cel — zamienia Start i Cel, zachowując punkty pośrednie bez 
 
 ## Profil routingu {#routing-profile}
 
-Na górze panelu Trasy możesz wybrać profil routingu dla swojej trasy. Zestaw powszechnie używanych profili jest pokazany jako cztery ikony. Aby uzyskać dostęp do więcej opcji, otwórz menu z trzema kropkami obok ikon profili. Rozwija pełną listę dostępnych profili.
+Na górze panelu Trasa możesz wybrać profil routingu dla swojej trasy. Zestaw powszechnie używanych profili jest pokazany jako cztery ikony. Aby uzyskać dostęp do więcej opcji, otwórz menu z trzema kropkami obok ikon profili. Rozwija pełną listę dostępnych profili.
 
-Profile routingu w Planerze internetowym używają tych samych zasad i ustawień routingu co aplikacja mobilna OsmAnd. Szczegóły na temat sposobu obliczania tras i działania parametrów routingu znajdziesz w [OsmAnd Routing](https://osmand.net/docs/user/navigation/routing/osmand-routing).
+Profile routingu w Planerze internetowym używają tych samych zasad i ustawień routingu co aplikacja mobilna OsmAnd. Szczegóły na temat sposobu obliczania tras i działania parametrów routingu znajdziesz w artykule [Wyznaczanie tras w OsmAnd](https://osmand.net/docs/user/navigation/routing/osmand-routing).
 
 Gdy przełączysz profil, Nawigacja aktualizuje trasę, aby dopasować ją do wybranego trybu podróży.
 
@@ -56,11 +56,11 @@ Gdy przełączysz profil, Nawigacja aktualizuje trasę, aby dopasować ją do wy
 
 ## Ustawienia nawigacji {#navigation-settings}
 
-Aby dostosować sposób obliczania tras, otwórz Ustawienia za pomocą ikony koła zębatego w panelu Trasy (ustawienia nawigacji w aplikacji mobilnej OsmAnd znajdziesz [tutaj](https://osmand.net/docs/user/navigation/guidance/navigation-settings)). Ustawienia są pogrupowane w sekcje, które możesz rozwijać/zmniejszać. Zestaw sekcji i opcji zależy od wybranego profilu routingu, więc zobaczysz różne parametry dla różnych trybów podróży.
+Aby dostosować sposób obliczania tras, otwórz Ustawienia za pomocą ikony koła zębatego w panelu Trasa (ustawienia nawigacji w aplikacji mobilnej OsmAnd znajdziesz [tutaj](https://osmand.net/docs/user/navigation/guidance/navigation-settings)). Ustawienia są pogrupowane w sekcje, które możesz rozwijać/zmniejszać. Zestaw sekcji i opcji zależy od wybranego profilu routingu, więc zobaczysz różne parametry dla różnych trybów podróży.
 
 Typowe sekcje obejmują:
 
-- **Ogólne** — opcje specyficzne dla profilu (na przykład, w profilu samochodowym możesz zobaczyć przełączniki takie jak *Sposób oszczędny paliwa* i *Dostawa towarów*).
+- **Ogólne** — opcje specyficzne dla profilu (na przykład, w profilu samochodowym możesz zobaczyć przełączniki takie jak *Ekonomiczna trasa* i *Dostawa towarów*).
 - **Zezwól** — opcje, które zezwalają na określone typy dróg lub ścieżek podczas routingu.
 - **Unikaj** — opcje, które wykluczają określone typy dróg lub sytuacje z trasy (na przykład, unikanie dróg płatnych, promów, autostrad, tuneli itp.).
 - **[Parametry pojazdu](../navigation/guidance/vehicle-parameters.md)** — dostępne dla profili opartych na pojazdach. Umożliwia określenie ograniczeń pojazdu (takich jak wymiary/waga), co może wpływać na routing na ograniczonych drogach.
@@ -70,11 +70,11 @@ Typowe sekcje obejmują:
 
 ## Dołączanie śladu {#attaching-track}
 
-Blok **[Dołącz do dróg](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)** umożliwia użycie istniejącego śladu GPX jako podstawy do nawigacji. OsmAnd Web dopasowuje ślad do pobliskich dróg, aby zapewnić wskazówki skręt po skręcie.
+Blok **[Dopasuj do dróg](https://osmand.net/docs/user/navigation/setup/gpx-navigation?_highlight=attach&_highlight=roads#attach-to-the-roads)** umożliwia użycie istniejącego śladu GPX jako podstawy do nawigacji. OsmAnd Web dopasowuje ślad do pobliskich dróg, aby zapewnić wskazówki skręt po skręcie.
 
 Gdy klikniesz Wybierz ślad, przeglądarka otwiera selektor plików, w którym możesz wybrać plik .gpx z komputera. Po wybraniu śladu:
 - Ślad jest wyświetlany na mapie i używany do obliczania trasy.
-- Podsumowanie trasy (odległość i czas) jest pokazane w panelu Trasy.
+- Podsumowanie trasy (odległość i czas) jest pokazane w panelu Trasa.
 - Wybrany plik pojawia się pod Wybrany ślad (z nazwą pliku śladu).
 - Możesz usunąć dołączony ślad za pomocą przycisku minus (–) obok Wybranego śladu.
 
@@ -92,7 +92,7 @@ Przegląd podsumowuje trasę i dane wysokościowe:
 - **Wysokość (min/śred/max)** — statystyki wysokości dla trasy.
 - **Wysokość (Satelita)** — przelicza dane wysokościowe śladu za pomocą danych terenu (DEM) i aktualizuje wykres wysokości.
 
-Poniżej podsumowania wykres wysokości pomaga zbadać profil trasy. Możesz przełączać Wysokość i Spadki oraz używać suwaka pod wykresem, aby skupić się na określonej części trasy.
+Poniżej podsumowania wykres wysokości pomaga zbadać profil trasy. Możesz przełączać Wysokość i Nachylenie oraz używać suwaka pod wykresem, aby skupić się na określonej części trasy.
 
 Użyj Skrętów do wskazówek skręt po skręcie. Trasa jest również oznaczona pomarańczowymi okręgami wzdłuż linii. Kliknij okrąg, aby otworzyć wyskakujące okienko z odpowiednią instrukcją nawigacyjną. Wyskakujące okienko może również zawierać:
 - Unikaj — unika tego konkretnego odcinka.
@@ -101,7 +101,7 @@ Użyj Skrętów do wskazówek skręt po skręcie. Trasa jest również oznaczona
 Możesz dostosować trasę bezpośrednio na mapie, przeciągając znaczniki trasy w inne miejsce. Gdy klikniesz i przeciągniesz znacznik na inną drogę (lub w pobliskie miejsce) i puścisz:
 - OsmAnd Web przelicza trasę, aby przechodziła przez nową pozycję.
 - Przeniesiony znacznik jest konwertowany na nowy punkt pośredni.
-- Nowy punkt pośredni pojawia się w panelu Trasy jako dodatkowy punkt wstawiony powyżej Celu, a podsumowanie trasy jest odpowiednio aktualizowane.
+- Nowy punkt pośredni pojawia się w panelu Trasa jako dodatkowy punkt wstawiony powyżej Celu, a podsumowanie trasy jest odpowiednio aktualizowane.
 - Możesz zarządzać dodanym punktem pośrednim w taki sam sposób jak innymi [punktami pośrednimi](#manage-route-points).
 
 ![Nawigacja w sieci](@site/static/img/web/navigation_on_map.png)
@@ -118,7 +118,7 @@ Czym się różnią:
 - Pełne dane śladu mogą zawierać informacje o trasie/nawigacji oprócz geometrii śladu (przydatne, jeśli chcesz zachować instrukcje nawigacyjne lub ponownie edytować trasę w OsmAnd).
 - Uproszczony ślad eksportuje czystszy GPX przeznaczony dla innych aplikacji, usuwając dane o trasie/nawigacji i pozostawiając tylko kształt śladu. Punkty trasy są zachowywane podczas eksportu uproszczonego śladu.
 
-Możesz zapisać trasę jako ślad za pomocą *Zapisz w chmurze / Prześlij do OsmAnd Cloud*. Otwiera to okno dialogowe, w którym możesz potwierdzić zapisanie w śladach chmurowych, edytować Nazwę, opcjonalnie wybrać Folder, a następnie Zapisz lub Anuluj. Jeśli nie jesteś zalogowany, *Zapisz w chmurze / Prześlij do OsmAnd Cloud* otwiera stronę Cennik.
+Możesz zapisać trasę jako ślad za pomocą *Zapisz w chmurze / Zapisz w OsmAnd Cloud*. Otwiera to okno dialogowe, w którym możesz potwierdzić zapisanie w śladach chmurowych, edytować Nazwę, opcjonalnie wybrać Folder, a następnie Zapisz lub Anuluj. Jeśli nie jesteś zalogowany, *Zapisz w chmurze / Zapisz w OsmAnd Cloud* otwiera stronę Cennik.
 
 ![Nawigacja w sieci](@site/static/img/web/download_options.png)
 
@@ -126,7 +126,7 @@ Możesz zapisać trasę jako ślad za pomocą *Zapisz w chmurze / Prześlij do O
 
 Aby udostępnić trasę, skopiuj URL. Przykład: [https://osmand.net/map/?start=43.792163,11.215324&finish=43.852850,11.121941&via=43.812605,11.134644&type=osmand&profile=bicycle#13/43.8200/11.1352](https://osmand.net/map/?start=43.792163,11.215324&finish=43.852850,11.121941&via=43.812605,11.134644&type=osmand&profile=bicycle#13/43.8200/11.1352)
 
-Po otwarciu udostępnionego linku trasa jest przywracana na mapie. Jeśli to konieczne, możesz ręcznie zmienić [profil routingu](#routing-profile) w panelu Trasy.
+Po otwarciu udostępnionego linku trasa jest przywracana na mapie. Jeśli to konieczne, możesz ręcznie zmienić [profil routingu](#routing-profile) w panelu Trasa.
 
 
 ## Powiązane artykuły {#related-articles}

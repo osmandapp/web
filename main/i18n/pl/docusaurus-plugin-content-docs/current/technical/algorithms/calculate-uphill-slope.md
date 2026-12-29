@@ -29,7 +29,7 @@ Niektóre ślady zawierają dużo zaszumionych danych, które należy najpierw p
 ### Filtr nachylenia 70% {#filter-70-slope}
 
 Filtrowanie opiera się na znajdowaniu **punktów ekstremalnych**, które są znacznie wyższe lub niższe niż 1 sąsiedni punkt po lewej i 1 sąsiedni punkt po prawej na wykresie. 
-Te **punkty ekstremalne** są wykluczane z dalszych obliczeń. ```Próg``` to [nachylenie 70%](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationApproximator.java#L11) -  [kod](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationApproximator.java#L72).
+Te **punkty ekstremalne** są wykluczane z dalszych obliczeń. ```threshold``` to [nachylenie 70%](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationApproximator.java#L11) -  [kod](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationApproximator.java#L72).
 
 **Przykład 1**. (wszystkie punkty rozłożone co 10m), wysokość - [5, 3, 10, 3, 5]. 10 to punkt ekstremalny: ponieważ 10 > 3 (nachylenie 70%).
 
@@ -50,7 +50,7 @@ Punkty reprezentujące lokalne wzniesienia ```/\``` są filtrowane, co prowadzi 
 
 Do znajdowania ekstremów używany jest algorytm [Rames-Dougals-Peucker](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm). Nie jest on absolutnie dobry do znajdowania dokładnie ekstremów na losowym wykresie, ale w obliczeniach wysokości pozwala uniknąć wielu losowych małych szczytów, które mogą pojawić się podczas jednego długiego podjazdu i kilku niezauważalnie krótkich zjazdów pomiędzy nimi.
 
-Głównym celem algorytmu jest znalezienie minimalnej liczby prostych linii, które mogłyby reprezentować wykres wysokości. ```Próg``` wynosi **[7 metrów](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationDiffsCalculator.java#L13)**. Tak więc wszystkie szczyty o różnicy większej niż 7 metrów zostaną wykryte na płaskich powierzchniach i nie zostaną wykryte, jeśli są mniejsze.
+Głównym celem algorytmu jest znalezienie minimalnej liczby prostych linii, które mogłyby reprezentować wykres wysokości. ```threshold``` wynosi **[7 metrów](https://github.com/osmandapp/OsmAnd/blob/master/OsmAnd-java/src/main/java/net/osmand/gpx/ElevationDiffsCalculator.java#L13)**. Tak więc wszystkie szczyty o różnicy większej niż 7 metrów zostaną wykryte na płaskich powierzchniach i nie zostaną wykryte, jeśli są mniejsze.
 
 Ekstrema są wyświetlane na wykresie jako niebieskie kropki z włączoną wtyczką deweloperską OsmAnd.
 
@@ -63,8 +63,8 @@ Ekstrema są wyświetlane na wykresie jako niebieskie kropki z włączoną wtycz
 
 Na przykład, jeśli masz prosty ślad, który idzie w górę i w dół, masz tylko 1 maksimum na swojej ścieżce, więc
   ``` 
-  Różnica wysokości początkowej = <wysokość początkowa> - <wysokość ekstremum>    : 
-  Różnica wysokości końcowej = <wysokość ekstremum> - <wysokość końcowa>      : jeśli dodatnia - **podjazd**, jeśli ujemna - **zjazd**
+  Start ele diff = <start elevation> - <Extremum elevation>    : 
+  End   ele diff = <Extremum elevation> - <end elevation>      : if positive - **uphill**, if negative - **downhill**
   ```
 
 1. Jeśli *Różnica wysokości początkowej* > 0

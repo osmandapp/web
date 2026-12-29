@@ -1,5 +1,5 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
 title:  Wygląd trasy
 ---
@@ -18,19 +18,19 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Przegląd {#overview}
 
-Funkcja **Wygląd trasy** pozwala użytkownikom dostosować sposób wyświetlania tras na mapie. Obejmuje to dostosowanie koloru, szerokości, wskaźników kierunku i innych elementów wizualnych. Dostosowanie wyglądu trasy pomaga rozróżnić wiele tras, wyróżnić określone trasy i poprawić czytelność mapy.
+Funkcja **Wygląd trasy** pozwala użytkownikom dostosować sposób wyświetlania tras na mapie. Obejmuje to dostosowanie koloru, szerokości, stylu linii (tylko Android), wskaźników kierunku i innych elementów wizualnych. Dostosowanie wyglądu trasy pomaga rozróżnić wiele tras, wyróżnić określone trasy i poprawić czytelność mapy.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-![Track Appearance overview Android](@site/static/img/map/track-appear-and-1.png)  ![Track menu Appearance Android](@site/static/img/map/track_appearence_1_andr.png)  
+![Przegląd wyglądu trasy Android](@site/static/img/map/track-appear-and-1.png)  ![Menu śladu Wygląd Android](@site/static/img/map/track_appearence_1_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance iOS](@site/static/img/map/track_appearence_1_ios.png) ![Track menu Appearance iOS](@site/static/img/map/track_appearence_2_ios.png)  
+![Menu śladu Wygląd iOS](@site/static/img/map/track_appearence_1_ios.png) ![Menu śladu Wygląd iOS](@site/static/img/map/track_appearence_2_ios.png)  
 
 </TabItem>
 
@@ -44,18 +44,18 @@ Możesz modyfikować wygląd trasy, korzystając z jednej z następujących meto
 - **Z Moich miejsc**. Otwórz *Menu → Moje miejsca → Trasy*, wybierz trasę, dotknij *ikony Wygląd* w [menu kontekstowym trasy](../../map/tracks/track-context-menu.md#overview).
 - **Z mapy**. Dotknij trasy bezpośrednio na mapie, a następnie dotknij *ikony Wygląd* w sekcji *Przegląd*.
 - **Z nagrywania trasy**. Zmodyfikuj wygląd aktualnie nagrywanej trasy za pomocą [menu kontekstowego nagrywania trasy](../../plugins/trip-recording.md#current-track-recording).  
-- **Z menu Konfiguruj mapę**. Przejdź do *<Translate android="true" ids="shared_string_menu,configure_map,show_gpx"/> →* **&#8942;** *→ <Translate android="true" ids="change_appearance"/>* dla wyświetlanych tras.
+- **Z menu Skonfiguruj mapę**. Przejdź do *<Translate android="true" ids="shared_string_menu,configure_map,show_gpx"/> →* **&#8942;** *→ <Translate android="true" ids="change_appearance"/>* dla wyświetlanych tras.
 
 
 ## Ustawienia wyglądu trasy {#track-appearance-settings}
 
 ### Kolor {#color}
 
-:::tip purchases
+:::tip Zakupy
 Z niektórych ustawień można korzystać tylko z *OsmAnd Pro*. <a href="https://osmand.net/docs/user/purchases/android#free-and-paid-features">Android</a> i <a href="https://osmand.net/docs/user/purchases/ios#free-and-paid-features">iOS</a> Darmowe i płatne funkcje.
 :::
 
-![Appearance](@site/static/img/map/appearance_color_andr.png) ![Coloring Context Menu IOS](@site/static/img/map/colorisation_ios.png)
+![Wygląd](@site/static/img/map/appearance_color_andr.png) ![Menu kontekstowe kolorowania iOS](@site/static/img/map/colorisation_ios.png)
 
 Możesz ustawić kolor trasy ręcznie lub użyć **wizualizacji danych opartej na kolorach** (np. prędkość, wysokość, nachylenie). Jeśli w trasie brakuje pewnych danych, OsmAnd wyświetla brakujące odcinki na szaro.
 
@@ -77,13 +77,13 @@ Więcej szczegółów na temat dostosowywania wyglądu linii trasy można znale�
 
 <TabItem value="android" label="Android"> 
 
-![Color Palettes Editor](@site/static/img/map/gradient_palettes_1.png) ![Color Palettes Editor ](@site/static/img/map/gradient_palettes_2.png) 
+![Edytor palety kolorów](@site/static/img/map/gradient_palettes_1.png) ![Edytor palety kolorów ](@site/static/img/map/gradient_palettes_2.png) 
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Color Palettes Editor](@site/static/img/map/gradient_palettes_1_ios.png) ![Color Palettes Editor ](@site/static/img/map/gradient_palettes_2_ios.png)  
+![Edytor palety kolorów](@site/static/img/map/gradient_palettes_1_ios.png) ![Edytor palety kolorów ](@site/static/img/map/gradient_palettes_2_ios.png)  
 
 </TabItem>
 
@@ -101,7 +101,7 @@ Dotknij przycisku + na ekranie Wszystkie kolory. Dostępne są dwa typy palet:
 - **<Translate android="true" ids="gradient_range_type_relative"/>** — kolory skalują się automatycznie na podstawie minimalnych, średnich i maksymalnych wartości trasy.
 - **<Translate android="true" ids="gradient_range_type_fixed"/>** — kolory są przypisywane do konkretnych wartości bezwzględnych (na przykład 50 km/h). Wartości można edytować ręcznie. Jednostki podążają za [ustawieniami systemowymi](../../personal/profiles.md#units--formats). Skala kolorów nie skaluje się automatycznie po zastosowaniu do różnych tras.
 
-:::info Pro feature
+:::info Funkcja Pro
 Tworzenie niestandardowych palet to płatna [funkcja **OsmAnd Pro**](../../purchases/index.md) <ProFeature />.
 :::
 
@@ -121,7 +121,7 @@ Użyj ikony cofnij w pasku aplikacji, aby cofnąć ostatnią czynność. Dotknij
 
 ### Szerokość {#width}
 
-![Track menu Appearance Track Thickness Android](@site/static/img/map/track_appearance_menu_track_thickness_android.png)   ![Track Appearance](@site/static/img/map/track_appearance_width_andr.png)  
+![Menu śladu Wygląd, grubość śladu Android](@site/static/img/map/track_appearance_menu_track_thickness_android.png)   ![Wygląd trasy](@site/static/img/map/track_appearance_width_andr.png)  
 
 Możesz dostosować wygląd trasy w kilku menu aplikacji:
 
@@ -138,18 +138,37 @@ Dostosuj szerokość trasy, aby poprawić jej widoczność na mapie.
 - **Szerokość oparta na profilu**: Można ustawić w *Ustawienia nawigacji → [Dostosuj linię trasy](../../navigation/guidance/navigation-settings.md#customize-route-line)*.
 
 
+### Styl linii {#line-style}
+
+<InfoAndroidOnly />
+
+![Wygląd trasy, styl linii Android](@site/static/img/map/line_style_map.webp) ![Wygląd trasy, styl linii Android](@site/static/img/map/line_style_andr.webp)  
+
+Styl linii określa sposób rysowania linii śladu na mapie.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — linia ciągła. Używana domyślnie.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — linia złożona z kresek.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — linia złożona z kropek.
+
+Długość kresek i kropek dostosowuje się do wybranej szerokości śladu. Wybrany styl linii jest zapisywany w pliku GPX, więc ślad zachowuje go po udostępnieniu lub zaimportowaniu.
+
+*<Translate android="true" ids="gpx_line_style"/>* jest dostępny także podczas [zmiany wyglądu wielu śladów](#change-appearance-for-multiple-tracks) oraz w opcji *<Translate android="true" ids="default_appearance"/>* folderu.
+
+**Uwaga:** *<Translate android="true" ids="gpx_line_style_dashed"/>* i *<Translate android="true" ids="gpx_line_style_dotted"/>* są dostępne tylko dla śladu o jednolitym kolorze i bez wizualizacji [Trasy 3D](#3d-track). Gdy ślad jest kolorowany na podstawie danych (na przykład prędkości, wysokości lub nachylenia) albo włączona jest Trasa 3D, ślad jest rysowany linią ciągłą. Po powrocie do jednolitego koloru lub wyłączeniu Trasy 3D wybrany styl linii jest ponownie stosowany. Gdy zastosowany jest styl *<Translate android="true" ids="gpx_line_style_dashed"/>* lub *<Translate android="true" ids="gpx_line_style_dotted"/>*, na liście *Kolor* dostępne są tylko jednolite kolory.
+
+
 ### Podział interwału {#split-interval}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Track menu Appearance Split interval Android](@site/static/img/map/split_interval_android.png)  ![Split interval Android](@site/static/img/map/split_interval_2_android.png)
+![Menu śladu Wygląd, podział interwału Android](@site/static/img/map/split_interval_android.png)  ![Podział interwału Android](@site/static/img/map/split_interval_2_android.png)
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance Split interval](@site/static/img/map/track_appearance_menu_split_interval_android.png)  ![Split interval](@site/static/img/map/track_appearance_menu_split_interval_ios.png)
+![Menu śladu Wygląd, podział interwału](@site/static/img/map/track_appearance_menu_split_interval_android.png)  ![Podział interwału](@site/static/img/map/track_appearance_menu_split_interval_ios.png)
 
 </TabItem>
 
@@ -160,13 +179,13 @@ Wybierz, czy interwał na trasie ma być dzielony **według odległości**, **cz
 
 ### Strzałki kierunku {#direction-arrows}
 
-![Track menu Appearance direction arrows Android](@site/static/img/map/track_appearance_menu_direction_arrows_android.png)  
+![Menu śladu Wygląd, strzałki kierunku Android](@site/static/img/map/track_appearance_menu_direction_arrows_android.png)  
 
 Dodaje **znaczniki w postaci strzałek** wzdłuż trasy, aby wskazać kierunek ruchu.
 
 ### Ikony startu i mety {#start-and-finish-icons}
 
-![Track menu Appearance start and finish icons Android](@site/static/img/map/track_appearance_menu_sf_icons_android.png)  
+![Menu śladu Wygląd, ikony startu i mety Android](@site/static/img/map/track_appearance_menu_sf_icons_android.png)  
 
 Pozwala wybrać, czy mają być wyświetlane **ikony startu i mety** dla segmentów trasy. W przypadku tras z dużą liczbą segmentów ikony te mogą być automatycznie wyłączone w celu poprawy wydajności renderowania mapy. W takim przypadku możesz włączyć je ręcznie, jeśli jest to potrzebne.
 
@@ -181,7 +200,7 @@ Przywraca wszystkie **ustawienia wyglądu trasy** do ich wartości domyślnych.
 
 ## Trasa 3D {#3d-track}
 
-:::tip Purchase
+:::tip Zakup
 Wizualizacja trasy 3D to [płatna funkcja](../../purchases/index.md).  
 :::
 
@@ -189,13 +208,13 @@ Wizualizacja trasy 3D to [płatna funkcja](../../purchases/index.md).
 
 <TabItem value="android" label="Android">
 
-![Track menu Appearance 3D visualisation](@site/static/img/map/3d_track_appearance_android.png)
+![Menu śladu Wygląd, wizualizacja 3D](@site/static/img/map/3d_track_appearance_android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Track menu Appearance 3D visualisation](@site/static/img/map/3d_track_appearance_ios.png)
+![Menu śladu Wygląd, wizualizacja 3D](@site/static/img/map/3d_track_appearance_ios.png)
 
 </TabItem>
 
@@ -252,13 +271,13 @@ Funkcja trasy 3D jest bardzo przydatna w takich aktywnościach jak paralotniarst
 
 <TabItem value="android" label="Android">
 
-![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Appearance Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Wygląd Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Wygląd Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Change Appearance](@site/static/img/map/tracks_change_appear_3_ios_new.png)  ![Change Appearance](@site/static/img/map/tracks_change_appear_default.png)
+![Zmiana wyglądu](@site/static/img/map/tracks_change_appear_3_ios_new.png)  ![Zmiana wyglądu](@site/static/img/map/tracks_change_appear_default.png)
 
 </TabItem>
 
@@ -286,6 +305,9 @@ Opcje masowego dostosowywania wyglądu:
 - **Kolor** – Zastosuj ręczne lub oparte na danych [kolorowanie](#color).
 
 - **Szerokość** – Dostosuj [szerokość linii trasy](#width) za pomocą ustawień predefiniowanych lub ręcznie.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – Ustaw [styl linii](#line-style) śladu (tylko Android).  
+    Stany: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Podział interwału** – [Ustaw interwał](#split-interval) dla znaczników odległości / czasu.  
     Stany: *Bez zmian*, &nbsp;*Oryginalny*, &nbsp;*Wybierz*: *Czas* lub *Odległość*.
@@ -352,7 +374,7 @@ Aby określić kolor trasy, użyj następującego formatu:
 ## Powiązane artykuły {#related-articles}
 
 - [Menu kontekstowe mapy](../map-context-menu.md)
-- [Konfiguruj mapę](../configure-map-menu.md)
+- [Skonfiguruj mapę](../configure-map-menu.md)
 - [Punkty na mapie](../point-layers-on-map.md)
 - [Trasy](../tracks/index.md)
 - [Menu kontekstowe tras](../tracks/track-context-menu.md)

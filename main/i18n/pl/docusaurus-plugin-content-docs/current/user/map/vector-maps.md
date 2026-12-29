@@ -231,7 +231,7 @@ Podczas nawigacji po miastach potrzebny jest bardziej kontrastowy widok transpor
 
 ## Renderowanie tekstu {#text-rendering}
 
-### Powiększenie mapy {#map-magnifier}
+### Przybliżenie {#map-magnifier}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -254,10 +254,10 @@ Możesz wybrać to ustawienie przez długie naciśnięcie przycisku "+" lub "-" 
 To ustawienie pomaga zmienić powiększenie mapy. Ma zastosowanie do map rastrowych i wektorowych. W przypadku map rastrowych stosuje efekt powiększenia, dzięki czemu etykiety tekstowe wyglądają na większe lub mniejsze. W przypadku map wektorowych sprawia, że mapa wygląda na bardziej lub mniej szczegółową, jeśli ustawisz ją na niską wartość, mapa będzie wyglądać na zaszumioną/wolną.  
 
 - **75%**  
-    ![Lupa mapy 75%](@site/static/img/map/map-magnifier-75.png)
+    ![Przybliżenie 75%](@site/static/img/map/map-magnifier-75.png)
 
 - **200%**  
-    ![Lupa mapy 200%](@site/static/img/map/map-magnifier-200.png)
+    ![Przybliżenie 200%](@site/static/img/map/map-magnifier-200.png)
 
 ### Rozmiar tekstu {#text-size}
 
@@ -492,7 +492,7 @@ Na Androidzie zarchiwizowane mapy są wyświetlane na **pomarańczowo**. W syste
 Dostosowywanie kolorów siatki współrzędnych to [funkcja płatna](../purchases/index.md).  
 :::
 
-Przejdź do: *Menu → Konfiguruj mapę → Pokaż → Siatka współrzędnych*  
+Przejdź do: *Menu → Skonfiguruj mapę → Pokaż → Siatka współrzędnych*  
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -535,7 +535,7 @@ Sekcja **Ostatnie** pokazuje ostatnio używane systemy współrzędnych. Aby dod
 
 Domyślnie siatka używa formatu DDD.DDDDD. Format wybrany w tym menu dotyczy tylko siatki współrzędnych.
 
-[Szybka akcja](../widgets/quick-action.md#overview): Możesz również dodać szybki przełącznik *Pokaż/Ukryj siatkę współrzędnych* do grupy [Konfiguruj mapę](../widgets/quick-action.md#configure-map) dla szybkiego dostępu.
+[Szybka akcja](../widgets/quick-action.md#overview): Możesz również dodać szybki przełącznik *Pokaż/Ukryj siatkę współrzędnych* do grupy [Skonfiguruj mapę](../widgets/quick-action.md#configure-map) dla szybkiego dostępu.
 
 
 ## Trasy {#routes}
@@ -564,7 +564,7 @@ Trasa to ścieżka, która jest z góry określona i należy nią podążać, ab
 ## Powiązane artykuły {#related-articles}
 
 - [Interakcja z mapą](../map/interact-with-map.md)
-- [Konfiguruj mapę](../map/configure-map-menu.md)
+- [Skonfiguruj mapę](../map/configure-map-menu.md)
 - [Style map](../map/map-styles.md)
 - [Trasy](../map/routes/index.md)
 - [Import / Eksport](../personal/import-export.md)

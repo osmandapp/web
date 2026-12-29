@@ -82,7 +82,7 @@ Aby rozpocząć nawigację po mieście transportem publicznym, użyj [przycisku 
 
 </Tabs>
 
-**3.** Możesz wyświetlić wszystkie możliwe propozycje tras na mapie za pomocą przycisku *Pokaż na mapie*. Przesuwaj ekrany, aby zobaczyć następną opcję trasy.
+**3.** Możesz wyświetlić wszystkie możliwe propozycje tras na mapie za pomocą przycisku *Wyświetlanie na mapie*. Przesuwaj ekrany, aby zobaczyć następną opcję trasy.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

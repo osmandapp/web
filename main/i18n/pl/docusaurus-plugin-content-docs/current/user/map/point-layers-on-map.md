@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  Punkty na mapie
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Przegląd {#overview}
 
-Mapa może wyświetlać punkty takie jak [Ulubione](#favorites), [Użyteczne miejsca (POI)](#points-of-interest-pois), [Znaczniki](#markers), [Wikipedia](#-wikipedia), [Wyniki wyszukiwania](#search-results-poi), [Notatki audio i wideo](#-audio--video-points-android) oraz [Edycja OSM](#-osm-edit-points).
+Mapa może wyświetlać punkty takie jak [Ulubione](#favorites), [Użyteczne miejsca (POI)](#points-of-interest-pois), [Znaczniki](#markers), [Wikipedia](#-wikipedia), [Wyniki wyszukiwania](#search-results-poi), [Notatki Media](#-media-points-android) oraz [Edycja OSM](#-osm-edit-points).
 
 
 ## Ulubione {#favorites}
@@ -43,7 +43,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,shared
 [Ulubione](../personal/favorites.md) to specjalne punkty oznaczone przez użytkowników. Domyślnie pojawiają się na mapie jako żółte gwiazdki, chociaż można je dostosować za pomocą dowolnego koloru, kształtu i ikony. Stają się widoczne na mapie począwszy od 6 poziomu powiększenia.
 
 :::info
-W wersji OsmAnd na Androida można wyświetlać na mapie i podczas wyszukiwania tylko ulubione z określonych grup. Przejdź do *Menu → Moje miejsca → Ulubione*, dotknij &#8942; i wybierz *Pokaż na mapie* lub nie.
+W wersji OsmAnd na Androida można wyświetlać na mapie i podczas wyszukiwania tylko ulubione z określonych grup. Przejdź do *Menu → Moje miejsca → Ulubione*, dotknij &#8942; i wybierz *Wyświetlanie na mapie* lub nie.
 :::
 
 
@@ -69,7 +69,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,layer_
 
 </Tabs>
 
-Domyślnie Ulubione i użyteczne miejsca (POI) są wyświetlane bez nazw, aby nie zaśmiecać mapy tekstem. Możesz włączyć nazwy w menu Konfiguruj mapę.  
+Domyślnie Ulubione i użyteczne miejsca (POI) są wyświetlane bez nazw, aby nie zaśmiecać mapy tekstem. Możesz włączyć nazwy w menu Skonfiguruj mapę.  
 
 
 ## Użyteczne miejsca (POI) {#points-of-interest-pois}
@@ -108,6 +108,8 @@ Szczegółowe informacje o użytecznym miejscu można znaleźć w [menu kontekst
 Możesz wybrać jeden lub wiele standardowych typów POI OsmAnd lub stworzyć własny [filtr POI](../search/search-poi.md) i wybrać go, aby wyświetlić POI na mapie.
 
 **Android**. Dotknij lewego dolnego przycisku, aby przełączać się między wyborem jednego lub więcej użytecznych miejsc.
+
+**iOS**. Stuknij kategorię, aby wyświetlić ją na mapie. Możesz wybrać kilka kategorii, które zostaną przeniesione do grupy *<Translate ios="true" ids="shared_string_visible_on_map"/>* na górze listy. Stuknij ponownie wybraną kategorię, aby ją ukryć, lub stuknij *<Translate ios="true" ids="shared_string_clear_all"/>*, aby ukryć wszystkie. Aby znaleźć typ POI, wpisz jego nazwę w polu wyszukiwania.
 
 
 ### Styl mapy POI {#map-style-poi}
@@ -212,6 +214,12 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,street
 
 Wymaga [wtyczki Mapillary](../plugins/mapillary.md).
 
+Na Androidzie zdjęcia z poziomu ulicy z serwisu [Panoramax](../plugins/panoramax.md) są wyświetlane jako fioletowe linie i punkty zdjęć. Możesz [filtrować](../plugins/panoramax.md#data-filtering) zdjęcia według autora, daty lub typu. Aby otworzyć zdjęcie, stuknij punkt zdjęcia.
+
+Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+Wymaga [wtyczki Panoramax](../plugins/panoramax.md).
+
 
 ## * Miejsce parkingowe {#-parking-point}
 
@@ -249,13 +257,13 @@ OsmAnd ma specjalne użyteczne miejsca oznaczone logo „W” i połączone z ar
 [Czytaj więcej](../plugins/wikipedia.md), jak pobrać i używać funkcji Wikipedii w OsmAnd.
 
 
-## * Punkty audio/wideo (Android) {#-audio--video-points-android}
+## * Punkty Media (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![POI audio/wideo](@site/static/img/map/av_poi.png)
 
@@ -263,9 +271,9 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,la
 
 </Tabs>
 
-Notatki audio/wideo to punkty z danymi audio, zdjęciami i wideo na mapie tworzone przez użytkowników.  
+Punkty Media to tworzone przez użytkowników notatki audio, wideo i zdjęcia wyświetlane na mapie.  
 
-Wymaga [wtyczki Notatki audio/wideo](../plugins/audio-video-notes.md).
+Wymaga [wtyczki Media](../plugins/audio-video-notes.md).
 
 
 ## * Punkty edycji OSM {#-osm-edit-points}
@@ -332,13 +340,13 @@ Punkty trasy, POI, Ulubione punkty i notatki audio/wideo odnoszą się do koncep
 
 [Ulubione punkty](#favorites) to miejsca, które użytkownicy uważają za szczególnie ważne lub interesujące i zapisują na swojej liście ulubionych miejsc. Miejsca te mogą obejmować dowolną lokalizację, którą możesz chcieć znaleźć i do której wrócić później.
 
-[Notatki audio/wideo](#-audio--video-points-android). W formacie GPX można zapisywać nagrania audio i wideo jako punkty trasy. Pozwala to na powiązanie plików multimedialnych z określonymi lokalizacjami na mapie lub trasie.  
+[Notatki Media](#-media-points-android). W formacie GPX można zapisywać nagrania audio i wideo jako punkty trasy. Pozwala to na powiązanie plików multimedialnych z określonymi lokalizacjami na mapie lub trasie.  
 
 Wszystkie te typy punktów można zapisać w formacie GPX, aby zapewnić informacje o lokalizacji i pomóc w nawigacji i planowaniu trasy. Służą one różnym celom, ale ogólną ideą jest przechowywanie i przesyłanie informacji geograficznych, aby można było ich używać w zadaniach nawigacyjnych.
 
 
 ## Powiązane artykuły {#related-articles}
 
-- [Menu Konfiguruj mapę](../map/configure-map-menu.md)
+- [Menu Skonfiguruj mapę](../map/configure-map-menu.md)
 - [Mapy wektorowe (Style mapy)](./vector-maps.md)
 - [Mapy rastrowe (Online / Offline)](./raster-maps.md)

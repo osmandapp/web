@@ -1,5 +1,5 @@
 ---
-source-hash: 941d8e8096800d75da224d6bdd577697326daf17319375cb9b22749166c80554
+source-hash: d133c22a33fd4d63a08daa811ecf1bf62fb966db490fca41322c51c064862c8f
 sidebar_position: 6
 title:  Moje miejsca
 ---
@@ -16,7 +16,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Przegląd {#overview}
 
-**Moje miejsca** to centralne miejsce w aplikacji OsmAnd do zarządzania i dostosowywania wszystkich danych osobowych. Możesz użyć tej sekcji do organizowania [punktów ulubionych](#favorites) oznaczonych jako ważne lub często odwiedzane. Zakładka [Trasy](#tracks) pozwala na przeglądanie, importowanie, nagrywanie i tworzenie plików GPX, co pomaga w prowadzeniu szczegółowej historii tras i podróży. Możesz również zarządzać swoimi [edycjami OpenStreetMap](#openstreetmap-edits), co ułatwia wnoszenie wkładu w ulepszanie i aktualizowanie map. Wtyczka [Notatki audio/wideo](#audiovideo-notes) i widżety pozwalają użytkownikom Androida na tworzenie i zapisywanie notatek multimedialnych związanych z konkretnymi lokalizacjami, dodając kontekst do ich podróży. Na iOS Moje miejsca zapewniają również dostęp do zapisanych [Przewodników turystycznych](#travel-guides), umożliwiając organizowanie i szybkie otwieranie zapisanych treści podróżniczych.
+**Moje miejsca** to centralne miejsce w aplikacji OsmAnd do zarządzania i dostosowywania wszystkich danych osobowych. Możesz użyć tej sekcji do organizowania [punktów ulubionych](#favorites) oznaczonych jako ważne lub często odwiedzane. Zakładka [Trasy](#tracks) pozwala na przeglądanie, importowanie, nagrywanie i tworzenie plików GPX, co pomaga w prowadzeniu szczegółowej historii tras i podróży. Możesz również zarządzać swoimi [edycjami OpenStreetMap](#openstreetmap-edits), co ułatwia wnoszenie wkładu w ulepszanie i aktualizowanie map. Na Androidzie zakładka [Media](#media) zbiera w jednym miejscu wszystkie zdjęcia, filmy i notatki audio, w tym multimedia nagrane na mapie oraz pliki dołączone do ulubionych. Na iOS Moje miejsca zapewniają również dostęp do zapisanych [Przewodników turystycznych](#travel-guides), umożliwiając organizowanie i szybkie otwieranie zapisanych treści podróżniczych.
 
 ## Menu Moje miejsca {#my-places-menu}
 
@@ -26,7 +26,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_my_places"/>*  
 
-![Moje miejsca Android](@site/static/img/personal/my_places_android_new.png) ![Menu Moje miejsca Android](@site/static/img/personal/my_places_menu_android_new.png)
+![Moje miejsca Android](@site/static/img/personal/my_places_android_new.png) ![Menu Moje miejsca Android](@site/static/img/personal/my_places_menu_android_new.webp)
 
 </TabItem>
 
@@ -52,7 +52,7 @@ Moje miejsca są zorganizowane według kategorii. Wybierz zakładkę, aby zarzą
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favorites_item"/>*
 
-![Menu Ulubione Android](@site/static/img/personal/favorites_menu_android.png)
+![Menu Ulubione Android](@site/static/img/personal/favorites_menu_android.webp)
 
 </TabItem>
 
@@ -78,7 +78,7 @@ Aby uzyskać pełne instrukcje, zapoznaj się z artykułem [Ulubione](../persona
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*
 
-![Moje miejsca ze ścieżkami na Androidzie](@site/static/img/personal/tracks/view_all_tracks_andr.png)
+![Moje miejsca ze ścieżkami na Androidzie](@site/static/img/personal/tracks/view_all_tracks_andr.webp)
 
 </TabItem>
 
@@ -104,7 +104,7 @@ Aby uzyskać kompleksowe wskazówki, zobacz artykuł [Zarządzanie trasami](../p
 
 Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,osm_edits"/>*
 
-![Udostępnij](@site/static/img/plugins/osm-editing/my_places_osm.png)
+![Udostępnij](@site/static/img/plugins/osm-editing/my_places_osm.webp)
 
 </TabItem>
 
@@ -122,17 +122,40 @@ Funkcja **Edycje OpenStreetMap** w OsmAnd umożliwia wnoszenie wkładu w globaln
 
 Zapoznaj się z [wtyczką Edycja OSM](../plugins/osm-editing.md), aby uzyskać instrukcje krok po kroku.
 
-### Notatki audio/wideo {#audiovideo-notes}
+### Media {#media}
 
 <InfoAndroidOnly />
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Wtyczka Audio/wideo, menu Moje miejsca, trzy akcje](@site/static/img/plugins/audio-video-notes/my_places_a-v_notes.png)  
+![Zakładka Media w Moich miejscach](@site/static/img/personal/my_places_media_android.webp)
 
-Wtyczka **Notatki audio/wideo** umożliwia tworzenie notatek multimedialnych powiązanych z określonymi lokalizacjami na mapie. Notatki te są przechowywane w **Moich miejscach** w zakładce **Notatki A/V**. Każda notatka jest również zapisywana jako ulubiony w folderze **media** w zakładce [Ulubione](#favorites).
+Zakładka **Media** pokazuje wszystkie zdjęcia, filmy i notatki audio w OsmAnd: notatki nagrane na mapie za pomocą [wtyczki Media](../plugins/audio-video-notes.md), pliki dołączone do [ulubionych](../personal/favorites.md#media) oraz multimedia dołączone do punktów trasy na śladach wyświetlanych na mapie.
 
-Aby uzyskać więcej informacji, odwiedź stronę [wtyczki Notatki audio/wideo](../plugins/audio-video-notes.md).
+**Sortowanie i widok.** Użyj przycisków nad listą, aby zmienić sposób wyświetlania multimediów:
+
+- **Sortowanie** — <Translate android="true" ids="gallery_sort_nearest"/>, <Translate android="true" ids="gallery_sort_last_modified"/>, <Translate android="true" ids="gallery_sort_name_a_z"/>, <Translate android="true" ids="gallery_sort_name_z_a"/>, <Translate android="true" ids="gallery_sort_newest_first"/>, <Translate android="true" ids="gallery_sort_oldest_first"/>, <Translate android="true" ids="gallery_sort_size_large_small"/>, <Translate android="true" ids="gallery_sort_size_small_large"/>, <Translate android="true" ids="gallery_sort_duration_long_short"/>, <Translate android="true" ids="gallery_sort_duration_short_long"/>.
+- **<Translate android="true" ids="shared_string_grid"/>** — Przełącza między widokiem listy a widokiem siatki.
+- **<Translate android="true" ids="shared_string_group"/>** — Grupuje multimedia według typu: <Translate android="true" ids="shared_string_photo"/>, <Translate android="true" ids="shared_string_video"/> i <Translate android="true" ids="shared_string_audio"/>.
+
+Każdy element listy pokazuje podgląd, nazwę pliku oraz datę, rozmiar i czas trwania. Kolejność tych informacji zależy od wybranego sortowania. Czas trwania jest wyświetlany tylko dla nagrań audio i wideo. Jeśli plik jest dołączony do ulubionego lub śladu, jego nazwa jest wyświetlana w trzecim wierszu. Pod listą podsumowanie pokazuje liczbę zdjęć, filmów i notatek audio oraz ich łączny rozmiar.
+
+**Menu elementu.** Dotknij **⋮** obok elementu multimedialnego, aby otworzyć jego menu:
+
+- **<Translate android="true" ids="shared_string_view"/>** — Otwiera plik w przeglądarce pełnoekranowej. Dźwięk zaczyna się odtwarzać.
+- **<Translate android="true" ids="shared_string_show_on_map"/>** — Wyśrodkowuje mapę na lokalizacji pliku. Dostępne tylko dla multimediów ze współrzędnymi.
+- **<Translate android="true" ids="shared_string_details"/>** — Otwiera [szczegóły](#media) pliku.
+- **<Translate android="true" ids="shared_string_rename"/>** — Zmienia nazwę pliku. W przypadku multimediów zarejestrowanych w OsmAnd nowa nazwa jest dodawana przed wygenerowaną częścią, dzięki czemu plik zachowuje datę, godzinę i lokalizację, na przykład `Beach Photo_2026-10-06_13-19-50_0jfaIJpQ--.jpg`. Zobacz [wzorzec nazewnictwa plików](../personal/favorites.md#media).
+- **<Translate android="true" ids="attach_to_favorite"/>** — Otwiera listę ulubionych, aby dołączyć do nich plik.
+- **<Translate android="true" ids="shared_string_share"/>** — Otwiera systemowe menu udostępniania z tym plikiem.
+- **<Translate android="true" ids="shared_string_delete"/>** — Trwale usuwa plik z urządzenia i usuwa go ze wszystkich ulubionych, do których jest dołączony.
+
+**Szczegóły.** Ekran <Translate android="true" ids="shared_string_details"/> pokazuje podgląd pliku i następujące sekcje:
+
+- **<Translate android="true" ids="shared_string_file"/>** — Nazwa, format, data i godzina utworzenia, rozmiar, rozdzielczość (zdjęcia i filmy), czas trwania (audio i wideo) oraz lokalizacja w wybranym formacie współrzędnych. Dotknij ikony lokalizacji, aby otworzyć to miejsce na mapie.
+- **<Translate android="true" ids="shared_string_attached_to"/>** — Ulubione, do których plik jest dołączony. Dotknij **⋮** obok ulubionego i wybierz *<Translate android="true" ids="shared_string_detach"/>*, aby usunąć plik z tego ulubionego, lub *<Translate android="true" ids="shared_string_show"/>*, aby otworzyć menu kontekstowe ulubionego.
+
+Aby uzyskać więcej informacji, odwiedź stronę [wtyczki Media](../plugins/audio-video-notes.md).
 
 ### Przewodniki turystyczne (iOS) {#travel-guides}
 
@@ -149,7 +172,7 @@ Aby uzyskać szczegółowe informacje, zapoznaj się z artykułem [Przewodniki t
 - [Zarządzanie trasami](../personal/tracks/manage-tracks.md#import--export-track)
 - [Ulubione](../personal/favorites.md)
 - [Edycja OpenStreetMap](../plugins/osm-editing.md)
-- [Notatki audio/wideo](../plugins/audio-video-notes.md)
+- [Media](../plugins/audio-video-notes.md)
 - [Przewodniki turystyczne](../plan-route/travel-guides.md)
 - [Historia wyszukiwania](../search/search-history.md#export-and-share)
 - [Schematy palet kolorów](../personal/color-palette-schemes.md)

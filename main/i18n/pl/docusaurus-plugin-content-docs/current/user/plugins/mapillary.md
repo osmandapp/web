@@ -1,6 +1,6 @@
 ---
-source-hash: 38151318e8ffca078fdb264a4c0b0efa447c86b08d4a27dad17b80dd745bed3e
-sidebar_position: 7
+source-hash: c1e40198b8d078b7e3678c0105a5dc91442a1ca2f47b65d03facbd7ca77df64a
+sidebar_position: 6
 title:  Mapillary
 ---
 
@@ -26,7 +26,7 @@ Aby szybciej się poruszać, w OsmAnd możesz korzystać z widoków ulicznych tr
 Aby wyświetlić zdjęcia na poziomie ulicy na mapie OsmAnd, należy dokonać następujących ustawień:
 
 1. Włącz [wtyczkę Mapillary](../plugins/#enable--disable) w sekcji *Wtyczki* w *Menu głównym*.
-2. Wyświetl [Zdjęcia na poziomie ulicy](#enable-layer) na mapie dla wymaganego profilu w menu Konfiguruj mapę.
+2. Wyświetl [Zdjęcia na poziomie ulicy](#enable-layer) na mapie dla wymaganego profilu w menu Skonfiguruj mapę.
 
 
 ## Warstwa mapy {#map-layer}
@@ -73,7 +73,7 @@ Warstwa mapy ze zdjęciami ulic jest wyświetlana na mapie OsmAnd jako rzędy po
 
 </Tabs>
 
-Aby wyświetlić zdjęcia na poziomie ulicy Mapillary na mapie, należy włączyć tę warstwę w menu [Konfiguruj mapę](../map/configure-map-menu.md) w sekcji *Pokaż*.  
+Aby wyświetlić zdjęcia na poziomie ulicy Mapillary na mapie, należy włączyć tę warstwę w menu [Skonfiguruj mapę](../map/configure-map-menu.md) w sekcji *Pokaż*.  
 
 *Do dostępu: <Translate ids="shared_string_menu,configure_map,street_level_imagery"/>*.  
 

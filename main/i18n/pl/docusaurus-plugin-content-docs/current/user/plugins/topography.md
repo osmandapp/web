@@ -63,12 +63,12 @@ Pełne informacje można znaleźć w [Licencji](https://github.com/osmandapp/Osm
 
 
 <details>
-<summary>DEM (DSM) data</summary>
-   - <a href="https://www.eorc.jaxa.jp/ALOS/en/index_e.htm">ALOS DEM</a>. The original data used for this product was supplied by JAXA’s AW3D.<br/>
+<summary>Dane DEM (DSM)</summary>
+   - <a href="https://www.eorc.jaxa.jp/ALOS/en/index_e.htm">ALOS DEM</a>. Oryginalne dane użyte w tym produkcie pochodzą z AW3D agencji JAXA.<br/>
 	- <a href="http://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM">MERIT DEM.</a><br/>
 	- <a href="https://doi.org/10.7910/DVN/OHHUKH">ArcticDEM</a>: Porter, Claire; Morin, Paul; Howat, Ian; Noh, Myoung-Jon; Bates, Brian; Peterman, Kenneth; Keesey, Scott; Schlenk, Matthew; Gardiner, Judith; Tomko, Karen; Willis, Michael; Kelleher, Cole; Cloutier, Michael; Husby, Eric; Foga, Steven; Nakamura, Hitomi; Platson, Melisa; Wethington, Michael, Jr.; Williamson, Cathleen; Bauer, Gregory; Enos, Jeremy; Arnold, Galen; Kramer, William; Becker, Peter; Doshi, Abhijit; D’Souza, Cristelle; Cummins, Pat; Laurier, Fabien; Bojesen, Mikkel, 2018, “ArcticDEM”, Harvard Dataverse, V1.<br/>
 	- <a href="https://sonny.4lima.de">Sonny's LiDAR Digital Terrain Models of Europe</a> (DTM).<br/>
-	- <a href="https://www.usgs.gov/3d-elevation-program">USGS 3D Elevation Program (3DEP)</a> za pośrednictwem <a href="https://apps.nationalmap.gov/downloader/">The National Map</a> (Stany Zjednoczone, Alaska) oraz <a href="https://portal.opentopography.org/raster?opentopoID=OTNED.012021.4269.2">USGS 1 arc-second DEM</a> w <a href="https://opentopography.org/">OpenTopography</a> (Kanada, Meksyk), w tym dane z <a href="https://natural-resources.canada.ca/">Natural Resources Canada (NRCan)</a> and <a href="https://www.inegi.org.mx/">INEGI</a>.
+	- <a href="https://www.usgs.gov/3d-elevation-program">USGS 3D Elevation Program (3DEP)</a> za pośrednictwem <a href="https://apps.nationalmap.gov/downloader/">The National Map</a> (Stany Zjednoczone, Alaska) oraz <a href="https://portal.opentopography.org/raster?opentopoID=OTNED.012021.4269.2">USGS 1 arc-second DEM</a> w <a href="https://opentopography.org/">OpenTopography</a> (Kanada, Meksyk), w tym dane z <a href="https://natural-resources.canada.ca/">Natural Resources Canada (NRCan)</a> i <a href="https://www.inegi.org.mx/">INEGI</a>.
 
 </details>
 
@@ -115,9 +115,9 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,res_mapsres,res_worl
 
 </Tabs>
 
-Należy pobrać mapy **Teren (3D)**, aby wyświetlić Cieniowanie wzgórz, Nachylenie i Rzeźbę 3D. Po pobraniu map można wyświetlić **Linie konturowe** i **Teren** za pomocą sekcji [Konfiguruj mapę](../map/configure-map-menu.md) w *Menu głównym*.
+Należy pobrać mapy **Teren (3D)**, aby wyświetlić Cieniowanie wzgórz, Nachylenie i Rzeźbę 3D. Po pobraniu map można wyświetlić **Linie konturowe** i **Teren** za pomocą sekcji [Skonfiguruj mapę](../map/configure-map-menu.md) w *Menu głównym*.
 
-Jeśli mapa wyświetlana na ekranie nie została pobrana, to w *Menu → Konfiguruj mapę → sekcja Topografia → Teren* na dole listy funkcji zostanie wyświetlona sekcja *Pobierz mapy* z sugerowanymi dodatkowymi mapami.
+Jeśli mapa wyświetlana na ekranie nie została pobrana, to w *Menu → Skonfiguruj mapę → sekcja Topografia → Teren* na dole listy funkcji zostanie wyświetlona sekcja *Pobierz mapy* z sugerowanymi dodatkowymi mapami.
 
 
 ### Linie konturowe (metry lub stopy) {#contour-lines-meters-or-feet}
@@ -351,11 +351,11 @@ Poziomy powiększenia nie są dostępne dla Cieni terenu w systemie iOS, poniewa
 
 ![Pytania i odpowiedzi dotyczące terenu](@site/static/img/plugins/contour-lines/QA_for_terrain.png)
 
-Możesz użyć przycisków *Szybkiej akcji* na ekranie mapy, aby przełączać widoczność warstw [Linii konturowych](#contour-lines), [Terenu](#terrain) oraz [schematu kolorów terenu](../../user/personal/color-palette-schemes.md#quick-actions). W zależności od warstwy wybranej w menu Konfiguruj mapę, przypisanie akcji *Teren* do przycisku spowoduje wyświetlenie *Cieniowania wzgórz*, *Nachylenia* lub *Wysokości*.  
+Możesz użyć przycisków *Szybkiej akcji* na ekranie mapy, aby przełączać widoczność warstw [Linii konturowych](#contour-lines), [Terenu](#terrain) oraz [schematu kolorów terenu](../../user/personal/color-palette-schemes.md#quick-actions). W zależności od warstwy wybranej w menu Skonfiguruj mapę, przypisanie akcji *Teren* do przycisku spowoduje wyświetlenie *Cieniowania wzgórz*, *Nachylenia* lub *Wysokości*.  
 
-Główne ustawienia *Pokaż lub ukryj typy map* znajdują się w sekcji Topografia w menu Konfiguruj mapę. W artykule [Szybka akcja](../widgets/quick-action.md#configure-map) można znaleźć listę warstw dostępnych do wyświetlenia. Jeśli potrzebujesz szybkiego dostępu do tej konfiguracji mapy, użyj narzędzia *Przycisk niestandardowy*.
+Główne ustawienia *Pokaż lub ukryj typy map* znajdują się w sekcji Topografia w menu Skonfiguruj mapę. W artykule [Szybka akcja](../widgets/quick-action.md#configure-map) można znaleźć listę warstw dostępnych do wyświetlenia. Jeśli potrzebujesz szybkiego dostępu do tej konfiguracji mapy, użyj narzędzia *Przycisk niestandardowy*.
 
-- Przejdź do [Dodaj akcję](../widgets/quick-action.md#custom-buttons): *Menu → Konfiguruj ekran → Przycuki niestandardowe → Szybka akcja → Dodaj akcja → Konfiguruj mapę*.
+- Przejdź do [Dodaj akcję](../widgets/quick-action.md#custom-buttons): *Menu → Konfiguruj ekran → Przycuki niestandardowe → Szybka akcja → Dodaj akcja → Skonfiguruj mapę*.
 - Dodaj jeden lub więcej przycisków Szybkiej akcji, aby zmienić widoczność określonej warstwy topograficznej.
 
 
@@ -500,7 +500,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_p
 
 Funkcja Rzeźba 3D tworzy wypukłą rzeźbę i zapewnia trójwymiarową reprezentację krajobrazu. Rzeźba 3D działa w trybie offline i może być używana z [mapami wektorowymi OsmAnd](../map/vector-maps.md) lub dowolnymi [mapami rastrowymi](../map/raster-maps.md#layers) jako [Źródło mapy](../map/raster-maps.md#main) lub jako [Podkład/Nakładka](../map/raster-maps.md#overlay).
 
-W systemie Android Rzeźba 3D ma własny ekran ustawień z głównym przełącznikiem, [<Translate android="true" ids="vertical_exaggeration"/>](#vertical-exaggeration), [<Translate android="true" ids="terrain_shadows"/>](#terrain-shadows-android) i [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position). Pozycja Rzeźba 3D w menu Konfiguruj mapę pokazuje, czy Rzeźba 3D jest włączona, oraz bieżącą intensywność Cieni terenu. Rzeźbę 3D możesz też otworzyć z ekranu Teren.
+W systemie Android Rzeźba 3D ma własny ekran ustawień z głównym przełącznikiem, [<Translate android="true" ids="vertical_exaggeration"/>](#vertical-exaggeration), [<Translate android="true" ids="terrain_shadows"/>](#terrain-shadows-android) i [<Translate android="true" ids="map_widget_sun_position"/>](#sun-position). Pozycja Rzeźba 3D w menu Skonfiguruj mapę pokazuje, czy Rzeźba 3D jest włączona, oraz bieżącą intensywność Cieni terenu. Rzeźbę 3D możesz też otworzyć z ekranu Teren.
 
 ***Jak wyświetlić Rzeźbę 3D na mapie.***
 
@@ -622,4 +622,4 @@ OsmAnd pozwala na łączenie wielu typów warstw mapy w celu uzyskania bardziej 
 2. Linie konturowe, dane o wysokości lub rzeźba 3D nie są wyświetlane. [(sprawdź)](../troubleshooting/maps-data#contour-lines-elevation-data-or-3d-relief-are-not-displayed)
 3. Mapa automatycznie przełącza w tryb 3D podczas nawigacji:  
     - Upewnij się, że przycisk **Tryb 3D** jest wyłączony w **Menu → Konfiguruj ekran → Przycuki → Przycuki domyślne**.  
-    - Sprawdź, czy w **Menu → Konfiguruj mapę → Topografia** są włączone jakiekolwiek funkcje Terenu, które mogą wywoływać efekt 3D.
+    - Sprawdź, czy w **Menu → Skonfiguruj mapę → Topografia** są włączone jakiekolwiek funkcje Terenu, które mogą wywoływać efekt 3D.

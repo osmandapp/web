@@ -191,7 +191,7 @@ Wszystkie ustawienia Wikipedii są zebrane w ustawieniach wtyczki Wikipedia:
 
 ### Ustaw preferowany język {#set-preferred-language}
 
-W wersjach aplikacji OsmAnd na **Androida** i **iOS** można ustawić preferowany język (lub języki) wyświetlania artykułów z Wikipedii za pomocą menu *Konfiguruj mapę*. Jeśli wybierzesz więcej niż jeden język, artykuły *Wikipedii* na mapie będą wyświetlane w dowolnym z nich. Przejdź do:
+W wersjach aplikacji OsmAnd na **Androida** i **iOS** można ustawić preferowany język (lub języki) wyświetlania artykułów z Wikipedii za pomocą menu *Skonfiguruj mapę*. Jeśli wybierzesz więcej niż jeden język, artykuły *Wikipedii* na mapie będą wyświetlane w dowolnym z nich. Przejdź do:
 
 1. *<Translate android="true" ids="shared_string_menu,configure_map"/>*.
 2. Wybierz potrzebny profil i w sekcji *<Translate android="true" ids="shared_string_show"/>* wybierz *<Translate android="true" ids="poi_osmwiki"/>* dla Androida / *<Translate ios="true" ids="download_wikipedia_maps"/>* dla iOS.  

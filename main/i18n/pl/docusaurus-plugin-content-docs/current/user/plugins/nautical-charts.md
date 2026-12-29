@@ -1,5 +1,5 @@
 ---
-source-hash: 470447687509454a83c4d6eeaff5fbef4b59e351e6fffa6397d47509009df4d8
+source-hash: b15adefd24d5c04a6341462fee233e784df5efd7f8664b9335c53a0661d5a594
 sidebar_position: 8
 title:  Widok mapy morskiej
 ---
@@ -87,7 +87,7 @@ Skorzystaj z [legendy mapy](../../user/map-legend/nautical-map.md) w celu uzyska
 Aby zmienić bieżący styl mapy na Morski, należy dokonać następujących ustawień:  
 
 1. Wybierz wymagany [profil](../personal/profiles.md).  
-2. Otwórz [Konfiguruj mapę](../map/configure-map-menu.md).  
+2. Otwórz [Skonfiguruj mapę](../map/configure-map-menu.md).  
 3. Przewiń w dół do Styl mapy, otwórz go i zaznacz **Morski**.
 
 
@@ -170,7 +170,7 @@ Mapa morska może być zawarta w dowolnym profilu. Jest ona jednak najbardziej w
 
 ## Styl mapy morskiej {#nautical-map-style}
 
-Wtyczka Morska w OsmAnd rozszerza style map warstwy wektorowej o styl mapy Morski. Pozwala on na wyświetlanie danych mapy zgodnie z zasadami map morskich, na przykład: żółte obszary dla lądu i mielizn, jasnoniebieskie obszary dla płytkich wód itp. Więcej informacji można znaleźć w [legendzie mapy](../../user/map-legend/nautical-map.md).  
+Wtyczka Morska w OsmAnd rozszerza style map warstwy wektorowej o styl mapy Morski. Pozwala on na wyświetlanie danych mapy zgodnie z zasadami map morskich, na przykład: żółte obszary dla lądu i mielizn, jasnoniebieskie obszary dla płytkich wód, jasnozielone obszary ze wzorem "NR" dla [rezerwatów przyrody](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve) itp. Więcej informacji można znaleźć w [legendzie mapy](../../user/map-legend/nautical-map.md).  
 
 
 ### Szczegóły dna morskiego {#seabed-detail}
@@ -187,7 +187,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,configure_map,re
 
 <TabItem value="ios" label="iOS">  
 
-Przejdź do: *Menu → Konfiguruj mapę → Styl mapy → Szczegóły → Szczegóły dna morskiego*
+Przejdź do: *Menu → Skonfiguruj mapę → Styl mapy → Szczegóły → Szczegóły dna morskiego*
 
 ![Szczegóły dna morskiego](@site/static/img/plugins/nautical-charts/ios_seabed_details.png)
 
@@ -208,9 +208,9 @@ Więcej szczegółów na temat klasyfikacji szczegółów powierzchni i opcji re
 
 ### Szczegóły świateł {#light-detail}
 
-Android Przejdź do: *Menu → Konfiguruj mapę → Styl mapy Morski → Inne atrybuty mapy → Szczegóły świateł*
+Android Przejdź do: *Menu → Skonfiguruj mapę → Styl mapy Morski → Inne atrybuty mapy → Szczegóły świateł*
 
-iOS Przejdź do: *Menu → Konfiguruj mapę → Typ mapy Morski → Szczegóły → Szczegóły świateł*
+iOS Przejdź do: *Menu → Skonfiguruj mapę → Typ mapy Morski → Szczegóły → Szczegóły świateł*
 
 Ta opcja wyświetla poziom informacji dla świateł nawigacyjnych. Możesz wybrać, jak szczegółowe są charakterystyki świateł w pobliżu każdego latarni morskiej lub znaku nawigacyjnego.
 
@@ -230,7 +230,7 @@ Ta opcja wyświetla poziom informacji dla świateł nawigacyjnych. Możesz wybra
 
 ![Morski Android](@site/static/img/plugins/nautical-charts/marine_android.png)
 
-Przejdź do: *Menu* → *Konfiguruj mapę* → *Styl mapy* → *Morski*
+Przejdź do: *Menu* → *Skonfiguruj mapę* → *Styl mapy* → *Morski*
 
 </TabItem>
 
@@ -238,7 +238,7 @@ Przejdź do: *Menu* → *Konfiguruj mapę* → *Styl mapy* → *Morski*
 
 ![Morski iOS](@site/static/img/plugins/nautical-charts/marine_ios.png)
 
-Przejdź do: *Menu* → *Konfiguruj mapę* → *Typ mapy* → *Morski*
+Przejdź do: *Menu* → *Skonfiguruj mapę* → *Typ mapy* → *Morski*
 
 </TabItem>
 
@@ -260,7 +260,7 @@ Aby wyświetlić te informacje, wtyczka Morska musi być włączona, a mapa Worl
 
 ![Atrybuty Android](@site/static/img/plugins/nautical-charts/marine_details_android.png)
 
-Przejdź do: *Menu* → *Konfiguruj mapę* → *Styl mapy Morski* → *Inne atrybuty mapy*
+Przejdź do: *Menu* → *Skonfiguruj mapę* → *Styl mapy Morski* → *Inne atrybuty mapy*
 
 </TabItem>
 
@@ -268,9 +268,9 @@ Przejdź do: *Menu* → *Konfiguruj mapę* → *Styl mapy Morski* → *Inne atry
 
 ![Atrybuty iOS](@site/static/img/plugins/nautical-charts/marine_details_ios.png)
 
-Przejdź do: *Menu* → *Konfiguruj mapę* → *Typ mapy Morski* → *Szczegóły* → *Szczegóły świateł/Szczegóły dna morskiego*
+Przejdź do: *Menu* → *Skonfiguruj mapę* → *Typ mapy Morski* → *Szczegóły* → *Szczegóły świateł/Szczegóły dna morskiego*
 
-Przejdź do: *Menu* → *Konfiguruj mapę* → *Typ mapy Morski* → Wybierz inne opcje
+Przejdź do: *Menu* → *Skonfiguruj mapę* → *Typ mapy Morski* → Wybierz inne opcje
 
 </TabItem>
 

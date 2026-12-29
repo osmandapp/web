@@ -1,5 +1,5 @@
 ---
-source-hash: 02488ffc13aed2fc0d33253f071c8dbb2d3bc8a182a496a94f4a68885929b5dd
+source-hash: 560896a055e4a174d8a5e70c8e45a29ab6c2fad5c3a5fc094fb0b235b624583e
 sidebar_position: 2
 title:  Pobieranie map
 ---
@@ -161,7 +161,7 @@ Na małym ekranie mapa wybrana do pobrania zostanie podświetlona na żółto, m
 
 <TabItem value="android" label="Android">
 
-![Funkcja wyszukiwania do pobrania mapy Android](@site/static/img/settings/search_download_map_3_andr.png) ![Funkcja wyszukiwania do pobrania mapy Android](@site/static/img/settings/search_download_map_4_andr.png)
+![Funkcja wyszukiwania do pobrania mapy Android](@site/static/img/settings/search_download_map_3_andr.webp) ![Funkcja wyszukiwania do pobrania mapy Android](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -175,7 +175,9 @@ Na małym ekranie mapa wybrana do pobrania zostanie podświetlona na żółto, m
 
 Wyszukiwanie ułatwia znalezienie określonej mapy lub regionu, zapewniając wygodny i szybki sposób pobierania potrzebnych danych. Mapę można znaleźć i pobrać za pomocą [funkcji wyszukiwania](../search/index.md).
 
-- Rozpocznij wyszukiwanie, wpisując nazwę kraju lub regionu w polu wyszukiwania. Następnie wybierz wymaganą mapę z wyświetlonej listy.
+- Rozpocznij wyszukiwanie, wpisując nazwę kraju, regionu lub miasta w polu wyszukiwania. Następnie wybierz wymaganą mapę z wyświetlonej listy.
+- Wyniki są podzielone na *<Translate android="true" ids="regions"/>* i *<Translate android="true" ids="shared_string_maps"/>*. Drugi wiersz wyniku pokazuje kraj, do którego należy.
+- Gdy wyszukujesz miasto, wyniki pokazują mapę, która je obejmuje. Na przykład `Amsterdam` znajduje mapę *North Holland*. Nazwa miasta jest wyświetlana nad nazwą mapy.
 - Mapy dostępne do pobrania są wyświetlane na szaro z ikoną pobierania, pobrane mapy mają zielony kolor i przycisk menu.
-- Dotknij nazwy wymaganego wyniku, a otworzy się lista map dla całego regionu.
+- Dotknij regionu, aby otworzyć listę jego map.
 - Wybierz [typy map](../personal/maps-resources.md#map-types): *Mapa standardowa, Mapa tylko z drogami, Linie konturowe, Wikipedia*.

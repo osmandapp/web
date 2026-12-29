@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  Wtyczka deweloperska OsmAnd
 ---
@@ -47,7 +47,7 @@ Użyj jednej z następujących ścieżek, aby otworzyć ustawienia wtyczki:
 
 <TabItem value="android" label="Android">  
 
-![Ustawienia deweloperskie Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Ustawienia deweloperskie 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Ustawienia deweloperskie Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Ustawienia deweloperskie 2 Android](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -68,7 +68,7 @@ Użyj jednej z następujących ścieżek, aby otworzyć ustawienia wtyczki:
 ### Rozwiązywanie problemów {#troubleshooting}
 
 - **Symuluj swoją pozycję** (*Android* / *iOS*). [Symuluje](#gpx-track-simulation) lokalizację i ruch przy użyciu śladu GPX.
-- **Tryb oszczędzania baterii** (*Android* / *iOS*). To ustawienie zmniejsza [częstotliwość odświeżania ekranu](#map-rendering-fps-widget) o 20 klatek na sekundę, aby pomóc oszczędzać energię baterii podczas korzystania z aplikacji. Wyłącza także płynne pojawianie się i znikanie ikon oraz etykiet na mapie.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). To ustawienie ogranicza [częstotliwość odświeżania mapy](#map-rendering-fps-widget) do 20 klatek na sekundę, aby zmniejszyć zużycie baterii i nagrzewanie się urządzenia. Ruch mapy staje się mniej płynny. Wyłącza także płynne pojawianie się i znikanie ikon oraz etykiet na mapie. Na Androidzie to ustawienie znajduje się w [Ustawieniach ogólnych](../personal/global-settings.md#battery-saving-mode).
 - **Użyj ikon pozycji lokalizacji 3D** (*iOS*). Pozwala wybrać ikonę 3D dla [ikony Moja lokalizacja](../personal/profiles.md#my-location-appearance).
 - **Symuluj dane OBD** (*Android* / *iOS*). Umożliwia symulację użycia [skanera OBD](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Wyświetla wydajność renderowania i nawigacji.
@@ -94,11 +94,8 @@ Użyj jednej z następujących ścieżek, aby otworzyć ustawienia wtyczki:
 
 ### Algorytmy wewnętrzne {#internal-algorithms}
 
-:::caution Tylko dla Androida
-:::
-
-- **Tryb awaryjny**. Uruchamia OsmAnd bez natywnej biblioteki C++, używając implementacji Java do renderowania map i obliczania tras. Aplikacja automatycznie przełącza się w ten tryb, jeśli natywna biblioteka ulegnie awarii podczas uruchamiania, umożliwiając uruchomienie i dalsze korzystanie z aplikacji. Renderowanie mapy i obliczanie tras są zauważalnie wolniejsze, gdy tryb awaryjny jest aktywny.  
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **Tryb awaryjny** (*Android*). Uruchamia OsmAnd bez natywnej biblioteki C++, używając implementacji Java do renderowania map i obliczania tras. Aplikacja automatycznie przełącza się w ten tryb, jeśli natywna biblioteka ulegnie awarii podczas uruchamiania, umożliwiając uruchomienie i dalsze korzystanie z aplikacji. Renderowanie mapy i obliczanie tras są zauważalnie wolniejsze, gdy tryb awaryjny jest aktywny.
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). Używa [wyszukiwania przestrzennego](../search/search-all.md#spatial-search) do zapytań o POI i adresy. Ta opcja jest domyślnie włączona. Wyłącz ją, aby korzystać ze standardowego silnika wyszukiwania. W systemie iOS ta opcja znajduje się w sekcji *<Translate ios="true" ids="shared_string_search"/>*.
 
 
 ### Ustawienia pamięci {#memory-settings}

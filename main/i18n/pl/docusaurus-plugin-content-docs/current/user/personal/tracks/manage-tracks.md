@@ -76,7 +76,7 @@ Przejdź do: *<Translate android="true" ids="shared_string_menu,shared_string_my
 
 Wszystkie kiedykolwiek nagrane, utworzone lub zaimportowane trasy są automatycznie wyświetlane w folderze [Moje miejsca](../../personal/myplaces.md) w zakładce *Trasy*. Są one uporządkowane według folderów lub wyświetlane na liście pod nimi.
 
-Każda trasa na liście wyświetla nazwę folderu nadrzędnego w drugim wierszu, oddzieloną znakiem `|` (na przykład `Hiking | Tracks`), co ułatwia identyfikację miejsca przechowywania trasy. Dotyczy to [Wyszukiwania](#search), [Folderów inteligentnych](../../personal/tracks/smart-folder.md) oraz [Konfiguruj mapę → Trasy](../../map/tracks/index.md#configure-map).
+Każda trasa na liście wyświetla nazwę folderu nadrzędnego w drugim wierszu, oddzieloną znakiem `|` (na przykład `Hiking | Tracks`), co ułatwia identyfikację miejsca przechowywania trasy. Dotyczy to [Wyszukiwania](#search), [Folderów inteligentnych](../../personal/tracks/smart-folder.md) oraz [Skonfiguruj mapę → Trasy](../../map/tracks/index.md#configure-map).
 
 </TabItem>
 
@@ -88,7 +88,7 @@ Przejdź do: *<Translate ios="true" ids="shared_string_menu,shared_string_my_pla
 
 Wszystkie kiedykolwiek nagrane, utworzone lub zaimportowane trasy są automatycznie wyświetlane w folderze [Moje miejsca](../../personal/myplaces.md) w zakładce *Trasy*. Są one uporządkowane według folderów lub wyświetlane na liście pod nimi.
 
-Każda trasa na liście wyświetla nazwę folderu nadrzędnego w drugim wierszu, oddzieloną znakiem `|` (na przykład `Hiking | Tracks`), co ułatwia identyfikację miejsca przechowywania trasy. Dotyczy to [Wyszukiwania](#search), [Folderów inteligentnych](../../personal/tracks/smart-folder.md) oraz [Konfiguruj mapę → Trasy](../../map/tracks/index.md#configure-map).
+Każda trasa na liście wyświetla nazwę folderu nadrzędnego w drugim wierszu, oddzieloną znakiem `|` (na przykład `Hiking | Tracks`), co ułatwia identyfikację miejsca przechowywania trasy. Dotyczy to [Wyszukiwania](#search), [Folderów inteligentnych](../../personal/tracks/smart-folder.md) oraz [Skonfiguruj mapę → Trasy](../../map/tracks/index.md#configure-map).
 
 **Uwaga:** Gdy OsmAnd oblicza statystyki tras, na przykład po jednoczesnym dodaniu wielu tras, na górze listy wyświetlany jest wiersz *<Translate ios="true" ids="tracks_stats_are_being_calculated"/>* z kołem postępu. Wszystkie trasy są wyświetlane od razu, a ich statystyki pojawiają się w miarę postępu obliczeń. Podczas obliczeń możesz otworzyć, zmienić nazwę, przenieść, udostępnić lub usunąć dowolną trasę. Wiersz znika po obliczeniu wszystkich statystyk.
 
@@ -128,7 +128,7 @@ Menu udostępnia następujące działania:
 
 - **Pokaż/Ukryj na mapie** — Wyświetla lub ukrywa wybrane trasy na mapie, wizualnie przedstawiając ich lokalizację.
 
-- [Otwórz](../../map/tracks/index.md#configure-map) (*iOS*) — To ustawienie jest dostępne w menu Konfiguruj mapę. Znajduje się w *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_gpx_tracks"/>* i pozwala na dostęp do [menu kontekstowego wybranej trasy](../../map/tracks/track-context-menu.md) po jej dotknięciu.
+- [Otwórz](../../map/tracks/index.md#configure-map) (*iOS*) — To ustawienie jest dostępne w menu Skonfiguruj mapę. Znajduje się w *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_gpx_tracks"/>* i pozwala na dostęp do [menu kontekstowego wybranej trasy](../../map/tracks/track-context-menu.md) po jej dotknięciu.
 
 - **Wygląd** (*iOS*) — Dostosuj [wygląd tras](../../map/tracks/appearance.md) do swoich preferencji.
 
@@ -202,7 +202,7 @@ Pozycja menu **Wybierz** udostępnia opcje zarządzania folderami i trasami. Ta 
 
 Po dokonaniu wyboru dostępne są następujące kroki:  
 
-- **Pokaż na mapie** — Dzięki tej funkcji możesz wyświetlić wybrane trasy na mapie, aby lepiej zrozumieć ich lokalizację i wzajemne relacje.
+- **Wyświetlanie na mapie** — Dzięki tej funkcji możesz wyświetlić wybrane trasy na mapie, aby lepiej zrozumieć ich lokalizację i wzajemne relacje.
 
 - **Udostępnij** (*Android*) / **Eksportuj** (*iOS*) — Otwiera menu Udostępnianie systemowe i wysyła wybrane trasy jako pliki GPX (.gpx) lub eksportuje wybrane foldery za pomocą wybranej aplikacji lub usługi chmurowej.
 

@@ -29,7 +29,7 @@ Typ trasy *Prosto do punktu* nie jest powiązany z żadnym profilem i może być
 Ten typ wyznaczania trasy nie uwzględnia żadnych przeszkód ani barier, które mogą występować w terenie, takich jak góry, rzeki czy gęste lasy. Nie dostarcza również żadnych informacji o jakości terenu, poziomie trudności trasy ani żadnych innych istotnych czynników, które mogą mieć wpływ na bezpieczeństwo lub wykonalność trasy (sekcja [Szczegóły trasy](../setup/route-details.md) jest pusta).
 
 :::note
-Podczas korzystania z typów nawigacji Prosto do punktu i Łódź potrzebne będą [dane o izobatach](../../plugins/nautical-charts.md#nautical-map-style), które można włączyć i ustawić w menu *Konfiguruj mapę*.
+Podczas korzystania z typów nawigacji Prosto do punktu i Łódź potrzebne będą [dane o izobatach](../../plugins/nautical-charts.md#nautical-map-style), które można włączyć i ustawić w menu *Skonfiguruj mapę*.
 :::
 
 <Tabs groupId="operating-systems" queryString="current-os">

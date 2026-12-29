@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -51,7 +51,8 @@ W tej sekcji opisano, jak OsmAnd wyświetla ślady na mapie oraz dostępne opcje
 | Nazwa tagu | Opis / Wartości |
 |:----------------------------------------|:---------|
 | `<color>`                                 | - Definiuje kolor linii śladu na mapie.  <br/>  - *Ciąg znaków:* Kod koloru HEX `#RRGGBB` lub `#AARRGGBB` |
-| `<width>`                                 | - Określa szerokość linii śladu. <br/>  - *Ciąg znaków:* `„thin”`, `„medium"`, `„bold”` (zdefiniowane przez atrybut „currentTrackWidth”) lub liczba całkowita (1-24) |
+| `<width>`                                 | - Określa szerokość linii śladu. <br/>  - *Ciąg znaków:* `“thin”`, `“medium"`, `“bold”` (zdefiniowane przez atrybut `“currentTrackWidth”`) lub liczba całkowita (1-24) |
+| `<line_style>`                            | - Definiuje styl linii śladu (tylko Android). <br/> - *Ciąg znaków:* `"solid"` (domyślnie), `"dashed"`, `"dotted"` |
 | `<show_arrows>`                           | - Włącza lub wyłącza strzałki kierunku wzdłuż śladu. <br/> - *Wartość logiczna:* `"true"` / `"false"` |
 | `<show_start_finish>`                     | - Pokazuje lub ukrywa znaczniki początku i końca śladu. <br/> - *Wartość logiczna:* `"true"` / `"false"` |
 | `<split_type>`                            | - Określa typ segmentacji śladu. <br/> - *Ciąg znaków:* `"no_split"`, `"distance"`, `"time"` |

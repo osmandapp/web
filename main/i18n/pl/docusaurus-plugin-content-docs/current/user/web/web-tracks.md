@@ -1,5 +1,5 @@
 ---
-source-hash: 0c19d193401abb84484ff5570c24cad44445840c466f64041a7446ed6afebfa6
+source-hash: 691acdae756813975ca88fcb3e5fbca82e793e2046cb84c4dd634c1119a51b49
 sidebar_position: 5
 sidebar_label: Ślady
 title: Ślady
@@ -19,7 +19,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Przegląd {#overview}
 
-Web Planner oferuje prosty sposób pracy z Twoimi osobistymi danymi bezpośrednio w przeglądarce. Po zalogowaniu możesz otworzyć swoje ślady, dostosować je, utworzyć nowe lub wgrać pliki z komputera. 
+Planer internetowy oferuje prosty sposób pracy z Twoimi osobistymi danymi bezpośrednio w przeglądarce. Po zalogowaniu możesz otworzyć swoje ślady, dostosować je, utworzyć nowe lub wgrać pliki z komputera. 
 
 Wszystkie zmiany są automatycznie synchronizowane za pośrednictwem [OsmAnd Cloud](../personal/osmand-cloud.md), więc wszystko, co zaktualizujesz w sieci, pojawi się na Twoich urządzeniach, a wszystko, co utworzysz na telefonie, pojawi się tutaj. Ułatwia to przechodzenie między platformami i utrzymywanie spójności danych, gdziekolwiek używasz OsmAnd.
 
@@ -43,7 +43,7 @@ Sekcja Ślady zawiera wszystkie narzędzia i akcje związane ze śladami. Dostę
 
 ## Import śladów {#import-tracks}
 
-Możesz importować ślady GPX do Web Plannera za pomocą przycisku Import lub przeciągając i upuszczając pliki GPX bezpośrednio na mapę.
+Możesz importować ślady GPX do Planera internetowego za pomocą przycisku Import lub przeciągając i upuszczając pliki GPX bezpośrednio na mapę.
 
 Aby zaimportować ślad metodą przeciągnij i upuść:
 - Otwórz sekcję Ślady.
@@ -111,7 +111,9 @@ W menu z trzema kropkami (⋮) dostępne są dodatkowe działania dla folderu in
 
 Po wybraniu śladu mapa automatycznie centruje się i dostosowuje poziom powiększenia, aby wyświetlić cały ślad w obszarze widocznym na mapie.
 
-Możesz również użyć przycisku **Focus**, aby ukryć wszystkie inne punkty ulubione i ślady na mapie, co ułatwia przeglądanie wybranego śladu. Wyłącz tryb Focus, aby przywrócić widoczność innych obiektów mapy.
+Widoczny ślad możesz też otworzyć bezpośrednio z mapy. Najedź kursorem na linię śladu, aby zobaczyć jego nazwę, a następnie kliknij linię lub tuż obok niej, aby otworzyć panel śladu. Kliknięty punkt jest oznaczony zarówno na linii śladu, jak i na wykresie. Przesuwaj wskaźnik po wykresie, aby zobaczyć inne punkty śladu, lub kliknij w innym miejscu mapy, aby usunąć oznaczenie.
+
+Użyj przycisku **Fokus**, aby ukryć wszystkie inne punkty ulubione i ślady na mapie, co ułatwia przeglądanie wybranego śladu. Wyłącz tryb Fokus, aby przywrócić widoczność innych obiektów mapy.
 
 Po wybraniu śladu z chmury dostępne są następujące funkcje:
 - *Informacje* - wyświetlanie danych śladu.
@@ -121,7 +123,7 @@ Po wybraniu śladu z chmury dostępne są następujące funkcje:
 - *Przelicz Wysokość (Satelita)* - przelicza wartości wysokości dla wybranego śladu i wyświetla je na wykresie wysokości.
 - *Typ drogi* - dzieli ślad na segmenty według klasyfikacji dróg.
 - *Nawierzchnia* - pokazuje typy nawierzchni śladu wzdłuż trasy.
-- *Gładkość* - wyświetla gładność segmentów na podstawie tagów OSM.
+- *Gładkość* - wyświetla gładkość segmentów na podstawie tagów OSM.
 
 ![OsmAnd Web — edycja GPX w chmurze](@site/static/img/web/cloud_track_new.png) ![OsmAnd Web — edycja GPX w chmurze](@site/static/img/web/cloud_track_details_new.png)
 

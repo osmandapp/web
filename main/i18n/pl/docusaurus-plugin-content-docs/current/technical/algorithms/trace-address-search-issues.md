@@ -114,7 +114,7 @@ OsmAnd wykorzystuje dane OpenStreetMap do wyszukiwania adresów, z dodatkowymi �
 
 Rozwiązywanie problemów z adresami w USA:
 
-1. Wprowadzony adres jest **dzielony na komponenty**: `[Numer Domu] [Nazwa Ulicy]`, `[Miasto]`, `[Stan]`, `[Kod Pocztowy]`
+1. Wprowadzony adres jest **dzielony na komponenty**: `[House Number] [Street Name]`, `[City]`, `[State]`, `[ZIP Code]`
 
 2. System **najpierw sprawdza OSM** pod kątem dokładnego dopasowania numerów domów i ulic.
 
