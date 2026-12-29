@@ -1,5 +1,5 @@
 ---
-source-hash: 02488ffc13aed2fc0d33253f071c8dbb2d3bc8a182a496a94f4a68885929b5dd
+source-hash: 560896a055e4a174d8a5e70c8e45a29ab6c2fad5c3a5fc094fb0b235b624583e
 sidebar_position: 2
 title: Baixar Mapas
 ---
@@ -161,7 +161,7 @@ Na tela pequena, o mapa selecionado para download será destacado em amarelo, os
 
 <TabItem value="android" label="Android">
 
-![Função de pesquisa para baixar mapa Android](@site/static/img/settings/search_download_map_3_andr.png) ![Função de pesquisa para baixar mapa Android](@site/static/img/settings/search_download_map_4_andr.png)
+![Função de pesquisa para baixar mapa Android](@site/static/img/settings/search_download_map_3_andr.webp) ![Função de pesquisa para baixar mapa Android](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -175,7 +175,9 @@ Na tela pequena, o mapa selecionado para download será destacado em amarelo, os
 
 A pesquisa facilita a localização de um mapa ou região específica, proporcionando uma forma conveniente e rápida de baixar os dados de que você precisa. Você pode encontrar e baixar o mapa utilizando a [função de pesquisa](../search/index.md).
 
-- Inicie uma pesquisa introduzindo o nome de um país ou região no campo de pesquisa. Em seguida, selecione o mapa necessário na lista que aparece.
+- Inicie uma pesquisa introduzindo o nome de um país, região ou cidade no campo de pesquisa. Em seguida, selecione o mapa necessário na lista que aparece.
+- Os resultados são divididos em *<Translate android="true" ids="regions"/>* e *<Translate android="true" ids="shared_string_maps"/>*. A segunda linha de um resultado mostra o país a que ele pertence.
+- Quando você pesquisa uma cidade, os resultados mostram o mapa que a abrange. Por exemplo, `Amsterdam` encontra o mapa *North Holland*. O nome da cidade é exibido acima do nome do mapa.
 - Os mapas disponíveis para download são exibidos em cinza com um ícone de download, os mapas baixados têm uma cor verde e um botão de menu.
-- Toque no nome do resultado necessário e a lista de mapas regionais será aberta.
+- Toque em uma região para abrir a lista de seus mapas.
 - Selecione [tipos de mapa](../personal/maps-resources.md#map-types): *Mapa padrão, Mapa apenas de estradas, Curvas de nível, Wikipedia*.

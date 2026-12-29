@@ -65,7 +65,7 @@ A configuração *Mostrar ao longo da rota* permite configurar parâmetros adici
 - Para a configuração *Mostrar ao longo da rota*, é recomendável usar [Comandos de voz](../guidance/voice-navigation.md) para navegação.
 - *PDIs, Favoritos e Alertas de trânsito* não são exibidos na lista para uma rota que você já percorreu.
 
-:::info note
+:::info Nota
 A opção **Mostrar ao longo da rota** afeta apenas as listas de PDI e Meus Favoritos, não o mapa em si. Ícones de PDI e Favoritos são exibidos em todos os lugares no mapa independentemente da distância da rota.
 :::
 
@@ -161,7 +161,7 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,
 
 ## Aparência da Linha da Rota {#route-line-appearance}
 
-:::info Pro feature
+:::info Recurso Pro
 A personalização da Linha da Rota é um recurso pago do [**OsmAnd Pro**](../../purchases/index.md) <ProFeature />.
 :::
 

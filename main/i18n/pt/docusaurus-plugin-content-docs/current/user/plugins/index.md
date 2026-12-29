@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title:  Plugins
 ---
@@ -36,7 +36,7 @@ Para acessar a funcionalidade de um plugin, ele deve primeiro ser [ativado](#ena
 
 Vá para: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Ativar*
 
-![Ativar plugins Android](@site/static/img/settings/plugins_enable_android.png) ![Exemplo de plugin Android](@site/static/img/settings/plugin_example_android.png)
+![Ativar plugins Android](@site/static/img/settings/plugins_enable_android.webp) ![Exemplo de plugin Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -78,10 +78,11 @@ Os Plugins do OsmAnd podem aumentar esses grupos de Recursos: **Camadas**, **Wid
 | [Clima](../plugins/weather.md) | [Camada de mapa](../plugins/weather.md#display-weather-on-the-map), [Widget](../plugins/weather#weather-widgets), [Tela](../plugins/weather.md#weather-forecast-screen) |
 | [Visualização de mapa náutico](#nautical-map-view) | [Estilo de mapa](../plugins/nautical-charts.md#nautical-map-style), [Perfil](../plugins/nautical-charts.md#nautical-profile)  |
 | [Visualização de mapa de esqui](#ski-map-view) | [Estilo de mapa](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Perfil](../plugins/ski-maps.md#skiing-profile) |
-|[Notas de áudio/vídeo](#audiovideo-notes) 🤖  | [Camada de mapa](../plugins/audio-video-notes.md#show-all-on-the-map), [Menu de contexto](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
+|[Mídia](#media) 🤖  | [Camada de mapa](../plugins/audio-video-notes.md#show-all-on-the-map), [Menu de contexto](../plugins/audio-video-notes.md#create-a-single-note), [Widget](../plugins/audio-video-notes.md#recording-widget) |
 |[Posição de estacionamento](#parking-position) | [Menu de contexto](../plugins/parking.md#set-a-spot), [Widget](../plugins/parking.md#parking-widget) |
 |[Edição OpenStreetMap](#openstreetmap-editing)| [Camada de mapa](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Camada de mapa](../plugins/mapillary.md#map-layer), [Menu de contexto](../plugins/mapillary.md#map-context-menu) , [Widget](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Camada de mapa](../plugins/panoramax.md#map-layer) |
 |[Sensores externos](#external-sensors) | [Widget](../plugins/external-sensors.md#widgets) |
 |[Métricas do veículo](#vehicle-metrics)  | [Configurações personalizadas](../plugins/vehicle-metrics#scanner-settings), [Widget](../plugins/vehicle-metrics#widgets) |
 |[Astronomia](#astronomy)  | [Tela](../plugins/astronomy.md#star-map-screen), [Menu de Contexto](../plugins/astronomy.md#context-menu) |
@@ -106,7 +107,7 @@ A maioria dos plugins fornece configurações de perfil ou globais específicas,
 
 <TabItem value="android" label="Android">
 
-![Configurações do plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Configurações do plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Configurações do plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Configurações do plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
@@ -126,7 +127,7 @@ Os seguintes plugins fornecem suas próprias configurações:
 |:------------|:-------|
 | [Gravação de viagem](#trip-recording) | Configurar os [modos de operação](../plugins/trip-recording.md#required-setup-parameters) da gravação de viagem |
 | [Clima](#weather) | Configurar unidades de medida para exibir eventos climáticos |
-|[Notes de áudio/vídeo](#audiovideo-notes) 🤖  | Selecionar [formato de vídeo, tempo de armazenamento, etc.](../plugins/audio-video-notes.md#plugin-settings) |
+|[Mídia](#media) 🤖  | Selecionar [formato de vídeo, tempo de armazenamento, etc.](../plugins/audio-video-notes.md#plugin-settings) |
 |[Edição OpenStreetMap](#openstreetmap-editing)| Especificar [login](../plugins/osm-editing.md#settings)  do usuário |
 |  [Sensores externos](#external-sensors) 🤖  | Conectar a dispositivo externo [Configurações](../plugins/external-sensors.md#required-setup-parameters) |
 |  [Acessibilidade](#accessibility) 🤖  | [Configurações](../plugins/accessibility.md#plugin-settings) permitem usar os [recursos de acessibilidade do Android](https://www.android.com/accessibility/) dentro do OsmAnd. |
@@ -170,9 +171,9 @@ A visualização de mapa náutico fornece representação gráfica detalhada de 
 
 A Visualização de Mapa de Esqui mostra cores de inverno e pistas de descida ou cross-country, bem como teleféricos, cadeirinhas, instalações e serviços próximos, o que é útil para navegar em destinos como áreas de recreação, estações de esqui e parques de terreno.
 
-### [Notas de Áudio/Vídeo](./audio-video-notes.md) {#audiovideo-notes}
+### [Mídia](./audio-video-notes.md) {#media}
 
-Crie notas de áudio/vídeo para referência futura, por exemplo, para lembrar um evento, cena ou interação. As notas de áudio/vídeo criadas estão disponíveis em *Meus lugares*, bem como no mapa como uma camada individual de histórias e pensamentos feitos pelo usuário e vinculados a uma geolocalização. Apenas para Android.  
+Crie notas de áudio, vídeo e foto para referência futura, por exemplo, para lembrar um evento, cena ou interação. As notas criadas estão disponíveis na [aba Mídia](../personal/myplaces.md#media) em *Meus lugares*, bem como no mapa como uma camada individual de histórias e pensamentos feitos pelo usuário e vinculados a uma geolocalização. Apenas para Android.  
 
 ### [Posição de Estacionamento](./parking.md) {#parking-position}
 
@@ -185,6 +186,10 @@ O plugin de edição do OpenStreetMap permite que você contribua para o OpenStr
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 Veja vistas em nível de rua de suas rotas ou lugares de interesse, fornecidas por [Mapillary](https://www.mapillary.com/) (é necessária uma conexão com a internet).  
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Explore fotos de nível de rua do [Panoramax](https://panoramax.xyz/), uma plataforma federada de imagens com licença aberta, e veja onde já foram tiradas fotos (é necessária uma conexão com a internet).  
 
 ### [Sensores Externos](./external-sensors.md) {#external-sensors}
 

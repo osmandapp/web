@@ -1,5 +1,5 @@
 ---
-source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
+source-hash: aa2df187c6dd39cf02f3e15f514a0294bb46ae718ca466032c89d18b0501ab53
 sidebar_position: 9
 title: Android Auto
 ios: false
@@ -383,13 +383,15 @@ O OsmAnd no *Android Auto* tem sua própria configuração de modo de mapa, sepa
 - Se você deseja que o modo de exibição do mapa mude automaticamente com base nos sinais do seu veículo, selecione *Automático* (padrão).  
  
 
-### Ampliação do Mapa {#map-magnifier}
+### Lupa {#map-magnifier}
 
-![Ampliação do mapa do Android Auto](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
+![Lupa do Android Auto](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-A *Ampliação do mapa* altera o nível de ampliação do mapa na tela do *Android Auto*. Para alterá-la, vá para *Android Auto (OsmAnd) → Botão de configuração → Ampliação do mapa*, selecione um valor e toque em *Aplicar*. O valor atual é exibido abaixo de *Ampliação do mapa* na lista de configurações.  
+A *Lupa* altera o nível de ampliação do mapa na tela do *Android Auto*. Para alterá-la, vá para *Android Auto (OsmAnd) → Botão de configuração → Lupa*, selecione um valor e toque em *Aplicar*. Durante a navegação, o valor selecionado é aplicado imediatamente, e a lista de configurações é aberta novamente. O valor atual é exibido abaixo de *Lupa* na lista de configurações. 
 
-Para saber como a ampliação afeta a exibição do mapa, consulte [Ampliação do mapa](../map/vector-maps.md#map-magnifier).
+Até que você altere o valor no *Android Auto*, o mapa usa o valor de *Lupa* definido no aplicativo OsmAnd no seu dispositivo. Depois que você aplica um valor na tela do veículo, ele é salvo separadamente, e as alterações no seu dispositivo não o afetam.
+
+Para saber como a ampliação afeta a exibição do mapa, consulte [Lupa](../map/vector-maps.md#map-magnifier).
 
 
 ### Tela Dividida {#split-screen}

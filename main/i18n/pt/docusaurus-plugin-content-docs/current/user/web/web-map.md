@@ -1,5 +1,5 @@
 ---
-source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
+source-hash: 08b7dc41984ceb8233706355b4691209c15d17a0430de1562a11cb1adcc40045
 sidebar_position: 3
 sidebar_label: Mapa
 title: Mapa Global no Site
@@ -73,7 +73,7 @@ O marcador selecionado permanece visível ao fazer zoom no mapa.
 
 Marcadores próximos podem ser ocultados para facilitar a visualização do objeto selecionado.
 
-Quando o tipo de mapa [OsmAnd vector (beta)](#map-type) está ativado, você pode selecionar objetos diretamente no mapa, incluindo POIs, edifícios, números de casas e paradas de transporte público. Ao passar o cursor sobre um objeto selecionável, o ponteiro muda para uma mão com o dedo apontando. Objetos sem nome ou ícone, como ruas e caminhos sem nome, não podem ser selecionados.
+Quando o tipo de mapa [OsmAnd vector (interactive)](#map-type) está ativado, você pode selecionar objetos diretamente no mapa, incluindo POIs, edifícios, números de casas e paradas de transporte público. Ao passar o cursor sobre um objeto selecionável, o ponteiro muda para uma mão com o dedo apontando. Objetos sem nome ou ícone, como ruas e caminhos sem nome, não podem ser selecionados.
 
 Selecionar um objeto abre seu painel de detalhes:
 
@@ -89,16 +89,17 @@ Se vários objetos estiverem localizados no ponto selecionado, o painel os mostr
 
 ## Menu Configurar Mapa {#configure-map-menu}
 
-O menu Configurar Mapa permite gerenciar as configurações de exibição para dados do mapa, como camadas de POI, Favoritos, trilhas, terreno e tipo de mapa. Este menu está disponível após você fazer login na sua conta OsmAnd. Para abri-lo, clique no botão no **canto superior esquerdo** ou acesse-o através do **Menu**.
+O menu Configurar Mapa permite gerenciar as configurações de exibição para dados do mapa, como camadas de POI, Favoritos, trilhas, curvas de nível, terreno e tipo de mapa. Este menu está disponível após você fazer login na sua conta OsmAnd. Para abri-lo, clique no botão no **canto superior esquerdo** ou acesse-o através do **Menu**.
 
 - [Sobreposição de POI...](#poi-overlay). Permite escolher e mostrar as categorias de POI necessárias no mapa.
 - [Favoritos](#favorites). Alterna a exibição de favoritos no mapa.
 - [Trilhas](#tracks). Contém trilhas GPX visíveis no mapa.
 - [Paradas de transporte](#transport-stops). Alterna a exibição de paradas de transporte público no mapa. 
+- [Curvas de nível](#contour-lines). Alterna a exibição de curvas de nível no mapa.
 - [Terreno](#terrain). Ativa ou desativa o esquema de cores do terreno no mapa.
-- [Raster (tiles) / OsmAnd vector (beta)](#map-type). Mostra o tipo de mapa em uso no momento e permite alternar entre o mapa raster e o mapa vetorial.
+- [OsmAnd vector (interactive) / OsmAnd raster (tiles)](#map-type). Mostra o tipo de mapa em uso no momento e permite alternar entre o mapa vetorial e o mapa raster.
 
-![Menu de POIs](@site/static/img/web/configure_map_web_new.webp)
+![Menu Configurar mapa](@site/static/img/web/configure_map_web_new_2.webp)
 
 
 ### Sobreposição de POI {#poi-overlay}
@@ -138,13 +139,14 @@ Cada trilha possui um menu (⋮) com os seguintes comandos:
 
 - **Ocultar trilha**: Oculta a trilha atualmente visível do mapa.  
 - **Tornar trilha visível**: Exibe uma trilha da lista Recentemente visível no mapa.  
+- **Aparência**: Abre o painel Aparência de uma trilha do OsmAnd Cloud. Abaixo deste item, o menu mostra as cores usadas recentemente. Clique em uma cor para aplicá-la à trilha.
 - **Renomear**: Permite renomear a trilha para facilitar a identificação.  
 - **Duplicar**: Cria uma cópia da trilha.
 - **Compartilhar**: Abre a tela de compartilhamento (mesmo que para [Favoritos](../web/web-favorites.md#share)).
 - **Baixar**: Salva a trilha no seu dispositivo local.  
 - **Excluir**: Remove a trilha permanentemente da lista.
 
-Quando você abre uma trilha, um painel com uma barra de ações superior é exibido. A barra mostra o nome da trilha e fornece acesso rápido a ações. Além dos comandos do menu de três pontos, a barra superior inclui **Editar**. **Aparência** atualmente não está ativa.
+Quando você abre uma trilha, um painel com uma barra de ações superior é exibido. A barra mostra o nome da trilha e fornece acesso rápido a ações. Além dos comandos do menu de três pontos, a barra superior inclui **Editar** e **Aparência**. Para trilhas do OsmAnd Cloud, Aparência abre um painel onde você pode alterar a cor e a largura da trilha (*Fina*, *Média*, *Grossa* ou *Personalizada* de 1 a 24) e ativar ou desativar *Setas de direção* e *Ícones de início e fim*. O mapa mostra uma prévia das alterações. Clique em **Aplicar** para salvá-las. **Redefinir para o padrão** retorna os valores do arquivo GPX; clique em **Aplicar** para salvá-los.
 
 O painel da trilha inclui as seguintes abas:
 
@@ -152,7 +154,7 @@ O painel da trilha inclui as seguintes abas:
 - Trilha — atualmente não implementado.
 - Pontos — mostra waypoints e pontos de rota agrupados por tipo.
 
-![Menu Configurar mapa, Trilhas](@site/static/img/web/configure_map_track_new.png) ![Menu Configurar mapa, Trilhas](@site/static/img/web/configure_map_track_2_new.png)
+![Menu Configurar mapa, Trilhas](@site/static/img/web/configure_map_track_new.webp) ![Menu Configurar mapa, Trilhas](@site/static/img/web/configure_map_track_2_new.webp)
 
 ### Paradas de transporte {#transport-stops}
 
@@ -182,9 +184,27 @@ A seção Rotas próximas pode exibir rotas adicionais localizadas próximas à 
 
 ![Paradas de transporte](@site/static/img/web/configure_map_transport_stops.png)
 
+### Curvas de nível {#contour-lines}
+
+As **Curvas de nível** mostram o formato do terreno e sua elevação. Este é um recurso pago, disponível com [Maps+ ou OsmAnd Pro](https://osmand.net/docs/user/purchases/).
+
+Para exibi-las, ative o interruptor **Curvas de nível** no menu Configurar Mapa. O interruptor está desativado por padrão.
+
+As curvas de nível estão disponíveis no mapa [OsmAnd vector (interactive)](#map-type). Se o mapa raster estiver selecionado, o item mostra a dica *Disponível com mapas vetoriais*. Clique nela para mudar o tipo de mapa para vetorial e depois ative o interruptor.
+
+O nível de detalhe depende do zoom do mapa, que é mostrado no URL da página após `#`:
+
+- **Zoom 13** — as curvas de nível aparecem no mapa.
+- **Zoom 14** — aparecem os rótulos de elevação, começando em intervalos de 20 m ou 200 pés.
+- **Zoom 15 e superior** — aparecem rótulos mais detalhados, começando em intervalos de 10 m ou 40 pés.
+
+A elevação é mostrada em pés se a opção de [Unidades de comprimento](#units) selecionada usar pés, e em metros para todas as outras opções.
+
+![Menu Configurar mapa, Curvas de nível](@site/static/img/web/configure_map_contour_lines.webp)
+
 ### Terreno {#terrain}
 
-A seção **Terreno** é um recurso pago <ProFeature/>. Para usar este recurso, você deve primeiro fazer login na sua conta OsmAnd Pro.
+A seção **Terreno** é um recurso pago, disponível com [Maps+ ou OsmAnd Pro](https://osmand.net/docs/user/purchases/). Para usar este recurso, você deve primeiro fazer login na sua conta OsmAnd.
 
 Nesta seção, você pode:
 
@@ -200,12 +220,14 @@ Nesta seção, você pode:
 
 Selecione o item de tipo de mapa no menu Configurar Mapa para escolher uma das seguintes opções:
 
-- **Raster (tiles)** — o tipo de mapa padrão. Neste tipo de mapa, você pode selecionar apenas marcadores exibidos sobre o mapa, como resultados da [Pesquisa](web-search.md), marcadores da [sobreposição de POI](#poi-overlay), [favoritos](#favorites) e [paradas de transporte](#transport-stops).
-- **OsmAnd vector (beta)** — o mapa vetorial. Neste tipo de mapa, você pode [selecionar objetos diretamente no mapa](#selected-object).
+- **OsmAnd vector (interactive)** — o tipo de mapa padrão. Ele mostra dados de mapa detalhados em um estilo semelhante ao do aplicativo OsmAnd. Neste tipo de mapa, você pode [selecionar objetos diretamente no mapa](#selected-object).
+- **OsmAnd raster (tiles)** — o mapa exibido como imagens prontas. Neste tipo de mapa, você pode selecionar apenas marcadores exibidos sobre o mapa, como resultados da [Pesquisa](web-search.md), marcadores da [sobreposição de POI](#poi-overlay), [favoritos](#favorites) e [paradas de transporte](#transport-stops).
 
-O tipo de mapa selecionado é salvo e aplicado na próxima vez que você abrir o mapa. **Redefinir para o padrão** no cabeçalho de Configurar Mapa volta o mapa para **Raster (tiles)**.
+O tipo de mapa selecionado é salvo e aplicado na próxima vez que você abrir o mapa. **Redefinir para o padrão** no cabeçalho de Configurar Mapa volta o mapa para **OsmAnd vector (interactive)**.
 
-O mapa vetorial requer um navegador com suporte a WebGL. Se o WebGL não estiver disponível, o mapa muda automaticamente para **Raster (tiles)**.
+Enquanto o mapa vetorial está carregando, um anel de progresso é exibido no botão Configurar Mapa.
+
+O mapa vetorial requer um navegador com suporte a WebGL. Se o WebGL não estiver disponível, o mapa muda automaticamente para **OsmAnd raster (tiles)**.
 
 
 ## Configurações {#settings}

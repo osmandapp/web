@@ -17,7 +17,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';import Info
 
 ## Visão Geral {#overview}
 
-Os mapas vetoriais destinam-se a ser utilizados como a fonte de dados de mapa padrão para o OsmAnd, pelo que **você precisa transferi-los para o seu dispositivo**. Os mapas vetoriais suportam um grande número de estilos de mapa para diferentes atividades, como ciclismo, caminhadas, condução de carro ou mota de neve, entre outros.  
+Os mapas vetoriais destinam-se a ser utilizados como a fonte de dados de mapa padrão para o OsmAnd, portanto **você precisa baixá-los para o seu dispositivo**. Os mapas vetoriais suportam um grande número de estilos de mapa para diferentes atividades, como ciclismo, caminhadas, condução de carro ou motoneve, entre outros.  
 
 Cada estilo de mapa pode ser personalizado para realçar ou ocultar objetos específicos e para alternar entre os modos diurno e noturno. Os dados do mapa vetorial podem ser aumentados por dados vetoriais e apresentados no estilo de mapa padrão, como informações de *linhas de contorno*. Você pode *criar o seu próprio estilo de mapa OsmAnd* para demonstrar as informações necessárias.
 
@@ -133,7 +133,7 @@ Ir para: *<Translate android="true" ids="shared_string_menu,configure_map,map_wi
 
 </Tabs>
 
-- **<Translate ios="true" ids="rendering_attr_moreDetailed_name"/>**. Mostra polígonos, trilhos, pontos e sinais no mapa com zoom baixo. Isso significa que você pode ver mais detalhes no mapa com baixa ampliação. Note que a renderização no seu dispositivo pode não ser rápida.  
+- **<Translate ios="true" ids="rendering_attr_moreDetailed_name"/>**. Mostra polígonos, trilhas, pontos e sinais no mapa com zoom baixo. Isso significa que você pode ver mais detalhes no mapa com baixa ampliação. Note que a renderização no seu dispositivo pode não ser rápida.  
     ![Parâmetro do mapa - Mais detalhado](@site/static/img/map/map-parameter-more-details.png)
 
 - **<Translate ios="true" ids="rendering_attr_showSurfaces_name"/>**. Mostra o tipo de superfície da estrada. A cor da estrada ajuda a entender qual é a superfície da estrada, como asfalto, grama ou areia. Consulte a [Legenda do mapa](../map-legend/index.md).  

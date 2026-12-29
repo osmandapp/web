@@ -45,7 +45,7 @@ Existem três maneiras de acessar o *menu Detalhes da Rota*.
 
 1. Vá para o *Menu principal → Navegação*, defina a rota e toque no botão *Detalhes*.
 2. Toque no ícone *Navegação* na tela do mapa, defina a rota e toque no botão *Detalhes*.
-3. Vá para o menu *Meus Locais*, toque em qualquer trilha disponível na lista *Menu → Meus Locais → Trilhas*, selecione o ícone *Navegação* no menu de contexto da trilha em *Visão Geral* e toque em *Detalhes*.  
+3. Vá para o menu *Meus Lugares*, toque em qualquer trilha disponível na lista *Menu → Meus Lugares → Trilhas*, selecione o ícone *Navegação* no menu de contexto da trilha em *Visão Geral* e toque em *Detalhes*.  
 
 Dependendo das [configurações de perfil](../../personal/profiles.md) selecionadas e do [tipo de roteamento](../../navigation/routing/osmand-routing.md#routing-types) selecionado, alguns detalhes da rota podem não ser exibidos. Além disso, os detalhes da rota dependem muito da *cobertura de dados do OpenStreetMap*.
 
@@ -107,7 +107,7 @@ Os dados de altitude no mapa (entre 70 graus de latitude norte e 70 graus de lat
 
 
 <details>
-<summary>DEM (DSM) data</summary>
+<summary>Dados DEM (DSM)</summary>
  - <a href="https://www.eorc.jaxa.jp/ALOS/en/index_e.htm">ALOS DEM</a>. The original data used for this product was supplied by JAXA’s AW3D.<br/>
  - <a href="http://hydro.iis.u-tokyo.ac.jp/~yamadai/MERIT_DEM">MERIT DEM.</a><br/>
  - <a href="https://doi.org/10.7910/DVN/OHHUKH">ArcticDEM</a>: Porter, Claire; Morin, Paul; Howat, Ian; Noh, Myoung-Jon; Bates, Brian; Peterman, Kenneth; Keesey, Scott; Schlenk, Matthew; Gardiner, Judith; Tomko, Karen; Willis, Michael; Kelleher, Cole; Cloutier, Michael; Husby, Eric; Foga, Steven; Nakamura, Hitomi; Platson, Melisa; Wethington, Michael, Jr.; Williamson, Cathleen; Bauer, Gregory; Enos, Jeremy; Arnold, Galen; Kramer, William; Becker, Peter; Doshi, Abhijit; D’Souza, Cristelle; Cummens, Pat; Laurier, Fabien; Bojesen, Mikkel, 2018, “ArcticDEM”, Harvard Dataverse, V1.<br/>
@@ -136,7 +136,7 @@ Os dados de altitude no mapa (entre 70 graus de latitude norte e 70 graus de lat
 
 Os [gráficos](../../map/tracks/track-context-menu.md#altitude--speed-graphs) exibem visualmente informações sobre a altitude e a inclinação da sua rota de navegação e sua posição atual neste gráfico com a altitude e a inclinação atuais. O gráfico é plotado em dois eixos. O eixo X é a distância em sua rota. O primeiro eixo Y é a altitude acima do nível do mar, cujo valor depende do terreno, e o segundo eixo Y é a [inclinação](https://en.wikipedia.org/wiki/Grade_(slope)) aproximada. Você pode visualizar o gráfico de elevação para toda a rota ou apenas para um intervalo selecionado, dimensionando o gráfico.  
 
-- ***Zoom in/out***. Por padrão, o gráfico mostra a rota da localização atual até o ponto de destino. Você pode usar [movimentos de dois dedos](../../map/interact-with-map.md#gestures) para aumentar e diminuir o zoom para uma visualização mais detalhada. Você também pode mover o gráfico para a direita, para frente na rota e para trás para a localização atual. *Tais manipulações também se referem ao bloco visual de informações no bloco [Atributos da Estrada](#road-attributes).*  
+- ***Aumentar/diminuir o zoom***. Por padrão, o gráfico mostra a rota da localização atual até o ponto de destino. Você pode usar [movimentos de dois dedos](../../map/interact-with-map.md#gestures) para aumentar e diminuir o zoom para uma visualização mais detalhada. Você também pode mover o gráfico para a direita, para frente na rota e para trás para a localização atual. *Tais manipulações também se referem ao bloco visual de informações no bloco [Atributos da Estrada](#road-attributes).*  
 
 - ***Pino de Localização***. Se você quiser ver as informações em um ponto específico à frente em sua rota, você pode tocar em qualquer lugar do gráfico e um ponteiro com altitude e porcentagem de inclinação aparecerá.  
 

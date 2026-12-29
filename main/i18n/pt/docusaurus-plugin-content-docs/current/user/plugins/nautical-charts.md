@@ -1,5 +1,5 @@
 ---
-source-hash: 470447687509454a83c4d6eeaff5fbef4b59e351e6fffa6397d47509009df4d8
+source-hash: b15adefd24d5c04a6341462fee233e784df5efd7f8664b9335c53a0661d5a594
 sidebar_position: 8
 title: Vista de Mapa Náutico
 ---
@@ -170,7 +170,7 @@ O mapa náutico pode ser incluído em qualquer perfil. No entanto, é mais valio
 
 ## Estilo de Mapa Náutico {#nautical-map-style}
 
-O plugin Náutico no OsmAnd estende os estilos de mapa da camada vetorial com o estilo de mapa Náutico. Ele permite exibir dados do mapa de acordo com as regras do mapa Náutico, por exemplo: áreas amarelas para terra e baixios, áreas azuis claras para águas rasas, etc. Para mais informações, consulte a [Legenda do mapa](../../user/map-legend/nautical-map.md).  
+O plugin Náutico no OsmAnd estende os estilos de mapa da camada vetorial com o estilo de mapa Náutico. Ele permite exibir dados do mapa de acordo com as regras do mapa Náutico, por exemplo: áreas amarelas para terra e baixios, áreas azuis claras para águas rasas, áreas verdes claras com o padrão "NR" para [reservas naturais](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve), etc. Para mais informações, consulte a [Legenda do mapa](../../user/map-legend/nautical-map.md).  
 
 
 ### Detalhe do Fundo do Mar {#seabed-detail}
@@ -187,7 +187,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,rende
 
 <TabItem value="ios" label="iOS">  
 
-Go to: *Menu → Configure map → Map style → Details → Seabed detail*
+Vá para: *Menu → Configurar mapa → Estilo do mapa → Detalhes → Detalhe do fundo do mar*
 
 ![Detalhes do fundo do mar](@site/static/img/plugins/nautical-charts/ios_seabed_details.png)
 

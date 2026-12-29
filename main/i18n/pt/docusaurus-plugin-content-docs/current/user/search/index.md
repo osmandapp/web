@@ -1,5 +1,5 @@
 ---
-source-hash: bf407399cdc5546133d08abd4e5c9fb3226abf61b6a07f922fcb5088bb047056
+source-hash: 557d0786f6663c4a73be356408d625cbb541a0370db4fc2c555f15942e184055
 sidebar_position: 5
 title: Pesquisar
 ---
@@ -14,12 +14,12 @@ import Translate from '@site/src/components/Translate.js';
 
 ### Visão geral {#overview}
 
-A **Pesquisa** é uma ferramenta importante do OsmAnd que permite encontrar os locais, objetos ou endereços necessários. As opções de pesquisa disponíveis fornecem diferentes maneiras de encontrar objetos. Você pode usar a pesquisa por endereço para navegação precisa, pesquisa por categorias de POI para encontrar os objetos mais próximos, a aba Explorar para descobrir locais populares próximos e voltar a lugares do seu histórico, e pesquisa por coordenadas para localização precisa.
+A **Pesquisa** é uma ferramenta importante do OsmAnd que permite encontrar os locais, objetos ou endereços necessários. As opções de pesquisa disponíveis fornecem diferentes maneiras de encontrar objetos. Você pode usar a pesquisa por endereço para navegação precisa, pesquisa por categorias de POI para encontrar os objetos mais próximos, a aba Explorar para descobrir lugares populares próximos e voltar a lugares do seu histórico, e pesquisa por coordenadas para localização precisa.
 
 
 ### [Pesquisar Tudo](./search-all.md) {#search-all}
 
-A ferramenta de Pesquisa encontra endereços, pontos de interesse, coordenadas e nomes de lugares inseridos em um único campo de pesquisa. O artigo também aborda a classificação dos resultados da pesquisa, a Pesquisa nas proximidades e a Pesquisa no mapa.
+A ferramenta de Pesquisa encontra endereços, pontos de interesse, coordenadas e nomes de lugares inseridos em um único campo de pesquisa. O artigo também aborda a classificação dos resultados da pesquisa, a função Pesquisar ao redor e a Pesquisa no mapa.
 
 
 ### [Pesquisar Endereço](./search-address.md) {#search-address}
@@ -29,7 +29,7 @@ A pesquisa de endereço ajuda você a encontrar um endereço exato digitando-o p
 
 ### [Explorar na Pesquisa](./search-history.md) {#search-explore}
 
-A aba Explorar ajuda você a descobrir locais populares ao seu redor e voltar a lugares do seu histórico. No Android, a aba tem duas seções. Locais populares próximos mostra marcos bem conhecidos e atrações perto da sua localização, e Histórico lista suas pesquisas e destinos de navegação anteriores. No iOS, apenas o histórico de pesquisa está disponível, na aba Histórico.
+A aba Explorar ajuda você a descobrir lugares populares ao seu redor e voltar a lugares do seu histórico. A aba tem duas seções. Lugares populares próximos mostra marcos bem conhecidos e atrações perto da sua localização, e Histórico lista suas pesquisas e destinos de navegação anteriores. 
 
 
 ### [Pesquisar POI](./search-poi.md) {#search-poi}

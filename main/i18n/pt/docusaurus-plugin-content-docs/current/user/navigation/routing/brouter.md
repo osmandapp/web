@@ -127,8 +127,8 @@ Então o perfil "minhastring" será usado no aplicativo Brouter. Este novo mapea
 ### Exemplos: Nome do perfil OsmAnd-app Brouter-app {#examples-osmand-profile-name-brouter-app}
 
 ```xml
-Brouter[trekking] o perfil "trekking" será usado arquivo: trekking.brf
-Brouter[fastbike] o perfil "fastbike" será usado arquivo: fastbike.brf
+Brouter[trekking] "trekking" profile will be used file: trekking.brf
+Brouter[fastbike] "fastbike" profile will be used file: fastbike.brf
 ....
 ```
 

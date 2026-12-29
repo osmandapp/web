@@ -38,7 +38,7 @@ Para usar o plugin *Edição do OpenStreetMap*, deve fazer as seguintes configur
 - *<Translate android="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name,shared_string_settings"/>*  
 - *<Translate android="true" ids="shared_string_menu,configure_profile,plugins_settings,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
+![Configurações do plugin de edição do OpenStreetMap Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
 
 </TabItem>
 
@@ -47,7 +47,7 @@ Para usar o plugin *Edição do OpenStreetMap*, deve fazer as seguintes configur
 - *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name"/>*
 - *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
+![Configurações do plugin de edição do OpenStreetMap Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
 
 </TabItem>
 
@@ -61,7 +61,7 @@ As configurações do plugin são globais e aplicam-se a todos os perfis.
 - **<Translate android="true" ids="offline_edition"/>**. Se esta configuração estiver ativada, as alterações são primeiro salvas localmente (botão *Salvar*) e carregadas sob demanda. Se a configuração estiver desativada, as alterações são carregadas imediatamente (botão *Carregar*).
 - **<Translate android="true" ids="use_dev_url"/>** *(apenas Android)*. Permite ativar [dev.openstreetmap.org](https://dev.openstreetmap.org/) em vez de [openstreetmap.org](http://openstreetmap.org/) para testar o carregamento de Notas OSM, POIs ou trilhas GPS. Quando ativado, é automaticamente desconectado do OpenStreetMap.org. Esta configuração está disponível na lista apenas quando o *plugin de desenvolvimento do OsmAnd* está ativado.
 - [<Translate android="true" ids="map_updates_for_mappers"/>](#free-map-updates-for-mappers).
-- **<Translate android="true" ids="layer_osm_edits"/>**. Toque para abrir [*Menu → Meus locais → Edições OSM*](../personal/myplaces.md). Esta aba lista as suas notas OSM não editadas. As seguintes ações estão disponíveis com a nota: *Carregar*, *Mostrar no mapa*, *Modificar nota OSM*, *Excluir*. Notas carregadas ou excluídas não são mais exibidas na lista. No iOS, você também pode usar o modo Selecionar para escolher vários itens e carregá-los ou excluí-los de uma só vez. 
+- **<Translate android="true" ids="layer_osm_edits"/>**. Toque para abrir [*Menu → Meus lugares → Edições OSM*](../personal/myplaces.md). Esta aba lista as suas notas OSM não editadas. As seguintes ações estão disponíveis com a nota: *Carregar*, *Mostrar no mapa*, *Modificar nota OSM*, *Excluir*. Notas carregadas ou excluídas não são mais exibidas na lista. No iOS, você também pode usar o modo Selecionar para escolher vários itens e carregá-los ou excluí-los de uma só vez. 
 
 :::note
 Se tiver uma assinatura [OsmAnd Pro](../purchases/android.md#pro-features), as alterações feitas no OSM aparecerão no seu mapa OsmAnd dentro de uma hora. Certifique-se de que as [Atualizações em tempo real](../personal/maps-resources.md#live-updates) estão ativadas.
@@ -178,7 +178,7 @@ O plugin de edição do OpenStreetMap permite criar novos objetos no mapa chamad
 Você pode facilmente adicionar [tags](https://wiki.openstreetmap.org/wiki/Tags) OSM ao POI. Ao inserir vários caracteres na barra de pesquisa, o programa sugere possíveis tags.  
 
 **Modificações offline.**  
-Você pode visualizar, carregar para o OSM ou excluir POIs em *Meus locais → Edições OSM*. Você também pode exportar as suas alterações de POIs OSM para um [arquivo OSC](https://wiki.openstreetmap.org/wiki/OsmChange) e importá-lo para o [JOSM](https://wiki.openstreetmap.org/wiki/JOSM).  
+Você pode visualizar, carregar para o OSM ou excluir POIs em *Meus lugares → Edições OSM*. Você também pode exportar as suas alterações de POIs OSM para um [arquivo OSC](https://wiki.openstreetmap.org/wiki/OsmChange) e importá-lo para o [JOSM](https://wiki.openstreetmap.org/wiki/JOSM).  
 
 ### Adicionar tipos de POI não suportados {#add-unsupported-poi-types}
 
@@ -244,7 +244,7 @@ As trilhas GPS que gravou são úteis para:
 - **Navegação**. Com base nos dados do arquivo GPX que carregou, os aplicativos de navegação e dispositivos especiais podem calcular trilhas.
 - **Para compartilhar informações** sobre as trilhas e rotas que gravou em [mapas baseados no OpenStreetMap](https://wiki.openstreetmap.org/wiki/Track_drawing_websites).  
 
-:::info NOTE
+:::info NOTA
 As suas trilhas serão adicionadas aos [rastros OSM](https://www.openstreetmap.org/traces) dentro de uma hora, onde estarão disponíveis para você e outros visualizarem, pesquisarem e usarem.
 :::  
 
@@ -256,13 +256,13 @@ As suas trilhas serão adicionadas aos [rastros OSM](https://www.openstreetmap.o
 
 <TabItem value="android" label="Android">
 
-![OpenStretMap editing plugin GPX to OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
+![Plugin de edição do OpenStreetMap: GPX para OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OpenStretMap editing plugin GPX to OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
+![Plugin de edição do OpenStreetMap: GPX para OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
 
 </TabItem>
 

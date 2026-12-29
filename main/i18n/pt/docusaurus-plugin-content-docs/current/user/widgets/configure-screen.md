@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title:  Configurar Tela
 ---
@@ -616,6 +616,13 @@ Quando **<Translate ios="true" ids="screen_elements"/>** está definido como **<
 - **<Translate ios="true" ids="copy_from_portrait_layout"/>** – disponível na aba Paisagem. Copia a lista de widgets do painel do layout Retrato.
 
 Apenas a lista de widgets é copiada, e a operação se aplica dentro do mesmo perfil.
+
+No iPhone Duo, a configuração **<Translate ios="true" ids="unfolded_screen"/>** em *<Translate ios="true" ids="layer_map_appearance"/>* define se o layout **<Translate ios="true" ids="map_orientation_portrait"/>** ou **<Translate ios="true" ids="map_orientation_landscape"/>** é usado quando o dispositivo está desdobrado. A configuração é salva separadamente para cada perfil. Quando o dispositivo está dobrado, o layout acompanha a orientação da tela, como de costume.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – o layout Retrato é sempre usado na tela desdobrada.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – o layout Paisagem é usado quando o dispositivo é segurado na vertical, e o layout Retrato quando é segurado de lado.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – o layout Retrato é usado quando o dispositivo é segurado na vertical, e o layout Paisagem quando é segurado de lado.
+- **<Translate ios="true" ids="shared_string_always"/>** – o layout Paisagem é sempre usado na tela desdobrada. Esta opção é selecionada por padrão.
 
 </TabItem>
 

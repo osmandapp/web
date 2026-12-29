@@ -191,16 +191,16 @@ O plugin *Rastreador de embarcações AIS* oferece várias configurações para 
 | Endereço IP | Defina o IP da fonte de dados AIS (se TCP for usado) | `192.168.200.16` |
 | Porta TCP   | Defina o número da porta TCP para dados AIS | `4001` |
 | Porta UDP   | Defina a porta UDP para recepção AIS do OsmAnd  | `10110` |
-| Receber dados AIS mesmo se o OsmAnd estiver pausado (*somente Android*)   | Mantenha o ouvinte de mensagens AIS em execução se o OsmAnd estiver pausado ou em segundo plano. Se desativado, nenhuma mensagem AIS é recebida quando o OsmAnd está em segundo plano  | `Sim/Não` |
-| Usar NMEA como fonte de localização (*somente iOS*)   | Use posições GPS de mensagens NMEA RMC/GGA como Minha localização  | `Ligado/Desligado` |
+| Receber dados AIS mesmo se o OsmAnd estiver pausado (*somente Android*)   | Mantenha o ouvinte de mensagens AIS em execução se o OsmAnd estiver pausado ou em segundo plano. Se desativado, nenhuma mensagem AIS é recebida quando o OsmAnd está em segundo plano  | `Yes/No` |
+| Usar NMEA como fonte de localização (*somente iOS*)   | Use posições GPS de mensagens NMEA RMC/GGA como Minha localização  | `On/Off` |
 | | | |
 | **Tempo limite de recepção de sinal AIS** | |  |
-| Tempo limite de embarcação desatualizada      | Defina o tempo limite para visibilidade desatualizada da embarcação: após esse tempo sem recepção de sinal, o símbolo da embarcação será riscado | `2 - 15 min / Desativado` |
+| Tempo limite de embarcação desatualizada      | Defina o tempo limite para visibilidade desatualizada da embarcação: após esse tempo sem recepção de sinal, o símbolo da embarcação será riscado | `2 - 15 min / Disabled` |
 | Tempo limite para visibilidade quando a embarcação é perdida     | Defina um tempo limite para visibilidade de objetos AIS: se nenhum sinal for recebido dentro da duração especificada, o objeto será removido automaticamente da exibição | `3 - 20 min` |
 | | | |
 | **Alertas de Ponto de Aproximação Mais Próximo (CPA)** | | |
-| Tempo de Aviso de CPA | A embarcação é marcada em vermelho se o tempo para o CPA estiver abaixo deste limite | `1 - 60 min / Desativado` |
-| Distância de Aviso de CPA | A embarcação é marcada em vermelho se a distância para o CPA estiver abaixo deste limite | `0.02 - 2 milhas náuticas` |
+| Tempo de Aviso de CPA | A embarcação é marcada em vermelho se o tempo para o CPA estiver abaixo deste limite | `1 - 60 min / Disabled` |
+| Distância de Aviso de CPA | A embarcação é marcada em vermelho se a distância para o CPA estiver abaixo deste limite | `0.02 - 2 nautical miles` |
 
 
 ### Modo de Simulação AIS {#ais-simulation-mode}

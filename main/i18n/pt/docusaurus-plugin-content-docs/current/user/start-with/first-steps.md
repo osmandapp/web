@@ -284,7 +284,7 @@ O OsmAnd permite que você faça várias marcações no Mapa para suas necessida
 
 </Tabs>
 
-[Leia mais](../map/point-layers-on-map.md) about points on the map.
+[Leia mais](../map/point-layers-on-map.md) sobre os pontos no mapa.
 
 
 ### Como navegar e encontrar pontos de interesse {#how-to-browse--find-point-of-interest}

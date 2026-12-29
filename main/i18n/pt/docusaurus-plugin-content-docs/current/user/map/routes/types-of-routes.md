@@ -27,41 +27,41 @@ Você pode configurar a filtragem de alguns tipos de rotas no menu [Configurar M
 [Rotas de ciclismo](https://wiki.openstreetmap.org/wiki/Cycle_routes) estão presentes nos seguintes tipos: *local* (`lcn`), *regional* (`rcn`), *nacional* (`ncn`), *internacional* (`icn`) e *não classificada*. Além disso, as rotas de ciclismo podem fazer parte de [Redes de nós](https://wiki.openstreetmap.org/wiki/Tag:network:type%3Dnode_network). Você pode escolher como atribuir cor aos segmentos da rota:
 
 - ***<Translate android="true" ids="layer_route"/>***.  
-![Map routes - cycle routes](@site/static/img/map/map-routes-cycle-routes.png)
+![Rotas no mapa - rotas de ciclismo](@site/static/img/map/map-routes-cycle-routes.png)
 
 - ***<Translate android="true" ids="rendering_value_walkingRoutesOSMCNodes_name"/>***.  
-![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Rotas no mapa - redes de nós de ciclismo](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 Você pode encontrar mais informações no artigo [Legenda do Mapa](../../map-legend/osmand.md#cycling).
 
 
-## Mountain bike {#mountain-bike}
+## Ciclismo de montanha {#mountain-bike}
 
 As rotas de MTB têm um mapeamento específico no [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Tag:route%3Dmtb) e podem ser selecionadas separadamente das rotas de ciclismo.
 
 - ***<Translate android="true" ids="mtb_scale"/>***.  Mostra trilhas de acordo com a escala MTB. Mais informações estão no artigo [Legenda do Mapa](../../map-legend/osmand.md#mtb).  
-![Map routes - MTB trails](@site/static/img/map/map-routes-mtb-trails.png)  
+![Rotas no mapa - trilhas de MTB](@site/static/img/map/map-routes-mtb-trails.png)  
 
 - ***<Translate android="true" ids="mtb_imba"/>***.  Mostra trilhas de MTB de acordo com a International Mountain Bicycling Association, [MTB IMBA](https://www.imba.com/). Mais informações estão no artigo [Legenda do mapa](../../map-legend/osmand.md#mtb).  
-![Map routes - MTB trails](@site/static/img/map/map-routes-mtb_imba-trails.png)
+![Rotas no mapa - trilhas de MTB](@site/static/img/map/map-routes-mtb_imba-trails.png)
 
 ## Caminhada / Trilha {#hiking--walking}
 
 [Rotas de caminhada](https://wiki.openstreetmap.org/wiki/Walking_Routes) estão presentes nos seguintes tipos: *local* (`lwn`), *regional* (`rwn`), *nacional* (`nwn`), *internacional* (`iwn`) e *não classificada*. Além disso, as rotas de caminhada podem fazer parte de [Redes de nós](https://wiki.openstreetmap.org/wiki/Tag:network:type%3Dnode_network). O OsmAnd não separa rotas de caminhada e trilhas e as combina em 1 grupo. Você pode escolher como atribuir cor aos segmentos da rota:
 
 - ***<Translate android="true" ids="rendering_value_walkingRoutesOSMC_name"/>***.  Colore as rotas de acordo com sua [cor local](https://wiki.openstreetmap.org/wiki/Key:osmc:symbol#Maps_that_show_osmc:symbol) individual (se disponível no OpenStreetMap) e o símbolo do escudo turístico.  
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)
+![Rotas no mapa - caminhada OSMC](@site/static/img/map/map-routes-hiking-osmc.png)
 
 - ***<Translate android="true" ids="rendering_value_walkingRoutesScopeOSMC_name"/>***.  Colore por [afiliação de rede](https://wiki.openstreetmap.org/wiki/Key:osmc:symbol#Maps_that_show_osmc:symbol).  
-![Map routes - hiking network](@site/static/img/map/map-routes-hiking-network.png)
+![Rotas no mapa - rede de caminhada](@site/static/img/map/map-routes-hiking-network.png)
 
 - ***<Translate android="true" ids="rendering_value_walkingRoutesOSMCNodes_name"/>***.  Colore as rotas de acordo com o tipo de [rede de nós](https://wiki.openstreetmap.org/wiki/Node_Networks) (internacional, regional ou local).  
-![Map routes - hiking node networks](@site/static/img/map/map-routes-hiking-node-networks.png)
+![Rotas no mapa - redes de nós de caminhada](@site/static/img/map/map-routes-hiking-node-networks.png)
 
 
 ## Trilhas de Dirt Bike {#dirt-bike-trails}
 
-![Map routes - Dirt Bike Trails](@site/static/img/map/map-routes-dirt-bike-trails.png)
+![Rotas no mapa - trilhas de dirt bike](@site/static/img/map/map-routes-dirt-bike-trails.png)
 
 O recurso **Trilhas de Dirt Bike** permite exibir rotas específicas para dirt bike no mapa com base na tag `dirtbike:scale`. Esta escala destaca trilhas adequadas para dirt bike, com uma sobreposição colorida mostrando níveis de dificuldade ([Legenda do Mapa](../../map-legend/osmand.md#dirtbike-scale)).  
 
@@ -70,7 +70,7 @@ Você pode ativar este recurso em *Menu → Configurar mapa → Rotas → Rotas 
 
 ## Rotas de Escalada {#climbing-routes}
 
-![Map routes - Climbing Routes](@site/static/img/map/map-routes-climbing-routes.png)
+![Rotas no mapa - rotas de escalada](@site/static/img/map/map-routes-climbing-routes.png)
 
 O OsmAnd suporta *áreas de escalada* (`climbing=area`) e *paredões de escalada* (`climbing=crag`), permitindo que você encontre locais de [escalada em rocha](https://wiki.openstreetmap.org/wiki/Climbing) diretamente no mapa.
 
@@ -91,7 +91,7 @@ Para ativar locais de escalada no mapa, vá para: *Menu → Configurar Mapa → 
 
 ## Grau de Dificuldade de Trilhas de Caminhada {#hiking-trails-difficulty-grade}
 
-![Map routes - alpine hiking](@site/static/img/map/map-routes-alpine-hiking.png)
+![Rotas no mapa - caminhada alpina](@site/static/img/map/map-routes-alpine-hiking.png)
 
 Alguns segmentos de estrada podem fazer parte de muitas rotas, mas podem ser coloridos individualmente para representar a dificuldade do segmento em áreas montanhosas. Atualmente, o OsmAnd suporta classificações italiana e suíça, e cada uma tem uma lista específica de requisitos de equipamento para acessar este segmento.  
 
@@ -102,31 +102,31 @@ Alguns segmentos de estrada podem fazer parte de muitas rotas, mas podem ser col
 ## Pistas e rotas de esqui {#ski-slopes-and-routes}
 
 - _Pistas e rotas de esqui_ no estilo de mapa _Inverno e Esqui_.  
-![Map routes - ski slopes](@site/static/img/map/map-routes-ski-slopes.png)
+![Rotas no mapa - pistas de esqui](@site/static/img/map/map-routes-ski-slopes.png)
 
 - _Pistas e rotas de esqui_ no estilo de mapa _OsmAnd padrão_.  
-![Map routes - ski slopes](@site/static/img/map/map-routes-ski-slopes_1.png)
+![Rotas no mapa - pistas de esqui](@site/static/img/map/map-routes-ski-slopes_1.png)
 
 Pistas e rotas de esqui são um grupo específico de [rotas](https://wiki.openstreetmap.org/wiki/Tag:route%3Dski) no OpenStreetMap. Normalmente, essas rotas podem ser usadas com o estilo de mapa [Inverno e Esqui](../../map/map-styles.md#winter-and-ski) com todas as [Pistas](https://wiki.openstreetmap.org/wiki/Pistes) visíveis. Se outro estilo de mapa estiver ativo, um banner é exibido sugerindo a troca para [Inverno e Esqui](../../map/map-styles.md#winter-and-ski) (*somente Android*) e apenas as Pistas são mostradas. Toque em ***Alternar*** para alterar o estilo do mapa sem sair da tela atual, ou ***Mais tarde*** para ocultar o banner.
 
 
 ## Trilhas de snowmobile {#snowmobile-trails}
 
-![Map routes - snowmobile](@site/static/img/map/snowmobile_trail_new.png)
+![Rotas no mapa - snowmobile](@site/static/img/map/snowmobile_trail_new.png)
 
 Trilhas de snowmobile são mapeadas no [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Tag:route%3Dsnowmobile) como `route=snowmobile`. Elas são usadas para recreação de inverno e para conectar áreas remotas durante a temporada de neve. No OsmAnd, as trilhas de snowmobile são clicáveis, consulte a seção [Ações com Rotas](./index.md#actions-with-routes).
 
 
 ## Rotas de cavalo {#horse-routes}
 
-![Map routes - horse routes](@site/static/img/map/map-routes-horse.png)
+![Rotas no mapa - rotas de cavalo](@site/static/img/map/map-routes-horse.png)
 
 [Rotas de cavalo](https://wiki.openstreetmap.org/wiki/Tag:route%3Dhorse) são exibidas como rotas indicadas por cores com símbolos para equitação.  
 
 
 ## Esportes de águas brancas {#whitewater-sports}
 
-![Map routes - whitewater sport](@site/static/img/map/map-routes-whitewater-sport.png)
+![Rotas no mapa - esportes de águas brancas](@site/static/img/map/map-routes-whitewater-sport.png)
 
 [Rotas de águas brancas](https://wiki.openstreetmap.org/wiki/Tag:route%3Dcanoe) são mostradas junto com ícones de acesso, áreas de perigo e corredeiras próximas para [turismo de águas brancas](https://wiki.openstreetmap.org/wiki/Whitewater_sports#Whitewater_Map). Consulte [Recursos de águas brancas](../../map-legend/osmand.md#whitewater-features) na Legenda do Mapa para graus de corredeiras, graus de seção do rio e símbolos relacionados.
 

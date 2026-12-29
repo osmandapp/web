@@ -1,5 +1,5 @@
 ---
-source-hash: e98c351cba570a3605d5821b0bfecb95cb14ab0ee196bea305605c28b70da756
+source-hash: 5f0c40dafc071f723cf3e409a25e2160e91c3a7a655a401e44f1a51a32852653
 sidebar_position: 7
 title: Favoritos
 ---
@@ -171,7 +171,7 @@ A seção Mídia permite anexar fotos, vídeos, gravações de áudio e imagens 
 
 Após anexar a mídia, ela aparece no cartão Mídia no menu de contexto do favorito. Se nenhuma mídia estiver anexada, o cartão mostra *Sem mídia* e um botão *Adicionar*. O mesmo cartão Mídia também está disponível para [Waypoints](../map/tracks/track-context-menu.md#points--waypoints).
 
-Notas de áudio, vídeo e foto criadas com o [plugin Notas de Áudio/Vídeo](../plugins/audio-video-notes.md) também são salvas como favoritos com mídia anexada.
+Notas de áudio, vídeo e foto criadas com o [plugin Mídia](../plugins/audio-video-notes.md) também são salvas como favoritos com mídia anexada. Toda a mídia anexada a favoritos também está disponível na [aba Mídia](../personal/myplaces.md#media) de Meus Lugares.
 
 O cartão Mídia exibe visualizações dos itens anexados. Os itens exibidos seguem a ordem de classificação selecionada. Toque em *Mostrar tudo* para abrir a galeria completa. A galeria exibe toda a mídia anexada ao favorito selecionado.
 
@@ -275,7 +275,7 @@ As ações disponíveis para os pontos favoritos selecionados são as seguintes:
 
 - **Compartilhar** — Exportar pontos selecionados como um arquivo Favorites.gpx.
 - **Mover** — Mover pontos favoritos selecionados para outra pasta.
-- **Alterar aparência** — Alterar a aparência dos pontos favoritos selecionados.
+- **Alterar aparência** — Alterar a cor, o ícone e a forma dos pontos favoritos selecionados. Selecione *<Translate ios="true" ids="shared_string_unchanged"/>* para manter o estilo individual de cada ponto.
 - **Adicionar aos marcadores do mapa** — Adicionar pontos selecionados à lista de Marcadores do Mapa.
 - **Adicionar à trilha** — Adicionar pontos selecionados a uma trilha.
 - **Adicionar à navegação** — Adicionar pontos selecionados à navegação.
@@ -319,7 +319,7 @@ No Android, use o ***Menu de três pontos*** ao lado de cada pasta para gerencia
 - **<Translate android="true" ids="shared_string_move"/>** — Mova a pasta selecionada, incluindo todos os pontos favoritos e subpastas aninhadas, para outra pasta. A pasta atual e suas subpastas não podem ser selecionadas como destino.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Remover dos marcadores do mapa** — Adicione todos os pontos favoritos da pasta à *lista de marcadores do mapa* ou remova-os conforme necessário para fácil referência.
 - **<Translate android="true" ids="add_to_a_track"/>** — Adicione todos os pontos favoritos da pasta selecionada a uma trilha. Isso abre a tela de seleção de trilhas onde você pode escolher ou criar uma trilha.
-- **Adicionar à navegação** (*somente iOS*) — Adicione todos os pontos favoritos da pasta selecionada à navegação.
+- **<Translate android="true" ids="add_to_navigation"/>** — Adicione todos os pontos favoritos da pasta selecionada, incluindo subpastas, à navegação.
 - **<Translate android="true" ids="shared_string_delete"/>** — Exclua permanentemente a pasta de favoritos selecionada e todos os pontos dentro dela.
 
 ### Alterar Aparência do Grupo {#change-group-appearance}
@@ -353,8 +353,10 @@ A opção **Alterar Aparência do Grupo** permite definir um estilo padrão para
 Se os favoritos em uma pasta já tiverem ícones, cores ou formas diferentes, o estado *Original* é exibido. Isso significa que cada favorito mantém seu estilo atual, a menos que você selecione um novo. Ao salvar, você também será solicitado a escolher como as alterações devem ser aplicadas:
 
 - **Aplicar apenas a novos pontos** — Os favoritos existentes permanecem inalterados; os novos favoritos herdarão a aparência padrão.
-- **Aplicar a pontos existentes** — Atualize apenas os favoritos já na pasta.
+- **<Translate android="true" ids="apply_to_existing"/>** (*somente Android*) — Atualize apenas os favoritos já na pasta.
 - **Aplicar a todos os pontos** — Aplique o novo estilo tanto a favoritos existentes quanto futuros.
+
+No iOS, para atualizar apenas os favoritos já existentes na pasta, toque em *<Translate ios="true" ids="apply_to_existing"/>* na parte inferior da tela *<Translate ios="true" ids="default_appearance"/>*. As alterações são aplicadas imediatamente.
 
 Essa flexibilidade permite padronizar a aparência de uma pasta ou manter personalizações únicas enquanto ainda define padrões para novos pontos.
 

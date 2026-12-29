@@ -1,7 +1,7 @@
 ---
 source-hash: 4c58d782e15692dfeecf9d5e40d30dd5b5184e21f753e45ac1e269bc61bfd510
 sidebar_position: 3
-title: Navigation
+title: Navegação
 ---
 
 import Tabs from '@theme/Tabs';
@@ -19,143 +19,143 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 *Android*. O OsmAnd usa dois **mecanismos de roteamento offline** diferentes: um *mecanismo baseado em Java* e um *mecanismo Nativo (C++)*.
 
-- O *mecanismo baseado em Java* é usado no [Modo de Segurança](../plugins/development.md#overview), but it is approximately 10 times slower than the native engine. It also has strict memory limitations, which can lead to errors such as *Not enough memory to compute*. If you encounter this issue, navigate to *Plugins → OsmAnd development → Settings →* [*Safe Mode*](../plugins/development.md#overview) and ensure this option is disabled.
-- O *mecanismo Nativo (C++)* oferece melhor desempenho, but its efficiency depends on your device’s memory and processor capabilities. Generally, native routing performs well for routes under 300 km, with route calculation times ranging from 15 seconds to 4 minutes. If the process takes longer than 4 minutes, it is advisable to stop, as the application may crash.
+- O *mecanismo baseado em Java* é usado no [Modo seguro](../plugins/development.md#overview), mas é aproximadamente 10 vezes mais lento que o mecanismo nativo. Ele também tem limitações rigorosas de memória, o que pode causar erros como *Memória insuficiente para calcular*. Se você encontrar esse problema, acesse *Plugins → Desenvolvimento OsmAnd → Configurações →* [*Modo seguro*](../plugins/development.md#overview) e verifique se essa opção está desativada.
+- O *mecanismo Nativo (C++)* oferece melhor desempenho, mas sua eficiência depende da memória e da capacidade do processador do seu dispositivo. Em geral, o roteamento nativo funciona bem para rotas com menos de 300 km, com tempos de cálculo que variam de 15 segundos a 4 minutos. Se o processo demorar mais de 4 minutos, é aconselhável interrompê-lo, pois o aplicativo pode travar.
 
 
 ### Rotas incorretas ou quebradas {#incorrect-or-broken-routes}
 
-Sometimes OsmAnd may display unexpected navigation results. Instead of following the road network, the route may appear as a straight dotted line to an unrelated point, or navigation may fail entirely. This usually indicates that routing to the selected location is not possible with the current configuration. Similar issues have been reported by users on [Reddit](https://www.reddit.com/r/OsmAnd/comments/1lu45u2/navigation_problems/) and [more](https://www.reddit.com/r/OsmAnd/comments/1l9233e/navigation_bug_in_certain_countries/).
+Às vezes, o OsmAnd pode exibir resultados de navegação inesperados. Em vez de seguir a rede viária, a rota pode aparecer como uma linha reta pontilhada até um ponto sem relação, ou a navegação pode falhar completamente. Isso geralmente indica que não é possível calcular uma rota até o local selecionado com a configuração atual. Problemas semelhantes foram relatados por usuários no [Reddit](https://www.reddit.com/r/OsmAnd/comments/1lu45u2/navigation_problems/) e em [outros tópicos](https://www.reddit.com/r/OsmAnd/comments/1l9233e/navigation_bug_in_certain_countries/).
 
 **Causas:**
 
-- Outdated or duplicated maps. Maps with different update dates or duplicates can break connectivity (especially across regions/borders).
-- Damaged profile settings. Custom/modified profiles (e.g., Bicycle) can cause inconsistent behavior.
-- Routing engine mismatch: Different engines (HH × Java vs HH × C++) may handle the same maps differently.
+- Mapas desatualizados ou duplicados. Mapas com datas de atualização diferentes ou duplicados podem interromper a conectividade (especialmente entre regiões/fronteiras).
+- Configurações de perfil danificadas. Perfis personalizados/modificados (por exemplo, Bicicleta) podem causar um comportamento inconsistente.
+- Incompatibilidade entre mecanismos de roteamento: mecanismos diferentes (HH × Java vs. HH × C++) podem processar os mesmos mapas de maneiras diferentes.
 
 **Soluções:**
 
-1. Reset your profile.
-- Open *Menu* → *Settings* → *App profile (Navigation Profile)*.
-- Select *Reset to default*.
+1. Redefina seu perfil.
+- Abra *Menu* → *Configurações* → *Perfil do aplicativo (perfil de navegação)*.
+- Selecione *Restaurar para o padrão*.
 
-2. Remove and reinstall maps.
-- Open *Menu* → *Maps & Resources* → *Local* and delete all maps for the affected region(s).
-- Then go to *Menu* → *Maps & Resources* → *Downloads* and download the maps again.
-- Optionally check *Menu* → *Maps & Resources* → *Updates* to ensure all regions share the same update date.
+2. Remova e reinstale os mapas.
+- Abra *Menu* → *Mapas e recursos* → *Local* e exclua todos os mapas das regiões afetadas.
+- Em seguida, acesse *Menu* → *Mapas e recursos* → *Downloads* e baixe os mapas novamente.
+- Opcionalmente, verifique *Menu* → *Mapas e recursos* → *Atualizações* para garantir que todas as regiões tenham a mesma data de atualização.
 
-3. Switch routing engine.
-- Enable the plugin: *Menu* → *Plugins* → *OsmAnd development*.
-- Then open *Menu* → *Settings* → *App profile* → *Navigation settings* → *Route parameters* → *Development* → *Routing type* and switch *HH × C++* ↔ *HH × Java* (you may also try A* classic or A* 2-phase).
+3. Troque o mecanismo de roteamento.
+- Ative o plugin: *Menu* → *Plugins* → *Desenvolvimento OsmAnd*.
+- Em seguida, abra *Menu* → *Configurações* → *Perfil do aplicativo* → *Configurações de navegação* → *Parâmetros de rota* → *Desenvolvimento* → *Tipo de roteamento* e alterne *HH × C++* ↔ *HH × Java* (você também pode experimentar A* clássico ou A* 2 fases).
 
-4. As a last resort.
-- Reinstall the app and download maps again (helps when hidden conflicts persist).
+4. Como último recurso.
+- Reinstale o aplicativo e baixe os mapas novamente (ajuda quando conflitos ocultos persistem).
 
 
 ### Como calcular rotas com mais de 250 km? {#how-to-calculate-routes-longer-than-250km}
 
-1. If the app does not show a route after 7-8 minutes of calculation time, consider [placing waypoints](../navigation/setup/route-navigation.md#route-recalculation) (pick e.g. places on motorways). 3-4 waypoints will be enough to calculate even 1000 km routes.
+1. Se o aplicativo não mostrar uma rota após 7 a 8 minutos de cálculo, considere [adicionar pontos intermediários](../navigation/setup/route-navigation.md#route-recalculation) (escolha, por exemplo, locais em autoestradas). De 3 a 4 pontos intermediários serão suficientes para calcular até mesmo rotas de 1000 km.
 
-2. For Top-end devices you can increase memory up to 512 MB or 1024 MB - [Memory allocated devices](../plugins/development.md#memory-settings).
+2. Em dispositivos topo de linha, você pode aumentar a memória para 512 MB ou 1024 MB - [Memória alocada no dispositivo](../plugins/development.md#memory-settings).
 
-3. For Android version you can create a Navigation Profile with Online or Third-party routing (BRouter). Read more about it [here](../navigation/routing/brouter.md).
+3. Na versão para Android, você pode criar um Perfil de navegação com roteamento online ou de terceiros (BRouter). Leia mais sobre isso [aqui](../navigation/routing/brouter.md).
 
 ### Cálculo de rotas de 50 km para pedestres {#calculation-of-50-km-routes-for-pedestrians}
 
-If you are using the **Walking** profile in OsmAnd, the application may crash when calculating routes over 50 km. This issue occurs specifically when the [**Standard Routing A***](../navigation/guidance/navigation-settings.md#development-settings) is selected in the navigation settings. Several factors can contribute to this problem:
+Se você estiver usando o perfil **A pé** no OsmAnd, o aplicativo pode travar ao calcular rotas com mais de 50 km. Esse problema ocorre especificamente quando o [**Roteamento padrão A***](../navigation/guidance/navigation-settings.md#development-settings) está selecionado nas configurações de navegação. Vários fatores podem contribuir para esse problema:
 
-- The route length exceeds 50 km.
-- The number of direct points on the route is greater than 1 million.
-- You are using a mobile device to calculate the route, which is not recommended for routes of this length. Consider using the web version for better performance.
+- O comprimento da rota excede 50 km.
+- O número de pontos diretos na rota é superior a 1 milhão.
+- Você está usando um dispositivo móvel para calcular a rota, o que não é recomendado para rotas desse comprimento. Considere usar a versão web para obter melhor desempenho.
 
-To avoid crashes with routes of similar distances, you may want to switch to other profile types like **Bicycle**.
+Para evitar travamentos com rotas de distâncias semelhantes, você pode mudar para outros tipos de perfil, como **Bicicleta**.
 
 
 ## A rota calculada não parece correta {#the-calculated-route-does-not-seem-correct}
 
-To track down issues with wrong or sub-optimum routes, please open a new posting in [Github discussions](https://github.com/osmandapp/OsmAnd/discussions) or [Github issue](https://github.com/osmandapp/Osmand/issues) and specify as detailed as possible the following information:
+Para investigar problemas com rotas erradas ou não ideais, abra uma nova publicação nas [discussões do GitHub](https://github.com/osmandapp/OsmAnd/discussions) ou um [issue no GitHub](https://github.com/osmandapp/Osmand/issues) e informe, da forma mais detalhada possível, o seguinte:
 
-- What version of OsmAnd are you using, on what device?
-- Do you use the offline maps offered within the OsmAnd app for download, or online (tile / raster) maps?
-- If you use offline maps, tell us the exact name of the map file where the routing issue occurs, and its edition date.
-- Tell us whether you have used OsmAnd's in-app offline routing, or any online routing provider like YOURS, OpenRouteService or OSRM.
-- What routing profile is choosen in OsmAnd app (car, bike or pedestrian)?
-- Please specify as exactly as possible the start and end point of your route. If possible, tell us city name and street name for each. Also a [Permalink](https://wiki.openstreetmap.org/wiki/Permalink) from openstreetmap.org can be helpful.
-- Tell us your expected routing, and how OsmAnd routes.
+- Qual versão do OsmAnd você está usando e em qual dispositivo?
+- Você usa os mapas offline disponíveis para download no aplicativo OsmAnd ou mapas online (tiles / raster)?
+- Se você usa mapas offline, informe o nome exato do arquivo de mapa em que o problema de roteamento ocorre e a data da edição dele.
+- Informe se você usou o roteamento offline integrado do OsmAnd ou algum provedor de roteamento online, como YOURS, OpenRouteService ou OSRM.
+- Qual perfil de roteamento está selecionado no aplicativo OsmAnd (carro, bicicleta ou pedestre)?
+- Especifique com a maior precisão possível os pontos de partida e de chegada da sua rota. Se possível, informe o nome da cidade e da rua de cada um. Um [Permalink](https://wiki.openstreetmap.org/wiki/Permalink) do openstreetmap.org também pode ajudar.
+- Informe qual rota você esperava e como o OsmAnd a traça.
 
 ## Informações da estrada {#road-information}
 
 ### Por que alguns avisos de radar de velocidade podem não ser acionados {#why-some-speed-camera-warnings-may-not-be-triggered}
 
-Due to the geodata taken from the OpenStreetMap project there are by now two methods how speed cameras are integrated in the raw OSM data:
+Por causa dos geodados obtidos do projeto OpenStreetMap, atualmente há dois métodos de integração dos radares de velocidade nos dados brutos do OSM:
 
-- A point (called "node" in OSM terminology) of a way is tagged with `highway=speed_camera`, see OSM wiki at [highway=speed_camera](https://wiki.openstreetmap.org/wiki/Tag%3Ahighway%3Dspeed_camera)
-- A group of OSM data elements are joined together in a so called "relation" that contains more elements than a single node to describe the direction that is covered by the speed trap. See [Relation:enforcement](https://wiki.openstreetmap.org/wiki/Relation:enforcement).
+- Um ponto (chamado de "node" na terminologia do OSM) de uma via é marcado com `highway=speed_camera`; veja o wiki do OSM em [highway=speed_camera](https://wiki.openstreetmap.org/wiki/Tag%3Ahighway%3Dspeed_camera)
+- Um grupo de elementos de dados do OSM é reunido em uma chamada "relation" (relação), que contém mais elementos do que um único node para descrever a direção coberta pelo radar. Veja [Relation:enforcement](https://wiki.openstreetmap.org/wiki/Relation:enforcement).
 
-OsmAnd supports both methods. Speed camera warnings may be triggered for cameras mapped with `highway=speed_camera` as well as for cameras defined through an `enforcement` relation.
+O OsmAnd é compatível com os dois métodos. Os avisos de radar de velocidade podem ser acionados tanto para câmeras mapeadas com `highway=speed_camera` quanto para câmeras definidas por meio de uma relação `enforcement`.
 
-If a speed camera node is placed directly on the road, the `highway=speed_camera` tag is sufficient for OsmAnd to detect it and display warnings.
+Se o node de um radar de velocidade estiver posicionado diretamente sobre a estrada, a tag `highway=speed_camera` é suficiente para que o OsmAnd o detecte e exiba avisos.
 
-If the camera is mapped next to the road rather than on it, it must be connected to the road using an `enforcement` relation. Otherwise, OsmAnd may not associate the camera with the road and the warning will not be triggered.
+Se a câmera estiver mapeada ao lado da estrada, e não sobre ela, deve estar conectada à estrada por meio de uma relação `enforcement`. Caso contrário, o OsmAnd pode não associar a câmera à estrada, e o aviso não será acionado.
 
 
 ## Navegação por voz {#voice-navigation}
 
 ### Por que devo usar uma voz TTS em vez de uma voz gravada? {#why-should-i-use-a-tts-voice-instead-of-a-recorded-voice}
 
-**Text-to-Speech (TTS)** voices generate spoken prompts dynamically, allowing them to pronounce street names, place names, and highway numbers. In contrast, **recorded voices** are limited to pre-recorded phrases and cannot pronounce specific names or numbers.
+As vozes **Text-to-Speech (TTS)** geram instruções faladas dinamicamente, o que permite pronunciar nomes de ruas, nomes de lugares e números de rodovias. Já as **vozes gravadas** são limitadas a frases pré-gravadas e não conseguem pronunciar nomes ou números específicos.
 
 *Vantagens do TTS sobre vozes gravadas:*
 
-- Pronounces street names and dynamic information.
-- Regularly updated with new features.
-- Offers better flexibility for navigation.
+- Pronuncia nomes de ruas e informações dinâmicas.
+- É atualizado regularmente com novos recursos.
+- Oferece mais flexibilidade para a navegação.
 
-To use TTS in OsmAnd, your device must have a **TTS engine** installed. Many devices come with a pre-installed TTS engine, but additional ones can be manually installed if needed. [List of supported TTS engines and languages for Android](https://accessibleandroid.com/list-of-languages-with-available-tts-engines-on-android/).
+Para usar o TTS no OsmAnd, seu dispositivo precisa ter um **mecanismo TTS** instalado. Muitos dispositivos já vêm com um mecanismo TTS pré-instalado, mas outros podem ser instalados manualmente, se necessário. [Lista de mecanismos TTS e idiomas compatíveis para Android](https://accessibleandroid.com/list-of-languages-with-available-tts-engines-on-android/).
 
-For detailed instructions on setting up and adjusting Voice Prompts, refer to: [Voice Navigation Setup Guide](../navigation/guidance/voice-navigation.md).
+Para instruções detalhadas sobre como configurar e ajustar as Instruções de voz, consulte: [Guia de configuração da navegação por voz](../navigation/guidance/voice-navigation.md).
 
 ### O TTS não funciona corretamente? Siga estas etapas para corrigi-lo {#tts-does-not-function-properly-follow-these-steps-to-fix-it}
 
-Issues with **Text-to-Speech (TTS)** are typically related to **Android system settings**, not the OsmAnd app itself.  
+Os problemas com o **Text-to-Speech (TTS)** geralmente estão relacionados às **configurações do sistema Android**, e não ao aplicativo OsmAnd em si.  
 
-1. Ensure a TTS engine is installed.
+1. Verifique se há um mecanismo TTS instalado.
 
-    - Open device *Settings → Accessibility → Text-to-speech Output*. For more information, see the official [Google guide](https://support.google.com/accessibility/android/answer/6006983).
-    - Check if a **TTS engine** is installed (e.g., Google TTS, Samsung TTS, Pico).
-    - If no TTS engine is available, install one from the Google Play Store or your device manufacturer's services.
-    - Choose your preferred TTS engine and make sure it is enabled.
-    - [List of supported TTS engines and languages.](https://accessibleandroid.com/list-of-languages-with-available-tts-engines-on-android/)
+    - Abra no dispositivo *Configurações → Acessibilidade → Saída de conversão de texto em voz*. Para mais informações, consulte o [guia oficial do Google](https://support.google.com/accessibility/android/answer/6006983).
+    - Verifique se há um **mecanismo TTS** instalado (por exemplo, Google TTS, Samsung TTS, Pico).
+    - Se nenhum mecanismo TTS estiver disponível, instale um pela Google Play Store ou pelos serviços do fabricante do seu dispositivo.
+    - Escolha o mecanismo TTS de sua preferência e verifique se ele está ativado.
+    - [Lista de mecanismos TTS e idiomas compatíveis.](https://accessibleandroid.com/list-of-languages-with-available-tts-engines-on-android/)
 
-2. Verify TTS language settings.
+2. Verifique as configurações de idioma do TTS.
 
-    - Select the language you want to use in *Android Settings → Text-to-speech Output*.
-    - Tap *Play* (or *Listen to an example*, depending on your device) to test if the TTS engine is working.
-    - If you don’t hear anything, update or reinstall the TTS engine.
+    - Selecione o idioma que você deseja usar em *Configurações do Android → Saída de conversão de texto em voz*.
+    - Toque em *Tocar* (ou *Ouvir um exemplo*, dependendo do seu dispositivo) para testar se o mecanismo TTS está funcionando.
+    - Se você não ouvir nada, atualize ou reinstale o mecanismo TTS.
 
-3. Adjust OsmAnd voice navigation settings.
+3. Ajuste as configurações de navegação por voz do OsmAnd.
 
-    - Open *OsmAnd → Menu → Configure Profile → Navigation Settings → Voice Prompts*.
-    - Select a compatible *Language → TTS*.
-    - Test the voice prompts by navigating to *Menu → Plugins → Enable OsmAnd Development → Settings → Test Voice Prompts*.
+    - Abra *OsmAnd → Menu → Configurar perfil → Configurações de navegação → Instruções de voz*.
+    - Selecione um *Idioma → TTS* compatível.
+    - Teste as instruções de voz acessando *Menu → Plugins → Ativar Desenvolvimento OsmAnd → Configurações → Testar comandos de voz*.
 
 #### Etapas adicionais {#additional-steps}
 
-- *Update Google TTS*. Open Google Play Store, search for **Google Text-to-Speech**, and update it.  
-- *Simulate Navigation*. Tap *Navigation button → Settings → Simulate Navigation* to check if voice guidance plays.  
+- *Atualize o Google TTS*. Abra a Google Play Store, pesquise **Google Text-to-Speech** e atualize-o.  
+- *Simule a navegação*. Toque em *Botão Navegação → Configurações → Simular navegação* para verificar se as instruções de voz são reproduzidas.  
 - *Reinstalar OsmAnd*:  
-   - **Back up settings:** *Menu → Settings → Export to File*.  
-   - Uninstall OsmAnd, then reinstall it from the app store.  
-   - Restore settings: *Menu → Settings → Import File*.
+   - **Faça backup das configurações:** *Menu → Configurações → Exportar para o arquivo*.  
+   - Desinstale o OsmAnd e reinstale-o pela loja de aplicativos.  
+   - Restaure as configurações: *Menu → Configurações → Importar arquivo*.
 
-For additional troubleshooting, visit:
+Para mais soluções de problemas, visite:
 
-- [Voice Navigation Guide](../navigation/guidance/voice-navigation.md)  
-- [Import/Export Settings](../personal/import-export.md)  
+- [Guia de navegação por voz](../navigation/guidance/voice-navigation.md)  
+- [Importar/Exportar configurações](../personal/import-export.md)  
 
 
 ## Outros {#other}
 
 ### A navegação para quando a tela está desligada {#navigation-stops-while-screen-is-off}
 
-- [The same issue](../troubleshooting/track-recording-issues.md#overview) with track recording in the background.
+- [O mesmo problema](../troubleshooting/track-recording-issues.md#overview) ocorre com a gravação de trilhas em segundo plano.

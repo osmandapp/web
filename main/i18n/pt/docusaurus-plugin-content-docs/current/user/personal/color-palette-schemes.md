@@ -166,7 +166,7 @@ Se você precisar alterar um arquivo de paleta existente dentro do OsmAnd (em ve
 
 Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_settings,import_export,export_to_file"/>*  
 
-![Ações de Exportar Perfis Android](@site/static/img/personal/profiles/profile_actions_export_1_andr.png)   ![Backup local Android](@site/static/img/personal/profiles/profile_actions_export_3_andr.png)
+![Ações de Exportar Perfis Android](@site/static/img/personal/profiles/profile_actions_export_1_andr.png)   ![Backup local no Android](@site/static/img/personal/profiles/profile_actions_export_3_andr.png)
 
 </TabItem>
 

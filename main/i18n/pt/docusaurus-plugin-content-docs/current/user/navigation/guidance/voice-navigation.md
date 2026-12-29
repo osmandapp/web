@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title: Prompts de Voz / Notificações
 ---
@@ -128,7 +128,7 @@ Em alguns países ou regiões, o uso de aplicativos de aviso de radares de veloc
 
 <TabItem value="ios" label="iOS">
 
-![Navegação por Voz](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Navegação por Voz](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -137,7 +137,9 @@ Em alguns países ou regiões, o uso de aplicativos de aviso de radares de veloc
 A opção **Limite de velocidade** permite que o OsmAnd o informe quando sua velocidade atual excede um limite especificado. Os dados sobre os limites máximos de velocidade legais são obtidos do OpenStreetMap.
 
 **Anunciar quando excedido**
-*Tolerância de limite de velocidade* permite selecionar um desvio permitido (por exemplo, -10 km/h a +20 km/h) do [limite máximo de velocidade legal](https://wiki.openstreetmap.org/wiki/Key:maxspeed) na estrada atual. Quando sua velocidade excede essa tolerância, o OsmAnd emite um prompt de voz.
+*Tolerância de limite de velocidade* permite selecionar, usando um controle deslizante, um desvio permitido do [limite máximo de velocidade legal](https://wiki.openstreetmap.org/wiki/Key:maxspeed) na estrada atual. Quando sua velocidade excede essa tolerância, o OsmAnd emite um prompt de voz.  
+
+O intervalo do controle deslizante depende da [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) do perfil e é de, no máximo, -10 km/h a +20 km/h. Para perfis mais lentos, como *<Translate android="true" ids="app_mode_pedestrian" />*, o intervalo é menor e o valor muda em passos de 0,1. O valor é exibido nas unidades de velocidade selecionadas para o perfil.  
 
 *Regras para ativar prompts de voz* quando o limite de velocidade é excedido:
 
@@ -361,9 +363,13 @@ Você pode configurar um perfil do OsmAnd para emitir bipes em vez de falar, de 
 
 ## Notificações de Texto {#text-notifications}
 
-<InfoAndroidOnly />
+Depois de iniciar uma rota, você pode segui-la sem abrir o aplicativo. O OsmAnd mostra as informações de navegação em uma notificação do sistema no Android e em uma *Live Activity* no iOS.
 
-Depois de iniciar uma rota, você pode visualizar as informações no menu suspenso do sistema na lista de notificações. As notificações silenciosas do OsmAnd contêm informações como instruções passo a passo, setas de direção de curva, tempo de chegada e tempo restante, velocidade atual e distância até o destino.
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+Você pode visualizar as informações no menu suspenso do sistema na lista de notificações. As notificações silenciosas do OsmAnd contêm informações como instruções passo a passo, setas de direção de curva, tempo de chegada e tempo restante, velocidade atual e distância até o destino.
 
 ![Notificação de rota de navegação Android](@site/static/img/navigation/route/navigation_notifications_android.png)
 
@@ -372,6 +378,20 @@ Botões ativos no menu suspenso do sistema para sua navegação:
 - *<Translate android="true" ids="stop_navigation_service"/>*. Permite parar sua navegação.
 - *<Translate android="true" ids="shared_string_pause"/>*. Permite pausar sua navegação.
 - *<Translate android="true" ids="shared_string_resume"/>*. Permite retomar sua navegação.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+A *Live Activity* é exibida na Tela Bloqueada e na [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Ela mostra a próxima curva com o nome da rua e a distância até ela, além da distância e do tempo restantes até o destino.
+
+![Live Activity de navegação iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+A *Live Activity* está ativada por padrão. Para desativá-la no perfil selecionado, vá para *Menu → Configurações*, selecione o *Perfil* necessário, toque em *Configurações de navegação* e desative *Live Activity*. Se as *Live Activities* estiverem desativadas para o OsmAnd nas [Configurações do iOS](https://support.apple.com/en-us/120684) (*Configurações → Apps → OsmAnd → Live Activities*), o botão de alternância fica inativo, e a linha *Abrir configurações* aparece abaixo dele.
+
+</TabItem>
+
+</Tabs>
 
 
 ### Configurar Notificações {#configure-notifications}

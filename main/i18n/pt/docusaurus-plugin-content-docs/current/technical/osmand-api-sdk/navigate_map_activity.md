@@ -33,7 +33,7 @@ Existe um mapa e um interruptor para renderização opengl, ele possui um longCl
 
 		ActionBar actionBar = getSupportActionBar();
 		if (actionBar != null) {
-			actionBar.setTitle("Navegar no mapa");
+			actionBar.setTitle("Navigate map");
 			actionBar.setDisplayHomeAsUpEnabled(true);
 			actionBar.setDisplayShowHomeEnabled(true);
 		}
@@ -45,7 +45,7 @@ Existe um mapa e um interruptor para renderização opengl, ele possui um longCl
 			RestartActivity.doRestart(this);
 		});
 
-		//definir localização inicial e zoom para o mapa
+		//set start location and zoom for map
 		mapTileView.setIntZoom(14);
 		mapTileView.setLatLon(52.3704312, 4.8904288);
 	}
@@ -74,10 +74,10 @@ Existe um mapa e um interruptor para renderização opengl, ele possui um longCl
 					LatLon latLon = mapTileView.getLatLonFromPixel(point.x, point.y);
 					if (start == null) {
 						start = latLon;
-						app.showShortToastMessage("Ponto inicial " + latLon.getLatitude() + " " + latLon.getLongitude());
+						app.showShortToastMessage("Start point " + latLon.getLatitude() + " " + latLon.getLongitude());
 					} else if (finish == null) {
 						finish = latLon;
-						app.showShortToastMessage("Ponto final " + latLon.getLatitude() + " " + latLon.getLongitude());
+						app.showShortToastMessage("Finish point " + latLon.getLatitude() + " " + latLon.getLongitude());
 						startNavigation();
 					}
 					return true;
@@ -107,8 +107,8 @@ Existe um mapa e um interruptor para renderização opengl, ele possui um longCl
 
 		OsmAndLocationProvider.requestFineLocationPermissionIfNeeded(this);
 
-		app.showShortToastMessage("Iniciar navegação de " + start.getLatitude() + " " + start.getLongitude()
-				+ " para " + finish.getLatitude() + " " + finish.getLongitude());
+		app.showShortToastMessage("StartNavigation from " + start.getLatitude() + " " + start.getLongitude()
+				+ " to " + finish.getLatitude() + " " + finish.getLongitude());
 
 		start = null;
 		finish = null;

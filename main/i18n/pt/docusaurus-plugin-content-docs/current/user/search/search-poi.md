@@ -1,5 +1,5 @@
 ---
-source-hash: 00356ae11e5462862ca31e05797cfe39a891bfd9daa0c313b6113a666a302ec0
+source-hash: a7447cd8882de6d02aef7b67d1f8447bdfcc0bbf3bbd7e3ff86e48b6391b7e96
 sidebar_position: 4
 title: Pesquisar POI
 ---
@@ -60,17 +60,17 @@ O OsmAnd oferece várias formas de acessar a ferramenta de Pesquisa, onde se enc
        - Para pontos de interesse (POI) próximos ou categorias específicas de POI.
        - Para [rotas OSM](../map/routes/types-of-routes.md) por nome, número de referência ou ID de relação usando o formato `O+relation_id` (por exemplo: [Les Portes de Paris](https://hiking.waymarkedtrails.org/#route?id=13363916&map=12.0/48.8671/2.3788), GR 75, O13363916).
        - Para objetos associados a identificadores Wikidata (por exemplo: [Q3406840](https://www.wikidata.org/wiki/Q3406840)).
-       - Para [Locais populares (Wikipedia)](../map/popular_places.md).
+       - Para [Lugares populares (Wikipedia)](../map/popular_places.md).
        - Para locais combinando um nome de cidade com um nome ou tipo de POI (por exemplo: aeroporto de Berlim, Billa de Bratislava).
     - É possível filtrar e ordenar os resultados por categoria, distância ou classificação.
 
 O ícone exibido nos resultados de pesquisa corresponde ao ícone usado no mapa e no menu de contexto do objeto.
 
-Os resultados de pesquisa podem incluir informações adicionais de localização, como a cidade onde o POI está localizado. Isto ajuda a distinguir entre locais com o mesmo nome ao pesquisar por marcas ou locais populares.
+Os resultados de pesquisa podem incluir informações adicionais de localização, como a cidade onde o POI está localizado. Isto ajuda a distinguir entre locais com o mesmo nome ao pesquisar por marcas ou lugares populares.
     
 - **Pesquisar POIs no mapa** - Mostrar no mapa:
     - Você pode selecionar as categorias necessárias da [**lista**](../map/point-layers-on-map.md#points-of-interest-pois) em *Configurar mapa → Mostrar sobreposição de POI...* e pesquisar por ícones na localização esperada.
-    - Você pode inserir uma consulta de pesquisa primeiro ou pode começar a pesquisar POIs em *Menu → Pesquisar → Categorias* e depois clicar em **Mostrar no mapa**.
+    - Você pode inserir uma consulta de pesquisa primeiro ou pode começar a pesquisar POIs em *Menu → Pesquisar → Categorias* e depois clicar em **Exibir no mapa**.
 
 - **Pesquisa de marca**:
     - Pesquisar um estabelecimento comercial por nome de marca (como Audi, Starbucks ou Aldi) é muito semelhante a pesquisar diferentes POIs por tipo, a principal diferença é que a lista de marcas é fornecida dentro do mapa e está sujeita a alterações durante cada atualização. 
@@ -144,7 +144,7 @@ Este local pode aparecer ao pesquisar por:
 
 <TabItem value="ios" label="iOS">
 
-![Pesquisar POI iOS](@site/static/img/search/search_poi_categoties_1_ios.png)
+![Pesquisar POI iOS](@site/static/img/search/poi_list_1_ios.webp)
 
 </TabItem>
 
@@ -158,10 +158,12 @@ Cada categoria tem um conjunto único de características, e esta ferramenta tem
 
 Como funciona:
 
-- *Seleção de Categoria* - Você seleciona a categoria em que você está interessado, como restaurantes, hotéis, lojas, rotas OSM, locais populares da Wikipedia e outros, a partir de uma lista sugerida de categorias.
+- *Seleção de Categoria* - Você seleciona a categoria em que você está interessado, como restaurantes, hotéis, lojas, rotas OSM, lugares populares da Wikipedia e outros, a partir de uma lista sugerida de categorias.
 - *Filtros de Características* - Depois de selecionar uma categoria, o aplicativo mostra características adicionais que podem ser usadas para refinar a pesquisa. Por exemplo, para a categoria Restaurantes, você pode selecionar filtros como tipo de cozinha (italiana, chinesa, etc.), faixa de preço, classificação e disponibilidade de estacionamento.
 - *Aplicação de Filtros* - Você seleciona os valores necessários nos filtros e, em seguida, o aplicativo aplica esses filtros aos resultados da pesquisa para mostrar apenas as propriedades que correspondem às características especificadas.
 - *Exibição de resultados* - Após aplicar os filtros, o OsmAnd exibe uma lista com informações breves que correspondem à categoria e às características definidas.
+
+No iOS, as ações *Adicionar categoria personalizada*, *Reorganizar categorias* e *Eliminar categorias personalizadas* ficam no final da lista de categorias. *Eliminar categorias personalizadas* aparece apenas se você tiver criado categorias personalizadas.
 
 <!--
 Benefits:
@@ -198,8 +200,9 @@ Tapping to chosen POI in the list opens [Map Context menu](../map/map-context-me
 Com a função **Filtro**, você pode selecionar as características necessárias e, como resultado, obter uma lista contendo apenas objetos relevantes. Para usar o filtro:
 
 - Selecione a categoria em que você está interessado na lista de categorias.
-- Na tela que se abre, toque no ícone que exibe o filtro. Ele está localizado abaixo do campo de entrada, ao lado do chip *Ordenar por* no Android e ao lado de *Mostrar no mapa* no iOS.
+- Na tela que se abre, toque no chip de filtro abaixo do campo de entrada, ao lado do chip *Ordenar por*. No iOS, o chip se chama *Filtros* e mostra o número de filtros aplicados.
 - No filtro, selecione o tipo de características.
+- Para mostrar os resultados, toque em *<Translate android="true" ids="apply_filters"/>* na parte inferior da tela de filtro no Android, ou no botão de marca de seleção no canto superior direito no iOS.
 
 ![Pesquisar POI Android](@site/static/img/search/search_poi_filter_icon_andr.webp)  
 
@@ -207,6 +210,8 @@ As características são exibidas no filtro de duas maneiras:
 
 - *Característica com um valor* — um interruptor, por exemplo, *Bicicleta*. Ative-o para mostrar apenas os lugares que têm essa característica.
 - *Característica com vários valores* — um grupo com o nome da característica como cabeçalho. Expanda-o e selecione os valores de que você precisa, por exemplo, *Acesso para caravanas* → *Designado*, *Sim*.
+
+Cada característica mostra o número de lugares que a têm ao redor do local de pesquisa, e os grupos e valores são ordenados por esse número. Um grupo mostra até 5 valores com lugares; toque em *Mostrar todos* para ver o restante. Grupos que não têm lugares próximos ficam recolhidos em *Outros*.
 
 Um filtro pode consistir em um número considerável de itens, cuja presença depende da categoria selecionada. Cada categoria tem um número de filtros específicos para ela, organizados em pastas por tipo. Existem um total de *21 categorias padrão*. Elas estão listadas aqui:
 
@@ -252,7 +257,7 @@ Um filtro pode consistir em um número considerável de itens, cuja presença de
  14. **Transporte pessoal**. Todos os [tipos de veículos](https://wiki.openstreetmap.org/wiki/Pl:Key:amenity#Transport) podem estar na sua posse.  
         Inclui *38* tipos de filtros.
 
- 15. **Locais populares (Wikipedia)**. Para pesquisar nesta categoria, precisa de baixar o [mapa da Wikipedia](../plugins/wikipedia.md#overview) da região em que você está interessado.  
+ 15. **Lugares populares (Wikipedia)**. Para pesquisar nesta categoria, precisa de baixar o [mapa da Wikipedia](../plugins/wikipedia.md#overview) da região em que você está interessado.  
         Não contém filtros.
 
  16. **<Translate android="true" ids="poi_filter_public_transport"/>**. É um sistema de transporte projetado para transportar pessoas para fins públicos, acessível a todos os residentes e visitantes de uma cidade ou região.  
@@ -309,7 +314,7 @@ Descrição e como usar:
 
 ### Pesquisa Online {#online-search}
 
-<InfoAndroidOnly />
+<InfoAndroidOnly/>
 
 ![Pesquisar POI Android](@site/static/img/search/search_online_2_andr_new.png)  
 
@@ -414,7 +419,7 @@ Para criar filtros personalizados para encontrar locais no mapa, selecione categ
 
 14. **<Translate android="true" ids="amenity_type_office"/>**. Inclui 39 tipos de filtros.
 
-15. **Locais populares (Wikipedia)**. Inclui 1 tipo: *Wikipedia*.
+15. **Lugares populares (Wikipedia)**. Inclui 1 tipo: *Wikipedia*.
 
 <!--
 17. **Acesso privado**. Não inclui filtros.
@@ -487,7 +492,7 @@ Outra forma de **salvar**:
 
 <TabItem value="ios" label="iOS">
 
-![Excluir POI personalizado iOS](@site/static/img/search/custom_poi_delete_4_ios.png)
+![Excluir POI personalizado iOS](@site/static/img/search/custom_poi_delete_4_ios.webp)
 
 </TabItem>
 
@@ -498,7 +503,7 @@ Na tela principal:
 - Toque no botão *Lupa* no canto superior esquerdo da tela do dispositivo para abrir o menu *Pesquisar*.
 - Selecione a aba *Categorias*.
 - Selecione uma categoria personalizada salva e a tela de resultados da pesquisa aparece.
-- Toque no ícone *Filtro* ao lado de *Mostrar no Mapa* para abrir a tela *Filtros*.
+- Toque no chip de filtro ao lado do chip *Ordenar por* para abrir a tela *Filtros*.
 - Toque no *menu de três pontos*.
 - No menu suspenso, selecione **Editar filtro**.
 - Para salvar uma pesquisa de POI personalizada após a edição:  
@@ -517,7 +522,7 @@ Na tela principal:
 
 <TabItem value="ios" label="iOS">
 
-![Excluir POI personalizado iOS](@site/static/img/search/custom_poi_delete_2_ios.png)
+![Excluir POI personalizado iOS](@site/static/img/search/custom_poi_delete_2_ios.webp)
 
 </TabItem>
 
@@ -526,7 +531,7 @@ Na tela principal:
 Você só pode excluir categorias que foram criadas usando filtros ou pesquisa personalizada.
 
 - Vá para a aba [Categorias](#poi-search-by-categories) e selecione a necessária.
-- No campo ao lado de *Mostrar no Mapa*, toque no ícone que representa o *filtro*.
+- Toque no chip de filtro ao lado do chip *Ordenar por*.
 - No menu *Filtros*, toque no *menu de três pontos* ( &#8285; ) localizado no canto superior direito da tela.
 - Selecione **Excluir Filtro**.
 - ***Você não pode desfazer a exclusão.***

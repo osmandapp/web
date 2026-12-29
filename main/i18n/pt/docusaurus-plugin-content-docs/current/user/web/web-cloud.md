@@ -1,5 +1,5 @@
 ---
-source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
+source-hash: d42f7501a0b6bab8d26355d55d1445bb8085360cd004088dfb22a56389cce3b0
 sidebar_position: 2
 sidebar_label: Conta
 title: Conta OsmAnd
@@ -61,7 +61,7 @@ Esta seção exibe:
 
 Se você quiser salvar uma cópia de todos os seus dados, use **Baixar tudo**. Isso abre uma caixa de diálogo onde você pode:
 
-- Selecionar quais dados exportar (por exemplo, *Meus locais, Configurações, Recursos, Mapas*),
+- Selecionar quais dados exportar (por exemplo, *Meus lugares, Configurações, Recursos, Mapas*),
 - Escolher o formato de exportação (*ZIP ou OSF*).
 - Ver uma estimativa do tamanho e tempo de download.
 
@@ -78,6 +78,8 @@ Aqui você pode ver uma lista de todas as compras associadas ao seu e-mail:
 - Planos gratuitos e pagos (como OsmAnd Start ou **OsmAnd Pro**).
 - Produtos de compra única (por exemplo, **Maps+** ou edições especiais).
 - Assinaturas que são renovadas mensal ou anualmente.
+
+Produtos de compra única que não são mais válidos, por exemplo, compras reembolsadas, e assinaturas que expiraram há mais de um mês não são mostrados na lista.
 
 Para cada item, a lista mostra:
 - Nome e ícone do produto.
@@ -100,7 +102,7 @@ A Sincronização do Cloud permite que você acesse os dados que você sincroniz
 Esses itens ficam visíveis no menu logo após você fazer login no site. Para atualizar essas informações, você precisa sincronizar seus dados dos seus dispositivos usando a [ação Sincronizar agora](https://osmand.net/docs/user/personal/osmand-cloud#last-sync) no aplicativo móvel.
 
 A disponibilidade da Sincronização do Cloud depende do tipo da sua conta:
-- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – sincroniza [Favoritos](../web/web-favorites.md) e os exibe na web.
+- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – sincroniza [Favoritos](../web/web-favorites.md) e os exibe na web. Os backups dos outros [tipos de dados compatíveis](../personal/osmand-cloud.md#osmand-start), incluindo histórico, marcadores, grupos de itinerário (Android) e Ações rápidas, podem ser baixados em [Meus Dados](#my-data).
 - **OsmAnd Pro** – sincroniza [Trilhas](../web/web-tracks.md), Favoritos e [Backups](#my-data), e desbloqueia acesso completo na web aos dados em nuvem.
 
 ![Trilha na web](@site/static/img/web/web_track_start.png) ![Trilha na web](@site/static/img/web/web_track_pro.png)
@@ -115,9 +117,9 @@ A opção **Lixeira** contém arquivos que foram excluídos do **OsmAnd Cloud**.
 
 ![Cloud na web](@site/static/img/web/web_changes.png) ![Cloud na web](@site/static/img/web/web_trash.png)
 
-### Aplicativos Conectados {#connected-apps}
+### Aplicativos Conectados — Garmin Connect {#connected-apps}
 
-A seção **Aplicativos conectados** permite vincular serviços externos à sua conta OsmAnd. Atualmente, oferece suporte à integração com [Garmin Connect™](https://connect.garmin.com/app/), que permite a sincronização automática de atividades Garmin. Para abri-la, vá para: *OsmAnd Web Map → Conta → Aplicativos conectados*.
+A seção **Aplicativos conectados** permite vincular serviços externos à sua conta OsmAnd. A integração com [Garmin Connect™](https://connect.garmin.com/app/) fornece a sincronização automática de atividades Garmin. Para abri-la, vá para: *OsmAnd Web Map → Conta → Aplicativos conectados*.
 
 A integração com o Garmin Connect está disponível apenas para usuários do [OsmAnd Pro](https://osmand.net/docs/user/purchases/). Se você não tiver uma assinatura Pro ativa, selecionar o item Garmin Connect abrirá a página de Preços.
 
@@ -131,7 +133,39 @@ As atividades são agrupadas em categorias como Ciclismo, Caminhada e Corrida, E
 
 Para desconectar sua conta Garmin Connect™, vá para *Configurações → Desconectar* e confirme a ação. As trilhas importadas anteriormente permanecem na pasta Garmin Connect, mas novas atividades não serão mais sincronizadas.
 
-![Garmin Connect](@site/static/img/web/garmin_connect_new.png) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+
+
+### Aplicativos Conectados — Assistentes de IA {#ai-assistants}
+
+Assistentes de IA, como o Claude, podem trabalhar com seus dados do OsmAnd Cloud quando solicitados. Por exemplo, um assistente pode encontrar um favorito, analisar uma trilha gravada, construir uma rota entre pontos ou salvar uma nova trilha no OsmAnd Cloud. O assistente nunca recebe sua senha do OsmAnd.
+
+Os assistentes de IA estão disponíveis apenas para usuários do [OsmAnd Pro](https://osmand.net/docs/user/purchases/). Se você não tiver uma assinatura Pro ativa, o item **Assistentes de IA** mostra o botão Pro.
+
+O acesso é desativado por padrão. Para permiti-lo, vá para *OsmAnd Web Map → Conta → Aplicativos conectados* e ative o interruptor **Assistentes de IA**.
+
+Para conectar um assistente:
+
+1. No assistente, adicione um conector personalizado com o URL do servidor `https://osmand.net/mcp`.
+2. Faça login na sua conta OsmAnd quando o assistente abrir a página do OsmAnd.
+3. Na página de permissões, escolha **Visualizar** ou **Editar** para cada grupo de dados e aprove o acesso. Editar inclui Visualizar e fica sempre desativado no início.
+
+Grupos de dados:
+
+- **Conta** — e-mail e status do OsmAnd Pro (somente visualização).
+- **Favoritos** — lugares salvos e seus grupos.
+- **Trilhas** — trilhas GPX e pastas de trilhas.
+- **Marcadores do mapa** — marcadores e itinerários.
+- **Edições do OSM** — suas edições e notas do OpenStreetMap.
+- **Histórico** — histórico de pesquisa e navegação.
+- **Configurações** — perfis, plugins, ações rápidas, fontes de mapas.
+- **Outros arquivos** — estilos de mapa, arquivos de roteamento, notas de mídia, mapas.
+
+Trilhas e outros arquivos salvos por um assistente aparecem no OsmAnd Cloud e são sincronizados com os aplicativos móveis do OsmAnd.
+
+Os assistentes conectados são listados abaixo do interruptor **Assistentes de IA**, cada um com um resumo de suas permissões. Selecione um assistente para abrir a caixa de diálogo **Permissões**, onde você pode alterar Visualizar e Editar para cada grupo e selecionar **Salvar**. As alterações se aplicam à próxima solicitação do assistente. Para remover o acesso de um assistente, selecione **Desconectar**. Desativar o interruptor **Assistentes de IA** desconecta todos os assistentes.
+
+![Permissões dos assistentes de IA](@site/static/img/web/ai_assistants_permissions.webp)
 
 
 ## Solução de Problemas {#troubleshooting}

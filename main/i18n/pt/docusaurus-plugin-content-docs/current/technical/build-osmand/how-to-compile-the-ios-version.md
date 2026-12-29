@@ -16,7 +16,7 @@ sidebar_position: 6
 4. Faça login na conta do Xcode (opcional)
   Caso você não tenha uma conta de Desenvolvedor Apple. Abra o Xcode e vá para as preferências (pelo menu superior)
   ```
-  Preferências -> Contas
+  Preferences -> Accounts
   ```
   Pressione o botão `+`. Você pode fazer login com seu AppleID (login e senha dos seus dispositivos iOS/macOS). Siga as instruções do Xcode.
   Para membros da equipe OsmAnd: envie seu login AppleID para ser adicionado à lista de desenvolvedores. Quando receber o e-mail com a mensagem de convite, ative-o.

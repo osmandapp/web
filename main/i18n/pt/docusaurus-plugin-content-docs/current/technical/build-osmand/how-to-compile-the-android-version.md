@@ -20,9 +20,9 @@ Ferramentas do SDK de destino: [29](https://github.com/osmandapp/OsmAnd/blob/mas
 2. **Gradle** (linha de comando):
     - Especifique as **variáveis de ambiente**. ANDROID_SDK e ANDROID_HOME são onde o Android Studio armazena as coisas:
     ```
-    export ANDROID_SDK=/[seu-caminho]/Android/sdk
-    export ANDROID_NDK=/[seu-caminho]/android-ndk-23
-    export ANDROID_HOME=/[seu-caminho]/Android/sdk
+    export ANDROID_SDK=/[your-path]/Android/sdk
+    export ANDROID_NDK=/[your-path]/android-ndk-23
+    export ANDROID_HOME=/[your-path]/Android/sdk
     ```
     - Compile com a linha de comando
     ```
@@ -82,9 +82,9 @@ A biblioteca Opengl é necessária para destinos como assembleNightlyFree**Openg
 3. **Gradle** (linha de comando):
     - Especifique as **variáveis de ambiente**. ANDROID_SDK e ANDROID_HOME são onde o Android Studio armazena as coisas:
     ```
-    export ANDROID_SDK=/[seu-caminho]/Android/sdk
-    export ANDROID_NDK=/[seu-caminho]/android-ndk-23
-    export ANDROID_HOME=/[seu-caminho]/Android/sdk
+    export ANDROID_SDK=/[your-path]/Android/sdk
+    export ANDROID_NDK=/[your-path]/android-ndk-23
+    export ANDROID_HOME=/[your-path]/Android/sdk
     ```
     - Compile com [tarefa de compilação gradle](https://github.com/osmandapp/OsmAnd-core/blob/master/wrappers/android/build.gradle)
     ```

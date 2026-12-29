@@ -1,5 +1,5 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
 title:  Aparência da Trilha
 ---
@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Visão Geral {#overview}
 
-O recurso **Aparência da Trilha** permite aos usuários personalizar como as trilhas são exibidas no mapa. Isso inclui ajustar cor, largura, indicadores de direção e outros elementos visuais. A personalização da aparência da trilha ajuda a diferenciar várias trilhas, destacar rotas específicas e melhorar a legibilidade do mapa.
+O recurso **Aparência da Trilha** permite aos usuários personalizar como as trilhas são exibidas no mapa. Isso inclui ajustar cor, largura, estilo da linha (somente Android), indicadores de direção e outros elementos visuais. A personalização da aparência da trilha ajuda a diferenciar várias trilhas, destacar rotas específicas e melhorar a legibilidade do mapa.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -41,7 +41,7 @@ O recurso **Aparência da Trilha** permite aos usuários personalizar como as tr
 
 Você pode modificar a aparência da trilha usando um dos seguintes métodos:
 
-- **De Meus Locais**. Abra *Menu → Meus Locais → Trilhas*, selecione uma trilha, toque no *ícone de Aparência* no [menu de contexto da trilha](../../map/tracks/track-context-menu.md#overview).
+- **De Meus Lugares**. Abra *Menu → Meus Lugares → Trilhas*, selecione uma trilha, toque no *ícone de Aparência* no [menu de contexto da trilha](../../map/tracks/track-context-menu.md#overview).
 - **Do mapa**. Toque em uma trilha diretamente no mapa e, em seguida, toque no *ícone de Aparência* na seção *Visão Geral*.
 - **Da gravação de trilha**. Modifique a aparência da trilha atualmente gravada através do [menu de contexto de gravação de trilha](../../plugins/trip-recording.md#current-track-recording).  
 - **Do menu Configurar Mapa**. Vá para *<Translate android="true" ids="shared_string_menu,configure_map,show_gpx"/> →* **&#8942;** *→ <Translate android="true" ids="change_appearance"/>* para as trilhas exibidas.
@@ -51,7 +51,7 @@ Você pode modificar a aparência da trilha usando um dos seguintes métodos:
 
 ### Cor {#color}
 
-:::tip purchases
+:::tip Compra
 Algumas configurações você pode usar apenas com *OsmAnd Pro*. <a href="https://osmand.net/docs/user/purchases/android#free-and-paid-features">Android</a> e <a href="https://osmand.net/docs/user/purchases/ios#free-and-paid-features">iOS</a> Recursos Gratuitos e Pagos.
 :::
 
@@ -127,7 +127,7 @@ Você pode personalizar a aparência da trilha em vários menus do aplicativo:
 
 - [*Trilha → Aparência*](../../personal/tracks/manage-tracks.md#track-folder).
 - [*Configurações de navegação → Personalizar linha de rota*](../../navigation/guidance/navigation-settings.md#customize-route-line).
-- [*Meus Locais → Aba Trilhas → qualquer pasta → Aparência padrão*](../../personal/tracks/manage-tracks.md#track-folder).
+- [*Meus Lugares → Aba Trilhas → qualquer pasta → Aparência padrão*](../../personal/tracks/manage-tracks.md#track-folder).
 
 Ajuste a largura da trilha para melhorar a visibilidade no mapa.
 
@@ -136,6 +136,25 @@ Ajuste a largura da trilha para melhorar a visibilidade no mapa.
 - **Largura personalizada**: Ajustável de 1 a 24 px usando um controle deslizante.
 
 - **Largura baseada em perfil**: Pode ser definida via *Configurações de navegação → [Personalizar Linha de Rota](../../navigation/guidance/navigation-settings.md#customize-route-line)*.
+
+
+### Estilo da Linha {#line-style}
+
+<InfoAndroidOnly />
+
+![Aparência da Trilha estilo da linha Android](@site/static/img/map/line_style_map.webp) ![Aparência da Trilha estilo da linha Android](@site/static/img/map/line_style_andr.webp)  
+
+O estilo da linha define como a linha da trilha é desenhada no mapa.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — uma linha contínua. Usado por padrão.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — uma linha formada por traços.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — uma linha formada por pontos.
+
+O comprimento dos traços e pontos se ajusta à largura de trilha selecionada. O estilo de linha selecionado é salvo no arquivo GPX, portanto a trilha o mantém após o compartilhamento ou a importação.
+
+*<Translate android="true" ids="gpx_line_style"/>* também está disponível quando você [altera a aparência de várias trilhas](#change-appearance-for-multiple-tracks) e em *<Translate android="true" ids="default_appearance"/>* da pasta.
+
+**Nota:** *<Translate android="true" ids="gpx_line_style_dashed"/>* e *<Translate android="true" ids="gpx_line_style_dotted"/>* estão disponíveis apenas para uma trilha com cor sólida e sem a visualização de [Trilha 3D](#3d-track). Quando a trilha é colorida por dados (por exemplo, Velocidade, Altitude ou Inclinação) ou a Trilha 3D está ativada, a trilha é desenhada como uma linha sólida. Depois que você volta para uma cor sólida ou desativa a Trilha 3D, o estilo de linha selecionado é aplicado novamente. Enquanto *<Translate android="true" ids="gpx_line_style_dashed"/>* ou *<Translate android="true" ids="gpx_line_style_dotted"/>* estiver aplicado, apenas cores sólidas ficam disponíveis na lista *Cor*.
 
 
 ### Intervalo de Divisão {#split-interval}
@@ -181,7 +200,7 @@ Restaura todas as **configurações de aparência da trilha** para seus valores 
 
 ## Trilha 3D {#3d-track}
 
-:::tip Purchase
+:::tip Compra
 A Visualização de Trilha 3D é um [recurso pago](../../purchases/index.md).  
 :::
 
@@ -252,7 +271,7 @@ O recurso de trilha 3D é altamente benéfico para atividades como parapente, on
 
 <TabItem value="android" label="Android">
 
-![Aparência Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Aparência Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Aparência Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Aparência Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
@@ -266,7 +285,7 @@ O recurso de trilha 3D é altamente benéfico para atividades como parapente, on
 
 A aba [Trilhas](../../personal/tracks/manage-tracks.md) exibe automaticamente todas as trilhas já gravadas, criadas ou importadas. Elas são organizadas por pasta ou exibidas como uma lista abaixo delas.  
 
-Modifique a aparência de várias trilhas em *Meus Locais → Trilhas*:
+Modifique a aparência de várias trilhas em *Meus Lugares → Trilhas*:
 
 - **Alterar aparência padrão** - Permite configurar configurações padrão que serão aplicadas quando a trilha for adicionada à [pasta](../../personal/tracks/manage-tracks.md#track-folder).
 - **Redefinir para o original** - Restaura as configurações de trilhas individuais.
@@ -286,6 +305,9 @@ Opções de personalização de aparência em massa:
 - **Cor** – Aplica [coloração](#color) manual ou baseada em dados.
 
 - **Largura** – Ajusta a [largura da linha da trilha](#width) usando predefinições ou manualmente.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – Define o [estilo da linha](#line-style) da trilha (somente Android).  
+    Estados: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Intervalo de divisão** – [Define o intervalo](#split-interval) para marcadores de distância / tempo.  
     Estados: *Inalterado*, &nbsp;*Original*, &nbsp;*Selecionar*: *Tempo* ou *Distância*.

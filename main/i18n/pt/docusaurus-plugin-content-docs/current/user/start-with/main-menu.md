@@ -1,5 +1,5 @@
 ---
-source-hash: f1a828f975c96bbfda684d9dc28a964129f8890ae914445426256bb589a6171f
+source-hash: ccab9bdd2bc9b4c60077e206658bdc387e6fab50d6928208a75ca653bceea35a
 sidebar_position: 3
 title: Menu Principal
 ---
@@ -42,7 +42,7 @@ O ícone do [Menu Principal](../widgets/map-buttons.md#main-menu) '&#8801;' est�
 ### Recursos {#features}
 
 - [Marcadores de mapa](../personal/markers.md) é uma ferramenta que permite marcar um local no mapa.
-- [Meus locais](../personal/myplaces.md) é um menu que inclui por padrão Favoritos e trilhas e, adicionalmente, pode incluir [Notas A/V](../plugins/audio-video-notes.md) e [Edições OSM](../plugins/osm-editing.md) (se esses plugins estiverem ativados).
+- [Meus lugares](../personal/myplaces.md) é um menu que inclui por padrão Favoritos e trilhas e, adicionalmente, pode incluir [Mídia](../plugins/audio-video-notes.md) e [Edições OSM](../plugins/osm-editing.md) (se esses plugins estiverem ativados).
 - [Pesquisar](../search/index.md) (Android) é uma ferramenta que permite encontrar o local ou objeto que existe no mapa.
 - O botão [Direções](../widgets/map-buttons.md#navigation) permite criar uma rota e iniciar a navegação.
 - [Configurar mapa](../map/configure-map-menu.md) é um menu que permite configurar a visualização do mapa.
@@ -62,7 +62,7 @@ O ícone do [Menu Principal](../widgets/map-buttons.md#main-menu) '&#8801;' est�
 
 O *Menu Principal* fornece acesso rápido para alternar e [personalizar o perfil](../personal/profiles.md). O principal objetivo dos perfis é ter uma aparência e preenchimento de aplicativo diferentes para navegação. Embora você possa usá-lo para personalizar a tela e os widgets e alternar perfis para diferentes propósitos de visualização. Todas as [configurações](../personal/profiles.md) são configuradas separadamente para cada perfil.
 
-![profile_menu](@site/static/img/menu/profile_menu.png)
+![Menu de perfil](@site/static/img/menu/profile_menu.png)
 
 Neste menu, você pode **alternar** o perfil ativo, **configurar** (alterar configurações) para o perfil ativo ou **gerenciar** todos os perfis do aplicativo.
 

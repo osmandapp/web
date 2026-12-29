@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -52,6 +52,7 @@ Esta seção descreve como o OsmAnd exibe trilhas no mapa e as opções de perso
 |:----------------------------------------|:---------|
 | `<color>` | - Define a cor da linha da trilha no mapa. <br/> - *String:* Código de cor HEX `#RRGGBB` ou `#AARRGGBB` |
 | `<width>` | - Especifica a largura da linha da trilha. <br/> - *String:* `“thin”`, `“medium"`, `“bold”` (definido pelo atributo `“currentTrackWidth”`), ou inteiro (1-24) |
+| `<line_style>` | - Define o estilo da linha da trilha (somente Android). <br/> - *String:* `"solid"` (padrão), `"dashed"`, `"dotted"` |
 | `<show_arrows>` | - Habilita ou desabilita setas de direção ao longo da trilha. <br/> - *Booleano:* `"true"` / `"false"` |
 | `<show_start_finish>` | - Mostra ou oculta marcadores para o início e o fim da trilha. <br/> - *Booleano:* `"true"` / `"false"` |
 | `<split_type>` | - Especifica o tipo de segmentação para a trilha. <br/> - *String:* `"no_split"`, `"distance"`, `"time"` |

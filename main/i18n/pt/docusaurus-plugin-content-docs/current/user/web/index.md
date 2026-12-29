@@ -1,5 +1,5 @@
 ---
-source-hash: 9b261b980d55ca844b224f16fdc5201ded60242c62cc91adffc973d4d27faf3e
+source-hash: ed330ffc569502a22f9747533dd2b3c8e28eb7b16a8d715df513445d7f8620d0
 title: Planejador Web
 ---
 
@@ -53,3 +53,7 @@ Esta seção fornece informações sobre planejamento de rotas ou criação de n
 ### [Pesquisar](./web-search.md) {#search}
 
 Esta seção explica como encontrar pontos de interesse (POIs) de diferentes categorias no mapa, realizar uma pesquisa clássica e exibir ícones de categoria no mapa.
+
+### [Viagens](./web-travel.md) {#travel}
+
+Esta seção explica como explorar o mapa de calor de traços GPS públicos do OpenStreetMap, encontrar as trilhas que passam por qualquer ponto do mapa e informar erros nelas.

@@ -29,7 +29,7 @@ Para evitar a perda de dados, certifique-se de que seus dados pessoais, rotas e 
 
 - **Android**
     - Você pode [baixar e abrir o arquivo](../navigation/setup/gpx-navigation.md) usando um navegador de arquivos ou serviço de nuvem como o Dropbox, e selecionar o OsmAnd como o aplicativo de destino.
-    - Alternativamente, coloque o arquivo na pasta inicial do OsmAnd: `osmand/tracks/(sub-pasta_opcional)/seu_arquivo.gpx`.
+    - Alternativamente, coloque o arquivo na pasta inicial do OsmAnd: `osmand/tracks/(optional_sub-folder)/your_file.gpx`.
 
 - **iOS**
     - Para abrir [um arquivo GPX no OsmAnd](../navigation/setup/gpx-navigation.md), basta baixá-lo e escolher o OsmAnd como o aplicativo para abri-lo. O arquivo estará então disponível para uso dentro do aplicativo.

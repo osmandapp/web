@@ -19,16 +19,16 @@ sidebar_position: 4
 Os arquivos de configuração _tts.js_ devem conter um cabeçalho como segue, acompanhando quais recursos específicos foram implementados e verificados para o arquivo em questão:
 
 ```
-// RECURSOS IMPLEMENTADOS (X) ou AUSENTES ( ), (N/A) se não forem necessários neste idioma:
+// IMPLEMENTED (X) or MISSING ( ) FEATURES, (N/A) if not needed in this language:
 //
-// (X) Avisos básicos de navegação: rota (re)calculada (com suporte a distância e tempo), curvas, rotatórias, retornos, reto/seguir, chegada
-// (X) Anunciar nomes de pontos próximos (destino / intermediário / waypoint GPX / favoritos / POI)
-// (X) Avisos de atenção: CÂMERA_DE_VELOCIDADE; LIMITE_DE_VELOCIDADE; CONTROLE_DE_FRONTEIRA; FERROVIA; CALMA_DE_TRÁFEGO; PEDÁGIO; PARADA; PEDESTRE; MÁXIMO; TÚNEL
-// (X) Outros avisos: gps perdido, fora da rota, de volta à rota
-// (X) Suporte a nome de rua e preposições (para / em / a) e destino de rua (em direção a)
-// (X) Suporte a unidade de distância (metros / pés / jarda)
-// (N/A) Gramática especial: (por favor, especifique qual)
-// (X) Suporte a anúncio de saídas de rodovias
+// (X) Basic navigation prompts: route (re)calculated (with distance and time support), turns, roundabouts, u-turns, straight/follow, arrival
+// (X) Announce nearby point names (destination / intermediate / GPX waypoint / favorites / POI)
+// (X) Attention prompts: SPEED_CAMERA; SPEED_LIMIT; BORDER_CONTROL; RAILWAY; TRAFFIC_CALMING; TOLL_BOOTH; STOP; PEDESTRIAN; MAXIMUM; TUNNEL
+// (X) Other prompts: gps lost, off route, back to route
+// (X) Street name and prepositions (onto / on / to) and street destination (toward) support
+// (X) Distance unit support (meters / feet / yard)
+// (N/A) Special grammar: (please specify which)
+// (X) Support announcing highway exits
 ```
 
 ## 2. Idiomas e Variantes de Voz {#2-voice-languages-and-variants}
@@ -39,7 +39,7 @@ Os arquivos de configuração _tts.js_ devem conter um cabeçalho como segue, ac
 
 ## 3. Teste de Avisos de Voz {#3-testing-of-voice-prompts}
 
-Você pode habilitar temporariamente o plugin de desenvolvimento do OsmAnd, depois ir às suas configurações e usar o botão `Testar avisos de voz`. Ele fornece vários exemplos de anúncios para cada tipo de aviso do OsmAnd, usando uma ampla gama de números para testar a formatação e pronúncia de tempo/distância. A legenda do botão indica o conteúdo básico do aviso, a redação exata é especificada no arquivo tts.js que você está testando.
+Você pode habilitar temporariamente o plugin de desenvolvimento do OsmAnd, depois ir às suas configurações e usar o botão `Test voice prompts`. Ele fornece vários exemplos de anúncios para cada tipo de aviso do OsmAnd, usando uma ampla gama de números para testar a formatação e pronúncia de tempo/distância. A legenda do botão indica o conteúdo básico do aviso, a redação exata é especificada no arquivo tts.js que você está testando.
 Há também um botão de teste mostrando as configurações do seu dispositivo e as capacidades de idioma.
 
 Durante a navegação, o aviso de voz atual pode ser sempre acionado tocando no widget da seta de curva.

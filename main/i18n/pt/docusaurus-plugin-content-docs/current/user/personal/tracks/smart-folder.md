@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Visão Geral {#overview}
 
-O recurso **Pasta Inteligente** oferece ferramentas poderosas para organizar e gerenciar suas trilhas. Uma das principais características é a capacidade de filtrar arquivos na *guia Trilhas* do menu *Meus Locais* com base em critérios como duração, comprimento ou velocidade.  
+O recurso **Pasta Inteligente** oferece ferramentas poderosas para organizar e gerenciar suas trilhas. Uma das principais características é a capacidade de filtrar arquivos na *guia Trilhas* do menu *Meus Lugares* com base em critérios como duração, comprimento ou velocidade.  
 
 Este recurso permite que você encontre rapidamente trilhas específicas que correspondam aos seus requisitos. Os resultados filtrados podem ser salvos como uma **Pasta Inteligente**, oferecendo acesso conveniente a coleções de trilhas atualizadas dinamicamente.
 
@@ -31,7 +31,7 @@ Este recurso permite que você encontre rapidamente trilhas específicas que cor
 
 Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/> guia*
 
-![Trilhas dos meus locais](@site/static/img/personal/tracks/my_places_tracks_filter_2_andr.png)
+![Trilhas dos meus lugares](@site/static/img/personal/tracks/my_places_tracks_filter_2_andr.png)
 
 </TabItem>
 
@@ -39,7 +39,7 @@ Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_my_pl
 
 Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks"/> guia*
 
-![Trilhas dos meus locais](@site/static/img/personal/tracks/my_places_tracks_filter_ios.png)
+![Trilhas dos meus lugares](@site/static/img/personal/tracks/my_places_tracks_filter_ios.png)
 
 </TabItem>
 
@@ -64,13 +64,13 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places
 
 <TabItem value="android" label="Android">
 
-![Trilhas dos meus locais](@site/static/img/personal/tracks/my_places_tracks_filter_andr.png)
+![Trilhas dos meus lugares](@site/static/img/personal/tracks/my_places_tracks_filter_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Trilhas dos meus locais](@site/static/img/personal/tracks/my_places_tracks_filter_2_ios.png)
+![Trilhas dos meus lugares](@site/static/img/personal/tracks/my_places_tracks_filter_2_ios.png)
 
 </TabItem>
 
@@ -113,13 +113,13 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,shared_string_my_places
 
 <TabItem value="android" label="Android">
 
-![Função de classificação de trilhas dos meus locais Android](@site/static/img/personal/tracks/my_places_smart_folder_andr.png)
+![Função de classificação de trilhas dos meus lugares Android](@site/static/img/personal/tracks/my_places_smart_folder_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Trilhas dos meus locais](@site/static/img/personal/tracks/my_places_smart_folder_ios.png)
+![Trilhas dos meus lugares](@site/static/img/personal/tracks/my_places_smart_folder_ios.png)
 
 </TabItem>
 
@@ -143,7 +143,7 @@ Uma **Pasta Inteligente** é uma coleção dinâmica de trilhas atualizada autom
 
 Para criar uma **Pasta Inteligente**, siga estes passos:
 
-1. Toque no ícone do ***menu de três pontos*** na guia *Trilhas* do menu *Meus Locais*.
+1. Toque no ícone do ***menu de três pontos*** na guia *Trilhas* do menu *Meus Lugares*.
 
 2. Selecione **Adicionar pasta inteligente** no menu suspenso.
 
@@ -164,7 +164,7 @@ A **Pasta Inteligente** recém-criada atualizará automaticamente seu conteúdo 
 
 <TabItem value="android" label="Android">
 
-![Meus locais Gerenciando Pastas Inteligentes Android](@site/static/img/personal/tracks/smart_folder_1_andr.png) ![Meus locais Gerenciando Pastas Inteligentes Android](@site/static/img/personal/tracks/smart_folder_2_andr.png)
+![Meus lugares Gerenciando Pastas Inteligentes Android](@site/static/img/personal/tracks/smart_folder_1_andr.png) ![Meus lugares Gerenciando Pastas Inteligentes Android](@site/static/img/personal/tracks/smart_folder_2_andr.png)
 
 A **Pasta inteligente** é exibida com um ícone exclusivo na lista de pastas na guia Trilhas. Para gerenciar a pasta, toque no *menu de três pontos* ao lado dela para acessar as ações disponíveis:
 
@@ -195,7 +195,7 @@ Após selecionar um parâmetro de agrupamento, as trilhas são exibidas em grupo
 
 <TabItem value="ios" label="iOS">
 
-![Meus locais Gerenciando Pastas Inteligentes iOS](@site/static/img/personal/tracks/smart_folder_new_ios.png) ![Meus locais Gerenciando Pastas Inteligentesn iOS](@site/static/img/personal/tracks/smart_folder_new1_ios.png)
+![Meus lugares Gerenciando Pastas Inteligentes iOS](@site/static/img/personal/tracks/smart_folder_new_ios.png) ![Meus lugares Gerenciando Pastas Inteligentesn iOS](@site/static/img/personal/tracks/smart_folder_new1_ios.png)
 
 A **Pasta inteligente** é exibida com um ícone exclusivo na lista de pastas na guia Trilhas. Para gerenciar a pasta, *toque longo* no nome da pasta para acessar as ações disponíveis:
 

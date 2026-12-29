@@ -1,5 +1,5 @@
 ---
-source-hash: 4f5964f36ea6b0dd1490891fdde35c556566e85e11c870554eef0d3b298f2317
+source-hash: 3dd460c0ff2cf264505fc05cca65426be37e9cb91422e0861249d1f83ffb653b
 sidebar_position: 3
 title: Compras na Web
 ---
@@ -47,7 +47,7 @@ Abaixo estão os preços dos produtos OsmAnd nos EUA e na UE. Os preços em outr
 :::
 
 
-|    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
+|    | OsmAnd Free   | **Maps+** Compra Única | **Maps+** Assinatura | **OsmAnd Pro** |**OsmAnd XV** |
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Tipo de Compra** | **Grátis** | **Compra Única** (Vitalícia) | **Assinatura** (12 Meses) | **Assinatura** (1 Mês / 12 Meses) |**Compra Única** (15 Anos Pro / Maps+ Vitalícia) |

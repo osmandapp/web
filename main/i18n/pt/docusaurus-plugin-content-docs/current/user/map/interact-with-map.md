@@ -326,7 +326,7 @@ Se você deseja atribuir teclas para um dispositivo de entrada externo (como um 
 
 <TabItem value="ios" label="iOS">
 
-*<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/> → Device → Add*
+*<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/> → Dispositivo → Adicionar*
 
 ![Dispositivos externos](@site/static/img/map/external_mypilot_ios.png)  ![Dispositivos externos](@site/static/img/map/external_mypilot2_ios.png)
 

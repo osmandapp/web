@@ -1,5 +1,5 @@
 ---
-source-hash: d8e3ac6bca80bf8500f62a33f57fa32a0ee54679443c3fba0d0abe6058494828
+source-hash: 569be238e877b1459090e0a4874d670d25d04a368d9fc2b71e876222031379d9
 sidebar_position: 6
 sidebar_label: Favoritos
 title: Favoritos
@@ -40,6 +40,22 @@ Ao selecionar uma pasta de favoritos, o mapa centraliza automaticamente e ajusta
 
 Você também pode usar o botão **Foco** para ocultar todos os outros favoritos e trilhas no mapa, facilitando a revisão da pasta selecionada. Desative o modo Foco para restaurar a visibilidade de outros objetos do mapa.
 
+### Ordenar Favoritos {#sort-favorites}
+
+Use o botão Ordenar para alterar a ordem das pastas de favoritos na lista de Favoritos e dos pontos de favoritos dentro de uma pasta. A ordenação selecionada é salva separadamente para a lista de Favoritos e para cada pasta.
+
+- *Pastas de favoritos* — Última modificação, Nome: A – Z, Nome: Z – A, Primeiro a data mais recente, Primeiro a data mais antiga.
+- *Pontos de favoritos* — Mais próximo da localização atual, Mais próximo do centro do mapa, Última modificação, Nome: A – Z, Nome: Z – A.
+
+Cada ponto de favorito na lista mostra a distância e uma seta de direção. Eles são azuis quando medidos a partir da sua localização atual e laranja quando medidos a partir do centro da área visível do mapa.
+
+- *Mais próximo da localização atual* — ordena os pontos pela distância até sua localização atual. Se sua localização não estiver disponível, por exemplo, quando o acesso à localização estiver bloqueado no navegador, o centro do mapa é usado.
+- *Mais próximo do centro do mapa* — ordena os pontos pela distância até o centro da área visível do mapa.
+
+A ordem é calculada quando você abre uma pasta ou seleciona uma opção de ordenação. Quando você move o mapa ou sua localização muda, as distâncias e setas são atualizadas, mas a ordem permanece a mesma. Para ordenar os pontos novamente a partir da nova posição, selecione a mesma opção outra vez.
+
+![Ordenação de favoritos](@site/static/img/web/favorites_sort.webp) ![Ordenação de favoritos](@site/static/img/web/favorites_sort_map_center.webp)
+
 ### Compartilhar {#share}
 
 Selecionando **Compartilhar** abre a tela de compartilhamento, onde o acesso a uma pasta de Favoritos pode ser configurado. Um dos seguintes modos de acesso pode ser selecionado:
@@ -49,9 +65,9 @@ Selecionando **Compartilhar** abre a tela de compartilhamento, onde o acesso a u
 Dependendo do modo de acesso selecionado, o botão **Copiar link** fica disponível. O link pode ser compartilhado para permitir visualização ou para solicitar acesso.
 
 A tela de compartilhamento inclui três listas de usuários:
-- Aprovados — usuários que atualmente têm acesso à pasta.
+- Aprovado — usuários que atualmente têm acesso à pasta.
 - Pendente — usuários que solicitaram acesso e estão aguardando aprovação ou rejeição.
-- Bloqueados — usuários que não têm permissão para acessar ou solicitar acesso.  
+- Bloqueado — usuários que não têm permissão para acessar ou solicitar acesso.  
 Cada entrada de usuário inclui um menu que permite alterar seu status ou remover o acesso.
 
 Durante a configuração de acesso, os seguintes diálogos podem aparecer:
