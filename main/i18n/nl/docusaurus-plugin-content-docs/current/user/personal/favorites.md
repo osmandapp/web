@@ -1,5 +1,5 @@
 ---
-source-hash: e98c351cba570a3605d5821b0bfecb95cb14ab0ee196bea305605c28b70da756
+source-hash: 5f0c40dafc071f723cf3e409a25e2160e91c3a7a655a401e44f1a51a32852653
 sidebar_position: 7
 title:  Favorieten
 ---
@@ -170,7 +170,7 @@ De Media-sectie stelt u in staat om foto’s, video’s, audio-opnames en afbeel
 
 Nadat media is toegevoegd, verschijnt het in de Media-kaart in het contextmenu van de favoriet. Als er geen media is toegevoegd, toont de kaart *Geen media* en een knop *Toevoegen*. Dezelfde Media-kaart is ook beschikbaar voor [Waypoints](../map/tracks/track-context-menu.md#points--waypoints).
 
-Audio-, video- en fotonotities die zijn gemaakt met de [Audio- / Videonotities-plugin](../plugins/audio-video-notes.md) worden ook opgeslagen als favorieten met bijgevoegde media.
+Audio-, video- en fotonotities die zijn gemaakt met de [Media-plugin](../plugins/audio-video-notes.md) worden ook opgeslagen als favorieten met bijgevoegde media. Alle media die aan favorieten zijn toegevoegd, zijn ook beschikbaar op het [tabblad Media](../personal/myplaces.md#media) van Mijn Plaatsen.
 
 De Media-kaart toont voorbeelden van bijgevoegde items. De weergegeven items volgen de geselecteerde sorteervolgorde. Tik op *Alles weergeven* om de volledige galerij te openen. De galerij toont alle media die aan de geselecteerde favoriet zijn gekoppeld.
 
@@ -272,7 +272,7 @@ De beschikbare acties voor geselecteerde favorietenpunten zijn als volgt:
 
 - **Delen** — Exporteer geselecteerde punten als een Favorites.gpx-bestand.
 - **Verplaatsen** — Verplaats geselecteerde favorietenpunten naar een andere map.
-- **Uiterlijk wijzigen** — Wijzig het uiterlijk van geselecteerde favorietenpunten.
+- **Uiterlijk wijzigen** — Wijzig de kleur, het pictogram en de vorm van de geselecteerde favorietenpunten. Selecteer *<Translate ios="true" ids="shared_string_unchanged"/>* om de individuele stijl van elk punt te behouden.
 - **Toevoegen aan kaartmarkeringen** — Voeg geselecteerde punten toe aan de lijst met kaartmarkeringen.
 - **Toevoegen aan track** — Voeg geselecteerde punten toe aan een track.
 - **Toevoegen aan navigatie** — Voeg geselecteerde punten toe aan navigatie.
@@ -316,7 +316,7 @@ Op Android gebruikt u het ***Drie-puntmenu*** naast elke map om groepen favoriet
 - **<Translate android="true" ids="shared_string_move"/>** — Verplaats de geselecteerde map, inclusief alle favorietenpunten en geneste submappen, naar een andere map. De huidige map en de bijbehorende submappen kunnen niet als bestemming worden geselecteerd.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Verwijder van kaartmarkeringen** — Voeg alle favorietenpunten uit de map toe aan de *Lijst met kaartmarkeringen* of verwijder ze indien nodig voor eenvoudige referentie.
 - **<Translate android="true" ids="add_to_a_track"/>** — Voeg alle favorietenpunten uit de geselecteerde map toe aan een track. Dit opent het trackscherm waar u een track kunt kiezen of aanmaken.
-- **Toevoegen aan navigatie** (*Alleen iOS*) — Voeg alle favorietenpunten uit de geselecteerde map toe aan navigatie.
+- **<Translate android="true" ids="add_to_navigation"/>** — Voeg alle favorietenpunten uit de geselecteerde map, inclusief submappen, toe aan de navigatie.
 - **<Translate android="true" ids="shared_string_delete"/>** — Verwijder de geselecteerde favorietenmap en alle punten erin permanent.
 
 ### Uiterlijk van Groep Wijzigen {#change-group-appearance}
@@ -350,8 +350,10 @@ De optie **Uiterlijk van Groep Wijzigen** stelt u in staat om een standaardstijl
 Als de favorieten in een map al verschillende pictogrammen, kleuren of vormen hebben, wordt de *Oorspronkelijke staat* weergegeven. Dit betekent dat elke favoriet zijn huidige stijl behoudt tenzij u een nieuwe selecteert. Bij het opslaan wordt u ook gevraagd te kiezen hoe de wijzigingen moeten worden toegepast:
 
 - **Alleen toepassen op nieuwe punten** — Bestaande favorieten blijven ongewijzigd; nieuwe favorieten erven het standaard uiterlijk.
-- **Toepassen op bestaande punten** — Werk alleen de favorieten bij die al in de map staan.
+- **<Translate android="true" ids="apply_to_existing"/>** (*Alleen Android*) — Werk alleen de favorieten bij die al in de map staan.
 - **Toepassen op alle punten** — Pas de nieuwe stijl toe op zowel bestaande als toekomstige favorieten.
+
+Op iOS tikt u onderaan het scherm *<Translate ios="true" ids="default_appearance"/>* op *<Translate ios="true" ids="apply_to_existing"/>* om alleen de favorieten bij te werken die al in de map staan. De wijzigingen worden direct toegepast.
 
 Deze flexibiliteit stelt u in staat om het uiterlijk van een map te standaardiseren of unieke aanpassingen te behouden terwijl u nog steeds standaardwaarden instelt voor nieuwe punten.
 

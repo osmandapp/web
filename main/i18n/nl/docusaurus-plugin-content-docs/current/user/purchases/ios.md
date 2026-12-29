@@ -1,5 +1,5 @@
 ---
-source-hash: 36038585c23bb2f3013d8163abd46b60138b3a6da9250431b659a3e72f6f0695
+source-hash: 96d54aa00905d40b4d121a500a43a858e5dbdf2ca049f677a0ec64b7e61b3592
 sidebar_position: 2
 title:  iOS-aankopen
 ---
@@ -36,7 +36,7 @@ U kunt de app downloaden via deze link - [OsmAnd Maps on Apple App Store](https:
 
 | Plan | Beschrijving | Beschikbaarheid | Opmerkingen |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | Een **gratis plan** dat toegang geeft tot [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) voor *Favorieten*, *Instellingen* en *OSM-bewerkingen/notities*. | Beschikbaar voor alle gebruikers van de gratis versie van OsmAnd. | Beperkt tot basisfuncties van de cloud en **5MB** opslagruimte. |
+| **OsmAnd Start** | Een **gratis plan** dat toegang geeft tot [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) voor *Favorieten*, *Instellingen*, *OSM-bewerkingen/notities*, *zoek- en navigatiegeschiedenis*, *actieve markeringen en markeringsgeschiedenis*, en *Snelle acties*. | Beschikbaar voor alle gebruikers van de gratis versie van OsmAnd. | **5 MB** gedeelde opslagruimte; **2 MB** per gecomprimeerd bestand. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Een **in-app aankoop** of **abonnement** dat geavanceerde functies ontgrendelt voor de gratis OsmAnd-app. | Beschikbaar in de [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Kan worden toegevoegd aan [Apple Family Sharing](https://support.apple.com/en-us/HT201088). |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | Een **abonnementsplan** dat extra geavanceerde functies en [pro-functies](#pro-features) ontgrendelt. | Beschikbaar in de [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Het biedt volledige toegang tot de OsmAnd Cloud-functies. |
 
@@ -65,12 +65,12 @@ In de lijst staat informatie over de prijzen van OsmAnd-producten voor de VS en 
 :::
 
 
-|    | OsmAnd Free   | [Maps+](#install-osmand-ios) In-App | [Maps+](#install-osmand-ios) Subscription | [OsmAnd Pro](#install-osmand-ios) |
+|    | OsmAnd Free   | [Maps+](#install-osmand-ios) In-app | [Maps+](#install-osmand-ios) Abonnement | [OsmAnd Pro](#install-osmand-ios) |
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
-| **Purchase Type** | **Free** | **One-Time Purchase** (Lifetime) | **Subscription** (12 Months) | **Subscription** (1 Month / 12 Months) |
-| **Price (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
-| **Price (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
+| **Aankooptype** | **Gratis** | **Eenmalige aankoop** (Levenslang) | **Abonnement** (12 maanden) | **Abonnement** (1 maand / 12 maanden) |
+| **Prijs (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
+| **Prijs (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
 
 <!--
 
@@ -96,10 +96,9 @@ In de lijst staat informatie over de prijzen van OsmAnd-producten voor de VS en 
 | [Toegang zonder advertenties](#free-and-paid-features) | Advertentievrij | Advertentievrij | Advertentievrij |
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Alle Pro-functies](#pro-features) | **-** | **-** | ✔ |
-| [Kaartdownloads](../start-with/download-maps.md) |  <details><summary>**5 kaartdownloads** <br /> (een kaartupdate telt als download):</summary> <br /> - Een kaartdownload of -update betreft alleen het downloaden/bijwerken van een land- (regio)kaart.<br /> - De **wereldoverzichtskaart**, **wereldhoogtecorrectie**, **kaartlettertypen** en **spraakaanwijzingen** tellen niet mee als 5 downloadmogelijkheden.</details> | ✔ | ✔ |
-| [Maandelijkse kaartupdates](../personal/maps-resources.md#updates-menu) |  <details><summary>**Eén keer per maand** <br /> (met 2 dagen vertraging):</summary> * beperkt tot 5 downloads (een kaartupdate telt als download) </details> |  ✔ | ✔ |
+| [Kaartdownloads](../start-with/download-maps.md) | <details><summary>**Beperkt aantal kaartdownloads**<br/>(1 geselecteerde regio)</summary> - Een regio is een land, of een staat in de VS, Canada, Rusland, Brazilië, India, China en Australië. <br/> - De eerste kaart die u downloadt, bepaalt uw gratis regio. <br/> - De wereldoverzichtskaart en plugin-kaarten, zoals hoogtelijnen en Wikipedia, tellen niet mee. <br/> - [Meer informatie](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Maandelijkse kaartupdates](../personal/maps-resources.md#updates-menu) | <details><summary>**Eén keer per maand** <br /> (met 2 dagen vertraging):</summary> Updates van kaarten die al op uw apparaat staan, zijn gratis.</details> | ✔ | ✔ |
 | [Uurlijkse kaartupdates](../personal/maps-resources.md#live-updates)<br/>Live-updates (1 uur vertraging) - [**](#-map-updates) | **-** | **-**| ✔ |
-| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [3D-reliëf](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Topografiegegevens](../plugins/topography.md#overview)<br/>(Hoogtelijnen en Terrein) | **-** | ✔ | ✔ |
 | [Coördinatenraster — Kleuraanpassing](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -111,13 +110,15 @@ In de lijst staat informatie over de prijzen van OsmAnd-producten voor de VS en 
 | [Astronomie-plugin](../plugins/astronomy.md) — [Waarnemingsplanning](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Astronomie-plugin](../plugins/astronomy.md) — [Interactieve AR-modus](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Astronomie-plugin](../plugins/astronomy.md) — [Offline sterrenkaart](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
+| [Aangepaste achtergrondkleur van widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Offline en online navigatie](../navigation/index.md)<br/>met bocht-voor-bocht aanwijzingen | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Offline direct zoeken](../search/index.md) | ✔ | ✔ | ✔ |
 | [Tochtopname](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX-tracks exporteren](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |
 | [GPX/KML-tracks importeren](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |
 | [Routeplanner](../plan-route/create-route.md) | ✔ | ✔ | ✔ |
-| [Voertuigmetrieken-widgets](../plugins/vehicle-metrics.md#widgets) | <details><summary>**2 gratis widgets**</summary><ul><li>*Voertuigsnelheid*</li><li>*Motortoerental*</li></ul></details> | <details><summary>**2 gratis widgets**</summary><ul><li>*Voertuigsnelheid*</li><li>*Motortoerental*</li></ul></details> | ✔ |
+| [Voertuigdiagnostiek-widgets](../plugins/vehicle-metrics.md#widgets) | <details><summary>**2 gratis widgets**</summary><ul><li>*Voertuigsnelheid*</li><li>*Motortoerental*</li></ul></details> | <details><summary>**2 gratis widgets**</summary><ul><li>*Voertuigsnelheid*</li><li>*Motortoerental*</li></ul></details> | ✔ |
 | [Kaartmarkeringen](../personal/markers.md) | ✔ | ✔ | ✔ |
 | [Online kaartbronnen](../plugins/online-map.md) | ✔ | ✔ | ✔ |
 | [Ondersteuning voor SQLitedb/mbtiles-kaarten](../map/raster-maps.md#manage-map-data) | ✔ | ✔ | ✔ |
@@ -143,7 +144,7 @@ Op dit moment bevat het Pro-abonnement de volgende functies:
 | [Hoogtewidgets - Hoogte: kaartmidden](../widgets/info-widgets.md#elevation-map-center) | Hiermee kunt u de hoogte van het huidige kaartmidden boven zeeniveau achterhalen.  |
 | [Live-updates](../personal/maps-resources.md#live-updates) | OsmAnd-kaarten worden elke 15 minuten bijgewerkt na verbeteringen in [OpenStreetMap](https://www.openstreetmap.org/). |
 | [Weer-plugin](../plugins/weather.md) | Uurlijkse voorspelling voor 24 uur, 7 dagen vooruit op de kaart. |
-| [Voertuigmetrieken-plugin (OBD-II)](../plugins/vehicle-metrics.md) | Hiermee kunt u een OBD-II-scanner verbinden om gedetailleerde voertuiggegevens weer te geven in de OsmAnd-app en de informatie op te slaan in trackopnamen. Informatie over voertuigsnelheid en motortoerental is beschikbaar in de gratis versie van OsmAnd.  |
+| [Voertuigdiagnostiek-plugin (OBD-II)](../plugins/vehicle-metrics.md) | Hiermee kunt u een OBD-II-scanner verbinden om gedetailleerde voertuiggegevens weer te geven in de OsmAnd-app en de informatie op te slaan in trackopnamen. Informatie over voertuigsnelheid en motortoerental is beschikbaar in de gratis versie van OsmAnd.  |
 | [Routelijn aanpassen](../navigation/guidance/map-during-navigation.md#route-line-appearance) | De kleur en breedte van de routelijn wijzigen tijdens de navigatie. |
 | [Kleurenschema aanpassen](../../user/plugins/topography.md#modify-color-scheme) | Hiermee kunt u het uiterlijk van de kaart aanpassen door kleurenpaletten te selecteren of te importeren. U kunt ingebouwde schema's bewerken of uw eigen paletbestanden gebruiken om de kleuren van kaart en route te personaliseren. |
 | [Aangepaste paletten maken](../../user/map/tracks/appearance.md#color-palette-editor) | Hiermee kunt u kleurverloopspaletten voor trackkleuring maken en bewerken met relatieve of vaste waarden. U kunt kleurstappen definiëren, waarden toewijzen en aanpassen hoe gegevens (zoals snelheid of hoogte) langs de track worden weergegeven. |

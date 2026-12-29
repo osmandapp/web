@@ -32,13 +32,13 @@ De routeringsinstellingen van de bromfiets zijn zeer eenvoudig en bestaan uit sl
 
 <TabItem value="android" label="Android">  
 
-![Moped routing settings Android](@site/static/img/navigation/routing/moped_routing_andr.png)  
+![Instellingen bromfietsroutering Android](@site/static/img/navigation/routing/moped_routing_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Moped routing settings iOS](@site/static/img/navigation/routing/moped_routing_new_ios.png)  
+![Instellingen bromfietsroutering iOS](@site/static/img/navigation/routing/moped_routing_new_ios.png)  
 
 </TabItem>
 
@@ -46,6 +46,6 @@ De routeringsinstellingen van de bromfiets zijn zeer eenvoudig en bestaan uit sl
 
 | Parameter | Beschrijving | Opmerking |
 |:------------|:---------------|:---------------|
-| *<Translate android="true" ids="impassable_road"/>* |  <details><summary> Selecteer wegen die u wilt vermijden tijdens de navigatie.  </summary>![Avoid roads Android](@site/static/img/navigation/routing/avoid_moped_android.png) </details>  | U kunt ofwel [een weg selecteren op de kaart](../../map/map-context-menu/#avoid-road) of wegtype(s) kiezen uit de lijst:  <ul><li>[<Translate android="true" ids="routing_attr_avoid_ferries_name"/>](https://wiki.openstreetmap.org/wiki/Ferries) (een type watertransport dat voertuigen over waterlichamen vervoert)</li></ul>|
+| *<Translate android="true" ids="impassable_road"/>* |  <details><summary> Selecteer wegen die u wilt vermijden tijdens de navigatie.  </summary>![Wegen vermijden op Android](@site/static/img/navigation/routing/avoid_moped_android.png) </details>  | U kunt ofwel [een weg selecteren op de kaart](../../map/map-context-menu/#avoid-road) of wegtype(s) kiezen uit de lijst:  <ul><li>[<Translate android="true" ids="routing_attr_avoid_ferries_name"/>](https://wiki.openstreetmap.org/wiki/Ferries) (een type watertransport dat voertuigen over waterlichamen vervoert)</li></ul>|
 | *<Translate android="true" ids="routing_attr_allow_private_name"/>* |  Beperkingen voor privétoegang worden genegeerd bij het berekenen van de route.  | De tag *[private](https://wiki.openstreetmap.org/wiki/Key:access)* wordt in OSM gebruikt om beperkingen te beschrijven op het gebruik van snelwegen en andere transportroutes, evenals gebouwen, ingangen, voorzieningen en vrijetijdsentiteiten.   |
 | *<Translate android="true" ids="temporary_conditional_routing"/>* |  Neemt tijdelijke beperkingen van OpenStreetMap in acht bij het berekenen van de route (bijvoorbeeld seizoenssluitingen of werkzaamheden).  | OSM-gegevens kunnen verouderd zijn, dus sommige tijdelijke beperkingen kunnen op het moment van navigatie niet meer geldig zijn.   |

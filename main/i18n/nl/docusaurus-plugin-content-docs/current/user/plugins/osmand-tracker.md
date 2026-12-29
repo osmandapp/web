@@ -133,7 +133,7 @@ Met deze instelling kunt u de versie van OsmAnd selecteren waarin uw contacten m
 Gebruik deze instelling om te controleren welk Telegram-account u momenteel gebruikt. In dit menu kunt u ook de OsmAnd Telegram-applicatie verlaten door simpelweg op de *Uitloggen*-knop te tikken.  
 
 
-### Logcat Buffer {#logcat-buffer}
+### Logcat-buffer {#logcat-buffer}
 
 Hier kunt u gedetailleerde logboeken van de app controleren en delen.
 
@@ -190,7 +190,7 @@ Als er geen gegevens zijn verzameld op de geselecteerde datum, verschijnt er een
 ![OsmAnd Tracker](@site/static/img/plugins/online-tracker/7.jpg)
 
 
-## Tracker Widget {#tracker-widget}
+## Tracker-widget {#tracker-widget}
 
 Om de [widget](../widgets/info-widgets.md#trip-recording-widgets) te bekijken, moet u eerst de OsmAnd Tracker-plugin inschakelen. Daarna verschijnt er een widget met het woord *Start* in de rechterbovenhoek van het OsmAnd-scherm.  
 

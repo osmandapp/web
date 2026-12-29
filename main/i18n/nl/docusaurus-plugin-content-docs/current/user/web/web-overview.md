@@ -1,5 +1,5 @@
 ---
-source-hash: 1176bc70f0db3fedccaa5992751e310f41f9966db20541d5d42567f84fffd660
+source-hash: 66ff3ca9baff5df8c309c17dc828d896145c55452c6057b4ab0492ba928ec74a
 sidebar_position: 1
 sidebar_label: Introductie
 title: Introductie tot de Web Planner
@@ -55,8 +55,8 @@ De Web Kaartportaal ondersteunt verschillende toegangsniveaus: zonder inloggen, 
 | [Routeplanner](./planner.md) | Zonder Inloggen |
 | [Weer-overlays](./web-weather.md) | Zonder Inloggen |
 | [Instellingen](./web-map.md#settings) | Zonder Inloggen |
-| [Kaartmenu Configureren](./web-map.md#configure-map-menu) ([POI's](./web-map.md#poi-overlay), [Favorieten](./web-map.md#favorites), [Tracks](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) of [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [Kaartmenu Configureren](./web-map.md#configure-map-menu) ([Terrein](./web-map.md#terrain))| [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menu Kaart configureren](./web-map.md#configure-map-menu) ([POI's](./web-map.md#poi-overlay), [Favorieten](./web-map.md#favorites), [Tracks](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) of [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Menu Kaart configureren](./web-map.md#configure-map-menu) ([Hoogtelijnen](./web-map.md#contour-lines), [Terrein](./web-map.md#terrain))| [Maps+ of OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [OsmAnd Cloud Sync](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) of [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Webzoekopdracht, Populaire Plaatsen](./web-search.md) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) of [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Tracks-mappen en -laag](./web-tracks.md) | [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |

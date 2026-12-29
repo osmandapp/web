@@ -1,5 +1,5 @@
 ---
-source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
+source-hash: dcc408166901d6767055a854ed1439657840a5f42648508a4f8eabf9e4f977f7
 sidebar_position: 4
 title:  Navigatiewidgets
 ---
@@ -197,7 +197,7 @@ Op Android-telefoons in liggende stand is de widget *<Translate android="true" i
 | | |
 |:------------|:------------|
 | Inschakelen | **Android:** *<Translate android="true" ids="shared_string_menu,map_widget_config"/> → <Translate android="true" ids="top_widgets_panel"/>/<Translate android="true" ids="bottom_widgets_panel"/> → Widget toevoegen →<Translate android="true" ids="map_widget_route_information"/>* |
-| | **iOS:** *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → <Translate ios="true" ids="top_widgets_panel"/>/<Translate ios="true" ids="bottom_widgets_panel"/> → Widget toevoegen  →Route information* |
+| | **iOS:** *<Translate ios="true" ids="shared_string_menu,layer_map_appearance"/> → <Translate ios="true" ids="top_widgets_panel"/>/<Translate ios="true" ids="bottom_widgets_panel"/> → Widget toevoegen  →Route-informatie* |
 | Door te tikken | Tik op de knop met pijl om het [Start/Stop Navigatiepaneel](../navigation/setup/route-navigation.md#start--stop-navigation) te openen |
 | Lang indrukken | Opent het [Contextmenu van de widget](../widgets/configure-screen.md#widget-context-menu) |
 | Formaat | *<Translate android="true" ids="shared_string_menu,configure_profile,general_settings_2,units_and_formats"/>* |
@@ -332,7 +332,7 @@ De *Routebegeleiding*-widgets bevatten informatie over:
 
 De **Rijstroken**-widget markeert de huidige rijstrook wanneer de navigatie actief is en toont de rijstrookindeling voor de huidige weg wanneer de navigatie passief is. Een afstandsindicator wordt ook onder het rijstrookschema weergegeven, die aangeeft hoe ver het nog is tot de manoeuvre waarvoor de rijstrookbegeleiding geldt. Deze widget is alleen beschikbaar voor de Boven- en Onderpanelen. De gegevens zijn afkomstig van het [OpenStreetMap-project](https://wiki.openstreetmap.org/wiki/Key:turn). Als de kaartgegevens niet voor elke rijstrook een richting specificeren, vult OsmAnd de ontbrekende richtingen aan op basis van de indeling van het kruispunt.
 
-Op Android bevatten de widgetinstellingen de optie *Weergeven op kleine kruispunten bij rechtdoor rijden*, die standaard is ingeschakeld. Met deze optie toont de widget rijstroken op elk kruispunt dat u passeert terwijl u rechtdoor rijdt, zelfs als er geen spraakprompt voor dat kruispunt is.
+De widgetinstellingen bevatten de optie *Weergeven op kleine kruispunten bij rechtdoor rijden*, die standaard is ingeschakeld. Met deze optie toont de widget rijstroken op elk kruispunt dat u passeert terwijl u rechtdoor rijdt, zelfs als er geen spraakprompt voor dat kruispunt is.
 
 
 ### Volgende afslag {#next-turn}
@@ -423,8 +423,9 @@ Waarschuwingstypes hebben een verschillend visueel ontwerp, dat afhangt van de *
 | *<Translate android="true" ids="show_cameras"/>* | [Verkeershandhavingscamera's](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) en [snelheidscamera's](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera) registreren verkeersovertredingen, waaronder te hard rijden, door rood licht rijden en andere soorten illegaal gedrag. <br />**OPMERKING:** Waarschuwingen voor snelheidscamera's zijn in sommige landen verboden of illegaal. Om snelheidscamera's volledig [te verwijderen](../personal/global-settings.md#legal) uit OsmAnd, ga naar het hoofdmenu *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  | ![Waarschuwing traffic calming widgets](@site/static/img/widgets/warnings_speed_camera.png)   |
 | *<Translate android="true" ids="traffic_warning_stop"/>* | [Een stopbord](https://en.wikipedia.org/wiki/Stop_sign) is een verkeersbord dat is ontworpen om bestuurders te informeren dat ze volledig moeten stoppen en ervoor moeten zorgen dat de kruising veilig vrij is van voertuigen en voetgangers voordat ze het bord passeren.  | ![Waarschuwing stop widgets](@site/static/img/widgets/warnings_stop.png) |
 | *<Translate android="true" ids="show_railway_warnings"/>* |Deze waarschuwing betekent dat er een [spoorwegovergang](https://en.wikipedia.org/wiki/Crossbuck) voor u ligt. | ![Waarschuwing warnings_railways widgets](@site/static/img/widgets/warnings_railways.png) ![Waarschuwing warnings_railways_ca widgets](@site/static/img/widgets/warnings_railways_ca.png)  ![Waarschuwing warnings_railways_us widgets](@site/static/img/widgets/warnings_railways_us.png)  |
+| *<Translate android="true" ids="traffic_warning_tram"/>* | Deze waarschuwing betekent dat er een [tramovergang](https://wiki.openstreetmap.org/wiki/Tag:railway%3Dtram_level_crossing) voor u ligt, waar een weg tramrails kruist. | ![Waarschuwing warnings_tram widgets](@site/static/img/widgets/warnings_tram.webp) |
 | *<Translate android="true" ids="traffic_warning_border_control"/>* |Deze waarschuwing geeft aan dat er een grenscontrole voor u ligt.| ![Waarschuwing border control widgets](@site/static/img/widgets/warnings_border_control.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* | [Gevaarsymbolen of waarschuwingssymbolen](https://en.wikipedia.org/wiki/Hazard_symbol) zijn herkenbare symbolen die zijn ontworpen om te waarschuwen voor gevaarlijke materialen, locaties of objecten, inclusief elektrische stromen, vergiften en radioactiviteit. | ![Waarschuwing warnings_hazard widgets](@site/static/img/widgets/warnings_hazard.png)  ![Waarschuwing warnings_hazard_us widgets](@site/static/img/widgets/warnings_hazard_us.png) |
+| *<Translate android="true" ids="traffic_warning_hazard"/>* | [Gevaarsymbolen of waarschuwingssymbolen](https://en.wikipedia.org/wiki/Hazard_symbol) zijn herkenbare symbolen die zijn ontworpen om te waarschuwen voor gevaarlijke materialen, locaties of objecten, inclusief elektrische stromen, vergiften en radioactiviteit. | ![Waarschuwing warnings_hazard widgets](@site/static/img/widgets/warnings_hazard.png)  ![Waarschuwing warnings_hazard_us widgets](@site/static/img/widgets/warnings_hazard_us.png) |
 | *<Translate android="true" ids="traffic_warning_payment"/>* | Deze waarschuwing geeft aan dat er een tolhokje voor een tolweg voor u ligt.   ![Waarschuwing toll_booth widgets](@site/static/img/widgets/ex_toll_booth.png) | ![Waarschuwing speed_limit widgets](@site/static/img/widgets/warnings_limit.png) |
 
 

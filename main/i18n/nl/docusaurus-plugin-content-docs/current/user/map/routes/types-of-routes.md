@@ -26,10 +26,10 @@ U kunt de filtering van sommige routetypes configureren in het menu [Kaart confi
 [Fietsroutes](https://wiki.openstreetmap.org/wiki/Cycle_routes) zijn aanwezig in de volgende typen: *lokaal* (`lcn`), *regionaal* (`rcn`), *nationaal* (`ncn`), *internationaal* (`icn`) en *niet geclassificeerd*. Fietsroutes kunnen ook deel uitmaken van [Knooppuntnetwerken](https://wiki.openstreetmap.org/wiki/Tag:network:type%3Dnode_network). U kunt kiezen hoe kleur aan de routesegmenten wordt toegekend:
 
 - ***<Translate android="true" ids="layer_route"/>***.  
-![Map routes - cycle routes](@site/static/img/map/map-routes-cycle-routes.png)
+![Kaartroutes - fietsroutes](@site/static/img/map/map-routes-cycle-routes.png)
 
 - ***<Translate android="true" ids="rendering_value_walkingRoutesOSMCNodes_name"/>***.  
-![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Kaartroutes - fietsknooppuntennetwerken](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 Meer informatie vindt u in het artikel [Kaartlegenda](../../map-legend/osmand.md#cycling).
 
@@ -38,27 +38,27 @@ Meer informatie vindt u in het artikel [Kaartlegenda](../../map-legend/osmand.md
 MTB-routes hebben een specifieke mapping in [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Tag:route%3Dmtb) en kunnen apart van fietsroutes worden geselecteerd.
 
 - ***<Translate android="true" ids="mtb_scale"/>***. Toont paden volgens de MTB-schaal. Meer informatie is te vinden in het artikel [Kaartlegenda](../../map-legend/osmand.md#mtb).  
-![Map routes - MTB trails](@site/static/img/map/map-routes-mtb-trails.png)  
+![Kaartroutes - MTB-routes](@site/static/img/map/map-routes-mtb-trails.png)  
 
 - ***<Translate android="true" ids="mtb_imba"/>***. Toont MTB-paden volgens de International Mountain Bicycling Association, [MTB IMBA](https://www.imba.com/). Meer informatie is te vinden in het artikel [Kaartlegenda](../../map-legend/osmand.md#mtb).  
-![Map routes - MTB trails](@site/static/img/map/map-routes-mtb_imba-trails.png)
+![Kaartroutes - MTB-routes](@site/static/img/map/map-routes-mtb_imba-trails.png)
 
 ## Wandelen / Hiken {#hiking--walking}
 
 [Wandelroutes](https://wiki.openstreetmap.org/wiki/Walking_Routes) zijn aanwezig in de volgende typen: *lokaal* (`lwn`), *regionaal* (`rwn`), *nationaal* (`nwn`), *internationaal* (`iwn`) en *niet geclassificeerd*. Wandelroutes kunnen ook deel uitmaken van [Knooppuntnetwerken](https://wiki.openstreetmap.org/wiki/Tag:network:type%3Dnode_network). OsmAnd maakt geen onderscheid tussen wandel- en hike-routes en combineert ze in 1 groep. U kunt kiezen hoe kleur aan de routesegmenten wordt toegekend:
 
 - ***<Translate android="true" ids="rendering_value_walkingRoutesOSMC_name"/>***. Kleurt routes volgens hun individuele [lokale kleur](https://wiki.openstreetmap.org/wiki/Key:osmc:symbol#Maps_that_show_osmc:symbol) (indien beschikbaar in OpenStreetMap) en het toeristische schildsymbool.  
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)
+![Kaartroutes - wandelen OSMC](@site/static/img/map/map-routes-hiking-osmc.png)
 
 - ***<Translate android="true" ids="rendering_value_walkingRoutesScopeOSMC_name"/>***. Kleurt op basis van [netwerkaffiliatie](https://wiki.openstreetmap.org/wiki/Key:osmc:symbol#Maps_that_show_osmc:symbol).  
-![Map routes - hiking network](@site/static/img/map/map-routes-hiking-network.png)
+![Kaartroutes - wandelnetwerk](@site/static/img/map/map-routes-hiking-network.png)
 
 - ***<Translate android="true" ids="rendering_value_walkingRoutesOSMCNodes_name"/>***. Kleurt routes volgens het type [knooppuntnetwerk](https://wiki.openstreetmap.org/wiki/Node_Networks) (internationaal, regionaal of lokaal).  
-![Map routes - hiking node networks](@site/static/img/map/map-routes-hiking-node-networks.png)
+![Kaartroutes - wandelknooppuntennetwerken](@site/static/img/map/map-routes-hiking-node-networks.png)
 
 ## Dirtbikeroutes {#dirt-bike-trails}
 
-![Map routes - Dirt Bike Trails](@site/static/img/map/map-routes-dirt-bike-trails.png)
+![Kaartroutes - dirtbikeroutes](@site/static/img/map/map-routes-dirt-bike-trails.png)
 
 De functie **Dirtbikeroutes** maakt het mogelijk om dirtbike-specifieke routes op de kaart weer te geven op basis van de tag `dirtbike:scale`. Deze schaal markeert paden die geschikt zijn voor dirt biking, met een gekleurde overlay die moeilijkheidsgraden aangeeft ([Kaartlegenda](../../map-legend/osmand.md#dirtbike-scale)).  
 
@@ -66,7 +66,7 @@ U kunt deze functie activeren via *Menu → Kaart configureren → Routes → Di
 
 ## Klimroutes {#climbing-routes}
 
-![Map routes - Climbing Routes](@site/static/img/map/map-routes-climbing-routes.png)
+![Kaartroutes - klimroutes](@site/static/img/map/map-routes-climbing-routes.png)
 
 OsmAnd ondersteunt *klimgebieden* (`climbing=area`) en *klimrotsen* (`climbing=crag`), zodat u [rotsklimlocaties](https://wiki.openstreetmap.org/wiki/Climbing) rechtstreeks op de kaart kunt vinden.
 
@@ -86,7 +86,7 @@ Om klimlocaties op de kaart in te schakelen, gaat u naar: *Menu → Kaart config
 
 ## Moeilijkheidsgraad wandelpaden {#hiking-trails-difficulty-grade}
 
-![Map routes - alpine hiking](@site/static/img/map/map-routes-alpine-hiking.png)
+![Kaartroutes - alpinewandelen](@site/static/img/map/map-routes-alpine-hiking.png)
 
 Sommige wegsegmenten kunnen deel uitmaken van meerdere routes, maar kunnen individueel worden gekleurd om de moeilijkheidsgraad van het segment in bergachtige gebieden weer te geven. Momenteel ondersteunt OsmAnd Italiaanse en Zwitserse classificaties, elk met een specifieke lijst van uitrustingsvereisten om toegang te krijgen tot dit segment.  
 
@@ -96,40 +96,40 @@ Sommige wegsegmenten kunnen deel uitmaken van meerdere routes, maar kunnen indiv
 ## Skipistes en -routes {#ski-slopes-and-routes}
 
 - _Skipistes en -routes_ in de kaartstijl _Winter en ski_.  
-![Map routes - ski slopes](@site/static/img/map/map-routes-ski-slopes.png)
+![Kaartroutes - skipistes](@site/static/img/map/map-routes-ski-slopes.png)
 
 - _Skipistes en -routes_ in de standaardkaartstijl van _OsmAnd_.  
-![Map routes - ski slopes](@site/static/img/map/map-routes-ski-slopes_1.png)
+![Kaartroutes - skipistes](@site/static/img/map/map-routes-ski-slopes_1.png)
 
 Skipistes en -routes vormen een specifieke groep [routes](https://wiki.openstreetmap.org/wiki/Tag:route%3Dski) in OpenStreetMap. Deze routes kunnen doorgaans worden gebruikt met de kaartstijl [Winter en ski](../../map/map-styles.md#winter-and-ski) waarbij alle zichtbare [Pistes](https://wiki.openstreetmap.org/wiki/Pistes) worden weergegeven. Als een andere kaartstijl actief is, wordt een banner getoond met de suggestie om over te schakelen naar [Winter en ski](../../map/map-styles.md#winter-and-ski) (*alleen Android*) en worden alleen pistes weergegeven. Tik op ***Overschakelen*** om de kaartstijl te wijzigen zonder het huidige scherm te verlaten, of op ***Later*** om de banner te verbergen.
 
 ## Sneeuwscooterpaden {#snowmobile-trails}
 
-![Map routes - snowmobile](@site/static/img/map/snowmobile_trail_new.png)
+![Kaartroutes - sneeuwscooter](@site/static/img/map/snowmobile_trail_new.png)
 
 Sneeuwscooterpaden worden in [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Tag:route%3Dsnowmobile) gemapt als `route=snowmobile`. Ze worden gebruikt voor winterrecreatie en om afgelegen gebieden tijdens het sneeuwseizoen te verbinden. In OsmAnd zijn sneeuwscooterpaden aanklikbaar, zie de sectie [Acties met routes](./index.md#actions-with-routes).
 
 ## Paardrijroutes {#horse-routes}
 
-![Map routes - horse routes](@site/static/img/map/map-routes-horse.png)
+![Kaartroutes - ruiterroutes](@site/static/img/map/map-routes-horse.png)
 
 [Paardrijroutes](https://wiki.openstreetmap.org/wiki/Tag:route%3Dhorse) worden weergegeven als met kleur aangegeven routes met symbolen voor paardrijden.
 
 ## Wildwatervaart {#whitewater-sports}
 
-![Map routes - whitewater sport](@site/static/img/map/map-routes-whitewater-sport.png)
+![Kaartroutes - wildwatersport](@site/static/img/map/map-routes-whitewater-sport.png)
 
 [Wildwaterroutes](https://wiki.openstreetmap.org/wiki/Tag:route%3Dcanoe) worden samen met toegangspictogrammen, gevarenzones en nabijgelegen stroomversnellingen weergegeven voor [wildwatertoerisme](https://wiki.openstreetmap.org/wiki/Whitewater_sports#Whitewater_Map). Zie [Wildwaterfuncties](../../map-legend/osmand.md#whitewater-features) in de Kaartlegenda voor moeilijkheidsgraden van stroomversnellingen, riviersecties en gerelateerde symbolen.
 
 ## Hardlopen {#running}
 
-![Fitness routes](@site/static/img/map/fitness_1.png)
+![Fitnessroutes](@site/static/img/map/fitness_1.png)
 
 [Hardlooproutes](https://wiki.openstreetmap.org/wiki/Tag:route%3Drunning) in OpenStreetMap worden gebruikt voor benoemde, genummerde of anderszins gemarkeerde hardlooproutes, voornamelijk voor atletiek.
 
 ## Fitnesstrails {#fitness-trails}
 
-![Fitness routes](@site/static/img/map/fitness_route.png)
+![Fitnessroutes](@site/static/img/map/fitness_route.png)
 
 Een [fitnesstrail](https://wiki.openstreetmap.org/wiki/Tag:route%3Dfitness_trail) is een pad of route uitgerust met obstakels of stations langs de lengte om het menselijk lichaam te trainen en de gezondheid te verbeteren.
 
@@ -137,7 +137,7 @@ Een [fitnesstrail](https://wiki.openstreetmap.org/wiki/Tag:route%3Dfitness_trail
 
 <InfoAndroidOnly />
 
-![Travel routes](@site/static/img/map/travel_route_2.png)  ![Travel routes](@site/static/img/map/travel_routes.png)
+![Reisroutes](@site/static/img/map/travel_route_2.png)  ![Reisroutes](@site/static/img/map/travel_routes.png)
 
 Reisroutes maken deel uit van aangepaste [Reisgids](../../plan-route/travel-guides.md)-bestanden (`travel.obf`), die kunnen worden gegenereerd uit de [gebruikersroutes](https://osmand.net/blog/routes#generated-travel-routes) of deel kunnen uitmaken van aanvullende [plug-ins](../../plugins/index.md).  
 

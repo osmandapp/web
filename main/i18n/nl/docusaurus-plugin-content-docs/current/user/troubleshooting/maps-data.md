@@ -1,5 +1,5 @@
 ---
-source-hash: b2b4863468543cee690b0a3568b81ee3415698752aaf50fecc63c1797c031476
+source-hash: 77d22ffefb6b8805dd03443fcc0f77d07f7dc5e276b1798f0f3b1e0d70fdff20
 sidebar_position: 4
 title:  Kaarten & Gegevens
 ---
@@ -211,7 +211,7 @@ U kunt notities achterlaten en locaties op de kaart op verschillende manieren ma
 
 - *[Routepunten](../map/tracks/index.md#types-of-tracks)*. Routepunten worden geplaatst langs routes die u maakt, en helpen u specifieke stops of locaties langs uw reis te markeren. U kunt ook beschrijvingen aan deze punten toevoegen. Om een routepunt toe te voegen, *lang tikken op de kaart → Route → toevoegen als tussenpunt*.
 
-- *[Audio-/videonotities](../plugins/audio-video-notes.md)*. Met deze notities kunt u audio-, video- of fotobestanden aan specifieke locaties op de kaart koppelen. Om dit in te schakelen, activeert u de Audio-/videonotities-plugin in *OsmAnd-menu → Plugins*. Om er een toe te voegen, *lang tikken → Acties → kies het vereiste bestand om bij te voegen*.
+- *[Audio-/videonotities](../plugins/audio-video-notes.md)*. Met deze notities kunt u audio-, video- of fotobestanden aan specifieke locaties op de kaart koppelen. Om dit in te schakelen, activeert u de Media-plugin in *OsmAnd-menu → Plugins*. Om er een toe te voegen, *lang tikken → Acties → Audionotitie opnemen, Videonotitie opnemen of Foto maken*.
 
 - *[OSM-notities](../plugins/osm-editing.md#create--modify-osm-note)*. Dit zijn meldingen die u kunt maken om fouten of ontbrekende informatie op OpenStreetMap te markeren. Schakel de OSM-bewerkingsplugin in het *OsmAnd-menu → Plugins* in. Om een OSM-notitie toe te voegen, *lang tikken → Acties → OSM-notitie toevoegen*.
 

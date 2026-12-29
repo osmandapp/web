@@ -1,5 +1,5 @@
 ---
-source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
+source-hash: a69cc08b99dc5935c08ddf5bd346ccab023569d739e32c7b3c65e03f28947187
 sidebar_position: 4
 title:  Voertuigparameters
 ---
@@ -16,7 +16,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 
-## Overzicht
+## Overzicht {#overview}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -228,7 +228,7 @@ Het *Snelheidsbereik* is niet beschikbaar voor profielen met rechte-lijnrouterin
 
 De instellingen voor *Geschatte aankomsttijd* bepalen hoe OsmAnd de aankomsttijd tijdens de navigatie berekent.
 
-- **Pas aan op mijn snelheid** — standaard uit. Wanneer de instelling uit staat, komt de aankomsttijd uit de verwachte snelheid op elke weg van de route. Wanneer deze aan staat, deelt OsmAnd de resterende afstand door uw gemiddelde snelheid over het geselecteerde *Interval*. Alleen beweging tijdens de navigatie wordt meegeteld, stops worden overgeslagen. Direct nadat de navigatie is gestart, combineert de aankomsttijd de routeschatting met uw gemiddelde snelheid totdat u gedurende het hele *Interval* in beweging bent geweest.
+- **Pas aan op mijn snelheid** — standaard uit. Wanneer de instelling uit staat, komt de aankomsttijd uit de verwachte snelheid op elke weg van de route. Wanneer deze aan staat, deelt OsmAnd de resterende afstand door uw gemiddelde snelheid over het geselecteerde *Interval*. Alleen beweging tijdens de navigatie wordt meegeteld, stops worden overgeslagen. Direct nadat de navigatie is gestart, combineert de aankomsttijd de routeschatting met uw gemiddelde snelheid totdat u gedurende het hele *Interval* of 15 minuten in beweging bent geweest, afhankelijk van wat korter is.
 - **Interval** — de periode waarover uw gemiddelde snelheid wordt gemeten, van 15 seconden tot 60 minuten. De standaardwaarde is 15 minuten. De instelling is beschikbaar wanneer *Pas aan op mijn snelheid* aan staat.
 
 De aangepaste aankomsttijd wordt getoond in de widgets [*Tijd tot bestemming*](../../widgets/nav-widgets.md#time-to-destination) en [*Tijd tot tussenpunt*](../../widgets/nav-widgets.md#time-to-intermediate), in de navigatiemelding en in [Android Auto](../auto-car.md). De tijd tot de volgende afslag en gesproken aanwijzingen worden niet beïnvloed.

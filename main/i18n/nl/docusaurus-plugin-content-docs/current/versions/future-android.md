@@ -1,5 +1,5 @@
 ---
-source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
+source-hash: e3185cc0dd7a30911f8f99336c4333d0222988a1572d29d70c27254a410a0ffa
 sidebar_position: 4
 ---
 
@@ -39,7 +39,7 @@ OsmAnd brengt dagelijks verschillende kant-en-klare builds uit, zodat u nieuwe f
 - Nieuwe **Panoramax-plugin** met beelden op straatniveau als kaartlaag, te filteren op bijdrager, datum en type.
 - Realistische **[zonneschaduwen](https://osmand.net/docs/user/plugins/topography#sun-position)** van 3D-gebouwen en terrein, en aanpasbare **[Terreinschaduwen](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** voor 3D-reliëf.
 - Mediabibliotheek in **[Mijn plaatsen](https://osmand.net/docs/user/personal/myplaces)** die uw foto's, video's en audionotities op één plek verzamelt.
-- Gestreepte en gestippelde lijnen in het **[trackuiterlijk](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**, ook beschikbaar als standaarduiterlijk van een map.
+- Gestreepte en gestippelde lijnen in het **[trackuiterlijk](https://osmand.net/docs/user/map/tracks/appearance#line-style)**, ook beschikbaar als standaarduiterlijk van een map.
 - Nieuwe instellingen voor reissnelheid met een snelheidsbereik voor routeberekening en een aankomsttijd op basis van uw werkelijke snelheid in de **[voertuigparameters](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
 - Nieuwe **[Snelle actie](https://osmand.net/docs/user/widgets/quick-action#my-places)** om een of meerdere tracks met één tik te tonen of te verbergen.
 - Labels van **[hoogtelijnen](https://osmand.net/docs/user/plugins/topography#contour-lines)** kunnen bergopwaarts gericht zijn, zoals op papieren topografische kaarten.

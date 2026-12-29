@@ -5,7 +5,7 @@ versions: '*'
 ---
 **_Dit artikel moet worden nagekeken_**
 
-Dit artikel beschrijft hoe je een polygoon maakt voor een ontbrekend land in geofabrik.de en hoe je deze polygoon toevoegt aan de kaartgeneratieserver van OsmAnd.
+Dit artikel beschrijft hoe u een polygoon maakt voor een ontbrekend land in geofabrik.de en hoe u deze polygoon toevoegt aan de kaartgeneratieserver van OsmAnd.
 
 ## Introductie {#introduction}
 
@@ -38,8 +38,8 @@ Afhankelijk van de complexiteit van de (gegenereerde) polygoon kan deze complete
 ### 3. Vereenvoudig de polygoon {#3-simplify-the-polygon}
 Het aantal knooppunten (NPoints) moet zo laag mogelijk zijn voor de snelst mogelijke creatie van de kaart door OsmAndMapCreator. Zoals vermeld: in het geval van meer dan 350 knooppunten, probeer ze te verminderen door de polygoon te vereenvoudigen.
 - In het geval van meer dan 350 knooppunten, probeer ze te verminderen door te "spelen" met de X-variabele (naar mijn ervaring doen de andere er niet echt toe)
-- Soms krijg je geweldige resultaten (90 NPoints, 200 NPoints, 270 NPoints) en dan ben je klaar met deze stap. Soms kun je gewoon niet onder de 450 NPoints komen. Dan moet je verdere handmatige stappen toepassen.
-- Sla je uiteindelijke polygoon op in een bestand. Gebruik de juiste standaardnaam ervoor, zoals france.poly. Houd je aan kleine letters.
+- Soms krijgt u geweldige resultaten (90 NPoints, 200 NPoints, 270 NPoints) en dan bent u klaar met deze stap. Soms kunt u gewoon niet onder de 450 NPoints komen. Dan moet u verdere handmatige stappen toepassen.
+- Sla uw uiteindelijke polygoon op in een bestand. Gebruik de juiste standaardnaam ervoor, zoals france.poly. Houd u aan kleine letters.
 
 ### 4. Verdere wijziging en vereenvoudiging van de polygoon {#4-further-modification-and-simplification-of-the-polygon}
 - Open JOSM (download indien nodig) en open het polygoonbestand dat u hebt gemaakt (hebt u een kopie/back-up gemaakt van de originele polygoon die u hebt opgeslagen?).

@@ -1,5 +1,5 @@
 ---
-source-hash: 67e24e2d76639e1ba3e1dbe3fc8cff417ee3ff06770c41d09f400cac219c9cdf
+source-hash: 49218729ce88664e35e76195c919dbc5fc8f3c67e025fbb2cf049843c2190bc8
 sidebar_position: 10
 sidebar_label:  Zoeken
 title: Zoeken op de Website
@@ -64,7 +64,8 @@ Het **POI-contextmenu** toont belangrijke informatie over de geselecteerde plaat
 - **Naam en pictogram** — toont de POI-naam en het pictogram ervan.
 - **Afstand en richting** — toont de afstand en richting naar de POI.
 - **Locatie** — toont de coördinaten van de POI.
-- **Openingstijden** — toont de geparste openingstijden uit [OSM-gegevens](https://wiki.openstreetmap.org/wiki/Key:opening_hours). De huidige status wordt dynamisch weergegeven afhankelijk van de huidige tijd (bijvoorbeeld *Nu geopend*, *Gesloten* of *Open om 10:00*), en het volledige schema wordt hieronder getoond.
+- **Openingstijden** — toont de geparste openingstijden uit [OSM-gegevens](https://wiki.openstreetmap.org/wiki/Key:opening_hours). De huidige status en alle tijden worden weergegeven in de lokale tijd van de plaats, ongeacht de tijdzone van uw browser. De status wordt bijgewerkt telkens wanneer u het POI-contextmenu opent (bijvoorbeeld `Open until 19:00`, `Opens at 14:00` of `Opens tomorrow at 08:30`), en het volledige schema wordt hieronder getoond.
+- **Kerst: openingstijden** — toont de openingstijden van een kerstevenement, zoals een kerstmarkt, met de periode van het evenement op de volgende regel. Als de tijden niet volledig kunnen worden herkend, worden ze weergegeven zoals ze zijn opgeslagen in [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:xmas:opening_hours). Deze tijden hebben geen invloed op de status geopend of gesloten van de plaats.
 - **Beschrijving** — biedt aanvullende informatie over de POI indien beschikbaar (bijvoorbeeld van Wikipedia).
 - **Online foto's** — toont Wikimedia-foto's gerelateerd aan de POI indien beschikbaar. Selecteer Alles weergeven om de Fotogalerij te openen. Selecteer een foto om deze te openen in de galerij (Open fotoweergave).
 - **Objectgegevens** — aanvullende POI-informatie, inclusief OSM-tags en andere details zoals contacten, sociale koppelingen, Wikipedia- en Wikivoyage-koppelingen, beschrijvingen en inscripties (indien beschikbaar).

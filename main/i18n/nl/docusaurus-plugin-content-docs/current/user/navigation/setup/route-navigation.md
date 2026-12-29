@@ -1,5 +1,5 @@
 ---
-source-hash: a0e664d9019f9bb0ffdaf6b9ff9e93af1d9adfce16dee1876bc0696803ea64e7
+source-hash: 29ca47c0ccbaec7eec527d0e7bf1352685a825a985d82026501a94b92bfb66d2
 sidebar_position: 1
 title:  Routevoorbereiding
 ---
@@ -477,6 +477,8 @@ Ga naar: *<Translate android="true" ids="shared_string_navigation,shared_string_
 </Tabs>
 
 Om een route te bouwen moeten alle **noodzakelijke kaarten** gedownload zijn en dezelfde releasedatum hebben. Op Android kan OsmAnd, als de vereiste kaarten verschillende releasedatums hebben, overschakelen naar Standaardroutering wanneer de [Routeberekeningsmethode](../routing/car-based-routing.md#route-parameters---car) is ingesteld op Auto.
+
+Als er toch een snelle route wordt gemaakt met zulke kaarten, kan deze onvolledig zijn en vóór de bestemming eindigen. In dat geval toont OsmAnd voor Android een bericht met de namen van de kaarten die moeten worden bijgewerkt. Werk ze bij in *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>* en bouw de route daarna opnieuw.
 
 Let op, in sommige situaties kan het bericht over ontbrekende kaarten verborgen zijn in het routevoorbereidingsmenu. Als u het navigatiemenu omhoog trekt, ziet u mogelijke redenen waarom uw route niet berekend kon worden.
 

@@ -1,5 +1,5 @@
 ---
-source-hash: d8e3ac6bca80bf8500f62a33f57fa32a0ee54679443c3fba0d0abe6058494828
+source-hash: 569be238e877b1459090e0a4874d670d25d04a368d9fc2b71e876222031379d9
 sidebar_position: 6
 sidebar_label: Favorieten
 title: Favorieten
@@ -39,6 +39,22 @@ De volgende acties zijn beschikbaar:
 Wanneer je een favorietenmap selecteert, centreert de kaart automatisch en past het zoomniveau aan om alle favorietpunten uit die map binnen het zichtbare kaartgebied weer te geven.
 
 Je kunt ook de knop **Focus** gebruiken om alle andere favorieten en tracks op de kaart te verbergen, zodat je de geselecteerde map gemakkelijker kunt bekijken. Schakel de Focus-modus uit om de zichtbaarheid van andere kaartobjecten te herstellen.
+
+### Favorieten sorteren {#sort-favorites}
+
+Gebruik de knop Sorteren om de volgorde te wijzigen van favorietenmappen in de Favorietenlijst en van favorietpunten in een map. De gekozen sortering wordt apart opgeslagen voor de Favorietenlijst en voor elke map.
+
+- *Favorietenmappen* — Laatst gewijzigd, Naam: A – Z, Naam: Z - A, Nieuwste datum eerst, Oudste datum eerst.
+- *Favorietpunten* — Dichtstbij huidige locatie, Dichtstbij kaart midden, Laatst gewijzigd, Naam: A – Z, Naam: Z - A.
+
+Elk favorietpunt in de lijst toont de afstand en een richtingspijl. Ze zijn blauw als ze vanaf je huidige locatie zijn gemeten en oranje als ze vanaf het midden van het zichtbare kaartgebied zijn gemeten.
+
+- *Dichtstbij huidige locatie* — sorteert punten op afstand vanaf je huidige locatie. Als je locatie niet beschikbaar is, bijvoorbeeld wanneer locatietoegang in de browser is geblokkeerd, wordt het midden van de kaart gebruikt.
+- *Dichtstbij kaart midden* — sorteert punten op afstand vanaf het midden van het zichtbare kaartgebied.
+
+De volgorde wordt berekend wanneer je een map opent of een sorteeroptie selecteert. Wanneer je de kaart verplaatst of je locatie verandert, worden de afstanden en pijlen bijgewerkt, maar de volgorde blijft hetzelfde. Om de punten opnieuw vanaf de nieuwe positie te sorteren, selecteer je dezelfde optie nogmaals.
+
+![Favorieten sorteren](@site/static/img/web/favorites_sort.webp) ![Favorieten sorteren](@site/static/img/web/favorites_sort_map_center.webp)
 
 ### Delen {#share}
 

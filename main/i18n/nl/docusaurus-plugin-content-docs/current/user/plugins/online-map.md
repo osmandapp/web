@@ -91,9 +91,9 @@ Online tegels kunnen handig zijn wanneer u slechts een klein deel van de kaart o
 
 ## Gerelateerde Artikelen {#related-articles}
 
-- [Interact with Map](../../user/map/interact-with-map.md)
-- [Global Settings](../../user/personal/global-settings.md)
-- [Vector Maps (Map Styles)](../../user/map/vector-maps.md)
+- [Interactie met de kaart](../../user/map/interact-with-map.md)
+- [Algemene instellingen](../../user/personal/global-settings.md)
+- [Vectorkaarten (Kaartstijlen)](../../user/map/vector-maps.md)
 
 ### Veelvoorkomende Problemen en Oplossingen {#common-issues-and-solutions}
 

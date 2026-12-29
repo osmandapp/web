@@ -1,7 +1,7 @@
 ---
-source-hash: 2c0a6908a74d63cbb4449e258729df822d9ac3927942ad52a8271ce7c951c29c
-sidebar_position: 4
-title:  Audio / Videonotities
+source-hash: 18ab7cd88e1b301db254b1847eff3a240a537517c7ce80a1a3b0c3940f2efdf4
+sidebar_position: 7
+title:  Media
 ---
 
 import Tabs from '@theme/Tabs';
@@ -18,11 +18,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Overzicht {#overview}
 
-Uw audio- en video-opnames kunnen in de toekomst nuttig zijn, bijvoorbeeld als herinneringen aan waar u bent geweest. Ze zijn beschikbaar in het menu [Mijn Plaatsen](../personal/myplaces.md) en zijn zichtbaar wanneer de Audio-/Videonotities-plugin is ingeschakeld.
+Uw audio- en video-opnames kunnen in de toekomst nuttig zijn, bijvoorbeeld als herinneringen aan waar u bent geweest. Ze zijn beschikbaar in het menu [Mijn Plaatsen](../personal/myplaces.md) en zijn zichtbaar wanneer de Media-plugin is ingeschakeld.
 
-De Audio-/Videonotities-plugin breidt de functionaliteit van OsmAnd uit door u in staat te stellen uw eigen notities te maken in verschillende formaten, zoals foto's, video of audio, en deze te koppelen aan hun geografische locatie of huidige locatie. U kunt alleen opnames maken wanneer de plugin is ingeschakeld, met behulp van de [Audio-/Videonotities-widget](../widgets/info-widgets.md#audiovideo-notes-widget) en/of het [contextmenu van de kaart](../map/map-context-menu.md#-audiovideo-note). De ontvangen gegevens worden automatisch opgeslagen in [Mijn Plaatsen](../personal/myplaces.md), van waaruit ze gemakkelijk kunnen worden beheerd en gedeeld.  
+De Media-plugin breidt de functionaliteit van OsmAnd uit door u in staat te stellen uw eigen notities te maken in verschillende formaten, zoals foto's, video of audio, en deze te koppelen aan hun geografische locatie of huidige locatie. U kunt alleen opnames maken wanneer de plugin is ingeschakeld, met behulp van de [Audio-/Videonotities-widget](../widgets/info-widgets.md#audiovideo-notes-widget) en/of het [contextmenu van de kaart](../map/map-context-menu.md#-audiovideo-note). De ontvangen gegevens worden automatisch opgeslagen op het [tabblad Media](../personal/myplaces.md#media) van Mijn Plaatsen, van waaruit ze gemakkelijk kunnen worden beheerd en gedeeld.  
 
-Alle gemaakte audio- en videonotities vormen de Opnamelaag. Wanneer deze op de kaart is ingeschakeld, verandert de weergave van de opgenomen gegevens en zijn er meer instellingen om de opnames te beheren. In de Opnamelaag worden audio- en videonotities als POI's op de kaart geplaatst, waardoor een gebruikersverhaal ontstaat dat alleen zichtbaar is voor de eigenaar van het apparaat.
+Alle gemaakte audio- en videonotities vormen de Medialaag. Wanneer deze op de kaart is ingeschakeld, verandert de weergave van de opgenomen gegevens en zijn er meer instellingen om de opnames te beheren. In de Medialaag worden audio- en videonotities als POI's op de kaart geplaatst, waardoor een gebruikersverhaal ontstaat dat alleen zichtbaar is voor de eigenaar van het apparaat.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -37,9 +37,9 @@ Alle gemaakte audio- en videonotities vormen de Opnamelaag. Wanneer deze op de k
 
 ## Vereiste Configuratieparameters {#required-setup-parameters}
 
-De audio-/videonotities worden geleverd met de Audio-/videonotities-plugin en vereisen de volgende configuratie:
+De audio-/videonotities worden geleverd met de Media-plugin en vereisen de volgende configuratie:
 
-1. Schakel de [Audio-/videonotities-plugin](../plugins/index.md#enable--disable) in in de sectie Plugins van het *Hoofdmenu*.  
+1. Schakel de [Media-plugin](../plugins/index.md#enable--disable) in in de sectie Plugins van het *Hoofdmenu*. 
 2. Voeg een [widget](../widgets/info-widgets.md#audiovideo-notes-widget) toe aan het kaartscherm voor het meest handige gebruik.
 3. Pas indien nodig de [opname-instellingen](#plugin-settings) voor elk profiel aan.  
 
@@ -50,9 +50,9 @@ De audio-/videonotities worden geleverd met de Audio-/videonotities-plugin en ve
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,plugins_menu_group,audionotes_plugin_name,shared_string_settings"/>*  
+*<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_media,shared_string_settings"/>* 
 
-![Instellingen audio-videoplugin Foto Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.png)
+![Instellingen audio-videoplugin Foto Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.webp)
 
 </TabItem>
 
@@ -73,9 +73,9 @@ Voor elk profiel kunt u de *audio- en video-opnameopties* configureren.
 | **<Translate android="true" ids="multimedia_rec_split_title"/>** | Indien ingeschakeld, worden oude video-opnames automatisch overschreven en vervangen door nieuwe video-opnames als de opslaggrootte de limiet bereikt.  |
 | **<Translate android="true" ids="rec_split_clip_length"/>** | Dit bepaalt de maximale tijdslimiet voor opgenomen videoclips. Er zijn opties met een bereik van 1 minuut tot 30 minuten.|
 | **<Translate android="true" ids="rec_split_storage_size"/>** | Dit stelt de grootte in van de opslag die bedoeld is voor opgenomen video. Er zijn opties met een bereik van 1024 MB tot 62 GB. Een specifiek bereik van opties, en de standaardoptie, wordt bepaald door de parameters van een specifiek apparaat. Een systeembericht zal u eraan herinneren dat de opslaggrootte de ingestelde limiet bereikt. |
-| **<Translate android="true" ids="notes"/>** | Deze optie leidt u door naar de [Audio-/videonotities in Mijn Plaatsen](../personal/myplaces.md) - de centrale opslag van alle Audio-/videonotities die ooit in de app zijn gemaakt. |
-| **<Translate android="true" ids="reset_plugin_to_default"/>** | U kunt de standaardwaarden instellen voor alle instellingen van de A/V-notities.  |
-| **<Translate android="true" ids="copy_from_other_profile"/>** | Opent een dialoogvenster om een profiel te selecteren waarvan de opnameconfiguratie voor Audio-/videonotities wordt gekopieerd en ingesteld voor het huidige profiel. |
+| **<Translate android="true" ids="shared_string_media"/>** | Opent het [tabblad Media](../personal/myplaces.md#media) in Mijn Plaatsen, de centrale opslag van alle foto's, video's en audionotities in de app. |
+| **<Translate android="true" ids="reset_plugin_to_default"/>** | U kunt de standaardwaarden instellen voor alle instellingen van de Media-plugin.  |
+| **<Translate android="true" ids="copy_from_other_profile"/>** | Opent een dialoogvenster om een profiel te selecteren waarvan de instellingen van de Media-plugin worden gekopieerd en ingesteld voor het huidige profiel. |
 
 
 ## Een Enkele Notitie Maken {#create-a-single-note}
@@ -148,7 +148,7 @@ Voor *audio- en videonotities* wordt respectievelijk de audio- of videorecorder 
 Het is mogelijk om de opname te stoppen door op de <Translate android="true" ids="map_widget_av_notes"/> widget te tikken, ongeacht of het Contextmenu of de widget de opname heeft gestart. Voor *een fotonotitie* verschijnt de camerafunctionaliteit, en u kunt een foto maken, het resultaat bekijken, accepteren en opslaan, of een nieuwe foto maken.
 
 :::info opmerking
-Automatisch worden alle foto-, audio- en video-opnames opgeslagen in: <Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/> tabblad. Elke notitie wordt ook opgeslagen als favoriet in de map **media**. Zie [A/V-notities als Favorieten](#av-notes-as-favorites).
+Automatisch worden alle foto-, audio- en video-opnames opgeslagen in: <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/> tabblad. Elke notitie wordt ook opgeslagen als favoriet in de map **media**. Zie [Notities als Favorieten](#notes-as-favorites).
 :::
 
 
@@ -171,15 +171,15 @@ U kunt uw informatie, gedachten, ideeën, etc. die aan een geografische plaats z
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Menu Mijn Plaatsen audio-videoplugin](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu.png)
+![Menu Mijn Plaatsen audio-videoplugin](@site/static/img/personal/my_places_media_android.webp)
 
 </TabItem>
 
 </Tabs>
 
-[Mijn Plaatsen](../personal/myplaces.md) is een centrale opslagplaats voor al uw notities. Het stelt u in staat om al uw notities in een gesorteerde lijst te bekijken, een specifieke notitie op een kaart weer te geven en uw volledige lijst met notities te beheren.
+[Mijn Plaatsen](../personal/myplaces.md) is een centrale opslagplaats voor al uw notities. Op het tabblad Media kunt u al uw notities in een gesorteerde lijst of in een raster bekijken, een specifieke notitie op een kaart weergeven en uw volledige lijst met notities beheren. Zie [Mijn Plaatsen](../personal/myplaces.md#media) voor een volledige beschrijving van het tabblad.
 
 
 ### Tonen op de Kaart {#show-on-the-map}
@@ -194,7 +194,7 @@ U kunt uw informatie, gedachten, ideeën, etc. die aan een geografische plaats z
 
 </Tabs>
 
-Om een specifieke notitie op de kaart te tonen, gebruikt u de lijst met notities in Mijn Plaatsen, zoekt u de benodigde notitie en tikt u erop. Als gevolg hiervan verschijnt de kaart, wordt de locatie van de notitie gemarkeerd en wordt het Contextmenu geopend. Het is mogelijk om met de notitie te werken door de opties in het contextmenu te selecteren.
+Om een specifieke notitie op de kaart te tonen, zoekt u deze op het tabblad Media van Mijn Plaatsen, tikt u op **⋮** ernaast en selecteert u **<Translate android="true" ids="shared_string_show_on_map"/>**. Als gevolg hiervan verschijnt de kaart, wordt de locatie van de notitie gemarkeerd en wordt het Contextmenu geopend. Het is mogelijk om met de notitie te werken door de opties in het contextmenu te selecteren.
 
 
 ### Afspelen {#play}
@@ -203,17 +203,16 @@ Om een specifieke notitie op de kaart te tonen, gebruikt u de lijst met notities
 
 <TabItem value="android" label="Android">
 
-![Contextmenu audio-videoplugin](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png)  
-![Acties menu Mijn Plaatsen audio-videoplugin](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Contextmenu audio-videoplugin](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png) ![Acties menu Mijn Plaatsen audio-videoplugin](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Om een notitie af te spelen, gebruikt u de respectievelijke optie in het [Contextmenu](../map/map-context-menu#overview) dat voor de notitie is geopend:
+Om een notitie af te spelen, gebruikt u een van de volgende opties:
 
-- op de kaart;
-- in Mijn Plaatsen.
+- de optie **<Translate android="true" ids="recording_context_menu_play"/>** in het [Contextmenu](../map/map-context-menu#overview) van de notitie op de kaart;
+- tik op de notitie op het tabblad Media van Mijn Plaatsen. De notitie wordt geopend in een viewer op volledig scherm en begint met afspelen.
 
 De sectie [Details](../map/map-context-menu#details) biedt meer gegevens over de notities, zoals breedte- en lengtegraad, de datum en tijd van de notitie, en foto's.
 
@@ -224,19 +223,21 @@ De sectie [Details](../map/map-context-menu#details) biedt meer gegevens over de
 
 <TabItem value="android" label="Android">
 
-![Acties menu Mijn Plaatsen audio-videoplugin](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Acties menu Mijn Plaatsen audio-videoplugin](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Om een notitie in Mijn Plaatsen te beheren, tikt u op de verticale drie puntjes van de notitie in de lijst, en de beschikbare opties verschijnen, als volgt:
+Om een notitie op het tabblad Media van Mijn Plaatsen te beheren, tikt u in de lijst op **⋮** naast de notitie, en de beschikbare opties verschijnen, als volgt:
 
-- **<Translate android="true" ids="recording_context_menu_play"/>** / **<Translate android="true" ids="watch"/>**. Open en bekijk de geselecteerde video of speel de audionotitie af.
+- **<Translate android="true" ids="shared_string_view"/>**. Opent de notitie in een viewer op volledig scherm. Audio begint met afspelen.
 - **<Translate android="true" ids="shared_string_share"/>**. Deel de geselecteerde notitie eenvoudig met anderen via verschillende platforms.
 - **<Translate android="true" ids="shared_string_show_on_map"/>**. Toont de exacte locatie en het Contextmenu van de notitie op de kaart.
-- **<Translate android="true" ids="shared_string_rename"/>**. Wijzig de naam van de notitie voor eenvoudigere identificatie.
-- **<Translate android="true" ids="shared_string_delete"/>**. Verwijdert notities permanent uit de applicatie.
+- **<Translate android="true" ids="shared_string_rename"/>**. Wijzig de naam van de notitie voor eenvoudigere identificatie. De nieuwe naam wordt vóór het gegenereerde deel van de bestandsnaam toegevoegd, zodat de notitie haar datum, tijd en locatie behoudt.
+- **<Translate android="true" ids="shared_string_delete"/>**. Verwijdert notities permanent van het apparaat.
+
+Zie [Mijn Plaatsen](../personal/myplaces.md#media) voor alle opties van het menu.
 
 
 ## Opname-widget {#recording-widget}
@@ -245,7 +246,7 @@ Om een notitie in Mijn Plaatsen te beheren, tikt u op de verticale drie puntjes 
 
 <TabItem value="android" label="Android">
 
-![De widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![De widget](@site/static/img/plugins/audio-video-notes/widget.png) 
+![De widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![De widget](@site/static/img/plugins/audio-video-notes/widget.webp) 
 
 </TabItem>
 
@@ -292,33 +293,13 @@ Wanneer een opname wordt gestopt via een extern invoerapparaat, wordt het Contex
 
 <TabItem value="android" label="Android">
 
-![Menu Mijn Plaatsen audio-videoplugin Drie acties](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.png)
+![Menu Mijn Plaatsen audio-videoplugin Drie acties](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-De opties op de onderste balk kunnen worden gebruikt om de lijst met notities in het menu [Mijn Plaatsen](../personal/myplaces.md#audiovideo-notes) te beheren.
-
-
-### Delen met GPX-waypoints {#share-with-gpx-waypoints}
-
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
-
-![Delen](@site/static/img/plugins/audio-video-notes/my_places_a-v_share_gpx.png)
-
-</TabItem>
-
-</Tabs>
-
-U kunt alle Notities delen, inclusief [GPX](../plugins/audio-video-notes.md#waypoints-created-from-notes) dat geselecteerde notities als waypoints heeft, op het scherm [Mijn Plaatsen](../personal/myplaces.md#audiovideo-notes) door op de deelknop in het onderste menu te klikken. Er verschijnt een selectievakje naast elke notitie om specifieke notities te selecteren. Er zijn twee selectievakjes boven de notities: *A/V-notities op datum* om alle notities te selecteren en het selectievakje *Locaties*. Met het selectievakje *Locaties* kunt u een apart GPX-bestand met coördinaten en gegevens toevoegen.  
-
-Elke notitie bevat de tijd waarop deze is gemaakt, de hoeveelheid gegevens, en als het een opname is, de opnametijd en locatiegegevens, kunt u GPX-gegevens toevoegen.  
-Ondersteunde bestandsformaten: audio - **3gp**, video - **mp4**, foto -**jpg**.
+Om meerdere notities tegelijk te beheren op het tabblad Media van [Mijn Plaatsen](../personal/myplaces.md#media), tikt u lang op een notitie om de selectiemodus te openen. Selecteer de notities of tik op **<Translate android="true" ids="shared_string_select_all"/>**, tik vervolgens op **⋮** en kies **<Translate android="true" ids="shared_string_share"/>** of **<Translate android="true" ids="shared_string_delete"/>**.
 
 
 ### Alles Tonen op de Kaart {#show-all-on-the-map}
@@ -327,9 +308,9 @@ Ondersteunde bestandsformaten: audio - **3gp**, video - **mp4**, foto -**jpg**.
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+*<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
-![Toon notities op de kaart](@site/static/img/plugins/audio-video-notes/recording_layer.png)
+![Toon notities op de kaart](@site/static/img/plugins/audio-video-notes/media_layer.webp)
 
 </TabItem>
 
@@ -337,14 +318,14 @@ Ondersteunde bestandsformaten: audio - **3gp**, video - **mp4**, foto -**jpg**.
 
 Weergegeven notities op de kaart kunnen uw verhaal vertellen, waar u borden zag, welke deur u moest openen, waar de uitgang is, het optimale pad, en meer. U kunt notities [één voor één](#show-on-the-map) of allemaal tegelijk tonen.
 
-Gebruik de kaartlaag [Opname](../map/point-layers-on-map#-audio--video-points-android) om alle notities te tonen of te verbergen. Als u deze inschakelt in het menu [Configureer kaart](../map/configure-map-menu), toont de Opnamelaag alle notities op de kaart.
+Gebruik de kaartlaag [Media](../map/point-layers-on-map#-media-points-android) om alle notities te tonen of te verbergen. Als u deze inschakelt in het menu [Configureer kaart](../map/configure-map-menu), toont de Medialaag alle notities op de kaart.
 
-![Geen notities op de kaart](@site/static/img/plugins/audio-video-notes/no_notes_on_map.png) ![Notities staan op de kaart](@site/static/img/plugins/audio-video-notes/notes_on_map.png)
+![Geen notities op de kaart](@site/static/img/plugins/audio-video-notes/no_notes_on_map.webp) ![Notities staan op de kaart](@site/static/img/plugins/audio-video-notes/notes_on_map.webp)
 
 
-## A/V-notities als Favorieten {#av-notes-as-favorites}
+## Notities als Favorieten {#notes-as-favorites}
 
-Audio-, video- en fotonotities zijn gekoppeld aan Favorieten. Elke notitie heeft een bijbehorend favorietenpunt in de map **media** in *Mijn Plaatsen → Favorieten*, geplaatst op de locatie van de notitie en genoemd naar het notitietype en het aanmaaktijdstip, bijvoorbeeld *Photo Oct 1, 2026 09:45*. Het notitiebestand is aan deze favoriet gekoppeld en verschijnt in de [Mediakaart](../personal/favorites.md#media). De notitie zelf blijft ook beschikbaar in het tabblad *A/V-notities*.
+Audio-, video- en fotonotities zijn gekoppeld aan Favorieten. Elke notitie heeft een bijbehorend favorietenpunt in de map **media** in *Mijn Plaatsen → Favorieten*, geplaatst op de locatie van de notitie en genoemd naar het notitietype en het aanmaaktijdstip, bijvoorbeeld *Photo Oct 1, 2026 09:45*. Het notitiebestand is aan deze favoriet gekoppeld en verschijnt in de [Mediakaart](../personal/favorites.md#media). De notitie zelf blijft ook beschikbaar op het tabblad [Media](../personal/myplaces.md#media).
 
 - Wanneer OsmAnd wordt bijgewerkt naar versie 5.4 vanaf een eerdere versie, wordt automatisch een favoriet aangemaakt voor elke bestaande notitie.
 - Nieuwe notities die zijn opgenomen met de widget of het contextmenu van de kaart worden automatisch toegevoegd aan de map **media**.
@@ -356,8 +337,7 @@ Audio-, video- en fotonotities zijn gekoppeld aan Favorieten. Elke notitie heeft
 
 <TabItem value="android" label="Android">
 
-![Notities en waypoints op de kaart](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png)  
-![Waypoints op de track](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
+![Notities en waypoints op de kaart](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png) ![Waypoints op de track](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
 
 </TabItem>
 
@@ -404,18 +384,18 @@ U kunt namen specificeren voor elk handmatig gemaakt waypoint.
 
 - Een waypoint is beschikbaar voor weergave als een waypoint op de kaart en in de lijst van [waypoints van een specifieke track](../map/tracks/track-context-menu.md#points--waypoints). Het verwijderen van het waypoint verwijdert niet de respectievelijke audio-/video-/fotonotitie.
 
-- Een audio-, video- of fotonotitie is beschikbaar voor weergave op de kaart en in de lijst van A/V-notities in [Mijn Plaatsen](../plugins/audio-video-notes#view-in-my-places). Het verwijderen van de audio-, video- of fotonotitie verwijdert niet het respectievelijke waypoint.
+- Een audio-, video- of fotonotitie is beschikbaar voor weergave op de kaart en op het [tabblad Media](../personal/myplaces.md#media) in Mijn Plaatsen. Het verwijderen van de audio-, video- of fotonotitie verwijdert niet het respectievelijke waypoint.
 
 - Op de kaart kunnen een waypoint en een audio-, video- of fotonotitie al dan niet zichtbaar zijn. Dit wordt bepaald door welke laag momenteel is ingeschakeld voor het profiel.
 
-- Wanneer noch de Tracks- noch de Opnamelaag is ingeschakeld, kunnen zowel waypoints als notities worden getoond door erop te tikken in Mijn Plaatsen. In dit geval toont de kaart de locaties van de aangetikte notitie, of respectievelijk, de locaties van alle waypoints van de aangetikte track.
+- Wanneer noch de Tracks- noch de Medialaag is ingeschakeld, kunnen zowel waypoints als notities worden getoond door erop te tikken in Mijn Plaatsen. In dit geval toont de kaart de locaties van de aangetikte notitie, of respectievelijk, de locaties van alle waypoints van de aangetikte track.
 
 | Zichtbaar | Laag ingeschakeld |
 | --- | --- |
 | Alleen waypoints | Tracks-laag |
-| Waypoints en notities | Tracks- en Opnamelaag |
-| Alleen notities | Opnamelaag |
-| Geen | Noch Tracks-, noch Opnamelaag. |
+| Waypoints en notities | Tracks- en Medialaag |
+| Alleen notities | Medialaag |
+| Geen | Noch Tracks-, noch Medialaag. |
 
 
 ### GPX-bestand met Waypoints {#gpx-file-with-waypoints}
@@ -429,7 +409,7 @@ Als u het GPX-bestand van de track bekijkt dat is toegevoegd met een waypoint va
 
 ### Details Bestandsnaam {#file-name-details}
 
-De <Translate android="true" ids="audionotes_plugin_name"/> plugin geeft audio-, video- en fotobestanden een naam volgens het patroon `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, bijvoorbeeld `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. Het gedeelte `location` bevat de breedte- en lengtegraad van de notitie, gecodeerd volgens de specificatie van [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
+De <Translate android="true" ids="shared_string_media"/> plugin geeft audio-, video- en fotobestanden een naam volgens het patroon `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, bijvoorbeeld `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. Het gedeelte `location` bevat de breedte- en lengtegraad van de notitie, gecodeerd volgens de specificatie van [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
 
 
 ### Exporteren naar JOSM {#export-to-josm}

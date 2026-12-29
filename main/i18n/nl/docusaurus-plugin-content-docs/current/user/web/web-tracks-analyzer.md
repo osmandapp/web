@@ -23,7 +23,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Hoe te gebruiken {#how-to-use}
 
-1. [Log in](./web-cloud.md#login) bij uw OsmAnd Pro-account op het Web Map Portal. Uw tracks moeten zijn gesynchroniseerd met [OsmAnd Cloud](./web-cloud.md#cloud-sync).
+1. [Log in](./web-cloud.md#login) bij uw OsmAnd Pro-account op het Web Kaartportaal. Uw tracks moeten zijn gesynchroniseerd met [OsmAnd Cloud](./web-cloud.md#cloud-sync).
 2. Open *Menu → Tracks-analysator* (het pictogram van een grafiek met een vergrootglas).
 3. Kies in het paneel **Tracks selecteren** voor **Alle tracks** of alleen de mappen die u nodig hebt.
 4. Klik met de rechtermuisknop op de kaart en selecteer **Punt A**. Om een segment tussen twee punten te analyseren, stelt u ook **Punt B** in.

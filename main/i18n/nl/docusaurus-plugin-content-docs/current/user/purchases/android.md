@@ -1,5 +1,5 @@
 ---
-source-hash: e0c18098e22e7ff020fd15511b7790d4f4a1c00cd0da7eb0148c8a01309bf2bc
+source-hash: 1722ba60e05f0a533f19dfdeba26ff4047ac14bb547b7536fd1c06118a5087db
 sidebar_position: 1
 title:  Android Aankopen
 ---
@@ -56,7 +56,7 @@ Op Android-apparaten kunt u de **gratis** en **betaalde** versies van de applica
 
 | Plan | Beschrijving | Beschikbaarheid | Opmerkingen |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | Een **gratis plan** dat toegang geeft tot [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) voor *Favorieten*, *Instellingen* en *OSM-bewerkingen/notities*. | Beschikbaar voor alle gebruikers van de gratis OsmAnd-versie. | Beperkt tot basisfuncties van de cloud en **5MB** opslagruimte. |
+| **OsmAnd Start** | Een **gratis plan** dat toegang geeft tot [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) voor *Favorieten*, *Instellingen*, *OSM-bewerkingen/notities*, *zoek- en navigatiegeschiedenis*, *actieve markeringen en markeringsgeschiedenis*, *reisplangroepen* en *Snelle acties*. | Beschikbaar voor alle gebruikers van de gratis OsmAnd-versie. | **5 MB** gedeelde opslagruimte; **2 MB** per gecomprimeerd bestand. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **OsmAnd+** | Een **afzonderlijke betaalde app** met geavanceerde functies. | Beschikbaar op [Google Play](https://play.google.com/store/apps/details?id=net.osmand.plus). | Kan worden toegevoegd aan de [Google Play Family Library](https://support.google.com/googleplay/answer/7007852?hl=en). |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Een **in-app aankoop** of **abonnement** voor de gratis OsmAnd-app, waarmee dezelfde functies worden ontgrendeld als met OsmAnd+. | Beschikbaar op [Google Play](https://play.google.com/store/apps/details?id=net.osmand) en [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Identiek qua functies en prijzen aan OsmAnd+. |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | Een **abonnementsplan** dat extra geavanceerde functies en [pro-functies](#pro-features) ontgrendelt. | Beschikbaar op [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) en [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Het biedt volledige toegang tot de OsmAnd Cloud-functies. |
@@ -87,10 +87,10 @@ In de lijst staat informatie over de prijzen van OsmAnd-producten voor de VS en 
 :::
 
 
-|    | OsmAnd Free   | [OsmAnd+](#install-osmand-android) /<br/> [Maps+](#install-osmand-android) In-App | [Maps+](#install-osmand-android) Subscription | [OsmAnd Pro](#install-osmand-android) |
+|    | OsmAnd Free   | [OsmAnd+](#install-osmand-android) /<br/> [Maps+](#install-osmand-android) In-app | [Maps+](#install-osmand-android) Abonnement | [OsmAnd Pro](#install-osmand-android) |
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |
-| **Purchase Type** | **Free** | **One-Time Purchase** (Lifetime) | **Subscription** (12 Months) | **Subscription** (1 Month / 12 Months) |
+| **Aankooptype** | **Gratis** | **Eenmalige aankoop** (Levenslang) | **Abonnement** (12 maanden) | **Abonnement** (1 maand / 12 maanden) |
 | **Prijs (EUR)** | €0 | €69.99 / <s>€69.99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
 | **Prijs (USD)** | $0 | $69.99 / <s>$69.99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
 
@@ -123,10 +123,9 @@ De onderstaande tabel beschrijft de functies die zijn opgenomen in zowel de grat
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Alle Pro-functies](#pro-features) | **-** | **-** | ✔ |
 | [3D-reliëf](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
-| [Onbeperkte kaartdownloads](../start-with/download-maps.md) | <details><summary>**7 kaartdownloads**</summary>  - Een kaartdownload of -update betreft alleen het downloaden/bijwerken van een land- (regio)kaart. <br/> - De **wereldoverzichtskaart**, **wereldhoogtecorrectie**, **kaartlettertypen** en **spraakaanwijzingen** tellen niet mee als 7 downloadmogelijkheden. </details> | ✔ | ✔ |
-| [Maandelijkse kaartupdates](../personal/maps-resources.md#updates-menu)<br/>Eén keer per maand (met 2 dagen vertraging) | <details><summary>**7 kaartdownloads**</summary> Een kaartupdate telt als download.</details> | ✔ | ✔ |
+| [Onbeperkte kaartdownloads](../start-with/download-maps.md) | <details><summary>**Beperkt aantal kaartdownloads**<br/>(1 geselecteerde regio)</summary> - Een regio is een land, of een staat in de VS, Canada, Rusland, Brazilië, India, China en Australië. <br/> - De eerste kaart die u downloadt, bepaalt uw gratis regio. <br/> - De wereldoverzichtskaart en plugin-kaarten, zoals hoogtelijnen en Wikipedia, tellen niet mee. <br/> - [Meer informatie](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Maandelijkse kaartupdates](../personal/maps-resources.md#updates-menu)<br/>Eén keer per maand (met 2 dagen vertraging) | <details><summary>**✔**</summary> Updates van kaarten die al op uw apparaat staan, zijn gratis.</details> | ✔ | ✔ |
 | [Uurlijkse kaartupdates](../personal/maps-resources.md#live-updates)<br/>Live-updates (1 uur vertraging) - [**](#-map-updates) | **-** | **-** | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | **-** | ✔ | ✔ |
 | [Ondersteuning voor externe sensoren](../plugins/external-sensors.md) | **-** | ✔ | ✔ |
 | [Topografiegegevens](../plugins/topography.md#overview)<br/>(Hoogtelijnen en Terrein) | **-** | ✔ | ✔ |
 | [Coördinatenraster — Kleuraanpassing](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -139,14 +138,15 @@ De onderstaande tabel beschrijft de functies die zijn opgenomen in zowel de grat
 | [Astronomie-plugin](../plugins/astronomy.md) — [Interactieve AR-modus](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Astronomie-plugin](../plugins/astronomy.md) — [Offline sterrenkaart](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Astronomie-plugin](../plugins/astronomy.md) — [Verduisteringenverkenner](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
-| [Aangepaste widgetkleuren](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
+| [Aangepaste achtergrondkleur van widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Offline en online navigatie](../navigation/index.md)<br/>met bocht-voor-bocht aanwijzingen | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
 | [Offline direct zoeken](../search/index.md) | ✔ | ✔ | ✔ |
 | [Tochtopname](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX-tracks exporteren](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
 | [GPX/KML-tracks importeren](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |
 | [Routeplanner](../plan-route/create-route.md) | ✔ | ✔ | ✔ |
-| [Voertuigmetrieken-widgets](../plugins/vehicle-metrics.md#widgets) | <details><summary>**2 gratis widgets**</summary><ul><li>*Voertuigsnelheid*</li><li>*Motortoerental*</li></ul></details> | <details><summary>**2 gratis widgets**</summary><ul><li>*Voertuigsnelheid*</li><li>*Motortoerental*</li></ul></details> | ✔ |
+| [Voertuigdiagnostiek-widgets](../plugins/vehicle-metrics.md#widgets) | <details><summary>**2 gratis widgets**</summary><ul><li>*Voertuigsnelheid*</li><li>*Motortoerental*</li></ul></details> | <details><summary>**2 gratis widgets**</summary><ul><li>*Voertuigsnelheid*</li><li>*Motortoerental*</li></ul></details> | ✔ |
 | [Kaartmarkeringen](../personal/markers.md) | ✔ | ✔ | ✔ |
 | [Online kaartbronnen](../plugins/online-map.md) | ✔ | ✔ | ✔ |
 | [SQLitedb-kaart](../map/raster-maps.md#manage-map-data) | ✔ | ✔ | ✔ |
@@ -176,7 +176,7 @@ Het **Pro**-abonnement bevat momenteel de volgende functies:
 | [3D-reliëf](../plugins/topography.md#3d-relief) | Hiermee kunt u een schaalmodel van uw buurt of een heel continent hebben en bekijken. |
 | [Live-updates](../personal/maps-resources.md#live-updates) | OsmAnd-kaarten worden elke 15 minuten bijgewerkt na verbeteringen in [OpenStreetMap](https://www.openstreetmap.org/). |
 | [Weer-plugin](../plugins/weather.md) | Uurlijkse voorspelling voor 24 uur, 7 dagen vooruit op de kaart. |
-| [Voertuigmetrieken-plugin (OBD-II)](../plugins/vehicle-metrics.md) | Hiermee kunt u een OBD-II-scanner verbinden om gedetailleerde voertuiggegevens weer te geven in de OsmAnd-app en de informatie op te slaan in trackopnamen. Informatie over voertuigsnelheid en motortoerental is beschikbaar in de gratis versie van OsmAnd.  |
+| [Voertuigdiagnostiek-plugin (OBD-II)](../plugins/vehicle-metrics.md) | Hiermee kunt u een OBD-II-scanner verbinden om gedetailleerde voertuiggegevens weer te geven in de OsmAnd-app en de informatie op te slaan in trackopnamen. Informatie over voertuigsnelheid en motortoerental is beschikbaar in de gratis versie van OsmAnd.  |
 | [Routelijn aanpassen](../navigation/guidance/map-during-navigation.md#route-line-appearance) | De kleur en breedte van de routelijn wijzigen tijdens de navigatie. |
 | [Hoogte-widget](../widgets/nav-widgets.md#elevation-widget) | Toont uw locatie op de hoogtegrafiek van de navigatieroute met aanvullende informatie.  |
 | [Hoogtewidgets - Hoogte: kaartmidden](../widgets/info-widgets.md#elevation-map-center) | Hiermee kunt u de hoogte van het huidige kaartmidden boven zeeniveau achterhalen.  |

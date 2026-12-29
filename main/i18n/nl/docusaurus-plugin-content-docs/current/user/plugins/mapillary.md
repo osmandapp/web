@@ -1,6 +1,6 @@
 ---
-source-hash: 38151318e8ffca078fdb264a4c0b0efa447c86b08d4a27dad17b80dd745bed3e
-sidebar_position: 7
+source-hash: c1e40198b8d078b7e3678c0105a5dc91442a1ca2f47b65d03facbd7ca77df64a
+sidebar_position: 6
 title:  Mapillary
 ---
 
@@ -153,7 +153,7 @@ Als de Mapillary-plugin is ingeschakeld, kun je foto's van straten bekijken die 
 Om foto's toe te voegen, moet je je registreren in de [Mapillary-app](https://www.mapillary.com/mobile-apps). Je kunt ook foto's toevoegen aan het kaartcontextmenu door op de knop *Foto's toevoegen* te tikken in de sectie [Online foto's](../map/map-context-menu.md#online-photos) van het kaartcontextmenu. Vervolgens wordt de Mapillary-applicatie geopend.
 
 
-## Mapillary Widget {#mapillary-widget}
+## Mapillary-widget {#mapillary-widget}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 

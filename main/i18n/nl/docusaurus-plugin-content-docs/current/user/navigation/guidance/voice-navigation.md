@@ -1,5 +1,5 @@
 ---
-source-hash: 14cb9879b6c01033f21d3ca426e63d47e65739497bfce1c4624a2a8918eccc4b
+source-hash: 3a3e397983919d4a4906bec9ffc71168f21e67a6bce1fa88f43b1a3226243d17
 sidebar_position: 3
 title:  Stembediening / Meldingen
 ---
@@ -127,7 +127,7 @@ In sommige landen of regio's is het gebruik van applicaties die waarschuwen voor
 
 <TabItem value="ios" label="iOS">
 
-![Gesproken aanwijzingen](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.png)
+![Gesproken aanwijzingen](@site/static/img/navigation/voice/voice_promt_speed_limit_ios.webp)
 
 </TabItem>
 
@@ -136,7 +136,9 @@ In sommige landen of regio's is het gebruik van applicaties die waarschuwen voor
 De optie **Snelheidslimiet** stelt OsmAnd in staat u te informeren wanneer uw huidige snelheid een gespecificeerde drempel overschrijdt. Gegevens over maximale wettelijke snelheidslimieten zijn afkomstig van OpenStreetMap.
 
 **Aankondigen bij overschrijding**  
-*Tolerantie snelheidslimiet* laat u een toegestane afwijking selecteren (bijv. -10 km/u tot +20 km/u) van de [wettelijke maximale snelheidslimiet](https://wiki.openstreetmap.org/wiki/Key:maxspeed) op de huidige weg. Wanneer uw snelheid deze tolerantie overschrijdt, geeft OsmAnd een stembericht.  
+*Tolerantie snelheidslimiet* laat u met een schuifregelaar een toegestane afwijking van de [wettelijke maximale snelheidslimiet](https://wiki.openstreetmap.org/wiki/Key:maxspeed) op de huidige weg selecteren. Wanneer uw snelheid deze tolerantie overschrijdt, geeft OsmAnd een stembericht.  
+
+Het bereik van de schuifregelaar hangt af van de [<Translate android="true" ids="default_speed_setting_title" />](./vehicle-parameters.md#default-speed) van het profiel en is maximaal -10 km/u tot +20 km/u. Voor langzamere profielen, zoals *<Translate android="true" ids="app_mode_pedestrian" />*, is het bereik kleiner en verandert de waarde in stappen van 0,1. De waarde wordt weergegeven in de snelheidseenheden die voor het profiel zijn geselecteerd.  
 
 *Regels voor het activeren van stemberichten* wanneer de snelheidslimiet wordt overschreden:
 
@@ -359,9 +361,13 @@ U kunt een OsmAnd-profiel configureren om te piepen in plaats van te spreken, op
 
 ## Tekstmeldingen {#text-notifications}
 
-<InfoAndroidOnly />
+Zodra u een route start, kunt u deze volgen zonder de app te openen. OsmAnd toont de navigatie-informatie in een systeemmelding op Android en in een *Live Activity* op iOS.
 
-Zodra u een route start, kunt u de informatie bekijken in het uitklapbare systeemmenu in de meldingslijst. De stille meldingen van OsmAnd bevatten informatie zoals stapsgewijze instructies, pijlen voor afslagen, aankomsttijd en resterende tijd, huidige snelheid en afstand tot de bestemming.  
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+U kunt de informatie bekijken in het uitklapbare systeemmenu in de meldingslijst. De stille meldingen van OsmAnd bevatten informatie zoals stapsgewijze instructies, pijlen voor afslagen, aankomsttijd en resterende tijd, huidige snelheid en afstand tot de bestemming.  
 
 ![Navigatieroutemelding Android](@site/static/img/navigation/route/navigation_notifications_android.png)
 
@@ -370,6 +376,20 @@ Actieve knoppen in het uitklapbare systeemmenu voor uw navigatie:
 - *<Translate android="true" ids="stop_navigation_service"/>*. Hiermee kunt u uw navigatie stoppen.
 - *<Translate android="true" ids="shared_string_pause"/>*. Hiermee kunt u uw navigatie pauzeren.
 - *<Translate android="true" ids="shared_string_resume"/>*. Hiermee kunt u uw navigatie hervatten.  
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+De *Live Activity* wordt weergegeven op het vergrendelscherm en in de [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Deze toont de volgende afslag met de straatnaam en de afstand ernaartoe, en de resterende afstand en tijd tot de bestemming.
+
+![Live Activity voor navigatie iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
+
+De *Live Activity* is standaard ingeschakeld. Om deze voor het geselecteerde profiel uit te schakelen, gaat u naar *Menu → Instellingen*, selecteert u het gewenste *Profiel*, tikt u op *Navigatie-instellingen* en schakelt u *Live Activity* uit. Als *Live Activities* voor OsmAnd zijn uitgeschakeld in de [iOS-instellingen](https://support.apple.com/en-us/120684) (*Instellingen → Apps → OsmAnd → Live Activities*), is de schakelaar inactief en verschijnt daaronder de rij *Open instellingen*.
+
+</TabItem>
+
+</Tabs>
 
 ### Meldingen configureren {#configure-notifications}
 

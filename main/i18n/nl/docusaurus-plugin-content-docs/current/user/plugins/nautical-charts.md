@@ -1,5 +1,5 @@
 ---
-source-hash: 470447687509454a83c4d6eeaff5fbef4b59e351e6fffa6397d47509009df4d8
+source-hash: b15adefd24d5c04a6341462fee233e784df5efd7f8664b9335c53a0661d5a594
 sidebar_position: 8
 title:  Zeekaartweergave
 ---
@@ -105,7 +105,7 @@ Ga naar: *<Translate android="true" ids="shared_string_menu,maps_and_resources,n
 
 <TabItem value="ios" label="iOS">  
 
-Ga naar: *<Translate ios="true" ids="shared_string_menu,res_mapsres,region_nautical"/>*  
+Ga naar: *<Translate ios="true" ids="shared_string_menu,res_mapsres,nautical_maps"/>*  
 
 ![Plugin zeekaarten weergave iOS](@site/static/img/plugins/nautical-charts/plugin_nautical_view_ios.png)
 
@@ -170,7 +170,7 @@ De zeekaart kan in elk profiel worden opgenomen. Het is echter het meest waardev
 
 ## Zeekaartstijl {#nautical-map-style}
 
-De Zeekaart-plugin in OsmAnd breidt de vectorlaag kaartstijlen uit met de Zeekaartstijl. Hiermee kunt u kaartgegevens weergeven volgens de regels van de zeekaart, bijvoorbeeld: gele gebieden voor land en ondiepten, lichtblauwe gebieden voor ondiep water, enz. Voor meer informatie, zie [Kaartlegenda](../../user/map-legend/nautical-map.md).  
+De Zeekaart-plugin in OsmAnd breidt de vectorlaag kaartstijlen uit met de Zeekaartstijl. Hiermee kunt u kaartgegevens weergeven volgens de regels van de zeekaart, bijvoorbeeld: gele gebieden voor land en ondiepten, lichtblauwe gebieden voor ondiep water, lichtgroene gebieden met het patroon "NR" voor [natuurreservaten](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve), enz. Voor meer informatie, zie [Kaartlegenda](../../user/map-legend/nautical-map.md).  
 
 
 ### Zeebodemdetail {#seabed-detail}

@@ -1,5 +1,5 @@
 ---
-source-hash: 02488ffc13aed2fc0d33253f071c8dbb2d3bc8a182a496a94f4a68885929b5dd
+source-hash: 560896a055e4a174d8a5e70c8e45a29ab6c2fad5c3a5fc094fb0b235b624583e
 sidebar_position: 2
 title:  Kaarten Downloaden
 ---
@@ -161,7 +161,7 @@ Op het kleine scherm wordt de kaart die is geselecteerd om te downloaden geel ge
 
 <TabItem value="android" label="Android">
 
-![Zoekfunctie om kaart te downloaden Android](@site/static/img/settings/search_download_map_3_andr.png) ![Zoekfunctie om kaart te downloaden Android](@site/static/img/settings/search_download_map_4_andr.png)
+![Zoekfunctie om kaart te downloaden Android](@site/static/img/settings/search_download_map_3_andr.webp) ![Zoekfunctie om kaart te downloaden Android](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -175,7 +175,9 @@ Op het kleine scherm wordt de kaart die is geselecteerd om te downloaden geel ge
 
 Zoeken maakt het gemakkelijk om een specifieke kaart of regio te vinden, wat een handige en snelle manier is om de gegevens te downloaden die u nodig hebt. U kunt de kaart vinden en downloaden met de [zoekfunctie](../search/index.md).
 
-- Start een zoekopdracht door de naam van een land of regio in het zoekveld in te voeren. Selecteer vervolgens de gewenste kaart uit de lijst die verschijnt.
+- Start een zoekopdracht door de naam van een land, regio of stad in het zoekveld in te voeren. Selecteer vervolgens de gewenste kaart uit de lijst die verschijnt.
+- De resultaten zijn verdeeld in *<Translate android="true" ids="regions"/>* en *<Translate android="true" ids="shared_string_maps"/>*. De tweede regel van een resultaat toont het land waartoe het behoort.
+- Wanneer u naar een stad zoekt, tonen de resultaten de kaart die deze stad omvat. `Amsterdam` vindt bijvoorbeeld de kaart *Noord-Holland*. De naam van de stad wordt boven de naam van de kaart weergegeven.
 - Kaarten die beschikbaar zijn om te downloaden worden in het grijs weergegeven met een downloadicoon, gedownloade kaarten hebben een groene kleur en een menuknop.
-- Tik op de naam van het gewenste resultaat en de lijst met kaarten voor de hele regio wordt geopend.
+- Tik op een regio om de lijst met bijbehorende kaarten te openen.
 - Selecteer [kaarttypen](../personal/maps-resources.md#map-types): *Standaardkaart, Alleen-wegenkaart, Hoogtelijnen, Wikipedia*.

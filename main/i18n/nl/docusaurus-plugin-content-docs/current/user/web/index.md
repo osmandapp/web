@@ -1,5 +1,5 @@
 ---
-source-hash: 9b261b980d55ca844b224f16fdc5201ded60242c62cc91adffc973d4d27faf3e
+source-hash: ed330ffc569502a22f9747533dd2b3c8e28eb7b16a8d715df513445d7f8620d0
 title: Webplanner
 ---
 
@@ -53,3 +53,7 @@ Dit gedeelte biedt informatie over het plannen van routes of het creëren van na
 ### [Zoeken](./web-search.md) {#search}
 
 Dit gedeelte legt uit hoe u points of interest (POI's) uit verschillende categorieën op de kaart kunt vinden, een klassieke zoekopdracht kunt uitvoeren en categoriepictogrammen op de kaart kunt weergeven.
+
+### [Reizen](./web-travel.md) {#travel}
+
+Dit gedeelte legt uit hoe u de heatmap van openbare GPS-sporen van OpenStreetMap kunt verkennen, de tracks kunt vinden die door een willekeurig punt op de kaart lopen en fouten daarin kunt melden.

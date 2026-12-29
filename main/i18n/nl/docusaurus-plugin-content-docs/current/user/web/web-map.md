@@ -1,5 +1,5 @@
 ---
-source-hash: 3f9fe278a6da459746d62fe7944d19ca8c1cae8acd07c9a389b2e49b40380b9d
+source-hash: 08b7dc41984ceb8233706355b4691209c15d17a0430de1562a11cb1adcc40045
 sidebar_position: 3
 sidebar_label: Kaart
 title: Wereldkaart op de Website
@@ -73,13 +73,13 @@ De geselecteerde marker blijft zichtbaar bij het zoomen op de kaart.
 
 Aangrenzende markers kunnen worden verborgen om het geselecteerde object gemakkelijker zichtbaar te maken.
 
-Wanneer het kaarttype [OsmAnd vector (beta)](#map-type) is ingeschakeld, kunt u objecten direct op de kaart selecteren, waaronder POI's, gebouwen, huisnummers en haltes van het openbaar vervoer. Wanneer u de aanwijzer boven een selecteerbaar object houdt, verandert deze in een wijzende hand. Objecten zonder naam of pictogram, zoals naamloze wegen en voetpaden, kunnen niet worden geselecteerd.
+Wanneer het kaarttype [OsmAnd vector (interactief)](#map-type) is ingeschakeld, kunt u objecten direct op de kaart selecteren, waaronder POI's, gebouwen, huisnummers en haltes van het openbaar vervoer. Wanneer u de aanwijzer boven een selecteerbaar object houdt, verandert deze in een wijzende hand. Objecten zonder naam of pictogram, zoals naamloze wegen en voetpaden, kunnen niet worden geselecteerd.
 
 Door een object te selecteren opent u het detailpaneel:
 
 - **POI** — het paneel toont dezelfde informatie en snelle acties als in de resultaten van [Zoeken](web-search.md) en de [POI-overlay](#poi-overlay).
 - **Object zonder POI-gegevens** — bijvoorbeeld een gebouw of een huisnummer. Het paneel toont het objecttype, het adres en de coördinaten.
-- **Halte van het openbaar vervoer** — het paneel kan ook de sectie Routes met het filter voor het vervoerstype bevatten, zoals beschreven in [Vervoersstops](#transport-stops).
+- **Halte van het openbaar vervoer** — het paneel kan ook de sectie Lijnen met het filter voor het vervoerstype bevatten, zoals beschreven in [Vervoersstops](#transport-stops).
 
 Als er meerdere objecten op het geselecteerde punt liggen, toont het paneel ze één voor één. Gebruik de pijlen naast de sluitknop om tussen ze te wisselen. De terugpijl verschijnt vanaf het tweede object en de vooruitpijl is inactief bij het laatste.
 
@@ -89,16 +89,17 @@ Als er meerdere objecten op het geselecteerde punt liggen, toont het paneel ze �
 
 ## Menu Kaart configureren {#configure-map-menu}
 
-Het menu Kaart configureren stelt u in staat om de weergave-instellingen voor kaartgegevens te beheren, zoals POI-lagen, favorieten, tracks, terrein en kaarttype. Dit menu is beschikbaar nadat u bent ingelogd op uw OsmAnd-account. Om het te openen, klikt u op de knop in de **linkerbovenhoek** of opent u het via het **Menu**.
+Het menu Kaart configureren stelt u in staat om de weergave-instellingen voor kaartgegevens te beheren, zoals POI-lagen, favorieten, tracks, hoogtelijnen, terrein en kaarttype. Dit menu is beschikbaar nadat u bent ingelogd op uw OsmAnd-account. Om het te openen, klikt u op de knop in de **linkerbovenhoek** of opent u het via het **Menu**.
 
 - [POI-overlay...](#poi-overlay). Hiermee kunt u de benodigde POI-categorieën kiezen en op de kaart weergeven.
 - [Favorieten](#favorites). Schakel de weergave van favorieten op de kaart in of uit.
 - [Tracks](#tracks). Bevat GPX-tracks die zichtbaar zijn op de kaart.
 - [Vervoersstops](#transport-stops). Schakel de weergave van openbare vervoersstops op de kaart in of uit. 
+- [Hoogtelijnen](#contour-lines). Schakel de weergave van hoogtelijnen op de kaart in of uit.
 - [Terrein](#terrain). Schakel het terrein-kleurenschema op de kaart in of uit.
-- [Raster (tegels) / OsmAnd vector (beta)](#map-type). Toont het momenteel gebruikte kaarttype en stelt u in staat te schakelen tussen de rasterkaart en de vectorkaart.
+- [OsmAnd vector (interactief) / OsmAnd raster (tegels)](#map-type). Toont het momenteel gebruikte kaarttype en stelt u in staat te schakelen tussen de vectorkaart en de rasterkaart.
 
-![POI's menu](@site/static/img/web/configure_map_web_new.webp)
+![Menu Kaart configureren](@site/static/img/web/configure_map_web_new_2.webp)
 
 
 ### POI-overlay {#poi-overlay}
@@ -138,13 +139,14 @@ Elke track heeft een menu (⋮) met de volgende commando's:
 
 - **Track verbergen**: Verbergt de momenteel zichtbare track van de kaart.  
 - **Track zichtbaar maken**: Toont een track uit de lijst Recent zichtbaar op de kaart.  
+- **Uiterlijk**: Opent het paneel Uiterlijk voor een track uit OsmAnd Cloud. Onder dit item toont het menu onlangs gebruikte kleuren. Klik op een kleur om deze op de track toe te passen.
 - **Hernoemen**: Hiermee kunt u de track hernoemen voor eenvoudiger identificatie.  
 - **Dupliceren**: Maakt een kopie van de track.
 - **Delen**: Opent het deelscherm (dezelfde als voor [Favorieten](../web/web-favorites.md#share)).
 - **Downloaden**: Slaat de track op uw lokale apparaat op.  
 - **Verwijderen**: Verwijdert de track permanent uit de lijst.
 
-Wanneer u een track opent, wordt een paneel met een bovenste actie-balk weergegeven. De balk toont de tracknaam en biedt snelle toegang tot acties. Naast de commando's van het driepuntmenu bevat de bovenste balk **Bewerken**. **Uiterlijk** is momenteel niet actief.
+Wanneer u een track opent, wordt een paneel met een bovenste actie-balk weergegeven. De balk toont de tracknaam en biedt snelle toegang tot acties. Naast de commando's van het driepuntmenu bevat de bovenste balk **Bewerken** en **Uiterlijk**. Voor tracks uit OsmAnd Cloud opent Uiterlijk een paneel waarin u de kleur en breedte van de track kunt wijzigen (*Dun*, *Gemiddeld*, *Dik* of *Aangepast* van 1 tot 24) en *Richtingspijlen* en *Start-/finishpictogrammen* kunt in- of uitschakelen. De kaart toont een voorbeeld van de wijzigingen. Klik op **Pas toe** om ze op te slaan. **Terugzetten naar standaardwaarden** herstelt de waarden uit het GPX-bestand; klik op **Pas toe** om ze op te slaan.
 
 Het trackpaneel bevat de volgende tabbladen:
 
@@ -152,7 +154,7 @@ Het trackpaneel bevat de volgende tabbladen:
 - Track — momenteel niet geïmplementeerd.
 - Punten — toont waypoints en routepunten gegroepeerd op type.
 
-![Menu Kaart configureren Tracks](@site/static/img/web/configure_map_track_new.png) ![Menu Kaart configureren Tracks](@site/static/img/web/configure_map_track_2_new.png)
+![Menu Kaart configureren Tracks](@site/static/img/web/configure_map_track_new.webp) ![Menu Kaart configureren Tracks](@site/static/img/web/configure_map_track_2_new.webp)
 
 ### Vervoersstops {#transport-stops}
 
@@ -162,9 +164,9 @@ De optie **Vervoersstops** stelt u in staat om openbare vervoersstops direct op 
 
 De bovenste sectie toont basisinformatie over de geselecteerde stop, inclusief de naam en locatie. Snelle actieknoppen stellen u in staat om: *De stop aan Favorieten toevoegen, Een link naar de stop te delen, Navigatie vanaf de stop te starten, De stop als bestemming in te stellen*.
 
-**2. Routes**
+**2. Lijnen**
 
-De sectie Routes somt alle openbare vervoersroutes op die door de geselecteerde stop gaan. Elk item toont: het vervoerstype, het routenummer en de routenaam.
+De sectie Lijnen somt alle openbare vervoersroutes op die door de geselecteerde stop gaan. Elk item toont: het vervoerstype, het routenummer en de routenaam.
 
 Het selecteren van een route opent een routagedetailpaneel met aanvullende informatie over die route, inclusief het aantal stops en het gemiddelde interval tussen voertuigen (indien beschikbaar).
 
@@ -182,14 +184,32 @@ De sectie Dichtbijzijnde routes kan aanvullende routes tonen die zich dicht bij 
 
 ![Vervoersstops](@site/static/img/web/configure_map_transport_stops.png)
 
+### Hoogtelijnen {#contour-lines}
+
+**Hoogtelijnen** tonen de vorm van het terrein en de hoogte ervan. Dit is een betaalde functie, beschikbaar met [Maps+ of OsmAnd Pro](https://osmand.net/docs/user/purchases/).
+
+Om ze weer te geven, zet u de schakelaar **Hoogtelijnen** in het menu Kaart configureren aan. De schakelaar staat standaard uit.
+
+Hoogtelijnen zijn beschikbaar op de kaart [OsmAnd vector (interactief)](#map-type). Als de rasterkaart is geselecteerd, toont het item de hint *Beschikbaar met vectorkaarten*. Klik erop om het kaarttype naar vector te wijzigen en zet daarna de schakelaar aan.
+
+Het detailniveau hangt af van de zoom van de kaart, die in de pagina-URL na `#` wordt weergegeven:
+
+- **Zoom 13** — hoogtelijnen verschijnen op de kaart.
+- **Zoom 14** — hoogtelabels verschijnen, beginnend bij intervallen van 20 m of 200 ft.
+- **Zoom 15 en hoger** — gedetailleerdere labels verschijnen, beginnend bij intervallen van 10 m of 40 ft.
+
+De hoogte wordt in voet weergegeven als de geselecteerde optie [Lengte-eenheden](#units) voet gebruikt, en in meters bij alle andere opties.
+
+![Menu Kaart configureren Hoogtelijnen](@site/static/img/web/configure_map_contour_lines.webp)
+
 ### Terrein {#terrain}
 
-De sectie **Terrein** is een betaalde functie <ProFeature/>. Om deze functie te gebruiken, moet u eerst inloggen op uw OsmAnd Pro-account.
+De sectie **Terrein** is een betaalde functie, beschikbaar met [Maps+ of OsmAnd Pro](https://osmand.net/docs/user/purchases/). Om deze functie te gebruiken, moet u eerst inloggen op uw OsmAnd-account.
 
 In deze sectie kunt u:
 
 - Een **kleurenschema** voor terrein kiezen:
-  - **Schaduw helling**
+  - **Reliëfschaduw**
   - **Helling**
   - **Hoogte**
 - De zichtbaarheid van de geselecteerde terreinlaag aanpassen van **0% tot 100%**.
@@ -200,12 +220,14 @@ In deze sectie kunt u:
 
 Selecteer het kaarttype-item in het menu Kaart configureren om een van de volgende opties te kiezen:
 
-- **Raster (tegels)** — het standaardkaarttype. Op dit kaarttype kunt u alleen markers selecteren die over de kaart worden weergegeven, zoals resultaten van [Zoeken](web-search.md), markers van de [POI-overlay](#poi-overlay), [favorieten](#favorites) en [vervoersstops](#transport-stops).
-- **OsmAnd vector (beta)** — de vectorkaart. Op dit kaarttype kunt u [objecten direct op de kaart selecteren](#selected-object).
+- **OsmAnd vector (interactief)** — het standaardkaarttype. Het toont gedetailleerde kaartgegevens in een stijl die lijkt op die van de OsmAnd-app. Op dit kaarttype kunt u [objecten direct op de kaart selecteren](#selected-object).
+- **OsmAnd raster (tegels)** — de kaart wordt weergegeven als kant-en-klare afbeeldingen. Op dit kaarttype kunt u alleen markers selecteren die over de kaart worden weergegeven, zoals resultaten van [Zoeken](web-search.md), markers van de [POI-overlay](#poi-overlay), [favorieten](#favorites) en [vervoersstops](#transport-stops).
 
-Het geselecteerde kaarttype wordt opgeslagen en toegepast wanneer u de kaart de volgende keer opent. **Standaard herstellen** in de header van Kaart configureren schakelt de kaart terug naar **Raster (tegels)**.
+Het geselecteerde kaarttype wordt opgeslagen en toegepast wanneer u de kaart de volgende keer opent. **Terugzetten naar standaardwaarden** in de header van Kaart configureren schakelt de kaart terug naar **OsmAnd vector (interactief)**.
 
-De vectorkaart vereist een browser met WebGL-ondersteuning. Als WebGL niet beschikbaar is, schakelt de kaart automatisch over naar **Raster (tegels)**.
+Terwijl de vectorkaart wordt geladen, wordt er een voortgangsring weergegeven op de knop Kaart configureren.
+
+De vectorkaart vereist een browser met WebGL-ondersteuning. Als WebGL niet beschikbaar is, schakelt de kaart automatisch over naar **OsmAnd raster (tegels)**.
 
 
 ## Instellingen {#settings}

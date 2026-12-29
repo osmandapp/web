@@ -34,7 +34,7 @@ OsmAnd biedt u veel kaartstijlen en datalagen die standaard passen. Dit gedeelte
 
 ### OsmAnd {#osmand}
 
-![OsmAnd map style](@site/static/img/map/map-style-osmand-with-routes.png)  
+![Kaartstijl OsmAnd](@site/static/img/map/map-style-osmand-with-routes.png)  
 
 De standaard kaartweergavestijl van OsmAnd balanceert detail en eenvoud, waardoor het ideaal is voor stedelijke en buitenverkenning. Het detailleert stedelijke kenmerken zoals straten, gebouwen en vervoersstops terwijl het visuele rommel vereenvoudigt door kaarten duidelijker te maken.  
 
@@ -42,7 +42,7 @@ Belangrijkste voordelen omvatten routekartering, oppervlaktekwaliteit, toegangsb
 
 ### Touring View {#touring-view}
 
-![Touring view map style](@site/static/img/map/map-style-touring.png)
+![Kaartstijl Touring view](@site/static/img/map/map-style-touring.png)
 
 Touring stijl met hoog contrast en maximaal detail. Bevat alle opties van de standaard OsmAnd stijl terwijl het zoveel mogelijk detail weergeeft, in het bijzonder wegen, paden en andere manieren van reizen. Duidelijk onderscheid van wegtypen in een *touring atlas*. Geschikt voor dag, nacht en buitengebruik.
 
@@ -54,27 +54,27 @@ UniRS en LightRS stijlen zijn auteursstijlen die de basis kaartinformatie weerge
 
 - **UniRS stijl**. Deze stijl is een gewijzigde versie van de standaard om het contrast te verbeteren voor voetgangers- en fietspaden. Het behoudt het klassieke Mapnik kleurschema.  
 
-    ![LightRS map style](@site/static/img/map/map-style-lightrs.png)
+    ![Kaartstijl LightRS](@site/static/img/map/map-style-lightrs.png)
 
 - **LightRS stijl**. Dit is een eenvoudige rijstijl met een zachte nachtmodus. Het benadrukt wegen in een contrasterende oranje kleur, dimt secundaire kaartobjecten en toont topografische kenmerken zoals hoogtelijnen.
 
-    ![UniRS map style](@site/static/img/map/map-style-unirs.png)
+    ![Kaartstijl UniRS](@site/static/img/map/map-style-unirs.png)
 
 ### Nautisch {#nautical}
 
-![Nautical map style](@site/static/img/map/map-style-nautical.png)
+![Kaartstijl Nautical](@site/static/img/map/map-style-nautical.png)
 
 Dit is een stijl voor nautische navigatie met boeien, vuurtorens, rivierroutes, zeelijnen, markeringen, havens en nautische markeringen. Lees meer in de sectie [Nautische Kaartstijl](../plugins/nautical-charts.md#nautical-map-style).
 
 ### Marine {#marine}
 
-![Marine map style](@site/static/img/map/map-style-marine.png)
+![Kaartstijl Marine](@site/static/img/map/map-style-marine.png)
 
 Dit is een geavanceerde nautische kaartstijl met lichtsectoren, volledige vuurtorenkenmerken en andere gedetailleerde maritieme kenmerken voor realistische en nauwkeurige mariene navigatie. Voor meer details lees sectie [Marine Kaartstijl](../plugins/nautical-charts.md#marine-map-style).
 
 ### Winter and Ski {#winter-and-ski}
 
-![Winter & Ski map style](@site/static/img/map/map-style-winter-ski.png)
+![Kaartstijl Winter & Ski](@site/static/img/map/map-style-winter-ski.png)
 
 Dit is een stijl voor skisporten die de pistes, liften en langlaufpaden beschrijft, evenals het verbergen van secundaire kaartobjecten. **Winter and Ski stijl** is ontworpen om u te helpen met wintersportnavigatie.  
 
@@ -82,31 +82,31 @@ U kunt de skipistes en andere details zien zoals de moeilijkheidsgraad van de pi
 
 ### Topo {#topo}
 
-![Topo map style](@site/static/img/map/map-style-topo.png)
+![Kaartstijl Topo](@site/static/img/map/map-style-topo.png)
 
 Deze stijl is ontworpen voor wandelen, kamperen en fietsen in de natuur. Het bevat contrasterende wegen en natuurlijke kenmerken, verschillende typen paden, uitgebreide opties voor hoogtelijnen en aanvullende details. Het is leesbaar in de buitenlucht. De *Surface Integrity* instelling stelt u in staat om de kwaliteit van de weg te onderscheiden.
 
 ### OSM-carto {#osm-carto}
 
-![OSM-carto map style](@site/static/img/map/map-style-osm-carto.png)
+![Kaartstijl OSM-carto](@site/static/img/map/map-style-osm-carto.png)
 
 Deze stijl imiteert de standaard [OpenStreetMap web stijl](https://www.openstreetmap.org/). De broncode van de webversie is beschikbaar op [Github](https://github.com/gravitystorm/openstreetmap-carto), OsmAnd code is beschikbaar op [Github](https://github.com/osmandapp/OsmAnd-resources/blob/master/rendering_styles/osm-carto.render.xml).
 
 ### Desert {#desert}
 
-![Desert map style](@site/static/img/map/map-style-desert.png)
+![Kaartstijl Desert](@site/static/img/map/map-style-desert.png)
 
 Ontworpen voor woestijnen en andere dunbevolkte gebieden, biedt het meer gedetailleerde kaartinformatie.
 
 ### Offroad {#offroad}
 
-![Offroad map style](@site/static/img/map/map-style-offroad.png)
+![Kaartstijl Offroad](@site/static/img/map/map-style-offroad.png)
 
 Ontworpen voor off-road navigatie, deze stijl is gebaseerd op de [Topo](#topo) kaartindeling en werkt goed met satellietbeelden als onderlaag. Het bevat dunnere hoofdwegen om paden, tracks, fietsroutes en andere off-road paden te benadrukken, waardoor het ideaal is voor het verkennen van onverharde routes in landelijke of afgelegen gebieden.
 
 ### Snowmobile {#snowmobile}
 
-![Snowmobile map style](@site/static/img/map/map-style-snowmobile.png)
+![Kaartstijl Snowmobile](@site/static/img/map/map-style-snowmobile.png)
 
 Aangepast voor sneeuwscooter navigatie, deze stijl benadrukt sneeuwscooter-vriendelijke paden, wegen en tracks. Het benadrukt gespecialiseerde paden in besneeuwde gebieden, biedt duidelijke navigatie over besneeuwde terreinen waar standaardwegen mogelijk niet beschikbaar zijn. 
 

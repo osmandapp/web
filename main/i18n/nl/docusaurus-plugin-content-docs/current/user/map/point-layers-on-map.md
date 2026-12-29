@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  Punten op de Kaart
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Overzicht {#overview}
 
-De kaart kan punten weergeven zoals [Favorieten](#favorites), [Nuttige Plaatsen](#points-of-interest-pois), [Markers](#markers), [Wikipedia](#-wikipedia), [Zoekresultaten](#search-results-poi), [Audio- en videonotities](#-audio--video-points-android), en [OSM-bewerkingen](#-osm-edit-points).
+De kaart kan punten weergeven zoals [Favorieten](#favorites), [Nuttige Plaatsen](#points-of-interest-pois), [Markers](#markers), [Wikipedia](#-wikipedia), [Zoekresultaten](#search-results-poi), [Medianotities](#-media-points-android), en [OSM-bewerkingen](#-osm-edit-points).
 
 
 ## Favorieten {#favorites}
@@ -108,6 +108,8 @@ Gedetailleerde informatie over een nuttige plaats is te vinden in het [Contextme
 U kunt één of meerdere standaard OsmAnd POI-types selecteren, of uw eigen [POI-filter](../search/search-poi.md) maken en selecteren om POI's op de kaart weer te geven.
 
 **Android**. Tik op de knop linksonder om te wisselen tussen het selecteren van één of meerdere nuttige plaatsen.
+
+**iOS**. Tik op een categorie om deze op de kaart weer te geven. U kunt meerdere categorieën selecteren; ze worden verplaatst naar de groep *<Translate ios="true" ids="shared_string_visible_on_map"/>* bovenaan de lijst. Tik nogmaals op een geselecteerde categorie om deze te verbergen, of tik op *<Translate ios="true" ids="shared_string_clear_all"/>* om ze allemaal te verbergen. Om een POI-type te vinden, voert u de naam ervan in het zoekveld in.
 
 
 ### POI's in Kaartstijl {#map-style-poi}
@@ -212,6 +214,12 @@ Ga naar: *<Translate ios="true" ids="shared_string_menu,configure_map,street_lev
 
 Vereist de [Mapillary-plugin](../plugins/mapillary.md).
 
+Op Android worden straatbeelden van [Panoramax](../plugins/panoramax.md) weergegeven als paarse lijnen en fotopunten. U kunt de foto's [filteren](../plugins/panoramax.md#data-filtering) op bijdrager, datum of type. Tik op een fotopunt om een foto te openen.
+
+Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+Vereist de [Panoramax-plugin](../plugins/panoramax.md).
+
 
 ## * Parkeerpunt {#-parking-point}
 
@@ -249,23 +257,23 @@ OsmAnd heeft speciale nuttige plaatsen gemarkeerd met een "W"-logo en gekoppeld 
 [Lees meer](../plugins/wikipedia.md) over hoe u de Wikipedia-functie in OsmAnd kunt downloaden en gebruiken.
 
 
-## * Audio- / Videopunten (Android) {#-audio--video-points-android}
+## * Mediapunten (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
-![AV POI](@site/static/img/map/av_poi.png)
+![Audio-/video-POI](@site/static/img/map/av_poi.png)
 
 </TabItem>
 
 </Tabs>
 
-Audio- / Videonotities zijn punten met audio-, foto- en videogegevens op de kaart die door gebruikers zijn gemaakt.  
+Mediapunten zijn audio-, video- en fotonotities die door gebruikers zijn gemaakt en op de kaart worden weergegeven.  
 
-Vereist de [Audio- / Videonotities-plugin](../plugins/audio-video-notes.md).
+Vereist de [Media-plugin](../plugins/audio-video-notes.md).
 
 
 ## * OSM-bewerkingspunten {#-osm-edit-points}
@@ -332,7 +340,7 @@ Routepunten, POI's, Favoriete punten en Audio-/videonotities verwijzen allemaal 
 
 [Favoriete punten](#favorites) zijn plaatsen die gebruikers bijzonder belangrijk of interessant vinden en opslaan in hun lijst met favoriete plaatsen. Plaatsen kunnen elke locatie omvatten die u later misschien wilt vinden en terugkeren.
 
-[Audio-/videonotities](#-audio--video-points-android). In GPX-formaat kunt u audio- en video-opnamen opslaan als routepunten. Hiermee kunt u mediabestanden koppelen aan specifieke locaties op de kaart of route.  
+[Medianotities](#-media-points-android). In GPX-formaat kunt u audio- en video-opnamen opslaan als routepunten. Hiermee kunt u mediabestanden koppelen aan specifieke locaties op de kaart of route.  
 
 Al deze puntentypes kunnen in GPX-formaat worden opgeslagen om u locatie-informatie te bieden en te helpen bij navigatie en routeplanning. Ze dienen verschillende doelen, maar het algemene idee is om geografische informatie op te slaan en door te geven, zodat u deze kunt gebruiken bij uw navigatietaken.
 

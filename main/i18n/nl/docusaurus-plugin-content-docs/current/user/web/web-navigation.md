@@ -24,7 +24,7 @@ Gebruik **Route** om een route op de kaart te bouwen en een voorbeeld van de boc
 
 ## Een Route Starten {#start-a-route}
 
-In de lege toestand vraagt Navigatie je om routepunten toe te voegen: *Klik op de kaart om Start- en Bestemmingspunten in te stellen*.
+In de lege toestand vraagt Navigatie je om routepunten toe te voegen: *Klik op de kaart om Start en Bestemming punten in te stellen*.
 
 Routepunten kunnen worden opgegeven vanuit het Routepaneel. Wanneer je **Startpunt instellen** of **Bestemming instellen** selecteert, toont het veld suggesties zoals *Huidige locatie* en eerder gebruikte punten uit de geschiedenis. Je kunt opgeslagen suggesties verwijderen met *Geschiedenis wissen*.
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 2386d7bbbae5da7a0450b15924c450032e65b1488692771b1fc0b9200e01ffdc
+source-hash: 2df0aa40fa745d7bea67d053fadad8f1edc6460aba5fef619aa49fec471a010e
 sidebar_position: 1
 title:  Scherm configureren
 ---
@@ -616,6 +616,13 @@ Wanneer **<Translate ios="true" ids="screen_elements"/>** is ingesteld op **<Tra
 - **<Translate ios="true" ids="copy_from_portrait_layout"/>** – beschikbaar op het tabblad Liggend. Kopieert de widgetlijst van het paneel vanuit de Staande lay-out.
 
 Alleen de widgetlijst wordt gekopieerd, en de bewerking geldt binnen hetzelfde profiel.
+
+Op iPhone Duo bepaalt de instelling **<Translate ios="true" ids="unfolded_screen"/>** in *<Translate ios="true" ids="layer_map_appearance"/>* of de lay-out **<Translate ios="true" ids="map_orientation_portrait"/>** of **<Translate ios="true" ids="map_orientation_landscape"/>** wordt gebruikt wanneer het apparaat is opengevouwen. De instelling wordt voor elk profiel afzonderlijk opgeslagen. Wanneer het apparaat is dichtgevouwen, volgt de lay-out zoals gewoonlijk de schermoriëntatie.
+
+- **<Translate ios="true" ids="shared_string_never"/>** – op het opengevouwen scherm wordt altijd de Staande lay-out gebruikt.
+- **<Translate ios="true" ids="unfolded_screen_held_upright"/>** – de Liggende lay-out wordt gebruikt wanneer u het apparaat rechtop houdt, en de Staande lay-out wanneer u het zijwaarts houdt.
+- **<Translate ios="true" ids="unfolded_screen_held_sideways"/>** – de Staande lay-out wordt gebruikt wanneer u het apparaat rechtop houdt, en de Liggende lay-out wanneer u het zijwaarts houdt.
+- **<Translate ios="true" ids="shared_string_always"/>** – op het opengevouwen scherm wordt altijd de Liggende lay-out gebruikt. Deze optie is standaard geselecteerd.
 
 </TabItem>
 

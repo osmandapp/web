@@ -1,6 +1,6 @@
 ---
-source-hash: f7e42a121aebcff7943e8adafef1fbff3cfc1eee0eb911687d5bdc3b4002fa7a
-sidebar_position: 5
+source-hash: 902bef4fdd0d54f22291ab4b5aaec0a1b3cb8cc76cda1964e3fb3c36d2adb6fb
+sidebar_position: 4
 title:  Aangepast Pakket
 ---
 
@@ -19,7 +19,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 In de OsmAnd-applicatie kunt u veel aanpassingen maken en deze exporteren naar een `.osf`-bestand. Na het toevoegen van een beschrijving, afbeelding en icoon, worden deze aanpassingen een volledig onafhankelijke plugin. Deze plugin kan bevatten:
 
-- Alle [Profile Settings](../personal/profiles.md) met een nieuw profiel.
+- Alle [Profielinstellingen](../personal/profiles.md) met een nieuw profiel.
 - Specifieke set snelle acties en menu-indelingen voor *Drawer* en *Context menu*.
 - Aangepaste offline kaart binnen de plugin of voorgesteld om te downloaden.
 - Specifieke online routeringstypes en online kaarten.
@@ -44,7 +44,7 @@ Mogelijk moet u lezen:
 ### items.json {#itemsjson}
 
 <details>
-<summary> OsmAnd's <b>items.json</b> file. </summary> 
+<summary> Het bestand <b>items.json</b> van OsmAnd. </summary> 
 
 ```
 {
@@ -275,25 +275,25 @@ Mogelijk moet u lezen:
 </details>
 
 
-## Import Types {#import-types}
+## Importtypes {#import-types}
 
 Er zijn veel importtypes voor het OsmAnd *items.JSON*-bestand. Alle types zijn [hier](https://github.com/osmandapp/Osmand/blob/r3.7/OsmAnd/src/net/osmand/plus/settings/backend/SettingsHelper.java#L133) te vinden, en dit artikel beschrijft slechts enkele ervan.
 
-### Plugin Description {#plugin-description}
+### Pluginbeschrijving {#plugin-description}
 
 Om te beginnen, creëert en voegt u uw plugin toe aan *items.JSON*. Het eerste type import is **"PLUGIN"**.  
-   *<u>NOTE</u>*. U moet deze regel voor elk type aanmaken en toevoegen: **"pluginId":"test.plugin"**, waarbij *test.plugin* de naam van uw pakket is.  
+   *<u>OPMERKING</u>*. U moet deze regel voor elk type aanmaken en toevoegen: **"pluginId":"test.plugin"**, waarbij *test.plugin* de naam van uw pakket is.  
 
    ![Aangepast pakket](@site/static/img/plugins/custom/2.jpg)
 
-### Plugin Images {#plugin-images}
+### Pluginafbeeldingen {#plugin-images}
 
 Om uw pluginafbeeldingen in OsmAnd te importeren, maakt u een map (in ons voorbeeld is dit de *"res"* map) waar de afbeeldingsbestanden worden opgeslagen. De naam van dit type is **"RESOURCES"**.  
 
    ![Aangepast pakket](@site/static/img/plugins/custom/4.jpg)
 
 
-### Profiles {#profiles}
+### Profielen {#profiles}
 
 Met het type **"PROFILE"** kunt u een navigatieprofiel voor uw plugin toevoegen. U kunt alle informatie over uw navigatieprofiel vinden in het geëxporteerde JSON-bestand, waar u kunt lezen welke *items.JSON*-types zijn toegevoegd (*“QUICK_ACTIONS”, “POI_UI_FILTERS”, “MAP_SOURCES”* of andere).
 OPMERKING: Begin met het aanmaken van een navigatieprofiel met alle parameters. Exporteer hiervoor navigatieprofielen en kopieer de benodigde items van het navigatie *profiles.osf* (items.JSON)-bestand naar het *PLUGIN.osf* (items.JSON)-bestand.  
@@ -303,17 +303,17 @@ OPMERKING: Begin met het aanmaken van een navigatieprofiel met alle parameters. 
 ### Downloads {#downloads}
 
 U kunt alle bestanden zoals *SQLite, OBF, of lettertypen* toevoegen om te downloaden met het type **"DOWNLOADS"**. De belangrijkste types downloadbare bestanden zijn [hier](https://github.com/osmandapp/Osmand/blob/master/OsmAnd/src/net/osmand/plus/download/DownloadActivityType.java#L33) te vinden.  
-   *<u>NOTE</u>*. De tag **"isHidden":"true"** (standaard is dit *false*) kan uw kaartgegevens verbergen voor [Maps and Resources](../personal/maps-resources.md#local-menu) van OsmAnd.  In **"scope-id"** kunt u alle benodigde informatie over de URL, naam, beschrijving en meer van uw bestand toevoegen.  
+   *<u>OPMERKING</u>*. De tag **"isHidden":"true"** (standaard is dit *false*) kan uw kaartgegevens verbergen voor [Kaarten en hulpmiddelen](../personal/maps-resources.md#local-menu) van OsmAnd.  In **"scope-id"** kunt u alle benodigde informatie over de URL, naam, beschrijving en meer van uw bestand toevoegen.  
 
    ![Aangepast pakket](@site/static/img/plugins/custom/3.jpg)
 
-### Suggested Downloads {#suggested-downloads}
+### Voorgestelde downloads {#suggested-downloads}
 
 In het type **"SUGGESTED_DOWNLOADS"** kunt u de kaarten downloaden die OsmAnd aanbiedt bij het importeren van een nieuwe plugin.  
 
    ![Aangepast pakket](@site/static/img/plugins/custom/7.jpg)
 
-### Files {#files}
+### Bestanden {#files}
 
  In het type **"FILE"** kunt u bestanden uit uw pluginmappen toevoegen aan OsmAnd-mappen, waarvan de "subtype" [hier](https://github.com/osmandapp/Osmand/blob/r3.7/OsmAnd/src/net/osmand/plus/settings/backend/SettingsHelper.java#L1312) te vinden is. In het gegeven voorbeeld zijn de bestanden *routing.xml* en *rendering.xml* toegevoegd. U kunt lezen hoe u deze bestanden kunt maken via de links [hier](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml) en [hier](https://github.com/osmandapp/OsmAnd-resources/tree/master/rendering_styles).  
 
@@ -322,7 +322,7 @@ In het type **"SUGGESTED_DOWNLOADS"** kunt u de kaarten downloaden die OsmAnd aa
 Wanneer het *items.JSON*-bestand en alle bestanden in de map klaar zijn, kunt u ze in één document zippen. Daarna moet het *.zip-bestand* hernoemd worden naar *.osf*, en dan is uw *PLUGIN.osf* klaar om aan de OsmAnd-applicatie te worden toegevoegd.
 
 
-## Examples {#examples}
+## Voorbeelden {#examples}
 
 U kunt enkele van de plugins bekijken die OsmAnd-gebruikers zelf hebben gemaakt:
 
@@ -334,8 +334,8 @@ U kunt enkele van de plugins bekijken die OsmAnd-gebruikers zelf hebben gemaakt:
  - [Outdoor Explorer](https://osmand.net/uploads/plugins/outdoor-explorer.plugin/1/outdoor-explorer.plugin-1.osf) aangepaste plugin.
 
 
-## Related Articles {#related-articles}
+## Gerelateerde artikelen {#related-articles}
 
-- [Interact with Map](../../user/map/interact-with-map.md)
-- [Global Settings](../../user/personal/global-settings.md)
-- [Vector Maps (Map Styles)](../../user/map/vector-maps.md)
+- [Interactie met de kaart](../../user/map/interact-with-map.md)
+- [Algemene instellingen](../../user/personal/global-settings.md)
+- [Vectorkaarten (kaartstijlen)](../../user/map/vector-maps.md)

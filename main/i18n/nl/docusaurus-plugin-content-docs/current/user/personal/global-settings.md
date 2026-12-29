@@ -1,5 +1,5 @@
 ---
-source-hash: a47a5483bfc64564296e520a3048e1d0b106bcac34bd4fc7262a7c22c21b7c3c
+source-hash: b51b1a5cdf74e4faf7fc1d4da9898bf7f5e51b592186c1a5a9a33df08a2cb51f
 sidebar_position: 3
 title:  Algemene instellingen
 ---
@@ -27,7 +27,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Ga naar: *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings"/>*  
 
-![Profielen Algemene Instellingen Android](@site/static/img/personal/profiles/global_sett_1_andr.png)  ![Profielen Algemene Instellingen Android](@site/static/img/personal/profiles/global_sett_2_andr.png)
+![Profielen Algemene Instellingen Android](@site/static/img/personal/profiles/global_sett_1_andr.webp)  ![Profielen Algemene Instellingen Android](@site/static/img/personal/profiles/global_sett_2_andr.webp)
 
 </TabItem>
 
@@ -178,6 +178,17 @@ De afbeelding voor de 3D-weergave van de kaart wordt tegel voor tegel geladen, d
 </table>
 
 
+### Batterij-spaarstand {#battery-saving-mode}
+
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,battery_saving_mode"/> (alleen Android)*
+
+![Algemene Instellingen Batterij-spaarstand](@site/static/img/personal/global-settings/battery_saving_mode_andr.webp)
+
+**<Translate android="true" ids="battery_saving_mode"/>** beperkt de kaart tot 20 frames per seconde om batterijverbruik en opwarming van het apparaat te verminderen. De kaartbewegingen worden minder vloeiend. Deze instelling schakelt ook de vloeiende fade-in en fade-out van kaartpictogrammen en -labels uit.
+
+De instelling is alleen beschikbaar wanneer [Versie 2 (OpenGL)](#map-rendering-engine) is geselecteerd als weergavemotor van de kaart. Op iOS staat de batterij-spaarstand in de instellingen van de [ontwikkelingsplugin](../plugins/development.md#troubleshooting).
+
+
 ## Privacy en beveiliging {#privacy-and-security}
 
 OsmAnd stelt u in staat om te kiezen of u uw *[in-app activiteit](#analytics)* en [identificatoren](#identifiers) (*alleen Android*) in de app wilt delen, de mogelijkheid om uw *[geschiedenis](#history)* te bewerken en een *[proxy](#proxy)* (*alleen Android*) naar keuze te gebruiken.  
@@ -208,7 +219,7 @@ Ga naar: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,o
 
 </Tabs>
 
-De instelling **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) of **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) geeft u de keuze of u anonieme gegevens wilt verstrekken over *Gedownloade kaarten* en *Bezochte schermen* (*Android*). Op iOS bepaalt deze instelling ook of de app informatie verzendt over de Apple Ads-campagne die tot de installatie van de app heeft geleid.  
+De instelling **<Translate android="true" ids="analytics_pref_title"/>** (*Android*) of **<Translate ios="true" ids="send_anonymous_data"/>** (*iOS*) geeft u de keuze of u anonieme gegevens wilt verstrekken over *Gedownloade kaarten* en *Bezochte schermen* (*Android*). Op iOS bepaalt deze instelling ook of de app informatie verzendt over de Apple Ads-campagne die tot de installatie van de app heeft geleid (campagne, advertentiegroep, trefwoord en of de installatie afkomstig was van een advertentieklik) mee met verzoeken om in-app-berichten en aankoopverzoeken. Wanneer de instelling is uitgeschakeld, wordt deze informatie niet gelezen of verzonden.  
 
 :::note
 Gegevens over uw locatie of de plaatsen die u op de kaart bekijkt, worden niet verzameld.
@@ -227,7 +238,7 @@ Een **UUID** (*Unique User Identifier*) wordt gegenereerd voor elke installatie 
 - Een willekeurige UUID wordt gebruikt om offline kaarten van OsmAnd-servers te downloaden om het rationele gebruik van serverbronnen te controleren, het verkeersgebruik te voorspellen en algemene maandelijkse rapporten over kaartdownloads te verstrekken.
 - De UUID verandert elke 3 maanden.  
 - Vanaf OsmAnd versie 4.3 kunt u het verzamelen van gebruikersgegevens uitschakelen wanneer u de OsmAnd-app gebruikt. Dan wordt de UUID niet meegestuurd met een downloadverzoek.
-- Bij installaties via Google Play verzendt de app ook de advertentiecampagne die tot de installatie heeft geleid (campagnebron, medium en naam, en of de installatie afkomstig was van een advertentieklik) mee met verzoeken voor updatecontrole en aankoop. Als het verzenden van de UUID is uitgeschakeld, wordt deze informatie niet gelezen of verzonden.
+- Bij installaties via Google Play verzendt de app ook de advertentiecampagne die tot de installatie heeft geleid (campagnebron, medium en naam, en of de installatie afkomstig was van een advertentieklik) mee met verzoeken om in-app-berichten en aankoopverzoeken. Als het verzenden van de UUID is uitgeschakeld, wordt deze informatie niet gelezen of verzonden.
 - U kunt meer informatie lezen in de [Gebruiksvoorwaarden (ToS)](../../legal/terms-of-use.md#6-unique-user-indentifier).
 
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -47,6 +47,8 @@ Terwijl uw apparaat is verbonden met *CarPlay*, is de kaart op het app-scherm ve
 
 - [Mijn Locatie](../widgets/map-buttons.md#my-position-and-zoom). Verplaatst het zichtbare deel van de kaart zodat uw huidige locatie in het midden van het scherm staat.
 - [Zoom](../widgets/map-buttons.md#my-position-and-zoom). Hiermee kunt u in- en uitzoomen op het zichtbare deel van de kaart.
+
+Om de kaart tijdens lange ritten soepel en responsief te houden, beperkt OsmAnd de beeldsnelheid van de kaart in *CarPlay* automatisch tot 20 FPS (15 FPS op voertuigschermen met een vernieuwingsfrequentie van 30 Hz). Dit geldt ook voor het [Multifunctioneel dashboard](#multifunction-dashboard).
 
 
 ## Vereiste instellingsparameters {#required-setup-parameters}
@@ -148,13 +150,15 @@ Volg deze stappen om een route naar een *POI* in *CarPlay* te maken:
 
 ### Favorieten {#favorites}
 
-![CarPlay-scherm](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![CarPlay-scherm](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **Favorieten** is een van de functies van OsmAnd waarmee u een soort notities op de kaart kunt maken.
 
 - Tijdens het gebruik van **CarPlay** kunt u geen *Favorieten* toevoegen of wijzigen, alleen bestaande gebruiken.
 - De lijst met [Favorieten](../personal/favorites.md#manage-favorites) is te vinden in de OsmAnd-app *Menu → Mijn Plaatsen → Favorieten*.
 - Als u ze voor navigatie wilt gebruiken, configureer dan alles wat u nodig hebt voordat u het apparaat op het multimediasysteem van uw voertuig aansluit.  
+
+De lijst *Favorieten* in *CarPlay* begint met het punt [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal), als dit is ingesteld. Tik erop om in één stap een route naar huis te maken. Daaronder staan de map [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified), de map *<Translate ios="true" ids="personal_category_name"/>* en vervolgens alle andere mappen in alfabetische volgorde.
 
 
 ### Kaartmarkers {#map-markers}

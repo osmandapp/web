@@ -1,5 +1,5 @@
 ---
-source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
+source-hash: d42f7501a0b6bab8d26355d55d1445bb8085360cd004088dfb22a56389cce3b0
 sidebar_position: 2
 sidebar_label:  Account
 title: OsmAnd-account
@@ -79,6 +79,8 @@ Hier kunt u een lijst zien van alle aankopen die aan uw e-mail zijn gekoppeld:
 - Eenmalige producten (bijv. Maps+ of speciale edities).
 - Abonnementen die maandelijks of jaarlijks worden vernieuwd.
 
+Eenmalige producten die niet meer geldig zijn, bijvoorbeeld terugbetaalde aankopen, en abonnementen die meer dan een maand geleden zijn verlopen, worden niet in de lijst weergegeven.
+
 Voor elk item toont de lijst:
 - Productnaam en -icoon.
 - Type – maandelijks abonnement, jaarlijks abonnement of eenmalige betaling.
@@ -100,7 +102,7 @@ Cloud-synchronisatie stelt u in staat om de gegevens die u naar OsmAnd Cloud heb
 Deze items worden direct na het inloggen op de website zichtbaar in het menu. Om deze informatie bij te werken, moet u uw gegevens synchroniseren vanaf uw apparaten met de [Nu synchroniseren-actie](https://osmand.net/docs/user/personal/osmand-cloud#last-sync) in de mobiele app.
 
 De beschikbaarheid van Cloud-synchronisatie hangt af van uw accounttype:
-- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchroniseert [Favorieten](../web/web-favorites.md) en toont ze op het web.
+- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – synchroniseert [Favorieten](../web/web-favorites.md) en toont ze op het web. Back-ups van de andere [ondersteunde gegevenstypen](../personal/osmand-cloud.md#osmand-start), waaronder geschiedenis, markeringen, reisplangroepen (Android) en snelle acties, kunnen worden gedownload via [Mijn gegevens](#my-data).
 - OsmAnd Pro – synchroniseert [Tracks](../web/web-tracks.md), Favorieten en [Back-ups](#my-data), en ontgrendelt volledige webtoegang tot cloud-gegevens.
 
 ![Web-track](@site/static/img/web/web_track_start.png) ![Web-track](@site/static/img/web/web_track_pro.png)
@@ -115,9 +117,9 @@ De optie **Prullenbak** bevat bestanden die uit OsmAnd Cloud zijn verwijderd. De
 
 ![Web-cloud](@site/static/img/web/web_changes.png) ![Web-cloud](@site/static/img/web/web_trash.png)
 
-### Verbonden apps {#connected-apps}
+### Verbonden apps — Garmin Connect {#connected-apps}
 
-De sectie **Verbonden apps** stelt u in staat externe services te koppelen aan uw OsmAnd-account. Momenteel ondersteunt het integratie met [Garmin Connect™](https://connect.garmin.com/app/), waardoor automatische synchronisatie van Garmin-activiteiten mogelijk is. Om deze te openen, gaat u naar: *OsmAnd Web Kaart → Account → Verbonden apps*.
+De sectie **Verbonden apps** stelt u in staat externe services te koppelen aan uw OsmAnd-account. De integratie met [Garmin Connect™](https://connect.garmin.com/app/) zorgt voor automatische synchronisatie van Garmin-activiteiten. Om deze te openen, gaat u naar: *OsmAnd Web Kaart → Account → Verbonden apps*.
 
 De integratie met Garmin Connect is alleen beschikbaar voor [OsmAnd Pro](https://osmand.net/docs/user/purchases/) gebruikers. Als u geen actief Pro-abonnement hebt, opent het selecteren van het Garmin Connect-item de Prijzen-pagina.
 
@@ -127,11 +129,43 @@ Na de verbinding maakt OsmAnd een speciale Garmin Connect-map aan in de [Tracks-
 
 Het Garmin Connect-menu bevat twee secties: **Mijn gegevens** en **Instellingen**. In Mijn gegevens kunt u het aantal gesynchroniseerde activiteiten bekijken, de laatst opgehaalde activiteit openen of de Garmin Connect™ Activiteiten-pagina openen met de knop **Bekijken op Garmin Connect™**. In Instellingen kunt u configureren welke activiteitstypen moeten worden gesynchroniseerd met de optie Activiteiten om te synchroniseren.
 
-Activiteiten zijn gegroepeerd in categorieën zoals Fietsen, Wandelen & Hardlopen, Watersporten en Winter- & andere sporten. Individuele activiteitstypen kunnen worden in- of uitgeschakeld. Standaard zijn alle ondersteunde activiteitstypen geselecteerd na de verbinding.
+Activiteiten zijn gegroepeerd in categorieën zoals Fietsen, Wandelen & Hardlopen, Watersporten en Winter- & Overige sporten. Individuele activiteitstypen kunnen worden in- of uitgeschakeld. Standaard zijn alle ondersteunde activiteitstypen geselecteerd na de verbinding.
 
 Om uw Garmin Connect™-account te ontkoppelen, gaat u naar *Instellingen → Ontkoppelen* en bevestigt u de actie. Eerder geïmporteerde tracks blijven in de Garmin Connect-map, maar nieuwe activiteiten worden niet langer gesynchroniseerd.
 
-![Garmin Connect](@site/static/img/web/garmin_connect_new.png) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+
+
+### Verbonden apps — AI-assistenten {#ai-assistants}
+
+AI-assistenten, zoals Claude, kunnen op uw verzoek met uw OsmAnd Cloud-gegevens werken. Een assistent kan bijvoorbeeld een favoriet zoeken, een opgenomen track analyseren, een route tussen punten opbouwen of een nieuwe track in OsmAnd Cloud opslaan. De assistent ontvangt nooit uw OsmAnd-wachtwoord.
+
+AI-assistenten zijn alleen beschikbaar voor [OsmAnd Pro](https://osmand.net/docs/user/purchases/)-gebruikers. Als u geen actief Pro-abonnement hebt, toont het item **AI-assistenten** de Pro-knop.
+
+De toegang is standaard uitgeschakeld. Om deze toe te staan, gaat u naar *OsmAnd Web Kaart → Account → Verbonden apps* en zet u de schakelaar **AI-assistenten** aan.
+
+Om een assistent te verbinden:
+
+1. Voeg in de assistent een aangepaste connector toe met de server-URL `https://osmand.net/mcp`.
+2. Log in op uw OsmAnd-account wanneer de assistent de OsmAnd-pagina opent.
+3. Kies op de machtigingenpagina voor elke gegevensgroep **Bekijken** of **Bewerk** en keur de toegang goed. Bewerk omvat Bekijken en staat in het begin altijd uit.
+
+Gegevensgroepen:
+
+- **Account** — e-mail en OsmAnd Pro-status (alleen bekijken).
+- **Favorieten** — opgeslagen plaatsen en hun groepen.
+- **Tracks** — GPX-tracks en trackmappen.
+- **Kaartmarkeringen** — markeringen en reisroutes.
+- **OSM-bewerkingen** — uw OpenStreetMap-bewerkingen en notities.
+- **Geschiedenis** — zoek- en navigatiegeschiedenis.
+- **Instellingen** — profielen, plug-ins, snelle acties, kaartbronnen.
+- **Andere bestanden** — kaartstijlen, routeringsbestanden, medianotities, kaarten.
+
+Tracks en andere bestanden die door een assistent zijn opgeslagen, verschijnen in OsmAnd Cloud en worden gesynchroniseerd met de mobiele OsmAnd-apps.
+
+Verbonden assistenten worden onder de schakelaar **AI-assistenten** vermeld, elk met een overzicht van hun machtigingen. Selecteer een assistent om het dialoogvenster **Machtigingen** te openen, waar u Bekijken en Bewerk voor elke groep kunt wijzigen en **Opslaan** kunt selecteren. Wijzigingen gelden vanaf het volgende verzoek van de assistent. Om de toegang van een assistent te verwijderen, selecteert u **Ontkoppelen**. Als u de schakelaar **AI-assistenten** uitschakelt, worden alle assistenten ontkoppeld.
+
+![Machtigingen voor AI-assistenten](@site/static/img/web/ai_assistants_permissions.webp)
 
 
 ## Probleemoplossing {#troubleshooting}

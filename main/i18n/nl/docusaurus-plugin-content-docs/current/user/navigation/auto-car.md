@@ -1,5 +1,5 @@
 ---
-source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
+source-hash: aa2df187c6dd39cf02f3e15f514a0294bb46ae718ca466032c89d18b0501ab53
 sidebar_position: 9
 title:  Android Auto
 ios: false
@@ -387,7 +387,9 @@ OsmAnd in *Android Auto* heeft een eigen instelling voor de kaartmodus, los van 
 
 ![Android Auto-kaartvergroting](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-*Kaartvergroting* wijzigt de vergroting van de kaart op het *Android Auto*-scherm. Om deze te wijzigen, gaat u naar *Android Auto (OsmAnd) → Instellingenknop → Kaartvergroting*, selecteert u een waarde en tikt u op *Toepassen*. De huidige waarde wordt weergegeven onder *Kaartvergroting* in de lijst met instellingen.  
+*Kaartvergroting* wijzigt de vergroting van de kaart op het *Android Auto*-scherm. Om deze te wijzigen, gaat u naar *Android Auto (OsmAnd) → Instellingenknop → Kaartvergroting*, selecteert u een waarde en tikt u op *Toepassen*. Tijdens de navigatie wordt de geselecteerde waarde direct toegepast en wordt de lijst met instellingen opnieuw geopend. De huidige waarde wordt weergegeven onder *Kaartvergroting* in de lijst met instellingen.  
+
+Zolang u de waarde niet wijzigt in *Android Auto*, gebruikt de kaart de waarde van *Kaartvergroting* die is ingesteld in de OsmAnd-app op uw apparaat. Nadat u een waarde op het voertuigscherm hebt toegepast, wordt deze afzonderlijk opgeslagen en hebben wijzigingen op uw apparaat er geen invloed op.
 
 Zie [Kaartvergroting](../map/vector-maps.md#map-magnifier) voor meer informatie over hoe vergroting de kaartweergave beïnvloedt.
 

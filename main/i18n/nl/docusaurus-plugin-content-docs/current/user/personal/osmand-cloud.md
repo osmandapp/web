@@ -1,5 +1,5 @@
 ---
-source-hash: 7ab1b7c975524abc4cbcb3957975026e9c46aff353e0f442c1228dc360748218
+source-hash: 0bc81eafff7150743637316f7738ae435973dfc6235d1a4c588fd8797364a379
 sidebar_position: 11
 title:  OsmAnd Cloud
 ---
@@ -20,7 +20,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ## Overzicht {#overview}
 
 :::info Pro-functie
-OsmAnd Cloud is een betaalde [**OsmAnd Pro**](../purchases/index.md)-functie <ProFeature />.
+Volledige toegang tot OsmAnd Cloud is inbegrepen bij [**OsmAnd Pro**](../purchases/index.md) <ProFeature />. Gratis back-ups van ondersteunde gegevenstypen zijn beschikbaar met [OsmAnd Start](#osmand-start).
 :::
 
 :::note platformonafhankelijk  
@@ -41,7 +41,7 @@ OsmAnd ondersteunt **cross-platformgebruik** tussen *([Android](../purchases/and
     1.1 **Abonneer u op OsmAnd Pro voor volledige Cloud-toegang.**  
    Lees meer over aankopen voor [Android](../purchases/android.md#how-to-buy) of [iOS](../purchases/ios.md#how-to-buy).
 
-    2.1 **Gebruik het gratis OsmAnd Start-plan** voor cloudback-ups van favorieten, instellingen en OSM-bewerkingen/notities.  
+    2.1 **Gebruik het gratis OsmAnd Start-plan** voor cloudback-ups van favorieten, instellingen, OSM-bewerkingen/notities, zoek- en navigatiegeschiedenis, actieve kaartmarkeringen, markeringsgeschiedenis, reisplangroepen (Android) en snelle acties.  
    De gratis opslaglimiet is **5 MB**.
 
 2. **Gebruik het geregistreerde e-mailadres** als uw login om [OsmAnd Pro](../purchases/cross.md), [OsmAnd Maps+](../purchases/cross.md) of OsmAnd Start op andere platforms te activeren.
@@ -119,13 +119,19 @@ Ga naar: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,p
 
 </Tabs>  
 
-Het **OsmAnd Start**-plan biedt gratis toegang tot **OsmAnd Cloud** met beperkte basisfuncties en 5 MB opslagruimte om uw **Favorieten, Instellingen en OpenStreetMap (OSM)-bewerkingen en -notities** op te slaan en te synchroniseren. Dit plan is beschikbaar voor gebruikers van [OsmAnd Free of Maps+](../purchases/index.md).  
+Het **OsmAnd Start**-plan biedt gratis toegang tot **OsmAnd Cloud** met **5 MB** opslagruimte die wordt gedeeld door alle hieronder vermelde ondersteunde back-uptypen. Dit plan is beschikbaar voor gebruikers van [OsmAnd Free of Maps+](../purchases/index.md).  
 
 Functies inbegrepen in OsmAnd Start:
 
 - [Gratis back-up van favorieten](../personal/favorites.md#free-cloud-backup) – Sla belangrijke locaties en routes op in uw Favorieten en open ze vanaf elk apparaat dat is verbonden met OsmAnd Cloud.  
 - [Gratis back-up van instellingen](../personal/profiles.md#free-cloud-backup) – Sla uw OsmAnd-appinstellingen op in OsmAnd Cloud en herstel ze op andere apparaten voor een naadloze ervaring.  
 - [OSM-bewerkingen/notities](../plugins/osm-editing.md) – Draag bij aan OpenStreetMap door kaartgegevens te maken en te bewerken, notities toe te voegen en wijzigingen rechtstreeks op te slaan in OsmAnd Cloud.
+- [Zoek- en navigatiegeschiedenis](../search/search-history.md) – Maak een back-up van uw zoekgeschiedenis en eerder gebruikte navigatiebestemmingen.
+- [Kaartmarkeringen](../personal/markers.md) – Maak een back-up van actieve markeringen en de markeringsgeschiedenis.
+- [Reisplangroepen](../personal/markers.md) – Maak een back-up van groepen markeringen en hun punten (alleen Android).
+- [Snelle acties](../widgets/quick-action.md) – Maak een back-up van knoppen voor Snelle actie en de ingestelde acties.
+
+Elk gecomprimeerd bestand mag maximaal **2 MB** groot zijn, binnen de gedeelde opslaglimiet van **5 MB**.
 
 ### Hoe OsmAnd Start te activeren {#how-to-activate-osmand-start}
 
@@ -193,6 +199,8 @@ Ga naar: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,o
 - *Nu synchroniseren*. Selecteer deze optie om alle geselecteerde gegevenssecties in het [instellingen](#settings)-menu te synchroniseren die u op dit apparaat en in de cloud hebt gewijzigd.  
 
 **Nu synchroniseren** combineert de knoppen *Alles uploaden* en *Alles downloaden* in het menu Wijzigingen, in de [Lokaal en Cloud](#local-and-cloud)-secties. **Conflicten** worden op deze manier niet gesynchroniseerd.
+
+**Opmerking:** als de naam van een bestand in OsmAnd Cloud te lang is voor uw apparaat, wordt dit bestand niet gedownload en worden uw overige gegevens zoals gewoonlijk gesynchroniseerd. Wanneer u handmatig synchroniseert, toont OsmAnd het bericht *<Translate android="true" ids="cloud_file_name_too_long"/>*. Om het bestand te downloaden, wijzigt u de naam ervan in OsmAnd Cloud, bijvoorbeeld op de [OsmAnd-website](../web/web-tracks.md).
 
 <!--
 #### Syncing GPX Collections {#syncing-gpx-collections}

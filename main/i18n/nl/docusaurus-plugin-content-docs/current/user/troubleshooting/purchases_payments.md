@@ -1,5 +1,5 @@
 ---
-source-hash: 3e8ac9992e039c617c093a24702772bc6cdb0c520e1dcadb77013d26c7264441
+source-hash: 2de1a95647b95326adc6ad32c4251c7cca63455f50e494ea96cde19fdee60782
 sidebar_position: 2
 title:  Aankopen & Betalingen
 ---
@@ -25,7 +25,7 @@ import Translate from '@site/src/components/Translate.js';
 
 - Zorg er altijd voor dat u op alle apparaten hetzelfde OsmAnd Cloud-account gebruikt om toegang te krijgen tot uw aankopen.
 
-- For more details, see: [Android purchases](../purchases/android.md), [iOS purchases](../purchases/ios.md), [Cross platfrom purchases](../purchases/cross.md) and [OsmAnd Map Portal](../purchases/web.md).
+- Meer informatie vindt u in: [Android-aankopen](../purchases/android.md), [iOS-aankopen](../purchases/ios.md), [Platformonafhankelijke aankopen](../purchases/cross.md) en [OsmAnd-kaartportaal](../purchases/web.md).
 
 
 ### Hoe u uw aankoop kunt koppelen aan uw OsmAnd Cloud-account {#how-to-link-your-purchase-to-osmand-cloud-account}
@@ -34,19 +34,19 @@ import Translate from '@site/src/components/Translate.js';
 
     - Open de OsmAnd-app op het apparaat waarop u de aankoop heeft gedaan.
     - Ga naar *Menu → Instellingen → OsmAnd Cloud*.
-    - Tik op **Create new account**.
+    - Tik op **Maak een nieuw account aan**.
     - Nadat u het account heeft aangemaakt, gaat u naar *OsmAnd Menu → Instellingen → Aankopen*.
-    - Tik op **Restore purchases** om uw aankoop aan een nieuw account te koppelen.
+    - Tik op **Aankopen herstellen** om uw aankoop aan een nieuw account te koppelen.
 
 2. Als u **al een** OsmAnd Cloud-account heeft:
 
     - Zorg ervoor dat u bent ingelogd op het OsmAnd Cloud-account op het apparaat waarop u de aankoop heeft gedaan.  
-    - Navigeer naar *OsmAnd Menu → Instellingen → OsmAnd Cloud → I already have an account*
+    - Navigeer naar *OsmAnd Menu → Instellingen → OsmAnd Cloud → Ik heb al een account*
     - Nadat u bent ingelogd op uw account, gaat u naar *OsmAnd Menu → Instellingen → Aankopen*.
-    - Tik op **Restore purchases** om de aankoop met uw account te synchroniseren.
+    - Tik op **Aankopen herstellen** om de aankoop met uw account te synchroniseren.
 
 
-> For more information, read [OsmAnd Cloud](../personal/osmand-cloud.md#cross-platform), [Cross platfrom purchases](../purchases/cross.md) articles.
+> Lees voor meer informatie de artikelen [OsmAnd Cloud](../personal/osmand-cloud.md#cross-platform) en [Platformonafhankelijke aankopen](../purchases/cross.md).
 
 
 ### Koppeling van aankopen met meerdere OsmAnd Cloud-accounts {#purchase-association-with-multiple-osmand-cloud-accounts}
@@ -58,7 +58,7 @@ Technisch gezien werkt dit als volgt: de aankoop zelf behoort toe aan uw Apple I
 
 Om de aankoop te herstellen naar het juiste account (`OsmAnd Cloud account A`), moet u de omgekeerde actie uitvoeren. Op hetzelfde apparaat waar de aankoop is gedaan, moet u uitloggen van het onjuiste `OsmAnd Cloud account B` en weer inloggen op `OsmAnd Cloud account A`. Dit proces dwingt het systeem om het aankoopbewijs opnieuw te verifiëren en de licentie opnieuw te koppelen aan het juiste `OsmAnd Cloud account A`, waardoor de platformonafhankelijke status wordt hersteld.
 
-> For more information, read [Cross platfrom purchases](../purchases/cross.md) articles.
+> Lees voor meer informatie het artikel [Platformonafhankelijke aankopen](../purchases/cross.md).
 
 ## Hoe u OsmAnd kunt kopen en herstellen in de Huawei AppGallery zonder Huawei Mobile Services {#how-to-buy-and-restore-osmand-in-the-huawei-appgallery-without-huawei-mobile-services}
 
@@ -67,14 +67,14 @@ Om de aankoop te herstellen naar het juiste account (`OsmAnd Cloud account A`), 
    - Installeer de [Huawei Mobile Services (HMS Core)](https://consumer.huawei.com/za/community/details/Download-the-latest-Huawei-HMS-Core-APK-5-3-0-312/topicId-142217/), wat essentieel is voor app-compatibiliteit.
    - Open vervolgens *Huawei AppGallery* op de [OsmAnd](https://appgallery.huawei.com/#/app/C101486545) pagina en download de app.
    - In eerste instantie is alleen de gratis versie beschikbaar om te downloaden. Om een aankoop te doen, ga naar OsmAnd *Menu → Instellingen → Aankopen* en selecteer het gewenste type.
-   - For further details, visit [this page](https://osmand.net/docs/user/purchases/android#install-application).
+   - Ga voor meer informatie naar [deze pagina](https://osmand.net/docs/user/purchases/android#install-application).
 
 2. **Aankoop herstellen**:
    - Om uw aankoop te herstellen, logt u in op *Huawei AppGallery* met hetzelfde account dat aan uw OsmAnd-aankoop is gekoppeld.
-   - Controleer uw transactiegeschiedenis in de [Huawei App Gallery order history](https://consumer.huawei.com/en/support/content/en-us00694318/).
+   - Controleer uw transactiegeschiedenis in de [bestelgeschiedenis van Huawei App Gallery](https://consumer.huawei.com/en/support/content/en-us00694318/).
    - Mogelijk moet u *Huawei AppGallery* bijwerken en de cache wissen om problemen te voorkomen.
-   - Om uw aankopen te herstellen, volgt u *Menu → Instellingen → Aankopen → Restore Purchases* in OsmAnd.
-   - For more information, see the article [Android Purchases](https://osmand.net/docs/user/purchases/android#restore-subscription--in-app).
+   - Om uw aankopen te herstellen, volgt u *Menu → Instellingen → Aankopen → Aankopen herstellen* in OsmAnd.
+   - Zie voor meer informatie het artikel [Android-aankopen](https://osmand.net/docs/user/purchases/android#restore-subscription--in-app).
 
 <!--
 - Instructions for setting up Huawei Mobile Services.
@@ -88,7 +88,7 @@ Op **20 augustus 2025** sluit Amazon de Amazon Appstore voor Android-apparaten. 
 
 Als u aankopen heeft gedaan via Amazon, moet u uw **abonnementen (Pro, Maps+) of in-app aankopen (Maps+)** overzetten naar een ander platform.
 
-➡️ Momenteel is [cross-platform transfer is possible for subscriptions and in-app purchases](../purchases/cross.md) mogelijk.  
+➡️ Momenteel is [platformonafhankelijke overdracht mogelijk voor abonnementen en in-app aankopen](../purchases/cross.md).  
 ❗ **OsmAnd+** (zelfstandige app) kan niet worden overgedragen tussen platforms via een OsmAnd Cloud-account. Neem voor hulp contact op met **support@osmand.net**.
 
 Als uw Amazon-aankoop niet automatisch via OsmAnd Cloud kan worden geactiveerd, neem dan contact op met OsmAnd Support — **support@osmand.net** — voor handmatige overdracht. Geef het Amazon-transactienummer op dat begint met D01-. Een screenshot van het gekochte product wordt ook aanbevolen.
@@ -106,7 +106,7 @@ Om de [Topografie-plug-in](https://play.google.com/store/apps/details?id=net.osm
 
 ## Hoe te herkennen of OsmAnd Unlimited actief is {#how-to-identify-if-osmand-unlimited-is-active}
 
-Navigeer naar *Menu → Kaarten downloaden* en tik op de kaartenteller (het veld met het label *Gratis versie. X downloads over*). Als OsmAnd Unlimited actief is, wordt de resterende opslagruimte op het apparaat weergegeven in plaats van het aantal gratis downloads.
+Navigeer naar *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*. In de gratis versie toont de banner **<Translate android="true" ids="free_version_title"/>** uw gratis regio. Als de banner niet wordt weergegeven, zijn onbeperkte kaartdownloads actief.
 
 
 ## Kan ik de volledige versie van OsmAnd als een aparte app voor iOS krijgen? {#can-i-get-the-full-version-of-osmand-as-a-separate-app-for-ios}
@@ -114,14 +114,26 @@ Navigeer naar *Menu → Kaarten downloaden* en tik op de kaartenteller (het veld
 Voor iOS is er slechts één versie van OsmAnd beschikbaar. Om toegang te krijgen tot de volledige versie, moet u extra functies ontgrendelen via in-app aankopen.
 
 
-## Wat betekenen 5 of 7 gratis downloads? {#what-do-5-or-7-free-downloads-mean}
+## Welke kaarten zijn inbegrepen in de gratis versie? {#what-maps-are-included-in-the-free-version}
 
-U heeft recht op 5 gratis downloads op iOS of 7 op Android. Elke download, of het nu een kaart, een update (kaartupdates tellen als downloads), stemmenpakketten of andere items zijn, vermindert het beschikbare aantal. Let op, het verwijderen van items uit uw downloads herstelt het aantal gratis downloads niet.
+De gratis versie van OsmAnd bevat alle kaarten van één regio. Een regio is een land, of een staat in de VS, Canada, Rusland, Brazilië, India, China en Australië.
+
+- De eerste kaart die u downloadt, bepaalt uw gratis regio. Andere kaarten van deze regio kunt u onbeperkt downloaden.
+- Updates van kaarten die al op uw apparaat staan, zijn gratis.
+- De wereldoverzichtskaart en plugin-kaarten, zoals hoogtelijnen en Wikipedia, tellen niet mee voor de gratis regio.
+- Als u de gratis versie vóór OsmAnd 5.5 gebruikte, wordt uw gratis regio bepaald door uw huidige locatie of door de regio met de meeste gedownloade kaartgegevens. Alle kaarten die u eerder hebt gedownload, blijven op uw apparaat staan en worden nog steeds bijgewerkt.
+
+**Opmerking:** In OsmAnd-versies ouder dan 5.5 bevat de gratis versie 5 kaartdownloads op iOS en 7 op Android. Elke kaartupdate telt op dezelfde manier als download als het downloaden van een nieuwe kaart, dus het bijwerken van kaarten die al op uw apparaat staan, vermindert ook het aantal gratis downloads.
 
 
-## Hoe kan ik extra kaartdownloads krijgen in OsmAnd Free? {#how-can-i-get-additional-map-downloads-in-osmand-free}
+## Hoe kan ik in de gratis versie kaarten van een andere regio downloaden? {#how-can-i-download-maps-of-another-region-in-the-free-version}
 
-Als u alle 5 (iOS) of 7 (Android) gratis downloads heeft gebruikt, kunt u 3 extra downloads ontvangen door u *in te schrijven voor de mailinglijst*. Een banner met de inschrijvingsoptie verschijnt zodra alle gratis downloads zijn gebruikt.
+Wanneer u een kaart buiten uw gratis regio downloadt, biedt OsmAnd twee opties:
+
+- **<Translate android="true" ids="free_region_delete_and_download"/>** — de regio van de nieuwe kaart wordt uw gratis regio. Kaarten van de vorige regio worden verwijderd, terwijl de wereldoverzichtskaart en plugin-kaarten op uw apparaat blijven staan.
+- **<Translate android="true" ids="get_unlimited_downloads"/>** — opent de aankoop van [Maps+](../purchases/index.md) met kaarten van alle regio's.
+
+Uw gratis regio vervangen is mogelijk, maar het aantal vervangingen kan beperkt zijn.
 
 
 ## Verificatiecode voor OsmAnd Cloud niet ontvangen {#verification-code-for-osmand-cloud-not-received}
@@ -142,12 +154,6 @@ Als u de **verificatiecode** niet ontvangt bij het aanmaken van een **OsmAnd Clo
 
 5. Verifieer beperkingen van de e-mailserver.
     Als u een **zakelijk of aangepast e-maildomein** gebruikt, controleer dan bij uw **e-mailprovider** of de e-mail niet wordt geblokkeerd. Overweeg een andere e-maildienst te gebruiken (bijv. Gmail, Outlook) als de problemen aanhouden.
-
-<!--
-- Instructions for setting up Huawei Mobile Services.
-- How to buy OsmAnd without HMS Core.
-- Restore purchases in the Huawei AppGallery.
--->
 
 <!--
 ## Aankopen & Betalingen {#purchases--payments}
@@ -181,5 +187,4 @@ Als u de **verificatiecode** niet ontvangt bij het aanmaken van een **OsmAnd Clo
 - Kan ik één aankoop op meerdere apparaten gebruiken?
 - Kan ik OsmAnd kopen zonder Google Play?
 - Waar kan ik mijn betalingsgegevens vinden?
--->
 -->

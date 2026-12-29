@@ -1,5 +1,5 @@
 ---
-source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
+source-hash: 510f93e06d6ab11973aa140ebc913985289cb17222d781b3246763be07d21bf9
 sidebar_position: 4
 title: Kaart configureren
 ---
@@ -23,7 +23,8 @@ Het menu **Kaart configureren** is een belangrijk item in het *Hoofdmenu* van Os
 
 Sectie **Weergeven**:  
 
-![Kaart configureren android](@site/static/img/map/configure_map_show1_new_andr.png)  ![Kaart configureren android](@site/static/img/map/configure_map_show2_new_andr.png)  
+![Kaart configureren android](@site/static/img/map/configure_map_show1_new_andr.png)  
+![Kaart configureren android](@site/static/img/map/configure_map_show2_new_andr.webp)  
 
 Sectie **Topografie**:  
 
@@ -99,6 +100,7 @@ Het **<Translate android="true" ids="configure_map"/>** menu is verdeeld in twee
    - [Vervoer](../map/vector-maps.md#transport) - toont haltes van het openbaar vervoer.
    - [Tracks](../map/tracks/index.md) - geeft geïmporteerde, geplande of opgenomen tracks weer over de kaart.
    - [Beeldmateriaal op straatniveau](../plugins/mapillary.md#map-layer) - geeft punten weer met beschikbaar beeldmateriaal op straatniveau.
+   - [Panoramax](../plugins/panoramax.md#map-layer) - geeft straatbeelden van Panoramax weer op de kaart (alleen Android).
    - [Reisgidsen](../plan-route/travel-guides.md) - geeft reisgidsen weer op de kaart.
    - [Populaire plaatsen](../map/popular_places.md) - markeert populaire plaatsen op basis van Wikipedia-artikelen en toont ze op de kaart.
    - [OSM-bewerking](../plugins/osm-editing.md#osm-editing-layer) - geeft OpenStreetMap-bewerkingen, notities en hulplagen gerelateerd aan kaartenmapping weer.

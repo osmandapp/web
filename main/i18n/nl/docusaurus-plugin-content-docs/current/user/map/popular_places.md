@@ -1,5 +1,5 @@
 ---
-source-hash: ff258064d779b26129f3ed54a6c4982b439d96449a0d7c6d702aefdfb1ea57ae
+source-hash: f068bb5dc323d7b7970101a3c90698cfceebd7d73937c5a17768ba1d34afd5bf
 sidebar_position: 8
 title: Populaire Plaatsen
 ---
@@ -38,6 +38,12 @@ Momenteel bevat de samengestelde database wereldwijd ongeveer **50.000 tot 150.0
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+![Populaire plaatsen](@site/static/img/map/popular_places/popular_places.webp) ![Populaire plaatsen](@site/static/img/map/popular_places/popular_places_1.webp)
+
+</TabItem>
+
 </Tabs>
 
 
@@ -62,13 +68,13 @@ Er zijn twee hoofdzakelijke manieren om toegang te krijgen tot deze functie:
 
 - **Gratis versie**  
   Toegang via [Zoeken](#explore-in-search) om nabijgelegen plaatsen in lijstweergave te verkennen.  
-  *<Translate android="true" ids="android_button_seq"/> alleen*. Ga naar: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
+  Ga naar: *<Translate android="true" ids="map_widget_search,shared_string_explore,popular_places_nearby"/>*
   
-  Deze Verkenlijst toont populariteitsgerangschikte Wikipedia/Wikidata-plaatsen in de buurt van uw locatie en werkt online. Het toont maximaal 50 plaatsen. Omdat Verken-/Wikipedia-resultaten op basis van beoordelingen zijn gerangschikt, kan de volgorde in deze resultaten verschillen van reguliere POI-zoekopdrachten.
+  Deze Verkenlijst toont populariteitsgerangschikte Wikipedia/Wikidata-plaatsen in de buurt van uw locatie en werkt online. Op Android toont deze maximaal 50 plaatsen. Omdat Verken-/Wikipedia-resultaten op basis van beoordelingen zijn gerangschikt, kan de volgorde in deze resultaten verschillen van reguliere POI-zoekopdrachten.
 
 - **Betaalde versies** *(Maps+ en OsmAnd Pro)*  
   Schakel de visuele laag in via [Kaart configureren](#enable-layer).  
-  *<Translate android="true" ids="android_button_seq"/> en iOS*. Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
+  Ga naar: *<Translate android="true" ids="shared_string_menu,configure_map,poi_osmwiki"/>*  
 
   In deze modus verschijnen populaire POI's direct op de kaart met miniatuurvoorbeelden en Wikipedia-inhoud.
 
@@ -76,8 +82,6 @@ Er zijn twee hoofdzakelijke manieren om toegang te krijgen tot deze functie:
 
 
 ## Verkennen in Zoeken {#explore-in-search}
-
-<InfoAndroidOnly/>
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -89,9 +93,17 @@ Ga naar: *<Translate android="true" ids="map_widget_search,shared_string_explore
 
 </TabItem>
 
+<TabItem value="ios" label="iOS">
+
+Ga naar: *<Translate ios="true" ids="shared_string_search,shared_string_explore,popular_places_nearby"/>*
+
+![Verkenmodus iOS](@site/static/img/search/history_search_new_ios.webp) ![Verkenmodus iOS](@site/static/img/search/popular_places_ios.webp)
+
+</TabItem>
+
 </Tabs>
 
-Het gedeelte **<Translate android="true" ids="popular_places_nearby"/>** toont een scrollbare lijst van top beoordeelde bezienswaardigheden in de buurt van uw huidige locatie. Elk item bevat:
+Het gedeelte **<Translate android="true" ids="popular_places_nearby"/>** toont top beoordeelde bezienswaardigheden in de buurt van uw huidige locatie. Elk item bevat:
 
 - Naam van de plaats.
 - Korte beschrijving.
@@ -99,13 +111,15 @@ Het gedeelte **<Translate android="true" ids="popular_places_nearby"/>** toont e
 - Afstand en richting.
 - Miniatuurafbeelding (indien beschikbaar).
 
-Tik op **Alles tonen** om de volledige lijst te bekijken, of op **Toon op kaart** om alle vermelde POI's op de kaart weer te geven.
+Op Android toont het gedeelte een scrollbare lijst. Tik op **Toon alles** om de volledige lijst te bekijken, of op **Toon op de kaart** om alle vermelde POI's op de kaart weer te geven.
+
+Op iOS toont het gedeelte 3 plaatsen. Tik op *Toon alles* om het scherm *Populaire plaatsen* te openen. Daar kunt u de lijst op naam doorzoeken, plaatsen sorteren op *Relevantie* of *Dichtstbijzijnde*, en op *Toon op de kaart* tikken om de plaatsen op de kaart weer te geven. De kaarten op dit scherm tonen ook het adres, de openingstijden en een beschrijving.
 
 Door op een plaats te tikken, wordt het [POI-contextmenu](./map-context-menu.md) geopend, waar u foto's kunt bekijken en toegang krijgt tot gerelateerde [Wikipedia-inhoud](../plugins/wikipedia.md).
 
 :::tip
 De op zoeken gebaseerde Verkenmodus werkt **alleen online** in de gratis versie.  
-Om het **offline** te gebruiken, heeft u een [Maps+ of OsmAnd Pro](../purchases/android.md) abonnement en gedownloade [Wikipedia-kaarten](../plugins/wikipedia.md) nodig.
+Om het **offline** te gebruiken, heeft u een [Maps+ of OsmAnd Pro](../purchases/index.md) abonnement en gedownloade [Wikipedia-kaarten](../plugins/wikipedia.md) nodig.
 :::
 
 
@@ -175,7 +189,7 @@ Door op een POI op de kaart te tikken, wordt het [POI-contextmenu](./map-context
 
 </Tabs>
 
-Dit is een sectie binnen het [POI-contextmenu](./map-context-menu.md) die een fotovoorbeeld van de geselecteerde Populaire Plaats (Wikipedia) en foto's die in OpenStreetMap aan de POI zijn gekoppeld weergeeft. Een foto uit de tag [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) van de POI wordt als eerste getoond, ook als de [Mapillary-plugin](../plugins/mapillary.md) is uitgeschakeld. Op Android volgen daarna foto's uit de tag [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax), dus de volgorde is Mapillary, Panoramax, Wikimedia. U kunt horizontaal scrollen om door de beschikbare foto's te bladeren, of op een afbeelding tikken om deze in [volledig scherm](#gallery) te openen.
+Dit is een sectie binnen het [POI-contextmenu](./map-context-menu.md) die een fotovoorbeeld van de geselecteerde Populaire Plaats (Wikipedia) en foto's die in OpenStreetMap aan de POI zijn gekoppeld weergeeft. Een foto uit de tag [`mapillary`](https://wiki.openstreetmap.org/wiki/Key:mapillary) van de POI wordt als eerste getoond, ook als de [Mapillary-plugin](../plugins/mapillary.md) is uitgeschakeld. Op Android volgen daarna foto's uit de tag [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax), dus de volgorde is Mapillary, Panoramax, Wikimedia. Als de tag `panoramax` meerdere foto's bevat, wordt elk daarvan getoond. U kunt horizontaal scrollen om door de beschikbare foto's te bladeren, of op een afbeelding tikken om deze in [volledig scherm](#gallery) te openen.
 
 Online bekeken afbeeldingen worden automatisch gecachet voor offline toegang. Gecachte foto's tonen een klein offline badge in de hoek. Het voorbeeldrooster past zich aan aan de schermgrootte op iPadOS en macOS, voor een comfortabele afbeeldingslay-out op grotere schermen. OsmAnd voorkomt ook herhaalde netwerkverzoeken wanneer de sectie Online foto's wordt gesloten, en annuleert eerdere verzoeken bij snel schakelen tussen verschillende POI's.
 
@@ -209,12 +223,12 @@ U kunt ook de volgende acties uitvoeren op elke foto:
   Deel de geselecteerde afbeelding via een compatibele app die op uw apparaat is geïnstalleerd (bijv. berichten, e-mail of sociale media). De gedeelde inhoud bevat de afbeelding en de bronlink (indien beschikbaar).
 
 - **Details**  
-    Open een gedetailleerde weergave met metadata over de afbeelding, waaronder: *Beschrijving (volledige tekst)*, *Naam*, *Datum toegevoegd*, *Auteur*, *Licentie*, *Bron* en *Directe link*. Op Android tonen Mapillary-foto's *Auteur*, *Toegevoegd* (de opnamedatum), *Bron*, *Licentie* en een *Link* naar de fotopagina op [Mapillary](https://www.mapillary.com/).
+  Open een gedetailleerde weergave met metadata over de afbeelding, waaronder: *Beschrijving (volledige tekst)*, *Naam*, *Datum toegevoegd*, *Auteur*, *Licentie*, *Bron* en *Directe link*. Op Android tonen Mapillary- en Panoramax-foto's *Auteur*, *Toegevoegd* (de opnamedatum), *Bron*, *Licentie* en een *Link* naar de fotopagina op [Mapillary](https://www.mapillary.com/) of [Panoramax](https://panoramax.xyz/). Panoramax-360°-foto's worden in OsmAnd vlak weergegeven. Om ze te draaien, opent u de fotopagina met de *Link*.
 
   **Opmerking:** De beschrijvingstaal hangt af van de weergavetaal van de toepassing. Als de beschrijving in de geselecteerde taal niet beschikbaar is, toont OsmAnd de Engelse versie of de eerste beschikbare vertaling.
 
 - **Openen in browser**  
-  Open de bronpagina van de afbeelding (meestal op [Wikimedia Commons](https://commons.wikimedia.org/), of de fotoviewerpagina voor Mapillary-foto's) in uw standaardbrowser. Hiermee kunt u de volledige afbeelding, licentie-informatie en gerelateerde inhoud bekijken.
+  Open de bronpagina van de afbeelding (meestal op [Wikimedia Commons](https://commons.wikimedia.org/), of de fotoviewerpagina voor Mapillary- en Panoramax-foto's) in uw standaardbrowser. Hiermee kunt u de volledige afbeelding, licentie-informatie en gerelateerde inhoud bekijken.
 
 - **Downloaden**  
   Sla de afbeelding op in de opslag van uw apparaat. De gedownloade afbeelding is te vinden in de standaard Downloads-map van uw apparaat en is offline toegankelijk.
