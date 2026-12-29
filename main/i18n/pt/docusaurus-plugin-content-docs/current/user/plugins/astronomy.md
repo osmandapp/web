@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title:  Astronomia
 unlistead: true
@@ -45,7 +45,7 @@ No Android, o plugin funciona com ambos os motores de renderização de mapa, ma
 
 <TabItem value="android" label="Android">
 
-**Go to:** *Enabled plugin → <Translate android="true" ids="shared_string_menu,star_map"/>* 
+**Vá para:** *Plugin ativado → <Translate android="true" ids="shared_string_menu,star_map"/>* 
 
 ![Tela do Mapa estelar](@site/static/img/plugins/starwatcher/view_new_1.png)
 
@@ -53,7 +53,7 @@ No Android, o plugin funciona com ambos os motores de renderização de mapa, ma
 
 <TabItem value="ios" label="iOS">
 
-**Go to:** *Enabled plugin → <Translate ios="true" ids="shared_string_menu,star_map"/>* 
+**Vá para:** *Plugin ativado → <Translate ios="true" ids="shared_string_menu,star_map"/>* 
 
 ![Tela do Mapa estelar](@site/static/img/plugins/starwatcher/view_ios.webp)
 
@@ -255,7 +255,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 ![Visualização AR](@site/static/img/plugins/starwatcher/ar_view_android.webp)
 
-**Go to:** *Enabled plugin → <Translate android="true" ids="shared_string_menu,star_map"/> → AR mode* 
+**Vá para:** *Plugin ativado → <Translate android="true" ids="shared_string_menu,star_map"/> → Modo RA* 
 
 </TabItem>
 
@@ -263,7 +263,7 @@ This feature helps identify objects in real sky, plan observations, and learn as
 
 ![Visualização AR](@site/static/img/plugins/starwatcher/ar_view_ios.webp)
 
-**Go to:** *Enabled plugin → <Translate ios="true" ids="shared_string_menu,star_map"/> → AR mode*
+**Vá para:** *Plugin ativado → <Translate ios="true" ids="shared_string_menu,star_map"/> → Modo RA*
 
 </TabItem>
 
@@ -329,7 +329,7 @@ Esta seção controla os principais modos de exibição do Mapa estelar.
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Alterna entre uma visualização de trajetória celeste (2D), que mostra o céu como um domo projetado com trajetórias de objetos, e uma visualização de céu em estilo globo (3D) representando a esfera celeste.
 - **<Translate android="true" ids="shared_string_map"/>**. Habilita uma visualização adicional do mapa da Terra exibida abaixo do Mapa estelar, permitindo que você relacione objetos celestes ao seu entorno geográfico real.
-- **<Translate android="true" ids="red_filter"/>**. Aplica um filtro de cor vermelha à tela inteira para reduzir a poluição luminosa e preservar a visão noturna durante observações em céus escuros.
+- **<Translate android="true" ids="red_filter"/>**. Aplica um filtro de cor vermelha à tela inteira para reduzir a poluição luminosa e preservar a visão noturna durante observações em céus escuros. No Android, a barra de status e a barra de navegação ficam ocultas enquanto o filtro está ativado, exceto na Pesquisa. Deslize a partir da borda da tela para mostrá-las por um momento.
 
 ### Objetos Visíveis {#visible-objects}
 

@@ -1,5 +1,5 @@
 ---
-source-hash: b638d9d8e009a5a53cef5967adccef5628a99fa1f2e102fa8ace4c83e831ee48
+source-hash: 0dfa29c7ba867f4cb085a934550cb6dd23523943d48ba27f0b2d339caa631757
 sidebar_position: 17
 title: Gravação de Viagem
 ---
@@ -274,7 +274,7 @@ Antes de começar a rastrear suas viagens, você precisa configurar corretamente
 
 <TabItem value="ios" label="iOS">
 
-![Configurando a Gravação de Viagem no iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.png)  ![Configurando a Gravação de Viagem no iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.png)
+![Configurando a Gravação de Viagem no iOS](@site/static/img/plugins/trip-recording/recording_sett_1_ios.webp)  ![Configurando a Gravação de Viagem no iOS](@site/static/img/plugins/trip-recording/recording_sett_2_ios.webp)
 
 </TabItem>
 
@@ -297,6 +297,7 @@ Antes de começar a rastrear suas viagens, você precisa configurar corretamente
 | **Métricas do Veículo** <br/> *Precisa de plugin ativado* | Dados do [scanner OBD-II](../plugins/vehicle-metrics.md#trip-recording) são registrados no arquivo GPX. Exibido apenas quando o [plugin de Métricas do Veículo](../plugins/vehicle-metrics.md) está ativado.<br />*Nota*: Você pode adicionar quais métricas registrar no arquivo GPX da lista: *<Translate android="true" ids="shared_string_menu,plugin_settings,shared_string_trip_recording,shared_string_settings"/>* |
 | **Pasta de armazenamento de trilhas** (*Android*) | Define onde, na guia *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*, as trilhas gravadas são armazenadas. As opções incluem armazenar todas as trilhas na pasta Rec ou organizá-las por mês, como Rec/aaaa-mm. |
 | **<Translate android="true" ids="trip_rec_start_from_notification"/>** | Controla a exibição de uma [notificação de gravação de viagem](#notifications) do sistema na área de notificação do dispositivo que permite iniciar a gravação de viagens. Desativado por padrão. |
+| **Live Activity** (*iOS*) | Mostra o status da gravação em uma [*Live Activity*](#notifications) na Tela Bloqueada e na Dynamic Island. Ativada por padrão. |
 | **Rastreamento online** (*Android*) | Permite o rastreamento em tempo real de sua localização enviando pontos registrados para uma URL especificada. O intervalo de rastreamento determina a frequência com que os pontos são enviados, e o buffer de tempo armazena pontos quando não há conexão com a Internet.<details><summary>*Observação*</summary>Se esta opção estiver ativada e a gravação da trilha estiver em andamento, o widget Distância/Iniciar-Parar (REC) fica **verde** em vez de **vermelho**, indicando que cada ponto registrado está sendo transmitido para uma URL especificada. O campo **Endereço da Web** permite que você insira a URL usando o seguinte formato de parâmetro:<ul><li>`lat={0}`: Latitude</li><li>`lon={1}`: Longitude</li><li>`timestamp={2}`: Carimbo de data/hora (tempo Unix)</li><li>`hdop={3}`: Diluição horizontal da precisão</li><li>`altitude={4}`: Altitude</li><li>`speed={5}`: Velocidade</li><li>`bearing={6}`: Rumos (direção do movimento)</li><li>`eta={7}`: Tempo estimado de chegada (tempo Unix)</li><li>`etfa={8}`: Tempo estimado para o primeiro ponto intermediário ou ponto final (tempo Unix)</li><li>`eda={9}`: Distância estimada até a chegada ou um marcador (em metros)</li><li>`edfa={10}`: Distância estimada até o primeiro ponto intermediário ou ponto final (em metros)</li><li>`batproc={11}`: Nível de bateria do dispositivo (porcentagem)</li></ul>Você pode definir o **Intervalo de Rastreamento** para especificar a frequência com que os pontos de localização são enviados, com opções que variam de 0 segundos a 5 minutos. Além disso, o parâmetro **Buffer de Tempo** determina por quanto tempo os pontos de localização são armazenados se não houver conexão com a Internet, garantindo que os dados sejam salvos e transmitidos quando a conexão for restaurada.</details><br />O OsmAnd armazena os pontos de localização não enviados apenas na memória temporária do aplicativo enquanto o aplicativo está em execução. Isso significa que o buffer não é gravado em armazenamento permanente. Se o aplicativo for fechado, forçado a parar ou o dispositivo reiniciado, todos os pontos em buffer são perdidos.<br />A configuração de Buffer de Tempo não define por quanto tempo os pontos são mantidos na memória — ela funciona apenas como um filtro no momento do upload. Quando o OsmAnd tenta enviar pontos em buffer, cada ponto é verificado contra o limite de Buffer de Tempo. Pontos mais antigos que o limite selecionado (por exemplo, 24 horas) são removidos em vez de serem enviados. Como resultado, o buffer pode temporariamente conter pontos mais antigos que o valor de Buffer de Tempo escolhido, mas esses pontos serão descartados durante o processo de upload. |
 | **Trilhas** | Uma referência rápida à pasta onde as trilhas são salvas na guia *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*. |
 | **Redefinir configurações do plugin para o padrão** | Redefine todas as configurações de gravação de viagem para o perfil atual para seus padrões. |
@@ -317,6 +318,12 @@ Este recurso permite gerenciar as configurações de otimização de bateria par
 
 
 ### Notificações {#notifications}
+
+Enquanto uma gravação está ativa, o OsmAnd mostra o status dela fora do aplicativo: em uma notificação do sistema no Android e em uma *Live Activity* no iOS.
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
 
 ![Notificação de Gravação de Viagem](@site/static/img/plugins/trip-recording/trip_rec_notific_1_andr.png)  
 
@@ -352,6 +359,21 @@ O distintivo do ícone do aplicativo aparece ao lado do ícone do OsmAnd quando 
 - Este ícone desaparece quando a gravação da trilha é concluída. Para verificar se uma gravação está ativa, você pode ir para *Menu → Meus Lugares → Aba Trilhas* ou tocar no widget para gerenciar a gravação.  
 - Se não houver gravação em andamento e o distintivo ainda for exibido, pode significar que uma mensagem do OsmAnd foi deixada no painel de notificações do dispositivo.  
 - Para desativar os distintivos nas configurações do Android, vá para *Configurações do dispositivo → Aplicativos → OsmAnd → Notificações* e desative a opção de exibição de distintivo para este aplicativo.
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Live Activity de gravação de viagem iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
+
+O status da gravação é exibido em uma *Live Activity* na Tela Bloqueada e na [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). Ela mostra a velocidade atual, a distância, a duração e a subida/descida da trilha gravada.
+
+- A *Live Activity* está ativada por padrão. Para desativá-la no perfil selecionado, desative *Live Activity* nas [configurações do plugin](#recording-settings). Isso não interrompe a gravação.
+- Se as *Live Activities* estiverem desativadas para o OsmAnd nas [Configurações do iOS](https://support.apple.com/en-us/120684) (*Configurações → Apps → OsmAnd → Live Activities*), o botão de alternância fica inativo, e a linha *Abrir configurações* aparece abaixo dele.
+
+</TabItem>
+
+</Tabs>
 
 
 ## Widgets {#widgets}

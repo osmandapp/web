@@ -1,5 +1,5 @@
 ---
-source-hash: cd041547a7f80045d462bbc7c5a375476089c6105d35475b185588517c4f7162
+source-hash: c606018725eb2cb8492e31cbe6759f997b7fc8e5917f570de5823c64da72feee
 sidebar_position: 2
 ---
 
@@ -19,6 +19,25 @@ Você pode obter a versão mais recente do OsmAnd gratuitamente nas lojas de apl
 Links diretos para versões gratuitas do OsmAnd.
 
 ## Versão 5 {#version-5}
+
+### Versão 5.5 {#version-55}
+
+Data de lançamento 11/2026:
+
+- Versão gratuita: todos os mapas de uma região.
+- Android Auto: gratuito para todos, rota anterior e destinos recentes no painel, Passeio livre automático, Google Assistente e Gemini, saídas de rotatória na tela do carro e um modo de mapa próprio.
+- Pesquisa Espacial ativada por padrão: pesquisa nas proximidades de um local, melhor classificação, sinônimos e sugestões de correção.
+- Sombras do sol para edifícios 3D e terreno.
+- Plugin Panoramax: imagens em nível de rua no mapa.
+- Biblioteca de mídia: todas as fotos, vídeos e notas de áudio em um só lugar.
+- Linhas de trilha tracejadas e pontilhadas.
+- Configurações de velocidade de viagem para o cálculo de rota e o horário de chegada.
+- Ação rápida para mostrar ou ocultar trilhas.
+- Rótulos das curvas de nível voltados para a subida.
+- Destinos intermediários nos detalhes da rota.
+- Suporte a medidores de potência BLE.
+
+<DownloadRelease blog="osmand-android-5-5-released" release="net.osmand-5.5.4-5504.apk" />
 
 ### Versão 5.4 {#version-54}
 
@@ -250,7 +269,7 @@ Data de lançamento 12/2022:
 
 ### Versão 4.2 {#version-42}
 
-Release date: 06/2022
+Data de lançamento: 06/2022
 
 - Redesenho de widgets: novo Look & Feel, agrupar por Páginas, alterar ordem e combinar como quiser.
 - Rotas de Caminhada / Ciclismo / Viagem: toque no símbolo da rota e obtenha informações completas sobre a rota.
@@ -261,7 +280,7 @@ Release date: 06/2022
 
 ### Versão 4.1 {#version-41}
 
-Release date: 12/2021
+Data de lançamento: 12/2021
 
 - Adicionado suporte inicial para Android Auto
 - Atualização da interface do usuário para pesquisa de coordenadas UTM
@@ -502,7 +521,7 @@ Data de lançamento 10/2017:
 
 ### Versão 2.7 {#version-27}
 
-Release date 07/2017:
+Data de lançamento 07/2017:
   
 - Imagens em nível de rua no plugin Mapillary
 - Ferramenta de régua para medir distâncias diretas no mapa
@@ -606,7 +625,7 @@ Data de lançamento 06/2015:
 
 Data de lançamento 04/2015:
 
-- Material design
+- Design Material
 - Nova tela de mapa
 - Painel com diferentes cartões
 - Meus Lugares e Trilhas redesenhados

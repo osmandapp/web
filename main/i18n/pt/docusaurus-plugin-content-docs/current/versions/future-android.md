@@ -1,5 +1,5 @@
 ---
-source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
+source-hash: e3185cc0dd7a30911f8f99336c4333d0222988a1572d29d70c27254a410a0ffa
 sidebar_position: 4
 ---
 
@@ -34,12 +34,12 @@ O OsmAnd lança várias compilações Prontas para Uso diariamente, permitindo q
 ## O que há de novo {#whats-new}
 
 - A **[Pesquisa Espacial](https://osmand.net/blog/offline-search-video)** vem ativada por padrão, com classificação mais precisa, sinônimos e sugestões de correção para palavras escritas incorretamente.
-- O **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** é gratuito para todos os usuários e recebe [sugestões a partir de destinos recentes](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), [Deslocamento livre](https://osmand.net/docs/user/navigation/auto-car#destination-points) automático durante a condução e suporte ao [Google Assistente e ao Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- O **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** é gratuito para todos os usuários e recebe [sugestões a partir de destinos recentes](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), [Passeio livre](https://osmand.net/docs/user/navigation/auto-car#destination-points) automático durante a condução e suporte ao [Google Assistente e ao Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - A **[versão gratuita](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** inclui todos os mapas de uma região.
 - Novo **plugin Panoramax** com imagens em nível de rua como camada do mapa, filtradas por colaborador, data e tipo.
 - **[Sombras do sol](https://osmand.net/docs/user/plugins/topography#sun-position)** realistas projetadas por edifícios 3D e pelo terreno, e **[Sombras do terreno](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** ajustáveis para o Relevo 3D.
 - Biblioteca de mídia em **[Meus Lugares](https://osmand.net/docs/user/personal/myplaces)** que reúne suas fotos, vídeos e notas de áudio em um só lugar.
-- Linhas tracejadas e pontilhadas na **[aparência da trilha](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**, também disponíveis como aparência padrão de uma pasta.
+- Linhas tracejadas e pontilhadas na **[aparência da trilha](https://osmand.net/docs/user/map/tracks/appearance#line-style)**, também disponíveis como aparência padrão de uma pasta.
 - Novas configurações de Velocidade de viagem com uma faixa de velocidade para o cálculo da rota e um horário de chegada baseado na sua velocidade real nos **[parâmetros do veículo](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
 - Nova **[Ação rápida](https://osmand.net/docs/user/widgets/quick-action#my-places)** para mostrar ou ocultar uma ou várias trilhas com um único toque.
 - Os rótulos das **[curvas de nível](https://osmand.net/docs/user/plugins/topography#contour-lines)** podem ficar voltados para a subida, como nos mapas topográficos em papel.

@@ -1,7 +1,7 @@
 ---
 source-hash: 0ce7c5c23a1ae947746e82bd4b5d1a4356be1000ed5804c50cb21de56d29d68d
 sidebar_position: 8
-title: Website
+title: Site
 ---
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';

@@ -109,7 +109,7 @@ O OsmAnd usa dados do OpenStreetMap para pesquisas de endereço, com fontes de d
 
 Solução de problemas com endereços nos EUA:
 
-1. O endereço inserido é **dividido em componentes**: `[Número da Casa] [Nome da Rua]`, `[Cidade]`, `[Estado]`, `[CEP]`
+1. O endereço inserido é **dividido em componentes**: `[House Number] [Street Name]`, `[City]`, `[State]`, `[ZIP Code]`
 
 2. O sistema **primeiro verifica o OSM** para uma correspondência exata com números de casa e ruas.
 

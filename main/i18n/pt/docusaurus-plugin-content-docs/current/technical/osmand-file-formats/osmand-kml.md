@@ -3,7 +3,7 @@ source-hash: b83a46b082181d9f4c5b16b74c868c131e880e2aad3256067a77098bd5c9ae01
 sidebar_position: 3
 ---
 
-# KML Tracks - .kml, .km {#kml-tracks---kml-km}
+# Trilhas KML - .kml, .km {#kml-tracks---kml-km}
 
 No GoogleEarth (GE), você pode adicionar seus próprios Marcadores no mapa e agrupá-los em uma pasta. No GE, você pode salvar a pasta no formato KML. Se você tiver um formato diferente, pode usar o QGIS ou outro software de código aberto para converter para o formato KML. Talvez você possa convertê-lo diretamente para OSM. Você pode usar qualquer formato contendo seus POIs, se conseguir convertê-lo para o formato OSM. Você pode formatar KML para GPX [aqui](https://kml2gpx.com/).
 
@@ -34,7 +34,7 @@ O arquivo gerado se parece com isto:
     <tag k='tourism' v='museum'/>
   </node>
 </osm>
-```
+```        
 
 Todos os pontos dentro do arquivo KML são convertidos em pontos OSM, atribuindo-lhes algumas propriedades como categoria de turismo e tipo de museu. A opção `created_by=` com valor ausente significa que as propriedades serão ignoradas. Se o seu POI pertencer a diferentes categorias, sugiro que você crie vários arquivos OSM e crie arquivos OBF do OsmAnd e os mescle posteriormente com o OsmAndMapCreator, ou crie vários arquivos OBF.
 

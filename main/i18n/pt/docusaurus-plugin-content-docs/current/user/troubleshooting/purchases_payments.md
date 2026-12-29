@@ -1,5 +1,5 @@
 ---
-source-hash: 3e8ac9992e039c617c093a24702772bc6cdb0c520e1dcadb77013d26c7264441
+source-hash: 2de1a95647b95326adc6ad32c4251c7cca63455f50e494ea96cde19fdee60782
 sidebar_position: 2
 title: Compras e Pagamentos
 ---
@@ -52,11 +52,11 @@ import Translate from '@site/src/components/Translate.js';
 ### Associação de compra com várias contas OsmAnd Cloud {#purchase-association-with-multiple-osmand-cloud-accounts}
 
 
-Uma compra entre plataformas, como _Maps+_ e _Pro_, é vinculada à conta OsmAnd Cloud que foi ativada por último no dispositivo que possui o recibo de compra original (da App Store ou Google Play). Se um usuário neste dispositivo sair de sua conta principal (`Conta OsmAnd Cloud A`) e entrar em uma nova (`Conta OsmAnd Cloud B`), o sistema OsmAnd transfere automaticamente a licença para a nova `Conta OsmAnd Cloud B`. Como resultado, sua conta OsmAnd Cloud original perde seu status de compras em outras plataformas, pois a licença só pode estar ativa em uma conta OsmAnd Cloud por vez.
+Uma compra entre plataformas, como _Maps+_ e _Pro_, é vinculada à conta OsmAnd Cloud que foi ativada por último no dispositivo que possui o recibo de compra original (da App Store ou Google Play). Se um usuário neste dispositivo sair de sua conta principal (`OsmAnd Cloud account A`) e entrar em uma nova (`OsmAnd Cloud account B`), o sistema OsmAnd transfere automaticamente a licença para a nova `OsmAnd Cloud account B`. Como resultado, sua conta OsmAnd Cloud original perde seu status de compras em outras plataformas, pois a licença só pode estar ativa em uma conta OsmAnd Cloud por vez.
 
 Tecnicamente, isso funciona da seguinte forma: a compra em si pertence ao seu ID Apple ou Conta Google, não a uma conta OsmAnd. O aplicativo OsmAnd no dispositivo com a compra simplesmente informa ao nosso servidor qual conta OsmAnd Cloud está ativa no momento. O servidor, por sua vez, concede acesso entre plataformas a essa conta. Portanto, a última conta a fazer login no dispositivo "principal" sempre se torna a detentora da licença.
 
-Para restaurar a compra para a conta correta (`Conta OsmAnd Cloud A`), você deve realizar a ação inversa. No mesmo dispositivo onde a compra foi feita, você precisa sair da `Conta OsmAnd Cloud B` incorreta e fazer login novamente na `Conta OsmAnd Cloud A`. Este processo forçará o sistema a verificar novamente o recibo de compra e a vincular novamente a licença à `Conta OsmAnd Cloud A` correta, restaurando seu status entre plataformas.
+Para restaurar a compra para a conta correta (`OsmAnd Cloud account A`), você deve realizar a ação inversa. No mesmo dispositivo onde a compra foi feita, você precisa sair da `OsmAnd Cloud account B` incorreta e fazer login novamente na `OsmAnd Cloud account A`. Este processo forçará o sistema a verificar novamente o recibo de compra e a vincular novamente a licença à `OsmAnd Cloud account A` correta, restaurando seu status entre plataformas.
 
 > Para mais informações, leia os artigos [Compras entre plataformas](../purchases/cross.md).
 
@@ -106,7 +106,7 @@ Para restaurar o [plugin Topografia](https://play.google.com/store/apps/details?
 
 ## Como identificar se o OsmAnd Unlimited está ativo {#how-to-identify-if-osmand-unlimited-is-active}
 
-Navegue até *Menu → Baixar mapas* e toque no contador de mapas (o campo rotulado *Versão gratuita. X downloads restantes*). Se o OsmAnd Unlimited estiver ativo, a exibição mostrará o armazenamento restante do dispositivo em vez do número de downloads gratuitos.
+Navegue até *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*. Na versão gratuita, o banner **<Translate android="true" ids="free_version_title"/>** mostra a sua região gratuita. Se o banner não for exibido, os downloads ilimitados de mapas estão ativos.
 
 
 ## Posso obter a versão completa do OsmAnd como um aplicativo separado para iOS? {#can-i-get-the-full-version-of-osmand-as-a-separate-app-for-ios}
@@ -114,14 +114,26 @@ Navegue até *Menu → Baixar mapas* e toque no contador de mapas (o campo rotul
 Para iOS, existe apenas uma versão do OsmAnd disponível. Para acessar a versão completa, você precisa desbloquear funções adicionais por meio de compras no aplicativo.
 
 
-## O que significam 5 ou 7 downloads gratuitos? {#what-do-5-or-7-free-downloads-mean}
+## Quais mapas estão incluídos na versão gratuita? {#what-maps-are-included-in-the-free-version}
 
-Você tem permissão para 5 downloads gratuitos no iOS ou 7 no Android. Cada download, seja um mapa, uma atualização (atualizações de mapa contam como downloads), pacotes de voz ou outros itens, reduz a contagem disponível. Observe que a remoção de itens de seus downloads não restaura a contagem de downloads gratuitos.
+A versão gratuita do OsmAnd inclui todos os mapas de uma região. Uma região é um país ou um estado nos EUA, Canadá, Rússia, Brasil, Índia, China e Austrália.
+
+- O primeiro mapa que você baixa define a sua região gratuita. Os outros mapas dessa região são baixados sem limites.
+- As atualizações dos mapas que já estão no seu dispositivo são gratuitas.
+- O mapa de visão geral do mundo e os mapas de plugins, como curvas de nível e Wikipedia, não contam para a região gratuita.
+- Se você usava a versão gratuita antes do OsmAnd 5.5, sua região gratuita é definida pela sua localização atual ou pela região com mais dados de mapas baixados. Todos os mapas que você baixou antes permanecem no seu dispositivo e continuam sendo atualizados.
+
+**Observação:** nas versões do OsmAnd anteriores à 5.5, a versão gratuita inclui 5 downloads de mapas no iOS e 7 no Android. Cada atualização de mapa conta como um download, da mesma forma que baixar um novo mapa; portanto, atualizar mapas que já estão no seu dispositivo também reduz o número de downloads gratuitos.
 
 
-## Como posso obter downloads de mapas adicionais no OsmAnd Free? {#how-can-i-get-additional-map-downloads-in-osmand-free}
+## Como posso baixar mapas de outra região na versão gratuita? {#how-can-i-download-maps-of-another-region-in-the-free-version}
 
-Se você usou todos os 5 (iOS) ou 7 (Android) downloads gratuitos, você pode receber 3 downloads extras ao *assinar a lista de e-mails*. Um banner com a opção de assinatura aparecerá assim que todos os downloads gratuitos forem usados.
+Quando você baixa um mapa fora da sua região gratuita, o OsmAnd oferece duas opções:
+
+- **<Translate android="true" ids="free_region_delete_and_download"/>** — a região do novo mapa passa a ser a sua região gratuita. Os mapas da região anterior são excluídos, enquanto o mapa de visão geral do mundo e os mapas de plugins permanecem no seu dispositivo.
+- **<Translate android="true" ids="get_unlimited_downloads"/>** — abre a compra do [Maps+](../purchases/index.md) com mapas de todas as regiões.
+
+É possível substituir a sua região gratuita, mas o número de substituições pode ser limitado.
 
 
 ## Código de verificação para OsmAnd Cloud não recebido {#verification-code-for-osmand-cloud-not-received}

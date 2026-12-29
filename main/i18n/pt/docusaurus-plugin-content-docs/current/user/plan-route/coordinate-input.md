@@ -36,7 +36,7 @@ Depois de abrir a tela de entrada de coordenadas:
 - &nbsp;Salve seu(s) ponto(s) como uma *[Trilha](../personal/tracks/manage-tracks.md)* usando o *[menu Opções](#options)* ou &#8592; *(Voltar)*.  
 
 :::note
-Os resultados da criação de pontos por coordenadas - uma *[trilha GPX](../personal/tracks/manage-tracks.md)* com pontos de passagem - podem ser encontrados no [menu Meus locais](../personal/myplaces.md) (*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks,map_markers_item"/> pasta*).
+Os resultados da criação de pontos por coordenadas - uma *[trilha GPX](../personal/tracks/manage-tracks.md)* com pontos de passagem - podem ser encontrados no [menu Meus lugares](../personal/myplaces.md) (*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks,map_markers_item"/> pasta*).
 :::
 
 ## Opções {#options}
@@ -103,4 +103,4 @@ Para salvar seus pontos como uma trilha, toque no botão *Voltar* ( &#8592; ) ou
 ![Entrada de coordenadas salvar ponto Android 1](@site/static/img/plan-route/coordinates_input/coordinates_input_save.webp) ![Entrada de coordenadas salvar ponto Android 2](@site/static/img/plan-route/coordinates_input/coordinates_input_my_tracks_list.webp)
 
 No menu pop-up, você pode inserir seu próprio nome de trilha ou salvá-lo por padrão. Toque em <Translate android="true" ids="shared_string_save"/> para salvar os pontos adicionados como uma nova trilha.  
-Você encontrará sua trilha no [menu Meus locais](../personal/myplaces.md) (<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks,map_markers_item"/>).
+Você encontrará sua trilha no [menu Meus lugares](../personal/myplaces.md) (<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_tracks,map_markers_item"/>).

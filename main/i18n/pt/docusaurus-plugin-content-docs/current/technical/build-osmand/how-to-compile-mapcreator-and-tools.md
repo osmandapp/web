@@ -48,8 +48,8 @@ A biblioteca de renderização nativa pode ser usada para testar a renderizaçã
   ```
   cd core-legacy/targets
   ./intel-darwin.sh release # macOs release
-  ./amd64-linux-clang.sh debug # linux debug - padrão
-  cd ....baked # como intel-darwin-intel-darwin-clang-release.baked ou amd64-linux-amd64-clang-release.baked
+  ./amd64-linux-clang.sh debug # linux debug - default
+  cd ....baked # like intel-darwin-intel-darwin-clang-release.baked or amd64-linux-amd64-clang-release.baked
   make -j4
   ```
 5. Os binários estarão disponíveis em core-legacy/binaries/.
@@ -62,7 +62,7 @@ Exemplo:
 - Arquivos ausentes externals/libjpeg-turbo/jconfigint.h.in não existe.
 Se você experimentar que o libjpeg-turbo não pôde compilar
 ```
-targets/.cmake/../../externals/skia/upstream.patched/third_party/externals/libjpeg-turbo/jconfigint.h.in não existe.
+targets/.cmake/../../externals/skia/upstream.patched/third_party/externals/libjpeg-turbo/jconfigint.h.in does not exist.
 ```
 Você pode encontrar os arquivos aqui e colocá-los na pasta especificada
 https://github.com/osmandapp/OsmAnd-core/blob/legacy_core/externals/jpeg/jconfig.h

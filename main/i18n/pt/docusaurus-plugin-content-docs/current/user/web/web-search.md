@@ -1,5 +1,5 @@
 ---
-source-hash: 67e24e2d76639e1ba3e1dbe3fc8cff417ee3ff06770c41d09f400cac219c9cdf
+source-hash: 49218729ce88664e35e76195c919dbc5fc8f3c67e025fbb2cf049843c2190bc8
 sidebar_position: 10
 sidebar_label: Pesquisar
 title: Pesquisar no Website
@@ -64,7 +64,8 @@ O **Menu de contexto do POI** exibe informações principais sobre o lugar selec
 - **Nome e ícone** — mostra o nome do POI e seu ícone.
 - **Distância e direção** — mostra a distância e a direção até o POI.
 - **Localização** — exibe as coordenadas do POI.
-- **Horário de funcionamento** — mostra os horários de funcionamento analisados a partir dos [dados OSM](https://wiki.openstreetmap.org/wiki/Key:opening_hours). O status atual é exibido dinamicamente dependendo do horário atual (por exemplo, *Aberto agora*, *Fechado* ou *Abre às 10:00*), e o cronograma completo é mostrado abaixo.
+- **Horário de funcionamento** — mostra os horários de funcionamento analisados a partir dos [dados OSM](https://wiki.openstreetmap.org/wiki/Key:opening_hours). O status atual e todos os horários são mostrados no horário local do lugar, independentemente do fuso horário do seu navegador. O status é atualizado cada vez que você abre o Menu de contexto do POI (por exemplo, `Open until 19:00`, `Opens at 14:00` ou `Opens tomorrow at 08:30`), e o cronograma completo é mostrado abaixo.
+- **Natal: horário de funcionamento** — mostra o horário de funcionamento de um evento de Natal, como um mercado de Natal, com o período do evento na linha seguinte. Se o horário não puder ser totalmente reconhecido, ele é mostrado como está armazenado no [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:xmas:opening_hours). Esse horário não afeta o status de aberto ou fechado do lugar.
 - **Descrição** — fornece informações adicionais sobre o POI quando disponível (por exemplo, da Wikipedia).
 - **Fotos online** — mostra fotos do Wikimedia relacionadas ao POI quando disponível. Selecione Mostrar tudo para abrir a Galeria de fotos. Selecione uma foto para abri-la na galeria (modo Abrir foto).
 - **Dados do objeto** — informações adicionais do POI, incluindo tags OSM e outros detalhes como contatos, links sociais, links da Wikipedia e Wikivoyage, descrições e inscrições (quando disponíveis).

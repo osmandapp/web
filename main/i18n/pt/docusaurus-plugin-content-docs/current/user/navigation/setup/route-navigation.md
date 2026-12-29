@@ -1,5 +1,5 @@
 ---
-source-hash: a0e664d9019f9bb0ffdaf6b9ff9e93af1d9adfce16dee1876bc0696803ea64e7
+source-hash: 29ca47c0ccbaec7eec527d0e7bf1352685a825a985d82026501a94b92bfb66d2
 sidebar_position: 1
 title: Preparação de Rota
 ---
@@ -477,6 +477,8 @@ Vá para: *<Translate android="true" ids="shared_string_navigation,shared_string
 </Tabs>
 
 Para construir uma rota, todos os **mapas necessários** precisam ser baixados e ter a mesma data de lançamento. No Android, se os mapas necessários tiverem datas de lançamento diferentes, o OsmAnd pode alternar para o roteamento Padrão quando o [Método de cálculo de rota](../routing/car-based-routing.md#route-parameters---car) estiver definido como Automático.
+
+Se uma rota rápida ainda assim for criada a partir desses mapas, ela poderá ficar incompleta e terminar antes do destino. Nesse caso, o OsmAnd para Android mostra uma mensagem com os nomes dos mapas a serem atualizados. Atualize-os em *<Translate android="true" ids="maps_and_resources,download_tab_updates"/>* e, em seguida, crie a rota novamente.
 
 Observe que, em algumas situações, a mensagem de mapas ausentes pode estar oculta no menu de preparação de rota. Se você puxar o menu de navegação para cima, verá as possíveis razões pelas quais sua rota não pôde ser calculada.
 

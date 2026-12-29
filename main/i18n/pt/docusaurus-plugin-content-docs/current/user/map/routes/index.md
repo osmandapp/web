@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title: Rotas
 sidebar_position: 11
 ---
@@ -131,6 +131,35 @@ Você também pode abrir a *aba Trilha* e alternar para a *visualização de Alt
 
 **Nota:** Os dados de elevação são gerados automaticamente e podem diferir ligeiramente dependendo dos dados disponíveis.
 
+### Super-rotas {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Seção de uma super-rota no mapa Android](@site/static/img/map/super_route_map_andr.webp) ![Menu de contexto de super-rota Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Seção de uma super-rota no mapa iOS](@site/static/img/map/super_route_map_ios.webp) ![Menu de contexto de super-rota iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Algumas rotas longas, como a *EuroVelo 11* ou a *Tatranská magistrála*, são super-rotas: elas são compostas por várias rotas separadas. Uma super-rota não tem trilha própria, por isso é aberta como um [menu de contexto do mapa](../../map/map-context-menu.md) comum, em vez de uma visualização de trilha.
+
+No menu de contexto de uma super-rota ou de uma de suas seções, as seguintes linhas conectam as rotas entre si:
+
+- **<Translate android="true" ids="route_members"/>**. As seções que compõem a super-rota. Cada seção mostra a distância até ela a partir do ponto aberto.
+- **<Translate android="true" ids="route_part_of"/>**. A super-rota à qual a rota selecionada pertence.
+- **<Translate android="true" ids="multipoligon_related"/>**. Outras rotas conectadas à rota selecionada.
+
+Toque em uma seção para abri-la como uma trilha, com as mesmas [informações da rota](#route-info-and-elevation) e ações de qualquer outra rota. Se uma seção não tiver trilha nos dados do mapa, o menu de contexto comum dela é aberto.
+
+
 ### Salvar como Trilha {#save-as-a-track}
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -202,6 +231,8 @@ Encontre rotas usando a [função de Pesquisa](../../search/index.md) por nome o
 Para pesquisar, acesse o menu *<Translate android="true" ids="search_button"/>* ou *<Translate android="true" ids="search_button,search_categories"/>* e insira sua atividade.
 
 Navegue até *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* para encontrar as rotas desejadas. Os resultados da pesquisa de rotas exibem o nome da rota, tipo de atividade, comprimento, localização, subida/descida (no Android) e distância até o ponto mais próximo.
+
+Um resultado que mostra o comprimento de uma rota abre essa rota como uma trilha, mesmo quando a rota tem o mesmo nome de uma [super-rota](#super-routes).
 
 ### Filtros de Rotas {#routes-filters}
 

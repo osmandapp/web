@@ -1,5 +1,5 @@
 ---
-source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
+source-hash: 510f93e06d6ab11973aa140ebc913985289cb17222d781b3246763be07d21bf9
 sidebar_position: 4
 title: Configurar Mapa
 ---
@@ -23,7 +23,8 @@ O menu **Configurar mapa** é um item importante no *Menu Principal* do OsmAnd, 
 
 Seção **Mostrar**:  
 
-![Configurar mapa Android](@site/static/img/map/configure_map_show1_new_andr.png)  ![Configurar mapa Android](@site/static/img/map/configure_map_show2_new_andr.png)  
+![Configurar mapa Android](@site/static/img/map/configure_map_show1_new_andr.png)  
+![Configurar mapa Android](@site/static/img/map/configure_map_show2_new_andr.webp)  
 
 Seção **Topografia**:  
 
@@ -99,8 +100,9 @@ O menu **<Translate android="true" ids="configure_map"/>** é dividido em duas c
    - [Transporte](../map/vector-maps.md#transport) - mostra paradas de transporte público.
    - [Trilhas](../map/tracks/index.md) - exibe trilhas importadas, planejadas ou gravadas sobre o mapa.
    - [Imagens de nível de rua](../plugins/mapillary.md#map-layer) - exibe pontos com imagens de nível de rua disponíveis.
+   - [Panoramax](../plugins/panoramax.md#map-layer) - exibe no mapa imagens de nível de rua do Panoramax (somente Android).
    - [Guias de viagem](../plan-route/travel-guides.md) - exibe guias de viagem no mapa.
-   - [Locais populares](../map/popular_places.md) - destaca locais populares com base em artigos da Wikipedia e os exibe no mapa.
+   - [Lugares populares](../map/popular_places.md) - destaca lugares populares com base em artigos da Wikipedia e os exibe no mapa.
    - [Edição OSM](../plugins/osm-editing.md#osm-editing-layer) - exibe edições do OpenStreetMap, notas e camadas auxiliares relacionadas ao mapeamento.
    - [Outras camadas de plug-in](../plugins/index.md#configure-plugin) - muitos plug-ins adicionam suas camadas com informações extras.
 

@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -48,6 +48,8 @@ O *CarPlay* exibe a interface do OsmAnd adaptada à tela do sistema multimídia 
 - [Minha Localização](../widgets/map-buttons.md#my-position-and-zoom). Move a parte visível do mapa para que sua localização atual fique no centro da tela.
 - [Zoom](../widgets/map-buttons.md#my-position-and-zoom). Permite aumentar e diminuir o zoom da parte visível do mapa.
 
+Para manter o mapa fluido e responsivo durante viagens longas, o OsmAnd limita automaticamente a taxa de quadros do mapa no *CarPlay* a 20 FPS (15 FPS em telas de veículos com taxa de atualização de 30 Hz). Isso também se aplica ao [Painel Multifuncional](#multifunction-dashboard).
+
 
 ## Parâmetros de Configuração Necessários {#required-setup-parameters}
 
@@ -77,7 +79,7 @@ Você pode precisar de uma conexão com a Internet para usar o OsmAnd no *CarPla
 6. Uma vez que você tenha completado sua rota, você pode desativar o *CarPlay* desconectando o dispositivo do sistema multimídia do seu veículo.
 
 :::note
-Todas as categorias para seleção de **ponto final da rota**, *[Histórico](#history), [POIs](#poi-categories), [Marcadores](#map-markers), [Pesquisa](#search), [Favoritos](#favorites), e [Rotas](#tracks)* podem conter não mais itens de lista do que o sistema multimídia do seu veículo oferece. Tipicamente, na maioria dos veículos, as listas são dinamicamente limitadas a 12 ou 24 itens. Isso significa que a lista no *CarPlay* pode não estar completa. O número total de itens e o número real de itens exibidos é indicado sob o nome da pasta.
+Todas as categorias para seleção de **ponto final da rota**, *[Histórico](#history), [POIs](#poi-categories), [Marcadores](#map-markers), [Pesquisa](#search), [Favoritos](#favorites), e [Trilhas](#tracks)* podem conter não mais itens de lista do que o sistema multimídia do seu veículo oferece. Tipicamente, na maioria dos veículos, as listas são dinamicamente limitadas a 12 ou 24 itens. Isso significa que a lista no *CarPlay* pode não estar completa. O número total de itens e o número real de itens exibidos é indicado sob o nome da pasta.
 :::  
 
 
@@ -148,13 +150,15 @@ Para construir uma rota para um *POI* no *CarPlay*, siga estes passos:
 
 ### Favoritos {#favorites}
 
-![Tela do CarPlay](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![Tela do CarPlay](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **Favoritos** é um dos recursos do OsmAnd que permite fazer uma espécie de anotações no mapa.
 
 - Ao usar o **CarPlay**, você não pode adicionar ou modificar *Favoritos*, apenas usar os existentes.
 - A lista de [Favoritos](../personal/favorites.md#manage-favorites) pode ser encontrada no aplicativo OsmAnd *Menu → Meus Lugares → Favoritos*.
 - Se você quiser usá-los para navegação, configure tudo o que precisa antes de conectar o dispositivo ao sistema multimídia do seu veículo.  
+
+A lista de *Favoritos* no *CarPlay* começa com o ponto [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal), se ele estiver definido. Toque nele para criar uma rota até sua casa em um único passo. Abaixo dele estão a pasta [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified), a pasta *<Translate ios="true" ids="personal_category_name"/>* e, em seguida, todas as outras pastas em ordem alfabética.
 
 
 ### Marcadores de Mapa {#map-markers}
@@ -166,15 +170,15 @@ Para construir uma rota para um *POI* no *CarPlay*, siga estes passos:
 - Isso é descrito em mais detalhes no artigo [Marcadores](../personal/markers.md).  
 
 
-### Rotas {#tracks}
+### Trilhas {#tracks}
 
 ![Tela do CarPlay](@site/static/img/navigation/auto-car/car-play-tracks(1).png)  
 
-Para construir uma rota para um destino, você pode selecionar uma rota existente disponível no aplicativo OsmAnd. A rota pode ser [baixada](../personal/tracks/manage-tracks.md#import) com antecedência, usada como [gravada](../plugins/trip-recording.md) ou criada em [Planejar uma rota](../plan-route/create-route.md).  
+Para construir uma rota para um destino, você pode selecionar uma trilha existente disponível no aplicativo OsmAnd. A trilha pode ser [baixada](../personal/tracks/manage-tracks.md#import) com antecedência, usada como [gravada](../plugins/trip-recording.md) ou criada em [Planejar uma rota](../plan-route/create-route.md).  
 
-Na lista de rotas em *Menu → Meus Lugares → [Rotas](../personal/tracks/manage-tracks.md)*, selecione a desejada antes de conectar ao sistema multimídia do veículo, e a rota será construída até o início da rota ou exibirá a direção atual ao longo da rota.  
+Na lista de trilhas em *Menu → Meus Lugares → [Trilhas](../personal/tracks/manage-tracks.md)*, selecione a desejada antes de conectar ao sistema multimídia do veículo, e a rota será construída até o início da trilha ou exibirá a direção atual ao longo da trilha.  
 
-As rotas também podem ser selecionadas diretamente na tela do veículo no *CarPlay*. Elas são organizadas em pastas que você criou, e para acesso fácil e rápido às rotas abertas recentemente, há uma pasta especial [Última modificação](#folder-last-modified).
+As trilhas também podem ser selecionadas diretamente na tela do veículo no *CarPlay*. Elas são organizadas em pastas que você criou, e para acesso fácil e rápido às trilhas abertas recentemente, há uma pasta especial [Última modificação](#folder-last-modified).
 
 
 ### Pesquisar {#search}
@@ -206,7 +210,7 @@ O recurso de pesquisa do CarPlay prioriza ruas e números de edifícios ao **pes
 
 ![Tela do CarPlay](@site/static/img/navigation/auto-car/car_play_last_modified.png)
 
-As categorias *Favoritos* e *Rotas* possuem uma pasta especial **Última Modificação**. Como a lista nessas categorias pode ser muito grande, pois contém todos os seus favoritos ou rotas existentes, esta pasta é necessária para acesso fácil e rápido aos seus destinos mais recentes.
+As categorias *Favoritos* e *Trilhas* possuem uma pasta especial **Última Modificação**. Como a lista nessas categorias pode ser muito grande, pois contém todos os seus favoritos ou trilhas existentes, esta pasta é necessária para acesso fácil e rápido aos seus destinos mais recentes.
 
 
 ## Recursos Adicionais {#additional-features}

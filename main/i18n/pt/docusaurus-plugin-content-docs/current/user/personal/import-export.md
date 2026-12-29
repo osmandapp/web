@@ -44,7 +44,7 @@ A *Importação* e *Exportação* permitem salvar dados de **arquivos** `.osf` g
 
 Vá para: *<Translate android="true" ids="shared_string_menu,shared_string_settings,import_export,export_to_file"/>*  
 
-![Ações de Perfis Exportar Android](@site/static/img/personal/profiles/profile_actions_export_1_andr.png) ![Backup local Android](@site/static/img/personal/profiles/profile_actions_export_2_andr.png)  
+![Ações de Perfis Exportar Android](@site/static/img/personal/profiles/profile_actions_export_1_andr.png) ![Backup local no Android](@site/static/img/personal/profiles/profile_actions_export_2_andr.png)  
 
 </TabItem>
 

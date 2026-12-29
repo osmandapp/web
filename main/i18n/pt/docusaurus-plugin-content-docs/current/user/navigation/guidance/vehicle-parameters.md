@@ -1,5 +1,5 @@
 ---
-source-hash: 54463b26bbd3157bf65aa4c615c7c5d58ded9f5e2adbff7977057bafa3b8a30c
+source-hash: a69cc08b99dc5935c08ddf5bd346ccab023569d739e32c7b3c65e03f28947187
 sidebar_position: 4
 title: Parâmetros do veículo
 ---
@@ -227,8 +227,8 @@ A *Faixa de velocidade* não está disponível para perfis com roteamento em lin
 
 As configurações de *Horário estimado de chegada* definem como o OsmAnd calcula o horário de chegada durante a navegação.
 
-- **Adaptar à minha velocidade** — desativado por padrão. Quando a configuração está desativada, o horário de chegada vem da velocidade esperada em cada estrada da rota. Quando está ativada, o OsmAnd divide a distância restante pela sua velocidade média durante o *Intervalo* selecionado. Apenas o movimento durante a navegação é contado, as paradas são ignoradas. Logo após o início da navegação, o horário de chegada combina a estimativa da rota com a sua velocidade média até que você esteja se movendo durante todo o *Intervalo*.
-- **Intervalo** — o período durante o qual sua velocidade média é medida, de 15 segundos a 60 minutos. O valor padrão é 15 minutos. A configuração fica disponível quando *Adaptar à minha velocidade* está ativada.
+- **Ajustar à minha velocidade** — desativado por padrão. Quando a configuração está desativada, o horário de chegada vem da velocidade esperada em cada estrada da rota. Quando está ativada, o OsmAnd divide a distância restante pela sua velocidade média durante o *Intervalo* selecionado. Apenas o movimento durante a navegação é contado, as paradas são ignoradas. Logo após o início da navegação, o horário de chegada combina a estimativa da rota com a sua velocidade média até que você esteja se movendo durante todo o *Intervalo* ou por 15 minutos, o que for menor.
+- **Intervalo** — o período durante o qual sua velocidade média é medida, de 15 segundos a 60 minutos. O valor padrão é 15 minutos. A configuração fica disponível quando *Ajustar à minha velocidade* está ativada.
 
 O horário de chegada adaptado é mostrado nos widgets [*Tempo até o destino*](../../widgets/nav-widgets.md#time-to-destination) e [*Tempo até o intermediário*](../../widgets/nav-widgets.md#time-to-intermediate), na notificação de navegação e no [Android Auto](../auto-car.md). O tempo até a próxima curva e os avisos de voz não são afetados.
 

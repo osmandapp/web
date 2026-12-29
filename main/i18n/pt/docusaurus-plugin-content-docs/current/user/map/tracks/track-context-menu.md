@@ -19,7 +19,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Visão Geral {#overview}
 
-O *menu de contexto da trilha* fornece informações sobre a *[Trilha](../../personal/tracks/index.md)* em formato de texto e [gráfico](#altitude--speed-graphs). Ele permite adicionar informações, fazer alterações, editar e realizar várias outras ações com a trilha. Você pode acessar o *menu de contexto da trilha* simplesmente tocando na trilha desejada no mapa ou usando o menu *[Meus locais](../../personal/myplaces.md)* (*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*). Pode ser necessário abrir a pasta da trilha e selecionar a trilha desejada tocando nela.  
+O *menu de contexto da trilha* fornece informações sobre a *[Trilha](../../personal/tracks/index.md)* em formato de texto e [gráfico](#altitude--speed-graphs). Ele permite adicionar informações, fazer alterações, editar e realizar várias outras ações com a trilha. Você pode acessar o *menu de contexto da trilha* simplesmente tocando na trilha desejada no mapa ou usando o menu *[Meus lugares](../../personal/myplaces.md)* (*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*). Pode ser necessário abrir a pasta da trilha e selecionar a trilha desejada tocando nela.  
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -247,7 +247,7 @@ O recurso *Atividade* no OsmAnd permite que você marque trilhas GPX gravadas co
 
 - [Tags de atividade para trilhas GPX](#description-and-info). [Trilhas gravadas](../../plugins/trip-recording.md#recording-settings) e trilhas salvas via [Planejar uma rota](../../plan-route/create-route.md) recebem automaticamente um tipo de atividade com base no perfil usado para criá-las. Isso ajuda a categorizá-las e filtrá-las posteriormente. Você pode alterar a atividade manualmente, se necessário.
 - [Filtro de atividade](../../personal/tracks/smart-folder.md#search-filter). Você pode filtrar as trilhas GPX gravadas por atividade, o que permite focar na localização de tipos específicos de gravações, como todas as trilhas de ciclismo ou caminhada.
-- [Gerenciar tipos de atividade](../../personal/tracks/manage-tracks.md#selection-mode). Você pode alterar o tipo de atividade para pastas ou trilhas selecionadas usando o modo de seleção na aba Trilhas do menu Meus Locais.
+- [Gerenciar tipos de atividade](../../personal/tracks/manage-tracks.md#selection-mode). Você pode alterar o tipo de atividade para pastas ou trilhas selecionadas usando o modo de seleção na aba Trilhas do menu Meus Lugares.
 - **Lista de atividades**. As categorias e grupos de atividades são definidos nos recursos do OsmAnd. Para desenvolvedores e colaboradores, a lista de atividades é mantida em um formato estruturado em [activities.json](https://github.com/osmandapp/OsmAnd-resources/blob/master/poi/activities.json), que detalha os grupos e tipos de atividades disponíveis.
 
 
@@ -429,7 +429,7 @@ Nesta aba *Pontos*:
 
 ### Adicionar Waypoint a uma Trilha {#add-waypoint-to-a-track}
 
-Waypoints podem ser adicionados à trilha atualmente gravada ou a qualquer trilha da [*Meus Locais → Lista de trilhas*](../../personal/tracks/manage-tracks.md):
+Waypoints podem ser adicionados à trilha atualmente gravada ou a qualquer trilha da [*Meus Lugares → Lista de trilhas*](../../personal/tracks/manage-tracks.md):
 
 - Use o [menu de contexto do mapa](../../map/map-context-menu.md#-add--edit-track-waypoint).
   - Waypoints são exibidos automaticamente se a trilha selecionada estiver ativada no mapa.

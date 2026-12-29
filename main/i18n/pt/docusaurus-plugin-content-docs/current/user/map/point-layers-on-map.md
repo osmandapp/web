@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  Pontos no Mapa
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Visão Geral {#overview}
 
-O mapa pode exibir pontos como [Favoritos](#favorites), [Pontos de Interesse](#points-of-interest-pois), [Marcadores](#markers), [Wikipedia](#-wikipedia), [Resultados da pesquisa](#search-results-poi), [Notas de áudio e vídeo](#-audio--video-points-android) e [Edição OSM](#-osm-edit-points).
+O mapa pode exibir pontos como [Favoritos](#favorites), [Pontos de Interesse](#points-of-interest-pois), [Marcadores](#markers), [Wikipedia](#-wikipedia), [Resultados da pesquisa](#search-results-poi), [Notas de mídia](#-media-points-android) e [Edição OSM](#-osm-edit-points).
 
 
 ## Favoritos {#favorites}
@@ -43,7 +43,7 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_st
 [Favoritos](../personal/favorites.md) são pontos especiais marcados pelos usuários. Por padrão, eles aparecem como estrelas amarelas no mapa, embora possam ser personalizados com qualquer cor, forma e ícone. Eles se tornam visíveis no mapa a partir do nível de zoom 6.
 
 :::info
-Na versão Android do OsmAnd, você pode exibir apenas alguns favoritos de grupo no mapa e durante a pesquisa. Vá para *Menu → Meus Locais → Favoritos*, toque em &#8942; e escolha *Mostrar no mapa* ou não.
+Na versão Android do OsmAnd, você pode exibir apenas alguns favoritos de grupo no mapa e durante a pesquisa. Vá para *Menu → Meus Lugares → Favoritos*, toque em &#8942; e escolha *Mostrar no mapa* ou não.
 :::
 
 
@@ -108,6 +108,8 @@ Informações detalhadas sobre um ponto de interesse podem ser encontradas no [M
 Você pode selecionar um ou muitos dos tipos de POI padrão do OsmAnd, ou criar seu próprio [filtro de POI](../search/search-poi.md) e selecioná-lo para exibir POIs no mapa.
 
 **Android**. Toque no botão inferior esquerdo para alternar entre a seleção de um ou mais pontos de interesse.
+
+**iOS**. Toque em uma categoria para exibi-la no mapa. Você pode selecionar várias categorias, e elas são movidas para o grupo *<Translate ios="true" ids="shared_string_visible_on_map"/>* no topo da lista. Toque novamente em uma categoria selecionada para ocultá-la, ou toque em *<Translate ios="true" ids="shared_string_clear_all"/>* para ocultar todas. Para encontrar um tipo de POI, digite o nome dele no campo de pesquisa.
 
 
 ### POI do Estilo do Mapa {#map-style-poi}
@@ -212,6 +214,12 @@ Vá para: *<Translate ios="true" ids="shared_string_menu,configure_map,street_le
 
 Requer o [plugin Mapillary](../plugins/mapillary.md).
 
+No Android, as imagens de nível de rua do [Panoramax](../plugins/panoramax.md) são exibidas como linhas roxas e pontos de foto. Você pode [filtrar](../plugins/panoramax.md#data-filtering) as fotos por colaborador, data ou tipo. Para abrir uma foto, toque em um ponto de foto.
+
+Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+Requer o [plugin Panoramax](../plugins/panoramax.md).
+
 
 ## * Ponto de Estacionamento {#-parking-point}
 
@@ -249,13 +257,13 @@ O OsmAnd possui pontos de interesse especiais marcados com um logotipo "W" e vin
 [Leia mais](../plugins/wikipedia.md) sobre como baixar e usar o recurso Wikipedia no OsmAnd.
 
 
-## * Pontos de Áudio / Vídeo (Android) {#-audio--video-points-android}
+## * Pontos de Mídia (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![POI AV](@site/static/img/map/av_poi.png)
 
@@ -263,9 +271,9 @@ Vá para: *<Translate android="true" ids="shared_string_menu,configure_map,layer
 
 </Tabs>
 
-Notas de Áudio / Vídeo são pontos com dados de áudio, foto e vídeo no mapa criados pelos usuários.  
+Pontos de mídia são notas de áudio, vídeo e foto criadas pelos usuários e exibidas no mapa.  
 
-Requer o [plugin Notas de Áudio / Vídeo](../plugins/audio-video-notes.md).
+Requer o [plugin Mídia](../plugins/audio-video-notes.md).
 
 
 ## * Pontos de Edição OSM {#-osm-edit-points}
@@ -332,7 +340,7 @@ Waypoints, POIs, pontos favoritos e notas de áudio/vídeo referem-se ao conceit
 
 [Pontos favoritos](#favorites) são lugares que os usuários consideram particularmente importantes ou interessantes e salvam em sua lista de lugares favoritos. Os lugares podem incluir qualquer local que você possa querer encontrar e retornar mais tarde.
 
-[Notas de áudio/vídeo](#-audio--video-points-android). No formato GPX, você pode salvar gravações de áudio e vídeo como waypoints. Isso permite associar arquivos de mídia a locais específicos no mapa ou rota.  
+[Notas de mídia](#-media-points-android). No formato GPX, você pode salvar gravações de áudio e vídeo como waypoints. Isso permite associar arquivos de mídia a locais específicos no mapa ou rota.  
 
 Todos esses tipos de pontos podem ser salvos no formato GPX para fornecer informações de localização e ajudar na navegação e planejamento de rotas. Eles servem a propósitos diferentes, mas a ideia geral é armazenar e transmitir informações geográficas para que você possa usá-las em suas tarefas de navegação.
 

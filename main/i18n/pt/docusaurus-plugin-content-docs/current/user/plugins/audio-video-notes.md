@@ -1,7 +1,7 @@
 ---
-source-hash: 2c0a6908a74d63cbb4449e258729df822d9ac3927942ad52a8271ce7c951c29c
-sidebar_position: 4
-title: Notas de Áudio / Vídeo
+source-hash: 18ab7cd88e1b301db254b1847eff3a240a537517c7ce80a1a3b0c3940f2efdf4
+sidebar_position: 7
+title: Mídia
 ---
 
 import Tabs from '@theme/Tabs';
@@ -18,11 +18,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Visão Geral {#overview}
 
-Suas gravações de áudio e vídeo podem ser úteis no futuro, como lembranças de onde você esteve. Elas estão disponíveis no menu [Meus Locais](../personal/myplaces.md) e são visíveis quando o plugin Notas de Áudio/Vídeo está ativado.
+Suas gravações de áudio e vídeo podem ser úteis no futuro, como lembranças de onde você esteve. Elas estão disponíveis no menu [Meus Lugares](../personal/myplaces.md) e são visíveis quando o plugin Mídia está ativado.
 
-O plugin Notas de Áudio/Vídeo estende a funcionalidade do OsmAnd, permitindo que você crie suas próprias notas em vários formatos, como fotos, vídeo ou áudio, e as associe à sua localização geográfica ou localização atual. Você pode fazer gravações apenas quando o plugin estiver ativado, usando o [widget Notas de Áudio/Vídeo](../widgets/info-widgets.md#audiovideo-notes-widget) e/ou o [menu de contexto do mapa](../map/map-context-menu.md#-audiovideo-note). Os dados recebidos são salvos automaticamente em [Meus Locais](../personal/myplaces.md), de onde podem ser convenientemente gerenciados e compartilhados.  
+O plugin Mídia estende a funcionalidade do OsmAnd, permitindo que você crie suas próprias notas em vários formatos, como fotos, vídeo ou áudio, e as associe à sua localização geográfica ou localização atual. Você pode fazer gravações apenas quando o plugin estiver ativado, usando o [widget Notas de Áudio/Vídeo](../widgets/info-widgets.md#audiovideo-notes-widget) e/ou o [menu de contexto do mapa](../map/map-context-menu.md#-audiovideo-note). Os dados recebidos são salvos automaticamente na [aba Mídia](../personal/myplaces.md#media) de Meus Lugares, de onde podem ser convenientemente gerenciados e compartilhados.  
 
-Todas as notas de áudio e vídeo criadas compõem a camada de Gravação. Quando ativada no mapa, ela altera a visualização dos dados gravados e há mais configurações para gerenciar as gravações. Na camada de Gravação, as notas de áudio e vídeo são colocadas como POIs no mapa, criando assim uma narrativa do usuário visível apenas para o proprietário do dispositivo.
+Todas as notas de áudio e vídeo criadas compõem a camada Mídia. Quando ativada no mapa, ela altera a visualização dos dados gravados e há mais configurações para gerenciar as gravações. Na camada Mídia, as notas de áudio e vídeo são colocadas como POIs no mapa, criando assim uma narrativa do usuário visível apenas para o proprietário do dispositivo.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -37,9 +37,9 @@ Todas as notas de áudio e vídeo criadas compõem a camada de Gravação. Quand
 
 ## Parâmetros de Configuração Necessários {#required-setup-parameters}
 
-As notas de áudio/vídeo são fornecidas com o plugin Notas de áudio/vídeo e exigem a seguinte configuração:
+As notas de áudio/vídeo são fornecidas com o plugin Mídia e exigem a seguinte configuração:
 
-1. Ative o [plugin Notas de áudio/vídeo](../plugins/index.md#enable--disable) na seção Plugins do *Menu Principal*.  
+1. Ative o [plugin Mídia](../plugins/index.md#enable--disable) na seção Plugins do *Menu Principal*. 
 2. Adicione um [widget](../widgets/info-widgets.md#audiovideo-notes-widget) à tela do mapa para o uso mais conveniente.
 3. Personalize as [configurações de gravação](#plugin-settings) para cada perfil, se necessário.  
 
@@ -50,9 +50,9 @@ As notas de áudio/vídeo são fornecidas com o plugin Notas de áudio/vídeo e 
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,plugins_menu_group,audionotes_plugin_name,shared_string_settings"/>*  
+*<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_media,shared_string_settings"/>* 
 
-![Configurações do plugin de áudio e vídeo Foto Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.png)
+![Configurações do plugin de áudio e vídeo Foto Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.webp)
 
 </TabItem>
 
@@ -73,9 +73,9 @@ Para cada perfil, você pode configurar as *opções de gravação de áudio e v
 | **<Translate android="true" ids="multimedia_rec_split_title"/>** | Se ativado, as gravações de vídeo antigas serão automaticamente reescritas e substituídas por novas gravações de vídeo se o tamanho do armazenamento atingir o limite de tamanho.  |
 | **<Translate android="true" ids="rec_split_clip_length"/>** | Isso determina o limite de tempo superior para clipes de vídeo gravados. Existem opções com um intervalo de 1 minuto a 30 minutos.|
 | **<Translate android="true" ids="rec_split_storage_size"/>** | Isso estabelece o tamanho do armazenamento destinado a vídeos gravados. Existem opções com um intervalo de 1024 MB a 62 GB. Um intervalo específico de opções, e a opção padrão, é determinado pelos parâmetros de um dispositivo específico. Uma mensagem do sistema o lembrará de que o tamanho do armazenamento está atingindo o limite estabelecido. |
-| **<Translate android="true" ids="notes"/>** | Esta opção o redireciona para as [Notas de áudio/vídeo em Meus Locais](../personal/myplaces.md) - armazenamento central de todas as notas de áudio/vídeo já feitas no aplicativo. |
-| **<Translate android="true" ids="reset_plugin_to_default"/>** | Você pode estabelecer os valores padrão para todas as configurações de notas A/V.  |
-| **<Translate android="true" ids="copy_from_other_profile"/>** | Abre uma caixa de diálogo para selecionar um perfil para copiar a configuração de gravação de notas de áudio/vídeo e estabelecê-la para o perfil atual. |
+| **<Translate android="true" ids="shared_string_media"/>** | Abre a [aba Mídia](../personal/myplaces.md#media) em Meus Lugares, o armazenamento central de todas as fotos, vídeos e notas de áudio no aplicativo. |
+| **<Translate android="true" ids="reset_plugin_to_default"/>** | Você pode estabelecer os valores padrão para todas as configurações do plugin Mídia.  |
+| **<Translate android="true" ids="copy_from_other_profile"/>** | Abre uma caixa de diálogo para selecionar um perfil para copiar as configurações do plugin Mídia e estabelecê-las para o perfil atual. |
 
 
 ## Criar uma Única Nota {#create-a-single-note}
@@ -148,7 +148,7 @@ Para *notas de áudio e vídeo*, o gravador de áudio ou vídeo é exibido, resp
 É possível parar a gravação com um toque no widget <Translate android="true" ids="map_widget_av_notes"/>, independentemente de o Menu de Contexto ou o widget terem iniciado a gravação. Para *uma nota de foto*, a funcionalidade da câmera aparece, e você pode tirar uma foto, visualizar o resultado, aceitar e salvá-la, ou tirar uma nova foto.
 
 :::info Nota
-Automaticamente, todos os registros de foto, áudio e vídeo são salvos em: <Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/> guia. Cada nota também é salva como favorito na pasta **media**. Consulte [Notas A/V como Favoritos](#av-notes-as-favorites).
+Automaticamente, todos os registros de foto, áudio e vídeo são salvos em: <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/> guia. Cada nota também é salva como favorito na pasta **media**. Consulte [Notas como Favoritos](#notes-as-favorites).
 :::
 
 
@@ -156,30 +156,30 @@ Automaticamente, todos os registros de foto, áudio e vídeo são salvos em: <Tr
 
 Você pode gerenciar suas informações, pensamentos, ideias, etc. vinculados a um local geográfico, da seguinte forma:
 
-- Visualizar todas as notas como uma lista em [Meus Locais](../personal/myplaces.md).
+- Visualizar todas as notas como uma lista em [Meus Lugares](../personal/myplaces.md).
 - Mostrar a nota específica no mapa.
-- Renomear uma nota em Meus Locais.
+- Renomear uma nota em Meus Lugares.
 - Mostrar todas as notas [no mapa](../map/configure-map-menu.md#map-data-layers).
 - Reproduzir a nota.
 - Criar pontos de passagem em uma [trilha](../plugins/trip-recording.md#new-track-recording).
 - Exportar para [JOSM](https://josm.openstreetmap.de/).
 
 
-### Visualizar em Meus Locais {#view-in-my-places}
+### Visualizar em Meus Lugares {#view-in-my-places}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Menu Meus Locais do plugin de áudio e vídeo](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu.png)
+![Menu Meus Lugares do plugin de áudio e vídeo](@site/static/img/personal/my_places_media_android.webp)
 
 </TabItem>
 
 </Tabs>
 
-[Meus Locais](../personal/myplaces.md) é um repositório central para todas as suas notas. Ele permite que você visualize todas as suas notas em uma lista ordenada, exiba uma nota específica em um mapa e gerencie toda a sua lista de notas.
+[Meus Lugares](../personal/myplaces.md) é um repositório central para todas as suas notas. A aba Mídia permite que você visualize todas as suas notas em uma lista ordenada ou em grade, exiba uma nota específica em um mapa e gerencie toda a sua lista de notas. Para uma descrição completa da aba, consulte [Meus Lugares](../personal/myplaces.md#media).
 
 
 ### Mostrar no Mapa {#show-on-the-map}
@@ -188,13 +188,13 @@ Você pode gerenciar suas informações, pensamentos, ideias, etc. vinculados a 
 
 <TabItem value="android" label="Android">
 
-![Menu de contexto do plugin de áudio e vídeo Meus Locais](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_context.png)
+![Menu de contexto do plugin de áudio e vídeo Meus Lugares](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_context.png)
 
 </TabItem>
 
 </Tabs>
 
-Para mostrar uma nota específica no mapa, use a lista de notas em Meus Locais, encontre a necessária e toque nela. Como resultado, o mapa aparece, destaca a localização da nota e abre o Menu de Contexto. É possível trabalhar com a nota selecionando as opções no menu de contexto.
+Para mostrar uma nota específica no mapa, encontre-a na aba Mídia de Meus Lugares, toque em **⋮** ao lado dela e selecione **<Translate android="true" ids="shared_string_show_on_map"/>**. Como resultado, o mapa aparece, destaca a localização da nota e abre o Menu de Contexto. É possível trabalhar com a nota selecionando as opções no menu de contexto.
 
 
 ### Reproduzir {#play}
@@ -203,17 +203,16 @@ Para mostrar uma nota específica no mapa, use a lista de notas em Meus Locais, 
 
 <TabItem value="android" label="Android">
 
-![Plugin de áudio e vídeo Menu de contexto](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png)  
-![Plugin de áudio e vídeo Ações do menu Meus Locais](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Plugin de áudio e vídeo Menu de contexto](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png) ![Plugin de áudio e vídeo Ações do menu Meus Lugares](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Para reproduzir uma nota, use a opção respectiva no [Menu de Contexto](../map/map-context-menu#overview) aberto para a nota:
+Para reproduzir uma nota, use uma das seguintes opções:
 
-- no mapa;
-- em Meus Locais.
+- a opção **<Translate android="true" ids="recording_context_menu_play"/>** no [Menu de Contexto](../map/map-context-menu#overview) da nota no mapa;
+- toque na nota na aba Mídia de Meus Lugares. Ela é aberta em um visualizador de tela cheia e começa a ser reproduzida.
 
 A seção [Detalhes](../map/map-context-menu#details) fornece mais dados sobre as notas, como latitude e longitude, data e hora da nota e fotos.
 
@@ -224,19 +223,21 @@ A seção [Detalhes](../map/map-context-menu#details) fornece mais dados sobre a
 
 <TabItem value="android" label="Android">
 
-![Plugin de áudio e vídeo Ações do menu Meus Locais](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Plugin de áudio e vídeo Ações do menu Meus Lugares](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Para gerenciar uma nota em Meus Locais, toque nos três pontos verticais da nota na lista, e as opções disponíveis aparecerão, da seguinte forma:
+Para gerenciar uma nota na aba Mídia de Meus Lugares, toque em **⋮** ao lado da nota na lista, e as opções disponíveis aparecerão, da seguinte forma:
 
-- **<Translate android="true" ids="recording_context_menu_play"/>** / **<Translate android="true" ids="watch"/>**. Abrir e visualizar o vídeo selecionado ou reproduzir a nota de áudio.
+- **<Translate android="true" ids="shared_string_view"/>**. Abre a nota em um visualizador de tela cheia. O áudio começa a ser reproduzido.
 - **<Translate android="true" ids="shared_string_share"/>**. Compartilhe facilmente a nota selecionada com outras pessoas por meio de várias plataformas.
 - **<Translate android="true" ids="shared_string_show_on_map"/>**. Mostra a localização exata e o Menu de Contexto da nota no mapa.
-- **<Translate android="true" ids="shared_string_rename"/>**. Altere o nome da nota para facilitar a identificação.
-- **<Translate android="true" ids="shared_string_delete"/>**. Remove notas permanentemente do aplicativo.
+- **<Translate android="true" ids="shared_string_rename"/>**. Altere o nome da nota para facilitar a identificação. O novo nome é adicionado antes da parte gerada do nome do arquivo, de modo que a nota mantém sua data, hora e localização.
+- **<Translate android="true" ids="shared_string_delete"/>**. Remove notas permanentemente do dispositivo.
+
+Para todas as opções do menu, consulte [Meus Lugares](../personal/myplaces.md#media).
 
 
 ## Widget de Gravação {#recording-widget}
@@ -245,7 +246,7 @@ Para gerenciar uma nota em Meus Locais, toque nos três pontos verticais da nota
 
 <TabItem value="android" label="Android">
 
-![O widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![O widget](@site/static/img/plugins/audio-video-notes/widget.png) 
+![O widget](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![O widget](@site/static/img/plugins/audio-video-notes/widget.webp) 
 
 </TabItem>
 
@@ -286,39 +287,19 @@ Quando uma gravação é parada por meio de um dispositivo de entrada externo, o
 
 ## Gerenciar Múltiplas Notas {#manage-multiple-notes}
 
-### Gerenciar em Meus Locais {#manage-in-my-places}
+### Gerenciar em Meus Lugares {#manage-in-my-places}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Plugin de áudio e vídeo Menu Meus Locais Três ações](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.png)
+![Plugin de áudio e vídeo Menu Meus Lugares Três ações](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-As opções na barra inferior podem ser usadas para gerenciar a lista de notas no menu [Meus Locais](../personal/myplaces.md#audiovideo-notes).
-
-
-### Compartilhar com Pontos de Passagem GPX {#share-with-gpx-waypoints}
-
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
-
-![Compartilhar](@site/static/img/plugins/audio-video-notes/my_places_a-v_share_gpx.png)
-
-</TabItem>
-
-</Tabs>
-
-Você pode compartilhar todas as Notas, incluindo [GPX](../plugins/audio-video-notes.md#waypoints-created-from-notes) que possui notas selecionadas como pontos de passagem na tela [Meus Locais](../personal/myplaces.md#audiovideo-notes), clicando no botão de menu inferior de compartilhamento. Uma caixa de seleção aparecerá ao lado de cada nota para selecionar notas específicas. Existem duas caixas de seleção acima das notas: *Notas A/V por data* para selecionar todas as notas e a caixa de seleção *Locais*. A caixa de seleção *Locais* permite adicionar um arquivo GPX separado com coordenadas e dados.  
-
-Cada nota contém a hora em que foi criada, a quantidade de dados e, se for um registro, a hora da gravação e os dados de localização, você pode adicionar dados GPX.  
-Formatos de arquivo suportados: áudio - **3gp**, vídeo - **mp4**, foto -**jpg**.
+Para gerenciar várias notas de uma vez na aba Mídia de [Meus Lugares](../personal/myplaces.md#media), toque e segure uma nota para entrar no modo de seleção. Selecione as notas ou toque em **<Translate android="true" ids="shared_string_select_all"/>**, depois toque em **⋮** e escolha **<Translate android="true" ids="shared_string_share"/>** ou **<Translate android="true" ids="shared_string_delete"/>**.
 
 
 ### Mostrar Tudo no Mapa {#show-all-on-the-map}
@@ -327,9 +308,9 @@ Formatos de arquivo suportados: áudio - **3gp**, vídeo - **mp4**, foto -**jpg*
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+*<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
-![Mostrar notas no mapa](@site/static/img/plugins/audio-video-notes/recording_layer.png)
+![Mostrar notas no mapa](@site/static/img/plugins/audio-video-notes/media_layer.webp)
 
 </TabItem>
 
@@ -337,14 +318,14 @@ Formatos de arquivo suportados: áudio - **3gp**, vídeo - **mp4**, foto -**jpg*
 
 As notas exibidas no mapa podem contar sua história, onde você avistou sinais, qual porta precisava abrir, onde fica a saída, o caminho ideal e muito mais. Você pode mostrar as notas [uma de cada vez](#show-on-the-map) ou todas de uma vez.
 
-Use a camada de mapa [Gravação](../map/point-layers-on-map#-audio--video-points-android) para mostrar ou ocultar todas as notas. Se você ativá-la no menu [Configurar mapa](../map/configure-map-menu), a camada de Gravação mostrará todas as notas no mapa.
+Use a camada de mapa [Mídia](../map/point-layers-on-map#-media-points-android) para mostrar ou ocultar todas as notas. Se você ativá-la no menu [Configurar mapa](../map/configure-map-menu), a camada Mídia mostrará todas as notas no mapa.
 
-![Nenhuma nota no mapa](@site/static/img/plugins/audio-video-notes/no_notes_on_map.png) ![Notas no mapa](@site/static/img/plugins/audio-video-notes/notes_on_map.png)
+![Nenhuma nota no mapa](@site/static/img/plugins/audio-video-notes/no_notes_on_map.webp) ![Notas no mapa](@site/static/img/plugins/audio-video-notes/notes_on_map.webp)
 
 
-## Notas A/V como Favoritos {#av-notes-as-favorites}
+## Notas como Favoritos {#notes-as-favorites}
 
-Notas de áudio, vídeo e foto estão vinculadas aos Favoritos. Cada nota tem um ponto favorito correspondente na pasta **media** em *Meus Lugares → Favoritos*, posicionado no local da nota e nomeado de acordo com o tipo da nota e a hora de criação, por exemplo *Photo Oct 1, 2026 09:45*. O arquivo da nota é anexado a esse favorito e aparece em seu [cartão Mídia](../personal/favorites.md#media). A própria nota também continua disponível na guia *Notas A/V*.
+Notas de áudio, vídeo e foto estão vinculadas aos Favoritos. Cada nota tem um ponto favorito correspondente na pasta **media** em *Meus Lugares → Favoritos*, posicionado no local da nota e nomeado de acordo com o tipo da nota e a hora de criação, por exemplo *Photo Oct 1, 2026 09:45*. O arquivo da nota é anexado a esse favorito e aparece em seu [cartão Mídia](../personal/favorites.md#media). A própria nota também continua disponível na aba [Mídia](../personal/myplaces.md#media).
 
 - Quando o OsmAnd é atualizado para a versão 5.4 a partir de uma versão anterior, um favorito é criado automaticamente para cada nota existente.
 - As novas notas gravadas com o widget ou com o menu de contexto do mapa são adicionadas automaticamente à pasta **media**.
@@ -356,8 +337,7 @@ Notas de áudio, vídeo e foto estão vinculadas aos Favoritos. Cada nota tem um
 
 <TabItem value="android" label="Android">
 
-![Notas e pontos de passagem no mapa](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png)  
-![Pontos de passagem na trilha](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
+![Notas e pontos de passagem no mapa](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png) ![Pontos de passagem na trilha](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
 
 </TabItem>
 
@@ -404,18 +384,18 @@ Você pode especificar nomes para cada ponto de passagem criado manualmente.
 
 - Um ponto de passagem está disponível para visualização como um ponto de passagem no mapa e na lista de [pontos de passagem de uma trilha específica](../map/tracks/track-context-menu.md#points--waypoints). A exclusão do ponto de passagem não exclui a nota de áudio/vídeo/foto respectiva.
 
-- Uma nota de áudio, vídeo ou foto está disponível para visualização no mapa e na lista de notas A/V em [Meus Locais](../plugins/audio-video-notes#view-in-my-places). A exclusão da nota de áudio, vídeo ou foto não exclui o ponto de passagem respectivo.
+- Uma nota de áudio, vídeo ou foto está disponível para visualização no mapa e na [aba Mídia](../personal/myplaces.md#media) em Meus Lugares. A exclusão da nota de áudio, vídeo ou foto não exclui o ponto de passagem respectivo.
 
 - No mapa, um ponto de passagem e uma nota de áudio, vídeo ou foto podem ou não estar visíveis no mapa. Isso é determinado pela camada que está atualmente ativada para o perfil.
 
-- Quando nem a camada de Trilhas nem a de Gravação estão ativadas, ambos os pontos de passagem e as notas podem ser mostrados tocando neles em Meus Locais. Neste caso, o mapa mostra as localizações da nota tocada, ou, respectivamente, as localizações de todos os pontos de passagem da trilha tocada.
+- Quando nem a camada de Trilhas nem a camada Mídia estão ativadas, ambos os pontos de passagem e as notas podem ser mostrados tocando neles em Meus Lugares. Neste caso, o mapa mostra as localizações da nota tocada, ou, respectivamente, as localizações de todos os pontos de passagem da trilha tocada.
 
 | Visível | Camada ativada |
 | --- | --- |
 | Apenas pontos de passagem | Camada de trilhas |
-| Pontos de passagem e notas | Camada de trilhas e gravação |
-| Apenas notas | Camada de gravação |
-| Nenhum | Nem a camada de trilhas, nem a de gravação. |
+| Pontos de passagem e notas | Camada de trilhas e Mídia |
+| Apenas notas | Camada Mídia |
+| Nenhum | Nem a camada de trilhas, nem a camada Mídia. |
 
 
 ### Arquivo GPX com Pontos de Passagem {#gpx-file-with-waypoints}
@@ -429,7 +409,7 @@ Se você visualizar o arquivo GPX da trilha adicionada com um ponto de passagem 
 
 ### Detalhes do Nome do Arquivo {#file-name-details}
 
-O plugin <Translate android="true" ids="audionotes_plugin_name"/> nomeia os arquivos de áudio, vídeo e foto usando o padrão `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, por exemplo `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. A parte `location` contém a latitude e a longitude da nota, codificadas de acordo com a especificação do [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
+O plugin <Translate android="true" ids="shared_string_media"/> nomeia os arquivos de áudio, vídeo e foto usando o padrão `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, por exemplo `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. A parte `location` contém a latitude e a longitude da nota, codificadas de acordo com a especificação do [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
 
 
 ### Exportar para JOSM {#export-to-josm}

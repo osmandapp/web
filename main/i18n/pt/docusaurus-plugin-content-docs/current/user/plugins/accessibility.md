@@ -1,5 +1,5 @@
 ---
-source-hash: 1e4aec6f72946e16539e16387ad515a3f9a679af93b952962603672526fc606e
+source-hash: 89b0308bdd98cc705da7d02015eb2f5c89e762c0c7d022da2740f234bb12eb33
 sidebar_position: 1
 title: Acessibilidade
 ---
@@ -25,7 +25,7 @@ A acessibilidade melhora a usabilidade para usuários cegos e com deficiência v
 
 ### Como Usar (Android) {#how-to-use-android}
 
-![Accessibility](@site/static/img/plugins/Accessibility/access_turned_off.png)
+![Acessibilidade](@site/static/img/plugins/Accessibility/access_turned_off.png)
 
 ***Ativar o plugin de Acessibilidade:***  
 
@@ -72,8 +72,9 @@ A versão iOS do OsmAnd usa as **ferramentas de acessibilidade integradas** do s
 
 2. **Recursos suportados**:
    - **Suporte a leitor de tela** para interações com o mapa.
+   - **Paletas de cores**. O VoiceOver lê o nome da cor, sua transparência (se a cor for semitransparente) e se a cor está selecionada. A opção *<Translate ios="true" ids="shared_string_duplicate_color"/>* está disponível para qualquer cor como uma ação do VoiceOver. Para cores personalizadas, as opções *<Translate ios="true" ids="shared_string_edit_color"/>* e *<Translate ios="true" ids="shared_string_delete_color"/>* também estão disponíveis.
    - **Gestos personalizáveis** através das configurações do iOS.
-   - Todos os [gestos padrão do OsmAnd](../map/interact-with-map.md#gestos) estão disponíveis.
+   - Todos os [gestos padrão do OsmAnd](../map/interact-with-map.md#gestures) estão disponíveis.
 
 3. **Saiba mais**:
    - Leia sobre os recursos de Acessibilidade Visual do iOS [aqui](https://www.apple.com/accessibility/vision/).
@@ -114,7 +115,7 @@ Quando o Anúncio Automático Inteligente está ativado, os anúncios são acion
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_accessibility,shared_string_settings"/>*
 
-![Accessibility](@site/static/img/plugins/accessibility/access_new.png)  
+![Acessibilidade](@site/static/img/plugins/accessibility/access_new.png)  
 
 O plugin de Acessibilidade oferece várias configurações para personalizar a navegação e a interação para usuários com deficiência. Essas configurações são aplicadas por [perfil](../personal/profiles.md) no OsmAnd.
 

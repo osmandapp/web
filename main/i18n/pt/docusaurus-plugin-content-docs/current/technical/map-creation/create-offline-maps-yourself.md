@@ -58,7 +58,7 @@ O script de geração leva apenas 1 arquivo OSM para processar por vez (.pbf, .o
 | `generate-map` | Gera mapa com apenas informações de renderização de mapa |
 | `generate-roads` | Gera mapa com apenas informações de roteamento |
 
-Todos os parâmetros extras podem ser encontrados no código, caso não estejam documentados corretamente [Main Utilities](https://github.com/osmandapp/OsmAnd-tools/blob/master/java-tools/OsmAndMapCreatorUtilities/src/main/java/net/osmand/MainUtilities.java#L219). Todos os parâmetros são opcionais!
+Todos os parâmetros extras podem ser encontrados no código, caso não estejam documentados corretamente [Utilitários principais](https://github.com/osmandapp/OsmAnd-tools/blob/master/java-tools/OsmAndMapCreatorUtilities/src/main/java/net/osmand/MainUtilities.java#L219). Todos os parâmetros são opcionais!
 
 | Parâmetros | Descrição |
 |---|---|
@@ -259,7 +259,7 @@ Convertendo pdf com todas as suas camadas para um geotiff no DPI padrão:
 
 &nbsp;<i>gdal_translate geo_sample_map.pdf output_sample_map.tif -of gtiff</i>&nbsp;
 
-Excluindo várias camadas da conversão pelo parâmetro _gdal_pdf_layers_off_ seguido por uma lista de nomes de camadas separados por vírgulas. O arquivo de saída é um geotiff, com 600 DPI especificados:
+Excluindo várias camadas da conversão pelo parâmetro <i>gdal_pdf_layers_off</i> seguido por uma lista de nomes de camadas separados por vírgulas. O arquivo de saída é um geotiff, com 600 DPI especificados:
 
 &nbsp;<i>gdal_translate geo_sample_map.pdf output_sample_map.tif -of gtiff --config gdal_pdf_layers_off “Map_Collar, Map_Frame.Projections_and_Grids, Map_Frame.Terrain.Shaded_Relief, Images.Orthoimage” --config gdal_pdf_dpi 600</i>&nbsp;
 

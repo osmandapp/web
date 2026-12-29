@@ -1,5 +1,5 @@
 ---
-source-hash: b2b4863468543cee690b0a3568b81ee3415698752aaf50fecc63c1797c031476
+source-hash: 77d22ffefb6b8805dd03443fcc0f77d07f7dc5e276b1798f0f3b1e0d70fdff20
 sidebar_position: 4
 title: Mapas e Dados
 ---
@@ -211,7 +211,7 @@ Você pode deixar notas e marcar locais no mapa de várias formas, cada uma serv
 
 - *[Waypoints](../map/tracks/index.md#types-of-tracks)*. Waypoints são colocados ao longo das rotas que você cria, ajudando a marcar paradas ou locais específicos ao longo da sua jornada. Você também pode adicionar descrições a esses pontos. Para adicionar um waypoint, faça um *toque longo no mapa → Direções → adicionar como waypoint intermediário*.
 
-- *[Notas de Áudio/Vídeo](../plugins/audio-video-notes.md)*. Essas notas permitem anexar arquivos de áudio, vídeo ou fotos a locais específicos no mapa. Para ativar, ative o plugin Notas de Áudio/Vídeo no *Menu OsmAnd → Plugins*. Para adicionar uma, faça um *toque longo → Ações → escolha o arquivo necessário para anexar*.
+- *[Notas de Áudio/Vídeo](../plugins/audio-video-notes.md)*. Essas notas permitem anexar arquivos de áudio, vídeo ou fotos a locais específicos no mapa. Para ativar, ative o plugin Mídia no *Menu OsmAnd → Plugins*. Para adicionar uma, faça um *toque longo → Ações → Tomar nota de áudio, Tomar nota de vídeo ou Tirar uma foto*.
 
 - *[Notas OSM](../plugins/osm-editing.md#create--modify-osm-note)*. São relatórios que você pode criar para destacar erros ou informações ausentes no OpenStreetMap. Ative o plugin de edição OSM no *Menu OsmAnd → Plugins*. Para adicionar uma Nota OSM, faça um *toque longo → Ações → Adicionar nota OSM*.
 

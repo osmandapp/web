@@ -1,5 +1,5 @@
 ---
-source-hash: 1813dc99e0d296bb43d344b143353280237925904b056f4feaed4a2040ba4c22
+source-hash: 96dacd903b1f3400d83cc24b2b897b0bca4791a7db35c266bdc4a3bec19ee1ee
 sidebar_position: 2
 title: Mapas e Recursos
 ---
@@ -127,7 +127,7 @@ A aba **Download** permite baixar vários tipos de mapas dos servidores OsmAnd, 
 ***A aba de downloads consiste em grupos de mapas:***
 
 - **Informações de memória do dispositivo**. Visualize a quantidade de espaço ocupado e livre no seu dispositivo.
-- **Contador de mapas** (***Versão gratuita***). Exibe quantos mapas você ainda pode baixar.
+- **Banner <Translate android="true" ids="free_version_title"/>** (*somente versão gratuita*). Mostra sua região gratuita e o botão *<Translate android="true" ids="get_unlimited_downloads"/>*. [Leia mais](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version).
 - [Mapas extras](#extra-maps). Exibe os dados do mapa para o [pacote personalizado](../plugins/custom.md).
 - **Regiões**. Lista por continente e região do mundo: *África, Antártica, Ásia, Austrália e Oceania, América Central, Europa, América do Norte, Rússia e América do Sul.*
 - [Mapas mundiais](#world-maps). Uma lista de mapas do mundo inteiro: *Correção de altitude mundial (somente Android)*, *Mapa de visão geral do mundo*, *Todo o mundo (Previsão do tempo)*
@@ -136,7 +136,7 @@ A aba **Download** permite baixar vários tipos de mapas dos servidores OsmAnd, 
 - **Outros mapas**. Mapas que não podem ser atribuídos à hierarquia de mapa atual porque não são suportados ou estarão disponíveis em versões futuras.
 - [Comandos de voz](../navigation/guidance/voice-navigation.md) (*somente Android*). Pacotes de voz para comandos de navegação.
 - [Fontes de mapa](../map/vector-maps.md#map-fonts-android) (*somente Android*). Arquivos de fonte adicionais exibem texto no mapa.
-- **Pesquisar cidade ou região** (*somente Android*). Uma ferramenta de busca rápida na parte superior da aba de downloads (ícone de lupa) para encontrar a cidade ou região necessária.
+- **Pesquisar cidade ou região**. Uma ferramenta de busca rápida na aba de downloads para encontrar a cidade ou região necessária.
 
 ### Mapas Mundiais {#world-maps}
 

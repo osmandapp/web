@@ -1,7 +1,7 @@
 ---
-source-hash: 09518f7c9f30ff95cf4ee3c22d11fc8d1867a10a1fa6a3ea3d7b5c046dd047c7
+source-hash: d43da7ec67660145b04965d60d0c3de99861b40e2580df01e41f994efe7f173f
 sidebar_position: 9
-title: Resources and Customizations
+title: Recursos e Personalizações
 ---
 
 import Tabs from '@theme/Tabs';
@@ -27,16 +27,16 @@ Para se conectar com outros usuários do OsmAnd, fazer perguntas e compartilhar 
 
 | Plataforma | Nome do Grupo | Descrição | Link |
 | :-- | :-- | :-- | :-- |
-| Facebook | OsmAnd users community (*English*)  |  This is a group where OsmAnd users can help other users.  |  [Facebook](https://www.facebook.com/groups/osmandusers/) |
-|  Facebook | Osmand-gebruikers (*Dutch*)  |  Wil je op de hoogte blijven van updates en/of wijzigingen in de app "Osmand", dan lees je deze hier. Ook tips, vragen, opmerkingen zijn welkom.  |  [Facebook](https://www.facebook.com/groups/1734792863427411) |
-|  Facebook | OSMAND+ Aide Partage et Astuces (*French*)  |  Aide Partage et Astuces |  [Facebook](https://www.facebook.com/groups/584042065963135) |
-|  Facebook | LC8 Rally OsmAnd user group (*English*)  |  To exchange experiences with the OsmAnd usage. |  [Facebook](https://www.facebook.com/groups/1848734328597008) |
-|  Facebook | Osmand Italian's friends (*Italian*)  |  To exchange experiences with the OsmAnd usage. |  [Facebook](https://www.facebook.com/groups/231397842534959/) |
-|  Google Groups | Osmand (*English*)  | A group where users share tips, answer questions, and discuss OsmAnd's functionalities. | [Google Groups](https://groups.google.com/g/osmand)  |
-|  Reddit | OsmAnd - discussion and support  | The Reddit community for OsmAnd users. Ask questions, share experiences, or show off your custom map styles. |  [Reddit OsmAnd](https://www.reddit.com/r/osmand/) |
-|  Telegram | OsmAnd News channel (*English*)  | The official OsmAnd group for announcements and updates directly from the developers. |  [Telegram OsmAnd](https://t.me/OsmAnd_News) |
-|  X (Twitter) | OsmAnd news channel  | Official OsmAnd group for live discussions, announcements, and updates. | [X (Twitter) OsmAnd](https://x.com/osmandapp/) |
-|  Instagram | OsmAnd news channel | A community where you can chat, share tips, and get help with OsmAnd features. | [Instagram OsmAnd](https://www.instagram.com/osmand.map/) |
+| Facebook | OsmAnd users community (*Inglês*)  |  Este é um grupo onde usuários do OsmAnd podem ajudar outros usuários.  |  [Facebook](https://www.facebook.com/groups/osmandusers/) |
+|  Facebook | Osmand-gebruikers (*Holandês*)  |  Wil je op de hoogte blijven van updates en/of wijzigingen in de app "Osmand", dan lees je deze hier. Ook tips, vragen, opmerkingen zijn welkom.  |  [Facebook](https://www.facebook.com/groups/1734792863427411) |
+|  Facebook | OSMAND+ Aide Partage et Astuces (*Francês*)  |  Aide Partage et Astuces |  [Facebook](https://www.facebook.com/groups/584042065963135) |
+|  Facebook | LC8 Rally OsmAnd user group (*Inglês*)  |  Para trocar experiências sobre o uso do OsmAnd. |  [Facebook](https://www.facebook.com/groups/1848734328597008) |
+|  Facebook | Osmand Italian's friends (*Italiano*)  |  Para trocar experiências sobre o uso do OsmAnd. |  [Facebook](https://www.facebook.com/groups/231397842534959/) |
+|  Google Groups | Osmand (*Inglês*)  | Um grupo onde os usuários compartilham dicas, respondem perguntas e discutem as funcionalidades do OsmAnd. | [Google Groups](https://groups.google.com/g/osmand)  |
+|  Reddit | OsmAnd - discussion and support  | A comunidade do Reddit para usuários do OsmAnd. Faça perguntas, compartilhe experiências ou mostre seus estilos de mapa personalizados. |  [Reddit OsmAnd](https://www.reddit.com/r/osmand/) |
+|  Telegram | OsmAnd News channel (*Inglês*)  | O grupo oficial do OsmAnd para anúncios e atualizações diretamente dos desenvolvedores. |  [Telegram OsmAnd](https://t.me/OsmAnd_News) |
+|  X (Twitter) | OsmAnd news channel  | Grupo oficial do OsmAnd para discussões ao vivo, anúncios e atualizações. | [X (Twitter) OsmAnd](https://x.com/osmandapp/) |
+|  Instagram | OsmAnd news channel | Uma comunidade onde você pode conversar, compartilhar dicas e obter ajuda com as funcionalidades do OsmAnd. | [Instagram OsmAnd](https://www.instagram.com/osmand.map/) |
 
 
 ## Conversores {#converters}
@@ -55,7 +55,7 @@ A lista abaixo fornece conversores para vários tipos de dados suportados pelo O
 | Topo map into printable| Esta é [uma ferramenta](https://github.com/acui/osmand_topo_map_generator) para gerar um mapa topográfico imprimível usando capturas de tela do OsmAnd (https://osmand.net). O mapa usa a grade UTM e tem informações de declinação. Deve ser usado com uma bússola ou um dispositivo GPS com coordenadas UTM.| [GitHub](https://github.com/acui/osmand_topo_map_generator)|
 | GPX Solar | O GPXsolar projeta um raio em direção ao sol a partir de cada ponto de uma trilha GPX e testa-o contra o terreno e a vegetação (0,5 m HD LiDAR / IGN), para uma data e hora específicas. Ele informa, metro a metro, se é sol ou sombra. | [GPX Solar](https://github.com/nico579/gpxsolar)|
 | lidar2map | Uma ferramenta autônoma que baixa dados LiDAR públicos de portais nacionais em 22 países | [lidar2map](https://github.com/nico579/lidar2map)|
-| GPX slope colours | Colors a GPX track by slope: climbs, descents and flat sections become separate tracks with their own colour, written into the file so OsmAnd displays them. The gradient is signed, so it follows the direction of travel. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
+| GPX slope colors | Colore uma trilha GPX de acordo com a inclinação: subidas, descidas e trechos planos tornam-se trilhas separadas, cada uma com sua própria cor, gravada no arquivo para que o OsmAnd as exiba. O gradiente tem sinal, portanto segue o sentido do deslocamento. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
 
 ## Recursos Personalizados {#custom-resources}
 
@@ -67,17 +67,17 @@ Estes manuais, disponíveis em vários idiomas, muitas vezes fornecem informaç�
 
 | Idioma | Descrição | Link |
 | :-- | :-- | :-- |
-| Spanish  |  ¿Qué es OsmAnd y para qué sirve?  |  [Goiena](https://www.goiena.org/osmand) |
-| Spanish  |  Este manual tiene el fin de explicar detalladamente todas las funciones que tiene esta app, entre ellas explicar de qué manera funciona el waypoint, los tracks y el Go to. Todo ello con la intención de obtener más herramientas para la navegación virtual y que sirva como herramienta para los trabajos geodésicos. |  [Geodesia](https://www.studocu.com/pe/document/universidad-nacional-de-ingenieria/geodesia/manual-de-uso-aplicativo-osmand-gps-trabajo-de-campo/18722995) |
-| Spanish  |  OSMAnd, alternativa libre a Google Maps con muchas funciones.  |  [Mapcolabora](https://mapcolabora.org/post/2024/2024-05-21-intro_osmand/) |
-| Czech   | OsmAnd CZ je český web podporující navigaci OsmAnd. Najdete zde návody, testy, tipy, aktuality a recenze.   | [OsmAnd CZ](https://osmand.cz/) |
-| French  | Ces tutoriels sont désormais disponible sur cette chaîne YouTube.  | [RandoVélo](https://randovelo.touteslatitudes.fr/osmand/)  |
-| Italian | Guida non ufficiale a OsmAnd, l'app di cartografia e navigazione per Android e iOS -- In Italiano!  | [GuidaOsmAnd](https://github.com/Max1234-Ita/GuidaOsmand)   |
-| Dutch | OsmAnd Handleiding 2021. | [OsmAnd Handleiding 2021](https://compostelagenootschap.be/wp-content/uploads/2021/09/OsmAnd_handleiding_v2.pdf)   |
-| Dutch | OsmAnd Nederlandse instructie. | [Nederlandse instructie](https://docs.google.com/document/d/1JdyVswTcfrpVmflLZ_WBKEhmndlJBl57qPuAWFv5Pqg/edit?usp=drivesdk)   |
-| Dutch | Filmpjes zijn door mij gemaakt met korte en duidelijke uitleg over de werking van Osmand. | [Janiek.de](https://www.janiek.be/?fbclid=IwZXh0bgNhZW0CMTAAAR2zi1q2NqTAc14Y_7W129qapWYQLVxW1e8CuY19_KtplyV6z613q3W6nWo_aem_xWMmPwTXqmVA43tIxhB-VA)   |
-| Deutsch | Osmand Anleitung: Kostenlose Karten- und Navigations App  |  [Rudis Smartphone Tipps](https://www.smartphone-tipp.de/apps/anleitung-osmand/) |
-| Русский  | Навигация для бездорожья, экспедиций, воды (и не только)! OsmAnd! – пора сменить олдскульный Ozi-к, не теряя генштаба, спутника, openstreetmap, и прочих прелестей! Инструкция, Руководство и Фишки!  |  [Drive2](https://www.drive2.ru/l/533880791202005393/) |
+| Espanhol  |  ¿Qué es OsmAnd y para qué sirve?  |  [Goiena](https://www.goiena.org/osmand) |
+| Espanhol  |  Este manual tiene el fin de explicar detalladamente todas las funciones que tiene esta app, entre ellas explicar de qué manera funciona el waypoint, los tracks y el Go to. Todo ello con la intención de obtener más herramientas para la navegación virtual y que sirva como herramienta para los trabajos geodésicos. |  [Geodesia](https://www.studocu.com/pe/document/universidad-nacional-de-ingenieria/geodesia/manual-de-uso-aplicativo-osmand-gps-trabajo-de-campo/18722995) |
+| Espanhol  |  OSMAnd, alternativa libre a Google Maps con muchas funciones.  |  [Mapcolabora](https://mapcolabora.org/post/2024/2024-05-21-intro_osmand/) |
+| Tcheco   | OsmAnd CZ je český web podporující navigaci OsmAnd. Najdete zde návody, testy, tipy, aktuality a recenze.   | [OsmAnd CZ](https://osmand.cz/) |
+| Francês  | Ces tutoriels sont désormais disponible sur cette chaîne YouTube.  | [RandoVélo](https://randovelo.touteslatitudes.fr/osmand/)  |
+| Italiano | Guida non ufficiale a OsmAnd, l'app di cartografia e navigazione per Android e iOS -- In Italiano!  | [GuidaOsmAnd](https://github.com/Max1234-Ita/GuidaOsmand)   |
+| Holandês | OsmAnd Handleiding 2021. | [OsmAnd Handleiding 2021](https://compostelagenootschap.be/wp-content/uploads/2021/09/OsmAnd_handleiding_v2.pdf)   |
+| Holandês | OsmAnd Nederlandse instructie. | [Nederlandse instructie](https://docs.google.com/document/d/1JdyVswTcfrpVmflLZ_WBKEhmndlJBl57qPuAWFv5Pqg/edit?usp=drivesdk)   |
+| Holandês | Filmpjes zijn door mij gemaakt met korte en duidelijke uitleg over de werking van Osmand. | [Janiek.de](https://www.janiek.be/?fbclid=IwZXh0bgNhZW0CMTAAAR2zi1q2NqTAc14Y_7W129qapWYQLVxW1e8CuY19_KtplyV6z613q3W6nWo_aem_xWMmPwTXqmVA43tIxhB-VA)   |
+| Alemão | Osmand Anleitung: Kostenlose Karten- und Navigations App  |  [Rudis Smartphone Tipps](https://www.smartphone-tipp.de/apps/anleitung-osmand/) |
+| Russo  | Навигация для бездорожья, экспедиций, воды (и не только)! OsmAnd! – пора сменить олдскульный Ozi-к, не теряя генштаба, спутника, openstreetmap, и прочих прелестей! Инструкция, Руководство и Фишки!  |  [Drive2](https://www.drive2.ru/l/533880791202005393/) |
 
 
 ### Plugins {#plugins}
@@ -90,10 +90,11 @@ A seguir, uma lista de [plugins personalizados](../plugins/custom.md) desenvolvi
 | Saudi Arabia Desert Maps by Rahal Team  | Um mapa offline profissional do Reino da Arábia Saudita, incluindo características topográficas, estradas, cidades, aldeias e fontes de água. Perfeito para viagens no deserto. Visite [Rahal Maps](https://rahalteam.com) para mais informações. | [🇸🇦 Saudi Arabia Desert Maps by Rahal Team](https://osmand.net/uploads/plugins/desert.saudi.plugin/1/desert.saudi.plugin-1.osf)  |
 | 3D Position Icons  | Este pacote adiciona uma opção de modelo 3D para perfis (É um exemplo de como adicionar o seu próprio ícone 3D ao OsmAnd). Personalize a aparência através do menu: [*Menu OsmAnd → Configurações → Perfil → Aparência do perfil → escolha o 4º-5º ícone do ícone de Posição*](../personal/profiles.md#profile-appearance). | [3D Position Icons](https://osmand.net/uploads/plugins/model.plugin/1/model.plugin-1.osf)  |
 | AnyGIS Online Maps Collection | Dados da [página web AnyGIS](https://anygis.ru/index_en). Uma coleção de várias fontes de mapas online, incluindo mapas de satélite, turísticos e históricos, entre outros.  | [AnyGIS Online Maps Collection](https://osmand.net/uploads/plugins/ru.anygis.plugin/2/ru.anygis.plugin-2.osf)  |
-| Offline Map Legend | Este pacote adiciona uma legenda de mapa offline (versão 1.01; 03-04-2024), acessível via *Menu → Meus Locais → Favoritos → Legenda do mapa*. A legenda do mapa também está disponível [neste local](https://osmand.net/map/?pin=45.738777,36.493324#12/45.7340/36.5059)  | [Offline Map Legend](https://osmand.net/uploads/plugins/legend.plugin/1/legend.plugin-1.osf)  |
+| Offline Map Legend | Este pacote adiciona uma legenda de mapa offline (versão 1.01; 03-04-2024), acessível via *Menu → Meus Lugares → Favoritos → Legenda do mapa*. A legenda do mapa também está disponível [neste local](https://osmand.net/map/?pin=45.738777,36.493324#12/45.7340/36.5059)  | [Offline Map Legend](https://osmand.net/uploads/plugins/legend.plugin/1/legend.plugin-1.osf)  |
 | 🇺🇸US Lands & Trails | Uma coleção de mapas especializados dos EUA, convertidos para o formato OBF do OsmAnd, apresentando<ul><li>[Terras públicas e áreas protegidas do USGS (PAD-US 3.0), por estado](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview),</li><li>[Trilhas e Estradas do USFS, em todo o país](https://www.fs.usda.gov/visit/maps),</li><li>[Estradas e Trilhas do BLM, em todo o país](https://www.blm.gov/maps),</li><li>[POIs de Atividades Recreativas do BLM, em todo o país](https://www.blm.gov/maps),</li><li>[Terras privadas (dados de parcelas), para alguns estados](https://www.usgs.gov/core-science-systems/ngp/tnm-corps/authoritative-source-parcel-viewer)</li></ul>Mais informações no [Reddit](https://www.reddit.com/r/OsmAnd/comments/19erp5z/padus_usgs_topo_usgs_national_map_arcgis_world/). | [🇺🇸US Lands & Trails](https://osmand.net/uploads/plugins/us.maps/2/us.maps-2.osf)  |
 | 🇵🇱Poland UMP Map | [UMP](https://ump.waw.pl/) cobre a maior parte da Polônia com um esforço de desenvolvimento contínuo. Por muito tempo, o nome UMP-pcPL (mapą prawie toda a Polônia) foi usado. | [🇵🇱Poland UMP Map](https://osmand.net/uploads/plugins/UMP_map.plugin/1/UMP_map.plugin-1.osf)  |
 | Outdoor Explorer  |  Este plugin inclui um estilo de mapa leve que melhora a visibilidade de estradas e trilhas não pavimentadas no OsmAnd.  | [Outdoor Explorer](https://osmand.net/uploads/plugins/outdoor-explorer.plugin/1/outdoor-explorer.plugin-1.osf)  |
+| 🇺🇸GeOsm Colorado Geology | Um mapa geológico offline do Colorado: unidades de rocha que podem ser tocadas, com descrições, falhas, resumos de fósseis, minas e símbolos de direção e mergulho, com um estilo de mapa "GeOsm geology" e pontos de referência opcionais com fotos. Dados de [Macrostrat](https://macrostrat.org), USGS, National Park Service e Paleobiology Database. [Notas de instalação e código-fonte](https://github.com/Ogrueb/GeOsmAnd). | [🇺🇸GeOsm Colorado Geology](https://github.com/Ogrueb/GeOsmAnd/releases/latest/download/GeOsm_Colorado.osf) |
 
 
 ### Estilos de Mapa {#map-styles}
@@ -110,8 +111,10 @@ O arquivo [render.xml](https://github.com/osmandapp/OsmAnd-resources/blob/master
 | Highlighted Admin Boundaries | O estilo de renderização do mapa é baseado no padrão do OsmAnd, com Limites Administrativos mais destacados para melhor visibilidade. |[Highlighted Admin Boundaries](https://github.com/Max1234-Ita/GuidaOsmand/blob/main/risorse/rendering/en_highlighted_boundaries.md)|
 | Open Fiets map | [The Openfietsmap](https://sites.google.com/site/openfietsmap/home?authuser=0) é um estilo de mapa focado em ciclismo, destacando ciclovias (em vermelho), rotas de ciclismo (tracejado azul), ciclovias (tracejado vermelho) e estradas com tráfego de veículos limitado, como ruas de bicicletas (bordas vermelhas sólidas).  |[OpenFietsMap-style GitHub](https://github.com/ligfietser/OFM_Osmand)|
 | Selection Map Style | ["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA) é um estilo de mapa de Holder Tamm que permite escolher se deseja ocultar certos objetos ou não.  |["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
+| Slate coast | Uma versão recolorida do estilo padrão, inspirada nos mapas de jogos de mundo aberto: quarteirões cinzentos e água azul-esverdeada durante o dia, uma paleta neon à noite. Feito pela equipe OsmAnd e descrito no [artigo do blog](https://osmand.net/blog/slate-coast-style). |[slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=docs&utm_medium=website&utm_campaign=slate_coast_style)|
 | ExplorerRS | [O estilo de renderização ExplorerRS](https://github.com/sykoram/OsmAnd-ExplorerRS) é principalmente baseado no UniMap e routes.addon.render.xml  |["ExplorerRS" Map Style](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
 | Storm Chasing | [Este é um estilo de renderização OsmAnd otimizado para caça a tempestades](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing rendering style](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Forest and Wildlife Sanctuaries | Destaca as áreas de santuários florestais e de vida selvagem nos Alpes da Baviera, com limites coloridos ou polígonos sombreados. | [ProtectedAreasRendering](https://github.com/Chefche/OsmandProtectedAreasRendering) |
 
 
 ### Roteamento
@@ -145,7 +148,7 @@ A tabela a seguir lista várias fontes de mapas online preparadas por usuários,
 | Basemap AT WMTS | O conjunto de mapas da Áustria baseado em [basemap.at WMTS](https://basemap.at/en/) criado por mariush444 |[Austria-basemap.osf](https://github.com/mariush444/Osmand-tools/raw/main/%F0%9F%87%A6%F0%9F%87%B9%20Austria-basemap.osf)|
 | OsmAnd maps IGN (FR) | O conjunto de mapas fornecidos pelo instituto geográfico francês IGN. | [OsmAnd maps IGN (FR) - GitHub](https://github.com/OSM-Plein-Air/OsmAnd-maps-IGN/releases)|
 | AnyGis maps collection | O site fornece uma coleção de mapas para férias no campo, incluindo mapas turísticos, de montanha, náuticos e muitos outros. | [AnyGis](http://anygis.ru/Web/Html/Osmand_en)|
-| PREVIFOC Wildfire Risk (ES) | Sobreposição independente do OsmAnd que mostra os níveis de risco de incêndio florestal de hoje e de amanhã para a Comunitat Valenciana, Espanha, usando dados públicos oficiais. | [Project and installation](https://previfoc.davidramosweb.com) · [GitHub](https://github.com/davidramosweb/OsmAnd-incendios) · [Direct `.osf` package](https://previfoc.davidramosweb.com/previfoc.osf) |
+| PREVIFOC Wildfire Risk (ES) | Sobreposição independente do OsmAnd que mostra os níveis de risco de incêndio florestal de hoje e de amanhã para a Comunitat Valenciana, Espanha, usando dados públicos oficiais. | [Projeto e instalação](https://previfoc.davidramosweb.com) · [GitHub](https://github.com/davidramosweb/OsmAnd-incendios) · [Pacote `.osf` direto](https://previfoc.davidramosweb.com/previfoc.osf) |
 
 
 

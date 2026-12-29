@@ -1,5 +1,5 @@
 ---
-source-hash: 292d8a0b5fbc689d6e07f6ebd71d0b9a70856fabf41202c365ab38c143096e5d
+source-hash: dcc408166901d6767055a854ed1439657840a5f42648508a4f8eabf9e4f977f7
 sidebar_position: 4
 title: Widgets de Navegação
 ---
@@ -332,7 +332,7 @@ Os widgets de *Orientação de Rota* contêm informações sobre:
 
 O widget **Faixas** destaca a faixa atual quando a navegação está ativa e exibe o layout da faixa para a estrada real quando a navegação é passiva. Um indicador de distância também é mostrado abaixo do diagrama da faixa, representando o quanto resta até a manobra onde a orientação da faixa se aplica. Este widget está disponível apenas para os painéis Superior e Inferior. Os dados são obtidos do [projeto OpenStreetMap](https://wiki.openstreetmap.org/wiki/Key:turn). Se os dados do mapa não especificarem uma direção para cada faixa, o OsmAnd completa as direções ausentes com base no layout do cruzamento.
 
-No Android, as configurações do widget incluem a opção *Exibir em interseções secundárias ao seguir em frente*, que vem ativada por padrão. Com essa opção, o widget mostra as faixas em cada interseção pela qual você passa ao dirigir em frente, mesmo quando não há aviso de voz para essa interseção.
+As configurações do widget incluem a opção *Exibir em interseções secundárias ao seguir em frente*, que vem ativada por padrão. Com essa opção, o widget mostra as faixas em cada interseção pela qual você passa ao dirigir em frente, mesmo quando não há aviso de voz para essa interseção.
 
 
 ### Próxima Curva {#next-turn}
@@ -423,8 +423,9 @@ Os tipos de alerta têm um design visual diferente, que depende da **<Translate 
 | *<Translate android="true" ids="show_cameras"/>* | [Câmeras de fiscalização de tráfego](https://en.wikipedia.org/wiki/Traffic_enforcement_camera) e [câmeras de velocidade](https://wiki.openstreetmap.org/wiki/Tag:highway%3Dspeed_camera) registram infrações de tráfego, incluindo excesso de velocidade, passar por semáforos vermelhos e outros tipos de comportamento ilegal. <br />**NOTA:** Alertas de câmeras de velocidade são proibidos ou ilegais em alguns países. Para remover completamente [câmeras de velocidade](../personal/global-settings.md#legal) do OsmAnd, vá para o menu principal *<Translate android="true" ids="shared_string_menu,shared_string_settings,osmand_settings,shared_string_legal,uninstall_speed_cameras"/>*  | ![Widgets de alerta traffic calming](@site/static/img/widgets/warnings_speed_camera.png)   |
 | *<Translate android="true" ids="traffic_warning_stop"/>* | [Uma placa de pare](https://en.wikipedia.org/wiki/Stop_sign) é um sinal de trânsito projetado para notificar os motoristas de que eles devem parar completamente e garantir que a interseção esteja livre de veículos e pedestres de forma segura antes de continuar após a placa.  | ![Widgets de alerta stop](@site/static/img/widgets/warnings_stop.png) |
 | *<Translate android="true" ids="show_railway_warnings"/>* |Este alerta significa que há uma [passagem de nível](https://en.wikipedia.org/wiki/Crossbuck) à frente. | ![Widgets de alerta warnings_railways](@site/static/img/widgets/warnings_railways.png) ![Widgets de alerta warnings_railways_ca](@site/static/img/widgets/warnings_railways_ca.png)  ![Widgets de alerta warnings_railways_us](@site/static/img/widgets/warnings_railways_us.png)  |
+| *<Translate android="true" ids="traffic_warning_tram"/>* | Este alerta significa que há uma [passagem de bonde](https://wiki.openstreetmap.org/wiki/Tag:railway%3Dtram_level_crossing) à frente, onde uma via cruza os trilhos do bonde. | ![Widgets de alerta warnings_tram](@site/static/img/widgets/warnings_tram.webp) |
 | *<Translate android="true" ids="traffic_warning_border_control"/>* |Este alerta indica que o controle de fronteira está à frente.| ![Widgets de alerta border control](@site/static/img/widgets/warnings_border_control.png)  |
-| *<Translate android="true" ids="traffic_warning_border_control"/>* | [Símbolos de risco ou símbolos de aviso](https://en.wikipedia.org/wiki/Hazard_symbol) são símbolos reconhecíveis projetados para alertar sobre materiais, locais ou objetos perigosos, incluindo correntes elétricas, venenos e radioatividade. | ![Widgets de alerta warnings_hazard](@site/static/img/widgets/warnings_hazard.png)  ![Widgets de alerta warnings_hazard_us](@site/static/img/widgets/warnings_hazard_us.png) |
+| *<Translate android="true" ids="traffic_warning_hazard"/>* | [Símbolos de risco ou símbolos de aviso](https://en.wikipedia.org/wiki/Hazard_symbol) são símbolos reconhecíveis projetados para alertar sobre materiais, locais ou objetos perigosos, incluindo correntes elétricas, venenos e radioatividade. | ![Widgets de alerta warnings_hazard](@site/static/img/widgets/warnings_hazard.png)  ![Widgets de alerta warnings_hazard_us](@site/static/img/widgets/warnings_hazard_us.png) |
 | *<Translate android="true" ids="traffic_warning_payment"/>* | Este alerta indica que uma cabine de pedágio para uma estrada de pedágio está à frente.   ![Widgets de alerta toll_booth](@site/static/img/widgets/ex_toll_booth.png) | ![Widgets de alerta speed_limit](@site/static/img/widgets/warnings_limit.png) |
 
 

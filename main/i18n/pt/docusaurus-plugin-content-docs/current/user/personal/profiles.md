@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title: Perfis (Configurações)
 ---
@@ -33,7 +33,7 @@ OsmAnd oferece uma variedade de perfis padrão adaptados para diferentes ativida
 
 <TabItem value="android" label="Android">
 
-- *<Translate android="true" ids="shared_string_menu,configure_profile"/>* (Browse map or any other profile)
+- *<Translate android="true" ids="shared_string_menu,configure_profile"/>* (Navegar no mapa ou qualquer outro perfil)
 - *<Translate android="true" ids="shared_string_menu,shared_string_settings,application_profiles"/>*  
 
 ![Configurações de Perfis Android](@site/static/img/personal/profiles/profile_settings_overview_2_andr.png)
@@ -292,7 +292,7 @@ A seção **Outros** fornece configurações de perfil adicionais para personali
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Somente Android*) – Toque em um espaço vazio no mapa para ocultar os botões de controle e widgets, maximizando a visibilidade do mapa.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*Somente Android*) – Toque em um espaço vazio no mapa para ocultar os botões de controle e widgets, maximizando a visibilidade do mapa. Toque na linha da configuração para escolher quais barras do sistema também serão ocultadas: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; desativada por padrão) e *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; ativada por padrão). Deslize a partir da borda da tela para mostrar as barras ocultas por um momento e toque no mapa novamente para trazer tudo de volta. Quando a barra de status está oculta em um dispositivo com recorte de câmera, o mapa preenche a área do recorte. As configurações se aplicam ao perfil atual e, depois de fechá-las, você pode selecionar *<Translate android="true" ids="apply_to_all_profiles"/>*.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*Somente Android*) – Desativa as animações no modo de navegação para transições de tela mais rápidas.
 

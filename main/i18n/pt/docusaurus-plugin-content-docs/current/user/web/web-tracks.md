@@ -1,5 +1,5 @@
 ---
-source-hash: 0c19d193401abb84484ff5570c24cad44445840c466f64041a7446ed6afebfa6
+source-hash: 691acdae756813975ca88fcb3e5fbca82e793e2046cb84c4dd634c1119a51b49
 sidebar_position: 5
 sidebar_label: Trilhas
 title: Trilhas
@@ -111,7 +111,9 @@ As trilhas GPX que você tem no [OsmAnd Cloud](../personal/osmand-cloud.md) esta
 
 Ao selecionar uma trilha, o mapa é centralizado automaticamente e o nível de zoom é ajustado para exibir a trilha inteira dentro da área visível do mapa.
 
-Você também pode usar o botão **Foco** para ocultar todos os outros favoritos e trilhas no mapa, facilitando a análise da trilha selecionada. Desative o modo Foco para restaurar a visibilidade dos outros objetos do mapa.
+Você também pode abrir uma trilha visível diretamente no mapa. Passe o cursor sobre a linha da trilha para ver o nome dela e, em seguida, clique na linha ou bem ao lado dela para abrir o painel da trilha. O ponto clicado é marcado tanto na linha da trilha quanto no gráfico. Mova o ponteiro sobre o gráfico para ver outros pontos da trilha, ou clique em outro lugar do mapa para limpar a marca.
+
+Use o botão **Foco** para ocultar todos os outros favoritos e trilhas no mapa, facilitando a análise da trilha selecionada. Desative o modo Foco para restaurar a visibilidade dos outros objetos do mapa.
 
 Os seguintes recursos estão disponíveis após escolher uma trilha do Cloud:
 - *Informações* - exibe os dados da trilha.

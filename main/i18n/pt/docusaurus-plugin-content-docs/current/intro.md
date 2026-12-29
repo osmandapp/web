@@ -1,7 +1,7 @@
 ---
 source-hash: b0856a5094b1d215f8e6507452fbd1d83a9df996a95ba8afef203917b669a88f
 sidebar_position: 1
-label: Introduction
+label: Introdução
 title: Documentos
 ---
 

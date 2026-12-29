@@ -1,5 +1,5 @@
 ---
-source-hash: fe4113db0ceca0de38082d9504ed29de109b51547823235ea2036e5b59e91998
+source-hash: 262c9b3c37c9ae20469d501e59f631d954932ce86abb6ee05d9ff3fad6b73d1e
 sidebar_position: 9
 sidebar_label:  Planejar Rota
 title: Planejar Rota no Website
@@ -86,11 +86,26 @@ Quando cria ou importa uma rota no Planejar rota, se abre um painel vertical de 
 
 Clique no controlo de perfil para abrir a caixa de diálogo **Alterar perfil**. Selecione o perfil necessário (por exemplo, Carro, Bicicleta ou Peão), depois escolha como aplicá-lo: *Próximos segmentos* aplica o perfil apenas às novas partes adicionadas a partir deste ponto em diante, enquanto *Todos os segmentos* recalcula toda a rota com o perfil selecionado.
 
-Do painel de trilha, você também pode **Excluir** a trilha da sua lista local.
+Do painel de trilha, você também pode **Excluir** a trilha da sua lista local. Use **Desfazer** para cancelar a última alteração na trilha, como adicionar pontos, limpar pontos ou pontos de passagem, aparar ou dividir, e **Refazer** para repeti-la. O painel de Visão Geral mostra os valores da etapa anterior. Depois de *Desfazer* ou *Refazer*, use *Elevação (Satélite) → recalcular* novamente para atualizar os dados de elevação por satélite.
 
 No [Painel de Visão Geral](#overview-panel), você pode **Salvar na Nuvem** para manter a rota para uso posterior e **Baixar** como arquivo GPX.
 
 ![OsmAnd Web Gerenciar Trilha](@site/static/img/web/manage_track_2_new.png) ![OsmAnd Web Gerenciar Trilha](@site/static/img/web/change_profile.png)
+
+
+### Editar Pontos da Trilha {#edit-track-points}
+
+Para editar um único ponto, clique nele com o botão direito no mapa. O menu mostra apenas as ações disponíveis para esse ponto:
+
+- **Apagar ponto** — remove o ponto da trilha.
+- **Cortar antes / Cortar depois** — remove todos os pontos antes ou depois do ponto selecionado.
+- **Dividir antes / Dividir depois** — divide a trilha em partes separadas no ponto selecionado. A conexão entre as partes é removida.
+- **Unir antes / Unir depois** — conecta novamente as partes divididas. Disponível nas extremidades das partes divididas.
+- **Perfil antes / Perfil depois** — abre a caixa de diálogo *Alterar perfil* para os segmentos antes ou depois do ponto. *Segmento anterior* ou *Próximo segmento* altera apenas o segmento mais próximo, enquanto *Todos os segmentos anteriores* ou *Todos os próximos segmentos* altera todos os segmentos desse lado do ponto.
+
+Quando você adiciona um ponto com um perfil de roteamento a uma trilha gravada importada, aparece a caixa de diálogo *Adicionar segmento com roteamento*. Depois que você confirmar, os pontos gravados se tornam um único segmento, e sua geometria não pode ser editada. *Dividir* e *Perfil antes / Perfil depois* não estão disponíveis para esse segmento.
+
+![Editar pontos da trilha no OsmAnd Web](@site/static/img/web/edit_track_points.webp)
 
 
 ## Painéis de Detalhes de Trilha {#track-details-panels}
