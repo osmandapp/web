@@ -13,7 +13,7 @@ import ShareFileItem from './ShareFileItem';
 import ShareType from './ShareType';
 import UserAccessList from './access/UserAccessList';
 import MenuItemWithLines from '../components/MenuItemWithLines';
-import { changeShareTypeFile, generateLink, groupUsersByAccess, updateUserRequests } from '../../manager/ShareManager';
+import { generateLink, groupUsersByAccess, updateUserRequests } from '../../manager/ShareManager';
 import { MAIN_URL_WITH_SLASH, SHARE_FILE_MAIN_URL } from '../../manager/GlobalManager';
 import PublicAccessList from './access/PublicAccessList';
 import PrivateAccessList from './access/PrivateAccessList';
@@ -96,26 +96,6 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
             }
         }
     }, [ctx.shareFile, generatedUuid]);
-
-    useEffect(() => {
-        const privateFile = ctx.shareFile && !ctx.shareFile.sharedObj;
-        const publicFile = ctx.shareFile?.sharedObj?.file.publicAccess;
-        const newShareType = selectedShareType.key;
-
-        const shouldChangeShareType =
-            (privateFile && newShareType !== shareTypes.private.key) ||
-            (publicFile && newShareType === shareTypes.request.key) ||
-            (!privateFile && !publicFile && newShareType === shareTypes.public.key);
-
-        if (shouldChangeShareType) {
-            changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: newShareType, ctx }).then();
-            return;
-        }
-
-        if (selectedShareType.key === shareTypes.private.key) {
-            // process this case in DeleteShareFileDialog
-        }
-    }, [selectedShareType]);
 
     useEffect(() => {
         updateUserRequests(ctx).then();

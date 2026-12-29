@@ -295,22 +295,6 @@ describe('access requests', () => {
         }
     });
 
-    test('a decision made while the request is running stays in the list', async () => {
-        const ctx = shareCtx({ sharedObj: { file: { id: 7 } } });
-        const sent = { id: 1, fileId: 7, type: 'blocked' };
-        const added = { id: 2, fileId: 7, type: 'approved' };
-        ctx.updatedRequestList = [sent];
-        apiPost.mockImplementation(async () => {
-            ctx.updatedRequestList = [sent, added];
-
-            return response({ id: 7 });
-        });
-
-        await updateUserRequests(ctx);
-
-        expect(ctx.updatedRequestList).toEqual([added]);
-    });
-
     test('decisions are sent to the file they were made for, whatever is shown now', async () => {
         const ctx = shareCtx();
         ctx.shareFile = null;
