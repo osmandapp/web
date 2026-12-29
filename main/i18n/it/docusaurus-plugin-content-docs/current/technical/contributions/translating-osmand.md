@@ -18,8 +18,8 @@ Grazie per il tuo aiuto!
 
 #### D1: Quali stringhe devo tradurre? {#q1-which-strings-should-i-translate}
 Lo strumento Weblate è autoesplicativo. Solo se provi a modificare i file direttamente:
-* In `strings.xml`, le stringhe appaiono come `<string name="shared_string_save_as_gpx">Salva come traccia GPX</string>`. Traduci solo la parte `Salva percorso come traccia GPX`.
-* In `swing_messages.properties`, le stringhe appaiono come `IndexCreator.INDEX_CITIES=Indicizzazione città...`. Traduci solo la parte destra `Indicizzazione città...`.
+* In `strings.xml`, le stringhe appaiono come `<string name="shared_string_save_as_gpx">Save as GPX track</string>`. Traduci solo la parte `Save route as GPX track`.
+* In `swing_messages.properties`, le stringhe appaiono come `IndexCreator.INDEX_CITIES=Indexing cities...`. Traduci solo la parte destra `Indexing cities...`.
 
 #### D2: Non voglio creare in Weblate o github, posso semplicemente inviarti il file? {#q2-i-dont-want-to-create-in-weblate-or-github-can-i-simply-post-you-the-file}
 Sì, puoi inviare il file via email, ma prova i modi preferiti, è facile.

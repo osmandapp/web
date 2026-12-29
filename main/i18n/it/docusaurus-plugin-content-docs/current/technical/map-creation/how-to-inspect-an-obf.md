@@ -15,7 +15,7 @@ Esempio e procedura dettagliata per gli utenti Windows:
 - andare alla cartella in cui è stato decompresso Osmand-Mapcreator con il comando cd e il nome della cartella
 - digitare `dir` per vedere se si è nella cartella giusta con il file inspector.bat
 - digitare `inspector -h` per vedere un testo di aiuto
-- digitare `inspector -vaddress nome_della_tua_mappa.obf \>output.csv`
+- digitare `inspector -vaddress name_of_your_map.obf \>output.csv`
 - se si riceve un errore della console Java relativo a memoria insufficiente o simile, modificare il file inspector.bat aumentando gradualmente il numero al parametro -Xmx512M (o simile) a un valore superiore
 - provare a caricare quel file di testo CSV (eventualmente molto grande) in qualsiasi editor o programma in grado di caricare file molto grandi, come Notepad++ ... o provare un'importazione in qualsiasi programma di foglio di calcolo come Excel o LibreOffice calc (scegliere TAB come separatore di campo)
 - utilizzare qualsiasi funzione di ricerca per trovare nomi di luoghi o nomi di strade

@@ -1,5 +1,5 @@
 ---
-source-hash: 470447687509454a83c4d6eeaff5fbef4b59e351e6fffa6397d47509009df4d8
+source-hash: b15adefd24d5c04a6341462fee233e784df5efd7f8664b9335c53a0661d5a594
 sidebar_position: 8
 title:  Visualizzazione Mappa Nautica
 ---
@@ -170,7 +170,7 @@ La mappa nautica può essere inclusa in qualsiasi profilo. Tuttavia, è più uti
 
 ## Stile Mappa Nautico {#nautical-map-style}
 
-Il plugin Nautico in OsmAnd estende gli stili di mappa del livello vettoriale con lo stile mappa Nautico. Permette di visualizzare i dati della mappa secondo le regole della mappa nautica, ad esempio: aree gialle per la terra e le secche, aree azzurre per le acque poco profonde, ecc. Per maggiori informazioni, vedi [Legenda della mappa](../../user/map-legend/nautical-map.md).  
+Il plugin Nautico in OsmAnd estende gli stili di mappa del livello vettoriale con lo stile mappa Nautico. Permette di visualizzare i dati della mappa secondo le regole della mappa nautica, ad esempio: aree gialle per la terra e le secche, aree azzurre per le acque poco profonde, aree verde chiaro con il motivo "NR" per le [riserve naturali](https://wiki.openstreetmap.org/wiki/Tag:leisure%3Dnature_reserve), ecc. Per maggiori informazioni, vedi [Legenda della mappa](../../user/map-legend/nautical-map.md).  
 
 
 ### Dettaglio Fondale Marino {#seabed-detail}

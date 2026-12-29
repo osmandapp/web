@@ -332,7 +332,7 @@ Andare su: *scheda <Translate ios="true" ids="shared_string_menu,shared_string_m
 
 </Tabs>
 
-In fondo all'elenco nella scheda *Tracce*, e sotto l'elenco delle tracce in una cartella, c'è una sezione informativa che permette di visualizzare le statistiche riassuntive complessive per le tracce nella cartella selezionata. Su Android, la sezione viene mostrata solo quando la cartella o le sue sottocartelle contengono almeno una traccia. Tutti i valori sono visualizzati nelle [unità](../../personal/profiles.md#units--formats) che avete selezionato.
+In fondo all'elenco nella scheda *Tracce*, e sotto l'elenco delle tracce in una cartella, c'è una sezione informativa che permette di visualizzare le statistiche riassuntive complessive per le tracce nella cartella selezionata. Su Android, la sezione viene mostrata solo quando la cartella o le sue sottocartelle contengono almeno una traccia. Tutti i valori sono visualizzati nelle [unità](../../personal/profiles.md#units--formats) selezionate.
 
 - *Numero di **Tracce** nella cartella* — Visualizza il numero di tracce contenute nella cartella selezionata.
 - *Somma totale delle* **Distanze** — Viene visualizzata la lunghezza totale di tutte le tracce nella cartella selezionata, misurata nelle unità selezionate.

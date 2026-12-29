@@ -1,5 +1,5 @@
 ---
-source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
+source-hash: a6cd3dbcbd312d43d13d99d876349a26864ac70f12cc789f0364cfba67d67459
 sidebar_position: 3
 title: Menu Contestuale Mappa
 ---
@@ -152,7 +152,7 @@ Inoltre, il pannello può includere [Dettagli OpenStreetMap](https://wiki.openst
 
 - [Sito web](https://wiki.openstreetmap.org/wiki/Key:website)
 - [Numero di telefono](https://wiki.openstreetmap.org/wiki/Key:contact) — i numeri che includono un [prefisso internazionale](https://wiki.openstreetmap.org/wiki/Key:phone) sono suddivisi in gruppi di cifre per essere più facili da leggere, ad esempio `+33 6 12 34 56 78`. Quando chiami o copi un numero, OsmAnd usa il valore memorizzato in [OpenStreetMap](https://www.openstreetmap.org/).
-- [Orari di apertura](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — mostrati nella lingua dell'app, inclusi giorni della settimana, mesi, festività pubbliche e vacanze scolastiche. I giorni in cui il luogo non è aperto sono contrassegnati come *chiuso*. Se OpenStreetMap contiene la data dell'ultima verifica degli orari di apertura ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), tocca la riga per espanderla. *<Translate android="true" ids="poi_check_date"/>* è mostrata sotto gli orari nel formato di data breve della lingua dell'app.
+- [Orari di apertura](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — mostrati nella lingua dell'app, inclusi giorni della settimana, mesi, festività pubbliche e vacanze scolastiche. I giorni in cui il luogo non è aperto sono contrassegnati come *chiuso*. Se OpenStreetMap contiene la data dell'ultima verifica degli orari di apertura ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), tocca la riga per espanderla. *<Translate android="true" ids="poi_check_date"/>* è mostrata sotto gli orari nel formato di data breve della lingua dell'app (Android) o delle impostazioni regionali del dispositivo (iOS).
 - **<Translate android="true" ids="poi_xmas_opening_hours"/>** — gli orari di apertura di un evento natalizio, come un mercatino di Natale, con il periodo dell'evento nella riga successiva. Se gli orari non possono essere riconosciuti completamente, vengono mostrati così come sono memorizzati in OpenStreetMap. Questi orari non influiscono sullo stato di apertura o chiusura del luogo.
 - [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — la data dell'ultima verifica dei dati dell'oggetto in OpenStreetMap.
 - [Tariffa](https://wiki.openstreetmap.org/wiki/Key:fee)
@@ -185,7 +185,7 @@ Oltre ai campi elencati sopra, OsmAnd può mostrare anche informazioni descritti
 
 Questa parte contiene una parte della descrizione dall'[articolo di Wikipedia](../plugins/wikipedia.md#wikipedia-article), dal [Preferito](../personal/favorites.md) o dalla descrizione del Waypoint; toccando è possibile aprire la descrizione completa.
 
-Se il luogo selezionato ha un articolo di Wikipedia, viene mostrato un'anteprima breve in questa sezione. Quando l'articolo completo non è disponibile offline, appare il pulsante *Leggi su Wikipedia*. Toccandolo si apre una finestra di dialogo con opzioni a seconda dell'accesso dell'utente: gli utenti con un piano acquistato possono scaricare i dati regionali di Wikipedia o aprire l'articolo in un browser, mentre gli utenti gratuiti possono aprire l'articolo online o procedere alla schermata che offre l'accesso offline.
+Se il luogo selezionato ha un articolo di Wikipedia, viene mostrato un'anteprima breve in questa sezione. Quando l'articolo completo non è disponibile offline, appare il pulsante *Leggi su Wikipedia*. Toccandolo si apre una finestra di dialogo con opzioni a seconda dell'accesso dell'utente: gli utenti con un piano acquistato possono scaricare i dati regionali di Wikipedia o aprire l'articolo in un browser, mentre gli utenti gratuiti possono aprire l'articolo online o procedere alla schermata che offre l'accesso offline. Su Android, se il luogo ha anche una propria descrizione in OpenStreetMap, questa viene mostrata sotto l'articolo di Wikipedia. Una descrizione breve viene mostrata per intero e il pulsante *<Translate android="true" ids="context_menu_read_full"/>* appare solo quando il testo non ci sta. Toccare a lungo la descrizione per copiarne il testo.
 
 
 ### Nomi alternativi {#alternative-names}
@@ -405,7 +405,7 @@ Il link OpenStreetMap fornisce un collegamento diretto all'oggetto OpenStreetMap
 
 </Tabs>
 
-Quando si tocca un Luogo Popolare sulla mappa, la sezione **Foto online** nel *menu contestuale dei POI* mostra le anteprime delle immagini provenienti da [Wikipedia](https://www.wikipedia.org/) e [Wikimedia Commons](https://www.wikimedia.org/). Se un POI ha un'immagine [Mapillary](../plugins/mapillary.md) collegata in OpenStreetMap (il tag `mapillary`), questa immagine viene mostrata per prima nella sezione **Foto online**. Il plugin Mapillary non deve essere abilitato.
+Quando si tocca un Luogo Popolare sulla mappa, la sezione **Foto online** nel *menu contestuale dei POI* mostra le anteprime delle immagini provenienti da [Wikipedia](https://www.wikipedia.org/) e [Wikimedia Commons](https://www.wikimedia.org/). Se un POI ha un'immagine [Mapillary](../plugins/mapillary.md) collegata in OpenStreetMap (il tag `mapillary`), questa immagine viene mostrata per prima nella sezione **Foto online**. Il plugin Mapillary non deve essere abilitato. Su Android, seguono le foto collegate con il tag [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax), prima delle foto di Wikimedia. Neanche il [plugin Panoramax](../plugins/panoramax.md) deve essere abilitato.
 
 Toccando una foto si apre la vista **Galleria**, dove è possibile:
 
@@ -446,6 +446,10 @@ Le immagini di Mapillary appaiono come icone fotografiche direzionali, allineate
 - Toccare il pulsante **Aggiungi foto** per contribuire con le proprie foto alla piattaforma Mapillary.
 
 > *Per saperne di più su come attivare e utilizzare questa funzione, consultare la [guida al plugin Mapillary](../plugins/mapillary.md).*
+
+Su Android, è anche possibile visualizzare le immagini a livello stradale di [Panoramax](https://panoramax.xyz/), una piattaforma fotografica con licenza aperta. Le sue sequenze di foto appaiono sulla mappa come un livello separato e toccando un punto foto la foto si apre sopra la mappa.
+
+> *Per saperne di più, consultare la [guida al plugin Panoramax](../plugins/panoramax.md).*
 
 
 ### * Nota audio/video {#-audiovideo-note}
@@ -889,16 +893,16 @@ Nel caso in cui si utilizzi la *Modalità offline* per aggiungere/modificare POI
 <InfoAndroidOnly />
 
 :::note
-Per registrare note audio/video, abilitare il [**plugin Note audio/video**](../plugins/audio-video-notes.md) di OsmAnd.
+Per registrare note audio/video, abilitare il [**plugin File multimediali**](../plugins/audio-video-notes.md) di OsmAnd.
 :::
 
 ![Azione Audio-Video Android](@site/static/img/map/action_av_note_android.png)
 
 Registra o scatta una nota multimediale in un punto selezionato sulla mappa.
 
-- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - crea una [nota audio](../map/point-layers-on-map.md#-audio--video-points-android) nel punto selezionato (crea un nuovo punto sulla sovrapposizione con l'icona audio).
-- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - crea una [nota video](../map/point-layers-on-map.md#-audio--video-points-android) nel punto selezionato (crea un nuovo punto sulla sovrapposizione con l'icona video).
-- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - crea un [punto foto](../map/point-layers-on-map.md#-audio--video-points-android) sulla mappa.
+- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - crea una [nota audio](../map/point-layers-on-map.md#-media-points-android) nel punto selezionato (crea un nuovo punto sulla sovrapposizione con l'icona audio).
+- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - crea una [nota video](../map/point-layers-on-map.md#-media-points-android) nel punto selezionato (crea un nuovo punto sulla sovrapposizione con l'icona video).
+- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - crea un [punto foto](../map/point-layers-on-map.md#-media-points-android) sulla mappa.
 
 
 ## Personalizza {#customize}

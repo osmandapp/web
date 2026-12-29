@@ -82,7 +82,7 @@ Le seguenti impostazioni di alimentazione sono state testate con successo su And
 - (9) **Ottimizza uso batteria** (Sotto *Impostazioni / App / OsmAnd / Batteria* di Android o *Impostazioni / App / 3-puntini / Accesso speciale / Ottimizza uso batteria / Tutte / OsmAnd*) = Escludere OsmAnd dall'ottimizzazione della batteria (fortemente consigliato, anche se non necessario se l'app viene avviata di frequente dall'utente).
 - (10) **Consenti attività in background** = ON per OsmAnd sotto *App / OsmAnd / Batteria* per Android 11
 
-Alcune di queste impostazioni interagiscono tra loro, quindi siate precisi. La migliore ricerca per le impostazioni di cui sopra per nome (con e senza le espressioni tra parentesi). A seconda della vostra versione di Android, potrebbero essere sparse in queste varie schermate delle *Impostazioni di Android*:
+Alcune di queste impostazioni interagiscono tra loro, quindi fai attenzione. La migliore ricerca per le impostazioni di cui sopra per nome (con e senza le espressioni tra parentesi). A seconda della tua versione di Android, potrebbero essere sparse in queste varie schermate delle *Impostazioni di Android*:
 
 - *Assistenza dispositivo*
 - *Assistenza dispositivo / 3-puntini / Automazione*

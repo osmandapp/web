@@ -15,7 +15,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Puoi ottenere OsmAnd gratuitamente partecipando a una delle nostre regolari lotterie. Leggi di più su come registrarsi e partecipare.
 
-Sappiamo che non tutti sono in grado di acquistare OsmAnd su Google Play / App Store per vari motivi, ma molti di voi vorrebbero comunque supportare l'applicazione utilizzandola e diffondendola in tutto il mondo. Siamo orgogliosi della nostra comunità, quindi abbiamo deciso di regalare licenze OsmAnd gratuitamente come ricompensa per il vostro supporto. Il numero di codici promozionali che possiamo fornire è limitato, quindi sceglieremo i vincitori in base ai risultati di un piccolo gioco che abbiamo organizzato per rendere l'intero processo più divertente.
+Sappiamo che non tutti sono in grado di acquistare OsmAnd su Google Play / App Store per vari motivi, ma molti vorrebbero comunque supportare l'applicazione utilizzandola e diffondendola in tutto il mondo. Siamo orgogliosi della nostra comunità, quindi abbiamo deciso di regalare licenze OsmAnd gratuitamente come ricompensa per il tuo supporto. Il numero di codici promozionali che possiamo fornire è limitato, quindi sceglieremo i vincitori in base ai risultati di un piccolo gioco che abbiamo organizzato per rendere l'intero processo più divertente.
 
 **Link utili**:
 - [Visualizza i risultati e i vincitori della lotteria OsmAnd](https://osmand.net/giveaway/)

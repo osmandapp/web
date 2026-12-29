@@ -1,5 +1,5 @@
 ---
-source-hash: 21b1fd8d34d5459a2881d82dd878347eeb0a1d37ee8c942dada4da21348f7d08
+source-hash: aa2df187c6dd39cf02f3e15f514a0294bb46ae718ca466032c89d18b0501ab53
 sidebar_position: 9
 title:  Android Auto
 ios: false
@@ -387,7 +387,9 @@ OsmAnd in *Android Auto* ha una propria impostazione della modalità mappa, sepa
 
 ![Lente d'ingrandimento Mappa in Android Auto](@site/static/img/navigation/auto-car/android_auto_map_magnifier.webp)
 
-La *Lente d'ingrandimento Mappa* modifica l'ingrandimento della mappa sullo schermo di *Android Auto*. Per modificarlo, andare su *Android Auto (OsmAnd) → Pulsante Impostazioni → Lente d'ingrandimento Mappa*, selezionare un valore e toccare *Applica*. Il valore corrente è mostrato sotto *Lente d'ingrandimento Mappa* nell'elenco delle impostazioni.  
+La *Lente d'ingrandimento Mappa* modifica l'ingrandimento della mappa sullo schermo di *Android Auto*. Per modificarlo, andare su *Android Auto (OsmAnd) → Pulsante Impostazioni → Lente d'ingrandimento Mappa*, selezionare un valore e toccare *Applica*. Durante la navigazione, il valore selezionato viene applicato immediatamente e l'elenco delle impostazioni si riapre. Il valore corrente è mostrato sotto *Lente d'ingrandimento Mappa* nell'elenco delle impostazioni. 
+
+Finché non si modifica il valore in *Android Auto*, la mappa utilizza il valore di *Lente d'ingrandimento Mappa* impostato nell'app OsmAnd sul dispositivo. Dopo aver applicato un valore sullo schermo del veicolo, questo viene salvato separatamente e le modifiche sul dispositivo non lo influenzano.
 
 Per scoprire come l'ingrandimento influisce sulla visualizzazione della mappa, vedere [Lente d'ingrandimento Mappa](../map/vector-maps.md#map-magnifier).
 

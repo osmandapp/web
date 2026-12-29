@@ -114,7 +114,7 @@ OsmAnd utilizza i dati di OpenStreetMap per le ricerche di indirizzi, con fonti 
 
 Risoluzione dei problemi con gli indirizzi USA:
 
-1. L'indirizzo inserito viene **suddiviso in componenti**: `[Numero civico] [Nome strada]`, `[Città]`, `[Stato]`, `[CAP]`
+1. L'indirizzo inserito viene **suddiviso in componenti**: `[House Number] [Street Name]`, `[City]`, `[State]`, `[ZIP Code]`
 
 2. Il sistema **controlla prima OSM** per una corrispondenza esatta con numeri civici e strade.
 

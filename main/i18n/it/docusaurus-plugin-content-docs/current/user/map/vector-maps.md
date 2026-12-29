@@ -138,7 +138,7 @@ Vai a: *<Translate android="true" ids="shared_string_menu,configure_map,map_widg
 - **<Translate ios="true" ids="rendering_attr_showSurfaces_name"/>**. Mostra il tipo di superficie stradale. Il colore della strada aiuta a capire qual è la superficie stradale, come asfalto, erba o sabbia. Vedere la [Legenda Mappa](../map-legend/index.md).  
     ![Parametro mappa - Superficie stradale](@site/static/img/map/map-parameter-road-surface.png)
 
-- **<Translate ios="true" ids="rendering_attr_showSurfaceGrade_name"/>**. Indica la qualità della strada. Indica la scorrevolezza (pendenza) della strada. Quanto sono scorrevoli le vostre strade: buone, cattive, forse terribili, ecc. Guardate la [Legenda Mappa](../map-legend/index.md) per determinare la scorrevolezza della vostra strada.  
+- **<Translate ios="true" ids="rendering_attr_showSurfaceGrade_name"/>**. Indica la qualità della strada. Indica la scorrevolezza (pendenza) della strada. Quanto sono scorrevoli le tue strade: buone, cattive, forse terribili, ecc. Guarda la [Legenda Mappa](../map-legend/index.md) per determinare la scorrevolezza della tua strada.  
     ![Parametro mappa - Scorrevolezza strada](@site/static/img/map/map-parameter-road-smoothness.png)
 
 - **<Translate ios="true" ids="rendering_attr_showAccess_name"/>**.  Mostra l'accessibilità della strada: privata o consentita, solo per emergenze o a pedaggio. Visualizza la [Legenda Mappa](../map-legend/index.md) per trovare le strade disponibili.  
@@ -408,7 +408,7 @@ La funzione Rilievo 3D produce un rilievo rialzato e fornisce una rappresentazio
 
 Vai a: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_and.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_and.png)
+![Larghezza delle isobate nautiche](@site/static/img/map/nautical_depth_width_and.png)  ![Colore delle isobate nautiche](@site/static/img/map/nautical_depth_color_and.png)
 
 </TabItem>
 
@@ -416,7 +416,7 @@ Vai a: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plu
 
 Vai a: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,nautical_depth"/>*  
 
-![nautical_depth_width_and](@site/static/img/map/nautical_depth_width_ios.png)  ![nautical_depth_color_and](@site/static/img/map/nautical_depth_color_ios.png)
+![Larghezza delle isobate nautiche](@site/static/img/map/nautical_depth_width_ios.png)  ![Colore delle isobate nautiche](@site/static/img/map/nautical_depth_color_ios.png)
 
 </TabItem>
 
@@ -461,7 +461,7 @@ Vai a: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_
 
 Vai a: *<Translate android="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
-![show-borders-andr](@site/static/img/map/show-borders-andr.png)  
+![Mostra i confini Android](@site/static/img/map/show-borders-andr.png)  
 
 </TabItem>
 
@@ -469,7 +469,7 @@ Vai a: *<Translate android="true" ids="shared_string_menu,configure_map,show_bor
 
 Vai a: *<Translate ios="true" ids="shared_string_menu,configure_map,show_borders_of_downloaded_maps"/>*
 
-![show-borders-ios](@site/static/img/map/show-borders-ios.png)
+![Mostra i confini iOS](@site/static/img/map/show-borders-ios.png)
 
 </TabItem>
 

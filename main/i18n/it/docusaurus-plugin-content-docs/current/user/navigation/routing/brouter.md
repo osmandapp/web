@@ -174,7 +174,7 @@ Quando BRouter è configurato, possiamo confrontare la velocità di pre-calcolo 
 
 ### Altre impostazioni di routing {#other-routing-settings}
 
-- ***<Translate android="true" ids="calculate_osmand_route_without_internet"/>*** (*Navigazione → Impostazioni*, [immagine](../routing/online-routing.md#online-routing-setting)). Se questa opzione è abilitata, OsmAnd aggiunge due segmenti alla traccia calcolata da BRouter: uno da *[La mia posizione](../../map/interact-with-map.md#my-location-and-zoom)* al punto di partenza della traccia e un altro dalla fine della traccia al punto di arrivo del percorso. Questa opzione è attiva se la distanza da o verso la traccia supera i 60 metri.
+- ***<Translate android="true" ids="calculate_osmand_route_without_internet"/>*** (*Navigazione → Impostazioni*, [immagine](../routing/online-routing.md#online-routing-setting)). Se questa opzione è abilitata, OsmAnd aggiunge due segmenti alla traccia calcolata da BRouter: uno da *[La mia posizione](../../map/interact-with-map.md#my-position-and-zoom)* al punto di partenza della traccia e un altro dalla fine della traccia al punto di arrivo del percorso. Questa opzione è attiva se la distanza da o verso la traccia supera i 60 metri.
 
 - Nella sezione [*Ricalcola percorso*](../../navigation/guidance/navigation-settings.md#recalculate-route) dei *Parametri del percorso*, è possibile abilitare e regolare le opzioni di ricalcolo del percorso.
 

@@ -1,5 +1,5 @@
 ---
-source-hash: e98c351cba570a3605d5821b0bfecb95cb14ab0ee196bea305605c28b70da756
+source-hash: 5f0c40dafc071f723cf3e409a25e2160e91c3a7a655a401e44f1a51a32852653
 sidebar_position: 7
 title:  Preferiti
 ---
@@ -90,7 +90,7 @@ Quando si aggiunge un punto dai dati OSM, le informazioni PDI pertinenti vengono
 - **Indirizzo** e **Descrizione** (*Opzionale*).
 - **Gruppo** — Selezionare da un [gruppo di Preferiti](#manage-favorites) esistente o crearne uno nuovo. Su Android è anche possibile selezionare una sottocartella all'interno di un gruppo o crearne una nuova. Le cartelle annidate vengono visualizzate con il loro percorso completo (ad esempio, *Viaggi* / *Italia* / *Roma*).
 - **Personalizzazione visiva** — Icona, colore e forma possono corrispondere all'[aspetto predefinito del gruppo](#change-group-appearance) o essere personalizzati individualmente.
-- **Media** (*solo Android*) — Allega foto, video, registrazioni audio o immagini dalla Galleria o dai File.
+- **File multimediali** (*solo Android*) — Allega foto, video, registrazioni audio o immagini dalla Galleria o dai File.
 
 **NOTA:** Se il livello Preferiti è disabilitato in [Configura mappa](../map/configure-map-menu), l'aggiunta di un nuovo punto preferito abilita automaticamente il livello per rendere visibile il preferito appena aggiunto sulla mappa.
 
@@ -158,22 +158,22 @@ La schermata **Seleziona icona** raggruppa le icone per [categoria](../search/se
 La *cartella Personale* contiene punti speciali come **<Translate android="true" ids="favorite_home_category"/>** e **<Translate android="true" ids="work_button"/>**, spesso utilizzati nella [navigazione](../navigation/setup/route-navigation.md#select-start-point). Questa cartella non ha un *menu a tre punti* e i suoi parametri non possono essere modificati.
 
 
-### Media (solo Android) {#media}
+### File multimediali (solo Android) {#media}
 
 ![Azioni media](@site/static/img/personal/media_actions.webp) ![Menu media](@site/static/img/personal/media_menu.webp)
 
-La sezione Media consente di allegare foto, video, registrazioni audio e immagini a un punto preferito. I media possono essere aggiunti durante la creazione di un preferito, successivamente dalla schermata Modifica preferito o direttamente dal menu contestuale del preferito. Per allegare media, toccare il pulsante *+* nella schermata Modifica preferito o *Aggiungi* nel menu contestuale e scegliere una delle opzioni disponibili:
+La sezione File multimediali consente di allegare foto, video, registrazioni audio e immagini a un punto preferito. I media possono essere aggiunti durante la creazione di un preferito, successivamente dalla schermata Modifica preferito o direttamente dal menu contestuale del preferito. Per allegare media, toccare il pulsante *+* nella schermata Modifica preferito o *Aggiungi* nel menu contestuale e scegliere una delle opzioni disponibili:
 - **Scatta una foto** — Scatta una nuova foto con la fotocamera del dispositivo.
 - **Registra una nota video** — Registra un nuovo video.
 - **Registra una nota audio** — Registra una nota audio. Se OsmAnd non dispone dell'autorizzazione per registrare l'audio, il dispositivo chiede di concederla.
 - **Scegli dalla Galleria** — Seleziona un'immagine esistente dal dispositivo.
 - **Scegli dai File** — Seleziona un'immagine dal file system.
 
-Dopo aver allegato i media, questi vengono visualizzati nella scheda Media nel menu contestuale del preferito. Se non è allegato alcun media, la scheda mostra *Nessun media* e un pulsante *Aggiungi*. La stessa scheda Media è disponibile anche per i [Waypoint](../map/tracks/track-context-menu.md#points--waypoints).
+Dopo aver allegato i media, questi vengono visualizzati nella scheda File multimediali nel menu contestuale del preferito. Se non è allegato alcun media, la scheda mostra *Nessun media* e un pulsante *Aggiungi*. La stessa scheda File multimediali è disponibile anche per i [Waypoint](../map/tracks/track-context-menu.md#points--waypoints).
 
-Le note audio, video e foto create con il [plugin Note audio/video](../plugins/audio-video-notes.md) vengono salvate anche come preferiti con media allegati.
+Le note audio, video e foto create con il [plugin File multimediali](../plugins/audio-video-notes.md) vengono salvate anche come preferiti con media allegati. Tutti i media allegati ai preferiti sono disponibili anche nella [scheda File multimediali](../personal/myplaces.md#media) di I miei luoghi.
 
-La scheda Media mostra le anteprime degli elementi allegati. Gli elementi visualizzati seguono l'ordine di ordinamento selezionato. Toccare *Mostra tutto* per aprire la galleria completa. La galleria mostra tutti i media allegati al preferito selezionato.
+La scheda File multimediali mostra le anteprime degli elementi allegati. Gli elementi visualizzati seguono l'ordine di ordinamento selezionato. Toccare *Mostra tutto* per aprire la galleria completa. La galleria mostra tutti i media allegati al preferito selezionato.
 
 Toccare un elemento qualsiasi per aprirlo a schermo intero. Foto e video possono essere visualizzati direttamente, mentre le registrazioni audio includono i controlli di riproduzione.
 
@@ -275,7 +275,7 @@ Le azioni disponibili per i punti preferiti selezionati sono le seguenti:
 
 - **Condividi** — Esporta i punti selezionati come file Favorites.gpx.
 - **Sposta** — Sposta i punti preferiti selezionati in un'altra cartella.
-- **Cambia aspetto** — Modifica l'aspetto dei punti preferiti selezionati.
+- **Cambia aspetto** — Modifica il colore, l'icona e la forma dei punti preferiti selezionati. Selezionare *<Translate ios="true" ids="shared_string_unchanged"/>* per mantenere lo stile individuale di ciascun punto.
 - **Aggiungi ai segnaposto mappa** — Aggiunge i punti selezionati all'elenco Segnaposto mappa.
 - **Aggiungi alla traccia** — Aggiunge i punti selezionati a una traccia.
 - **Aggiungi alla navigazione** — Aggiunge i punti selezionati alla navigazione.
@@ -319,7 +319,7 @@ Su Android, utilizzare il ***menu a tre punti*** accanto a ogni cartella per ges
 - **<Translate android="true" ids="shared_string_move"/>** — Sposta la cartella selezionata, inclusi tutti i punti preferiti e le sottocartelle annidate, in un'altra cartella. La cartella corrente e le sue sottocartelle non possono essere selezionate come destinazione.
 - **<Translate android="true" ids="shared_string_add_to_map_markers"/>** / **Rimuovi dai segnaposto mappa** — Aggiungere tutti i punti preferiti della cartella all'*elenco Segnaposto mappa* o rimuoverli secondo necessità per una facile consultazione.
 - **<Translate android="true" ids="add_to_a_track"/>** — Aggiungere tutti i punti preferiti della cartella selezionata a una traccia. Questo apre la schermata di selezione della traccia dove è possibile scegliere o creare una traccia.
-- **Aggiungi alla navigazione** (*solo iOS*) — Aggiunge tutti i punti preferiti della cartella selezionata alla navigazione.
+- **<Translate android="true" ids="add_to_navigation"/>** — Aggiunge alla navigazione tutti i punti preferiti della cartella selezionata, comprese le sottocartelle.
 - **<Translate android="true" ids="shared_string_delete"/>** — Eliminare definitivamente la cartella dei preferiti selezionata e tutti i punti in essa contenuti.
 
 ### Modificare l'aspetto del gruppo {#change-group-appearance}
@@ -353,8 +353,10 @@ L'opzione **Modifica aspetto gruppo** consente di impostare uno stile predefinit
 Se i preferiti in una cartella hanno già icone, colori o forme diverse, viene visualizzato lo stato *Originale*. Questo significa che ogni preferito mantiene il suo stile attuale a meno che non se ne selezioni uno nuovo. Al momento del salvataggio, verrà anche richiesto di scegliere come applicare le modifiche:
 
 - **Applica solo ai nuovi punti** — I preferiti esistenti rimangono invariati; i nuovi preferiti erediteranno l'aspetto predefinito.
-- **Applica ai punti esistenti** — Aggiorna solo i preferiti già presenti nella cartella.
+- **<Translate android="true" ids="apply_to_existing"/>** (*solo Android*) — Aggiorna solo i preferiti già presenti nella cartella.
 - **Applica a tutti i punti** — Applica il nuovo stile sia ai preferiti esistenti che a quelli futuri.
+
+Su iOS, per aggiornare solo i preferiti già presenti nella cartella, toccare *<Translate ios="true" ids="apply_to_existing"/>* nella parte inferiore della schermata *<Translate ios="true" ids="default_appearance"/>*. Le modifiche vengono applicate immediatamente.
 
 Questa flessibilità consente di standardizzare l'aspetto di una cartella o di mantenere personalizzazioni uniche mantenendo comunque le impostazioni predefinite per i nuovi punti.
 

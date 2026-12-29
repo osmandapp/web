@@ -1,5 +1,5 @@
 ---
-source-hash: e2d2a90589896b184dc1927313c6823155c2343ca6c4f4fc7075704916696a51
+source-hash: 826b12381bc895622c88f7a76f874d0b5b9e02a1050b38fab5ed095a14ceb753
 sidebar_position: 5
 title:  Aspetto della traccia
 ---
@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Panoramica {#overview}
 
-La funzione **Aspetto della traccia** consente agli utenti di personalizzare la modalità di visualizzazione delle tracce sulla mappa. Ciò include la regolazione del colore, della larghezza, degli indicatori di direzione e di altri elementi visivi. La personalizzazione dell'aspetto della traccia aiuta a differenziare più tracce, a evidenziare percorsi specifici e a migliorare la leggibilità della mappa.
+La funzione **Aspetto della traccia** consente agli utenti di personalizzare la modalità di visualizzazione delle tracce sulla mappa. Ciò include la regolazione del colore, della larghezza, dello stile della linea (solo Android), degli indicatori di direzione e di altri elementi visivi. La personalizzazione dell'aspetto della traccia aiuta a differenziare più tracce, a evidenziare percorsi specifici e a migliorare la leggibilità della mappa.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -138,6 +138,25 @@ Regolare la larghezza della traccia per migliorare la visibilità sulla mappa.
 - **Larghezza basata sul profilo**: può essere impostata tramite *Impostazioni di navigazione → [Personalizza linea del percorso](../../navigation/guidance/navigation-settings.md#customize-route-line)*.
 
 
+### Stile della linea {#line-style}
+
+<InfoAndroidOnly />
+
+![Aspetto della traccia Stile della linea Android](@site/static/img/map/line_style_map.webp) ![Aspetto della traccia Stile della linea Android](@site/static/img/map/line_style_andr.webp)  
+
+Lo stile della linea definisce come viene disegnata la linea della traccia sulla mappa.
+
+- **<Translate android="true" ids="gpx_line_style_solid"/>** — una linea continua. Utilizzato per impostazione predefinita.
+- **<Translate android="true" ids="gpx_line_style_dashed"/>** — una linea composta da trattini.
+- **<Translate android="true" ids="gpx_line_style_dotted"/>** — una linea composta da punti.
+
+La lunghezza dei trattini e dei punti si adatta alla larghezza della traccia selezionata. Lo stile della linea selezionato viene salvato nel file GPX, quindi la traccia lo mantiene dopo la condivisione o l'importazione.
+
+*<Translate android="true" ids="gpx_line_style"/>* è disponibile anche quando si [modifica l'aspetto di più tracce](#change-appearance-for-multiple-tracks) e in *<Translate android="true" ids="default_appearance"/>* della cartella.
+
+**Nota:** *<Translate android="true" ids="gpx_line_style_dashed"/>* e *<Translate android="true" ids="gpx_line_style_dotted"/>* sono disponibili solo per una traccia con un colore uniforme e senza la visualizzazione [Traccia 3D](#3d-track). Quando la traccia è colorata in base ai dati (ad esempio, Velocità, Altitudine o Pendenza) o è abilitata la Traccia 3D, la traccia viene disegnata come una linea continua. Dopo essere tornati a un colore uniforme o aver disattivato la Traccia 3D, lo stile della linea selezionato viene applicato di nuovo. Mentre è applicato *<Translate android="true" ids="gpx_line_style_dashed"/>* o *<Translate android="true" ids="gpx_line_style_dotted"/>*, nell'elenco *Colore* sono disponibili solo colori uniformi.
+
+
 ### Intervallo di divisione {#split-interval}
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -252,7 +271,7 @@ La funzione di traccia 3D è molto utile per attività come il parapendio, dove 
 
 <TabItem value="android" label="Android">
 
-![Aspetto Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.png)  ![Aspetto Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.png)
+![Aspetto Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_1_andr.webp)  ![Aspetto Android](@site/static/img/personal/tracks/my_places_tracks_change_appear_2_andr.webp)
 
 </TabItem>
 
@@ -286,6 +305,9 @@ Opzioni di personalizzazione dell'aspetto in blocco:
 - **Colore** – Applica [colorazione](#color) manuale o basata sui dati.
 
 - **Larghezza** – Regola la [larghezza della linea della traccia](#width) utilizzando preimpostazioni o manualmente.
+
+- **<Translate android="true" ids="gpx_line_style"/>** – Imposta lo [stile della linea](#line-style) della traccia (solo Android).  
+    Stati: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Intervallo di divisione** – [Imposta intervallo](#split-interval) per indicatori di distanza/tempo.  
     Stati: *Invariato*, &nbsp;*Originale*, &nbsp;*Seleziona*: *Tempo* o *Distanza*.

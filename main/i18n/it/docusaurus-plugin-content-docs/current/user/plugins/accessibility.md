@@ -1,5 +1,5 @@
 ---
-source-hash: 1e4aec6f72946e16539e16387ad515a3f9a679af93b952962603672526fc606e
+source-hash: 89b0308bdd98cc705da7d02015eb2f5c89e762c0c7d022da2740f234bb12eb33
 sidebar_position: 1
 title:  Accessibilità
 ---
@@ -25,11 +25,11 @@ L'accessibilità migliora l'usabilità per gli utenti non vedenti e ipovedenti i
 
 ### Come usare (Android) {#how-to-use-android}
 
-![Accessibility](@site/static/img/plugins/Accessibility/access_turned_off.png)
+![Accessibilità](@site/static/img/plugins/Accessibility/access_turned_off.png)
 
 ***Abilita il plugin Accessibilità:***  
 
-1. **Attiva il plugin**: *Menu → Plugins → Accessibility → Enable*.
+1. **Attiva il plugin**: *Menu → Plugin → Accessibilità → Abilita*.
 
 2. **Attiva la modalità accessibilità**:  
    - Vai su *Impostazioni di sistema → Accessibilità* sul tuo dispositivo Android.
@@ -72,6 +72,7 @@ La versione iOS di OsmAnd utilizza gli **strumenti di accessibilità integrati**
 
 2. **Funzionalità supportate**:
    - **Supporto del lettore di schermo** per le interazioni con la mappa.
+   - **Palette di colori**. VoiceOver legge il nome del colore, la sua trasparenza (se il colore è semitrasparente) e se il colore è selezionato. L'opzione *<Translate ios="true" ids="shared_string_duplicate_color"/>* è disponibile per qualsiasi colore come azione di VoiceOver. Per i colori personalizzati sono disponibili anche le opzioni *<Translate ios="true" ids="shared_string_edit_color"/>* e *<Translate ios="true" ids="shared_string_delete_color"/>*.
    - **Gesti personalizzabili** tramite le impostazioni di iOS.
    - Tutti i [gesti standard di OsmAnd](../map/interact-with-map.md#gestures) sono disponibili.
 
@@ -84,7 +85,7 @@ La versione iOS di OsmAnd utilizza gli **strumenti di accessibilità integrati**
 
 Per attivare le funzioni di accessibilità del dispositivo in OsmAnd, è necessario effettuare le seguenti impostazioni:
 
-1. **Abilita il** [plugin Accessibilità](../plugins/index.md#enable--disable):  *Menu → Plugins → Accessibility → Enable*.  
+1. **Abilita il** [plugin Accessibilità](../plugins/index.md#enable--disable):  *Menu → Plugin → Accessibilità → Abilita*.  
 2. **Abilita la modalità accessibilità** sul tuo dispositivo.
 3. Configura le [impostazioni](#plugin-settings) del plugin Accessibilità.
 
@@ -101,7 +102,7 @@ Per abilitare:
 ### Annuncio automatico intelligente {#smart-autoannounce}
 
 Per abilitare:
-*Plugins* → *Accessibility* → *Settings* → *Smart Autoannounce*
+*Plugin* → *Accessibilità* → *Impostazioni* → *Annuncio automatico intelligente*
 
 La funzione **Annuncio automatico intelligente** opera sopra l'Annuncio automatico. Avvia prima l'Annuncio automatico e quindi abilita l'Annuncio automatico intelligente nelle impostazioni del plugin.
 
@@ -114,7 +115,7 @@ Quando l'Annuncio automatico intelligente è abilitato, gli annunci vengono atti
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_accessibility,shared_string_settings"/>*
 
-![Accessibility](@site/static/img/plugins/accessibility/access_new.png)  
+![Accessibilità](@site/static/img/plugins/accessibility/access_new.png)  
 
 Il plugin Accessibilità offre varie impostazioni per personalizzare la navigazione e l'interazione per gli utenti con disabilità. Queste impostazioni vengono applicate per ogni [profilo](../personal/profiles.md) in OsmAnd.
 
@@ -146,7 +147,7 @@ L'impostazione **Stile direzione** definisce come vengono presentate le istruzio
 Questa funzione è progettata per migliorare la consapevolezza spaziale, specialmente per gli utenti ipovedenti che preferiscono l'orientamento basato sull'orologio.
 
 Per abilitare:
-*Menu* → *Plugins* → *Accessibility* → *Settings* → *Direction Style* → scegli **Laterale** o **Orario**.
+*Menu* → *Plugin* → *Accessibilità* → *Impostazioni* → *Stile direzione* → scegli **Laterale** o **Orario**.
 
 :::info nota
 Lo Stile direzione è un'opzione indipendente. Non è collegato all'Annuncio automatico intelligente e funziona indipendentemente dal fatto che l'Annuncio automatico intelligente sia abilitato.

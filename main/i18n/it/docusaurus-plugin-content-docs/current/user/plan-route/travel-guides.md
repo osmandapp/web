@@ -291,7 +291,7 @@ I punti negli *Articoli di viaggio* si riferiscono a waypoint su una traccia GPX
 
 *<Translate android="true" ids="shared_string_menu,configure_map,travel_routes"/>*
 
-Un modo alternativo per sfogliare le *Guide di viaggio* è visualizzarle sulla mappa utilizzando il menu *Configura mappa*. Questa funzione non si applica alla possibilità offerta da OsmAnd di utilizzare Wikivoyage, ma solo alle tracce. Potete leggere di più nel nostro [blog](https://osmand.net/blog/routes#generated-travel-routes).
+Un modo alternativo per sfogliare le *Guide di viaggio* è visualizzarle sulla mappa utilizzando il menu *Configura mappa*. Questa funzione non si applica alla possibilità offerta da OsmAnd di utilizzare Wikivoyage, ma solo alle tracce. È possibile leggere di più nel nostro [blog](https://osmand.net/blog/routes#generated-travel-routes).
 
 ![Menu dei punti delle guide di viaggio](@site/static/img/guides/travel_guides_travel_routes_path.png) ![Menu dei punti delle guide di viaggio](@site/static/img/guides/travel_guides_travel_routes_view.png)
 
@@ -300,11 +300,11 @@ Un modo alternativo per sfogliare le *Guide di viaggio* è visualizzarle sulla m
 
 ![Menu dei punti delle guide di viaggio](@site/static/img/guides/travel_guides_articles_routes_on_the_map.png) ![Menu dei punti delle guide di viaggio](@site/static/img/guides/travel_guides_articles_routes_context_menu.png)  
 
-Dopo aver abilitato la visualizzazione degli *Itinerari di viaggio* nel menu *Configura mappa*, sulla mappa appariranno cerchi di diversi colori. Quelli arancioni rappresentano tracce di percorsi, articoli di percorsi e alcuni waypoint. Toccate un percorso, un articolo o un punto specifico e poi toccate il pulsante *Download* (&#9047;), e potrete [gestirli come una traccia](#manage-as-gpx-track).
+Dopo aver abilitato la visualizzazione degli *Itinerari di viaggio* nel menu *Configura mappa*, sulla mappa appariranno cerchi di diversi colori. Quelli arancioni rappresentano tracce di percorsi, articoli di percorsi e alcuni waypoint. Tocca un percorso, un articolo o un punto specifico e poi tocca il pulsante *Download* (&#9047;), e potrai [gestirli come una traccia](#manage-as-gpx-track).
 
 ### Guide di viaggio personalizzate {#custom-travel-guides}
 
-Vi consigliamo di aggiungere nuovi articoli o modifiche a [Wikivoyage](https://en.wikivoyage.org/). Aggiorniamo le Guide di viaggio circa ogni 6 mesi e potete scaricare nuovi articoli. Potete anche creare la vostra *Guida di viaggio*. Come farlo è descritto nella documentazione tecnica (vedere l'articolo *[Creare una guida di viaggio personalizzata](../../technical/map-creation/create_travel_guide.md)*).
+Si consiglia di aggiungere nuovi articoli o modifiche a [Wikivoyage](https://en.wikivoyage.org/). Aggiorniamo le Guide di viaggio circa ogni 6 mesi ed è possibile scaricare nuovi articoli. È anche possibile creare la propria *Guida di viaggio*. Come farlo è descritto nella documentazione tecnica (vedere l'articolo *[Creare una guida di viaggio personalizzata](../../technical/map-creation/create_travel_guide.md)*).
 
 <!--
 ### Collections of tracks {#collections-of-tracks}
@@ -349,7 +349,7 @@ Nel *[menu contestuale della traccia](../map/tracks/track-context-menu.md)* del 
 
 Negli *articoli della Guida di viaggio* è possibile trovare informazioni utili sulle attrazioni turistiche (informazioni di contatto, link web, prezzi e così via). Molti articoli hanno un pulsante *Wikipedia* che consente di aprire un *[articolo di Wikipedia](../plugins/wikipedia.md)* (online o offline) sul luogo di interesse.  
 
-In alcuni casi, la *[scheda Segnalibri](#explore-and-bookmark)* di OsmAnd vi chiederà di scaricare il [livello mappa di Wikipedia](../plugins/wikipedia.md#download-wikipedia-packages) per sfogliare gli articoli correlati offline.
+In alcuni casi, la *[scheda Segnalibri](#explore-and-bookmark)* di OsmAnd chiederà di scaricare il [livello mappa di Wikipedia](../plugins/wikipedia.md#download-wikipedia-packages) per sfogliare gli articoli correlati offline.
 
 ![Download di Wikipedia per le guide di viaggio](@site/static/img/guides/travel_guides_wikipedia_download.png)
 

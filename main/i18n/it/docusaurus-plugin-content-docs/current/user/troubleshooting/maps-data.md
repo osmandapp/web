@@ -1,5 +1,5 @@
 ---
-source-hash: b2b4863468543cee690b0a3568b81ee3415698752aaf50fecc63c1797c031476
+source-hash: 77d22ffefb6b8805dd03443fcc0f77d07f7dc5e276b1798f0f3b1e0d70fdff20
 sidebar_position: 4
 title:  Mappe e Dati
 ---
@@ -49,12 +49,12 @@ Il team di sviluppo sta attivamente cercando soluzioni più efficienti per migli
 È possibile provare a risolvere il problema del caricamento lento delle mappe specificando la cartella **Download** della scheda SD per l'archiviazione di OsmAnd in *Menu → Impostazioni → Impostazioni OsmAnd → Archiviazione dati → Archiviazione principale → Specificata manualmente*. I seguenti percorsi sono possibili:
 
 - ***/storage/XXXX-XXXX/Download/osmand***  
-   Questo percorso potrebbe causare errori durante l'accesso a più file. Ad esempio, potreste essere in grado di scaricare la mappa Panoramica del mondo, ma altre regioni potrebbero non apparire.
+   Questo percorso potrebbe causare errori durante l'accesso a più file. Ad esempio, potrebbe essere possibile scaricare la mappa Panoramica del mondo, ma altre regioni potrebbero non apparire.
 
 - ***/storage/XXXX-XXXX/Download***  
    Questo percorso dovrebbe funzionare in modo coerente per il download di mappe e altri dati. Tuttavia, si noti che OsmAnd non riconoscerà i file scritti in questa cartella da altre app o programmi (ad es., SasPlanet). Per maggiori dettagli, consultare [questa guida](../../technical/map-creation/create-offline-maps-yourself.md).
 
-"XXXX-XXXX" rappresenta il numero di identificazione univoco della vostra scheda SD, che a volte può essere trovato nel percorso della cartella sotto le opzioni di *Archiviazione esterna 2* o individuato con altri metodi. Ulteriori ricerche e dettagli su questa soluzione sono disponibili [qui](https://github.com/osmandapp/OsmAnd/issues/13254#issuecomment-984467744).
+"XXXX-XXXX" rappresenta il numero di identificazione univoco della scheda SD, che a volte può essere trovato nel percorso della cartella sotto le opzioni di *Archiviazione esterna 2* o individuato con altri metodi. Ulteriori ricerche e dettagli su questa soluzione sono disponibili [qui](https://github.com/osmandapp/OsmAnd/issues/13254#issuecomment-984467744).
 
 #### 3. Opzione di archiviazione "Media" {#3-media-storage-option}
 
@@ -211,7 +211,7 @@ Come usarlo:
 
 - *[Punti tappa](../map/tracks/index.md#types-of-tracks)*. I Punti tappa vengono posizionati lungo i percorsi creati, aiutando a contrassegnare fermate o luoghi specifici lungo il viaggio. È possibile aggiungere descrizioni anche a questi punti. Per aggiungere un punto tappa, fare un *tocco lungo sulla mappa → Indicazioni → aggiungi come punto intermedio*.
 
-- *[Note Audio/Video](../plugins/audio-video-notes.md)*. Queste note consentono di allegare file audio, video o foto a luoghi specifici sulla mappa. Per abilitare, attivare il plugin Note Audio/Video in *Menu OsmAnd → Plugin*. Per aggiungerne una, fare un *tocco lungo → Azioni → scegliere il file richiesto da allegare*.
+- *[Note Audio/Video](../plugins/audio-video-notes.md)*. Queste note consentono di allegare file audio, video o foto a luoghi specifici sulla mappa. Per abilitare, attivare il plugin File multimediali in *Menu OsmAnd → Plugin*. Per aggiungerne una, fare un *tocco lungo → Azioni → Registra una nota audio, Registra una nota video o Scatta una foto*.
 
 - *[Note OSM](../plugins/osm-editing.md#create--modify-osm-note)*. Queste sono segnalazioni che è possibile creare per evidenziare errori o informazioni mancanti su OpenStreetMap. Abilitare il plugin di modifica OSM nel *Menu OsmAnd → Plugin*. Per aggiungere una Nota OSM, fare un *tocco lungo → Azioni → Aggiungi nota OSM*.
 

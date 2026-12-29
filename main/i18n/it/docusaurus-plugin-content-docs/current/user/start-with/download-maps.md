@@ -1,5 +1,5 @@
 ---
-source-hash: 02488ffc13aed2fc0d33253f071c8dbb2d3bc8a182a496a94f4a68885929b5dd
+source-hash: 560896a055e4a174d8a5e70c8e45a29ab6c2fad5c3a5fc094fb0b235b624583e
 sidebar_position: 2
 title:  Scarica Mappe
 ---
@@ -23,7 +23,7 @@ Il caricamento delle mappe nell'app OsmAnd è un passo fondamentale per garantir
 
 Ci sono due modi *principali* per scaricare le mappe: **1)** iniziare dalla [schermata di configurazione iniziale](#initial-setup-screen) o [visualizzare l'elenco delle regioni nel *Menu principale*](#maps-and-resources), oppure **2)** [selezionare la regione richiesta direttamente sulla mappa](#select-on-the-map). Questo offre la flessibilità di selezionare le regioni desiderate e garantisce che le mappe si adattino ai propri piani.  
 
-Sebbene OsmAnd supporti sia le mappe [Vettoriali](../map/vector-maps.md) che [Raster](../map/raster-maps.md), si consiglia di iniziare a lavorare con le mappe vettoriali offline. Questo tipo di mappa (per saperne di più sui [tipi di mappa di OsmAnd](../personal/maps-resources.md#map-types) clicca qui) garantisce il funzionamento affidabile di tutte le funzioni chiave dell'applicazione, tra cui [Ricerca](../search/index.md), [Navigazione](../navigation/index.md) e [Menu contestuale](../map/map-context-menu.md). Questo è particolarmente importante se i vostri viaggi includono spostamenti in luoghi remoti o in luoghi con accesso limitato a Internet.
+Sebbene OsmAnd supporti sia le mappe [Vettoriali](../map/vector-maps.md) che [Raster](../map/raster-maps.md), si consiglia di iniziare a lavorare con le mappe vettoriali offline. Questo tipo di mappa (per saperne di più sui [tipi di mappa di OsmAnd](../personal/maps-resources.md#map-types) clicca qui) garantisce il funzionamento affidabile di tutte le funzioni chiave dell'applicazione, tra cui [Ricerca](../search/index.md), [Navigazione](../navigation/index.md) e [Menu contestuale](../map/map-context-menu.md). Questo è particolarmente importante se i propri viaggi includono spostamenti in luoghi remoti o in luoghi con accesso limitato a Internet.
 
 
 ## Schermata di Configurazione Iniziale {#initial-setup-screen}
@@ -161,7 +161,7 @@ Sullo schermo piccolo, la mappa selezionata per il download sarà evidenziata in
 
 <TabItem value="android" label="Android">
 
-![Funzione di ricerca per scaricare la mappa Android](@site/static/img/settings/search_download_map_3_andr.png) ![Funzione di ricerca per scaricare la mappa Android](@site/static/img/settings/search_download_map_4_andr.png)
+![Funzione di ricerca per scaricare la mappa Android](@site/static/img/settings/search_download_map_3_andr.webp) ![Funzione di ricerca per scaricare la mappa Android](@site/static/img/settings/search_download_map_4_andr.webp)
 
 </TabItem>
 
@@ -175,7 +175,9 @@ Sullo schermo piccolo, la mappa selezionata per il download sarà evidenziata in
 
 La ricerca facilita la ricerca di una mappa o di una regione specifica, fornendo un modo comodo e rapido per scaricare i dati necessari. È possibile trovare e scaricare la mappa utilizzando la [funzione di ricerca](../search/index.md).
 
-- Avviare una ricerca inserendo il nome di un paese o di una regione nel campo di ricerca. Quindi selezionare la mappa richiesta dall'elenco che appare.
+- Avviare una ricerca inserendo il nome di un paese, di una regione o di una città nel campo di ricerca. Quindi selezionare la mappa richiesta dall'elenco che appare.
+- I risultati sono suddivisi in *<Translate android="true" ids="regions"/>* e *<Translate android="true" ids="shared_string_maps"/>*. La seconda riga di un risultato mostra il paese a cui appartiene.
+- Quando si cerca una città, i risultati mostrano la mappa che la comprende. Ad esempio, `Amsterdam` trova la mappa *Olanda Settentrionale*. Il nome della città viene visualizzato sopra il nome della mappa.
 - Le mappe disponibili per il download sono visualizzate in grigio con un'icona di download, le mappe scaricate hanno un colore verde e un pulsante di menu.
-- Toccare il nome del risultato richiesto e si aprirà l'elenco delle mappe della regione.
+- Toccare una regione per aprire l'elenco delle sue mappe.
 - Selezionare i [tipi di mappa](../personal/maps-resources.md#map-types): *Mappa standard, Mappa solo stradale, Curve di livello, Wikipedia*.

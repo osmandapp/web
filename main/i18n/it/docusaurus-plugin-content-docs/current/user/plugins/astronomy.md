@@ -1,5 +1,5 @@
 ---
-source-hash: 130c83b8f6cc63700c70288424f77bbacf7aa8e0dc8112b623117a5229a4b17c
+source-hash: 0bc5d1b764cab40892d234cdb526a78904f75c7073c9a61d6b8a905043b2f4c1
 sidebar_position: 3
 title:  Astronomia
 unlistead: true
@@ -329,7 +329,7 @@ Questa sezione controlla le principali modalità di visualizzazione della Mappa 
 
 - **<Translate android="true" ids="map_2d"/> / <Translate android="true" ids="map_3d"/>**. Passa tra una vista del percorso celeste (2D), che mostra il cielo come una cupola proiettata con i percorsi degli oggetti, e una vista del cielo in stile globo (3D) che rappresenta la sfera celeste.
 - **<Translate android="true" ids="shared_string_map"/>**. Abilita una vista aggiuntiva della mappa terrestre visualizzata sotto la Mappa stellare, permettendo di correlare gli oggetti celesti con l'ambiente geografico reale.
-- **<Translate android="true" ids="red_filter"/>**. Applica un filtro colore rosso all'intera schermata per ridurre l'inquinamento luminoso e preservare la visione notturna durante le osservazioni del cielo buio.
+- **<Translate android="true" ids="red_filter"/>**. Applica un filtro colore rosso all'intera schermata per ridurre l'inquinamento luminoso e preservare la visione notturna durante le osservazioni del cielo buio. Su Android, la barra di stato e la barra di navigazione sono nascoste mentre il filtro è attivo, tranne in Ricerca. Scorri dal bordo dello schermo per mostrarle per un momento.
 
 ### Oggetti visibili {#visible-objects}
 

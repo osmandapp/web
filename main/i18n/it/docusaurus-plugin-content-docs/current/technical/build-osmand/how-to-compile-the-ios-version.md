@@ -88,7 +88,7 @@ org.gradle.caching=true
   $ ./prepare.sh
   ```
 
-  Errore: `Xcode non configurato correttamente. Potrebbe essere necessario confermare la licenza...`.
+  Errore: `Xcode not set up properly. You may need to confirm the license...`.
   Soluzione: cambia XcodeCommandLineTools con l'app Xcode, conferma la licenza e cambialo di nuovo.
   ```
   $ sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
@@ -98,12 +98,12 @@ org.gradle.caching=true
 
   Soluzione 2: verifica se xcrun è disponibile: ``` /usr/bin/xcrun -find xcrun ```. Se ottieni: ``` xcrun: error: unable to find utility "xcrun", not a developer tool or in PATH ```. Quindi apri Xcode > Preferenze > Posizioni e nel campo "Strumenti da riga di comando" seleziona i tuoi strumenti da riga di comando "Xcode XX.X" ed esegui di nuovo `$ ./prepare.sh`.
 
-  Soluzione 3: Errore: `Errore CMake ... iphoneos non è un SDK iOS`.
+  Soluzione 3: Errore: `CMake Error ... iphoneos is not an iOS SDK`.
   ```
   $ sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
   ```
 
-  Soluzione 4: Se ottieni un errore come questo: ``` CMake Error at CMakeLists.txt:1 (cmake_minimum_required): CMake 3.21.2 o superiore è richiesto. Stai eseguendo la versione 3.11.2 ```. Quindi scarica l'installer dmg dal sito web di CMake ed esegui l'installazione manuale. Ed esegui di nuovo `$ ./prepare.sh`.
+  Soluzione 4: Se ottieni un errore come questo: ``` CMake Error at CMakeLists.txt:1 (cmake_minimum_required): CMake 3.21.2 or higher is required.  You are running version 3.11.2 ```. Quindi scarica l'installer dmg dal sito web di CMake ed esegui l'installazione manuale. Ed esegui di nuovo `$ ./prepare.sh`.
   ```
   https://cmake.org/download/
   ```
@@ -129,7 +129,7 @@ org.gradle.caching=true
 
 ## Risoluzione dei problemi {#troubleshooting}
 ### Pulizia dei file temporanei. {#cleaning-temp-files}
-  - In caso di errori di build, puoi premere in Xcode: ```Prodotto -> Pulisci cartella build```
+  - In caso di errori di build, puoi premere in Xcode: ```Product -> Clean build folder```
   - Chiudi Xcode.
   - Elimina le cartelle `baked` e `binaries` nella directory `OsmAnd` (se esiste già).
   - Vai alla cartella ```core/external/qtbase-ios/``` ed elimina tutte le cartelle che iniziano con ```upstream```.
@@ -143,7 +143,7 @@ org.gradle.caching=true
   - In caso di ```ld: library not found for -lOsmAndCore_static_standalone```:
   - Navigatore progetto -> OsmAnd_projects -> OsmAnd_projects (nell'elenco Progetto/Target) -> Impostazioni build -> Tutto -> Architetture -> Architetture escluse -> Debug
   - Aggiungi un campo stringa di tipo ```Any IOS Simulator SDK``` con valore ```arm64```. (dovrai aggiungerlo dopo ogni esecuzione di prepare.sh)
-  - Compila il progetto. In caso di errori, esegui di nuovo tutte le istruzioni da ```11. Risoluzione dei problemi - pulizia dei file temporanei.``` e ```prepare.sh```.
+  - Compila il progetto. In caso di errori, esegui di nuovo tutte le istruzioni da ```11. Troubleshooting - cleaning temp files.``` e ```prepare.sh```.
 
 ## Addon di debug Kotlin (opzionale) {#kotlin-debug-addon-optional}
 ```
@@ -164,6 +164,6 @@ $ echo "command script import ~/qtlldb/both.py" >> ~/.lldbinit-Xcode
 ```
 
 ## File di inizializzazione LLDB (opzionale) {#lldb-init-file-optional}
-XCode 16+ non carica automaticamente `~/.lldbinit-Xcode`, quindi configuralo manualmente utilizzando il menu `Prodotto - Schema - Modifica schema - Esegui - File di inizializzazione LLDB`.
+XCode 16+ non carica automaticamente `~/.lldbinit-Xcode`, quindi configuralo manualmente utilizzando il menu `Product - Scheme - Edit scheme - Run - LLDB Init File`.
 
 Dopo aver impostato questi parametri, riavvia il computer.

@@ -1,5 +1,5 @@
 ---
-source-hash: 36038585c23bb2f3013d8163abd46b60138b3a6da9250431b659a3e72f6f0695
+source-hash: 96d54aa00905d40b4d121a500a43a858e5dbdf2ca049f677a0ec64b7e61b3592
 sidebar_position: 2
 title:  Acquisti iOS
 ---
@@ -36,7 +36,7 @@ import Translate from '@site/src/components/Translate.js';
 
 | Piano | Descrizione | Disponibilità | Note |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | Un **piano gratuito** che fornisce l'accesso a [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) per *Preferiti*, *Impostazioni* e *Modifiche/note OSM*. | Disponibile per tutti gli utenti della versione gratuita di OsmAnd. | Limitato alle funzionalità cloud di base e a **5MB** di spazio di archiviazione. |
+| **OsmAnd Start** | Un **piano gratuito** che fornisce l'accesso a [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) per *Preferiti*, *Impostazioni*, *modifiche/note OSM*, *cronologia di ricerca e navigazione*, *marcatori attivi e cronologia dei marcatori* e *azioni rapide*. | Disponibile per tutti gli utenti della versione gratuita di OsmAnd. | **5 MB** di spazio di archiviazione condiviso; **2 MB** per file compresso. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | Un **acquisto in-app** o un **abbonamento** che sblocca funzionalità avanzate per l'app gratuita OsmAnd. | Disponibile su [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Può essere aggiunto alla [Condivisione in famiglia di Apple](https://support.apple.com/en-us/HT201088). |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | Un **piano di abbonamento** che sblocca funzionalità avanzate aggiuntive e [funzionalità pro](#pro-features). | Disponibile su [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Fornisce accesso completo alle funzionalità di OsmAnd Cloud. |
 
@@ -96,10 +96,9 @@ Nell'elenco sono riportate le informazioni sui prezzi dei prodotti OsmAnd per le
 | [Accesso senza pubblicità](#free-and-paid-features) | Senza pubblicità | Senza pubblicità | Senza pubblicità |
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Tutte le funzionalità Pro](#pro-features) | **-** | **-** | ✔ |
-| [Download delle mappe](../start-with/download-maps.md) |  <details><summary>**5 download di mappe** <br /> (l'aggiornamento della mappa conta come download):</summary> <br /> - Il download o l'aggiornamento della mappa si intende solo per il download-aggiornamento della mappa di un paese (regione).<br /> - **Mappa panoramica del mondo**, **Correzione dell'altitudine mondiale**, **Caratteri della mappa** e **Istruzioni vocali** non vengono conteggiati come 5 possibilità di download.</details> | ✔ | ✔ |
-| [Aggiornamenti mensili delle mappe](../personal/maps-resources.md#updates-menu) |  <details><summary>**Una volta al mese** <br /> (con 2 giorni di ritardo):</summary> * limitato a 5 download (l'aggiornamento della mappa conta come download) </details> |  ✔ | ✔ |
+| [Download delle mappe](../start-with/download-maps.md) | <details><summary>**Download di mappe limitati**<br/>(1 regione selezionata)</summary> - Una regione è un paese, oppure uno stato negli USA, in Canada, Russia, Brasile, India, Cina e Australia. <br/> - La prima mappa scaricata imposta la regione gratuita. <br/> - La mappa panoramica del mondo e le mappe dei plugin, come le curve di livello e Wikipedia, non vengono conteggiate. <br/> - [Maggiori informazioni](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Aggiornamenti mensili delle mappe](../personal/maps-resources.md#updates-menu) | <details><summary>**Una volta al mese** <br /> (con 2 giorni di ritardo):</summary> Gli aggiornamenti delle mappe già presenti sul dispositivo sono gratuiti.</details> | ✔ | ✔ |
 | [Aggiornamenti orari delle mappe](../personal/maps-resources.md#live-updates)<br/>Aggiornamenti Live (ritardo di 1 ora) - [**](#-map-updates) | **-** | **-**| ✔ |
-| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [Rilievo 3D](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Dati topografici](../plugins/topography.md#overview)<br/>(Curve di livello e Terreno) | **-** | ✔ | ✔ |
 | [Personalizzazione del colore della griglia delle coordinate](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -111,7 +110,9 @@ Nell'elenco sono riportate le informazioni sui prezzi dei prodotti OsmAnd per le
 | [Plugin Astronomia](../plugins/astronomy.md) — [Pianificazione delle osservazioni](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Plugin Astronomia](../plugins/astronomy.md) — [Modalità AR interattiva](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Plugin Astronomia](../plugins/astronomy.md) — [Mappa del cielo offline](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
+| [Colore di sfondo personalizzato dei widget](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Navigazione offline e online](../navigation/index.md)<br/>con indicazioni svolta per svolta | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Ricerca istantanea offline](../search/index.md) | ✔ | ✔ | ✔ |
 | [Registrazione del viaggio](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Esporta tracce GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

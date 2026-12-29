@@ -1,5 +1,5 @@
 ---
-source-hash: e69343f9eb21e770166c3f64840279d4909964e16e57f6ff88c67cf26d0d4397
+source-hash: d42f7501a0b6bab8d26355d55d1445bb8085360cd004088dfb22a56389cce3b0
 sidebar_position: 2
 sidebar_label:  Account
 title: Account OsmAnd
@@ -29,7 +29,7 @@ Per accedere alle funzionalità di OsmAnd Web, devi creare un account. Segui la 
 
 - Vai al [**Portale Mappe di OsmAnd**](https://osmand.net/map).
 - Apri il menu **Account**.
-- Seleziona **Crea nuovo account**. Si apre la finestra di dialogo Crea nuovo account.
+- Seleziona **Crea un nuovo account**. Si apre la finestra di dialogo Crea un nuovo account.
 - Nel campo **Email**, inserisci l'indirizzo email da utilizzare per il tuo account OsmAnd e fai clic su **Continua**.
 - Un codice di verifica viene inviato a questo indirizzo email. Controlla la tua casella di posta (e la cartella spam se necessario).
 - Nella finestra di dialogo successiva, inserisci il codice di verifica e fai clic su **Continua** per confermare la tua email. Se non hai ricevuto il codice, usa il collegamento **Non ho ricevuto il codice di verifica** e segui le istruzioni.
@@ -79,13 +79,15 @@ Qui puoi visualizzare un elenco di tutti gli acquisti associati alla tua email:
 - Prodotti una tantum (ad es. Maps+ o edizioni speciali).
 - Sottoscrizioni che si rinnovano mensilmente o annualmente.
 
+I prodotti una tantum non più validi, ad esempio gli acquisti rimborsati, e le sottoscrizioni scadute da più di un mese non vengono mostrati nell'elenco.
+
 Per ogni elemento l'elenco mostra:
 - Nome del prodotto e icona.
 - Tipo – sottoscrizione mensile, sottoscrizione annuale o pagamento una tantum.
 - Stato – *Attivo, Scaduto o Annullato*.
 - Informazioni sulla data.
 
-Se fai clic su un prodotto nell'elenco, si apre la pagina dei dettagli. Lì puoi vedere dove è stato acquistato il prodotto (*Google Play, Apple App Store, Huawei AppGallery, Amazon* o *OsmAnd Web*) e trovare un collegamento o istruzioni su come gestire o annullare la sottoscrizione nel negozio corrispondente. Se il prodotto è stato acquistato su OsmAnd Web (FastSpring), la pagina dei dettagli mostra un collegamento **Gestisci abbonamento** che apre il portale di gestione account FastSpring, dove puoi aggiornare il metodo di pagamento, annullare o riattivare la sottoscrizione, modificare il piano o scaricare le fatture.
+Se fai clic su un prodotto nell'elenco, si apre la pagina dei dettagli. Lì puoi vedere dove è stato acquistato il prodotto (*Google Play, Apple App Store, Huawei AppGallery, Amazon* o *OsmAnd Web*) e trovare un collegamento o istruzioni su come gestire o annullare la sottoscrizione nel negozio corrispondente. Se il prodotto è stato acquistato su OsmAnd Web (FastSpring), la pagina dei dettagli mostra un collegamento **Gestisci la sottoscrizione** che apre il portale di gestione account FastSpring, dove puoi aggiornare il metodo di pagamento, annullare o riattivare la sottoscrizione, modificare il piano o scaricare le fatture.
 
 Se non ci sono ancora acquisti collegati al tuo account, questa sezione mostra uno stato vuoto con il messaggio **Non hai ancora acquisti** e un pulsante **Scopri di più** che porta a una pagina con i piani OsmAnd disponibili e le opzioni di aggiornamento.
 
@@ -100,24 +102,24 @@ La Sincronizzazione cloud ti consente di accedere ai dati che hai sincronizzato 
 Questi elementi diventano visibili nel menu subito dopo l'accesso al sito web. Per aggiornare queste informazioni, devi sincronizzare i tuoi dati dai tuoi dispositivi utilizzando l'azione [Sincronizza ora](https://osmand.net/docs/user/personal/osmand-cloud#last-sync) nell'app mobile.
 
 La disponibilità della Sincronizzazione cloud dipende dal tipo di account:
-- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – sincronizza [Preferiti](../web/web-favorites.md) e li visualizza sul web.
+- [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) – sincronizza [Preferiti](../web/web-favorites.md) e li visualizza sul web. I backup degli altri [tipi di dati supportati](../personal/osmand-cloud.md#osmand-start), tra cui cronologia, marcatori, gruppi di itinerario (Android) e Azioni rapide, possono essere scaricati tramite [I miei dati](#my-data).
 - OsmAnd Pro – sincronizza [Tracce](../web/web-tracks.md), Preferiti e [Backup](#my-data), e sblocca l'accesso completo al web ai dati cloud.
 
 ![Traccia in OsmAnd Web](@site/static/img/web/web_track_start.png) ![Traccia in OsmAnd Web](@site/static/img/web/web_track_pro.png)
 
 ### OsmAnd Cloud {#osmand-cloud}
 
-Quando sei connesso, la sezione OsmAnd Cloud appare in Menu → Impostazioni e include Modifiche e Cestino.
+Quando sei connesso, la sezione OsmAnd Cloud appare in Menu → Impostazioni e include Cambiamenti e Cestino.
 
-L'opzione **Modifiche** mostra un elenco cronologico dei file memorizzati nel tuo account OsmAnd Cloud. Gli elementi sono raggruppati per mese e includono il nome del file, il tipo di modifica (ad esempio, aggiunto, modificato o eliminato), l'ora dell'ultimo aggiornamento e il dispositivo che l'ha creato. Per ogni voce, puoi aprire il menu a tre punti e scegliere *Scarica* per salvare il file selezionato sul tuo computer, oppure *Elimina*.
+L'opzione **Cambiamenti** mostra un elenco cronologico dei file memorizzati nel tuo account OsmAnd Cloud. Gli elementi sono raggruppati per mese e includono il nome del file, il tipo di modifica (ad esempio, aggiunto, modificato o eliminato), l'ora dell'ultimo aggiornamento e il dispositivo che l'ha creato. Per ogni voce, puoi aprire il menu a tre punti e scegliere *Scarica* per salvare il file selezionato sul tuo computer, oppure *Elimina*.
 
-L'opzione **Cestino** contiene i file che sono stati eliminati da OsmAnd Cloud. L'elenco è anch'esso raggruppato per mese e mostra quando ogni file è stato rimosso e da quale dispositivo. Usa il menu a tre punti accanto a un file per scaricarne una copia (*Scarica*), ripristinarlo (*Ripristina dal cestino*: il file torna in OsmAnd Cloud e diventa di nuovo disponibile nei tuoi dati) o rimuoverlo permanentemente (*Elimina subito*). Questo aiuta a prevenire la perdita accidentale di dati pur consentendo di liberare lo spazio di archiviazione cloud quando sei sicuro che un file non è più necessario. Puoi anche eliminare tutti gli elementi cancellati in una volta sola facendo clic sull'icona del Cestino nell'intestazione del pannello Cestino. Si apre la finestra di dialogo **Svuota cestino**, dove confermi l'eliminazione per rimuovere permanentemente tutti i file dal Cestino.
+L'opzione **Cestino** contiene i file che sono stati eliminati da OsmAnd Cloud. L'elenco è anch'esso raggruppato per mese e mostra quando ogni file è stato rimosso e da quale dispositivo. Usa il menu a tre punti accanto a un file per scaricarne una copia (*Scarica*), ripristinarlo (*Ripristina dal cestino*: il file torna in OsmAnd Cloud e diventa di nuovo disponibile nei tuoi dati) o rimuoverlo permanentemente (*Cancella immediatamente*). Questo aiuta a prevenire la perdita accidentale di dati pur consentendo di liberare lo spazio di archiviazione cloud quando sei sicuro che un file non è più necessario. Puoi anche eliminare tutti gli elementi cancellati in una volta sola facendo clic sull'icona del Cestino nell'intestazione del pannello Cestino. Si apre la finestra di dialogo **Svuota il cestino**, dove confermi l'eliminazione per rimuovere permanentemente tutti i file dal Cestino.
 
 ![Cloud di OsmAnd Web](@site/static/img/web/web_changes.png) ![Cloud di OsmAnd Web](@site/static/img/web/web_trash.png)
 
-### App collegate {#connected-apps}
+### App connesse — Garmin Connect {#connected-apps}
 
-La sezione **App connesse** consente di collegare servizi esterni al tuo account OsmAnd. Attualmente supporta l'integrazione con [Garmin Connect™](https://connect.garmin.com/app/), che permette la sincronizzazione automatica delle attività Garmin. Per aprirla, vai a: *Mappa OsmAnd Web → Account → App connesse*.
+La sezione **App connesse** consente di collegare servizi esterni al tuo account OsmAnd. L'integrazione con [Garmin Connect™](https://connect.garmin.com/app/) offre la sincronizzazione automatica delle attività Garmin. Per aprirla, vai a: *Mappa OsmAnd Web → Account → App connesse*.
 
 L'integrazione con Garmin Connect è disponibile solo per gli utenti [OsmAnd Pro](https://osmand.net/docs/user/purchases/). Se non hai un abbonamento Pro attivo, selezionando l'elemento Garmin Connect si apre la pagina dei prezzi.
 
@@ -131,7 +133,39 @@ Le attività sono raggruppate in categorie come Ciclismo, Camminata e corsa, Spo
 
 Per disconnettere il tuo account Garmin Connect™, vai su *Impostazioni → Disconnetti* e conferma l'azione. Le tracce precedentemente importate rimangono nella cartella Garmin Connect, ma le nuove attività non verranno più sincronizzate.
 
-![Garmin Connect](@site/static/img/web/garmin_connect_new.png) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+![Garmin Connect](@site/static/img/web/garmin_connect_new.webp) ![Garmin Connect](@site/static/img/web/garmin_connect_2_new.png)
+
+
+### App connesse — Assistenti IA {#ai-assistants}
+
+Gli assistenti IA, come Claude, possono lavorare con i tuoi dati di OsmAnd Cloud su richiesta. Ad esempio, un assistente può trovare un preferito, analizzare una traccia registrata, creare un percorso tra punti o salvare una nuova traccia su OsmAnd Cloud. L'assistente non riceve mai la tua password OsmAnd.
+
+Gli assistenti IA sono disponibili solo per gli utenti [OsmAnd Pro](https://osmand.net/docs/user/purchases/). Se non hai un abbonamento Pro attivo, l'elemento **Assistenti IA** mostra il pulsante Pro.
+
+L'accesso è disattivato per impostazione predefinita. Per consentirlo, vai a *Mappa OsmAnd Web → Account → App connesse* e attiva l'interruttore **Assistenti IA**.
+
+Per collegare un assistente:
+
+1. Nell'assistente, aggiungi un connettore personalizzato con l'URL del server `https://osmand.net/mcp`.
+2. Accedi al tuo account OsmAnd quando l'assistente apre la pagina OsmAnd.
+3. Nella pagina delle autorizzazioni, scegli **Visualizzazione** o **Modifica** per ogni gruppo di dati e approva l'accesso. Modifica include Visualizzazione ed è sempre disattivata all'inizio.
+
+Gruppi di dati:
+
+- **Account** — email e stato di OsmAnd Pro (solo visualizzazione).
+- **Preferiti** — luoghi salvati e i loro gruppi.
+- **Tracce** — tracce GPX e cartelle delle tracce.
+- **Marcatori sulla mappa** — marcatori e itinerari.
+- **Modifiche OSM** — le tue modifiche e note di OpenStreetMap.
+- **Cronologia** — cronologia di ricerca e navigazione.
+- **Impostazioni** — profili, plugin, azioni rapide, fonti delle mappe.
+- **Altri file** — stili di mappa, file di instradamento, note multimediali, mappe.
+
+Le tracce e gli altri file salvati da un assistente compaiono in OsmAnd Cloud e vengono sincronizzati con le app mobili OsmAnd.
+
+Gli assistenti collegati sono elencati sotto l'interruttore **Assistenti IA**, ciascuno con un riepilogo delle sue autorizzazioni. Seleziona un assistente per aprire la finestra di dialogo **Autorizzazioni**, dove puoi modificare Visualizzazione e Modifica per ogni gruppo e selezionare **Salva**. Le modifiche si applicano alla richiesta successiva dell'assistente. Per rimuovere l'accesso di un assistente, seleziona **Disconnetti**. Disattivando l'interruttore **Assistenti IA** vengono disconnessi tutti gli assistenti.
+
+![Autorizzazioni degli assistenti IA](@site/static/img/web/ai_assistants_permissions.webp)
 
 
 ## Risoluzione dei problemi {#troubleshooting}
@@ -147,7 +181,7 @@ Se non ricordi la tua password, usa il collegamento **Non ho o ho dimenticato la
 Per aggiornare il tuo indirizzo email,  
 vai a *Menu Generale → Account → Email → ⋮ → Cambia email*
 
-Appare la finestra di dialogo Cambia email. Un codice di verifica viene inviato all'indirizzo email corrente. Inserisci questo codice nel campo **Codice dalla vecchia email**, specifica il nuovo indirizzo in **Nuova email**, quindi seleziona **Avanti**. Un secondo codice di verifica viene inviato al nuovo indirizzo email. Inseriscilo nel campo **Codice dalla nuova email** e seleziona **Fine**. Quando il codice viene accettato, appare il messaggio *Email cambiata con successo*. Per motivi di sicurezza, una notifica viene inviata anche al tuo precedente indirizzo email.
+Appare la finestra di dialogo Cambia email. Un codice di verifica viene inviato all'indirizzo email corrente. Inserisci questo codice nel campo **Codice dalla vecchia email**, specifica il nuovo indirizzo in **Nuova email**, quindi seleziona **Successivo**. Un secondo codice di verifica viene inviato al nuovo indirizzo email. Inseriscilo nel campo **Codice dalla nuova email** e seleziona **Fine**. Quando il codice viene accettato, appare il messaggio *Email cambiata con successo*. Per motivi di sicurezza, una notifica viene inviata anche al tuo precedente indirizzo email.
 
 ![Account OsmAnd Web](@site/static/img/web/web_email_new.png)
 
@@ -159,7 +193,7 @@ Il pannello Account OsmAnd contiene i controlli per terminare la sessione web co
 
 Per disconnetterti, apri Account OsmAnd e usa il pulsante **Esci** nell'angolo in alto a destra del pannello (icona con una freccia che esce da un quadrato). Selezionando Esci si chiude il pannello dell'account e termina la sessione attiva sul sito web.
 
-Per eliminare un account, seleziona **Elimina account** in fondo al pannello Account OsmAnd. Appare una finestra di dialogo di conferma con il messaggio *“Vuoi davvero farlo?”* e una breve spiegazione che tutti i dati e i dettagli dell'account verranno rimossi da OsmAnd Cloud e i dispositivi secondari perderanno l'accesso alle funzionalità a pagamento. Un codice di verifica viene inviato all'indirizzo email dell'account. Inserisci l'indirizzo email del tuo account nel campo **Il tuo indirizzo email**. Se il campo è vuoto o l'indirizzo non corrisponde all'account con cui hai effettuato l'accesso, appare un errore sotto il campo e non viene inviato nulla. Inserisci il codice nel campo **Codice dall'email**. Se il codice non è corretto, appare un errore sotto questo campo. Scegli **ELIMINA ACCOUNT** per completare il processo. Questa operazione è permanente e non può essere annullata.
+Per eliminare un account, seleziona **Elimina l'account** in fondo al pannello Account OsmAnd. Appare una finestra di dialogo di conferma con il messaggio *“Vuoi davvero farlo?”* e una breve spiegazione che tutti i dati e i dettagli dell'account verranno rimossi da OsmAnd Cloud e i dispositivi secondari perderanno l'accesso alle funzionalità a pagamento. Un codice di verifica viene inviato all'indirizzo email dell'account. Inserisci l'indirizzo email del tuo account nel campo **Il tuo indirizzo email**. Se il campo è vuoto o l'indirizzo non corrisponde all'account con cui hai effettuato l'accesso, appare un errore sotto il campo e non viene inviato nulla. Inserisci il codice nel campo **Codice dall'email**. Se il codice non è corretto, appare un errore sotto questo campo. Scegli **ELIMINA L'ACCOUNT** per completare il processo. Questa operazione è permanente e non può essere annullata.
 
 ![Account OsmAnd Web](@site/static/img/web/web_delete.webp)
 

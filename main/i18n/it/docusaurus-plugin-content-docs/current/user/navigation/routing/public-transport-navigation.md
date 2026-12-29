@@ -17,7 +17,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 ## Panoramica {#overview}
 
-La navigazione con i trasporti pubblici nell'app OsmAnd consente di elaborare i percorsi utilizzando i trasporti pubblici, il che vi aiuterà sicuramente a muovervi più velocemente nella "giungla di cemento".
+La navigazione con i trasporti pubblici nell'app OsmAnd consente di elaborare i percorsi utilizzando i trasporti pubblici, il che aiuterà sicuramente a muoversi più velocemente nella "giungla di cemento".
 
 I dati sui percorsi del trasporto pubblico sono presi dal progetto [OpenStreetMap](http://openstreetmap.org/). OsmAnd utilizza lo [schema PTv2](https://wiki.openstreetmap.org/wiki/Public_transport) per la navigazione. OsmAnd supporta i seguenti percorsi OpenStreetMap per la navigazione: *autobus*, *filobus*, *taxi collettivo*, *funicolare*, *metropolitana*, *metropolitana leggera*, *monorotaia*, *treno*, *tram*, *traghetto*. La velocità predefinita per ogni tipo di veicolo è configurata in [Routing xml](../../../technical/build-osmand/routing.md) e viene utilizzata per trovare i percorsi più veloci.
 
@@ -166,7 +166,7 @@ Il parametro più importante che influisce su questa profondità è il **Numero 
 
 Questo parametro influisce anche direttamente sulla disponibilità e sulla qualità dei percorsi. Se il valore è impostato troppo basso (ad esempio, 0), OsmAnd potrebbe non riuscire a trovare percorsi adatti o suggerire opzioni non ottimali, anche quando esistono percorsi migliori con trasferimenti.
 
-Utilizziamo **2** come valore predefinito, che sembra ottimale per le reti di trasporti pubblici moderne. Se si verificano prestazioni basse o errori di memoria insufficiente, provate a diminuire questo valore. Se ci si trova in una piccola città o si percorrono brevi tratti, un valore di **1** potrebbe funzionare meglio.
+Utilizziamo **2** come valore predefinito, che sembra ottimale per le reti di trasporti pubblici moderne. Se si verificano prestazioni basse o errori di memoria insufficiente, provare a diminuire questo valore. Se ci si trova in una piccola città o si percorrono brevi tratti, un valore di **1** potrebbe funzionare meglio.
 <!--
 There are two more parameters that help you choose the best routes.
 
@@ -185,6 +185,6 @@ Possible values: 0 (show all), 5, 10 (default), 15, 100
 
 OsmAnd utilizza un nuovo schema di trasporto pubblico, chiamato anche Public Transport Version 2 (PTv2), per l'algoritmo di navigazione del trasporto pubblico di OsmAnd.
 
-- Potete controllare il vostro trasporto pubblico [qui](http://tools.geofabrik.de/osmi/).
+- È possibile controllare il proprio trasporto pubblico [qui](http://tools.geofabrik.de/osmi/).
 - Una guida per la creazione o la modifica dei percorsi del trasporto pubblico è disponibile sul nostro [blog](https://osmand.net/blog/guideline-pt).
 - La presentazione [2019: Public Transport Navigation using OpenStreetMap by OsmAnd](https://www.youtube.com/watch?v=SPab09kaWPc&ab_channel=StateoftheMap).

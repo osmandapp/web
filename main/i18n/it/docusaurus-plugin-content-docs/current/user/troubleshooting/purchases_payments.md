@@ -1,5 +1,5 @@
 ---
-source-hash: 3e8ac9992e039c617c093a24702772bc6cdb0c520e1dcadb77013d26c7264441
+source-hash: 2de1a95647b95326adc6ad32c4251c7cca63455f50e494ea96cde19fdee60782
 sidebar_position: 2
 title:  Acquisti e Pagamenti
 ---
@@ -52,11 +52,11 @@ import Translate from '@site/src/components/Translate.js';
 ### Associazione dell'acquisto con più account OsmAnd Cloud {#purchase-association-with-multiple-osmand-cloud-accounts}
 
 
-Un acquisto multipiattaforma, come _Maps+_ e _Pro_, è collegato all'account OsmAnd Cloud che è stato attivato per ultimo sul dispositivo che contiene la ricevuta d'acquisto originale (dall'App Store o da Google Play). Se un utente su questo dispositivo si disconnette dal suo account principale (`account OsmAnd Cloud A`) e accede a uno nuovo (`account OsmAnd Cloud B`), il sistema OsmAnd trasferisce automaticamente la licenza al nuovo `account OsmAnd Cloud B`. Di conseguenza, l'account OsmAnd Cloud originale perde lo stato di acquisto sulle altre piattaforme, poiché la licenza può essere attiva solo su un account OsmAnd Cloud alla volta.
+Un acquisto multipiattaforma, come _Maps+_ e _Pro_, è collegato all'account OsmAnd Cloud che è stato attivato per ultimo sul dispositivo che contiene la ricevuta d'acquisto originale (dall'App Store o da Google Play). Se un utente su questo dispositivo si disconnette dal suo account principale (`OsmAnd Cloud account A`) e accede a uno nuovo (`OsmAnd Cloud account B`), il sistema OsmAnd trasferisce automaticamente la licenza al nuovo `OsmAnd Cloud account B`. Di conseguenza, l'account OsmAnd Cloud originale perde lo stato di acquisto sulle altre piattaforme, poiché la licenza può essere attiva solo su un account OsmAnd Cloud alla volta.
 
 Tecnicamente, funziona come segue: l'acquisto stesso appartiene al proprio ID Apple o Account Google, non a un account OsmAnd. L'app OsmAnd sul dispositivo con l'acquisto informa semplicemente il nostro server su quale account OsmAnd Cloud è attualmente attivo. Il server, a sua volta, concede l'accesso multipiattaforma a quell'account. Pertanto, l'ultimo account ad accedere sul dispositivo "principale" diventa sempre il titolare della licenza.
 
-Per ripristinare l'acquisto sull'account corretto (`account OsmAnd Cloud A`), è necessario eseguire l'azione inversa. Sullo stesso dispositivo in cui è stato effettuato l'acquisto, è necessario disconnettersi dall'account errato `account OsmAnd Cloud B` e accedere nuovamente all'`account OsmAnd Cloud A`. Questo processo costringerà il sistema a riverificare la ricevuta d'acquisto e a ricollegare la licenza all'account corretto `account OsmAnd Cloud A`, ripristinandone lo stato multipiattaforma.
+Per ripristinare l'acquisto sull'account corretto (`OsmAnd Cloud account A`), è necessario eseguire l'azione inversa. Sullo stesso dispositivo in cui è stato effettuato l'acquisto, è necessario disconnettersi dall'account errato `OsmAnd Cloud account B` e accedere nuovamente all'`OsmAnd Cloud account A`. Questo processo costringerà il sistema a riverificare la ricevuta d'acquisto e a ricollegare la licenza all'account corretto `OsmAnd Cloud account A`, ripristinandone lo stato multipiattaforma.
 
 > Per maggiori informazioni, leggere gli articoli [Acquisti multipiattaforma](../purchases/cross.md).
 
@@ -86,7 +86,7 @@ Per ripristinare l'acquisto sull'account corretto (`account OsmAnd Cloud A`), è
 
 Il **20 agosto 2025**, Amazon chiuderà l'Amazon Appstore per i dispositivi Android. È possibile leggere l'annuncio ufficiale [qui](https://developer.amazon.com/apps-and-games/blogs/2025/02/upcoming-changes-to-amazon-appstore-for-android-devices-and-coins-program).
 
-Se avete effettuato acquisti tramite Amazon, dovrete **trasferire i vostri abbonamenti (Pro, Maps+) o acquisti in-app (Maps+)** su un'altra piattaforma.
+Se sono stati effettuati acquisti tramite Amazon, è necessario **trasferire i propri abbonamenti (Pro, Maps+) o acquisti in-app (Maps+)** su un'altra piattaforma.
 
 ➡️ Attualmente, [il trasferimento multipiattaforma è possibile per abbonamenti e acquisti in-app](../purchases/cross.md).  
 ❗ **OsmAnd+** (app standalone) non può essere trasferito tra piattaforme tramite l'account OsmAnd Cloud. Per assistenza, si prega di contattare **support@osmand.net**.
@@ -106,7 +106,7 @@ Per ripristinare il [plugin Topografia](https://play.google.com/store/apps/detai
 
 ## Come identificare se OsmAnd Unlimited è attivo {#how-to-identify-if-osmand-unlimited-is-active}
 
-Navigare su *Menu → Scarica mappe* e toccare il contatore delle mappe (il campo etichettato *Versione gratuita. X download rimasti*). Se OsmAnd Unlimited è attivo, il display mostrerà lo spazio di archiviazione rimanente sul dispositivo invece del numero di download gratuiti.
+Navigare su *<Translate android="true" ids="shared_string_menu,maps_and_resources"/>*. Nella versione gratuita, il banner **<Translate android="true" ids="free_version_title"/>** mostra la regione gratuita. Se il banner non è visualizzato, i download illimitati delle mappe sono attivi.
 
 
 ## Posso ottenere la versione completa di OsmAnd come app separata per iOS? {#can-i-get-the-full-version-of-osmand-as-a-separate-app-for-ios}
@@ -114,14 +114,26 @@ Navigare su *Menu → Scarica mappe* e toccare il contatore delle mappe (il camp
 Per iOS, è disponibile una sola versione di OsmAnd. Per accedere alla versione completa, è necessario sbloccare funzioni aggiuntive tramite acquisti in-app.
 
 
-## Cosa significano 5 o 7 download gratuiti? {#what-do-5-or-7-free-downloads-mean}
+## Quali mappe sono incluse nella versione gratuita? {#what-maps-are-included-in-the-free-version}
 
-Sono consentiti 5 download gratuiti su iOS o 7 su Android. Ogni download, che si tratti di una mappa, di un aggiornamento (gli aggiornamenti delle mappe contano come download), di pacchetti vocali o di altri elementi, riduce il conteggio disponibile. Si prega di notare che la rimozione di elementi dai download non ripristina il conteggio dei download gratuiti.
+La versione gratuita di OsmAnd include tutte le mappe di una regione. Una regione è un paese, oppure uno stato negli USA, in Canada, Russia, Brasile, India, Cina e Australia.
+
+- La prima mappa scaricata imposta la regione gratuita. Le altre mappe di questa regione si scaricano senza limiti.
+- Gli aggiornamenti delle mappe già presenti sul dispositivo sono gratuiti.
+- La mappa panoramica del mondo e le mappe dei plugin, come le curve di livello e Wikipedia, non vengono conteggiate nella regione gratuita.
+- Se la versione gratuita è stata utilizzata prima di OsmAnd 5.5, la regione gratuita viene impostata in base alla posizione corrente o alla regione con la maggior quantità di dati cartografici scaricati. Tutte le mappe scaricate in precedenza restano sul dispositivo e continuano ad aggiornarsi.
+
+**Nota:** Nelle versioni di OsmAnd precedenti alla 5.5, la versione gratuita include 5 download di mappe su iOS e 7 su Android. Ogni aggiornamento di una mappa conta come un download, allo stesso modo del download di una nuova mappa, quindi anche l'aggiornamento delle mappe già presenti sul dispositivo riduce il numero di download gratuiti.
 
 
-## Come posso ottenere download di mappe aggiuntivi in OsmAnd Free? {#how-can-i-get-additional-map-downloads-in-osmand-free}
+## Come si possono scaricare le mappe di un'altra regione nella versione gratuita? {#how-can-i-download-maps-of-another-region-in-the-free-version}
 
-Se avete utilizzato tutti i 5 (iOS) o 7 (Android) download gratuiti, potete ricevere 3 download extra *iscrivendovi alla mailing list*. Un banner con l'opzione di iscrizione apparirà una volta esauriti tutti i download gratuiti.
+Quando si scarica una mappa al di fuori della regione gratuita, OsmAnd propone due opzioni:
+
+- **<Translate android="true" ids="free_region_delete_and_download"/>** — la regione della nuova mappa diventa la regione gratuita. Le mappe della regione precedente vengono eliminate, mentre la mappa panoramica del mondo e le mappe dei plugin restano sul dispositivo.
+- **<Translate android="true" ids="get_unlimited_downloads"/>** — apre l'acquisto di [Maps+](../purchases/index.md) con le mappe di tutte le regioni.
+
+È possibile sostituire la regione gratuita, ma il numero di sostituzioni potrebbe essere limitato.
 
 
 ## Codice di verifica per OsmAnd Cloud non ricevuto {#verification-code-for-osmand-cloud-not-received}

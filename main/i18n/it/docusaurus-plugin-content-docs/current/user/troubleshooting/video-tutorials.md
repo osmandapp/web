@@ -25,7 +25,7 @@ Abbiamo curato una vasta collezione di video tutorial e guide sul nostro [canale
 - **[Tedesco](https://www.youtube.com/watch?v=iWnFp2UQ_Tw&list=PL2sj0drrh65FEyB4KzntPa5bVKq6RVS7q&ab_channel=BikeArenaSonneberg)**
 - **[Francese](https://www.youtube.com/watch?v=zopFleatJCM&list=PL2sj0drrh65F41lmfqtPcWep5pJBkKmX_&ab_channel=OneWorldToDiscover)**
 - **[Italiano](https://www.youtube.com/watch?v=ulcEj46rgOw&list=PL2sj0drrh65G3W23XOVLtRFHwIEFV9zwX&ab_channel=PARTIREper-GionataNencini)**
-- **[Spagnolo](https://www.youtube.com/watch?v=-oaj0AslUwU&list=PL2sj0drrh65FNIJ7WS58CAgCnOb0-rTf&ab_channel=VOROMV)**
+- **[Spagnolo](https://www.youtube.com/watch?v=-oaj0AslUwU&list=PL2sj0drrh65FNIJ7WS58CAgCnJOb0-rTf&ab_channel=VOROMV)**
 - **[Polacco](https://www.youtube.com/watch?v=sRAcvHPvC2M&list=PL2sj0drrh65GDFcCKx-toBa1lt6Epr02a&ab_channel=PiotrSuch)**
 - **[Portoghese](https://www.youtube.com/watch?v=35WRtD2Oi4E&list=PL2sj0drrh65FivVeBFPsqGb_R3xtq5qdb&ab_channel=AlexandreMoleiro)**
 - **[Ungherese](https://www.youtube.com/watch?v=QOI36TGmbUY&list=PL2sj0drrh65Eu_CqbyBi6ZdPUA3gnuJWB&ab_channel=Turista%C3%BAtSzakbizotts%C3%A1g)**
@@ -80,7 +80,7 @@ Ecco alcuni esempi in evidenza dalla nostra raccolta video. Questi video offrono
 - **Video**: _The TRK502X on Hell's Slope_  
 - Da [Pedro on a Trail Bike](https://www.youtube.com/@pedroenmototrail)  
 
-<iframe width="770" height="433" src="https://www.youtube.com/embed/1Q_JFDeMEZA?list=PL2sj0drrh65FNIJ7WS58CAgCnOb0-rTf" title="THE TRK502X ON HELL&#39;S SLOPE/🤘✌️🫣 #benellitrk502x" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="770" height="433" src="https://www.youtube.com/embed/1Q_JFDeMEZA?list=PL2sj0drrh65FNIJ7WS58CAgCnJOb0-rTf" title="THE TRK502X ON HELL&#39;S SLOPE/🤘✌️🫣 #benellitrk502x" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 ## Interagisci con OsmAnd: Condividi, Suggerisci e Connettiti {#engage-with-osmand-share-suggest-and-connect}

@@ -25,7 +25,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 1. [Accedi](./web-cloud.md#login) al tuo account OsmAnd Pro sul Portale Mappe Web. Le tue tracce devono essere sincronizzate con [OsmAnd Cloud](./web-cloud.md#cloud-sync).
 2. Apri *Menu → Analizzatore percorsi* (l'icona del grafico con lente d'ingrandimento).
-3. Nel pannello **Seleziona tracce**, scegli **Tutte le tracce** oppure solo le cartelle che ti servono.
+3. Nel pannello **Seleziona percorsi**, scegli **Tutte le tracce** oppure solo le cartelle che ti servono.
 4. Fai clic destro sulla mappa e seleziona **Punto A**. Per analizzare un segmento tra due punti, imposta anche il **Punto B**.
 5. Esamina l'elenco dei segmenti trovati, [ordinalo e scegli quali parametri visualizzare](#sorting-and-visible-parameters).
 
@@ -39,11 +39,11 @@ Dopo che l'analizzatore trova i segmenti corrispondenti, i risultati vengono mos
 
 I parametri disponibili includono:
 
-- Vel. max., Vel. media e Vel. min.
-- Alt. max., Alt. media e Alt. min.
+- Velocità massima, Velocità media e Velocità min.
+- Altitudine massima, Altitudine media e Altitudine minima.
 - Salita e Discesa.
 - Data.
-- Intervallo di tempo, Ora di inizio, Ora di fine, Durata e Tempo in movimento.
+- Tempo totale, Ora d'inizio, Ora di fine, Durata e Tempo in movimento.
 - Lunghezza.
 
 ![Analizzatore percorsi](@site/static/img/web/web_analyzer_sort.png) ![Analizzatore percorsi](@site/static/img/web/web_analyzer_fields.png)
@@ -53,8 +53,8 @@ I parametri disponibili includono:
 Ogni segmento corrispondente è mostrato nell'elenco dei risultati a sinistra. Per ogni segmento, viene visualizzato un set di parametri calcolati, a seconda di quali parametri visibili sono abilitati.
 
 Ogni segmento ha anche un menu a tre punti (⋮) con le seguenti azioni:
-- Apri traccia — apre la traccia completa relativa al segmento selezionato.
-- Nascondi traccia / Rendi traccia visibile — controlla se la traccia è mostrata sulla mappa.
+- Apri la traccia — apre la traccia completa relativa al segmento selezionato.
+- Nascondi percorso / Rendi il percorso visibile — controlla se la traccia è mostrata sulla mappa.
 - Escludi — rimuove il segmento dai risultati dell'analisi corrente.
 
 ![Analizzatore percorsi](@site/static/img/web/web_analyzer_menu.png)

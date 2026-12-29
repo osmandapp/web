@@ -1,5 +1,5 @@
 ---
-source-hash: 9b261b980d55ca844b224f16fdc5201ded60242c62cc91adffc973d4d27faf3e
+source-hash: ed330ffc569502a22f9747533dd2b3c8e28eb7b16a8d715df513445d7f8620d0
 title: Pianificatore Web
 ---
 
@@ -37,7 +37,7 @@ Questa sezione copre il lavoro con tracce GPX personali sul web, inclusa la visu
 
 Luoghi salvati visualizzati sulla mappa, con opzioni per organizzarli in cartelle, gestire l'accesso e riutilizzarli per la navigazione o la pianificazione del percorso.
 
-### [Analizzatore Tracce](./web-tracks-analyzer.md) {#tracks-analyzer}
+### [Analizzatore percorsi](./web-tracks-analyzer.md) {#tracks-analyzer}
 
 Questa sezione si concentra sull'analisi dei segmenti di traccia tra punti selezionati sulla mappa e sul confronto di parametri chiave tra più tracce.
 
@@ -52,3 +52,7 @@ Questa sezione fornisce informazioni sulla pianificazione di percorsi o sulla cr
 ### [Ricerca](./web-search.md) {#search}
 
 Questa sezione spiega come trovare punti di interesse (POI) di diverse categorie sulla mappa, eseguire una ricerca classica e visualizzare le icone delle categorie sulla mappa.
+
+### [Viaggi](./web-travel.md) {#travel}
+
+Questa sezione spiega come esplorare la heatmap delle tracce GPS pubbliche di OpenStreetMap, trovare le tracce che passano per qualsiasi punto della mappa e segnalare errori in esse.

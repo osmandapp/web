@@ -1,5 +1,5 @@
 ---
-source-hash: 7ab1b7c975524abc4cbcb3957975026e9c46aff353e0f442c1228dc360748218
+source-hash: 0bc81eafff7150743637316f7738ae435973dfc6235d1a4c588fd8797364a379
 sidebar_position: 11
 title:  OsmAnd Cloud
 ---
@@ -20,7 +20,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ## Panoramica {#overview}
 
 :::info Funzionalità Pro
-OsmAnd Cloud è una funzionalità a pagamento di [**OsmAnd Pro**](../purchases/index.md) <ProFeature />.
+L'accesso completo a OsmAnd Cloud è incluso in [**OsmAnd Pro**](../purchases/index.md) <ProFeature />. I backup gratuiti dei tipi di dati supportati sono disponibili con [OsmAnd Start](#osmand-start).
 :::
 
 :::note multipiattaforma  
@@ -41,7 +41,7 @@ OsmAnd supporta l'**uso multipiattaforma** su *([Android](../purchases/android.m
     1.1 **Abbonati a OsmAnd Pro per l'accesso completo al Cloud.**  
    Scopri di più sull'acquisto per [Android](../purchases/android.md#how-to-buy) o [iOS](../purchases/ios.md#how-to-buy).
 
-    2.1 **Usa il piano gratuito OsmAnd Start** per i backup su cloud di preferiti, impostazioni e modifiche/note OSM.  
+    2.1 **Usa il piano gratuito OsmAnd Start** per i backup su cloud di preferiti, impostazioni, modifiche/note OSM, cronologia di ricerca e navigazione, marcatori attivi, cronologia dei marcatori, gruppi di itinerario (Android) e azioni rapide.  
    Il limite di archiviazione gratuito è di **5 MB**.
 
 2. **Usa l'email registrata** come login per attivare [OsmAnd Pro](../purchases/cross.md), [OsmAnd Maps+](../purchases/cross.md) o OsmAnd Start su altre piattaforme.
@@ -119,13 +119,19 @@ Vai a: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,pur
 
 </Tabs>  
 
-Il piano **OsmAnd Start** fornisce accesso gratuito a **OsmAnd Cloud** con funzionalità di base limitate e 5MB di spazio di archiviazione per salvare e sincronizzare i tuoi **Preferiti, Impostazioni e modifiche e note di OpenStreetMap (OSM)**. Questo piano è disponibile per gli utenti di [OsmAnd Free o Maps+](../purchases/index.md).  
+Il piano **OsmAnd Start** fornisce accesso gratuito a **OsmAnd Cloud** con **5 MB** di spazio di archiviazione condiviso tra tutti i tipi di backup supportati elencati di seguito. Questo piano è disponibile per gli utenti di [OsmAnd Free o Maps+](../purchases/index.md).
 
 Funzionalità incluse in OsmAnd Start:
 
 - [Backup gratuito dei Preferiti](../personal/favorites.md#free-cloud-backup) – Salva luoghi e percorsi importanti nei tuoi Preferiti e accedi ad essi da qualsiasi dispositivo connesso a OsmAnd Cloud.  
 - [Backup gratuito delle Impostazioni](../personal/profiles.md#free-cloud-backup) – Salva le impostazioni della tua app OsmAnd su OsmAnd Cloud e ripristinale su altri dispositivi per un'esperienza senza interruzioni.  
 - [Modifiche/Note OSM](../plugins/osm-editing.md) – Contribuisci a OpenStreetMap creando e modificando dati della mappa, aggiungendo note e salvando le modifiche direttamente su OsmAnd Cloud.
+- [Cronologia di ricerca e navigazione](../search/search-history.md) – Esegui il backup della cronologia di ricerca e delle destinazioni di navigazione usate in precedenza.
+- [Marcatori mappa](../personal/markers.md) – Esegui il backup dei marcatori attivi e della cronologia dei marcatori.
+- [Gruppi di itinerario](../personal/markers.md) – Esegui il backup dei gruppi di marcatori e dei relativi punti (solo Android).
+- [Azioni rapide](../widgets/quick-action.md) – Esegui il backup dei pulsanti di azione rapida e delle azioni configurate.
+
+Ogni file compresso può avere una dimensione massima di **2 MB**, entro il limite di archiviazione condiviso di **5 MB**.
 
 ### Come attivare OsmAnd Start {#how-to-activate-osmand-start}
 
@@ -193,6 +199,8 @@ Vai a: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,osm
 - *Sincronizza ora*. Seleziona questa opzione per sincronizzare tutte le sezioni di dati selezionate nel menu [impostazioni](#settings) che hai modificato su questo dispositivo e nel cloud.  
 
 **Sincronizza ora** combina i pulsanti *Carica tutto* e *Scarica tutto* nel menu Modifiche, nelle sezioni [Locale e Cloud](#local-and-cloud). I **Conflitti** non vengono sincronizzati in questo modo.
+
+**Nota:** Se il nome di un file in OsmAnd Cloud è troppo lungo per il tuo dispositivo, il file non viene scaricato e il resto dei dati viene sincronizzato come di consueto. Quando sincronizzi manualmente, OsmAnd mostra il messaggio *<Translate android="true" ids="cloud_file_name_too_long"/>*. Per scaricare il file, rinominalo in OsmAnd Cloud, ad esempio sul [sito web di OsmAnd](../web/web-tracks.md).
 
 <!--
 #### Syncing GPX Collections {#syncing-gpx-collections}

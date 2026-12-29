@@ -1,6 +1,6 @@
 ---
-source-hash: f7e42a121aebcff7943e8adafef1fbff3cfc1eee0eb911687d5bdc3b4002fa7a
-sidebar_position: 5
+source-hash: 902bef4fdd0d54f22291ab4b5aaec0a1b3cb8cc76cda1964e3fb3c36d2adb6fb
+sidebar_position: 4
 title:  Pacchetto personalizzato
 ---
 
@@ -315,16 +315,16 @@ Nel tipo **"SUGGESTED_DOWNLOADS"**, è possibile scaricare le mappe che OsmAnd o
 
 ### File {#files}
 
- Nel tipo **"FILE"** è possibile aggiungere file dalle cartelle del plugin alle cartelle di OsmAnd, il cui `"subtype"` può essere trovato [qui](https://github.com/osmandapp/Osmand/blob/r3.7/OsmAnd/src/net/osmand/plus/settings/backend/SettingsHelper.java#L1312). Nell'esempio fornito, sono stati aggiunti i file *routing.xml* e *rendering.xml*. È possibile leggere come creare questi file ai link [qui](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml) e [qui](https://github.com/osmandapp/OsmAnd-resources/tree/master/rendering_styles).  
+ Nel tipo **"FILE"** è possibile aggiungere file dalle cartelle del plugin alle cartelle di OsmAnd, il cui "subtype" può essere trovato [qui](https://github.com/osmandapp/Osmand/blob/r3.7/OsmAnd/src/net/osmand/plus/settings/backend/SettingsHelper.java#L1312). Nell'esempio fornito, sono stati aggiunti i file *routing.xml* e *rendering.xml*. È possibile leggere come creare questi file ai link [qui](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing/routing.xml) e [qui](https://github.com/osmandapp/OsmAnd-resources/tree/master/rendering_styles).  
 
    ![Pacchetto personalizzato](@site/static/img/plugins/custom/8.jpg)
 
-Quando il file *items.JSON* e tutti i file nella cartella sono pronti, è possibile comprimerli in un unico documento. Dopodiché, il file *.zip file* deve essere rinominato in *.os*f*, e il vostro *PLUGIN.osf* sarà pronto per essere aggiunto all'applicazione OsmAnd.
+Quando il file *items.JSON* e tutti i file nella cartella sono pronti, è possibile comprimerli in un unico documento. Dopodiché, il file *.zip file* deve essere rinominato in *.os*f*, e il *PLUGIN.osf* sarà pronto per essere aggiunto all'applicazione OsmAnd.
 
 
 ## Esempi {#examples}
 
-Potete dare un'occhiata ad alcuni dei plugin che gli utenti di OsmAnd hanno realizzato da soli:
+È possibile dare un'occhiata ad alcuni dei plugin che gli utenti di OsmAnd hanno realizzato da soli:
 
  - Plugin personalizzato [The USA Maps](https://osmand.net/uploads/plugins/us.maps/2/us.maps-2.osf) (dati PAD-US, sentieri e strade USFS, ricreazione USFS).
  - Plugin personalizzato [Anygis maps](https://osmand.net/uploads/plugins/ru.anygis.plugin/2/ru.anygis.plugin-2.osf).

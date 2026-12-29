@@ -1,8 +1,8 @@
 ---
-source-hash: fe4113db0ceca0de38082d9504ed29de109b51547823235ea2036e5b59e91998
+source-hash: 262c9b3c37c9ae20469d501e59f631d954932ce86abb6ee05d9ff3fad6b73d1e
 sidebar_position: 9
-sidebar_label:  Pianifica Itinerario
-title: Pianifica Itinerario sul Sito Web
+sidebar_label:  Pianifica percorso
+title: Pianifica percorso sul Sito Web
 ---
 
 import Tabs from '@theme/Tabs';
@@ -61,7 +61,7 @@ To create a navigation route, follow these steps:
 
 ## Crea Nuovo Itinerario {#create-new-route}
 
-Esistono due modi per iniziare un nuovo itinerario in Pianifica itinerario. La prima opzione è direttamente dalla mappa: fai clic con il pulsante destro del mouse in qualsiasi punto della mappa e seleziona **Crea nuovo itinerario**. La seconda opzione è dal pannello sinistro: fai clic sul pulsante **Crea traccia**.
+Esistono due modi per iniziare un nuovo itinerario in Pianifica percorso. La prima opzione è direttamente dalla mappa: fai clic con il pulsante destro del mouse in qualsiasi punto della mappa e seleziona **Crea un nuovo percorso**. La seconda opzione è dal pannello sinistro: fai clic sul pulsante **Crea traccia**.
 
 Una volta creato l'itinerario, aggiungi punti direttamente sulla mappa. Ogni clic posiziona il punto successivo e il pianificatore costruisce l'itinerario tra i punti.
 
@@ -69,11 +69,11 @@ Una volta creato l'itinerario, aggiungi punti direttamente sulla mappa. Ogni cli
 
 ### Importa Traccia {#import-track}
 
-Se hai già un file di traccia, puoi importarlo in Pianifica itinerario e continuare a lavorare con esso nel Pianificatore Web. Fai clic sul pulsante **Importa traccia** e seleziona un file GPX dal tuo computer. Dopo il caricamento, la traccia appare nella tua lista locale e si apre nel pianificatore, in modo da poterla rivedere sulla mappa e procedere con la modifica e la gestione nei pannelli della traccia.
+Se hai già un file di traccia, puoi importarlo in Pianifica percorso e continuare a lavorare con esso nel Pianificatore Web. Fai clic sul pulsante **Importa una traccia** e seleziona un file GPX dal tuo computer. Dopo il caricamento, la traccia appare nella tua lista locale e si apre nel pianificatore, in modo da poterla rivedere sulla mappa e procedere con la modifica e la gestione nei pannelli della traccia.
 
 ### File Locali {#local-files}
 
-Tutti gli itinerari e le tracce che crei o importi in Pianifica itinerario vengono aggiunti alla lista Locale nel pannello sinistro. Questo rende più facile mantenere più file GPX in un unico posto e passare da uno all'altro durante la pianificazione.
+Tutti gli itinerari e le tracce che crei o importi in Pianifica percorso vengono aggiunti alla lista Locale nel pannello sinistro. Questo rende più facile mantenere più file GPX in un unico posto e passare da uno all'altro durante la pianificazione.
 
 Ogni elemento nella lista ha un interruttore che ti permette di mostrare o nascondere rapidamente la traccia sulla mappa. Seleziona una traccia dalla lista per aprirla nel pianificatore e continuare a lavorare con essa. 
 
@@ -82,15 +82,30 @@ Ogni elemento nella lista ha un interruttore che ti permette di mostrare o nasco
 
 ## Gestisci Traccia {#manage-track}
 
-Quando crei o importi un itinerario in Pianifica itinerario, si apre un pannello verticale della traccia. Questo pannello ti permette di cambiare il profilo di instradamento e gestire l'itinerario.
+Quando crei o importi un itinerario in Pianifica percorso, si apre un pannello verticale della traccia. Questo pannello ti permette di cambiare il profilo di instradamento e gestire l'itinerario.
 
 Fai clic sul controllo del profilo per aprire la finestra di dialogo **Cambia profilo**. Seleziona il profilo richiesto (ad esempio, Auto, Bicicletta o Pedone), quindi scegli come applicarlo: *Segmenti successivi* applica il profilo solo alle nuove parti aggiunte da questo punto in poi, mentre *Tutti i segmenti* ricalcola l'intero itinerario utilizzando il profilo selezionato.
 
-Dal pannello della traccia puoi anche **Eliminare** la traccia dalla tua lista locale.
+Dal pannello della traccia puoi anche **Eliminare** la traccia dalla tua lista locale. Usa **Annulla** per annullare l'ultima modifica alla traccia, ad esempio l'aggiunta di punti, la cancellazione di punti o waypoint, il taglio o la divisione, e **Ripristina** per ripeterla. Il pannello Panoramica mostra i valori del passaggio precedente. Dopo *Annulla* o *Ripristina*, usa di nuovo *Elevazione (Satellite) → ricalcola* per aggiornare i dati di elevazione satellitari.
 
 Nel [pannello Panoramica](#overview-panel), puoi **Salva su Cloud** per mantenere l'itinerario per un uso successivo e **Scarica** come file GPX.
 
 ![Gestisci traccia in OsmAnd Web](@site/static/img/web/manage_track_2_new.png) ![Gestisci traccia in OsmAnd Web](@site/static/img/web/change_profile.png)
+
+
+### Modificare i punti traccia {#edit-track-points}
+
+Per modificare un singolo punto, fai clic con il pulsante destro del mouse su di esso sulla mappa. Il menu mostra solo le azioni disponibili per quel punto:
+
+- **Elimina punto** — rimuove il punto dalla traccia.
+- **Taglia prima / Taglia dopo** — rimuove tutti i punti prima o dopo il punto selezionato.
+- **Spezza / Spezza dopo** — divide la traccia in parti separate nel punto selezionato. Il collegamento tra le parti viene rimosso.
+- **Unisci prima / Unisci dopo** — ricollega le parti divise. Disponibile alle estremità delle parti divise.
+- **Profilo prima / Profilo dopo** — apre la finestra di dialogo *Cambia profilo* per i segmenti prima o dopo il punto. *Segmento precedente* o *Segmento successivo* cambia solo il segmento più vicino, mentre *Tutti i segmenti precedenti* o *Tutti i segmenti successivi* cambia tutti i segmenti su quel lato del punto.
+
+Quando aggiungi un punto con un profilo di instradamento a una traccia registrata importata, appare la finestra di dialogo *Aggiungi segmento con instradamento*. Dopo la conferma, i punti registrati diventano un unico segmento e la sua geometria non può essere modificata. *Spezza* e *Profilo prima / Profilo dopo* non sono disponibili per questo segmento.
+
+![Modifica dei punti traccia in OsmAnd Web](@site/static/img/web/edit_track_points.webp)
 
 
 ## Pannelli Dettagli Traccia {#track-details-panels}
@@ -124,7 +139,7 @@ Per dettagli aggiuntivi sulla traccia, apri le sezioni di analisi:
 
 - Tipo di strada — suddivide la traccia in segmenti in base alla classificazione della strada.
 - Superficie — mostra i tipi di superficie lungo l'itinerario basati sui dati OSM.
-- Fluidità — mostra la fluidità dei segmenti basata sui tag OSM.
+- Levigatezza — mostra la levigatezza dei segmenti basata sui tag OSM.
 
 ![Pannello informazioni di OsmAnd Web](@site/static/img/web/overview_panel.png) 
 
@@ -142,7 +157,7 @@ La modifica dei waypoint utilizza la stessa interfaccia di [Modifica preferiti](
 
 Nell'elenco dei Waypoint, puoi controllare se i waypoint sono mostrati sulla mappa e rimuovere waypoint individuali quando necessario. Per rimuovere tutti i waypoint dalla traccia in una volta, usa *Cancella tutti i waypoint*.
 
-![OsmAnd Web Waypoints Panel](@site/static/img/web/points_panel_new.png)
+![Pannello Waypoint di OsmAnd Web](@site/static/img/web/points_panel_new.png)
 
 
 ## Articoli Correlati {#related-articles}

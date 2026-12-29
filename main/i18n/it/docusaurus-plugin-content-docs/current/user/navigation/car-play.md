@@ -1,5 +1,5 @@
 ---
-source-hash: 89871f7189df3be0f44150ef057c8d28471823b1cd845448b1ca78cf1747a19a
+source-hash: 9222bd050783de887a3c54574c65c18c918bea05967439b94cda061fbe46e658
 sidebar_position: 10
 title:  CarPlay
 android: false
@@ -30,7 +30,7 @@ Per utilizzare *CarPlay* sullo schermo del veicolo, seguire questi passaggi:
 
 *CarPlay* **non è una replica diretta** dell'app mobile OsmAnd. Ha un'interfaccia semplificata, incentrata sulle funzioni di navigazione essenziali per garantire una guida sicura. Alcune funzioni avanzate non sono supportate a causa di limitazioni della piattaforma.
 
-La posizione dei pulsanti e del widget di navigazione in *CarPlay* corrisponde al lato della barra di stato di CarPlay. Dipende dall'impostazione **Posizione del guidatore** (mano sinistra o mano destra) nell'unità principale della vostra auto, non da alcuna impostazione all'interno di CarPlay o dell'app OsmAnd.
+La posizione dei pulsanti e del widget di navigazione in *CarPlay* corrisponde al lato della barra di stato di CarPlay. Dipende dall'impostazione **Posizione del guidatore** (mano sinistra o mano destra) nell'unità principale dell'auto, non da alcuna impostazione all'interno di CarPlay o dell'app OsmAnd.
 
 ### Schermata di connessione {#connection-screen}
 
@@ -47,6 +47,8 @@ Mentre il dispositivo è connesso a *CarPlay*, la mappa sulla schermata dell'app
 
 - [La mia posizione](../widgets/map-buttons.md#my-position-and-zoom). Sposta la parte visibile della mappa in modo che la posizione corrente si trovi al centro dello schermo.
 - [Zoom](../widgets/map-buttons.md#my-position-and-zoom). Consente di ingrandire e ridurre la parte visibile della mappa.
+
+Per mantenere la mappa fluida e reattiva durante i lunghi viaggi, OsmAnd limita automaticamente la frequenza dei fotogrammi della mappa in *CarPlay* a 20 FPS (15 FPS sugli schermi dei veicoli con una frequenza di aggiornamento di 30 Hz). Ciò vale anche per il [Cruscotto multifunzione](#multifunction-dashboard).
 
 
 ## Parametri di configurazione richiesti {#required-setup-parameters}
@@ -148,13 +150,15 @@ Per creare un percorso verso un *POI* in *CarPlay*, seguire questi passaggi:
 
 ### Preferiti {#favorites}
 
-![Schermata CarPlay](@site/static/img/navigation/auto-car/car-play-favorites(1).png)  
+![Schermata CarPlay](@site/static/img/navigation/auto-car/car-play-favorites.webp)  
 
 **Preferiti** è una delle funzioni di OsmAnd che consente di creare una sorta di note sulla mappa.
 
 - Durante l'utilizzo di **CarPlay**, non è possibile aggiungere o modificare i *Preferiti*, ma solo utilizzare quelli esistenti.
 - L'elenco dei [Preferiti](../personal/favorites.md#manage-favorites) si trova nell'app OsmAnd *Menu → I miei luoghi → Preferiti*.
 - Se si desidera utilizzarli per la navigazione, configurare tutto il necessario prima di collegare il dispositivo al sistema multimediale del veicolo.  
+
+L'elenco *Preferiti* in *CarPlay* inizia con il punto [<Translate ios="true" ids="favorite_home_category"/>](../personal/favorites.md#special-favorites-personal), se è impostato. Toccarlo per costruire un percorso verso casa in un solo passaggio. Sotto si trovano la cartella [<Translate ios="true" ids="sort_last_modified"/>](#folder-last-modified), la cartella *<Translate ios="true" ids="personal_category_name"/>* e poi tutte le altre cartelle in ordine alfabetico.
 
 
 ### Indicatori mappa {#map-markers}

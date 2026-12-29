@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title: Widget informativi
 ---
@@ -709,12 +709,12 @@ Questo è un widget del plugin Mapillary che fornisce un accesso rapido all'appl
 <InfoAndroidOnly />
 
 :::note
-Per aggiungere i widget Note audio/video alla schermata della mappa, abilita il [plugin Note audio/video](../plugins/audio-video-notes.md) di OsmAnd.
+Per aggiungere i widget Note audio/video alla schermata della mappa, abilita il [plugin File multimediali](../plugins/audio-video-notes.md) di OsmAnd.
 :::
 
 ![Widget note audio/video](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-Questi sono i widget del plugin Note audio/video che forniscono un accesso rapido per avviare/interrompere la registrazione di note audio, video o foto.  
+Questi sono i widget del plugin File multimediali che forniscono un accesso rapido per avviare/interrompere la registrazione di note audio, video o foto.  
 
 È possibile configurare quale azione è selezionata per impostazione predefinita:
 

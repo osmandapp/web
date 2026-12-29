@@ -18,7 +18,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Panoramica {#overview}
 
-Per una navigazione di successo, è importante configurare correttamente le impostazioni appropriate in base alle proprie esigenze e al modo in cui si viaggia: in auto, a piedi, a cavallo o con gli sci. Questo articolo descrive i parametri di base del percorso, le [Istruzioni vocali](#voice-prompts), gli [Avvisi sullo schermo](#screen-alerts), il [Comportamento della mappa durante la navigazione](#map-during-navigation) e l'[Aspetto delle linee del percorso](#customize-route-line). Descrive inoltre in dettaglio le [Impostazioni del veicolo](#vehicle-parameters), come la velocità predefinita, il tipo di motore per il calcolo della CO2, la capacità del serbatoio del carburante e le limitazioni di dimensioni/peso. Regolando queste impostazioni, potrete trarre il massimo dall'uso di OsmAnd e raggiungere la vostra destinazione senza ritardi inutili.
+Per una navigazione di successo, è importante configurare correttamente le impostazioni appropriate in base alle proprie esigenze e al modo in cui si viaggia: in auto, a piedi, a cavallo o con gli sci. Questo articolo descrive i parametri di base del percorso, le [Istruzioni vocali](#voice-prompts), gli [Avvisi sullo schermo](#screen-alerts), il [Comportamento della mappa durante la navigazione](#map-during-navigation) e l'[Aspetto delle linee del percorso](#customize-route-line). Descrive inoltre in dettaglio le [Impostazioni del veicolo](#vehicle-parameters), come la velocità predefinita, il tipo di motore per il calcolo della CO2, la capacità del serbatoio del carburante e le limitazioni di dimensioni/peso. Regolando queste impostazioni, è possibile trarre il massimo dall'uso di OsmAnd e raggiungere la propria destinazione senza ritardi inutili.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -74,12 +74,12 @@ Il profilo predefinito *Sfoglia mappa* non ha impostazioni di navigazione.
 La navigazione è una parte importante di un viaggio e la scelta del *tipo giusto* di navigazione può rendere il viaggio molto più semplice. Il tipo di navigazione scelto può dipendere dal modo in cui si viaggia e dalla disponibilità di una connessione a Internet.  
 
 - **Navigazione online**
-    Utilizza principalmente un sistema di routing speciale o un sito web che consente all'app OsmAnd di tracciare un percorso basato su informazioni attuali e altri fattori. Potete leggere come scegliere il percorso migliore online nell'articolo [Routing online](../routing/online-routing.md). Questo tipo di navigazione è disponibile solo per la versione *Android* dell'app.  
+    Utilizza principalmente un sistema di routing speciale o un sito web che consente all'app OsmAnd di tracciare un percorso basato su informazioni attuali e altri fattori. È possibile leggere come scegliere il percorso migliore online nell'articolo [Routing online](../routing/online-routing.md). Questo tipo di navigazione è disponibile solo per la versione *Android* dell'app.  
 
 - **Navigazione offline**
 Non richiede l'accesso a Internet e offre una più ampia selezione di [tipi di navigazione](../routing/osmand-routing.md#routing-types) che possono essere utilizzati per calcolare un percorso. Tra questi vi sono *bicicletta, barca, auto, a piedi, sci* e *linea retta*. Attualmente esistono 13 tipi di routing di base, oltre a un tipo di routing esterno [BRouter](../routing/brouter.md) che offre ulteriori opportunità di routing.  
 
-Il tipo di navigazione determina le regole utilizzate per calcolare i percorsi. Se si necessita di un tipo specifico di navigazione, è possibile **importare il proprio file di routing *XML* modificato**. Per saperne di più sulle regole di routing, consultare la nostra [pagina GitHub](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing). Esiste anche un articolo separato sul formato XML e su come utilizzarlo, [Stile di rendering della mappa](../../../technical/osmand-file-formats/osmand-rendering-style.md), che può aiutarvi a creare un file di percorso.  
+Il tipo di navigazione determina le regole utilizzate per calcolare i percorsi. Se si necessita di un tipo specifico di navigazione, è possibile **importare il proprio file di routing *XML* modificato**. Per saperne di più sulle regole di routing, consultare la nostra [pagina GitHub](https://github.com/osmandapp/OsmAnd-resources/blob/master/routing). Esiste anche un articolo separato sul formato XML e su come utilizzarlo, [Stile di rendering della mappa](../../../technical/osmand-file-formats/osmand-rendering-style.md), che può aiutare a creare un file di percorso.  
 
 
 ## Parametri del percorso {#route-parameters}
@@ -245,7 +245,7 @@ L'impostazione di navigazione **Avviso sullo schermo** abilita il [**Widget Avvi
 
 - Quando ci si avvicina a uno degli ostacoli supportati sulla strada, le notifiche appaiono nell'angolo in basso a sinistra della mappa.
 - Se si configurano le [*istruzioni vocali e testuali*](../../navigation/guidance/voice-navigation.md) disponibili nell'app OsmAnd, il viaggio sarà più comodo e sicuro.
-- L'aspetto e la tempistica delle istruzioni dipendono dalle impostazioni della velocità. Potete trovarle [nell'articolo](../../../technical/algorithms/voice-prompt-triggering.md).  
+- L'aspetto e la tempistica delle istruzioni dipendono dalle impostazioni della velocità. È possibile trovarle [nell'articolo](../../../technical/algorithms/voice-prompt-triggering.md).  
 - Il comportamento degli *Avvisi sullo schermo* è influenzato anche dall'impostazione [Mostra punti lungo il percorso](../../navigation/guidance/map-during-navigation.md#show-points-along-the-route).
 
 È possibile ***selezionare quali avvisi*** si desidera visualizzare sulla schermata dell'app durante la navigazione:

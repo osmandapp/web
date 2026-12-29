@@ -1,5 +1,5 @@
 ---
-source-hash: e36caad58f36cfd88f8d8bd575e69fdf2d3e8f63a1d4a934dba6e473f1b95388
+source-hash: dce48129e9401bf13572038c4c9b6fc296eef8e75071154a1b42ef3022e5e1ed
 sidebar_position: 2
 title:  Ricerca Indirizzo
 ---
@@ -20,13 +20,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 La ricerca per indirizzo funziona offline utilizzando le mappe scaricate. Assicurati che la mappa per la regione in cui stai cercando sia installata. I risultati dipendono dai dati di indirizzo disponibili in OpenStreetMap.
 
-OsmAnd ordina automaticamente i risultati della ricerca, in modo che i risultati vicini e più rilevanti appaiano in cima all'elenco. Su Android puoi cambiare l'ordine con il chip di ordinamento in cima all'elenco dei risultati. Il chip mostra l'opzione selezionata. Toccalo e scegli una delle seguenti opzioni nel menu *Ordina per*:
+OsmAnd ordina automaticamente i risultati della ricerca, in modo che i risultati vicini e più rilevanti appaiano in cima all'elenco. Puoi cambiare l'ordine con il chip di ordinamento in cima all'elenco dei risultati. Il chip mostra l'opzione selezionata. Toccalo e scegli una delle seguenti opzioni nel menu *Ordina per*:
 - *Rilevanza* — Ordina i risultati in base a quanto corrispondono alla tua query.
 - *Più vicini* — Ordina i risultati per distanza, mostrando per primi quelli più vicini.
 
-Sempre su Android, sopra i risultati compaiono dei chip con i tipi di oggetto, ad esempio *Paese*, *Città*, *Via* o *Codice postale*. Tocca un chip per mostrare solo i risultati di quel tipo. Maggiori informazioni in [Ordinamento dei risultati di ricerca](./search-all.md#sorting-search-results).
+Sopra i risultati compaiono dei chip con i tipi di oggetto, ad esempio *Paese*, *Città*, *Via* o *Codice postale*. Tocca un chip per mostrare solo i risultati di quel tipo. Maggiori informazioni in [Ordinamento dei risultati di ricerca](./search-all.md#sorting-search-results).
 
-Su Android, quando il centro della mappa dista più di 50 m dalla tua posizione e la mappa non segue la tua posizione, la ricerca viene eseguita intorno al centro della mappa e il campo di ricerca mostra *Cerca a N km di distanza*. Quando il centro della mappa dista più di 70 km dalla tua posizione, accanto al chip di ordinamento compare un chip con l'area di ricerca, *Centro mappa* o *La mia posizione*. Toccalo per scegliere dove cercare. Maggiori informazioni in [Ricerca nei dintorni](./search-all.md#search-around).
+Quando il centro della mappa dista più di 50 m dalla tua posizione e la mappa non segue la tua posizione, la ricerca viene eseguita intorno al centro della mappa. In questo caso, accanto al chip di ordinamento può comparire un chip con l'area di ricerca. Toccalo per scegliere dove cercare: *Centro della mappa*, *La mia posizione* (*Android*) o *Vicino a me* (*iOS*). Maggiori informazioni in [Ricerca nei dintorni](./search-all.md#search-around).
 
 OsmAnd offre diversi modi per accedere allo strumento di *Ricerca*, dove si trova la sezione **Ricerca Indirizzo**.
 
@@ -60,7 +60,11 @@ La scheda *Indirizzo* contiene i pulsanti per i diversi modi di cercare per indi
 - [**Ricerca per codice postale**](#postcode-search) — Sempre disponibile. Passa il campo di ricerca all'inserimento del codice postale. L'elenco resta vuoto finché non digiti almeno un carattere, poi compaiono i risultati corrispondenti.
 - [**Ricerca per coordinate**](#coordinates-search) — Sempre disponibile. Apre la schermata di inserimento delle coordinate.
 
-L'elenco **Città più vicine** è visualizzato sotto i pulsanti e mostra fino a 15 città e paesi intorno alla posizione di ricerca, alla tua posizione o al centro della mappa. Ogni voce mostra il nome, il suo tipo, *Città* o *Paese*, e la distanza e la direzione dalla posizione di ricerca. Su Android viene mostrata anche la regione.
+Su iOS, i pulsanti sono disposti in due gruppi: *Seleziona via in &lt;città&gt;* e *Seleziona città* nel primo gruppo, *Ricerca per codice postale* e *Ricerca per coordinate* nel secondo.
+
+Su Android, la scheda *Indirizzo* mostra solo risultati di tipo indirizzo: città, paesi, villaggi, vie, edifici e codici postali. I PDI e gli articoli di Wikipedia non compaiono nei suoi elenchi.
+
+L'elenco **Città più vicine** è visualizzato sotto i pulsanti e mostra fino a 15 città e paesi intorno alla posizione di ricerca, alla tua posizione o al centro della mappa. Ogni voce mostra il nome, il suo tipo, *Città* o *Paese*, la distanza e la direzione dalla posizione di ricerca e la regione. Tocca una città per aprire l'elenco delle sue vie.
 
 ## Ricerca a testo libero {#full-text-search}
 
@@ -144,7 +148,7 @@ Il motore di ricerca tollera anche variazioni comuni nella formattazione degli i
 
 <TabItem value="ios" label="iOS">
 
-![Ricerca Via iOS](@site/static/img/search/town_search_ios.png)
+![Ricerca Via iOS](@site/static/img/search/town_search_ios.webp)
 
 </TabItem>
 
@@ -154,8 +158,8 @@ Questo modo di cercare facilita la ricerca di luoghi specifici all'interno di un
 
 - Per fare ciò, toccare **Specifica prima città/paese/località** (Android) o **Seleziona città** (iOS).
 - Nell'elenco che si apre, selezionare la località richiesta. [Qui](#full-text-search) viene descritto l'ordine in cui vengono visualizzate le query di ricerca e quali informazioni sono disponibili per ogni elemento.
-- Su Android, tocca il chip di ordinamento per scegliere *Rilevanza* o *Più vicini*. Quando il centro della mappa dista più di 70 km dalla tua posizione, usa il chip dell'area di ricerca per scegliere tra *Centro mappa* e *La mia posizione*. Sopra l'elenco compaiono i chip con i tipi di località trovati nei risultati, ad esempio *Città*, *Paese* o *Villaggio*. Tocca un chip per mostrare solo i risultati di quel tipo.
-- Nella schermata successiva, è possibile continuare a perfezionare l'indirizzo o mostrare la località sulla mappa. Su iOS, tocca *Mostra sulla mappa* sotto il campo di ricerca. Su Android, tocca il pulsante *Mostra sulla mappa*, il pulsante flottante nell'angolo in basso a destra.
+- Tocca il chip di ordinamento per scegliere *Rilevanza* o *Più vicini*. Usa il chip dell'area di ricerca per scegliere dove cercare. Sopra l'elenco compaiono i chip con i tipi di località trovati nei risultati, ad esempio *Città*, *Paese* o *Villaggio*. Tocca un chip per mostrare solo i risultati di quel tipo.
+- Nella schermata successiva, è possibile continuare a perfezionare l'indirizzo o mostrare la località sulla mappa. Tocca il pulsante *Mostra sulla mappa* nella parte inferiore dello schermo.
 - Per specificare la ricerca, è possibile inserire tutto o solo una parte del nome della città, del paese o del villaggio in cui si trova l'indirizzo che si sta cercando. Ciò consente di restringere la ricerca e di ottenere un elenco più preciso.
 - Toccando l'ultimo elemento dell'indirizzo, il numero civico o il nome dell'incrocio, si apre il [menu contestuale della mappa](../map/map-context-menu.md#select-an-object-single-tap) dell'oggetto.  
 
@@ -177,7 +181,7 @@ Questo modo di cercare facilita la ricerca di luoghi specifici all'interno di un
 
 <TabItem value="ios" label="iOS">
 
-![Ricerca Via iOS](@site/static/img/search/address_street_search_3_ios.png) ![Ricerca Via Android](@site/static/img/search/address_street_search_4_ios.png)
+![Ricerca Via iOS](@site/static/img/search/address_street_search_ios.webp) ![Ricerca Via iOS](@site/static/img/search/address_street_search_4_ios.png)
 
 </TabItem>
 
@@ -187,7 +191,7 @@ La ricerca della via viene eseguita nell'ultima città cercata. Il suo nome è m
 
 - Per utilizzare questo tipo di ricerca, toccare **Cerca via in &lt;città&gt;** (*Android*) o **Seleziona via in &lt;città&gt;** (*iOS*).
 - Il nome della città è già inserito nel campo di ricerca e l'elenco delle sue vie si apre subito. Nel campo di ricerca accanto al nome della città, è possibile iniziare a digitare il nome della via e l'elenco si affinerà, fornendo i risultati più appropriati.
-- Su Android, tocca il chip di ordinamento per scegliere *Rilevanza* o *Più vicini*. Quando il centro della mappa dista più di 70 km dalla tua posizione, usa il chip dell'area di ricerca per scegliere tra *Centro mappa* e *La mia posizione*. Sopra l'elenco compaiono i chip con i tipi di oggetto trovati nei risultati, ad esempio *Via* o *Edificio*. Tocca un chip per mostrare solo i risultati di quel tipo.
+- Tocca il chip di ordinamento per scegliere *Rilevanza* o *Più vicini*. Usa il chip dell'area di ricerca per scegliere dove cercare. Sopra l'elenco compaiono i chip con i tipi di oggetto trovati nei risultati, ad esempio *Via* o *Edificio*. Tocca un chip per mostrare solo i risultati di quel tipo.
 - Seleziona una via per aprire l'elenco dei suoi edifici. Seleziona il numero civico richiesto per aprire il [menu contestuale della mappa](../map/map-context-menu.md#select-an-object-single-tap) dell'indirizzo.
 - Per gli altri elementi, la ricerca della via è la stessa di [Seleziona Città](#select-city).
 
@@ -205,28 +209,22 @@ La ricerca della via viene eseguita nell'ultima città cercata. Il suo nome è m
 
 ![Ricerca Codice Postale Android](@site/static/img/search/postcode_android.webp)
 
-Tocca **Ricerca per codice postale** nella scheda *Indirizzo*. L'elenco resta vuoto finché non inizi a digitare. Inserisci il codice postale, anche una sola cifra, e l'app offre un elenco dei codici postali corrispondenti.
-
-- Tocca il chip di ordinamento per scegliere *Rilevanza* o *Più vicini*. Quando il centro della mappa dista più di 70 km dalla tua posizione, usa il chip dell'area di ricerca per scegliere tra *Centro mappa* e *La mia posizione*. Tocca il chip *Codice postale* per mostrare nell'elenco solo i codici postali.
-- Seleziona il codice postale richiesto. Si apre l'elenco delle vie con questo codice postale e il codice postale resta nel campo di ricerca.
-- Per affinare l'indirizzo, seleziona una via e poi il numero civico. Si apre il [menu contestuale della mappa](../map/map-context-menu.md#select-an-object-single-tap) dell'indirizzo.
-- Per vedere il codice postale stesso sulla mappa, tocca il pulsante *Mostra sulla mappa*, il pulsante flottante nell'angolo in basso a destra. La mappa si apre con il [menu contestuale](../map/map-context-menu.md#select-an-object-single-tap) del codice postale.
-
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Ricerca Codice Postale iOS](@site/static/img/search/postcode_ios.png)
-
-**Per utilizzare la *Ricerca Codice Postale*, è sufficiente inserire il numero**, che può essere composto anche da una sola cifra, e l'applicazione offre un elenco di codici postali pertinenti disponibili.
-
-- Selezionare il codice richiesto e toccarlo.
-- È possibile utilizzare la funzione *Mostra &lt;codice postale&gt; sulla mappa*. Si aprirà un [menu contestuale della mappa](../map/map-context-menu.md#select-an-object-single-tap) con il codice postale selezionato senza alcuna informazione aggiuntiva sulla posizione.
-- È possibile affinare la ricerca in base a questo codice selezionando prima la via richiesta dall'elenco e poi il numero.
+![Ricerca Codice Postale iOS](@site/static/img/search/postcode_ios.webp)
 
 </TabItem>
 
 </Tabs>
+
+Tocca **Ricerca per codice postale** nella scheda *Indirizzo*. L'elenco resta vuoto finché non inizi a digitare. Inserisci il codice postale, anche una sola cifra, e l'app offre un elenco dei codici postali corrispondenti.
+
+- Tocca il chip di ordinamento per scegliere *Rilevanza* o *Più vicini*. Usa il chip dell'area di ricerca per scegliere dove cercare. Tocca il chip *Codice postale* per mostrare nell'elenco solo i codici postali.
+- Seleziona il codice postale richiesto. Si apre l'elenco delle vie con questo codice postale e il codice postale resta nel campo di ricerca.
+- Per affinare l'indirizzo, seleziona una via e poi il numero civico. Si apre il [menu contestuale della mappa](../map/map-context-menu.md#select-an-object-single-tap) dell'indirizzo.
+- Per vedere il codice postale stesso sulla mappa, tocca il pulsante *Mostra sulla mappa* nella parte inferiore dello schermo. La mappa si apre con il [menu contestuale](../map/map-context-menu.md#select-an-object-single-tap) del codice postale.
 
 **La ricerca per codice postale può essere utile quando:**
 
@@ -250,7 +248,7 @@ Per ulteriori informazioni, leggere i **[dati sui codici postali del Regno Unito
 
 <TabItem value="ios" label="iOS">
 
-![Ricerca Coordinate iOS](@site/static/img/search/coordinates_search_ios.png)
+![Ricerca Coordinate iOS](@site/static/img/search/coordinates_search_ios.webp)
 
 </TabItem>
 
