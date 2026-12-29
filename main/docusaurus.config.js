@@ -62,12 +62,10 @@ async function createConfig(){
         ({
           docs: {
             sidebarPath: require.resolve('./sidebars.js'),
-            editUrl: 'https://github.com/osmandapp/web/edit/main/main/',
             sidebarItemsGenerator: require('./scripts/help-structure-generator.js'),
           },
           blog: {
             showReadingTime: true,
-            editUrl: 'https://github.com/osmandapp/web/edit/main/main/',
             blogSidebarTitle: 'All posts',
             blogSidebarCount: 'ALL',
           },
