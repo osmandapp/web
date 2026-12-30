@@ -1,5 +1,5 @@
 ---
-source-hash: 09518f7c9f30ff95cf4ee3c22d11fc8d1867a10a1fa6a3ea3d7b5c046dd047c7
+source-hash: d43da7ec67660145b04965d60d0c3de99861b40e2580df01e41f994efe7f173f
 sidebar_position: 9
 title: Ресурси та налаштування
 ---
@@ -27,14 +27,14 @@ OsmAnd — це потужний застосунок із широкою баз
 
 | Платформа | Назва групи | Опис | Посилання |
 | :-- | :-- | :-- | :-- |
-| Facebook | Спільнота користувачів OsmAnd (*English*)  |  Це група, де користувачі OsmAnd можуть допомагати іншим користувачам.  |  [Facebook](https://www.facebook.com/groups/osmandusers/) |
-|  Facebook | Osmand-gebruikers (*Dutch*)  |  Wil je op de hoogte blijven van updates en/of wijzigingen in de app "Osmand", dan lees je deze hier. Ook tips, vragen, opmerkingen zijn welkom.  |  [Facebook](https://www.facebook.com/groups/1734792863427411) |
-|  Facebook | OSMAND+ Aide Partage et Astuces (*French*)  |  Aide Partage et Astuces |  [Facebook](https://www.facebook.com/groups/584042065963135) |
-|  Facebook | Група користувачів LC8 Rally OsmAnd (*English*)  |  Для обміну досвідом використання OsmAnd. |  [Facebook](https://www.facebook.com/groups/1848734328597008) |
-|  Facebook | Друзі Osmand в Італії (*Italian*)  |  Для обміну досвідом використання OsmAnd. |  [Facebook](https://www.facebook.com/groups/231397842534959/) |
-|  Google Groups | Osmand (*English*)  | Група, де користувачі діляться порадами, відповідають на запитання та обговорюють можливості OsmAnd. | [Google Groups](https://groups.google.com/g/osmand)  |
+| Facebook | Спільнота користувачів OsmAnd (*англійська*)  |  Це група, де користувачі OsmAnd можуть допомагати іншим користувачам.  |  [Facebook](https://www.facebook.com/groups/osmandusers/) |
+|  Facebook | Osmand-gebruikers (*нідерландська*)  |  Wil je op de hoogte blijven van updates en/of wijzigingen in de app "Osmand", dan lees je deze hier. Ook tips, vragen, opmerkingen zijn welkom.  |  [Facebook](https://www.facebook.com/groups/1734792863427411) |
+|  Facebook | OSMAND+ Aide Partage et Astuces (*французька*)  |  Aide Partage et Astuces |  [Facebook](https://www.facebook.com/groups/584042065963135) |
+|  Facebook | Група користувачів LC8 Rally OsmAnd (*англійська*)  |  Для обміну досвідом використання OsmAnd. |  [Facebook](https://www.facebook.com/groups/1848734328597008) |
+|  Facebook | Друзі Osmand в Італії (*італійська*)  |  Для обміну досвідом використання OsmAnd. |  [Facebook](https://www.facebook.com/groups/231397842534959/) |
+|  Google Groups | Osmand (*англійська*)  | Група, де користувачі діляться порадами, відповідають на запитання та обговорюють можливості OsmAnd. | [Google Groups](https://groups.google.com/g/osmand)  |
 |  Reddit | OsmAnd - discussion and support  | Спільнота Reddit для користувачів OsmAnd. Ставте запитання, діліться досвідом або демонструйте свої власні стилі карт. |  [Reddit OsmAnd](https://www.reddit.com/r/osmand/) |
-|  Telegram | Канал новин OsmAnd (*English*)  | Офіційна група OsmAnd для оголошень та оновлень безпосередньо від розробників. |  [Telegram OsmAnd](https://t.me/OsmAnd_News) |
+|  Telegram | Канал новин OsmAnd (*англійська*)  | Офіційна група OsmAnd для оголошень та оновлень безпосередньо від розробників. |  [Telegram OsmAnd](https://t.me/OsmAnd_News) |
 |  X (Twitter) | Канал новин OsmAnd  | Офіційна група OsmAnd для живих обговорень, оголошень та оновлень. | [X (Twitter) OsmAnd](https://x.com/osmandapp/) |
 |  Instagram | Канал новин OsmAnd | Спільнота, де ви можете спілкуватися, ділитися порадами та отримувати допомогу щодо функцій OsmAnd. | [Instagram OsmAnd](https://www.instagram.com/osmand.map/) |
 
@@ -55,7 +55,7 @@ OsmAnd — це потужний застосунок із широкою баз
 | Топографічна карта для друку| Це [інструмент](https://github.com/acui/osmand_topo_map_generator) для створення топографічної карти для друку за допомогою знімків екрана з OsmAnd (https://osmand.net). Карта використовує сітку UTM і містить інформацію про схилення. Її слід використовувати з компасом або GPS-пристроєм з координатами UTM.| [GitHub](https://github.com/acui/osmand_topo_map_generator)|
 | GPX Solar | GPXsolar проєктує промінь до сонця з кожної точки треку GPX і перевіряє його відносно рельєфу та рослинності (0,5 м HD LiDAR / IGN) для заданої дати й часу. Він показує вам метр за метром — сонце чи тінь. | [GPX Solar](https://github.com/nico579/gpxsolar)|
 | lidar2map | Автономний інструмент, який завантажує публічні дані LiDAR з національних порталів у 22 країнах | [lidar2map](https://github.com/nico579/lidar2map)|
-| GPX slope colours | Colours a GPX track by slope: climbs, descents and flat sections become separate tracks with their own colour, written into the file so OsmAnd displays them. The gradient is signed, so it follows the direction of travel. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
+| GPX slope colors | Розфарбовує трек GPX за нахилом: підйоми, спуски та рівні ділянки стають окремими треками зі своїм кольором, записаним у файл, щоб OsmAnd їх відображав. Градієнт має знак, тому враховує напрямок руху. | [GitHub](https://github.com/xdanielex/gpx-slope-colors) |
 
 ## Користувацькі ресурси {#custom-resources}
 
@@ -94,6 +94,7 @@ OsmAnd — це потужний застосунок із широкою баз
 | 🇺🇸US Lands & Trails | Колекція спеціалізованих карт США, конвертованих у формат OBF для OsmAnd, що включає<ul><li>[Громадські землі та охоронювані території USGS (PAD-US 3.0), за штатами](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview),</li><li>[Стежки та дороги USFS, по всій країні](https://www.fs.usda.gov/visit/maps),</li><li>[Дороги та стежки BLM, по всій країні](https://www.blm.gov/maps),</li><li>[POI рекреаційних активностей BLM, по всій країні](https://www.blm.gov/maps),</li><li>[Приватні землі (дані про ділянки), для деяких штатів](https://www.usgs.gov/core-science-systems/ngp/tnm-corps/authoritative-source-parcel-viewer)</li></ul>Більше інформації на [Reddit](https://www.reddit.com/r/OsmAnd/comments/19erp5z/padus_usgs_topo_usgs_national_map_arcgis_world/). | [🇺🇸US Lands & Trails](https://osmand.net/uploads/plugins/us.maps/2/us.maps-2.osf)  |
 | 🇵🇱Poland UMP Map | [UMP](https://ump.waw.pl/) охоплює більшу частину Польщі та постійно розробляється. Довгий час використовувалася назва UMP-pcPL (mapą prawie całej Polski). | [🇵🇱Poland UMP Map](https://osmand.net/uploads/plugins/UMP_map.plugin/1/UMP_map.plugin-1.osf)  |
 | Outdoor Explorer  |  Цей плагін містить полегшений стиль карти, який покращує видимість ґрунтових доріг та стежок в OsmAnd.  | [Outdoor Explorer](https://osmand.net/uploads/plugins/outdoor-explorer.plugin/1/outdoor-explorer.plugin-1.osf)  |
+| 🇺🇸GeOsm Colorado Geology | Офлайн-геологічна карта Колорадо: породні одиниці з описами, що відкриваються дотиком, розломи, відомості про викопні рештки, шахти та позначки простягання й падіння, зі стилем карти "GeOsm geology" та необов'язковими опорними точками зі світлинами. Дані з [Macrostrat](https://macrostrat.org), USGS, Служби національних парків США та Paleobiology Database. [Інструкції зі встановлення та джерельний код](https://github.com/Ogrueb/GeOsmAnd). | [🇺🇸GeOsm Colorado Geology](https://github.com/Ogrueb/GeOsmAnd/releases/latest/download/GeOsm_Colorado.osf) |
 
 
 ### Стилі карти {#map-styles}
@@ -110,15 +111,17 @@ OsmAnd — це потужний застосунок із широкою баз
 | Highlighted Admin Boundaries | Стиль рендерингу карти заснований на стандартному стилі OsmAnd, з більш виділеними адміністративними межами для кращої видимості. |[Highlighted Admin Boundaries](https://github.com/Max1234-Ita/GuidaOsmand/blob/main/risorse/rendering/en_highlighted_boundaries.md)|
 | Open Fiets map | [Openfietsmap](https://sites.google.com/site/openfietsmap/home?authuser=0) — це стиль карти, орієнтований на велосипедистів, що виділяє велосипедні доріжки (червоним), велосипедні маршрути (синім пунктиром), велосипедні стежки (червоним пунктиром) та дороги з обмеженим рухом транспортних засобів, такі як велосипедні вулиці (суцільні червоні межі).  |[OpenFietsMap-style GitHub](https://github.com/ligfietser/OFM_Osmand)|
 | Selection Map Style | ["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA) — це стиль карти від Holder Tamm, який дозволяє вам обирати, приховувати певні об'єкти чи ні.  |["Selection" Map Style](https://groups.google.com/g/osmand/c/DS7WywdgsDA)|
+| Slate coast | Перефарбований стандартний стиль у дусі карт із ігор з відкритим світом: сірі міські квартали та бірюзова вода вдень, неонова палітра вночі. Створений командою OsmAnd, описаний у [статті в блозі](https://osmand.net/blog/slate-coast-style). |[slate-coast.osf](https://osmand.net/uploads/osf/slate-coast.osf?utm_source=docs&utm_medium=website&utm_campaign=slate_coast_style)|
 | ExplorerRS | [Стиль рендерингу ExplorerRS](https://github.com/sykoram/OsmAnd-ExplorerRS) переважно базується на UniMap та routes.addon.render.xml  |["ExplorerRS" Map Style](https://github.com/sykoram/OsmAnd-ExplorerRS/blob/main/README.md)|
 | Storm Chasing | [Це стиль рендерингу OsmAnd, оптимізований для полювання за штормами](https://github.com/pqo/stormchasing-rendering-style)  |[Stormchasing rendering style](https://github.com/pqo/stormchasing-rendering-style/blob/main/stormchasing.render.xml)|
+| Forest and Wildlife Sanctuaries | Виділяє лісові та природні заповідні території в Баварських Альпах кольоровими межами або затіненими полігонами. | [ProtectedAreasRendering](https://github.com/Chefche/OsmandProtectedAreasRendering) |
 
 
 ### Маршрутизація
 
 Стандартний файл `routing.xml` можна налаштувати для коригування алгоритмів маршрутизації та параметрів для конкретних умов.
 
-| Назва джереса | Опис | Посилання |
+| Назва джерела | Опис | Посилання |
 | -- | -- | --|
 | Weather-aware Routing (Gh0stz0x) | Кастомна модифікація `routing.xml`, яка коригує розрахунок маршруту для дощових умов, враховуючи тип поверхні (наприклад, гола скеля), нахил та офіційні рейтинги складності стежок (шкали CAI/SAC), а також покращену логіку "Уникати тунелів". | [Gh0stz0x/OsmAnd-resources](https://github.com/Gh0stz0x/OsmAnd-resources) |
 
@@ -127,7 +130,7 @@ OsmAnd — це потужний застосунок із широкою баз
 
 Користувацькі векторні карти (файли OBF), створені користувачами.
 
-| Назва джереса | Опис | Посилання|
+| Назва джерела | Опис | Посилання|
 | -- | -- | --|
 | OpenSuperMaps | Карти, створені [pnoll1](https://github.com/pnoll1), що пропонують детальні векторні карти. |[OpenSuperMap](https://opensupermaps.com/)|
 | UMP PL | [UMP-pcPL](https://ump.waw.pl/) - альтернативна карта Польщі. |[UMP-PL plugin](https://github.com/mariush444/Osmand-tools/blob/main/UMP-PL-OsmAnd_v4_plugin.osf)|
@@ -163,8 +166,8 @@ OsmAnd — це потужний застосунок із широкою баз
 
 Якщо у вас є пропозиції щодо нових стилів карт, плагінів, або, можливо, ви хотіли б зробити свій внесок своїми власними творіннями, щоб розширити ресурси спільноти OsmAnd, будь ласка, зв'яжіться з нами. Ми цінуємо та вітаємо ваш внесок у подальший розвиток бази даних OsmAnd.
 
-- **Follow**: <LinksSocial/>  
+- **Стежте за нами**: <LinksSocial/>  
 
-- **Join**: <LinksTelegram/>  
+- **Приєднуйтеся**: <LinksTelegram/>  
 
-- **Get**: <AllStores/>
+- **Завантажуйте**: <AllStores/>

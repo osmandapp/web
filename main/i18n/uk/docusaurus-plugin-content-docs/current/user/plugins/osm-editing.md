@@ -22,7 +22,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 ## Необхідні параметри налаштування {#required-setup-parameters}
 
-Щоб використовувати плагін *Редагування OpenStreetMap*, необхідно виконати наступні налаштування:
+Щоб використовувати плагін *Редагування OpenStreetMap*, необхідно виконати такі налаштування:
 
 1. Увімкнути [плагін](../plugins/index.md#enable--disable).  
 2. Налаштувати редагування OpenStreetMap у будь-якому [профілі](../personal/profiles.md).
@@ -38,7 +38,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 - *<Translate android="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name,shared_string_settings"/>*  
 - *<Translate android="true" ids="shared_string_menu,configure_profile,plugins_settings,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
+![Налаштування плагіна редагування OpenStreetMap на Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_android-2.png)
 
 </TabItem>
 
@@ -47,7 +47,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 - *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,osm_editing_plugin_name"/>*
 - *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,osm_editing_plugin_name"/>*
 
-![OpenStretMap editing plugin Settings Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
+![Налаштування плагіна редагування OpenStreetMap на Android](@site/static/img/plugins/osm-editing/osm_plugin_settings_ios-00.png)
 
 </TabItem>
 
@@ -74,13 +74,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_andr.png)
+![OsmAnd Live для маперів](@site/static/img/personal/maps/osm_authorization_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/osm_authorization_ios.png)
+![OsmAnd Live для маперів](@site/static/img/personal/maps/osm_authorization_ios.png)
 
 </TabItem>
 
@@ -98,13 +98,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 <TabItem value="android" label="Android">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers.png)
+![OsmAnd Live для маперів](@site/static/img/personal/maps/map_updates_mappers_login_andr.png)   ![OsmAnd Live для маперів](@site/static/img/personal/maps/map_updates_mappers.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd live for mappers](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
+![OsmAnd Live для маперів](@site/static/img/personal/maps/map_updates_mappers_login_ios.png)    ![OsmAnd Live для маперів](@site/static/img/personal/maps/map_updates_mappers_2_ios.png)
 
 </TabItem>
 
@@ -121,7 +121,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![OSM editing layer Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
+![Шар редагування OSM на Android](@site/static/img/plugins/osm-editing/osm_editing_layer_andr.png) ![Шар редагування OSM на Android 2](@site/static/img/plugins/osm-editing/osm_editing_layer_andr_2.png)
 
 </TabItem>
 
@@ -129,7 +129,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,configure_map,shared_string_open_street_map"/>*
 
-![OSM editing layer iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
+![Шар редагування OSM на iOS](@site/static/img/plugins/osm-editing/osm_editing_layer_ios.png)
 
 </TabItem>
 
@@ -137,15 +137,15 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Ви можете увімкнути або вимкнути як окремий шар відображення модифікацій OSM у розділі [Налаштувати карту](../map/configure-map-menu.md) *Головного меню*.  Модифікації OSM включають наступне:  
 - **Нотатки OSM (онлайн)**. Відображає публічні нотатки OpenStreetMap, створені користувачами для виділення проблем мапінгу або запиту оновлень. Нотатки показуються як інтерактивні маркери, які можна переглянути, відкрити та вирішити маперам.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
+![Шар редагування OSM](@site/static/img/plugins/osm-editing/osm_editing_osm_note.png)  
 - **Редагування OSM**. Показує ваші локальні редагування OSM, збережені на пристрої перед їх завантажуванням на сервер OpenStreetMap. Цей шар допомагає переглянути геометрію та атрибути об'єктів, які ви змінили або додали.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
+![Шар редагування OSM](@site/static/img/plugins/osm-editing/osm_editing_osm_edits.png)  
 - **Теги Fixme**. Виділяє об'єкти, позначені тегом fixme=* в OSM. Ці елементи містять коментарі маперів, що вказують на неповну, невизначену інформацію або потребу в перевірці на місцевості.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
+![Шар редагування OSM](@site/static/img/plugins/osm-editing/osm_editing_fixme_tags.png)  
 - **Теги Note**. Відображає об'єкти, що містять теги note=* — коментарі маперів, вбудовані безпосередньо в дані OSM. Ці теги зазвичай описують тимчасові умови або додатковий контекст для майбутнього редагування.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
+![Шар редагування OSM](@site/static/img/plugins/osm-editing/osm_editing_note_tags.png)  
 - **Іконки при низьких масштабах**. Увімкнює спрощені іконкоподібні представлення об'єктів OSM за допомогою коротких абревіатур, отриманих з їх основних ключів тегів. Їх значення описані [тут](https://osmand.net/docs/user/map-legend/osmand#icons-for-low-zooms-option-simplified-icons-). Ця функція робить більше об'єктів видимими при низьких масштабах без перевантаження карти або накладання іконок.  
-![OSM editing layer](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
+![Шар редагування OSM](@site/static/img/plugins/osm-editing/osm_editing_icons_zoom.png)  
 
 
 ## Створення / Зміна POI {#create--modify-poi}
@@ -164,13 +164,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 <TabItem value="android" label="Android">  
 
-![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![Add POI tag Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
+![Додавання тегу POI на Android](@site/static/img/plugins/osm-editing/add_poi_tag_3_andr.png) ![Додавання тегу POI на Android](@site/static/img/plugins/osm-editing/add_poi_tag_4_andr.png)  
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Add POI tag ios](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
+![Додавання тегу POI на iOS](@site/static/img/plugins/osm-editing/add_poi_tags_ios.png)
 
 </TabItem>
 
@@ -187,7 +187,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Одним із прикладів непідтримуваних типів POI, які ви можете додати, є *amenity=freeshops*. Цей тип може бути корисним, якщо ви хочете позначити безкоштовні магазини або місця, що надають безкоштовні товари.
 
-Щоб додати непідтримуваних типів POI, виконайте наступні кроки:
+Щоб додати непідтримуваних типів POI, виконайте такі кроки:
 
 1. Відкрийте вкладку *Додатково*.
 2. Торкніться *Тип POI*.
@@ -206,7 +206,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,layer_osm_bugs"/>*  
 
-![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![Open OSM Note Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
+![Відкрита нотатка OSM на Android](@site/static/img/plugins/osm-editing/osm_notes_online_android.png)   ![Відкрита нотатка OSM на Android](@site/static/img/plugins/osm-editing/osm_notes_online_2_andr.png)
 
 </TabItem>
 
@@ -214,7 +214,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,configure_map,osm_notes_online_layer"/>*  
 
-![Open OSM Note iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
+![Відкрита нотатка OSM на iOS](@site/static/img/plugins/osm-editing/osm_notes_online_ios.png)
 
 </TabItem>
 
@@ -229,7 +229,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 Щоб створити нотатку, вам не потрібно входити в OpenStreetMap.org, ви можете надіслати її анонімно.
 
 - Торкніться карти, де потрібно розмістити нову нотатку OSM (або торкніться ще не завантаженої нотатки), і виберіть [Дії](../map/map-context-menu.md#actions).
-- Якщо ви хочете додати інформацію до існуючої або ще не завантаженої нотатки, відредагувати коментар або закрити нотатку, торкніться нотатки OSM на карті та виберіть [потрібну дію](../map/map-context-menu.md#-comment--close-osm-note).
+- Якщо ви хочете додати інформацію до наявної або ще не завантаженої нотатки, відредагувати коментар або закрити нотатку, торкніться нотатки OSM на карті та виберіть [потрібну дію](../map/map-context-menu.md#-comment--close-osm-note).
 - Ви можете завантажити зміни, як тільки з'явиться доступ до Інтернету. Ви також можете скасувати зміни до їх завантаження.
 
 :::info
@@ -257,13 +257,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 <TabItem value="android" label="Android">
 
-![OpenStretMap editing plugin GPX to OSM Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
+![Завантаження GPX в OSM через плагін редагування OpenStreetMap на Android](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_android.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OpenStretMap editing plugin GPX to OSM iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
+![Завантаження GPX в OSM через плагін редагування OpenStreetMap на iOS](@site/static/img/plugins/osm-editing/osm_plugin_gpx_to_osm_ios.webp)  
 
 </TabItem>
 

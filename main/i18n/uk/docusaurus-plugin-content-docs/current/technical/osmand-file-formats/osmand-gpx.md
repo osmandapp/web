@@ -1,5 +1,5 @@
 ---
-source-hash: 402ce29cb8352ebd02df5230b886dc88937640fd48f18229a66ec9689b4e036c
+source-hash: 4891b4641f33dbe7b349b528ada29843ec9563a5256c87b0b8c3447fdee4a381
 sidebar_position: 2
 ---
 
@@ -28,13 +28,13 @@ OsmAnd розширює стандартний формат GPX 1.1, вводя�
 
 #### Огляд структури GPX {#gpx-structure-overview}
 
-Файли GPX в OsmAnd організовують дані ієрархічно в наступні елементи:
+Файли GPX в OsmAnd організовують дані ієрархічно в такі елементи:
 
 - `<gpx>` - кореневий елемент файлу.
-- `<trk>` - представляє треки, які містять:
+- `<trk>` - описує треки, які містять:
   - `<trkseg>` - сегменти треку, які далі поділяються на `<trkpt>` (точки треку).
-- `<rte>` - представляє маршрути, включаючи шляхові та ключові точки.
-- `<wpt>` - представляє окремі шляхові точки.
+- `<rte>` - описує маршрути, включаючи шляхові та ключові точки.
+- `<wpt>` - описує окремі шляхові точки.
 
 #### Поведінка імпорту GPX
 
@@ -53,6 +53,7 @@ OsmAnd розширює стандартний формат GPX 1.1, вводя�
 |:----------------------------------------|:---------|
 | `<color>` | - Визначає колір лінії треку на мапі. <br/> - *Рядок:* HEX-код кольору `#RRGGBB` або `#AARRGGBB` |
 | `<width>` | - Вказує ширину лінії треку. <br/> - *Рядок:* `“thin”`, `“medium"`, `“bold”` (визначається атрибутом `“currentTrackWidth”`), або ціле число (1-24) |
+| `<line_style>`                            | - Визначає стиль лінії треку (лише Android). <br/> - *Рядок:* `"solid"` (за замовчуванням), `"dashed"`, `"dotted"` |
 | `<show_arrows>` | - Вмикає або вимикає стрілки напрямку вздовж треку. <br/> - *Логічний:* `"true"` / `"false"` |
 | `<show_start_finish>` | - Показує або приховує маркери початку та кінця треку. <br/> - *Логічний:* `"true"` / `"false"` |
 | `<split_type>` | - Вказує тип сегментації для треку. <br/> - *Рядок:* `"no_split"`, `"distance"`, `"time"` |
@@ -184,7 +185,7 @@ OsmAnd розширює стандартний формат GPX 1.1, вводя�
 
 HTML-теги можна використовувати в тегах `<desc>` в елементах `<metadata>` або `<wpt>` для надання форматованих описів для треків або шляхових точок.
 
-Щоб уникнути конфліктів із синтаксисом XML, замініть спеціальні символи наступним чином:
+Щоб уникнути конфліктів із синтаксисом XML, замініть спеціальні символи таким чином:
 
 - `<` *→* `&lt;`
 - `>` *→* `&gt;`
@@ -302,16 +303,16 @@ HTML-теги можна використовувати в тегах `<desc>` �
 ```xml
 <trk>
   <trkseg>
-    // Список точок сегмента. Порядок точок відповідає порядку та довжині сегментів маршруту (<route><segment length="x" ... />).
-    // Значення атрибута "length" відповідає кількості точок у цьому сегменті маршруту.
+    // List of segment points. The order of the points corresponds to the order and length of the route segments (<route><segment length="x" ... />).
+    // The value of the "length" attribute corresponds to the number of points in this segment of the route.
     <trkpt ... ></trkpt>
     <extensions>
-      // Список сегментів маршруту
+      // List of route segments
       <route>
         <segment ... />
       </route>
-      // Властивості сегментів, що входять до маршруту.
-      // Ці дані беруться з офлайн-мап під час початкової побудови маршруту.
+      // Properties of segments included in the route.
+      // This data is taken from offline maps during the initial construction of a route.
       <types>
         <type ... />
       </types>
@@ -319,16 +320,16 @@ HTML-теги можна використовувати в тегах `<desc>` �
   </trkseg>
 </trk>
 
-// Список проміжних точок маршруту. Якщо є кілька маршрутів, порядок списку rte відповідає порядку сегментів маршруту.
+// List of intermediate route points. If there are multiple routes, the order of the rte list matches the order of the route segments.
 <rte>
   <rtept ... />
-    // Для маршрутів, побудованих за допомогою "Планування маршруту", зберігаються параметри ключових точок.
-    // Якщо rtept не є першою і останньою, перед нею (з тим же idx) буде trkpt з тими ж даними.
+    // For routes built with the "Plan route", the parameters of key points are saved.
+    // If rtept is not first and last, before it (with the same idx) trkpt will be with the same data.
     <extensions>
-      // Тип профілю маршруту для наступного сегмента (автомобіль, велосипед, пішохід тощо).
+      // Route profile type for next segment (car, bicycle, pedestrian, etc.).
       <profile>...</profile>
-      // Індекс точки в сегменті gpx, що відповідає першій точці прорахованого маршруту для цього сегмента.
-      // Якщо rtept не є першою і останньою, перед нею (з тим же idx) буде trkpt з тими ж даними.
+      // The index of the point in the gpx segment that corresponds to the first point of the calculated route for this segment.
+      // If rtept is not first and last, before it (with the same idx) trkpt will be with the same data.
       <trkpt_idx>...</trkpt_idx>
     </extensions>
   </rtept>

@@ -65,7 +65,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ## Додати точку {#add-a-point}
 
 Після вибору правильних одиниць вимірювання ви готові вводити координати майбутніх шляхових точок.
-Екран введення координат складається з наступних елементів:
+Екран введення координат складається з таких елементів:
 
 ![Меню введення координат Android](@site/static/img/plan-route/coordinates_input/coordinates_input_add_point.png)
 

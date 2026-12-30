@@ -1,5 +1,5 @@
 ---
-source-hash: 767578704635d01030c776c1a29804d758e70785b56523fd818befdf7a58df10
+source-hash: 5817f269d9e628fcc7b7d03378650cc9a52f08177b4b21ca5f933a03a0e887bd
 sidebar_position: 5
 ---
 
@@ -30,12 +30,13 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 - **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** безплатний для всіх користувачів і отримав нові [налаштування](https://osmand.net/docs/user/navigation/car-play#settings) орієнтації мапи та частоти кадрів, а також кнопку «Дім», доступну одним дотиком із меню навігації.
 - **[Безплатна версія](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** містить усі мапи одного регіону.
+- Перероблений **[Пошук](https://osmand.net/docs/user/search/search-all)** відкривається як бічна панель поверх мапи, із чипами для сортування, області пошуку та типів POI, а також новою вкладкою **[Дослідити](https://osmand.net/docs/user/search/search-history)** з популярними місцями поблизу та вашою історією.
 - Нові **[формати координат](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, зокрема системи EPSG, локатор Maidenhead і Swiss Grid, з основним форматом і списком бажаних.
 - Окремі **[макети віджетів](https://osmand.net/docs/user/widgets/configure-screen#single-and-separate-layouts)** для портретної та альбомної орієнтації, а також **[широкі або компактні](https://osmand.net/docs/user/widgets/configure-screen#panels-layout)** верхня й нижня панелі.
 - Настроюваний **[зовнішній вигляд панелі віджетів](https://osmand.net/docs/user/widgets/configure-screen#widget-panel-appearance)**: розмір віджетів, значки, кольори тексту та фону.
 - Нове налаштування **[Не вимикати екран](https://osmand.net/docs/user/personal/profiles#appearance)** для кожного профілю: дотримуватися системного тайм-ауту, не вимикати екран лише під час навігації або завжди залишати його ввімкненим.
 - Підписи **[ізоліній](https://osmand.net/docs/user/plugins/topography#contour-lines)** можуть бути повернуті догори схилу, як на паперових топографічних мапах.
-- Повні налаштування зовнішнього вигляду, коли ви **[змінюєте кілька Обраних](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** одночасно.
+- Повні налаштування зовнішнього вигляду, коли ви **[змінюєте кілька Обраних](https://osmand.net/docs/user/personal/favorites#bulk-edit--delete)** одночасно та у швидких діях **[Додати обране та Додати шляхову точку](https://osmand.net/docs/user/widgets/quick-action#my-places)**.
 - **[Проміжні пункти призначення](https://osmand.net/docs/user/navigation/setup/route-details#turn-by-turn-information)** показуються в деталях маршруту з номером, назвою, а також відстанню й часом від початку.
 
 ## Виправлення помилок {#bug-fixes}

@@ -1,7 +1,7 @@
 ---
-source-hash: 2c0a6908a74d63cbb4449e258729df822d9ac3927942ad52a8271ce7c951c29c
-sidebar_position: 4
-title:  Аудіо / Відеонотатки
+source-hash: 18ab7cd88e1b301db254b1847eff3a240a537517c7ce80a1a3b0c3940f2efdf4
+sidebar_position: 7
+title:  Медіа
 ---
 
 import Tabs from '@theme/Tabs';
@@ -18,11 +18,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Огляд {#overview}
 
-Ваші аудіо- та відеозаписи можуть стати в пригоді в майбутньому, наприклад, як спогади про місця, де ви були. Вони доступні в меню [Мої місця](../personal/myplaces.md) і видимі, коли ввімкнено плагін "Аудіо/відеонотатки".
+Ваші аудіо- та відеозаписи можуть стати в пригоді в майбутньому, наприклад, як спогади про місця, де ви були. Вони доступні в меню [Мої місця](../personal/myplaces.md) і видимі, коли ввімкнено плагін "Медіа".
 
-Плагін "Аудіо/відеонотатки" розширює функціональність OsmAnd, дозволяючи створювати власні нотатки в різних форматах, таких як фото, відео або аудіо, і пов'язувати їх з географічним або поточним місцезнаходженням. Ви можете робити записи лише тоді, коли плагін увімкнено, за допомогою [віджета "Аудіо/відеонотатки"](../widgets/info-widgets.md#audiovideo-notes-widget) та/або [контекстного меню мапи](../map/map-context-menu.md#-audiovideo-note). Отримані дані автоматично зберігаються в [Моїх місцях](../personal/myplaces.md), звідки ними можна зручно керувати та ділитися.  
+Плагін "Медіа" розширює функціональність OsmAnd, дозволяючи створювати власні нотатки в різних форматах, таких як фото, відео або аудіо, і пов'язувати їх з географічним або поточним місцезнаходженням. Ви можете робити записи лише тоді, коли плагін увімкнено, за допомогою [віджета "Аудіо/відеонотатки"](../widgets/info-widgets.md#audiovideo-notes-widget) та/або [контекстного меню мапи](../map/map-context-menu.md#-audiovideo-note). Отримані дані автоматично зберігаються на [вкладці «Медіа»](../personal/myplaces.md#media) Моїх місць, звідки ними можна зручно керувати та ділитися.  
 
-Усі створені аудіо- та відеонотатки утворюють шар "Записи". Коли він увімкнений на мапі, це змінює вигляд записаних даних і з'являється більше налаштувань для керування записами. У шарі "Записи" аудіо- та відеонотатки розміщуються на мапі як POI, створюючи таким чином розповідь користувача, видиму лише власнику пристрою.
+Усі створені аудіо- та відеонотатки утворюють шар "Медіа". Коли він увімкнений на мапі, це змінює вигляд записаних даних і з'являється більше налаштувань для керування записами. У шарі "Медіа" аудіо- та відеонотатки розміщуються на мапі як POI, створюючи таким чином розповідь користувача, видиму лише власнику пристрою.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -37,9 +37,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Необхідні параметри налаштування {#required-setup-parameters}
 
-Аудіо/відеонотатки надаються плагіном "Аудіо/відеонотатки" і вимагають наступних налаштувань:
+Аудіо/відеонотатки надаються плагіном "Медіа" і вимагають таких налаштувань:
 
-1. Увімкніть [плагін "Аудіо/відеонотатки"](../plugins/index.md#enable--disable) у розділі "Плагіни" *Головного меню*.  
+1. Увімкніть [плагін "Медіа"](../plugins/index.md#enable--disable) у розділі "Плагіни" *Головного меню*. 
 2. Додайте [віджет](../widgets/info-widgets.md#audiovideo-notes-widget) на екран мапи для найзручнішого використання.
 3. За потреби налаштуйте [параметри запису](#plugin-settings) для кожного профілю.  
 
@@ -50,9 +50,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,plugins_menu_group,audionotes_plugin_name,shared_string_settings"/>*  
+*<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_media,shared_string_settings"/>* 
 
-![Налаштування плагіна аудіо/відеонотаток для фото Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.png)
+![Налаштування плагіна аудіо/відеонотаток для фото Android](@site/static/img/plugins/audio-video-notes/settings_av_plugin.webp)
 
 </TabItem>
 
@@ -64,7 +64,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | --- | --- |
 | **<Translate android="true" ids="camera_app"/>**  | Ви можете вибрати, чи використовувати системний застосунок, чи камеру OsmAnd для створення <Translate android="true" ids="photo_notes"/>.|
 | **<Translate android="true" ids="av_camera_pic_size"/>** | Встановлює розмір фотографій, які будуть зроблені. Можливості камери пристрою визначають кількість доступних опцій. Якщо жодна опція не вибрана, застосунок використовує розмір із системних налаштувань камери пристрою. |
-| **<Translate android="true" ids="av_camera_focus"/>** | Встановлює метод фокусування камери. Кількість доступних опцій визначається можливостями камери пристрою. В основному, є три наступні опції: *<Translate android="true" ids="av_camera_focus_auto"/>*; *<Translate android="true" ids="av_camera_focus_continuous"/>*; та *<Translate android="true" ids="av_camera_focus_infinity"/>*. **Автофокус** є найпопулярнішим і встановлює автоматичний режим для камери; **безперервний** змушує камеру виявляти рухи та відповідно перефокусовуватися; а опція **нескінченність** змушує об'єктив фокусуватися на відстані й таким чином тримати об'єкти у фокусі незалежно від того, наскільки далеко вони знаходяться. |
+| **<Translate android="true" ids="av_camera_focus"/>** | Встановлює метод фокусування камери. Кількість доступних опцій визначається можливостями камери пристрою. В основному, є три такі опції: *<Translate android="true" ids="av_camera_focus_auto"/>*; *<Translate android="true" ids="av_camera_focus_continuous"/>*; та *<Translate android="true" ids="av_camera_focus_infinity"/>*. **Автофокус** є найпопулярнішим і встановлює автоматичний режим для камери; **безперервний** змушує камеру виявляти рухи та відповідно перефокусовуватися; а опція **нескінченність** змушує об'єктив фокусуватися на відстані й таким чином тримати об'єкти у фокусі незалежно від того, наскільки далеко вони знаходяться. |
 | **<Translate android="true" ids="multimedia_photo_play_sound"/>** | Якщо увімкнено, під час зйомки камерою відтворюється звук. Зверніть увагу, що відповідно до законодавства про конфіденційність, **у деяких країнах пристрої не матимуть перемикача вимкнення звуку затвора камери**. Якщо ви використовуєте системний застосунок, звук слід вимкнути в застосунку камери. |
 | **<Translate android="true" ids="av_audio_format"/>** | Надає вибір форматів для аудіофайлу. Кількість доступних опцій, і яка з них використовується за замовчуванням, визначається параметрами конкретного пристрою. |
 | **<Translate android="true" ids="av_audio_bitrate"/>** | Ця опція надає вибір бітрейту для створюваного аудіофайлу. Доступні варіанти бітрейту варіюються від 16 кбіт/с до 128 кбіт/с, або опція "За замовчуванням". Параметр "За замовчуванням" визначається "стандартними" налаштуваннями мікрофона вашого пристрою. |
@@ -73,14 +73,14 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | **<Translate android="true" ids="multimedia_rec_split_title"/>** | Якщо увімкнено, старі відеозаписи будуть автоматично перезаписані та замінені новими, якщо розмір сховища досягне встановленого ліміту.  |
 | **<Translate android="true" ids="rec_split_clip_length"/>** | Визначає верхню межу тривалості записаних відеокліпів. Є опції в діапазоні від 1 хвилини до 30 хвилин.|
 | **<Translate android="true" ids="rec_split_storage_size"/>** | Встановлює розмір сховища, призначеного для записаного відео. Є опції в діапазоні від 1024 МБ до 62 ГБ. Конкретний діапазон опцій та опція за замовчуванням визначаються параметрами конкретного пристрою. Системне повідомлення нагадає вам про досягнення встановленого ліміту сховища. |
-| **<Translate android="true" ids="notes"/>** | Ця опція перенаправляє вас до [Аудіо/відеонотаток у Моїх місцях](../personal/myplaces.md) - центрального сховища всіх аудіо/відеонотаток, коли-небудь зроблених у застосунку. |
-| **<Translate android="true" ids="reset_plugin_to_default"/>** | Ви можете встановити значення за замовчуванням для всіх налаштувань аудіо/відеонотаток.  |
-| **<Translate android="true" ids="copy_from_other_profile"/>** | Відкриває діалогове вікно для вибору профілю, з якого потрібно скопіювати конфігурацію запису аудіо/відеонотаток, і встановити її для поточного профілю. |
+| **<Translate android="true" ids="shared_string_media"/>** | Відкриває [вкладку «Медіа»](../personal/myplaces.md#media) у Моїх місцях — центральне сховище всіх фото-, відео- та аудіонотаток у застосунку. |
+| **<Translate android="true" ids="reset_plugin_to_default"/>** | Ви можете встановити значення за замовчуванням для всіх налаштувань плагіна «Медіа».  |
+| **<Translate android="true" ids="copy_from_other_profile"/>** | Відкриває діалогове вікно для вибору профілю, з якого потрібно скопіювати налаштування плагіна «Медіа», і встановити їх для поточного профілю. |
 
 
 ## Створення окремої нотатки {#create-a-single-note}
 
-Ви можете створити фото-, відео- та аудіонотатку будь-яким із наступних способів:
+Ви можете створити фото-, відео- та аудіонотатку будь-яким із таких способів:
 
 - За допомогою [віджета](../widgets/info-widgets.md#audiovideo-notes-widget). Якщо нотатка має бути прив'язана до вашого поточного географічного положення.
 - За допомогою [контекстного меню](../map/map-context-menu.md#overview) точки на мапі. Якщо нотатка має бути прив'язана до вибраної точки на мапі.
@@ -148,13 +148,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 Можна зупинити запис дотиком до віджета <Translate android="true" ids="map_widget_av_notes"/>, незалежно від того, чи було розпочато запис з контекстного меню, чи з віджета. Для *фотонотатки* з'являється функціонал камери, і ви можете зробити фото, переглянути результат, прийняти та зберегти його, або зробити нове фото.
 
 :::info Примітка
-Автоматично всі фото-, аудіо- та відеозаписи зберігаються у: вкладка <Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>. Кожна нотатка також зберігається як обране у папці **media**. Див. [Аудіо/відеонотатки як обране](#av-notes-as-favorites).
+Автоматично всі фото-, аудіо- та відеозаписи зберігаються у: вкладка <Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>. Кожна нотатка також зберігається як обране у папці **media**. Див. [Нотатки як обране](#notes-as-favorites).
 :::
 
 
 ## Керування окремою нотаткою {#manage-a-single-note}
 
-Ви можете керувати своєю інформацією, думками, ідеями тощо, прив'язаними до географічного місця, наступним чином:
+Ви можете керувати своєю інформацією, думками, ідеями тощо, прив'язаними до географічного місця, так:
 
 - Переглянути всі нотатки у вигляді списку в [Моїх місцях](../personal/myplaces.md).
 - Показати конкретну нотатку на мапі.
@@ -171,15 +171,15 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+*<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Меню "Мої місця" плагіна аудіо/відеонотаток](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu.png)
+![Меню "Мої місця" плагіна аудіо/відеонотаток](@site/static/img/personal/my_places_media_android.webp)
 
 </TabItem>
 
 </Tabs>
 
-[Мої місця](../personal/myplaces.md) — це центральне сховище для всіх ваших нотаток. Воно дозволяє переглядати всі ваші нотатки у відсортованому списку, відображати конкретну нотатку на мапі та керувати всім списком нотаток.
+[Мої місця](../personal/myplaces.md) — це центральне сховище для всіх ваших нотаток. Вкладка «Медіа» дозволяє переглядати всі ваші нотатки у відсортованому списку або сітці, відображати конкретну нотатку на мапі та керувати всім списком нотаток. Повний опис вкладки див. у [Моїх місцях](../personal/myplaces.md#media).
 
 
 ### Показати на мапі {#show-on-the-map}
@@ -194,7 +194,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>
 
-Щоб показати конкретну нотатку на мапі, скористайтеся списком нотаток у Моїх місцях, знайдіть потрібну та торкніться її. В результаті з'явиться мапа, яка виділить місцезнаходження нотатки та відкриє контекстне меню. Працювати з нотаткою можна, вибираючи опції в контекстному меню.
+Щоб показати конкретну нотатку на мапі, знайдіть її на вкладці «Медіа» в Моїх місцях, торкніться **⋮** поруч із нею та виберіть **<Translate android="true" ids="shared_string_show_on_map"/>**. В результаті з'явиться мапа, яка виділить місцезнаходження нотатки та відкриє контекстне меню. Працювати з нотаткою можна, вибираючи опції в контекстному меню.
 
 
 ### Відтворити {#play}
@@ -203,17 +203,16 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Контекстне меню плагіна аудіо/відеонотаток](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png)  
-![Дії в меню "Мої місця" плагіна аудіо/відеонотаток](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Контекстне меню плагіна аудіо/відеонотаток](@site/static/img/plugins/audio-video-notes/audio_video_notes_map_context_menu_1.png) ![Дії в меню "Мої місця" плагіна аудіо/відеонотаток](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Щоб відтворити нотатку, скористайтеся відповідною опцією в [контекстному меню](../map/map-context-menu#overview), відкритому для нотатки:
+Щоб відтворити нотатку, скористайтеся одним із таких способів:
 
-- на мапі;
-- у Моїх місцях.
+- опцією **<Translate android="true" ids="recording_context_menu_play"/>** в [контекстному меню](../map/map-context-menu#overview) нотатки на мапі;
+- торкніться нотатки на вкладці «Медіа» в Моїх місцях. Вона відкриється в повноекранному переглядачі та почне відтворюватися.
 
 Розділ [Деталі](../map/map-context-menu#details) надає більше даних про нотатки, таких як широта та довгота, дата та час створення нотатки, а також фотографії.
 
@@ -224,19 +223,21 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Дії в меню "Мої місця" плагіна аудіо/відеонотаток](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.png)
+![Дії в меню "Мої місця" плагіна аудіо/відеонотаток](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Щоб керувати нотаткою в Моїх місцях, торкніться трьох вертикальних крапок біля нотатки у списку, і з'являться доступні опції:
+Щоб керувати нотаткою на вкладці «Медіа» в Моїх місцях, торкніться **⋮** поруч із нотаткою у списку, і з'являться такі доступні опції:
 
-- **<Translate android="true" ids="recording_context_menu_play"/>** / **<Translate android="true" ids="watch"/>**. Відкрити та переглянути вибране відео або відтворити аудіонотатку.
+- **<Translate android="true" ids="shared_string_view"/>**. Відкриває нотатку в повноекранному переглядачі. Аудіо починає відтворюватися.
 - **<Translate android="true" ids="shared_string_share"/>**. Легко поділитися вибраною нотаткою з іншими через різні платформи.
 - **<Translate android="true" ids="shared_string_show_on_map"/>**. Показує точне місцезнаходження та контекстне меню нотатки на мапі.
-- **<Translate android="true" ids="shared_string_rename"/>**. Змінити назву нотатки для легшої ідентифікації.
-- **<Translate android="true" ids="shared_string_delete"/>**. Назавжди видаляє нотатки із застосунку.
+- **<Translate android="true" ids="shared_string_rename"/>**. Змінити назву нотатки для легшої ідентифікації. Нова назва додається перед згенерованою частиною назви файлу, тож нотатка зберігає дату, час і місцезнаходження.
+- **<Translate android="true" ids="shared_string_delete"/>**. Назавжди видаляє нотатки з пристрою.
+
+Усі опції меню див. у [Моїх місцях](../personal/myplaces.md#media).
 
 
 ## Віджет запису {#recording-widget}
@@ -245,7 +246,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Віджет](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![Віджет](@site/static/img/plugins/audio-video-notes/widget.png) 
+![Віджет](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png) ![Віджет](@site/static/img/plugins/audio-video-notes/widget.webp) 
 
 </TabItem>
 
@@ -292,33 +293,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Меню "Мої місця" плагіна аудіо/відеонотаток, три дії](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.png)
+![Меню "Мої місця" плагіна аудіо/відеонотаток, три дії](@site/static/img/plugins/audio-video-notes/audio_video_notes_myplaces_menu_three_actions.webp)
 
 </TabItem>
 
 </Tabs>
 
-Опції на нижній панелі можна використовувати для керування списком нотаток у меню [Мої місця](../personal/myplaces.md#audiovideo-notes).
-
-
-### Поділитися з шляховими точками GPX {#share-with-gpx-waypoints}
-
-<Tabs groupId="operating-systems" queryString="current-os">
-
-<TabItem value="android" label="Android">
-
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
-
-![Поділитися](@site/static/img/plugins/audio-video-notes/my_places_a-v_share_gpx.png)
-
-</TabItem>
-
-</Tabs>
-
-Ви можете поділитися всіма нотатками, включаючи [GPX](../plugins/audio-video-notes.md#waypoints-created-from-notes), який містить вибрані нотатки як шляхові точки, на екрані [Мої місця](../personal/myplaces.md#audiovideo-notes), натиснувши кнопку "Поділитися" в нижньому меню. Поруч з кожною нотаткою з'явиться прапорець для вибору конкретних нотаток. Над нотатками є два прапорці: *А/В нотатки за датою* для вибору всіх нотаток і прапорець *Місцезнаходження*. Прапорець *Місцезнаходження* дозволяє додати окремий GPX-файл з координатами та даними.  
-
-Кожна нотатка містить час її створення, обсяг даних, а якщо це запис, то час запису та дані про місцезнаходження, ви можете додати дані GPX.  
-Підтримувані формати файлів: аудіо - **3gp**, відео - **mp4**, фото -**jpg**.
+Щоб керувати кількома нотатками одночасно на вкладці «Медіа» в [Моїх місцях](../personal/myplaces.md#media), довго торкніться нотатки, щоб увійти в режим вибору. Виберіть нотатки або торкніться **<Translate android="true" ids="shared_string_select_all"/>**, потім торкніться **⋮** і виберіть **<Translate android="true" ids="shared_string_share"/>** або **<Translate android="true" ids="shared_string_delete"/>**.
 
 
 ### Показати все на мапі {#show-all-on-the-map}
@@ -327,9 +308,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+*<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
-![Показати нотатки на мапі](@site/static/img/plugins/audio-video-notes/recording_layer.png)
+![Показати нотатки на мапі](@site/static/img/plugins/audio-video-notes/media_layer.webp)
 
 </TabItem>
 
@@ -337,14 +318,14 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Відображені на мапі нотатки можуть розповісти вашу історію: де ви помітили знаки, які двері потрібно було відчинити, де вихід, оптимальний шлях тощо. Ви можете показувати нотатки [по одній](#show-on-the-map) або всі одразу.
 
-Використовуйте шар мапи [Записи](../map/point-layers-on-map#-audio--video-points-android), щоб показати або приховати всі нотатки. Якщо ви увімкнете його в меню [Налаштувати мапу](../map/configure-map-menu), шар "Записи" покаже всі нотатки на мапі.
+Використовуйте шар мапи [Медіа](../map/point-layers-on-map#-media-points-android), щоб показати або приховати всі нотатки. Якщо ви увімкнете його в меню [Налаштувати мапу](../map/configure-map-menu), шар "Медіа" покаже всі нотатки на мапі.
 
-![Немає нотаток на мапі](@site/static/img/plugins/audio-video-notes/no_notes_on_map.png) ![Нотатки на мапі](@site/static/img/plugins/audio-video-notes/notes_on_map.png)
+![Немає нотаток на мапі](@site/static/img/plugins/audio-video-notes/no_notes_on_map.webp) ![Нотатки на мапі](@site/static/img/plugins/audio-video-notes/notes_on_map.webp)
 
 
-## Аудіо/відеонотатки як обране {#av-notes-as-favorites}
+## Нотатки як обране {#notes-as-favorites}
 
-Аудіо-, відео- та фотонотатки пов'язані з обраним. Кожній нотатці відповідає точка обраного в папці **media** у *Мої місця → Обране*, розташована в місці нотатки та названа за типом нотатки й часом створення, наприклад *Фото 1 жовт. 2026, 09:45*. Файл нотатки прикріплено до цього обраного, і він відображається в його [картці Медіа](../personal/favorites.md#media). Сама нотатка також залишається доступною у вкладці *Аудіо/відеонотатки*.
+Аудіо-, відео- та фотонотатки пов'язані з обраним. Кожній нотатці відповідає точка обраного в папці **media** у *Мої місця → Обране*, розташована в місці нотатки та названа за типом нотатки й часом створення, наприклад *Фото 1 жовт. 2026, 09:45*. Файл нотатки прикріплено до цього обраного, і він відображається в його [картці Медіа](../personal/favorites.md#media). Сама нотатка також залишається доступною на вкладці [Медіа](../personal/myplaces.md#media).
 
 - Після оновлення OsmAnd до версії 5.4 з попередньої версії для кожної наявної нотатки автоматично створюється точка обраного.
 - Нові нотатки, записані за допомогою віджета або контекстного меню мапи, автоматично додаються до папки **media**.
@@ -356,8 +337,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Нотатки та шляхові точки на мапі](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png)  
-![Шляхові точки на треку](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
+![Нотатки та шляхові точки на мапі](@site/static/img/plugins/audio-video-notes/note_waypoint_on_map.png) ![Шляхові точки на треку](@site/static/img/plugins/audio-video-notes/waypoint_auto_manual.png)
 
 </TabItem>
 
@@ -388,7 +368,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
     Усі шляхові точки, додані автоматично, отримують автоматично призначену назву. Назва створюється відповідно до формату, вказаного нижче для аудіо/відео/фотофайлу, і має [коротке посилання](https://wiki.openstreetmap.org/wiki/Shortlink). Приклад шляхових точок на малюнку вище показує автоматично та вручну створені шляхові точки, де перші чотири були створені автоматично, а остання — вручну.
 
-2. **Вручну** шляхова точка створюється через [контекстне меню](../map/map-context-menu#-audiovideo-note) наступним чином:
+2. **Вручну** шляхова точка створюється через [контекстне меню](../map/map-context-menu#-audiovideo-note) так:
 
     - Виберіть потрібну аудіо/відео/фотонотатку на мапі.
     - Торкніться **Дії**, а потім торкніться **Додати трек**.
@@ -404,18 +384,18 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 - Шляхова точка доступна для перегляду як шляхова точка на мапі та у списку [шляхових точок конкретного треку](../map/tracks/track-context-menu.md#points--waypoints). Видалення шляхової точки не видаляє відповідну аудіо/відео/фотонотатку.
 
-- Аудіо-, відео- або фотонотатка доступна для перегляду на мапі та у списку аудіо/відеонотаток у [Моїх місцях](../plugins/audio-video-notes#view-in-my-places). Видалення аудіо-, відео- або фотонотатки не видаляє відповідну шляхову точку.
+- Аудіо-, відео- або фотонотатка доступна для перегляду на мапі та на [вкладці «Медіа»](../personal/myplaces.md#media) в Моїх місцях. Видалення аудіо-, відео- або фотонотатки не видаляє відповідну шляхову точку.
 
 - На мапі шляхова точка та аудіо-, відео- або фотонотатка можуть бути видимими або невидимими. Це визначається тим, який шар наразі увімкнено для профілю.
 
-- Коли ні шар "Треки", ні шар "Записи" не увімкнені, і шляхові точки, і нотатки можна показати, торкнувшись їх у Моїх місцях. У цьому випадку мапа показує місцезнаходження торкнутої нотатки або, відповідно, місцезнаходження всіх шляхових точок торкнутого треку.
+- Коли ні шар "Треки", ні шар "Медіа" не увімкнені, і шляхові точки, і нотатки можна показати, торкнувшись їх у Моїх місцях. У цьому випадку мапа показує місцезнаходження торкнутої нотатки або, відповідно, місцезнаходження всіх шляхових точок торкнутого треку.
 
 | Видимі | Увімкнений шар |
 | --- | --- |
 | Лише шляхові точки | Шар "Треки" |
-| Шляхові точки та нотатки | Шар "Треки" та "Записи" |
-| Лише нотатки | Шар "Записи" |
-| Жодного | Ні шар "Треки", ні шар "Записи". |
+| Шляхові точки та нотатки | Шар "Треки" та "Медіа" |
+| Лише нотатки | Шар "Медіа" |
+| Жодного | Ні шар "Треки", ні шар "Медіа". |
 
 
 ### GPX-файл зі шляховими точками {#gpx-file-with-waypoints}
@@ -429,7 +409,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### Деталі назви файлу {#file-name-details}
 
-Плагін <Translate android="true" ids="audionotes_plugin_name"/> називає аудіо-, відео- та фотофайли за шаблоном `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, наприклад `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. Частина `location` містить широту та довготу місця нотатки, закодовані відповідно до специфікації [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
+Плагін <Translate android="true" ids="shared_string_media"/> називає аудіо-, відео- та фотофайли за шаблоном `Type_YYYY-MM-DD_HH-mm-ss_location.ext`, наприклад `Photo_2026-10-01_15-58-12_0hZTCM5Q--.jpg`. Частина `location` містить широту та довготу місця нотатки, закодовані відповідно до специфікації [Shortlink](https://wiki.openstreetmap.org/wiki/Shortlink).
 
 
 ### Експорт до JOSM {#export-to-josm}

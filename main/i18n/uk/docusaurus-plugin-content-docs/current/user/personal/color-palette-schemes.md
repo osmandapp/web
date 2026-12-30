@@ -26,13 +26,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Колірні схеми використовуються в [колоризації маршрутів](#tracks-routes), [рельєфі мапи](#terrain) та [мапі погоди](#weather), і є окремою частиною інформації, яку можна експортувати, імпортувати та редагувати для зміни колірної схеми мапи та візуалізації даних.
 
-Дані колірної палітри доступні в меню [*Maps & Resources*](../personal/maps-resources.md#local-menu).
+Дані колірної палітри доступні в меню [*Мапи й ресурси*](../personal/maps-resources.md#local-menu).
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-Перейдіть до: *Меню → Maps & Resources → Локальні → Кольори*
+Перейдіть до: *Меню → Мапи й ресурси → Локальні → Кольори*
 
 ![Палітри](@site/static/img/personal/color-schemes/colors.png)
 
@@ -40,7 +40,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-Перейдіть до: *Меню → Maps & Resources → Локальні → Кольори*
+Перейдіть до: *Меню → Мапи й ресурси → Локальні → Кольори*
 
 ![Палітра кольорів](@site/static/img/personal/color-schemes/color_palette_ios.png)
 
@@ -134,10 +134,10 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - *Погода*: `weather_<type_name>.txt`.
 - *Обрані та контрольні точки*: `user_palette_default.txt`.
 
-Кожен рядок представляє числове значення (для колірної палітри це індекс) та колір RGB. Наприклад:
+Кожен рядок задає числове значення (для колірної палітри це індекс) та колір RGB. Наприклад:
 
 ```xml
-# TXT-файл з назвою *height_altitude_0-200.txt* {#txt-file-named-heightaltitude0-200txt}
+# TXT file named *height_altitude_0-200.txt* {#txt-file-named-heightaltitude0-200txt}
 # 0 - 90 degree RGBA {#0---90-degree-rgba}
 0,46,185,0,191
 # yellow  {#yellow-}

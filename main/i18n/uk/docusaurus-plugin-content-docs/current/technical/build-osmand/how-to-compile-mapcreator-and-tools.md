@@ -26,7 +26,7 @@ sidebar_position: 7
     - 'File' > 'New' > 'Project from existing sources...' та перейдіть до `java-tools`
     - Виберіть 'Import project from existing model' та виберіть 'gradle' зі списку
 5. Основні класи для виконання з IDE:
-   - net.osmand.MainUtilities - представляє utilities.sh та веде до всіх можливих утиліт.
+   - net.osmand.MainUtilities - відповідає utilities.sh та веде до всіх можливих утиліт.
    - net.osmand.obf.BinaryInspector - утиліта inspector.sh для читання файлів OBF та надання інформації про них.
    - net.osmand.obf.preparation.IndexCreator - ярлик для створення файлу obf.
    - net.osmand.swing.OsmExtractionUI - OsmAndMapCreator
@@ -49,7 +49,7 @@ sidebar_position: 7
   cd core-legacy/targets
   ./intel-darwin.sh release # macOs release
   ./amd64-linux-clang.sh debug # linux debug - default
-  cd ....baked # наприклад intel-darwin-intel-darwin-clang-release.baked або amd64-linux-amd64-clang-release.baked
+  cd ....baked # like intel-darwin-intel-darwin-clang-release.baked or amd64-linux-amd64-clang-release.baked
   make -j4
   ```
 5. Бінарні файли будуть доступні за адресою core-legacy/binaries/.

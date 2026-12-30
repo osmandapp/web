@@ -1,5 +1,5 @@
 ---
-source-hash: 128c6a3c0461bcc75584d56b095a0ae9e2c8bab17befa8ebaf8ed344af899b90
+source-hash: 96d54aa00905d40b4d121a500a43a858e5dbdf2ca049f677a0ec64b7e61b3592
 sidebar_position: 2
 title:  Покупки в iOS
 ---
@@ -36,7 +36,7 @@ import Translate from '@site/src/components/Translate.js';
 
 | План | Опис | Доступність | Примітки |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | **Безплатний план**, що надає доступ до [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) для *Обраного*, *Налаштувань* та *редагування/нотаток OSM*. | Доступний для всіх користувачів безплатної версії OsmAnd. | Обмежений базовими хмарними функціями та сховищем на **5 МБ**. |
+| **OsmAnd Start** | **Безплатний план**, що надає доступ до [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) для *Обраного*, *Налаштувань*, *редагувань/нотаток OSM*, *історії пошуку та навігації*, *активних маркерів та історії маркерів* і *Швидких дій*. | Доступний для всіх користувачів безплатної версії OsmAnd. | **5 МБ** спільного сховища; **2 МБ** на один стиснений файл. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | **Внутрішня покупка** або **підписка**, що розблоковує розширені функції для безплатного застосунку OsmAnd. | Доступно в [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Можна додати до [Сімейного доступу Apple](https://support.apple.com/en-us/HT201088). |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | **План підписки**, що розблоковує додаткові розширені та [професійні функції](#pro-features). | Доступно в [App Store](https://apps.apple.com/us/app/osmand-maps-travel-navigate/id934850257). | Надає повний доступ до функцій OsmAnd Cloud. |
 
@@ -96,10 +96,9 @@ import Translate from '@site/src/components/Translate.js';
 | [Доступ без реклами](#free-and-paid-features) | Без реклами | Без реклами | Без реклами |
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Усі Pro функції](#pro-features) | **-** | **-** | ✔ |
-| [Завантаження мап](../start-with/download-maps.md) |  <details><summary>**5 завантажень мап** <br /> (оновлення мапи рахується як завантаження):</summary> <br /> - Завантаження або оновлення мапи означає лише завантаження-оновлення мапи країни (регіону).<br /> - **Оглядова мапа світу**, **Світова корекція висот**, **Шрифти мапи** та **Голосові підказки** не враховуються в 5 можливостей для завантаження.</details> | ✔ | ✔ |
-| [Щомісячні оновлення мап](../personal/maps-resources.md#updates-menu) |  <details><summary>**Раз на місяць** <br /> (із затримкою у 2 дні):</summary> * обмежено 5 завантаженнями (оновлення мапи рахується як завантаження) </details> |  ✔ | ✔ |
+| [Завантаження мап](../start-with/download-maps.md) | <details><summary>**Обмежене завантаження мап**<br/>(1 вибраний регіон)</summary> - Регіон — це країна або штат у США, Канаді, Росії, Бразилії, Індії, Китаї та Австралії. <br/> - Перша завантажена вами мапа визначає ваш безкоштовний регіон. <br/> - Оглядова мапа світу та мапи плагінів, як-от ізолінії та Wikipedia, не враховуються. <br/> - [Докладніше](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Щомісячні оновлення мап](../personal/maps-resources.md#updates-menu) | <details><summary>**Раз на місяць** <br /> (із затримкою у 2 дні):</summary> Оновлення мап, які вже є на вашому пристрої, безплатні.</details> | ✔ | ✔ |
 | [Щогодинні оновлення мап](../personal/maps-resources.md#live-updates)<br/>Live-оновлення (затримка 1 година) - [**](#-map-updates) | **-** | **-**| ✔ |
-| [CarPlay](../navigation/car-play.md) | **-** | ✔ | ✔ |
 | [3D-рельєф](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
 | [Топографічні дані](../plugins/topography.md#overview)<br/>(Ізолінії та Рельєф) | **-** | ✔ | ✔ |
 | [Координатна сітка — Налаштування кольору](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -111,7 +110,9 @@ import Translate from '@site/src/components/Translate.js';
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Планування спостережень](../plugins/astronomy.md#visibility-graph) | **-** | ✔ | ✔ |
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Інтерактивний режим AR](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Офлайн-мапа неба](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
+| [Користувацький колір фону віджетів](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Офлайн та онлайн навігація](../navigation/index.md)<br/>з покроковими вказівками | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
 | [Офлайн миттєвий пошук](../search/index.md) | ✔ | ✔ | ✔ |
 | [Запис поїздки](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Експорт треків GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |
@@ -134,7 +135,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ![Pro](@site/static/img/svg/pro_icon.svg) *Pro-функції* доступні за [підпискою OsmAnd Pro](#prices). Це означає, що вам потрібно мати [підписку OsmAnd Pro](#install-osmand-ios).
 
-На цей час підписка Pro має наступні функції:
+На цей час підписка Pro має такі функції:
 
 |  Pro-функція  | Опис   |
 | :------------- | :------------- |
@@ -177,7 +178,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Застарілі підписки (до версії 4.0) {#legacy-subscriptions-prior-40}
 
-Нові підписки стали активними з версії OsmAnd 4.3 (грудень 2022 року). Усі попередні підписки є застарілими й технічно еквівалентні "Підписці на Карти", хоча застарілі підписки мають право на щогодинні оновлення мап. Користувачі не можуть придбати застарілі підписки, але старі підписки автоматично поновлюються, доки ви не скасуєте підписку (ціна на них може змінитися в майбутньому).
+Нові підписки стали активними з версії OsmAnd 4.3 (грудень 2022 року). Усі попередні підписки є застарілими й технічно еквівалентні "Підписці на Мапи", хоча застарілі підписки мають право на щогодинні оновлення мап. Користувачі не можуть придбати застарілі підписки, але старі підписки автоматично поновлюються, доки ви не скасуєте підписку (ціна на них може змінитися в майбутньому).
 
 
 ## Відновлення покупок {#restore-purchases}

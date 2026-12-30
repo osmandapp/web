@@ -1,5 +1,5 @@
 ---
-source-hash: 9204ec2b2a947567e89e1f0eea7048ded8e2787b64954b67c1a97dc1602466ca
+source-hash: 1722ba60e05f0a533f19dfdeba26ff4047ac14bb547b7536fd1c06118a5087db
 sidebar_position: 1
 title:  Покупки в Android
 ---
@@ -56,7 +56,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 | План | Опис | Доступність | Примітки |
 |------------|------------|------------|------------|
-| **OsmAnd Start** | **Безкоштовний план**, який надає доступ до [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) для *Улюблених*, *Налаштувань* та *редагування/нотатки OSM*. | Доступний усім користувачам безкоштовної версії OsmAnd. | Обмежено базовими хмарними функціями та сховищем **5MB**. |
+| **OsmAnd Start** | **Безкоштовний план**, який надає доступ до [OsmAnd Cloud](../personal/osmand-cloud.md#osmand-start) для *Улюблених*, *Налаштувань*, *редагувань/нотаток OSM*, *історії пошуку та навігації*, *активних маркерів та історії маркерів*, *груп маршрутів* і *Швидких дій*. | Доступний усім користувачам безкоштовної версії OsmAnd. | **5 МБ** спільного сховища; **2 МБ** на один стиснений файл. |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **OsmAnd+** | **Окрема платна програма**, яка включає розширені функції. | Доступна в [Google Play](https://play.google.com/store/apps/details?id=net.osmand.plus). | Можна додати до [Google Play Family Library](https://support.google.com/googleplay/answer/7007852?hl=en). |
 | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) **Maps+** | **Внутрішня покупка** або **підписка** для безкоштовної програми OsmAnd, яка розблоковує ті самі функції, що й OsmAnd+. | Доступна в [Google Play](https://play.google.com/store/apps/details?id=net.osmand) та [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Ідентична за функціями та цінами до OsmAnd+. |
 | ![Pro](@site/static/img/svg/pro_icon.svg) **OsmAnd Pro** | **План підписки**, який розблоковує додаткові розширені та [pro-функції](#pro-features). | Доступна в [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) та [Huawei AppGallery](https://appgallery.huawei.com/#/app/C101486545). | Надає повний доступ до функцій OsmAnd Cloud. |
@@ -123,10 +123,9 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 | [OsmAnd Cloud](../personal/osmand-cloud.md) | [Start](../personal/osmand-cloud.md#osmand-start) | [Start](../personal/osmand-cloud.md#osmand-start) | [Pro](../personal/osmand-cloud.md) |
 | [Всі Pro функції](#pro-features) | **-** | **-** | ✔ |
 | [3D рельєф](../plugins/topography.md#3d-relief) | **-** | **-** | ✔ |
-| [Необмежені завантаження карт](../start-with/download-maps.md) | <details><summary>**7 завантажень карт**</summary>  - Завантаження або оновлення карти означає лише завантаження-оновлення карти країни (регіону). <br/> - **Світова оглядові карти**, **Корекція висоти світу**, **Шрифти карти** та **Голосові підказки** не рахуються як 7 можливостей для завантаження. </details> | ✔ | ✔ |
-| [Щомісячні оновлення карт](../personal/maps-resources.md#updates-menu)<br/>Один раз на місяць (з затримкою 2 днів) | <details><summary>**7 завантажень карт**</summary> Оновлення карти рахуються як завантаження.</details> | ✔ | ✔ |
+| [Необмежені завантаження карт](../start-with/download-maps.md) | <details><summary>**Обмежене завантаження карт**<br/>(1 вибраний регіон)</summary> - Регіон — це країна або штат у США, Канаді, Росії, Бразилії, Індії, Китаї та Австралії. <br/> - Перша завантажена вами карта визначає ваш безкоштовний регіон. <br/> - Оглядова карта світу та карти плагінів, як-от ізолінії та Wikipedia, не враховуються. <br/> - [Докладніше](../troubleshooting/purchases_payments.md#what-maps-are-included-in-the-free-version) </details> | ✔ | ✔ |
+| [Щомісячні оновлення карт](../personal/maps-resources.md#updates-menu)<br/>Один раз на місяць (з затримкою 2 днів) | <details><summary>**✔**</summary> Оновлення карт, які вже є на вашому пристрої, безкоштовні.</details> | ✔ | ✔ |
 | [Погодинні оновлення карт](../personal/maps-resources.md#live-updates)<br/>Живі оновлення (затримка 1 година) - [**](#-map-updates) | **-** | **-** | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | **-** | ✔ | ✔ |
 | [Підтримка зовнішніх датчиків](../plugins/external-sensors.md) | **-** | ✔ | ✔ |
 | [Дані топографії](../plugins/topography.md#overview)<br/>(Лінії контуру та рельєф) | **-** | ✔ | ✔ |
 | [Сітка координат — налаштування кольору](../map/vector-maps.md#coordinates-grid)| **-** | ✔ | ✔ |
@@ -139,8 +138,9 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 | [Плагін астрономії](../plugins/astronomy.md) — [Інтерактивний режим AR](../plugins/astronomy.md#ar-star-finding) | **-** | ✔ | ✔ |
 | [Плагін астрономії](../plugins/astronomy.md) — [Офлайн карта неба](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Плагін астрономії](../plugins/astronomy.md) — [Дослідник затемнень](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
-| [Користувацькі кольори віджетів](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
+| [Користувацький колір фону віджетів](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Офлайн та онлайн навігація](../navigation/index.md)<br/>з поворот-за-поротом напрямками | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
 | [Офлайн миттєвий пошук](../search/index.md) | ✔ | ✔ | ✔ |
 | [Запис поїздки](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Експорт GPX треків](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -194,11 +194,11 @@ Pro функції доступні для [підписки OsmAnd Pro](#prices
 
 ![Pro](@site/static/img/svg/pro_icon.svg) План підписки *OsmAnd Pro*. Тут ви можете вибрати щомісячну або річну підписку:
 
-*<Translate android="true" ids="shared_string_menu,shared_string_settings,backup_and_restore,shared_string_get"/> → Continue with OsmAnd Pro*
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,backup_and_restore,shared_string_get"/> → Продовжити з OsmAnd Pro*
 
-or  
+або  
 
-*<Translate android="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Continue with OsmAnd Pro*
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Продовжити з OsmAnd Pro*
 
 ![План Pro](@site/static/img/purchases/android_subscription_plan_new.png)
 
@@ -206,7 +206,7 @@ or
 
 ![Maps+](@site/static/img/svg/osmand_maps_plus.svg)  План підписки / внутрішньої покупки *Maps+*. Тут ви можете вибрати річну підписку або одноразову оплату:
 
-*<Translate android="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Tap the list of Maps+ features → Continue with Maps+*
+*<Translate android="true" ids="shared_string_menu,shared_string_settings,purchases,shared_string_learn_more"/> → Торкніться списку функцій Maps+ → Продовжити з Maps+*
 
 ![План Maps+](@site/static/img/purchases/maps_android_new.png)
 
@@ -231,10 +231,10 @@ or
 - Увійдіть з **тим самим обліковим записом** до Market (Google Play, Huawei AppGallery), у якому у вас є покупка OsmAnd.
 - Встановіть програму за посиланням нижче.
 
-|  App  | Google Play  | Huawei AppGallery |
+|  Застосунок  | Google Play  | Huawei AppGallery |
 | :------------- | :------------- | :------------- |
-| OsmAnd  | ✔  &nbsp;&nbsp;[Install](https://play.google.com/store/apps/details?id=net.osmand) | ✔  &nbsp;&nbsp;[Install](https://appgallery.huawei.com/#/app/C101486545) |
-| OsmAnd+  | ✔  &nbsp;&nbsp;[Install](https://play.google.com/store/apps/details?id=net.osmand.plus) | **-** |
+| OsmAnd  | ✔  &nbsp;&nbsp;[Встановити](https://play.google.com/store/apps/details?id=net.osmand) | ✔  &nbsp;&nbsp;[Встановити](https://appgallery.huawei.com/#/app/C101486545) |
+| OsmAnd+  | ✔  &nbsp;&nbsp;[Встановити](https://play.google.com/store/apps/details?id=net.osmand.plus) | **-** |
 
 ### Відновлення підписки / У додатку {#restore-subscription--in-app}
 

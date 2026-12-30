@@ -1,5 +1,5 @@
 ---
-source-hash: bfe0420d8b7fdb1fb6c341554dbe5327adde2d1beb05e5eeb3114c2d541b823c
+source-hash: 7cb20b27542cf8325a4ae1b3e67f747b555de3b32ae25fb9b353bd02150d9280
 sidebar_position: 8
 title:  Точки на карті
 ---
@@ -15,7 +15,7 @@ import Translate from '@site/src/components/Translate.js';
 
 ## Огляд {#overview}
 
-На карті можуть відображатися такі точки, як [Улюблене](#favorites), [Цікаві місця](#points-of-interest-pois), [Маркери](#markers), [Вікіпедія](#-wikipedia), [Результати пошуку](#search-results-poi), [Аудіо- та відеонотатки](#-audio--video-points-android) та [Редагування OSM](#-osm-edit-points).
+На карті можуть відображатися такі точки, як [Улюблене](#favorites), [Цікаві місця](#points-of-interest-pois), [Маркери](#markers), [Вікіпедія](#-wikipedia), [Результати пошуку](#search-results-poi), [Медіанотатки](#-media-points-android) та [Редагування OSM](#-osm-edit-points).
 
 
 ## Улюблене {#favorites}
@@ -107,7 +107,9 @@ import Translate from '@site/src/components/Translate.js';
 
 Ви можете вибрати один або кілька стандартних типів POI OsmAnd, або створити власний [фільтр POI](../search/search-poi.md) і вибрати його для відображення POI на карті.
 
-**Android**. Натисніть нижню ліву кнопку, щоб переключитися між вибором одного або кількох цікавих місць.
+**Android**. Натисніть нижню ліву кнопку, щоб перемкнутися між вибором одного або кількох цікавих місць.
+
+**iOS**. Торкніться категорії, щоб показати її на карті. Можна вибрати кілька категорій — вони переміщуються до групи *<Translate ios="true" ids="shared_string_visible_on_map"/>* на початку списку. Торкніться вибраної категорії ще раз, щоб приховати її, або торкніться *<Translate ios="true" ids="shared_string_clear_all"/>*, щоб приховати всі. Щоб знайти тип POI, введіть його назву в поле пошуку.
 
 
 ### POI стилю карти {#map-style-poi}
@@ -212,6 +214,12 @@ import Translate from '@site/src/components/Translate.js';
 
 Потрібен [плагін Mapillary](../plugins/mapillary.md).
 
+На Android зображення на рівні вулиць із [Panoramax](../plugins/panoramax.md) відображаються у вигляді фіолетових ліній і точок фотографій. Ви можете [відфільтрувати](../plugins/panoramax.md#data-filtering) фотографії за автором, датою або типом. Щоб відкрити фотографію, торкніться точки фотографії.
+
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,panoramax"/>*
+
+Потрібен [плагін Panoramax](../plugins/panoramax.md).
+
 
 ## * Точка паркування {#-parking-point}
 
@@ -249,13 +257,13 @@ OsmAnd має спеціальні цікаві місця, позначені �
 [Докладніше](../plugins/wikipedia.md) про те, як завантажити та використовувати функцію Вікіпедії в OsmAnd.
 
 
-## * Аудіо/відео точки (Android) {#-audio--video-points-android}
+## * Медіаточки (Android) {#-media-points-android}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">  
 
-Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,layer_recordings"/>*
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,shared_string_media"/>*
 
 ![Аудіо/відео POI](@site/static/img/map/av_poi.png)
 
@@ -263,9 +271,9 @@ OsmAnd має спеціальні цікаві місця, позначені �
 
 </Tabs>
 
-Аудіо/відео нотатки — це точки з аудіо-, фото- та відеоданими на карті, створені користувачами.  
+Медіаточки — це аудіо-, відео- та фотонотатки, створені користувачами й показані на карті.  
 
-Потрібен [плагін "Аудіо/відео нотатки"](../plugins/audio-video-notes.md).
+Потрібен [плагін «Медіа»](../plugins/audio-video-notes.md).
 
 
 ## * Точки редагування OSM {#-osm-edit-points}
@@ -332,7 +340,7 @@ OsmAnd має спеціальні цікаві місця, позначені �
 
 [Улюблені точки](#favorites) — це місця, які користувачі вважають особливо важливими або цікавими та зберігають у своєму списку улюблених місць. Місця можуть включати будь-яке місце, яке ви можете захотіти знайти та повернутися до нього пізніше.
 
-[Аудіо/відео нотатки](#-audio--video-points-android). У форматі GPX ви можете зберігати аудіо- та відеозаписи як шляхові точки. Це дозволяє пов'язувати медіафайли з певними місцями на карті або маршруті.  
+[Медіанотатки](#-media-points-android). У форматі GPX ви можете зберігати аудіо- та відеозаписи як шляхові точки. Це дозволяє пов'язувати медіафайли з певними місцями на карті або маршруті.  
 
 Усі ці типи точок можна зберегти у форматі GPX, щоб надати вам інформацію про місцезнаходження та допомогти з навігацією та плануванням маршруту. Вони служать різним цілям, але загальна ідея полягає в тому, щоб зберігати та передавати географічну інформацію, щоб ви могли використовувати її у своїх навігаційних завданнях.
 

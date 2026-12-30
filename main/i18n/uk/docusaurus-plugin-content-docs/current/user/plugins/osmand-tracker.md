@@ -175,7 +175,7 @@ OsmAnd Tracker — це модифікований клієнт Telegram, ств
 
 ![OsmAnd Tracker](@site/static/img/plugins/online-tracker/4-1-Timeline.png) ![OsmAnd Tracker](@site/static/img/plugins/online-tracker/Timeline_2.png)
 
-Ви можете бачити онлайн-переміщення ваших контактів на мапі OsmAnd за допомогою онлайн GPS-треку. Для цього вам потрібно увімкнути *Наживо* біля контакту на вкладці *Хронологія*. Якщо в даний момент є багато спільних контактів, додаток OsmAnd вибирає колір треків навмання.  
+Ви можете бачити онлайн-переміщення ваших контактів на мапі OsmAnd за допомогою онлайн GPS-треку. Для цього вам потрібно увімкнути *Наживо* біля контакту на вкладці *Хронологія*. Якщо зараз є багато спільних контактів, додаток OsmAnd вибирає колір треків навмання.  
 
 ![OsmAnd Tracker](@site/static/img/plugins/online-tracker/1.jpg) ![OsmAnd Tracker](@site/static/img/plugins/online-tracker/2.jpg)
 

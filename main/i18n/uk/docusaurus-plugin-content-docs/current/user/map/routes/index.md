@@ -1,5 +1,5 @@
 ---
-source-hash: e6056e84ddf7392f3f0afbed22b2fdc2ce26906ddad6de991e015eb8311058c6
+source-hash: 51153885d5e0401ba5f811f427f1bd5d1b153b695b4c66553dc73ca982991a9c
 title: Маршрути
 sidebar_position: 11
 ---
@@ -28,7 +28,7 @@ OsmAnd має багато потужних функцій для відобра
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
-![Configure Map Routes section](@site/static/img/map/configure_map_routes_android.png) ![Routes Classes](@site/static/img/map/routes_classes_android.webp)
+![Розділ «Маршрути» в меню «Налаштувати мапу»](@site/static/img/map/configure_map_routes_android.png) ![Класи маршрутів](@site/static/img/map/routes_classes_android.webp)
 
 - Щоб відобразити потрібні маршрути на мапі, увімкніть їх у *списку Маршрути* меню [Налаштувати мапу](../../map/configure-map-menu.md).
 - OsmAnd може виділяти [маршрути, наявні в OpenStreetMap](https://wiki.openstreetmap.org/wiki/Relation:route). Їх можна вибрати, натиснувши [символ на маршруті](#save-as-a-track), і якщо видимий набір маршрутів налаштовано правильно, ви можете орієнтуватися за кольором і піктограмами.
@@ -38,7 +38,7 @@ OsmAnd має багато потужних функцій для відобра
 - При натисканні на місце, де перетинається кілька маршрутів, з’являється контекстне меню з усіма маршрутами, що проходять через цю точку. 
 - Для відображення всіх елементів нової схеми рендерингу маршрутів потрібні оновлені векторні мапи. 
 
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Маршрути на мапі: піші маршрути з символами OSMC](@site/static/img/map/map-routes-hiking-osmc.png)![Маршрути на мапі: мережі веловузлів](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 </TabItem>
 
@@ -46,14 +46,14 @@ OsmAnd має багато потужних функцій для відобра
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,configure_map,rendering_category_routes"/>*
 
-![Track menu iOS](@site/static/img/map/configure_map_routes_ios.png)
+![Меню маршрутів iOS](@site/static/img/map/configure_map_routes_ios.png)
 
 - Щоб відобразити потрібні маршрути на мапі, увімкніть їх у *списку Маршрути* меню [Налаштувати мапу](../../map/configure-map-menu.md).
 - OsmAnd може виділяти [маршрути, наявні в OpenStreetMap](https://wiki.openstreetmap.org/wiki/Relation:route). Їх можна вибрати, натиснувши [символ на маршруті](#save-as-a-track), і якщо видимий набір маршрутів налаштовано правильно, ви можете орієнтуватися за кольором і піктограмами.
 - Ви можете створити трек поверх маршрутів за допомогою інструмента [Планування маршруту](../../plan-route/create-route.md). 
 - Коли кілька маршрутів проходять однією дорогою, кожен маршрут відображається окремою напівпрозорою лінією, розміщеною над іншими.   
 
-![Map routes - hiking osmc](@site/static/img/map/map-routes-hiking-osmc.png)![Map routes - cycle-node-networks](@site/static/img/map/map-routes-cycle-node-networks.png)
+![Маршрути на мапі: піші маршрути з символами OSMC](@site/static/img/map/map-routes-hiking-osmc.png)![Маршрути на мапі: мережі веловузлів](@site/static/img/map/map-routes-cycle-node-networks.png)
 
 </TabItem>
 
@@ -66,13 +66,13 @@ OsmAnd має багато потужних функцій для відобра
 
 <TabItem value="android" label="Android">
 
-![Route info](@site/static/img/map/routes_osm.png) ![Route info](@site/static/img/map/routes_osm_1.png)
+![Відомості про маршрут](@site/static/img/map/routes_osm.png) ![Відомості про маршрут](@site/static/img/map/routes_osm_1.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route info](@site/static/img/map/routes_osm_ios_new.png) ![Route info](@site/static/img/map/routes_osm_ios_new_2.png)
+![Відомості про маршрут](@site/static/img/map/routes_osm_ios_new.png) ![Відомості про маршрут](@site/static/img/map/routes_osm_ios_new_2.png)
 
 </TabItem>
 
@@ -94,7 +94,7 @@ OsmAnd має багато потужних функцій для відобра
 
 ### Деталі скелелазних зон і скель {#climbing-area-and-crag-details}
 
-![Climbing details](@site/static/img/map/climbing_andr.png)
+![Деталі скелелазіння](@site/static/img/map/climbing_andr.png)
 
 При виборі [скелелазної зони або скелі](./types-of-routes.md#climbing-routes) OsmAnd надає детальний опис місця для скелелазіння, включаючи: назву та розташування, категорію складності (UIAA, French, YDS тощо), тип породи, висоту та довжину маршруту, якість скелелазіння та стан поверхні.
 
@@ -104,13 +104,13 @@ OsmAnd має багато потужних функцій для відобра
 
 <TabItem value="android" label="Android">
 
-![Route info](@site/static/img/map/route_info_1_andr_new.png) ![Route info](@site/static/img/map/route_info_2_andr_new.png)
+![Відомості про маршрут](@site/static/img/map/route_info_1_andr_new.png) ![Відомості про маршрут](@site/static/img/map/route_info_2_andr_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Route info](@site/static/img/map/route_info_1_ios_new.png) ![Route info](@site/static/img/map/route_info_2_ios_new.png)
+![Відомості про маршрут](@site/static/img/map/route_info_1_ios_new.png) ![Відомості про маршрут](@site/static/img/map/route_info_2_ios_new.png)
 
 </TabItem>
 
@@ -127,9 +127,38 @@ OsmAnd має багато потужних функцій для відобра
 
 Щоб переглянути графік висоти, схилу або деталей висоти для вибраного маршруту, просто натисніть будь-яке з таких значень у контекстному меню: **Відстань**, **Підйом**, **Спуск** або **Висота**.
 
-Ви також можете відкрити вкладку *Трек* і переключитися на перегляд *Висота*, щоб побачити повний графік висоти маршруту.
+Ви також можете відкрити вкладку *Трек* і перемкнутися на перегляд *Висота*, щоб побачити повний графік висоти маршруту.
 
 **Примітка:** Дані про висоту генеруються автоматично і можуть дещо відрізнятися залежно від доступних даних.
+
+### Супермаршрути {#super-routes}
+
+<Tabs groupId="operating-systems" queryString="current-os">
+
+<TabItem value="android" label="Android">
+
+![Ділянка супермаршруту на мапі Android](@site/static/img/map/super_route_map_andr.webp) ![Контекстне меню супермаршруту Android](@site/static/img/map/super_route_menu_andr.webp)
+
+</TabItem>
+
+<TabItem value="ios" label="iOS">
+
+![Ділянка супермаршруту на мапі iOS](@site/static/img/map/super_route_map_ios.webp) ![Контекстне меню супермаршруту iOS](@site/static/img/map/super_route_menu_ios.webp)
+
+</TabItem>
+
+</Tabs>
+
+Деякі довгі маршрути, як-от *EuroVelo 11* або *Tatranská magistrála*, є супермаршрутами: вони складаються з кількох окремих маршрутів. Супермаршрут не має власного треку, тому відкривається як звичайне [контекстне меню мапи](../../map/map-context-menu.md), а не в режимі перегляду треку.
+
+У контекстному меню супермаршруту або однієї з його ділянок такі рядки пов'язують маршрути між собою:
+
+- **<Translate android="true" ids="route_members"/>**. Ділянки, з яких складається супермаршрут. Для кожної ділянки показано відстань до неї від відкритої точки.
+- **<Translate android="true" ids="route_part_of"/>**. Супермаршрут, до якого належить вибраний маршрут.
+- **<Translate android="true" ids="multipoligon_related"/>**. Інші маршрути, пов'язані з вибраним.
+
+Торкніться ділянки, щоб відкрити її як трек, із тими самими [відомостями про маршрут](#route-info-and-elevation) та діями, що й для будь-якого іншого маршруту. Якщо в даних мапи для ділянки немає треку, натомість відкриється її звичайне контекстне меню.
+
 
 ### Зберегти як трек {#save-as-a-track}
 
@@ -137,13 +166,13 @@ OsmAnd має багато потужних функцій для відобра
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/routes-4.png)   ![Routes on the ground](@site/static/img/map/routes-5.png)
+![Маршрути на місцевості](@site/static/img/map/routes-4.png)   ![Маршрути на місцевості](@site/static/img/map/routes-5.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/hiking.png)   ![Routes on the ground](@site/static/img/map/hiking_1.png)
+![Маршрути на місцевості](@site/static/img/map/hiking.png)   ![Маршрути на місцевості](@site/static/img/map/hiking_1.png)
 
 </TabItem>
 
@@ -158,13 +187,13 @@ OsmAnd має багато потужних функцій для відобра
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/routes_osm_3.png)
+![Маршрути на місцевості](@site/static/img/map/routes_osm_3.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/routes_osm_ios_3.png)
+![Маршрути на місцевості](@site/static/img/map/routes_osm_ios_3.png)
 
 </TabItem>
 
@@ -172,11 +201,11 @@ OsmAnd має багато потужних функцій для відобра
 
 Щоб почати навігацію за вибраним маршрутом OSM, натисніть кнопку **Почати навігацію** у [**панелі інформації**](../../map/tracks/track-context-menu.md#info-panel).
 
-Це запустить режим [**Навігація за треком**](../../navigation/setup/gpx-navigation.md), дозволяючи слідувати маршрутом з голосовими підказками та функціями навігації.
+Це запустить режим [**Навігація за треком**](../../navigation/setup/gpx-navigation.md), дозволяючи рухатися за маршрутом з голосовими підказками та функціями навігації.
 
 ### Швидкі дії {#quick-actions}
 
-Ви можете налаштувати, чи вмикати чи вимикати маршрути, за допомогою віджета [Швидка дія](../../widgets/quick-action.md#configure-map) widget.
+Ви можете налаштувати, чи вмикати чи вимикати маршрути, за допомогою віджета [Швидка дія](../../widgets/quick-action.md#configure-map).
 
 
 ## Пошук маршрутів {#routes-search}
@@ -185,13 +214,13 @@ OsmAnd має багато потужних функцій для відобра
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/route_search.png) ![Routes on the ground](@site/static/img/map/route_search_1_new.png)
+![Маршрути на місцевості](@site/static/img/map/route_search.png) ![Маршрути на місцевості](@site/static/img/map/route_search_1_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/route_search_ios.png) ![Routes on the ground](@site/static/img/map/route_search_1_ios.png)
+![Маршрути на місцевості](@site/static/img/map/route_search_ios.png) ![Маршрути на місцевості](@site/static/img/map/route_search_1_ios.png)
 
 </TabItem>
 
@@ -203,19 +232,21 @@ OsmAnd має багато потужних функцій для відобра
 
 Перейдіть до *<Translate android="true" ids="search_button,search_categories,poi_routes"/>* , щоб знайти потрібні маршрути. Результати пошуку маршрутів відображають назву маршруту, тип активності, довжину, розташування, підйом/спуск (на Android) і відстань до найближчої точки. 
 
+Результат, для якого показано довжину маршруту, відкриває цей маршрут як трек, навіть якщо маршрут має таку саму назву, як [супермаршрут](#super-routes).
+
 ### Фільтри маршрутів {#routes-filters}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-![Routes on the ground](@site/static/img/map/route_search_2_new.png) ![Routes on the ground](@site/static/img/map/route_search_3_new.png)
+![Маршрути на місцевості](@site/static/img/map/route_search_2_new.png) ![Маршрути на місцевості](@site/static/img/map/route_search_3_new.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Routes on the ground](@site/static/img/map/route_search_2_ios.png) ![Routes on the ground](@site/static/img/map/route_search_3_ios.png)
+![Маршрути на місцевості](@site/static/img/map/route_search_2_ios.png) ![Маршрути на місцевості](@site/static/img/map/route_search_3_ios.png)
 
 </TabItem>
 

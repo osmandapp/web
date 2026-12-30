@@ -1,5 +1,5 @@
 ---
-source-hash: 1176bc70f0db3fedccaa5992751e310f41f9966db20541d5d42567f84fffd660
+source-hash: 66ff3ca9baff5df8c309c17dc828d896145c55452c6057b4ab0492ba928ec74a
 sidebar_position: 1
 sidebar_label: Вступ
 title: Вступ до вебпланувальника
@@ -56,7 +56,7 @@ OsmAnd Web тісно інтегрований із сервісом **OsmAnd Cl
 | [Шари погоди](./web-weather.md) | Без входу |
 | [Налаштування](./web-map.md#settings) | Без входу |
 | [Налаштування меню мапи](./web-map.md#configure-map-menu) ([POI](./web-map.md#poi-overlay), [Улюблені місця](./web-map.md#favorites), [Треки](./web-map.md#tracks))| [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) або [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
-| [Налаштування меню мапи](./web-map.md#configure-map-menu) ([Рельєф](./web-map.md#terrain))| [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
+| [Налаштування меню мапи](./web-map.md#configure-map-menu) ([Контурні лінії](./web-map.md#contour-lines), [Рельєф](./web-map.md#terrain))| [Maps+ або OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Синхронізація OsmAnd Cloud](./web-cloud.md#cloud-sync) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) або [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Вебпошук, популярні місця](./web-search.md) | [OsmAnd Start](https://osmand.net/docs/user/personal/osmand-cloud#osmand-start) або [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |
 | [Папки треків та шар](./web-tracks.md) | [OsmAnd Pro](https://osmand.net/docs/user/purchases/) |

@@ -1,5 +1,5 @@
 ---
-source-hash: 1e4aec6f72946e16539e16387ad515a3f9a679af93b952962603672526fc606e
+source-hash: 89b0308bdd98cc705da7d02015eb2f5c89e762c0c7d022da2740f234bb12eb33
 sidebar_position: 1
 title:  Спеціальні можливості
 ---
@@ -25,7 +25,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### Як користуватися (Android) {#how-to-use-android}
 
-![Accessibility](@site/static/img/plugins/Accessibility/access_turned_off.png)
+![Спеціальні можливості](@site/static/img/plugins/Accessibility/access_turned_off.png)
 
 ***Увімкніть плагін Спеціальні можливості:***  
 
@@ -33,7 +33,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 2. **Увімкніть режим спеціальних можливостей**:  
    - Перейдіть до *Налаштування системи → Спеціальні можливості* на вашому пристрої Android.
-   - Увімкніть TalkBack або інший програвач екрана.
+   - Увімкніть TalkBack або інший зчитувач екрана.
 
 3. **Налаштуйте параметри плагіна**:  
    - Відкрийте [налаштування спеціальних можливостей](#plugin-settings) у додатку OsmAnd.
@@ -48,7 +48,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
    - Налаштовує жести відповідно до інструкцій **TalkBack** Android.
 
 - **Інтеграція з TalkBack**:
-   - Програвач екрана TalkBack надає аудіоінструкції для навігації та взаємодії з меню.
+   - Зчитувач екрана TalkBack надає аудіоінструкції для навігації та взаємодії з меню.
    - Дізнайтеся більше про жести TalkBack [тут](https://support.google.com/accessibility/android/answer/6151827?hl=en&ref_topic=10601570#zippy=%2Cother%2Cbasic-navigation).
 
 - **Операції у фоновому режимі**. Аудіо та тактильний відгук продовжуються навіть коли екран вимкнено або заблоковано.
@@ -71,7 +71,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
    - Налаштуйте **жести VoiceOver** для використання з OsmAnd.
 
 2. **Підтримувані функції**:
-   - **Підтримка програвача екрана** для взаємодії з картою.
+   - **Підтримка зчитувача екрана** для взаємодії з картою.
+   - **Палітри кольорів**. VoiceOver зачитує назву кольору, його прозорість (якщо колір напівпрозорий) і чи вибрано цей колір. Опція *<Translate ios="true" ids="shared_string_duplicate_color"/>* доступна для будь-якого кольору як дія VoiceOver. Для власних кольорів також доступні опції *<Translate ios="true" ids="shared_string_edit_color"/>* та *<Translate ios="true" ids="shared_string_delete_color"/>*.
    - **Налаштовувані жести** через налаштування iOS.
    - Усі стандартні [жести OsmAnd](../map/interact-with-map.md#gestures) доступні.
 
@@ -114,15 +115,15 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 *<Translate android="true" ids="shared_string_menu,plugins_menu_group,shared_string_accessibility,shared_string_settings"/>*
 
-![Accessibility](@site/static/img/plugins/accessibility/access_new.png)  
+![Спеціальні можливості](@site/static/img/plugins/accessibility/access_new.png)  
 
 Плагін Спеціальні можливості пропонує різні налаштування для персоналізації навігації та взаємодії для користувачів з інвалідністю. Ці налаштування застосовуються для кожного [профілю](../personal/profiles.md) в OsmAnd.
 
 | Налаштування                   | Опис |  
 |---------------------------|-------------|  
-| **Режим спеціальних можливостей**    | Увімкнює *вбудовані функції OsmAnd* або використовує **налаштування системи**. |  
+| **Режим спеціальних можливостей**    | Вмикає *вбудовані функції OsmAnd* або використовує **налаштування системи**. |  
 | **Швидкість мовлення**           | Контролює *швидкість синтезу мовлення*, від **50% до 200%**. |  
-| **Збільшення прищипному масштабуванні**    | Тимчасово збільшує карту під час прищипного масштабування та утримання пальців на екрані, збільшуючи текст та іконки без зміни фактичного рівня масштабування. |
+| **Збільшення масштабування щипками**    | Тимчасово збільшує карту під час прищипного масштабування та утримання пальців на екрані, збільшуючи текст та іконки без зміни фактичного рівня масштабування. |
 | [Розумні автоматичні сповіщення](#smart-autoannounce)    | Надає *голосові підказки* під час відхилення від маршруту. |  
 | **Період автоматичних сповіщень**   | Встановлює мінімальний час між сповіщеннями, від **5 секунд до 5 хвилин**. |  
 | [Стиль напрямку](#direction-style)       | Вибирайте між *Боковим (8 напрямків)* або *За годинниковою стрілкою (12 напрямків)*. |  
@@ -131,7 +132,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ***Поради для оптимізованих спеціальних можливостей:***
 
-- **Програвач екрана** - Використовуйте TalkBack (*Android*) або VoiceOver (*iOS*) для покращеної взаємодії з картою.
+- **Зчитувач екрана** - Використовуйте TalkBack (*Android*) або VoiceOver (*iOS*) для покращеної взаємодії з картою.
 - **Аудіо навігація** - Увімкніть автоматичні сповіщення, щоб отримувати голосові напрямки, коли екран вимкнено.
 - **Тактильний відгук** - Ідеально для середовищ з низькою видимістю або коли аудіо підказки непрактичні.
 
@@ -154,6 +155,6 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Пов’язані статті {#related-articles}
 
-- [Interact with Map](../../user/map/interact-with-map.md)
-- [Global Settings](../../user/personal/global-settings.md)
-- [Vector Maps (Map Styles)](../../user/map/vector-maps.md)
+- [Взаємодія з картою](../../user/map/interact-with-map.md)
+- [Загальні налаштування](../../user/personal/global-settings.md)
+- [Векторні карти (Стилі карти)](../../user/map/vector-maps.md)

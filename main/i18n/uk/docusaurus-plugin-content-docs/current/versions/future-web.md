@@ -8,7 +8,7 @@ sidebar_position: 6
 Web 1.03 — це остання веб-версія OsmAnd, яка містить нові корисні функції та покращення. У цій статті описано всі основні оновлення [Веб-планувальника](../user/web/index.md).
 
 
-## What's new {#whats-new}
+## Що нового {#whats-new}
 
 - Редизайн інтерфейсу навігації
 - Підтримка розумних папок
@@ -17,22 +17,22 @@ Web 1.03 — це остання веб-версія OsmAnd, яка містит
 - Покращення контекстного меню POI
 
 
-- [Optional updates](#optional-updates). Additional updates and refinements for the release.
+- [Додаткові оновлення](#optional-updates). Інші оновлення та вдосконалення цього випуску.
 
 
-## Optional updates {#optional-updates}
+## Додаткові оновлення {#optional-updates}
 
-- [Export GPX as simplified track](https://github.com/osmandapp/web/issues/436)
-- [Opening hours displayed in POI context menu](https://github.com/osmandapp/web/issues/1277)
-- [Pinned favorite folders](https://github.com/osmandapp/web/issues/1193)
-- [Wikimedia metadata improvements](https://github.com/osmandapp/OsmAnd-Issues/issues/2959)
-- [Improved layer menu behavior](https://github.com/osmandapp/web/issues/918)
-- [Track tooltip on hover](https://github.com/osmandapp/web/issues/1305)
-- [Search improvements for personal data](https://github.com/osmandapp/web/issues/1065)
-- [POI gallery improvements](https://github.com/osmandapp/OsmAnd/issues/22671)
-- [Marker selection improvements](https://github.com/osmandapp/web/issues/1297)
-- [Improved POI category search behavior](https://github.com/osmandapp/web/issues/1126)
-- [Hide expired purchases in account page](https://github.com/osmandapp/web/issues/1328)
+- [Експорт GPX як спрощеного треку](https://github.com/osmandapp/web/issues/436)
+- [Години роботи в контекстному меню POI](https://github.com/osmandapp/web/issues/1277)
+- [Закріплені папки обраного](https://github.com/osmandapp/web/issues/1193)
+- [Покращення метаданих Wikimedia](https://github.com/osmandapp/OsmAnd-Issues/issues/2959)
+- [Покращена поведінка меню шарів](https://github.com/osmandapp/web/issues/918)
+- [Підказка треку при наведенні курсора](https://github.com/osmandapp/web/issues/1305)
+- [Покращення пошуку в особистих даних](https://github.com/osmandapp/web/issues/1065)
+- [Покращення галереї POI](https://github.com/osmandapp/OsmAnd/issues/22671)
+- [Покращення вибору маркерів](https://github.com/osmandapp/web/issues/1297)
+- [Покращена поведінка пошуку за категоріями POI](https://github.com/osmandapp/web/issues/1126)
+- [Приховування прострочених покупок на сторінці облікового запису](https://github.com/osmandapp/web/issues/1328)
 
 <!--
 # Web 1.02 {#web-102}

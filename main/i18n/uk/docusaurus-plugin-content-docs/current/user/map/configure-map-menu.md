@@ -1,5 +1,5 @@
 ---
-source-hash: d617276475fbfcfe927091d3c99740f157598c2b6f2ee38d9e9906a83d74b219
+source-hash: 510f93e06d6ab11973aa140ebc913985289cb17222d781b3246763be07d21bf9
 sidebar_position: 4
 title:  Налаштувати карту
 ---
@@ -23,7 +23,8 @@ import Translate from '@site/src/components/Translate.js';
 
 Розділ **Показати**:  
 
-![Налаштувати карту android](@site/static/img/map/configure_map_show1_new_andr.png)  ![Налаштувати карту android](@site/static/img/map/configure_map_show2_new_andr.png)  
+![Налаштувати карту android](@site/static/img/map/configure_map_show1_new_andr.png)  
+![Налаштувати карту android](@site/static/img/map/configure_map_show2_new_andr.webp)  
 
 Розділ **Топографія**:  
 
@@ -99,6 +100,7 @@ import Translate from '@site/src/components/Translate.js';
    - [Транспорт](../map/vector-maps.md#transport) - показує зупинки громадського транспорту.
    - [Треки](../map/tracks/index.md) - відображає імпортовані, заплановані або записані треки поверх карти.
    - [Зображення з рівня вулиць](../plugins/mapillary.md#map-layer) - відображає точки з доступними зображеннями з рівня вулиць.
+   - [Panoramax](../plugins/panoramax.md#map-layer) - відображає на карті зображення вулиць із Panoramax (лише Android).
    - [Путівники](../plan-route/travel-guides.md) - відображає путівники на карті.
    - [Популярні місця](../map/popular_places.md) - виділяє популярні місця на основі статей Вікіпедії та відображає їх на карті.
    - [Редагування OSM](../plugins/osm-editing.md#osm-editing-layer) - відображає редагування OpenStreetMap, нотатки та допоміжні шари, пов'язані з картографуванням.

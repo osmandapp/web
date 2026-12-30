@@ -1,5 +1,5 @@
 ---
-source-hash: 205f05e0d42fa5f92caada9c958cf5598bdde7fa74f9cdb424367495ffe5d104
+source-hash: 5acc7ffd79cb3364603ff9f8ce25067b6d406eb2b290e4de032c76fe8c9fb856
 sidebar_position: 11
 title:  Розробка OsmAnd
 ---
@@ -38,7 +38,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 Налаштування плагіна розробки OsmAnd є глобальними та застосовуються до всіх профілів.  
 :::  
 
-Використовуйте один із наступних шляхів, щоб відкрити налаштування плагіна:  
+Використовуйте один із таких шляхів, щоб відкрити налаштування плагіна:  
 
 - *Головне меню → Плагіни → Розробка OsmAnd → Налаштування*.
 - *Головне меню → [Загальні налаштування](../personal/global-settings.md) → Профіль → Налаштування плагіна розробки OsmAnd*.  
@@ -47,7 +47,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">  
 
-![Налаштування розробки Android](@site/static/img/plugins/development/development_settings_1_andr.png) ![Налаштування розробки 2 Android](@site/static/img/plugins/development/development_settings_2_andr.png)
+![Налаштування розробки Android](@site/static/img/plugins/development/development_settings_1_andr.webp) ![Налаштування розробки 2 Android](@site/static/img/plugins/development/development_settings_2_andr.webp)
 
 </TabItem>
 
@@ -68,13 +68,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ### Усунення несправностей {#troubleshooting}
 
 - **Симулювати ваше місцезнаходження** (*Android* / *iOS*). [Симулювати](#gpx-track-simulation) місцезнаходження та рух за допомогою GPX-треку.
-- **Режим економії заряду батареї** (*Android* / *iOS*). Цей параметр зменшує [частоту оновлення екрана](#map-rendering-fps-widget) на 20 кадрів на секунду, щоб допомогти заощадити заряд батареї під час використання програм. Також вимикає плавну появу та зникнення піктограм і підписів на карті.
+- **<Translate ios="true" ids="battery_saving_mode"/>** (*iOS*). Цей параметр обмежує [частоту оновлення мапи](#map-rendering-fps-widget) до 20 кадрів на секунду, щоб зменшити розряджання акумулятора та нагрівання пристрою. Рух мапи стає менш плавним. Також вимикає плавну появу та зникнення піктограм і підписів на мапі. На Android цей параметр розташований у [Загальних налаштуваннях](../personal/global-settings.md#battery-saving-mode).
 - **Використовувати 3D-іконки місцезнаходження** (*iOS*). Дозволяє вибрати 3D-іконку для [іконки Моє місцезнаходження](../personal/profiles.md#my-location-appearance).
 - **Симулювати дані OBD** (*Android* / *iOS*). Дозволяє симулювати використання [сканера OBD](./vehicle-metrics.md).
 - **<Translate android="true" ids="trace_rendering"/>** (*Android* / *iOS*). Відображає продуктивність рендерингу та навігації.
 - **<Translate android="true" ids="show_debug_tile"/>** (*Android* / *iOS*). Відображає інформацію про налагодження растеризації тайлів.
 - **Вимкнути шари мапи** (*Android*). Вимикає всі шари мапи поверх векторної мапи (потрібне перезавантаження).
-- **Буфер Logcat** (*Android*). Перевіряйте та діліть детальними журналами програми.  
+- **Буфер Logcat** (*Android*). Переглядайте детальні журнали програми та діліться ними.  
 - **Показувати спливаюче повідомлення про натиснуту клавішу** (*Android*). Відображати повідомлення про клавішу.
 - **<Translate android="true" ids="write_bearing"/>** (*Android*). <Translate android="true" ids="write_bearing_description"/>. Азимут — це напрямок за компасом від вашого поточного місцезнаходження до пункту призначення. Впливає на *[запис треку](../plugins/trip-recording.md)*.  
 - **<Translate android="true" ids="write_heading"/>** (*Android*). <Translate android="true" ids="write_heading_description"/>. Курс — це напрямок за компасом від вашого поточного місцезнаходження до істинної півночі. Ця опція увімкнена за замовчуванням. Впливає на *[запис треку](../plugins/trip-recording.md)*.
@@ -94,11 +94,8 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### Внутрішні алгоритми {#internal-algorithms}
 
-:::caution Лише Android
-:::
-
-- **Безпечний режим**. Запускає OsmAnd без нативної бібліотеки C++, використовуючи замість цього реалізації Java для рендерингу мапи та розрахунку маршрутів. Програма автоматично переходить у цей режим, якщо під час запуску сталася помилка нативної бібліотеки, що дозволяє запустити її та продовжити роботу. Рендеринг мапи та розрахунок маршрутів помітно сповільнюються, поки активний безпечний режим. 
-- **<Translate android="true" ids="use_spatial_search"/>**. <Translate android="true" ids="use_spatial_search_description"/>.
+- **Безпечний режим** (*Android*). Запускає OsmAnd без нативної бібліотеки C++, використовуючи замість цього реалізації Java для рендерингу мапи та розрахунку маршрутів. Програма автоматично переходить у цей режим, якщо під час запуску сталася помилка нативної бібліотеки, що дозволяє запустити її та продовжити роботу. Рендеринг мапи та розрахунок маршрутів помітно сповільнюються, поки активний безпечний режим.
+- **<Translate android="true" ids="use_spatial_search"/>** (*Android* / *iOS*). Використовує [Просторовий пошук](../search/search-all.md#spatial-search) для запитів POI та адрес. Ця опція увімкнена за замовчуванням. Вимкніть її, щоб використовувати стандартний пошуковий рушій. На iOS ця опція знаходиться в розділі *<Translate ios="true" ids="shared_string_search"/>*.
 
 
 ### Налаштування пам'яті {#memory-settings}
@@ -113,7 +110,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - Більший обсяг виділеної пам'яті може вплинути на продуктивність інших програм.
 - [Розрахунок 50-кілометрових маршрутів для пішоходів](../troubleshooting/navigation.md#calculation-of-50-km-routes-for-pedestrians)
 
-- **Java memory** показує, скільки Java-пам'яті використовує програма, і відкриває інструменти гістограми купи: *Collect & analyze now*, *Share report* та *Collect on high usage* (вимкнено за замовчуванням). Дивіться [Heap Histogram for Memory Problems](../troubleshooting/crash-logs.md#heap-histogram-for-memory-problems-android), коли їх використовувати.
+- **Java-пам’ять** показує, скільки Java-пам’яті використовує програма, і відкриває інструменти гістограми купи: *Зібрати та проаналізувати зараз*, *Поділитися звітом* та *Збирати при високому використанні* (вимкнено за замовчуванням). Коли їх використовувати, читайте в розділі [Гістограма купи для проблем з пам’яттю](../troubleshooting/crash-logs.md#heap-histogram-for-memory-problems-android).
 
 
 ### Інформація та статистика {#info-and-statistics}

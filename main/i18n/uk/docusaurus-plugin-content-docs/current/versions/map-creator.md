@@ -6,6 +6,6 @@ import Download from '@site/src/components/buttons/Download.js';
 
 # OsmAnd MapCreator {#osmand-mapcreator}
 
-[**OsmAndMapCreator**](https://wiki.openstreetmap.org/wiki/OsmAndMapCreator) можна використовувати для самостійного створення будь-яких карт, що підтримуються OsmAnd. Ви можете завантажити останню версію з [вебсайту](https://download.osmand.net/latest-night-build/OsmAndMapCreator-main.zip). OsmAndMapCreator має можливості інтерфейсу користувача для створення растрових та векторних карт. Для створення векторної карти вам знадобиться файл OSM (`*.pbf, *.osm.gz, *.osm.bz2`), а для створення онлайн-файлу карти sqlite вам знадобиться `базова URL-адреса тайлів`.
+[**OsmAndMapCreator**](https://wiki.openstreetmap.org/wiki/OsmAndMapCreator) можна використовувати для самостійного створення будь-яких карт, що підтримуються OsmAnd. Ви можете завантажити останню версію з [вебсайту](https://download.osmand.net/latest-night-build/OsmAndMapCreator-main.zip). OsmAndMapCreator має можливості інтерфейсу користувача для створення растрових та векторних карт. Для створення векторної карти вам знадобиться файл OSM (`*.pbf, *.osm.gz, *.osm.bz2`), а для створення онлайн-файлу карти sqlite вам знадобиться `base tile url`.
 
 <Download link="https://download.osmand.net/latest-night-build/OsmAndMapCreator-main.zip"/>
