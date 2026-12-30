@@ -21,7 +21,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 The Weather plugin is an [**OsmAnd Pro**](../purchases/index.md) paid feature <ProFeature />.
 :::
 
-The interactive weather map layers in the OsmAnd app allow you to monitor temperature, atmospheric pressure, cloud coverage, wind speed and precipitation in your city or any other location on an interactive global map. The Weather plugin provides hourly weather forecasts for 7 days ahead directly on the OsmAnd map. Weather information can also be downloaded for offline use.  
+The interactive weather map layers in the OsmAnd app allow you to monitor temperature, atmospheric pressure, cloud coverage, wind speed and precipitation in your city or any other location on an interactive global map. The Weather plugin provides weather forecasts for 7 days ahead directly on the OsmAnd map: hourly for the first 24 hours, then in 3-hour steps. Weather information can also be downloaded for offline use.  
 
 The data source for the Weather plugin is the [Global Forecasting System](https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast) operated by the United States National Weather Service (NWS) and the European Centre for Medium-Range Weather Forecasts ([ECMWF](https://www.ecmwf.int/)).  
 

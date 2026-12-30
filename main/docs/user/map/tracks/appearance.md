@@ -97,7 +97,7 @@ The *All colors screen* displays available palettes. Tap the three-dot menu next
 - Remove. Removing a palette requires confirmation.
 
 Tap the + button on the All colors screen. Two types of palettes are available:
-- **<Translate android="true" ids="gradient_range_type_relative"/>** — colors scale automatically based on the track’s minimum, average, and maximum values.
+- **<Translate android="true" ids="gradient_range_type_relative"/>** — colors scale automatically based on the track’s minimum, average, and maximum values. For Speed, the scale starts at 0 and ends at the higher of two values: the maximum speed of the track or the [<Translate android="true" ids="default_speed_setting_title"/>](../../navigation/guidance/vehicle-parameters.md#default-speed) of the active profile.
 - **<Translate android="true" ids="gradient_range_type_fixed"/>** — colors are assigned to specific absolute numbers (for example, 50 km/h). Values can be edited manually. Units follow the [system settings](../../personal/profiles.md#units--formats). The color scale does not rescale automatically when applied to different tracks.
 
 :::info Pro feature
