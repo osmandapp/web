@@ -380,11 +380,13 @@ Active buttons on the Drop-down system menu for your navigation:
 
 <TabItem value="ios" label="iOS">
 
-The *Live Activity* is displayed on the Lock Screen and in the [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). It shows the next turn with the street name and the distance to it, and the remaining distance and time to the destination.
+The *<Translate ios="true" ids="live_activity"/>* is displayed on the Lock Screen and in the [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). It shows the next turn with the street name and the distance to it, the remaining distance and time to the destination, the arrival time, and the route progress. On the Lock Screen, it also shows your current speed.
+
+The *<Translate ios="true" ids="live_activity"/>* requires iOS 16.2 or later and is not available for [public transport](../routing/public-transport-navigation.md) routes.
 
 ![Navigation Live Activity iOS](@site/static/img/navigation/route/navigation_live_activity_ios.webp)
 
-The *Live Activity* is enabled by default. To turn it off for the selected profile, go to *Menu → Settings*, select the required *Profile*, tap *Navigation settings*, and disable *Live Activity*. If *Live Activities* are turned off for OsmAnd in the [iOS Settings](https://support.apple.com/en-us/120684) (*Settings → Apps → OsmAnd → Live Activities*), the switch is inactive, and the *Open Settings* row appears below it.
+The *Live Activity* is enabled by default. To turn it off for the selected profile, go to *Menu → Settings*, select the required *Profile*, tap *Navigation settings*, and disable *Live Activity*. If *Live Activities* are turned off for OsmAnd in the [iOS Settings](https://support.apple.com/en-us/120684) (*Settings → Apps → OsmAnd → Live Activities*), the switch is inactive, and the *<Translate ios="true" ids="ant_plus_open_settings"/>* row appears below it.
 
 </TabItem>
 

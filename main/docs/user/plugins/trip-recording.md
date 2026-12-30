@@ -365,10 +365,12 @@ The app icon badge appears next to the OsmAnd icon when the track recording is a
 
 ![Trip Rec Live Activity iOS](@site/static/img/plugins/trip-recording/trip_rec_live_activity_ios.webp)
 
-The recording status is displayed in a *Live Activity* on the Lock Screen and in the [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). It shows the current speed, distance, duration, and uphill/downhill of the recorded track.
+The recording status is displayed in a *<Translate ios="true" ids="live_activity"/>* on the Lock Screen and in the [Dynamic Island](https://support.apple.com/guide/iphone/iph28f50d10d/ios). It shows the current speed, distance, duration, and uphill/downhill of the recorded track. The *<Translate ios="true" ids="live_activity"/>* requires iOS 16.2 or later.
 
-- The *Live Activity* is enabled by default. To turn it off for the selected profile, disable *Live Activity* in the [plugin settings](#recording-settings). This does not stop the recording.
-- If *Live Activities* are turned off for OsmAnd in the [iOS Settings](https://support.apple.com/en-us/120684) (*Settings → Apps → OsmAnd → Live Activities*), the switch is inactive, and the *Open Settings* row appears below it.
+- Tap the *<Translate ios="true" ids="live_activity"/>* to open the trip recording menu in OsmAnd.
+- When you pause the recording, the *<Translate ios="true" ids="live_activity"/>* shows *<Translate ios="true" ids="shared_string_paused"/>* and stays visible until you save or clear the recorded track.
+- The *<Translate ios="true" ids="live_activity"/>* is enabled by default. To turn it off for the selected profile, disable *<Translate ios="true" ids="live_activity"/>* in the [plugin settings](#recording-settings). This does not stop the recording.
+- If *Live Activities* are turned off for OsmAnd in the [iOS Settings](https://support.apple.com/en-us/120684) (*Settings → Apps → OsmAnd → Live Activities*), the switch is inactive, and the *<Translate ios="true" ids="ant_plus_open_settings"/>* row appears below it.
 
 </TabItem>
 
