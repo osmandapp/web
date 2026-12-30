@@ -252,7 +252,7 @@ OsmAnd allows you to search for points displayed on a map on your device's scree
 - Tap this button to go to the map. The found places are shown on the map. Tap a place to open its [context menu](../map/map-context-menu.md).
 - You can continue typing your query at the top of the screen.
 - To see the found places as a list, tap the *List* button in the search toolbar. The list opens in a panel over the map.
-- On iOS, tap the *<Translate ios="true" ids="poi_filter_keep_on_map"/>* icon in the search toolbar to keep the found category on the map as a [POI overlay](../map/point-layers-on-map.md#points-of-interest-pois) after you close the search. The icon appears for POI categories and saved custom filters that are not yet in the overlay.
+- On iOS, tap the *<Translate ios="true" ids="poi_filter_keep_on_map"/>* icon in the search toolbar to keep the found category on the map as a [POI overlay](../map/point-layers-on-map.md#points-of-interest-pois). The toolbar closes, and the POIs stay on the map. To hide them, go to *<Translate ios="true" ids="configure_map,poi_overlay"/>* and tap the category. The icon appears for POI categories and saved custom filters that are not yet in the overlay. It is not available for text queries, unsaved filters, and *Popular places (Wikipedia)*.
 
 When you return from the map, the previous search screen opens again.
 

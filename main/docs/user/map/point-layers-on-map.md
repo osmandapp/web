@@ -110,6 +110,12 @@ You can select one or many from standard OsmAnd POI types, or make your own [POI
 
 **iOS**. Tap a category to show it on the map. You can select several categories, and they move to the *<Translate ios="true" ids="shared_string_visible_on_map"/>* group at the top of the list. Tap a selected category again to hide it, or tap *<Translate ios="true" ids="shared_string_clear_all"/>* to hide all of them. To find a POI type, enter its name in the search field.
 
+The following actions are at the end of the list:
+
+- *<Translate ios="true" ids="add_custom_category"/>* — Creates a [category](../search/search-poi.md#custom-poi-filter) from the POI types you select. After you save it, the category is shown on the map.
+- *<Translate ios="true" ids="rearrange_categories"/>* — Changes the [order of categories](../search/search-poi.md#rearrange-categories) and hides the ones you do not need.
+- *<Translate ios="true" ids="delete_custom_categories"/>* — [Deletes the categories](../search/search-poi.md#delete-custom-categories-ios) you created and removes them from the map. This action appears only if you have custom categories.
+
 
 ### Map Style POI {#map-style-poi}
 
@@ -182,7 +188,9 @@ Track points (waypoints) are part of Track (GPX) files. These points are display
 
 Search results could be displayed on the map as a special POIs layer. During the search, tap a special row (**<Translate android="true" ids="shared_string_show_on_map"/>**) to display POIs on the map.  
 
-To switch off POIs, hit **X** in the top right corner.  
+To switch off POIs, hit **X** in the top right corner. 
+
+On iOS, tap the *<Translate ios="true" ids="poi_filter_keep_on_map"/>* icon in the [search toolbar](../search/search-all.md#search-on-the-map) to add the found category to the [POI overlay](#poi-types). The toolbar closes, and the POIs stay on the map. To hide them, go to *<Translate ios="true" ids="configure_map,poi_overlay"/>* and tap the category.
 
 Read more about [search](../search/index.md).
 

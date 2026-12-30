@@ -537,13 +537,13 @@ You can only delete categories that were created using filters or custom search.
 
 ### Delete Custom Categories (iOS) {#delete-custom-categories-ios}
 
-![Custom POI delete iOS](@site/static/img/search/custom_poi_delete_3_ios.png)  
+![Custom POI delete iOS](@site/static/img/search/custom_poi_delete_3_ios.webp)  
 
 An additional option only for the iOS app is **Delete Custom Categories**.
 
-- This item is at the end of the *Categories* tab list.
+- This item is at the end of the *Categories* tab list and at the end of the list in [*<Translate ios="true" ids="configure_map,poi_overlay"/>*](../map/point-layers-on-map.md#poi-types).
 - Select the unneeded categories by item one by one or *Select all*.
-- Tap **Delete** button.  
+- Tap **Delete** button. The deleted categories are also removed from the map.  
 
 
 ## Related Articles {#related-articles}
