@@ -1,5 +1,5 @@
 ---
-source-hash: 4f5964f36ea6b0dd1490891fdde35c556566e85e11c870554eef0d3b298f2317
+source-hash: 3dd460c0ff2cf264505fc05cca65426be37e9cb91422e0861249d1f83ffb653b
 sidebar_position: 3
 title:  Веб-покупки
 ---
@@ -47,7 +47,7 @@ import Translate from '@site/src/components/Translate.js';
 :::
 
 
-|    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
+|    | OsmAnd Free   | **Maps+** Одноразова покупка | **Maps+** Підписка | **OsmAnd Pro** |**OsmAnd XV** |
 | :------------- | :------------- | :----------------------- | :------------------- | :----------- |:----------- |
 |  | ![Maps+](@site/static/img/svg/osmand_maps.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Maps+](@site/static/img/svg/osmand_maps_plus.svg) | ![Pro](@site/static/img/svg/pro_icon.svg) |![XV](@site/static/img/svg/osmand_xv.svg) |
 | **Тип покупки** | **Безплатно** | **Одноразова покупка** (Довічно) | **Підписка** (12 місяців) | **Підписка** (1 місяць / 12 місяців) |**Одноразова покупка** (15 років Pro / Довічно Maps+) |

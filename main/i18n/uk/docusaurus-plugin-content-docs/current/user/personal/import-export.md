@@ -22,7 +22,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 :::
 
 
-## Export / Import data {#export--import-data}
+## Експорт / Імпорт даних {#export--import-data}
 
 *Імпорт* та *Експорт* дозволяють зберігати дані з генерованих `.osf` **файлів** або використовувати [онлайн-джерела](../map/raster-maps.md), що дає змогу відновити інформацію після перевстановлення.
 
@@ -36,13 +36,13 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
         [Стиль візуалізації](../map/map-styles.md#custom-map-style), &nbsp;[Маршрутизація](../navigation/routing/osmand-routing.md), &nbsp;[Двигуни онлайн-маршрутизації](../navigation/routing/online-routing.md), &nbsp;[Джерела карт*, *Стандартні/Офлайн карти](../map/raster-maps.md), &nbsp;[Карти Вікіпедії та Подорожей](../plan-route/travel-guides.md), &nbsp;[Морські карти](../plugins/nautical-charts.md), &nbsp;[Дорожні карти](../map/vector-maps.md#road-style), &nbsp;[Топографічні карти](../plugins/topography.md), &nbsp;[Голосові підказки (TTS)](../navigation/guidance/voice-navigation.md#tts-text-to-speech), [Голосові підказки (записані)](../navigation/guidance/voice-navigation.md#recorded-voice-prompts), &nbsp;[Резервне копіювання Обраного](../personal/favorites.md#automatic-favorites-backup).
 
 
-### Export {#export}
+### Експорт {#export}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-Go to: *<Translate android="true" ids="shared_string_menu,shared_string_settings,import_export,export_to_file"/>*  
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_settings,import_export,export_to_file"/>*  
 
 ![Дії з профілями Експорт Android](@site/static/img/personal/profiles/profile_actions_export_1_andr.png) ![Локальне резервне копіювання Android](@site/static/img/personal/profiles/profile_actions_export_2_andr.png)  
 
@@ -50,7 +50,7 @@ Go to: *<Translate android="true" ids="shared_string_menu,shared_string_settings
 
 <TabItem value="ios" label="iOS">
 
-Go to: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,local_backup,backup_into_file"/>*
+Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,local_backup,backup_into_file"/>*
 
 ![Дії з профілями Експорт iOS](@site/static/img/personal/profiles/profile_actions_export_1_ios.png)   ![Дії з профілями Експорт iOS](@site/static/img/personal/profiles/profile_actions_export_2_ios.png)
 
@@ -61,13 +61,13 @@ Go to: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,loc
 Усі налаштовані та створені вами дані можна експортувати за допомогою ***меню Експорт***. Меню складається з трьох груп: **Налаштування**, **Мої місця** та **Ресурси**, які містять усі доступні папки з файлами. Наприклад, у розділі Ресурси карти згруповані за типом у *<Translate android="true" ids="standard_maps"/>, <Translate android="true" ids="wikipedia_and_travel_maps"/>, <Translate android="true" ids="nautical_maps"/>*, та *<Translate android="true" ids="topography_maps"/>* для зручнішої навігації та вибіркового експорту. Ви можете вибрати файли для експорту в кожній папці, по одному або всі одразу. **Усі експортовані файли зберігаються у форматі `.osf`**.  
 
 
-### Import {#import}
+### Імпорт {#import}
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-Go to: *<Translate android="true" ids="shared_string_menu,shared_string_settings,import_export,shared_string_import"/>*  
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_settings,import_export,shared_string_import"/>*  
 
 ![Дії з профілями Імпорт Android](@site/static/img/personal/profiles/profile_actions_import_android.png) ![Дії з профілями Імпорт 1 Android](@site/static/img/personal/profiles/profile_actions_import_1_android.png) 
 
@@ -77,7 +77,7 @@ Go to: *<Translate android="true" ids="shared_string_menu,shared_string_settings
 
 <TabItem value="ios" label="iOS">
 
-Go to: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,local_backup,restore_from_file"/>*  
+Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,local_backup,restore_from_file"/>*  
 
 
 ![Дії з профілями Імпорт iOS](@site/static/img/personal/profiles/profile_actions_import_ios.png) ![Дії з профілями Імпорт 1 iOS](@site/static/img/personal/profiles/profile_actions_import_1_ios.png) 
@@ -100,7 +100,7 @@ Go to: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,loc
 - [Еліваційні моделі / 3D дані](https://osmand.net/docs/user/plugins/topography/): `.geotif`.
 - [Інше](color-palette-schemes.md): `.txt`.
 
-Для технічного огляду всіх підтримуваних форматів див. [OsmAnd File Formats](https://osmand.net/docs/technical/osmand-file-formats/).
+Для технічного огляду всіх підтримуваних форматів див. [Формати файлів OsmAnd](https://osmand.net/docs/technical/osmand-file-formats/).
 
 
 ### OsmAnd Cloud {#osmand-cloud}
@@ -108,7 +108,7 @@ Go to: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,loc
 [OsmAnd Cloud](../personal/osmand-cloud.md) — це альтернативний ресурс, необхідний для збереження ваших особистих налаштувань і даних програми. Ви можете використовувати ці дані на будь-якому пристрої, доступному для встановлення програми OsmAnd, або при використанні десктопної версії. Будь-які внесені вами зміни можуть бути синхронізовані.
 
 
-## Preventing Data Loss {#preventing-data-loss}
+## Запобігання втраті даних {#preventing-data-loss}
 
 У версіях OsmAnd для *Android* та *iOS*, якщо ви повністю **деінсталюєте** програму або виберете **Очистити дані** на своєму пристрої в меню налаштувань інформації про програму, папка з даними також буде видалена з файлового менеджера пристрою. Якщо не вжити запобіжних заходів, це призведе до **втрати всіх завантажених карт для даних OsmAnd, усіх збережених Обраних місць, треків GPX, голосових підказок (TTS) та [інших даних](#export--import-data).**
 
@@ -118,15 +118,15 @@ Go to: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,loc
 - [Експортуйте OSF-файл](#export) з вашими даними. Скопіюйте файл `.osf` у папку на вашому пристрої або в OsmAnd Cloud. Після перевстановлення OsmAnd [імпортуйте цей файл `.osf`](#import) до програми OsmAnd.
 
 
-## Related Articles {#related-articles}
+## Пов’язані статті {#related-articles}
 
 - [Профілі (Налаштування)](./profiles.md)
 - [Керування треками](../personal/tracks/manage-tracks.md#import--export-track)
 - [Історія пошуку](../search/search-history.md#export-and-share)
 - [Схеми палітри кольорів](../personal/color-palette-schemes.md)
 
-### Common Issues and Solutions {#common-issues-and-solutions}
+### Поширені проблеми та їх вирішення {#common-issues-and-solutions}
 
 1. Як перенести обране та треки на новий пристрій. [(перевірити)](../troubleshooting/setup.md#how-to-transfer-favorites-and-tracks-to-a-new-device)
 2. У мене є файл GPX, як імпортувати його в OsmAnd? [(перевірити)](../troubleshooting/setup.md#i-have-a-gpx-file-how-do-i-import-it-into-osmand)
-3. Видалення даних мап після оновлення програми (якщо вибрано «Сховище для кількох користувачів 1»). [(перевірити)](../troubleshooting/maps-data#deleting-map-data-after-the-app-update-if-multiuser-storage-1-is-selected)
+3. Видалення даних карт після оновлення програми (якщо вибрано «Сховище для кількох користувачів 1»). [(перевірити)](../troubleshooting/maps-data#deleting-map-data-after-the-app-update-if-multiuser-storage-1-is-selected)

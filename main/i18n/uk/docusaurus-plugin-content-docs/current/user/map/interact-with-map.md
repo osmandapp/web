@@ -39,7 +39,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ### Моє місцезнаходження та Масштаб {#my-position-and-zoom}
 
-![Configure screen menu](@site/static/img/widgets/location_zoom_buttons.png)
+![Меню «Налаштування екрана»](@site/static/img/widgets/location_zoom_buttons.png)
 
 **Моє місцезнаходження**.  
 Кнопка *Моє місцезнаходження* — це кругла іконка, яка вказує, чи синхронізований центр мапи з поточним географічним розташуванням вашого пристрою. Часто її називають кнопкою "Де я?", вона допомагає швидко знайти своє місцезнаходження на мапі. Під час навігації мапа зазвичай залишається синхронізованою з місцезнаходженням пристрою, тому кнопка залишається прихованою. Однак вона стає видимою, якщо мапа та ваше місцезнаходження розсинхронізуються через взаємодію з користувачем. Натискання кнопки перецентрує мапу на вашому поточному місцезнаходженні, а подвійне натискання перемкне вигляд у 3D-режим.
@@ -74,13 +74,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Quick action button Touch Screen Lock Android](@site/static/img/widgets/qa_touch_lock_andr.png)
+![Кнопка швидкої дії «Блокування сенсорного екрана» на Android](@site/static/img/widgets/qa_touch_lock_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Quick action button Touch Screen Lock iOS](@site/static/img/widgets/qa_touch_lock_ios.png)
+![Кнопка швидкої дії «Блокування сенсорного екрана» на iOS](@site/static/img/widgets/qa_touch_lock_ios.png)
 
 </TabItem>
 
@@ -123,7 +123,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,shared_string_appearance,rotate_map_to"/>*
 
-![Compass widget](@site/static/img/map/map_orientation_mode_2_andr.png)  
+![Віджет компаса](@site/static/img/map/map_orientation_mode_2_andr.png)  
   
 </TabItem>
 
@@ -131,7 +131,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,shared_string_appearance,rotate_map_to"/>*
 
-![Compass widget](@site/static/img/map/map_orientation_mode_ios.png)  
+![Віджет компаса](@site/static/img/map/map_orientation_mode_ios.png)  
 
 </TabItem>
 
@@ -147,7 +147,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,map_widget_config,shared_string_buttons,default_buttons,map_widget_compass"/>*
 
-![Compass widget](@site/static/img/widgets/compass_widget.png)
+![Віджет компаса](@site/static/img/widgets/compass_widget.png)
   
 </TabItem>
 
@@ -155,7 +155,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,layer_map_appearance,shared_string_buttons,default_buttons,map_widget_compass"/>*
 
-![Compass widget](@site/static/img/widgets/compass_widget.png)
+![Віджет компаса](@site/static/img/widgets/compass_widget.png)
 
 </TabItem>
 
@@ -178,13 +178,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Tilt android 1](@site/static/img/map/tilt_horizon_andr_1.png)  ![Tilt android 2](@site/static/img/map/tilt_horizon_andr_2.png)
+![Нахил мапи на Android 1](@site/static/img/map/tilt_horizon_andr_1.png)  ![Нахил мапи на Android 2](@site/static/img/map/tilt_horizon_andr_2.png)
   
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Tilt ios 1](@site/static/img/map/tilt_horizon_ios_1.png) ![Tilt ios 2](@site/static/img/map/tilt_horizon_ios_2.png)  
+![Нахил мапи на iOS 1](@site/static/img/map/tilt_horizon_ios_1.png) ![Нахил мапи на iOS 2](@site/static/img/map/tilt_horizon_ios_2.png)  
 </TabItem>
 
 </Tabs>  
@@ -212,7 +212,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
-![Globe View](@site/static/img/map/globe_view_1.png) ![Globe View](@site/static/img/map/globe_view_2.png)
+![Глобус](@site/static/img/map/globe_view_1.png) ![Глобус](@site/static/img/map/globe_view_2.png)
 
 **Вигляд глобуса** дозволяє відображати мапу як сферичну Землю замість пласкої проєкції. Цей режим змінює геометрію поверхні мапи та адаптує взаємодію з мапою до сферичної навігації.  
 
@@ -228,7 +228,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,configure_map,srtm_plugin_name,show_spherical_map"/>*
 
-![Globe View](@site/static/img/map/globe_view_1_ios.png) ![Globe View](@site/static/img/map/globe_view_2_ios_new.png)
+![Глобус](@site/static/img/map/globe_view_1_ios.png) ![Глобус](@site/static/img/map/globe_view_2_ios_new.png)
 
 **Вигляд глобуса** дозволяє відображати мапу як сферичну Землю замість пласкої проєкції. Цей режим змінює геометрію поверхні мапи та адаптує взаємодію з мапою до сферичної навігації.  
 
@@ -259,7 +259,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,other_menu_group,external_input_device"/>*
 
-![External devices](@site/static/img/map/external_menu_android.png) ![External devices](@site/static/img/map/external_types_android.png)
+![Зовнішні пристрої](@site/static/img/map/external_menu_android.png) ![Зовнішні пристрої](@site/static/img/map/external_types_android.png)
 
 </TabItem>
 
@@ -267,7 +267,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/>*
 
-![External devices](@site/static/img/map/external_types_2_ios.png)
+![Зовнішні пристрої](@site/static/img/map/external_types_2_ios.png)
 
 </TabItem>
 
@@ -298,15 +298,15 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 |**&#8594;**| *Клавіатура*   | Перемістити - Мапу вправо  |
 |**&#43;** **=**| *Клавіатура*  | Мапа - [Збільшити](#my-position-and-zoom) |
 |**&#8722;**| *Клавіатура*  | Мапа - [Зменшити](#my-position-and-zoom) |
-|**Press back**| *Клавіатура*   | Навігація – Попередній екран  |
+|**Натискання «Назад»**| *Клавіатура*   | Навігація – Попередній екран  |
 |**&#8595;**| *Wunderlinq*  | Мапа - [Зменшити](#my-position-and-zoom) |
 |**&#8593;**| *Wunderlinq*  | Мапа - [Збільшити](#my-position-and-zoom) |
 | **ESC** | *Wunderlinq*  | Відкрити WunderLINQ Datagrid |
 | **M** | *Клавіатура*  | Показати / Сховати - [Бічне меню](../start-with/main-menu.md#main-menu-side-menu) |
-| **Joystick press** <br/> (*legacy Android*) | *Клавіатура*  | Перемістити - [До мого місцезнаходження](#my-position-and-zoom) |
-| **Media button** <br/> (*Android only*)| *Клавіатура*  | Показати / Сховати - [AV-нотатки](../plugins/audio-video-notes.md#manage-a-single-note) |
-| **&#8592;** <br/> (*Android only*)| *Parrot*  | Мапа - [Зменшити](#my-position-and-zoom) |
-| **&#8594;** <br/> (*Android only*) | *Parrot*  | Мапа - [Збільшити](#my-position-and-zoom) |
+| **Натискання джойстика** <br/> (*застарілі Android*) | *Клавіатура*  | Перемістити - [До мого місцезнаходження](#my-position-and-zoom) |
+| **Кнопка медіа** <br/> (*лише Android*)| *Клавіатура*  | Показати / Сховати - [AV-нотатки](../plugins/audio-video-notes.md#manage-a-single-note) |
+| **&#8592;** <br/> (*лише Android*)| *Parrot*  | Мапа - [Зменшити](#my-position-and-zoom) |
+| **&#8594;** <br/> (*лише Android*) | *Parrot*  | Мапа - [Збільшити](#my-position-and-zoom) |
 
 
 ### Власний тип пристрою введення {#custom-input-device-type}
@@ -317,7 +317,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 *<Translate android="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device,shared_string_type"/> → &#43;*
 
-![External devices](@site/static/img/map/external_mypilot_android.png)  ![External devices](@site/static/img/map/external_mypilot2_android.png)
+![Зовнішні пристрої](@site/static/img/map/external_mypilot_android.png)  ![Зовнішні пристрої](@site/static/img/map/external_mypilot2_android.png)
 
 Якщо ви хочете призначити клавіші для зовнішнього пристрою введення (наприклад, клавіатури, джойстика або контролера), вам потрібно створити тип пристрою: перейдіть до налаштування [Зовнішній пристрій введення](#external-input-devices), виберіть **Тип** зі списку, натисніть  "**＋**"  і введіть назву. Кожен тип має меню з такими опціями: ***Перейменувати, Дублювати*** та ***Видалити***.
 
@@ -325,11 +325,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="ios" label="iOS">
 
-*<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/> → Device → Add*
+*<Translate ios="true" ids="shared_string_menu,shared_string_settings,shared_string_profiles,general_settings_2,external_input_device"/> → Пристрої → Додати*
 
-![External devices](@site/static/img/map/external_mypilot_ios.png)  ![External devices](@site/static/img/map/external_mypilot2_ios.png)
+![Зовнішні пристрої](@site/static/img/map/external_mypilot_ios.png)  ![Зовнішні пристрої](@site/static/img/map/external_mypilot2_ios.png)
 
-Якщо ви хочете призначити клавіші для зовнішнього пристрою введення (наприклад, клавіатури, джойстика або контролера), вам потрібно створити тип пристрою: перейдіть до налаштування [Зовнішній пристрій введення](#external-input-devices), виберіть **Device** зі списку, натисніть  "**Add**"  і введіть назву. Кожен тип має меню з такими опціями: ***Перейменувати, Дублювати*** та ***Видалити***.
+Якщо ви хочете призначити клавіші для зовнішнього пристрою введення (наприклад, клавіатури, джойстика або контролера), вам потрібно створити тип пристрою: перейдіть до налаштування [Зовнішній пристрій введення](#external-input-devices), виберіть **Пристрої** зі списку, натисніть  "**Додати**"  і введіть назву. Кожен тип має меню з такими опціями: ***Перейменувати, Дублювати*** та ***Видалити***.
 
 </TabItem>
 
@@ -341,13 +341,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![External devices](@site/static/img/map/external_custom_4_andr.png)  ![External devices](@site/static/img/map/external_custom_3_andr.png)
+![Зовнішні пристрої](@site/static/img/map/external_custom_4_andr.png)  ![Зовнішні пристрої](@site/static/img/map/external_custom_3_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![External devices](@site/static/img/map/external_custom_4_ios.png)  ![External devices](@site/static/img/map/external_custom_3_ios.png) 
+![Зовнішні пристрої](@site/static/img/map/external_custom_4_ios.png)  ![Зовнішні пристрої](@site/static/img/map/external_custom_3_ios.png) 
 
 </TabItem>
 
@@ -373,13 +373,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![External devices](@site/static/img/map/external_custom_1_andr.png)
+![Зовнішні пристрої](@site/static/img/map/external_custom_1_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![External devices](@site/static/img/map/external_custom_1_ios.png)
+![Зовнішні пристрої](@site/static/img/map/external_custom_1_ios.png)
 
 </TabItem>
 
@@ -388,7 +388,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 Ви можете видалити кілька непотрібних дій одночасно за допомогою кнопки **Редагувати** (*у формі олівця* на Android):
 
 - ***Видалити одну дію*** для кожної дії, за допомогою кнопки  "**−**"  у полі пункту. Призначення клавіші також можна видалити через контекстне меню (довге натискання на пункт), натиснувши **Видалити**.
-- ***Видалити всі призначення клавіш*** для вибраного типу, натиснувши кнопку у верхньому правому куті екрана поруч із *Редагувати назву* на Android; натиснувши кнопку **Clear all** на iOS.
+- ***Видалити всі призначення клавіш*** для вибраного типу, натиснувши кнопку у верхньому правому куті екрана поруч із *Редагувати назву* на Android; натиснувши кнопку **Очистити все** на iOS.
 
 
 ## Пов'язані статті {#related-articles}

@@ -1,5 +1,5 @@
 ---
-source-hash: d0091f6c53e5bab1a3f712b907e2581913384d21865212be979549aae63d2d2c
+source-hash: e731aa673b163fa8f8b94c9222e3ef3825584263789a0825611b71ac9d83ff92
 sidebar_position: 4
 title:  Профілі (Налаштування)
 ---
@@ -21,7 +21,7 @@ OsmAnd пропонує різноманітні стандартні профі
 
 - Певні профілі, такі як *Лижі* та *Човен*, мають **додаткові функції**, які стають доступними лише тоді, коли увімкнені відповідні плагіни.
 
-     - Плагіни можна активувати, перейшовши до *Меню → Плагіни → Ski map view* or *Nautical map view*.
+     - Плагіни можна активувати, перейшовши до *Меню → Плагіни → Лижні мапи* або *Морські мапи*.
      - Увімкнення плагінів надає профілям необхідні функції для задоволення специфічних вимог цих видів діяльності.
 
 - Важливо зазначити, що деякі профілі, такі як **Вантажівка**, **Мотоцикл**, **Мопед**, **Поїзд**, **Літак**, **Човен** та **Верхова їзда**, не активовані за замовчуванням.
@@ -149,7 +149,7 @@ OsmAnd дозволяє вам [створювати резервні копії
 
 - **[<Translate android="true" ids="screen_control"/>](../navigation/guidance/voice-navigation.md#screen-control)** (*лише Android*). Відкриває меню керування екраном, де ви можете вибрати опції для екрана пристрою під час навігації для економії заряду батареї пристрою.  
 
-- **Keep screen on** (*лише iOS*). Визначає, коли екран пристрою залишається ввімкненим, поки OsmAnd відкрито.
+- **Залишати екран увімкненим** (*лише iOS*). Визначає, коли екран пристрою залишається ввімкненим, поки OsmAnd відкрито.
   - *<Translate ios="true" ids="shared_string_system_default"/>*. Екран вимикається відповідно до часу автоблокування, встановленого в налаштуваннях вашого пристрою.
   - *Під час навігації*. Екран залишається ввімкненим, поки навігація активна, і вимикається відповідно до часу автоблокування, коли навігацію призупинено або зупинено. Ця опція недоступна для профілю *<Translate ios="true" ids="rendering_value_browse_map_name"/>*.
   - *<Translate ios="true" ids="shared_string_always"/>*. Екран залишається ввімкненим увесь час, поки OsmAnd відкрито.
@@ -230,7 +230,7 @@ OsmAnd дозволяє вам [створювати резервні копії
 |          | <Translate android="true" ids="dd_mm_ss_format"/> | Приклад: 50°7′23.6″ 19°55′56.4″ (Широта Довгота) 23°27′30″ |
 |          | <Translate android="true" ids="navigate_point_format_utm"/> | 34N 5552876 423678 (Зона Північ Схід) . [<Translate android="true" ids="utm_format_descr"/>](https://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system) |
 |          | <Translate android="true" ids="navigate_point_format_mgrs"/> | Приклад: 34U DA 23678 52873 . [<Translate android="true" ids="mgrs_format_descr"/>](https://en.wikipedia.org/wiki/Military_Grid_Reference_System)  |
-|          | <Translate android="true" ids="navigate_point_format_olc"/> | Приклад:  9F2X4WFJ+7W ([Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code) представляє область 9м x 14м)  |
+|          | <Translate android="true" ids="navigate_point_format_olc"/> | Приклад:  9F2X4WFJ+7W ([Open Location Code](https://en.wikipedia.org/wiki/Open_Location_Code) позначає область 9м x 14м)  |
 |          | <Translate android="true" ids="navigate_point_format_swiss_grid"/> | Приклад: 2 215 227.87, 830 915.9 ([Швейцарська система координат](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).)))  |
 |          | <Translate android="true" ids="navigate_point_format_swiss_grid_plus"/> | Приклад: 4 215 227.87, 1 830 915.9 ([Швейцарська система координат](https://en.wikipedia.org/wiki/Swiss_coordinate_system#:~:text=The%20Swiss%20coordinate%20system%20(or,Office%20of%20Topography%20(Swisstopo).))) |
 |          | <Translate android="true" ids="navigate_point_format_maidenhead"/> | Приклад: KN29AS 19CX. [<Translate android="true" ids="maidenhead_format_descr"/>](https://en.wikipedia.org/wiki/Maidenhead_Locator_System) |
@@ -292,7 +292,7 @@ OsmAnd дозволяє вам [створювати резервні копії
 
 <!-- - [<Translate android="true" ids="use_magnetic_sensor"/>](../map/interact-with-map.md#rotate-by-compass) (*Android only*) – Uses your device’s [magnetic sensor](https://en.wikipedia.org/wiki/Kalman_filter) to stabilize map rotation, reducing abrupt changes. This also introduces a slight delay.-->
 
-- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*лише Android*) – Торкніться порожнього місця на мапі, щоб приховати кнопки керування та віджети, максимізуючи видимість мапи.
+- **<Translate android="true" ids="tap_on_map_to_hide_interface"/>** (*лише Android*) – Торкніться порожнього місця на мапі, щоб приховати кнопки керування та віджети, максимізуючи видимість мапи. Торкніться рядка налаштування, щоб вибрати, які системні панелі також приховувати: *<Translate android="true" ids="fullscreen_mode_status_bar"/>* (<Translate android="true" ids="fullscreen_mode_status_bar_descr"/>; за замовчуванням вимкнено) і *<Translate android="true" ids="fullscreen_mode_navigation_bar"/>* (<Translate android="true" ids="fullscreen_mode_navigation_bar_descr"/>; за замовчуванням увімкнено). Проведіть пальцем від краю екрана, щоб на мить показати приховані панелі, і торкніться мапи знову, щоб повернути все. Коли рядок стану приховано на пристрої з вирізом для камери, мапа заповнює область вирізу. Ці налаштування застосовуються до поточного профілю, а після їх закриття ви можете вибрати *<Translate android="true" ids="apply_to_all_profiles"/>*.
 
 - [<Translate android="true" ids="do_not_use_animations"/>](../map/interact-with-map.md#remove-animations) (*лише Android*) – Вимкніть анімацію в режимі навігації для швидших переходів між екранами.
 
@@ -466,7 +466,7 @@ OsmAnd дозволяє вам [створювати резервні копії
 Ви можете налаштувати візуальні елементи, пов'язані з вашим місцезнаходженням, і застосовувати їх окремо або разом для позицій **Спокій** та **Навігація**. Для режимів 2D та 3D *Кут огляду* та *Радіус місцезнаходження* відображаються тим самим кольором, що й вибраний для [профілю навігації](#profile-appearance), безпосередньо під іконкою [Моя позиція](../map/interact-with-map.md#my-position-and-zoom).
 
 - **<Translate android="true" ids="view_angle"/>** – Відображає **конусоподібну** область, що вказує напрямок, у якому ви зараз дивитесь.  
-- **<Translate android="true" ids="location_radius"/>** – Показує **кругову область** навколо вашої іконки, що представляє точність вашого поточного місцезнаходження.
+- **<Translate android="true" ids="location_radius"/>** – Показує **кругову область** навколо вашої іконки, що відображає точність вашого поточного місцезнаходження.
 
 
 ### Користувацькі 3D-іконки {#custom-3d-icons}
@@ -490,7 +490,7 @@ OsmAnd дозволяє вам [створювати резервні копії
 
 Ви можете керувати поведінкою іконки **Моє місцезнаходження** за допомогою різних [режимів орієнтації мапи](../widgets/map-buttons.md#compass).  
 
-- Якщо іконка місцезнаходження **тремтить або обертається** в стані спокою, переключіться з **Режиму напрямку руху** ([Обертати мапу за напрямком руху](../map/interact-with-map.md#rotate-map-by-bearing)) на інший режим.  
+- Якщо іконка місцезнаходження **тремтить або обертається** в стані спокою, перемкніться з **Режиму напрямку руху** ([Обертати мапу за напрямком руху](../map/interact-with-map.md#rotate-map-by-bearing)) на інший режим.  
 - Налаштуйте додаткові параметри в *Меню → Налаштування → Профілі застосунку → Зовнішній вигляд профілю → Опції*.
 - Дізнайтеся більше про відстеження напрямку та азимуту в розділі [Віджет "Напрямок"](../widgets/nav-widgets#bearing-widget).  
 
@@ -617,7 +617,7 @@ OsmAnd дозволяє вам [створювати резервні копії
 
 - [Експортувати профіль](https://osmand.net/docs/user/personal/import-export#export) - Експортувати всі налаштування вибраного профілю у форматі OSF.
 
-- **Копіювати з іншого профілю** - Копіює всі налаштування з іншого існуючого профілю у вашому застосунку OsmAnd.
+- **Копіювати з іншого профілю** - Копіює всі налаштування з іншого наявного профілю у вашому застосунку OsmAnd.
 
 - **Скинути до стандартних** - Повертає всі налаштування до початкового стану.
 

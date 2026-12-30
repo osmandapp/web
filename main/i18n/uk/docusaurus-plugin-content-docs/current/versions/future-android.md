@@ -1,5 +1,5 @@
 ---
-source-hash: 2da53a8aa242bb195e58636b6ecf74b3bda942f80025c592da823faa4061ce50
+source-hash: e3185cc0dd7a30911f8f99336c4333d0222988a1572d29d70c27254a410a0ffa
 sidebar_position: 4
 ---
 
@@ -34,12 +34,12 @@ OsmAnd щоденно випускає декілька готових до ви
 ## Що нового {#whats-new}
 
 - **[Просторовий пошук](https://osmand.net/blog/offline-search-video)** увімкнено за замовчуванням, із точнішим ранжуванням, синонімами та пропозиціями виправлень для слів із помилками.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** безплатний для всіх користувачів і отримав [пропозиції на основі нещодавніх пунктів призначення](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), автоматичний режим [Вільна поїздка](https://osmand.net/docs/user/navigation/auto-car#destination-points) під час водіння та підтримку [Google Assistant і Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** безплатний для всіх користувачів і отримав [пропозиції на основі нещодавніх пунктів призначення](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), автоматичний режим [Фрирайд](https://osmand.net/docs/user/navigation/auto-car#destination-points) під час водіння та підтримку [Google Assistant і Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - **[Безплатна версія](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** містить усі мапи одного регіону.
 - Новий **плагін Panoramax** із зображеннями на рівні вулиці як шаром мапи, з фільтрами за автором, датою та типом.
 - Реалістичні **[сонячні тіні](https://osmand.net/docs/user/plugins/topography#sun-position)** від 3D-будівель і рельєфу та регульовані **[тіні рельєфу](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** для 3D-рельєфу.
 - Медіатека в розділі **[Мої місця](https://osmand.net/docs/user/personal/myplaces)**, яка збирає ваші фото, відео та аудіонотатки в одному місці.
-- Пунктирні та штрихові лінії у **[зовнішньому вигляді треку](https://osmand.net/docs/user/map/tracks/appearance#track-appearance-settings)**, також доступні як зовнішній вигляд папки за замовчуванням.
+- Пунктирні та штрихові лінії у **[зовнішньому вигляді треку](https://osmand.net/docs/user/map/tracks/appearance#line-style)**, також доступні як зовнішній вигляд папки за замовчуванням.
 - Нові налаштування швидкості подорожі з діапазоном швидкості для розрахунку маршруту та часом прибуття на основі вашої фактичної швидкості в **[параметрах транспортного засобу](https://osmand.net/docs/user/navigation/guidance/vehicle-parameters#default-speed)**.
 - Нова **[швидка дія](https://osmand.net/docs/user/widgets/quick-action#my-places)** для показу або приховування одного чи кількох треків одним дотиком.
 - Підписи **[ізоліній](https://osmand.net/docs/user/plugins/topography#contour-lines)** можуть бути повернуті догори схилу, як на паперових топографічних мапах.

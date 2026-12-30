@@ -289,7 +289,7 @@ OsmAnd дозволяє робити різні позначки на мапі �
 
 ### Як переглядати та знаходити цікаві місця {#how-to-browse--find-point-of-interest}
 
-[Цікаві місця (POI)](../map/point-layers-on-map.md#points-of-interest-pois) - це об'єкти, які можна шукати або виділяти на мапі. Вони представляють цікаві або корисні місця і поширюються як частина [Векторних мап](../map/vector-maps.md). Ви можете використовувати їх для [відображення на мапі](../map/point-layers-on-map.md#points-of-interest-pois), [навігації](../navigation/index.md) та [пошуку](../search/search-poi.md) цікавих місць на мапі.
+[Цікаві місця (POI)](../map/point-layers-on-map.md#points-of-interest-pois) - це об'єкти, які можна шукати або виділяти на мапі. Вони позначають цікаві або корисні місця і поширюються як частина [Векторних мап](../map/vector-maps.md). Ви можете використовувати їх для [відображення на мапі](../map/point-layers-on-map.md#points-of-interest-pois), [навігації](../navigation/index.md) та [пошуку](../search/search-poi.md) цікавих місць на мапі.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -312,7 +312,7 @@ OsmAnd дозволяє робити різні позначки на мапі �
 
 ### Як спланувати маршрут {#how-to-plan-a-route}
 
-[Планування маршруту](../plan-route/create-route.md) - це потужний інструмент, який дозволяє створювати поїздку, редагувати існуючий трек та вимірювати відстань на місці. Ви можете швидко розставляти проміжні точки та з'єднувати їх різними навігаційними лініями (велосипедною, пішохідною, прямою лінією тощо). Результати можна зберегти у файл GPX, щоб потім [поділитися](../personal/tracks/index.md) ним або [використовувати для навігації](../navigation/setup/gpx-navigation.md).
+[Планування маршруту](../plan-route/create-route.md) - це потужний інструмент, який дозволяє створювати поїздку, редагувати наявний трек та вимірювати відстань на місці. Ви можете швидко розставляти проміжні точки та з'єднувати їх різними навігаційними лініями (велосипедною, пішохідною, прямою лінією тощо). Результати можна зберегти у файл GPX, щоб потім [поділитися](../personal/tracks/index.md) ним або [використовувати для навігації](../navigation/setup/gpx-navigation.md).
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -444,10 +444,10 @@ OsmAnd працює на даних [OpenStreetMap](https://www.openstreetmap.or
 1. Закрийте застосунок, змахнувши його вгору за межі екрана. Якщо список застосунків вертикальний, змахніть вліво або вправо.  
 
 2. Перед цим може знадобитися виконати такі кроки, інакше OsmAnd працюватиме у фоновому режимі:
-    - [Dismiss navigation](../navigation/setup/route-navigation.md#start--stop-navigation)
-    - [Stop map downloading and updating](../start-with/download-maps.md)
-    - [Stop trip recording](../plugins/trip-recording.md#new-track-recording)
-    - [Stop audio/video note recording](../plugins/audio-video-notes.md)
+    - [Скасувати навігацію](../navigation/setup/route-navigation.md#start--stop-navigation)
+    - [Зупинити завантаження та оновлення мап](../start-with/download-maps.md)
+    - [Зупинити запис поїздки](../plugins/trip-recording.md#new-track-recording)
+    - [Зупинити запис аудіо/відеонотатки](../plugins/audio-video-notes.md)
 
 3. Функція *Примусово зупинити*:
     - Довго утримуйте *значок OsmAnd → кнопка **i** → Примусово зупинити*.
@@ -461,10 +461,10 @@ OsmAnd працює на даних [OpenStreetMap](https://www.openstreetmap.or
 
 Перед цим може знадобитися виконати такі кроки, інакше OsmAnd працюватиме у фоновому режимі:
 
-- [Cancel navigation](../navigation/setup/route-navigation.md)
-- [Stop map downloading and updating](../start-with/download-maps.md)
-- [Stop trip recording](../plugins/trip-recording.md#new-track-recording)
-- [Stop audio/video note recording](../plugins/audio-video-notes.md)
+- [Скасувати навігацію](../navigation/setup/route-navigation.md)
+- [Зупинити завантаження та оновлення мап](../start-with/download-maps.md)
+- [Зупинити запис поїздки](../plugins/trip-recording.md#new-track-recording)
+- [Зупинити запис аудіо/відеонотатки](../plugins/audio-video-notes.md)
 
 </TabItem>
 
@@ -475,7 +475,7 @@ OsmAnd працює на даних [OpenStreetMap](https://www.openstreetmap.or
 
 <InfoAndroidOnly/>
 
-[Application shortcuts](https://support.google.com/android/answer/9450271) доступні для іконки OsmAnd. Просто довго торкніться іконки OsmAnd на екрані вашого пристрою, щоб відкрити меню ярликів застосунку. Тут ви можете коротким натисканням вибрати наступні дії: *Navigate to Home*, *Navigate to Work*, *Start Recording*, *Search*, *My places*, *Navigate to*. Довгий дотик до дії дозволяє додати нову іконку дії на екран вашого пристрою.
+[Ярлики застосунку](https://support.google.com/android/answer/9450271) доступні для іконки OsmAnd. Просто довго торкніться іконки OsmAnd на екрані вашого пристрою, щоб відкрити меню ярликів застосунку. Тут ви можете коротким натисканням вибрати такі дії: *Маршрут "Додому"*, *Маршрут до "Роботи"*, *Почати запис*, *Пошук*, *Мої місця*, *Маршрут до…*. Довгий дотик до дії дозволяє додати нову іконку дії на екран вашого пристрою.
 
 Торкніться іконки дії, щоб негайно запустити застосунок з вибраною дією.
 
@@ -664,7 +664,7 @@ OsmAnd працює на даних [OpenStreetMap](https://www.openstreetmap.or
 
 ## Конфіденційність {#privacy}
 
-Це застосунок з [відкритим вихідним кодом](https://github.com/osmandapp/osmand), без реклами та трекерів, орієнтований на конфіденційність. Для збереження максимальної конфіденційності OsmAnd в першу чергу пропонує офлайн-мапи, тому жодна взаємодія або геоінформація не витікає з вашого пристрою. Ми дуже уважно ставимося до того, які дані збираються і які дані передаються мережею, ви можете прочитати більше в нашій [Політиці конфіденційності](https://osmand.net/help-online/privacy-policy).  
+Це застосунок з [відкритим вихідним кодом](https://github.com/osmandapp/osmand), без реклами та трекерів, орієнтований на конфіденційність. Для збереження максимальної конфіденційності OsmAnd насамперед пропонує офлайн-мапи, тому жодна взаємодія або геоінформація не витікає з вашого пристрою. Ми дуже уважно ставимося до того, які дані збираються і які дані передаються мережею, ви можете прочитати більше в нашій [Політиці конфіденційності](https://osmand.net/help-online/privacy-policy).  
 
 
 ## Дозволи {#permissions}

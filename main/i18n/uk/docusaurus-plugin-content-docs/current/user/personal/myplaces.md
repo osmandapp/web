@@ -1,5 +1,5 @@
 ---
-source-hash: 941d8e8096800d75da224d6bdd577697326daf17319375cb9b22749166c80554
+source-hash: d133c22a33fd4d63a08daa811ecf1bf62fb966db490fca41322c51c064862c8f
 sidebar_position: 6
 title:  Мої місця
 ---
@@ -16,7 +16,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Огляд {#overview}
 
-**Мої місця** — це центральний вузол у застосунку OsmAnd для керування та налаштування всіх особистих даних. Ви можете використовувати цей розділ для впорядкування [Улюблених точок](#favorites), позначених як важливі або часто відвідувані. Вкладка [Треки](#tracks) дозволяє переглядати, імпортувати, записувати та створювати файли GPX, що допомагає вести детальну історію ваших маршрутів і подорожей. Ви також можете керувати своїми [редагуваннями OpenStreetMap](#openstreetmap-edits), що полегшує внесення змін до мапи та її оновлення. Плагін [Аудіо / Відео нотатки](#audiovideo-notes) та віджети дозволяють користувачам Android створювати та зберігати мультимедійні нотатки, пов'язані з певними місцями, додаючи контекст до своїх подорожей. На iOS «Мої місця» також надають доступ до збережених [Дорожніх путівників](#travel-guides), що дозволяє впорядковувати та швидко відкривати збережений туристичний контент.
+**Мої місця** — це центральний вузол у застосунку OsmAnd для керування та налаштування всіх особистих даних. Ви можете використовувати цей розділ для впорядкування [Улюблених точок](#favorites), позначених як важливі або часто відвідувані. Вкладка [Треки](#tracks) дозволяє переглядати, імпортувати, записувати та створювати файли GPX, що допомагає вести детальну історію ваших маршрутів і подорожей. Ви також можете керувати своїми [редагуваннями OpenStreetMap](#openstreetmap-edits), що полегшує внесення змін до мапи та її оновлення. На Android вкладка [Медіа](#media) збирає всі ваші фото, відео та аудіонотатки в одному місці, зокрема медіафайли, записані на мапі, та файли, прикріплені до улюблених. На iOS «Мої місця» також надають доступ до збережених [Дорожніх путівників](#travel-guides), що дозволяє впорядковувати та швидко відкривати збережений туристичний контент.
 
 ## Меню Мої місця {#my-places-menu}
 
@@ -26,7 +26,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_my_places"/>*  
 
-![Мої місця Android](@site/static/img/personal/my_places_android_new.png) ![Меню Моїх місць Android](@site/static/img/personal/my_places_menu_android_new.png)
+![Мої місця Android](@site/static/img/personal/my_places_android_new.png) ![Меню Моїх місць Android](@site/static/img/personal/my_places_menu_android_new.webp)
 
 </TabItem>
 
@@ -52,7 +52,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,favorites_item"/>*
 
-![Меню Улюблених Android](@site/static/img/personal/favorites_menu_android.png)
+![Меню Улюблених Android](@site/static/img/personal/favorites_menu_android.webp)
 
 </TabItem>
 
@@ -78,7 +78,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_gpx_files"/>*
 
-![Мої місця з треками на Android](@site/static/img/personal/tracks/view_all_tracks_andr.png)
+![Мої місця з треками на Android](@site/static/img/personal/tracks/view_all_tracks_andr.webp)
 
 </TabItem>
 
@@ -104,7 +104,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,osm_edits"/>*
 
-![Поділитися](@site/static/img/plugins/osm-editing/my_places_osm.png)
+![Поділитися](@site/static/img/plugins/osm-editing/my_places_osm.webp)
 
 </TabItem>
 
@@ -122,17 +122,40 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Покрокові інструкції дивіться у статті про [плагін "Редагування OSM"](../plugins/osm-editing.md).
 
-### Аудіо/Відео нотатки {#audiovideo-notes}
+### Медіа {#media}
 
 <InfoAndroidOnly />
 
-*<Translate android="true" ids="shared_string_menu,shared_string_my_places,notes"/>*
+Перейдіть до: *<Translate android="true" ids="shared_string_menu,shared_string_my_places,shared_string_media"/>*
 
-![Плагін Аудіо/Відео нотатки, меню Моїх місць, три дії](@site/static/img/plugins/audio-video-notes/my_places_a-v_notes.png)  
+![Вкладка «Медіа» в Моїх місцях](@site/static/img/personal/my_places_media_android.webp)
 
-**Плагін "Аудіо/Відео нотатки"** дозволяє створювати мультимедійні нотатки, пов'язані з певними місцями на мапі. Ці нотатки зберігаються в **Моїх місцях** на вкладці **А/В нотатки**. Кожна нотатка також зберігається як обране в папці **media** на вкладці [Улюблені](#favorites).
+Вкладка **Медіа** показує всі фото, відео та аудіонотатки в OsmAnd: нотатки, записані на мапі за допомогою [плагіна «Медіа»](../plugins/audio-video-notes.md), файли, прикріплені до [улюблених](../personal/favorites.md#media), та медіафайли, прикріплені до шляхових точок треків, показаних на мапі.
 
-Для отримання додаткової інформації відвідайте сторінку [плагіна "Аудіо/Відео нотатки"](../plugins/audio-video-notes.md).
+**Сортування та вигляд.** За допомогою кнопок над списком можна змінити спосіб відображення медіафайлів:
+
+- **Сортування** — <Translate android="true" ids="gallery_sort_nearest"/>, <Translate android="true" ids="gallery_sort_last_modified"/>, <Translate android="true" ids="gallery_sort_name_a_z"/>, <Translate android="true" ids="gallery_sort_name_z_a"/>, <Translate android="true" ids="gallery_sort_newest_first"/>, <Translate android="true" ids="gallery_sort_oldest_first"/>, <Translate android="true" ids="gallery_sort_size_large_small"/>, <Translate android="true" ids="gallery_sort_size_small_large"/>, <Translate android="true" ids="gallery_sort_duration_long_short"/>, <Translate android="true" ids="gallery_sort_duration_short_long"/>.
+- **<Translate android="true" ids="shared_string_grid"/>** — перемикає між списком і сіткою.
+- **<Translate android="true" ids="shared_string_group"/>** — групує медіафайли за типом: <Translate android="true" ids="shared_string_photo"/>, <Translate android="true" ids="shared_string_video"/> та <Translate android="true" ids="shared_string_audio"/>.
+
+Кожен елемент списку показує попередній перегляд, назву файлу, а також дату, розмір і тривалість. Порядок цих даних залежить від вибраного сортування. Тривалість показується лише для аудіо та відео. Якщо медіафайл прикріплено до улюбленої точки або треку, їхня назва показується в третьому рядку. Під списком відображається підсумок: кількість фото, відео та аудіонотаток і їхній загальний розмір.
+
+**Меню елемента.** Торкніться **⋮** поруч із медіафайлом, щоб відкрити його меню:
+
+- **<Translate android="true" ids="shared_string_view"/>** — відкриває медіафайл у повноекранному переглядачі. Аудіо починає відтворюватися.
+- **<Translate android="true" ids="shared_string_show_on_map"/>** — центрує мапу на місцезнаходженні медіафайлу. Доступно лише для медіафайлів із координатами.
+- **<Translate android="true" ids="shared_string_details"/>** — відкриває [подробиці](#media) медіафайлу.
+- **<Translate android="true" ids="shared_string_rename"/>** — змінює назву файлу. Для медіафайлів, записаних в OsmAnd, нова назва додається перед згенерованою частиною, тож файл зберігає дату, час і місцезнаходження, наприклад `Beach Photo_2026-10-06_13-19-50_0jfaIJpQ--.jpg`. Див. [шаблон назв файлів](../personal/favorites.md#media).
+- **<Translate android="true" ids="attach_to_favorite"/>** — відкриває список улюблених, щоб прикріпити до них медіафайл.
+- **<Translate android="true" ids="shared_string_share"/>** — відкриває системне меню поширення з файлом.
+- **<Translate android="true" ids="shared_string_delete"/>** — назавжди видаляє файл із пристрою та прибирає його з усіх улюблених, до яких він прикріплений.
+
+**Подробиці.** Екран <Translate android="true" ids="shared_string_details"/> показує попередній перегляд медіафайлу та такі розділи:
+
+- **<Translate android="true" ids="shared_string_file"/>** — назва, формат, дата й час створення, розмір, роздільна здатність (фото та відео), тривалість (аудіо та відео) і місцезнаходження у вибраному форматі координат. Торкніться значка місцезнаходження, щоб відкрити це місце на мапі.
+- **<Translate android="true" ids="shared_string_attached_to"/>** — улюблені точки, до яких прикріплено медіафайл. Торкніться **⋮** поруч з улюбленою точкою та виберіть *<Translate android="true" ids="shared_string_detach"/>*, щоб прибрати медіафайл із цієї точки, або *<Translate android="true" ids="shared_string_show"/>*, щоб відкрити контекстне меню улюбленої точки.
+
+Для отримання додаткової інформації відвідайте сторінку [плагіна «Медіа»](../plugins/audio-video-notes.md).
 
 ### Дорожні путівники (iOS) {#travel-guides}
 
@@ -149,7 +172,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - [Керування треками](../personal/tracks/manage-tracks.md#import--export-track)
 - [Улюблені](../personal/favorites.md)
 - [Редагування OpenStreetMap](../plugins/osm-editing.md)
-- [Аудіо/Відео нотатки](../plugins/audio-video-notes.md)
+- [Медіа](../plugins/audio-video-notes.md)
 - [Дорожні путівники](../plan-route/travel-guides.md)
 - [Історія пошуку](../search/search-history.md#export-and-share)
 - [Схеми палітри кольорів](../personal/color-palette-schemes.md)

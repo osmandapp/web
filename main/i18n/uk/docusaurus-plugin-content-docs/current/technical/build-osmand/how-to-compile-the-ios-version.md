@@ -26,24 +26,24 @@ sidebar_position: 6
   ```
   $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
-  # для intel
+  # for intel
   $ echo 'eval "$(/usr/local/bin/brew shellenv)"' >> ~/.zshrc
   $ eval "$(/usr/local/bin/brew shellenv)"
 
-  # для m1
+  # for m1
   $ echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zshrc
   $ eval "$(/opt/homebrew/bin/brew shellenv)"
 
   $ brew install svn
-  $ brew install cmake # протестовано на 3.25.2, 3.19, 3.11
+  $ brew install cmake # tested on 3.25.2, 3.19, 3.11
   ```
 
 6. Завантажте та встановіть Java jdk 17
   ```
-  # для intel
+  # for intel
   https://download.oracle.com/java/17/archive/jdk-17.0.11_macos-x64_bin.dmg
 
-  # для m1
+  # for m1
   https://download.oracle.com/java/17/archive/jdk-17.0.11_macos-aarch64_bin.dmg
   ```
 
@@ -89,7 +89,7 @@ org.gradle.caching=true
   ```
 
   Помилка: `Xcode not set up properly. You may need to confirm the license...`.
-  Рішення: переключіть XcodeCommandLineTools на додаток Xcode, підтвердьте ліцензію та переключіть назад.
+  Рішення: перемкніть XcodeCommandLineTools на додаток Xcode, підтвердьте ліцензію та перемкніть назад.
   ```
   $ sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
   $ sudo xcodebuild -license accept

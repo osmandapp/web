@@ -1,5 +1,5 @@
 ---
-source-hash: fb2f9a2ac137e8c0c2fc36ec770f090860ed927919d72b4d6bd7d058e53126af
+source-hash: d8607757b9ed1fd7e99738b4fa9aff485332dfc35d16f0c96331e6a43107ca4d
 sidebar_position: 3
 title:  Інформаційні віджети
 ---
@@ -510,7 +510,7 @@ OsmAnd пропонує два типи віджетів координат:
 ### Віджети запису поїздки   {#trip-recording-widgets}
 
 :::note  
-Ви можете прочитати більш детальний опис тут: **[<Translate android="true" ids="record_plugin_name"/> plugin](../plugins/trip-recording.md)**.  
+Ви можете прочитати більш детальний опис тут: **[<Translate android="true" ids="record_plugin_name"/>](../plugins/trip-recording.md)**.  
 :::  
 
 <Tabs groupId="operating-systems" queryString="current-os">
@@ -529,7 +529,7 @@ OsmAnd пропонує два типи віджетів координат:
 
 </Tabs>
 
-Віджети запису поїздки відносяться до [плагіна <Translate android="true" ids="record_plugin_name"/>](../plugins/trip-recording.md#widgets). Ви можете використовувати віджети для перегляду короткої інформації про запис треку на екрані. Наприклад, *Відстань*, *Тривалість*, *Підйом*, *Спуск*, *Макс. швидкість* та *Середній ухил*.
+Віджети запису поїздки належать до [плагіна <Translate android="true" ids="record_plugin_name"/>](../plugins/trip-recording.md#widgets). Ви можете використовувати віджети для перегляду короткої інформації про запис треку на екрані. Наприклад, *Відстань*, *Тривалість*, *Підйом*, *Спуск*, *Макс. швидкість* та *Середній ухил*.
 
 | | |
 |:------------|:------------|
@@ -561,7 +561,7 @@ OsmAnd пропонує два типи віджетів координат:
 
 </Tabs>
 
-Віджети відносяться до [плагіна Зовнішні датчики](../plugins/external-sensors.md#widgets). Ви можете використовувати їх для перегляду короткої інформації з ваших зовнішніх датчиків, таких як: **<Translate android="true" ids="map_widget_ant_heart_rate"/>, <Translate android="true" ids="map_widget_ant_bicycle_power"/>** (*лише Android*), **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>, <Translate android="true" ids="map_widget_ant_bicycle_speed"/>, <Translate android="true" ids="map_widget_ant_bicycle_dist"/>** та **<Translate android="true" ids="external_device_characteristic_temperature"/>**. Ви також можете вибрати відображення **рівня заряду батареї** підключених датчиків BLE безпосередньо у віджеті.  
+Віджети належать до [плагіна Зовнішні датчики](../plugins/external-sensors.md#widgets). Ви можете використовувати їх для перегляду короткої інформації з ваших зовнішніх датчиків, таких як: **<Translate android="true" ids="map_widget_ant_heart_rate"/>, <Translate android="true" ids="map_widget_ant_bicycle_power"/>** (*лише Android*), **<Translate android="true" ids="map_widget_ant_bicycle_cadence"/>, <Translate android="true" ids="map_widget_ant_bicycle_speed"/>, <Translate android="true" ids="map_widget_ant_bicycle_dist"/>** та **<Translate android="true" ids="external_device_characteristic_temperature"/>**. Ви також можете вибрати відображення **рівня заряду батареї** підключених датчиків BLE безпосередньо у віджеті.  
 
 - Щоб додати віджет — [увімкніть](../plugins/index.md#enable--disable) плагін Зовнішні датчики OsmAnd.
 
@@ -709,12 +709,12 @@ OsmAnd пропонує два типи віджетів координат:
 <InfoAndroidOnly />
 
 :::note
-Щоб додати віджети аудіо/відео нотаток на екран карти, увімкніть плагін OsmAnd [Аудіо/відео нотатки](../plugins/audio-video-notes.md).
+Щоб додати віджети аудіо/відео нотаток на екран карти, увімкніть [плагін «Медіа»](../plugins/audio-video-notes.md) в OsmAnd.
 :::
 
 ![Віджет аудіо-відео нотаток](@site/static/img/plugins/audio-video-notes/audio_video_notes_widget.png)  
 
-Це віджети плагіна Аудіо/відео нотатки, які надають швидкий доступ до початку/зупинки запису аудіо, відео або фото нотаток.  
+Це віджети плагіна «Медіа», які надають швидкий доступ до початку/зупинки запису аудіо, відео або фото нотаток.  
 
 Ви можете налаштувати, яка дія буде обрана за замовчуванням:
 
@@ -740,7 +740,7 @@ OsmAnd пропонує два типи віджетів координат:
 
 Для роботи плагіна та віджета необхідно встановити [OsmAnd Online GPS Tracker](https://play.google.com/store/apps/details?id=net.osmand.telegram) з Google Play або інших джерел.  
 
-Цей віджет плагіна OsmAnd Tracker використовується для швидкого доступу до програми OsmAnd Tracker та обміну інформацією про ваше місцезнаходження з іншими користувачами. Програма надсилає повідомлення *Live Location* до вибраних чатів протягом певного часу, відображає список контактів та груп, а також перевіряє чати на наявність повідомлень з вашим місцезнаходженням, які потім відображаються на карті в OsmAnd.  
+Цей віджет плагіна OsmAnd Tracker використовується для швидкого доступу до програми OsmAnd Tracker та обміну інформацією про ваше місцезнаходження з іншими користувачами. Програма надсилає повідомлення *«Місцезнаходження наживо»* до вибраних чатів протягом певного часу, відображає список контактів та груп, а також перевіряє чати на наявність повідомлень з вашим місцезнаходженням, які потім відображаються на карті в OsmAnd.  
 
 ![Віджет трекера](@site/static/img/plugins/online-tracker/tracker_widget.png)
 
@@ -846,7 +846,7 @@ OsmAnd пропонує два типи віджетів координат:
 ## Пов'язані статті {#related-articles}
 
 - [Налаштувати екран](./configure-screen.md)
-- [Кнопки на мапі](./map-buttons.md)
+- [Кнопки на карті](./map-buttons.md)
 - [Віджети навігації](./nav-widgets.md)
 - [Радіусна лінійка та Лінійка](./radius-ruler.md)
 - [Віджети маркерів](./markers.md)

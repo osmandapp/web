@@ -1,5 +1,5 @@
 ---
-source-hash: 102625ca59014cb37545a3a7e0be7539528028775078539293c203501c086777
+source-hash: 666449e55419ebaaf22ee92521908db155444d52bc82df7f16b7a9ef0dc0b623
 sidebar_position: 18
 title:  Плагіни
 ---
@@ -36,7 +36,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,plugin_settings"/> →  &#65049; → Увімкнути*
 
-![Enable plugins Android](@site/static/img/settings/plugins_enable_android.png) ![Plugin example Android](@site/static/img/settings/plugin_example_android.png)
+![Увімкнення плагінів Android](@site/static/img/settings/plugins_enable_android.webp) ![Приклад плагіна Android](@site/static/img/settings/plugin_example_android.png)
 
 </TabItem>
 
@@ -44,7 +44,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group"/> → &#10003;*
 
-![Enable plugins iOS](@site/static/img/settings/plugins_enable_ios.png) ![Plugin example iOS](@site/static/img/settings/plugin_example_ios.png)
+![Увімкнення плагінів iOS](@site/static/img/settings/plugins_enable_ios.png) ![Приклад плагіна iOS](@site/static/img/settings/plugin_example_ios.png)
 
 </TabItem>
 
@@ -78,10 +78,11 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | [Погода](../plugins/weather.md) | [Шар карти](../plugins/weather.md#display-weather-on-the-map), [Віджет](../plugins/weather#weather-widgets), [Екран](../plugins/weather.md#weather-forecast-screen) |
 | [Вигляд морської карти](#nautical-map-view) | [Стиль карти](../plugins/nautical-charts.md#nautical-map-style), [Профіль](../plugins/nautical-charts.md#nautical-profile)  |
 | [Вигляд лижної карти](#ski-map-view) | [Стиль карти](../plugins/ski-maps.md#set-winter-and-ski-map-style), [Профіль](../plugins/ski-maps.md#skiing-profile) |
-|[Аудіо/відео нотатки](#audiovideo-notes) 🤖  | [Шар карти](../plugins/audio-video-notes.md#show-all-on-the-map), [Контекстне меню](../plugins/audio-video-notes.md#create-a-single-note), [Віджет](../plugins/audio-video-notes.md#recording-widget) |
+|[Медіа](#media) 🤖  | [Шар карти](../plugins/audio-video-notes.md#show-all-on-the-map), [Контекстне меню](../plugins/audio-video-notes.md#create-a-single-note), [Віджет](../plugins/audio-video-notes.md#recording-widget) |
 |[Місце паркування](#parking-position) | [Контекстне меню](../plugins/parking.md#set-a-spot), [Віджет](../plugins/parking.md#parking-widget) |
 |[Редагування OpenStreetMap](#openstreetmap-editing)| [Шар карти](../plugins/osm-editing.md#authorization) |
 |[Mapillary](#mapillary) | [Шар карти](../plugins/mapillary.md#map-layer), [Контекстне меню](../plugins/mapillary.md#map-context-menu) , [Віджет](../plugins/mapillary.md#mapillary-widget)|
+|[Panoramax](#panoramax) 🤖  | [Шар карти](../plugins/panoramax.md#map-layer) |
 |[Зовнішні датчики](#external-sensors) | [Віджет](../plugins/external-sensors.md#widgets) |
 |[Показники автомобіля](#vehicle-metrics)  | [Користувацькі налаштування](../plugins/vehicle-metrics#scanner-settings), [Віджет](../plugins/vehicle-metrics#widgets) |
 |[Астрономія](#astronomy)  | [Екран](../plugins/astronomy.md#star-map-screen), [Контекстне меню](../plugins/astronomy.md#context-menu) |
@@ -106,19 +107,19 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Settings plugin Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Settings plugin Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.png)
+![Налаштування плагіна Android 1](@site/static/img/plugins/development/access_plugin_settings_andr_2.png) ![Налаштування плагіна Android 2](@site/static/img/plugins/development/access_plugin_settings_andr_1.webp)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Settings plugin iOS 1](@site/static/img/plugins/development/access_plugin_settings_ios_2.png) ![Settings plugin iOS 2](@site/static/img/plugins/development/access_plugin_settings_ios_1.png)
+![Налаштування плагіна iOS 1](@site/static/img/plugins/development/access_plugin_settings_ios_2.png) ![Налаштування плагіна iOS 2](@site/static/img/plugins/development/access_plugin_settings_ios_1.png)
 
 </TabItem>
 
 </Tabs>
 
-Наступні плагіни надають власні налаштування:
+Такі плагіни надають власні налаштування:
 
 🤖 *- тільки для Android версії OsmAnd.*
 
@@ -126,7 +127,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 |:------------|:-------|
 | [Запис поїздки](#trip-recording) | Налаштуйте [режими роботи](../plugins/trip-recording.md#required-setup-parameters) запису поїздки |
 | [Погода](#weather) | Налаштуйте одиниці вимірювання для відображення погодних явищ |
-|[Аудіо/відео нотатки](#audiovideo-notes) 🤖  | Вибір [формату відео, тривалості зберігання тощо](../plugins/audio-video-notes.md#plugin-settings) |
+|[Медіа](#media) 🤖  | Вибір [формату відео, тривалості зберігання тощо](../plugins/audio-video-notes.md#plugin-settings) |
 |[Редагування OpenStreetMap](#openstreetmap-editing)| Вкажіть [логін](../plugins/osm-editing.md#settings) користувача  |
 |  [Зовнішні датчики](#external-sensors) 🤖  | Підключення до зовнішнього пристрою [Налаштування](../plugins/external-sensors.md#required-setup-parameters) |
 |  [Доступність](#accessibility) 🤖  | [Налаштування](../plugins/accessibility.md#plugin-settings) дозволяють використовувати функції [Доступності Android](https://www.android.com/accessibility/) всередині OsmAnd. |
@@ -170,9 +171,9 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Вигляд лижної карти показує зимові кольори та траси для гірських або бігових лиж, а також канатні дороги, крісельні підйомники, об'єкти та послуги поблизу, що корисно для навігації в таких місцях, як зони відпочинку, гірськолижні курорти та парки.
 
-### [Аудіо/відео нотатки](./audio-video-notes.md) {#audiovideo-notes}
+### [Медіа](./audio-video-notes.md) {#media}
 
-Створюйте аудіо/відео нотатки для подальшого використання, наприклад, щоб запам'ятати подію, сцену або взаємодію. Створені аудіо/відео нотатки доступні з *Моїх місць*, а також на карті як окремий шар створених користувачем історій та думок, прив'язаних до геолокації. Тільки для Android.  
+Створюйте аудіо-, відео- та фотонотатки для подальшого використання, наприклад, щоб запам'ятати подію, сцену або взаємодію. Створені нотатки доступні на [вкладці «Медіа»](../personal/myplaces.md#media) в *Моїх місцях*, а також на карті як окремий шар створених користувачем історій та думок, прив'язаних до геолокації. Тільки для Android.  
 
 ### [Місце паркування](./parking.md) {#parking-position}
 
@@ -185,6 +186,10 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ### [Mapillary](./mapillary.md) {#mapillary}
 
 Переглядайте панорами вулиць ваших маршрутів або цікавих місць, надані [Mapillary](https://www.mapillary.com/) (потрібне підключення до Інтернету).  
+
+### [Panoramax](./panoramax.md) {#panoramax}
+
+Досліджуйте фотографії на рівні вулиць із [Panoramax](https://panoramax.xyz/), федеративної платформи зображень із відкритою ліцензією, і дивіться, де фотографії вже зроблені (потрібне підключення до Інтернету).  
 
 ### [Зовнішні датчики](./external-sensors.md) {#external-sensors}
 
@@ -216,7 +221,7 @@ OsmAnd Tracker допомагає вам бачити, де знаходятьс
 
 ## [Створення власного плагіна](./custom.md) {#create-a-custom-plugin}
 
-Ви можете створити власний плагін, дотримуючись статті *Custom Package*.
+Ви можете створити власний плагін, дотримуючись статті *Користувацький пакет*.
 
 
 _______

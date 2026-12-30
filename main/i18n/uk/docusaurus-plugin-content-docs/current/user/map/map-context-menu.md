@@ -1,5 +1,5 @@
 ---
-source-hash: def504c8061e9412da05582355a82eb94bcb15a44582cc2f7cbebb675a15b6d2
+source-hash: a6cd3dbcbd312d43d13d99d876349a26864ac70f12cc789f0364cfba67d67459
 sidebar_position: 3
 title: Контекстне меню карти
 ---
@@ -89,7 +89,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>
 
-Дотик до [GPX-треку](../map/tracks/index.md) на карті відкриває [контекстне меню треку](../map/tracks/track-context-menu.md), де ви можете отримати доступ до додаткових опцій, пов’язаних з треком. Якщо вибране місце містить кілька об’єктів карти, OsmAnd може спочатку показати список **What's here**, дозволяючи вибрати потрібний об’єкт. Для GPX-треків у цьому списку відображається зведена інформація, така як відстань, тривалість, кількість шляхових точок та папка, де зберігається трек.
+Дотик до [GPX-треку](../map/tracks/index.md) на карті відкриває [контекстне меню треку](../map/tracks/track-context-menu.md), де ви можете отримати доступ до додаткових опцій, пов’язаних з треком. Якщо вибране місце містить кілька об’єктів карти, OsmAnd може спочатку показати список **Що тут у нас**, дозволяючи вибрати потрібний об’єкт. Для GPX-треків у цьому списку відображається зведена інформація, така як відстань, тривалість, кількість шляхових точок та папка, де зберігається трек.
 
 
 ### Маршрути, гірськолижні схили та стежки {#routes-and-trails}
@@ -152,7 +152,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 - [Вебсайт](https://wiki.openstreetmap.org/wiki/Key:website)
 - [Номер телефону](https://wiki.openstreetmap.org/wiki/Key:contact) — номери з [кодом країни](https://wiki.openstreetmap.org/wiki/Key:phone) розбиваються на групи цифр для зручності читання, наприклад, `+33 6 12 34 56 78`. Коли ви телефонуєте на номер або копіюєте його, OsmAnd використовує значення, збережене в [OpenStreetMap](https://www.openstreetmap.org/).
-- [Години роботи](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — відображаються мовою застосунку, зокрема дні тижня, місяці, державні та шкільні канікули. Дні, коли заклад не працює, позначаються як *зачинено*. Якщо в OpenStreetMap є дата, коли години роботи востаннє перевіряли ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), торкніться рядка, щоб розгорнути його. *<Translate android="true" ids="poi_check_date"/>* відображається під годинами у короткому форматі дати мови застосунку.
+- [Години роботи](https://wiki.openstreetmap.org/wiki/Key:opening_hours) — відображаються мовою застосунку, зокрема дні тижня, місяці, державні та шкільні канікули. Дні, коли заклад не працює, позначаються як *зачинено*. Якщо в OpenStreetMap є дата, коли години роботи востаннє перевіряли ([check_date:opening_hours](https://wiki.openstreetmap.org/wiki/Key:check_date)), торкніться рядка, щоб розгорнути його. *<Translate android="true" ids="poi_check_date"/>* відображається під годинами у короткому форматі дати мови застосунку (Android) або регіональних налаштувань пристрою (iOS).
 - **<Translate android="true" ids="poi_xmas_opening_hours"/>** — години роботи різдвяного заходу, як-от різдвяного ярмарку, з періодом заходу в наступному рядку. Якщо години не вдається розпізнати повністю, вони показуються так, як збережені в OpenStreetMap. Ці години не впливають на статус «відчинено» чи «зачинено» закладу.
 - [<Translate android="true" ids="poi_check_date"/>](https://wiki.openstreetmap.org/wiki/Key:check_date) — дата, коли дані об’єкта востаннє перевіряли в OpenStreetMap.
 - [Плата](https://wiki.openstreetmap.org/wiki/Key:fee)
@@ -185,7 +185,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Ця частина містить частину опису зі [статті Wikipedia](../plugins/wikipedia.md#wikipedia-article), опису [Улюбленого](../personal/favorites.md) або Шляхової точки. Торкнувшись, ви можете відкрити повний опис.
 
-Якщо вибране місце має статтю Wikipedia, у цьому розділі відображається короткий попередній перегляд. Коли повна стаття недоступна в офлайн-режимі, з’являється кнопка *Читати на Wikipedia*. Торкання її відкриває діалог з опціями залежно від доступу користувача: користувачі з купленим планом можуть завантажити регіональні дані Wikipedia або відкрити статтю в браузері, тоді як безкоштовні користувачі можуть відкрити статтю онлайн або перейти на екран, що пропонує офлайн-доступ.
+Якщо вибране місце має статтю Wikipedia, у цьому розділі відображається короткий попередній перегляд. Коли повна стаття недоступна в офлайн-режимі, з’являється кнопка *Читати на Wikipedia*. Торкання її відкриває діалог з опціями залежно від доступу користувача: користувачі з купленим планом можуть завантажити регіональні дані Wikipedia або відкрити статтю в браузері, тоді як безкоштовні користувачі можуть відкрити статтю онлайн або перейти на екран, що пропонує офлайн-доступ. На Android, якщо місце також має власний опис в OpenStreetMap, він відображається під статтею Wikipedia. Короткий опис показується повністю, а кнопка *<Translate android="true" ids="context_menu_read_full"/>* з’являється лише тоді, коли текст не вміщується. Довго торкніться опису, щоб скопіювати його текст.
 
 
 ### Альтернативні назви {#alternative-names}
@@ -406,7 +406,7 @@ OsmAnd відображає **додаткові назви POI** у *конте
 
 </Tabs>
 
-Коли ви торкаєтеся популярного місця на карті, розділ **Онлайн-фотографії** в *контекстному меню POI* відображає попередній перегляд зображень, отриманих з [Wikipedia](https://www.wikipedia.org/) та [Wikimedia Commons](https://www.wikimedia.org/). Якщо до POI в OpenStreetMap прив’язано зображення [Mapillary](../plugins/mapillary.md) (тег `mapillary`), воно показується першим у розділі **Онлайн-фотографії**. Плагін Mapillary вмикати не потрібно.
+Коли ви торкаєтеся популярного місця на карті, розділ **Онлайн-фотографії** в *контекстному меню POI* відображає попередній перегляд зображень, отриманих з [Wikipedia](https://www.wikipedia.org/) та [Wikimedia Commons](https://www.wikimedia.org/). Якщо до POI в OpenStreetMap прив’язано зображення [Mapillary](../plugins/mapillary.md) (тег `mapillary`), воно показується першим у розділі **Онлайн-фотографії**. Плагін Mapillary вмикати не потрібно. На Android далі, перед фотографіями з Wikimedia, йдуть фотографії, прив’язані тегом [`panoramax`](https://wiki.openstreetmap.org/wiki/Key:panoramax). [Плагін Panoramax](../plugins/panoramax.md) вмикати також не потрібно.
 
 Дотик до фотографії відкриває перегляд **Галереї**, де ви можете:
 
@@ -447,6 +447,10 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 - Торкнутися кнопки **Додати фотографії**, щоб додати власні фотографії на платформу Mapillary.
 
 > *Дізнайтеся більше про те, як активувати та використовувати цю функцію, у [посібнику з плагіна Mapillary](../plugins/mapillary.md).*
+
+На Android також можна переглядати зображення на рівні вулиць із [Panoramax](https://panoramax.xyz/), фотоплатформи з відкритою ліцензією. Її фотопослідовності з’являються на карті окремим шаром, а після торкання точки фотографії знімок відкривається над картою.
+
+> *Дізнайтеся більше в [посібнику з плагіна Panoramax](../plugins/panoramax.md).*
 
 
 ### * Аудіо/відео нотатка {#-audiovideo-note}
@@ -891,16 +895,16 @@ OsmAnd підтримує інтеграцію з [Mapillary](https://www.mapill
 <InfoAndroidOnly />
 
 :::note
-Щоб записувати аудіо/відео нотатки, увімкніть [**плагін "Аудіо/відео нотатки"**](../plugins/audio-video-notes.md).
+Щоб записувати аудіо/відео нотатки, увімкніть [**плагін «Медіа»**](../plugins/audio-video-notes.md).
 :::
 
 ![Дія: аудіо/відео Android](@site/static/img/map/action_av_note_android.png)
 
 Записує або робить медіа-нотатку у вибраній точці на карті.
 
-- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - робить [аудіонотатку](../map/point-layers-on-map.md#-audio--video-points-android) у вибраній точці (створює нову точку на шарі з іконкою аудіо).
-- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - робить [відеонотатку](../map/point-layers-on-map.md#-audio--video-points-android) у вибраній точці (створює нову точку на шарі з іконкою відео).
-- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - робить [фототочку](../map/point-layers-on-map.md#-audio--video-points-android) на карті.
+- &nbsp;<Translate android="true" ids="recording_context_menu_arecord"/> - робить [аудіонотатку](../map/point-layers-on-map.md#-media-points-android) у вибраній точці (створює нову точку на шарі з іконкою аудіо).
+- &nbsp;<Translate android="true" ids="recording_context_menu_vrecord"/> - робить [відеонотатку](../map/point-layers-on-map.md#-media-points-android) у вибраній точці (створює нову точку на шарі з іконкою відео).
+- &nbsp;<Translate android="true" ids="recording_context_menu_precord"/> - робить [фототочку](../map/point-layers-on-map.md#-media-points-android) на карті.
 
 
 ## Налаштувати {#customize}

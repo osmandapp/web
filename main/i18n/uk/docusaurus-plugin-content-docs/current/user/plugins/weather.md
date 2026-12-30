@@ -29,7 +29,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Необхідні налаштування {#required-setup-parameters}
 
-Наступні налаштування *обов'язкові* для відображення погоди на карті OsmAnd:
+Такі налаштування *обов'язкові* для відображення погоди на карті OsmAnd:
 
 **1.** [Придбайте **підписку OsmAnd Pro**](../purchases/).
 

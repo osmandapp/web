@@ -33,7 +33,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 - **Android**
     - Ви можете [завантажити та відкрити файл](../navigation/setup/gpx-navigation.md) за допомогою файлового браузера або хмарного сервісу, такого як Dropbox, і вибрати OsmAnd як цільову програму.
-    - Крім того, помістіть файл у домашню папку OsmAnd: `osmand/tracks/(необов'язкова_підпапка)/ваш_файл.gpx`.
+    - Крім того, помістіть файл у домашню папку OsmAnd: `osmand/tracks/(optional_sub-folder)/your_file.gpx`.
 
 - **iOS**
     - Щоб відкрити [файл GPX в OsmAnd](../navigation/setup/gpx-navigation.md), просто завантажте його та виберіть OsmAnd як програму для його відкриття. Потім файл буде доступний для використання в програмі.
@@ -117,13 +117,13 @@ errors (e.g. if the SD card is too full).
 
 <TabItem value="android" label="Android">
 
-![Import sqlitedb Android](@site/static/img/plugins/online-maps/import-sqlitedb-android.png)
+![Імпорт sqlitedb на Android](@site/static/img/plugins/online-maps/import-sqlitedb-android.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Import sqlitedb iOS](@site/static/img/plugins/online-maps/import-sqlitedb-ios.png)
+![Імпорт sqlitedb на iOS](@site/static/img/plugins/online-maps/import-sqlitedb-ios.png)
 
 </TabItem>
 

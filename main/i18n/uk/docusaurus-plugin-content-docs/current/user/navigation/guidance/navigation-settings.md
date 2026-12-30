@@ -24,13 +24,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_overview_andr.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_overview_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation Settings iOS](@site/static/img/navigation/navigation_settings_overview_ios.png)
+![Налаштування навігації на iOS](@site/static/img/navigation/navigation_settings_overview_ios.png)
 
 </TabItem>
 
@@ -59,13 +59,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_type_offline_andr.png)   ![Navigation Settings Android](@site/static/img/navigation/navigation_settings_type_online_andr.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_type_offline_andr.png)   ![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_type_online_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation Settings iOS](@site/static/img/navigation/navigation_settings_type_ios.png)
+![Налаштування навігації на iOS](@site/static/img/navigation/navigation_settings_type_ios.png)
 
 </TabItem>
 
@@ -88,13 +88,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_route_parameters_1_andr.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_route_parameters_1_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation Settings iOS](@site/static/img/navigation/navigation_settings_route_parameters_1_ios.png)
+![Налаштування навігації на iOS](@site/static/img/navigation/navigation_settings_route_parameters_1_ios.png)
 
 </TabItem>
 
@@ -114,15 +114,15 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_route-recalculation1_andr.png)
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_route-recalculation2_andr.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_route-recalculation1_andr.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_route-recalculation2_andr.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![Navigation Settings iOS](@site/static/img/navigation/navigation_settings_route-recalculation1_ios.png)
-![Navigation Settings iOS](@site/static/img/navigation/navigation_settings_route-recalculation2_ios.png)
+![Налаштування навігації на iOS](@site/static/img/navigation/navigation_settings_route-recalculation1_ios.png)
+![Налаштування навігації на iOS](@site/static/img/navigation/navigation_settings_route-recalculation2_ios.png)
 
 </TabItem>
 
@@ -133,7 +133,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | Параметр | Опис | Примітка |
 |:------------|:---------------|:---------------|
 | *<Translate android="true" ids="route_recalculation_dist_title"/> у разі відхилення* | <Translate android="true" ids="recalculate_route_distance_promo"/> | Якщо [Голосові підказки](../guidance/voice-navigation.md#voice-settings) увімкнені, OsmAnd оголошує, що маршрут перераховується. |
-|  *Перераховувати маршрут у разі руху у зворотному напрямку*  | Ваш маршрут буде перераховано, якщо ви рухатиметеся до початкової точки.  |  Якщо це налаштування вимкнено, рух до початкової точки не вважається відхиленням від шляху (доки він слідує розрахованому маршруту).  |
+|  *Перераховувати маршрут у разі руху у зворотному напрямку*  | Ваш маршрут буде перераховано, якщо ви рухатиметеся до початкової точки.  |  Якщо це налаштування вимкнено, рух до початкової точки не вважається відхиленням від шляху (доки він відповідає розрахованому маршруту).  |
 
 
 ### Налаштування для розробників {#development-settings}
@@ -144,7 +144,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *Меню → Налаштування → профіль додатку → Налаштування навігації → Параметри маршруту → Для розробників*
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_development_1_andr.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_development_1_andr.png)
 
 </TabItem>
 
@@ -152,7 +152,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *Меню → Налаштування → профіль додатку → Налаштування навігації → Параметри маршруту → Для розробників*
 
-![Navigation Settings iOS](@site/static/img/navigation/navigation_settings_development_1_ios.png)
+![Налаштування навігації на iOS](@site/static/img/navigation/navigation_settings_development_1_ios.png)
 
 </TabItem>
 
@@ -163,7 +163,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 | Параметр | Опис |
 |:------------|:---------------|
 | *Тип маршрутизації* (*Android*) / *Алгоритм маршрутизації* (*iOS*) | <ul><li>**A*** 2-фазний (*Android*) / **A*** (*iOS*) додає додаткову фазу до алгоритму за замовчуванням для покращення якості розрахованого маршруту. Цей варіант може бути корисним для пошуку маршрутів у великих і складних дорожніх мережах, але розрахунок маршруту може зайняти більше часу.</li><li>**A* класичний** (*Android*) / **Ієрархії автомагістралей** (*iOS*) оптимізує планування маршруту, віддаючи перевагу головним дорогам та автомагістралям, мінімізуючи кількість поворотів та розв'язок на маршруті. Особливо ефективний на великих відстанях.</li><li>**HH (Ієрархії автомагістралей) x Java** (*лише для Android*) базується на реалізації ієрархічних структур даних для оптимізації пошуку шляху на карті, враховуючи обмеження часу виконання та споживання ресурсів пристрою, і реалізований на платформі Java.</li><li>**HH (Ієрархії автомагістралей) x C++** (*лише для Android*) — це алгоритм, який використовує мову програмування C++ для ефективної обробки даних дорожньої мережі та побудови оптимальних маршрутів за допомогою ієрархічних структур даних. Він оптимізований для швидкої обробки великих обсягів даних і особливо ефективний для навігації по картах з великою кількістю дорожніх мереж.</li></ul> |  
-| *Апроксимація GPX* (*лише для Android*)  | <ul><li>Апроксимація GPX **на основі маршрутизації** на **C++ та Java** використовує дані маршруту для апроксимації GPS-треків існуючими дорожніми маршрутами, що покращує точність треку та зменшує його розмір.</li><li>Апроксимація GPX **на основі геометрії** на **C++ та Java** працює на основі геометричних принципів для швидкої та точної апроксимації GPS-треків, що дозволяє ефективно обробляти великі обсяги даних.</li></ul> |
+| *Апроксимація GPX* (*лише для Android*)  | <ul><li>Апроксимація GPX **на основі маршрутизації** на **C++ та Java** використовує дані маршруту для апроксимації GPS-треків наявними дорожніми маршрутами, що покращує точність треку та зменшує його розмір.</li><li>Апроксимація GPX **на основі геометрії** на **C++ та Java** працює на основі геометричних принципів для швидкої та точної апроксимації GPS-треків, що дозволяє ефективно обробляти великі обсяги даних.</li></ul> |
 | *Автоматичне масштабування* | <ul><li>**Дискретне** дозволяє масштабувати карту до певного рівня деталізації, що вимірюється кількома дискретними кроками.</li><li>**Плавне** забезпечує поступову зміну масштабу карти з плавними анімаційними ефектами без ривків та стрибків.</li></ul> |
 | *<Translate android="true" ids="use_live_routing"/>* (*лише для Android*)  | Використовуйте [Live-оновлення](../../personal/maps-resources.md#live-updates) під час маршрутизації. Зверніть увагу, що ми рекомендуємо використовувати цю опцію лише для тестування.  |
 
@@ -185,7 +185,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,voice_announces"/>*
 - *<Translate android="true" ids="shared_string_menu,shared_string_navigation,shared_string_settings,shared_string_sound,shared_string_settings"/>*
 
-![Voice Navigation settings Android](@site/static/img/navigation/voice/voice_promt_android.png)
+![Налаштування голосової навігації на Android](@site/static/img/navigation/voice/voice_promt_android.png)
 
 </TabItem>
 
@@ -194,7 +194,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 - *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,voice_announces"/>*
 - *кнопка <Translate ios="true" ids="routing_settings"/>* *(або <Translate ios="true" ids="shared_string_menu,shared_string_navigation"/>) → Виберіть профіль → <Translate ios="true" ids="shared_string_settings,routing_settings_2,voice_announces"/>*
 
-![Voice Navigation settings iOS](@site/static/img/navigation/voice/voice_promt-settings-ios.png)
+![Налаштування голосової навігації на iOS](@site/static/img/navigation/voice/voice_promt-settings-ios.png)
 
 </TabItem>
 
@@ -227,7 +227,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
-![Navigation Settings](@site/static/img/navigation/navigation_settings_screen-alerts_new_andr.png)
+![Налаштування навігації](@site/static/img/navigation/navigation_settings_screen-alerts_new_andr.png)
 
 </TabItem>
 
@@ -235,7 +235,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
-![Navigation Settings](@site/static/img/navigation/navigation_settings_screen-alerts_new_ios.png)
+![Налаштування навігації](@site/static/img/navigation/navigation_settings_screen-alerts_new_ios.png)
 
 </TabItem>
 
@@ -279,7 +279,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 </Tabs>
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_map-during-1_andr.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_map-during-1_andr.png)
 
 **Карта використовується під час навігації** для визначення вашого місцезнаходження, планування маршруту та орієнтування на місцевості. Під час навігації ви можете переглядати карту з *автоматичним центруванням*, переміщати її та *збільшувати та зменшувати масштаб*, щоб побачити потрібну область. Карта також може відображати маркери, що вказують на цікаві місця, маршрути, погодні умови, дорожні знаки та інші об'єкти, які допоможуть вам орієнтуватися. Карта може оновлюватися в *реальному часі* та відображати *актуальну інформацію*, яка може вплинути на планування маршруту.
 
@@ -293,7 +293,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="profile_type_user_string,shared_string_settings,configure_profile,routing_settings_2,customize_route_line"/>*  
 
-![Navigation Settings](@site/static/img/navigation/navigation_settings_route-line_andr.png)
+![Налаштування навігації](@site/static/img/navigation/navigation_settings_route-line_andr.png)
 
 </TabItem>
 
@@ -301,7 +301,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2,customize_route_line"/>*
 
-![Navigation Settings](@site/static/img/navigation/navigation_settings_route-line_ios.png)
+![Налаштування навігації](@site/static/img/navigation/navigation_settings_route-line_ios.png)
 
 </TabItem>
 
@@ -318,7 +318,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2"/>*  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_1_andr.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_1_andr.png)
 
 </TabItem>
 
@@ -326,7 +326,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>*  
 
-![Navigation Settings Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_ios.png)
+![Налаштування навігації на Android](@site/static/img/navigation/navigation_settings_vehicle-parameters_ios.png)
 
 </TabItem>
 
@@ -343,7 +343,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate android="true" ids="shared_string_menu,configure_profile,routing_settings_2,detailed_track_guidance"/>*
 
-![Attach to the roads 1](@site/static/img/navigation/gpx/detailed_track_guidance_1_andr.png)    ![Navigation Settings Android](@site/static/img/navigation/gpx/detailed_track_guidance_2_andr.png)
+![Прикріпити до доріг 1](@site/static/img/navigation/gpx/detailed_track_guidance_1_andr.png)    ![Налаштування навігації на Android](@site/static/img/navigation/gpx/detailed_track_guidance_2_andr.png)
 
 </TabItem>
 
@@ -351,13 +351,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 Перейдіть до: *<Translate ios="true" ids="shared_string_menu,shared_string_settings,application_profiles,routing_settings_2"/>* → *Детальні вказівки по треку*
 
-![Navigation Settings](@site/static/img/navigation/detailed_track_guidance_1_ios.png)   ![Navigation Settings](@site/static/img/navigation/detailed_track_guidance_2_ios.png)
+![Налаштування навігації](@site/static/img/navigation/detailed_track_guidance_1_ios.png)   ![Налаштування навігації](@site/static/img/navigation/detailed_track_guidance_2_ios.png)
 
 </TabItem>
 
 </Tabs>
 
-Функція **Детальні вказівки по треку** підвищує точність навігації по маршруту при використанні **маршрутів на основі треків**. Коли ви обираєте трек як пункт призначення, ви можете увімкнути налаштування [Прив'язати до доріг](../setup/gpx-navigation.md#attach-to-the-roads) з меню [Слідувати треком](../setup/gpx-navigation.md#follow-track-options). Це гарантує, що трек буде вирівняно з існуючими дорогами, тому навігація надаватиме точні інструкції на кільцевих розв'язках, поворотах, надаватиме обмеження швидкості, смуги для повороту та назви вулиць.
+Функція **Детальні вказівки по треку** підвищує точність навігації по маршруту при використанні **маршрутів на основі треків**. Коли ви обираєте трек як пункт призначення, ви можете увімкнути налаштування [Прив'язати до доріг](../setup/gpx-navigation.md#attach-to-the-roads) з меню [Навігація за треком](../setup/gpx-navigation.md#follow-track-options). Це гарантує, що трек буде вирівняно з наявними дорогами, тому навігація надаватиме точні інструкції на кільцевих розв'язках, поворотах, надаватиме обмеження швидкості, смуги для повороту та назви вулиць.
 
 Існує два варіанти використання *Детальних вказівок по треку*:
 

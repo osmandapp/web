@@ -1,6 +1,6 @@
 ---
-source-hash: 38151318e8ffca078fdb264a4c0b0efa447c86b08d4a27dad17b80dd745bed3e
-sidebar_position: 7
+source-hash: c1e40198b8d078b7e3678c0105a5dc91442a1ca2f47b65d03facbd7ca77df64a
+sidebar_position: 6
 title:  Mapillary
 ---
 
@@ -23,7 +23,7 @@ import InfoIncompleteArticle from '@site/src/components/_infoIncompleteArticle.m
 
 ## Необхідні параметри налаштування {#required-setup-parameters}
 
-Щоб відобразити зображення на рівні вулиць на мапі OsmAnd, вам потрібно зробити наступні налаштування:
+Щоб відобразити зображення на рівні вулиць на мапі OsmAnd, вам потрібно зробити такі налаштування:
 
 1. Увімкніть [плагін Mapillary](../plugins/#enable--disable) у розділі *Плагіни* *Головного меню*.
 2. Відобразіть [Зображення на рівні вулиць](#enable-layer) на мапі для потрібного профілю в меню Налаштувати мапу.

@@ -30,13 +30,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 <TabItem value="android" label="Android">
 
-![OBD settings](@site/static/img/plugins/obd/obd_overview_2.png)
+![Налаштування OBD](@site/static/img/plugins/obd/obd_overview_2.png)
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">
 
-![OBD settings](@site/static/img/plugins/obd/obd_overview_ios.png)
+![Налаштування OBD](@site/static/img/plugins/obd/obd_overview_ios.png)
 
 </TabItem>
 
@@ -65,7 +65,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 |  |  |
 |--|--|
-|![OBD connection](@site/static/img/plugins/obd/obd_connect.png)|![OBD connection](@site/static/img/plugins/obd/obd_connect_2.png)|
+|![Підключення OBD](@site/static/img/plugins/obd/obd_connect.png)|![Підключення OBD](@site/static/img/plugins/obd/obd_connect_2.png)|
 
 </TabItem>
 
@@ -73,7 +73,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 |  |  |
 |--|--|
-|![OBD connection](@site/static/img/plugins/obd/obd_connect_ios.png)|![OBD connection](@site/static/img/plugins/obd/obd_connect_ios_2.png)|
+|![Підключення OBD](@site/static/img/plugins/obd/obd_connect_ios.png)|![Підключення OBD](@site/static/img/plugins/obd/obd_connect_ios_2.png)|
 
 </TabItem>
 
@@ -97,7 +97,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 |  |  |
 |--|--|
-|![OBD settings](@site/static/img/plugins/obd/obd_settings.png)|![OBD settings](@site/static/img/plugins/obd/obd_settings_1.png)|
+|![Налаштування OBD](@site/static/img/plugins/obd/obd_settings.png)|![Налаштування OBD](@site/static/img/plugins/obd/obd_settings_1.png)|
 
 
 </TabItem>
@@ -108,13 +108,13 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 |  |  |
 |--|--|
-|![OBD settings](@site/static/img/plugins/obd/obd_settings_ios.png)|![OBD settings](@site/static/img/plugins/obd/obd_settings_ios_1.png)|
+|![Налаштування OBD](@site/static/img/plugins/obd/obd_settings_ios.png)|![Налаштування OBD](@site/static/img/plugins/obd/obd_settings_ios_1.png)|
 
 </TabItem>
 
 </Tabs>
 
-- **Підключити / Відключити**. Встановлює або розриває з'єднання з датчиком OBD-II.
+- **Під'єднати / Від'єднати**. Встановлює або розриває з'єднання з датчиком OBD-II.
 - **Налаштування**. Відкриває екран налаштувань OBD-II, що дозволяє керувати з'єднанням та отримувати доступ до доступних параметрів автомобіля.
 - **Перейменувати**. Дозволяє призначити власну назву датчику для легшої ідентифікації.
 - **Забути**. Видаляє раніше спарений датчик OBD-II зі списку, що вимагає повторного створення пари, якщо це знадобиться пізніше.
@@ -165,7 +165,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 | | |
 |--|--|
-|![OBD recording](@site/static/img/plugins/obd/obd_recording.png)| ![OBD recording](@site/static/img/plugins/obd/obd_recording_1.png)|
+|![Запис даних OBD](@site/static/img/plugins/obd/obd_recording.png)| ![Запис даних OBD](@site/static/img/plugins/obd/obd_recording_1.png)|
 
 
 </TabItem>
@@ -176,7 +176,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 | | |
 |--|--|
-|![OBD recording](@site/static/img/plugins/obd/obd_recording_ios.png)| ![OBD recording](@site/static/img/plugins/obd/obd_recording_ios_1.png)|
+|![Запис даних OBD](@site/static/img/plugins/obd/obd_recording_ios.png)| ![Запис даних OBD](@site/static/img/plugins/obd/obd_recording_ios_1.png)|
 
 </TabItem>
 
@@ -207,7 +207,7 @@ OsmAnd застосовує власні назви тегів для показ
 
 | | |
 |--|--|
-|![OBD settings](@site/static/img/plugins/obd/obd_widget_1_new.png)| ![OBD settings](@site/static/img/plugins/obd/obd_widget.png)|
+|![Налаштування OBD](@site/static/img/plugins/obd/obd_widget_1_new.png)| ![Налаштування OBD](@site/static/img/plugins/obd/obd_widget.png)|
 
 
 </TabItem>
@@ -218,7 +218,7 @@ OsmAnd застосовує власні назви тегів для показ
 
 | | |
 |--|--|
-|![OBD settings](@site/static/img/plugins/obd/obd_widget_ios_1_neww.png)| ![OBD settings](@site/static/img/plugins/obd/obd_widget_ios.png)|
+|![Налаштування OBD](@site/static/img/plugins/obd/obd_widget_ios_1_neww.png)| ![Налаштування OBD](@site/static/img/plugins/obd/obd_widget_ios.png)|
 
 </TabItem>
 
