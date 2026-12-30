@@ -29,12 +29,12 @@ The plugin can receive NMEA data through a network connection using TCP or UDP. 
 
 To use the AIS Vessel Tracker plugin, you need to enable the plugin and configure a network connection to an external AIS/NMEA data source:
 
-1. [Enable](../plugins/index.md#enable--disable) **AIS vessel tracker** plugin in the *Main Menu → Plugins → AIS vessel tracker*.
-2. Configure the [AIS settings](../map/raster-maps.md#layers)
+1. [Enable](../plugins/index.md#enable--disable) the plugin in the *Main Menu → Plugins → <Translate android="true" ids="plugin_ais_tracker_name"/>* (*Android*) / *<Translate ios="true" ids="plugin_ais_tracker_name"/>* (*iOS*).
+2. Configure the [AIS settings](#plugin-settings).
 3. Configure the connection to your **AIS/NMEA data source** using **TCP** or **UDP**.
 4. Check that vessels are displayed on the OsmAnd map.
 
-On iOS, you can additionally enable *Use NMEA as location source* to use GPS positions from RMC/GGA NMEA messages as your current location in OsmAnd.
+You can additionally enable *<Translate android="true" ids="ais_use_nmea_location"/>* (*Android*) / *<Translate ios="true" ids="ais_use_nmea_location"/>* (*iOS*) to use GPS positions from NMEA messages as your current location in OsmAnd.
 
 ## Vessels on the Map {#vessels-on-the-map}
 
@@ -161,38 +161,59 @@ AIS vessels transmit three types of data:
 
 ## Plugin Settings {#plugin-settings}
 
+The plugin settings define the connection to the AIS data source and how vessels are displayed on the map. They are saved separately for each [profile](../personal/profiles.md).
+
 <Tabs groupId="operating-systems" queryString="current-os">
 
 <TabItem value="android" label="Android">
 
-*<Translate android="true" ids="shared_string_menu,plugins_menu_group,plugin_ais_tracker_name,shared_string_settings"/>*
+Go to: *<Translate android="true" ids="shared_string_menu,plugins_menu_group,plugin_ais_tracker_name,shared_string_settings"/>*
 
-![AIS settings](@site/static/img/plugins/ais/ais_settings_2.webp)  
+![AIS settings](@site/static/img/plugins/ais/ais_settings_2.webp) ![Collision warning settings](@site/static/img/plugins/ais/ais_settings_cpa_andr.webp)  
+
+**Connection**
+
+- *<Translate android="true" ids="external_device_details_connection"/>* — Shows the connection status and protocol. Tap it to choose the protocol and enter the connection parameters:
+    - *TCP* — Connects to an NMEA device at a known address. Enter the *<Translate android="true" ids="ais_host_or_ip"/>* and *<Translate android="true" ids="ais_port"/>* (`4001` by default).
+    - *UDP* — Receives data broadcast on the local network. Enter the *<Translate android="true" ids="ais_port"/>* (`10110` by default).
+- *<Translate android="true" ids="ais_use_nmea_location"/>* — Replaces the phone position with the position from the NMEA stream. If the stream stops, OsmAnd uses the phone position again. Disabled by default.
+- *<Translate android="true" ids="ais_run_in_background"/>* — Keeps receiving AIS data when the screen is off or OsmAnd is in the background. Disabled by default.
+
+The connection can have the following statuses: *<Translate android="true" ids="ais_connection_not_set_up"/>*, *<Translate android="true" ids="ais_connection_not_connected"/>*, *<Translate android="true" ids="ais_connection_connecting"/>*, *<Translate android="true" ids="external_device_connected"/>*, *<Translate android="true" ids="ais_connection_no_data"/>*, and *<Translate android="true" ids="ais_connection_failed"/>*. When the connection is active, the number of received vessels is shown below.
+
+**<Translate android="true" ids="ais_vessels_on_the_map_group"/>**
+
+- *<Translate android="true" ids="ais_objects_visibility"/>* — Defines what happens to vessels without a signal:
+    - *<Translate android="true" ids="ais_mark_as_outdated"/>* — The vessel symbol is crossed out after the selected time without a signal: 2–15 minutes or *<Translate android="true" ids="shared_string_off"/>*. The default value is 4 minutes.
+    - *<Translate android="true" ids="ais_hide_after"/>* — The vessel is removed from the map after the selected time without a signal: 3–20 minutes. The default value is 7 minutes.
+- *<Translate android="true" ids="ais_collision_warning"/>* — Highlights a vessel in red when it is projected to pass too close to your position. Disabled by default. When it is enabled, you can set:
+    - *<Translate android="true" ids="ais_cpa_warning_time_title"/>* — How long before the closest approach the vessel is highlighted: 1–60 minutes. The default value is 1 minute.
+    - *<Translate android="true" ids="ais_cpa_safe_distance"/>* — The distance below which an approach is considered dangerous: 0.02–2 nautical miles. The default value is 0.02 nautical miles. The distance is shown in the units of the selected profile.
+
+**Note:** The collision warning only changes the vessel color on the map, without a sound or notification. It may not appear for vessels on opposite or nearly parallel courses.
+
+**<Translate android="true" ids="ais_my_vessel"/>**
+
+- *<Translate android="true" ids="ais_mmsi"/>* — The 9-digit identifier of your own vessel. Set it so that your vessel does not trigger collision warnings.
+- *<Translate android="true" ids="ais_show_on_the_map"/>* — Shows the AIS marker of your own vessel on the map. Available only when the MMSI is set. Disabled by default.
 
 </TabItem>
 
 <TabItem value="ios" label="iOS">  
 
-*<Translate ios="true" ids="shared_string_menu,plugins_menu_group"/>* → *AIS vessel tracker* → *<Translate ios="true" ids="shared_string_settings"/>* 
+Go to: *<Translate ios="true" ids="shared_string_menu,plugins_menu_group,plugin_ais_tracker_name,shared_string_settings"/>*
 
 ![AIS vessel tracker](@site/static/img/plugins/ais/ais_settings_ios.webp)
-
-</TabItem>
-
-</Tabs>
-
-The *AIS vessel tracker* plugin offers various settings to personalize navigation and interaction for users with disabilities. These settings are applied for all [profiles](../personal/profiles.md) in OsmAnd.
 
 | Setting |  Description  | Example  |
 |---------|---------------|----------|
 | | | |
 | **IP address settings** | | |
 | Protocol   | Choose protocol for receiving AIS data | `UDP/TCP` |
-| IP address | Define IP of AIS data source (if TCP is used) | `192.168.200.16` |
+| IP address | Define the IPv4 address of the AIS data source (if TCP is used) | `192.168.200.16` |
 | TCP port   | Define TCP port number for AIS data | `4001` |
 | UDP port   | Define UDP port for OsmAnd AIS reception  | `10110` |
-| Receive AIS data even if OsmAnd is paused (*Android only*)   | Keep the AIS message listener running if OsmAnd is paused or in the background. If disabled, no AIS messages are received when OsmAnd is in the background  | `Yes/No` |
-| Use NMEA as location source (*iOS only*)   | Use GPS positions from RMC/GGA NMEA messages as My location  | `On/Off` |
+| Use NMEA as location source   | Use GPS positions from RMC/GGA NMEA messages as My location  | `On/Off` |
 | | | |
 | **AIS Signal reception timeout** | |  |
 | Ship outdated timeout      | Set timeout for ship outdated visibility: after this time without signal reception, the ship symbol will be crossed out | `2 - 15 min / Disabled` |
@@ -201,6 +222,10 @@ The *AIS vessel tracker* plugin offers various settings to personalize navigatio
 | **Closest Point of Approach (CPA) Alerts** | | |
 | CPA Warning Time | Vessel is marked red if time to CPA is below this limit | `1 - 60 min / Disabled` |
 | CPA Warning Distance | Vessel is marked red if distance to CPA is below this limit | `0.02 - 2 nautical miles` |
+
+</TabItem>
+
+</Tabs>
 
 
 ### AIS Simulation Mode {#ais-simulation-mode}
