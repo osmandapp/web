@@ -1,9 +1,7 @@
 ---
 slug: ny-resolutions-2027
 title: 2027 New Year resolutions
-authors: 
- - victor
- - eugene
+authors: victor
 tags: [resolutions, OsmAnd]
 unlisted: true
 ---
@@ -13,281 +11,114 @@ import AppleStore from '@site/src/components/buttons/AppleStore.mdx';
 import LinksTelegram from '@site/src/components/_linksTelegram.mdx';
 import LinksSocial from '@site/src/components/_linksSocialNetworks.mdx';
 
-Happy New Year from OsmAnd!
-
-2026 was the year when the map got a third dimension. 3D buildings and Globe view arrived on both platforms, sun shadows followed on Android, and the Astronomy plugin took OsmAnd from the ground to the night sky. Under the hood we rebuilt offline search, and with OsmAnd 5.5 Android Auto and CarPlay became free for everyone.
-
-Most of the plans from last year's list are now in your hands. A few are still on our desk, and we carry them into 2027 together with new ones.
+Happy New 2027 Year!
 
 ![NY resolutions](./img/ny-resolutions.png)
 
+- [Introduction](#introduction)
+- [Prototypes](#prototypes)
+- [**A message to our users!**](#a-message-to-our-users)
+- [Plan for 2027](#plan-for-2027)
+- [Done in 2026](#done-in-2026)
+- [New Year wishes](#new-year-wishes)
+
 {/*truncate*/}
 
-## 2027 New Year Resolutions
+## Introduction
 
-Every year we publish a short list of what we want to build next. Here is the list for 2027.
+Every year we write New Year resolutions. This year I would like to make them less about statistics and more about feelings. Yes, this year we made 3 releases ([5.3](https://osmand.net/blog/osmand-android-5-3-released), [5.4](https://osmand.net/blog/osmand-android-5-4-released), [5.5](https://osmand.net/blog/osmand-android-5-5-released)) and shipped what is probably the last of our biggest features, one we had been preparing for more than 5 years: spatial search. We even made a video about spatial search.
 
-{/* TODO (Victor): the 2027 list is a draft: unfinished 2026 resolutions plus work already in progress. Images are mockups. */}
+<div style={{position: 'relative', paddingBottom: '56.25%', height: 0, overflow: 'hidden', marginBottom: '1.5rem'}}>
+  <iframe
+    src="https://www.youtube.com/embed/aScKKQvZx3U"
+    title="Why Offline Search Is So Hard"
+    style={{position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0}}
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerPolicy="strict-origin-when-cross-origin"
+    allowFullScreen
+  ></iframe>
+</div>
 
-## Map
+And then AI happened... Last year AI still could not cope with our project at all and gave us practically no gain.
 
-### Adjustable Map Style
+Since September 2026, however, it has started to produce sensible code for practically all of your requests. At that same moment a flood of pull requests and new requests came down on us. Since then the team has been working in an intensified, accelerated mode to sort through all the tasks.
 
-![Routes legend](./img/routes_legend.webp)
+Where it seemed that AI would make development easier, it turned out that there was much more work and responsibility, because now we had to answer the questions of how best to fix something and what it could lead to, and do much more testing than if the code had been written the old way. In any case, this approach turned out to be more effective, and we were able to do more tasks.
 
-This one moves over from the 2026 list. The Palette Editor for tracks and terrain was the first step. Next come routes: choose which route classes are drawn, how they are colored, and read the legend right where you configure the map.
+## Prototypes
 
-### Realistic Lanes and Junctions
+Working with AI has become harder, but the product has definitely become better. We managed to reduce the crash rate from 0.6% of sessions (1% at its peak) to 0.1%, something we had not been able to do in the last 5 years. We managed to go through 1000 issues created long ago, even fix many of them, and build working prototypes for most of them.
 
-![Realistic lanes](./img/realistic_lanes.webp)
+| Prototype | Issue | Pull request |
+|---|---|---|
+| Android Automotive | [#15981](https://github.com/osmandapp/OsmAnd/issues/15981), 2022 | [#27885](https://github.com/osmandapp/OsmAnd/pull/27885) |
+| Widgets in Android Auto | [#23336](https://github.com/osmandapp/OsmAnd/issues/23336), 2025 | [#27663](https://github.com/osmandapp/OsmAnd/pull/27663) |
+| Alternative routes on the map | [#11631](https://github.com/osmandapp/OsmAnd/issues/11631), 2021 | [#27870](https://github.com/osmandapp/OsmAnd/pull/27870) |
+| Conditional turn restrictions | [#7409](https://github.com/osmandapp/OsmAnd/issues/7409), 2019 | [#27719](https://github.com/osmandapp/OsmAnd/pull/27719) |
+| Walking across squares | [#2586](https://github.com/osmandapp/OsmAnd/issues/2586), 2016 | [#27778](https://github.com/osmandapp/OsmAnd/pull/27778) |
+| Public transport navigation | [#17604](https://github.com/osmandapp/OsmAnd/issues/17604), 2023 | [#27851](https://github.com/osmandapp/OsmAnd/pull/27851) |
+| Search in settings | [#13973](https://github.com/osmandapp/OsmAnd/issues/13973), 2022 | [#27516](https://github.com/osmandapp/OsmAnd/pull/27516) |
+| Live preview in Configure map | [#14800](https://github.com/osmandapp/OsmAnd/issues/14800), 2022 | [#27850](https://github.com/osmandapp/OsmAnd/pull/27850) |
+| Share a track as an image | [#16637](https://github.com/osmandapp/OsmAnd/issues/16637), 2023 | [#27860](https://github.com/osmandapp/OsmAnd/pull/27860) |
+| Track previews in the list | [#17899](https://github.com/osmandapp/OsmAnd/issues/17899), 2023 | [#27635](https://github.com/osmandapp/OsmAnd/pull/27635) |
+| Tides | [#16374](https://github.com/osmandapp/OsmAnd/issues/16374), 2023 | [#27612](https://github.com/osmandapp/OsmAnd/pull/27612) |
 
-At close zoom the road is drawn at its real width, with every lane and turn arrow, and the route line shows which lane to take. Junctions come next: one road surface with stop lines, pedestrian and cycle crossings and rounded kerbs, and a route line that follows a smooth curve from lane to lane.
+Separately, it is worth noting what affected very many of our users:
 
-## Routes
+- Android Auto and CarPlay became free for everyone
+- Free updates and downloads of all maps of one country or state instead of a limit on the number of downloads
 
-### Plan a Route on Android and Web
+We are still collecting feedback on which option better helps people decide to make a purchase and support the development team.
 
-![Plan a route](./img/plan_route.webp)
+## A message to our users!
 
-iOS got a rebuilt Plan a Route in 5.4. In 2027 the same layout comes to Android and Web: one screen with a list of points, a route type for each segment, POI, Analyze and Route tabs, undo and redo.
+In any case, at the end of 2026 we want to turn to you, our users, because now more than ever your personal feedback and your motivation matter. Otherwise everything we make will be lifeless. Write to us, tell us about your motivation. For us, talking with you is the only thing that keeps us from drowning in tons of code, pull requests and generated issues that look human, but at some point you ask yourself: did anyone actually ask for this?
 
-### Alternative Routes & Roundtrips
+Right now it is not so important which features we commit to in 2027. What matters is that they are needed, and do not turn the product into an indistinguishable mush of features. At the moment our concerns are so serious that even with old requested features we think 10 times, test, and check the product fit. OsmAnd has always been a complex product that helps in any situation, but even for us most of the requests are already too much. Without a doubt, we will now focus much more on support than on expansion.
 
-![Alternative routes](./img/alternative_routes.webp)
+## Plan for 2027
 
-Another plan we carry over: a dedicated tool for alternative routes and automated roundtrips that respects your routing preferences.
+I will still give a list of what comes to mind first and will need to be done:
 
-### Route Details & Alerts
+- Alternative routes (there is a prototype on the web)
+- Smartwatches
+- Smart alerts for navigation (stairs for pedestrians, hazards, barriers on the route) and improved turn lanes guidance
+- Public transport schedules where available
+- Additional modes in elevation widgets
+- Automotive OS / Android Auto / CarPlay
+- Live Traffic
 
-![Route details with alerts](./img/route_alerts.webp)
+**Live Traffic** is a special case. We build a prototype every year, but the problem is social, not technical: no algorithm can gather enough people willing to share traffic data. We still don't know how open source can do it voluntarily and without surveillance.
 
-Intermediate destinations appeared in route details in 5.5. During navigation OsmAnd already warns you about railway crossings, speed cameras, traffic calming and other alerts on the map. The next step is to show what waits along the route before you start: stairs, steep ascents and railway crossings right in the turn-by-turn list of route details.
+## Done in 2026
 
-### Explain the Route
+Releases: [5.3](https://osmand.net/blog/osmand-android-5-3-released), [5.4](https://osmand.net/blog/osmand-android-5-4-released), [5.5](https://osmand.net/blog/osmand-android-5-5-released) **(Android)**; [5.3](https://osmand.net/blog/osmand-ios-5-3-released), [5.4](https://osmand.net/blog/osmand-ios-5-4-released), [5.5](https://osmand.net/blog/osmand-ios-5-5-released) **(iOS)**; [1.03](https://osmand.net/blog/osmand-web-1.03-released) **(Web)**.
 
-"Why this road?" is the question we hear most about routing. We want the route to answer it: which setting or road attribute made OsmAnd prefer one road and avoid another, and why a shorter path was rejected.
+- **New offline search**. Search around a place, better ranking, synonyms, typo tolerance. The UI is updated on both platforms. Spatial Search appeared on Android in 5.4 and has been on by default there since 5.5.
+- **3D map**. 3D buildings and the globe (5.3). On Android also roof shapes (5.4) and sun shadows from buildings and terrain (5.5).
+- **Favorites and media**. Subfolders and pinned folders on both platforms. Photos in Favorites (5.4) and the media library (5.5) are only on Android so far.
+- **[Travel heatmap](https://osmand.net/blog/travel-heatmap)**. We promised public tracks, and they are already available on the web.
+- **Astronomy**. Star map, visibility graphs, observation schedule: Android 5.3, iOS 5.4. Eclipses are only on Android (5.4).
+- **Screen and widgets**. Separate layouts for portrait and landscape (Android 5.3, iOS 5.5), widget appearance settings.
+- **Tracks**. Smart folders, a palette editor for tracks and terrain.
+- **Coordinates**. EPSG and Maidenhead (Android 5.4, iOS 5.5).
 
-### Boat Routing
+*Our past resolutions:*
 
-![Boat routing](./img/boat_routing.webp)
+- [2026 New Year Resolutions](https://osmand.net/blog/ny-resolutions-2026/)
+- [2025 New Year Resolutions](https://osmand.net/blog/ny-resolutions-2025/)
 
-Routes for boats along fairways, rivers and canals, and over open water where there is no network, with a depth profile along the way.
+## New Year wishes
 
-### Share your Location & GPX
+Thank you to the OsmAnd team, to all our contributors, translators and testers, to the OpenStreetMap community, whose map makes OsmAnd possible, and to you, our users, for writing to us and supporting us this year.
 
-![Share your location with friends](./img/share_location.webp)
-
-GPX sharing works on the Web and Android syncs with the cloud automatically. Sharing your location and tracks with friends and family directly from OsmAnd, without third-party tools, is still ahead.
-
-## Tracks
-
-### Share a Track as an Image or Animation
-
-![Share a track as an image](./img/share_track_image.webp)
-
-Today a recorded track leaves OsmAnd only as a GPX file. We want to let you share a trip as a picture or a short video: the map with the track, distance, duration, uphill and downhill, and the elevation chart. Everything is made on the device.
-
-## Miscellaneous
-
-### Smartwatches
-
-![OsmAnd on Wear OS](./img/wear_os.webp)
-
-The first half of last year's plan is done. You record a track on your Garmin watch, save it to Garmin Connect, and [OsmAnd picks it up](https://osmand.net/blog/garmin): the track appears in OsmAnd Web and in the "Garmin Connect" folder in the app. The second half is still ahead: a basic OsmAnd app for Wear OS with trip recording and turn-by-turn instructions right on your wrist.
-
-### Inclinometer Widgets
-
-![Pitch and Roll widgets](./img/inclinometer.webp)
-
-Two new widgets for off-road driving: Pitch shows how much the vehicle is tilted forward or backward, Roll shows the tilt to the left or right. They use the sensors of your phone, with warning and critical angles and a one-tap calibration.
-
-### Favorites & Media on iOS
-
-On Android you can attach photos and media to Favorites and browse them in the media library. iOS got the redesigned My Places in 5.4, and media is the next step.
-
-### OsmAnd Cloud
-
-![OsmAnd Cloud settings](./img/cloud_backup.webp)
-
-Backup data, version history and automatic backup come together in one OsmAnd Cloud section, and the storage limit for OsmAnd Pro grows from 3 GB to 32 GB.
-
-### AI Assistant
-
-In December we published the first test build of [OsmAnd AI Assistant](https://osmand.net/blog/ai-assistant), a separate Android app that controls OsmAnd with plain requests. A language model can run on the phone itself, so it works offline.
-
-{/* TODO (Victor): what is planned for the assistant in 2027 */}
-
-{/* TODO (Victor): review the list above - scope, order, wording and images are a draft. */}
-
-## 2026 Achievements
-
-[5.3](https://osmand.net/blog/osmand-ios-5-3-released), [5.4](https://osmand.net/blog/osmand-ios-5-4-released), [5.5](https://osmand.net/blog/osmand-ios-5-5-released) **(iOS)**; [5.3](https://osmand.net/blog/osmand-android-5-3-released), [5.4](https://osmand.net/blog/osmand-android-5-4-released), [5.5](https://osmand.net/blog/osmand-android-5-5-released) **(Android)**; [1.03](https://osmand.net/blog/osmand-web-1.03-released) **(Web)**.
-
-[Resolutions 2026](https://osmand.net/blog/ny-resolutions-2026):
-
-- ✔️ **3D Buildings**. Volumetric buildings with selection and highlighting on both platforms. On Android they also got roof shapes and sun shadows that follow the date and time of day.
-- ✔️ **Globe View**. The map as a round Earth, on Android and iOS.
-- ✔️ **Astronomy Plugin**. Star map, visibility graphs and an observation schedule on Android and iOS, plus solar and lunar eclipse explorers on Android.
-- ✔️ **Manage Favorites & Media**. Subfolders and pinned folders on both platforms; photos and media attached to Favorites and a media library on Android.
-- ✔️ **Public GPX Track Collection**. [Travel](https://osmand.net/blog/travel-heatmap) on OsmAnd Web shows public tracks as a heatmap with activity and year filters.
-- ✔️ **Smartwatches: Garmin Connect Integration**. Record a track on your Garmin watch, save it to Garmin Connect, and it [syncs automatically](https://osmand.net/blog/garmin) to OsmAnd Web and to the "Garmin Connect" folder in the app.
-- ⏳ **Route Details & Alerts**. Intermediate destinations in route details are done, the rest moves to 2027.
-- ⏳ **Navigation on Smartwatches**, **Adjustable Map Style**, **Alternative Routes & Roundtrips**, **Share your Location & GPX**. Moved to 2027.
-
-And a few things that were not on the list:
-
-- **New offline search**. [Spatial Search](https://osmand.net/blog/offline-search-video) with search around a place, better ranking, synonyms and suggested corrections.
-- **Android Auto and CarPlay are free for everyone**.
-- **Free version with all maps of one region**.
-- **Palette Editor** for tracks and terrain, on Android and iOS.
-- **Panoramax plugin** with street-level imagery on Android.
-- **Live Activities** on the iPhone Lock Screen and in the Dynamic Island.
-- **New coordinate systems**: EPSG and Maidenhead locator on both platforms.
-- **AI Assistant** test build.
-- **Sharper terrain maps** for [North America](https://osmand.net/blog/north-america-terrain), built from high-resolution national elevation data.
-
-### iOS
-
----
-
-**[OsmAnd 5.3](https://osmand.net/blog/osmand-ios-5-3-released) (April 2026)**
-*Focus: 3D Map and Map Buttons*
-
-| Globe View | 3D Buildings |
-|-----|------|
-| ![Globe View](../2026-04-24-ios-5-3/img/globe_view.png)|![3D Buildings](../2026-04-24-ios-5-3/img/3d_building.png) |
-
-* [**3D Buildings:**](https://osmand.net/blog/osmand-ios-5-3-released/#3d-buildings) Volumetric models with selection and highlighting.
-* [**Globe View:**](https://osmand.net/blog/osmand-ios-5-3-released/#globe-view) The map displayed as a spherical Earth.
-* [**Speedometer Widget:**](https://osmand.net/blog/osmand-ios-5-3-released/#speedometer-widget) Visual speeding indication with tolerance warning and limit-exceed states.
-* [**Map Buttons:**](https://osmand.net/blog/osmand-ios-5-3-released/#map-buttons-visibility--appearance) Visibility and appearance controls.
-* [**CarPlay:**](https://osmand.net/blog/osmand-ios-5-3-released/#carplay-enhancements) New "You Have Arrived" dialog and enhanced map controls.
-
----
-
-**[OsmAnd 5.4](https://osmand.net/blog/osmand-ios-5-4-released) (September 2026)**
-*Focus: My Places, Plan a Route and Astronomy*
-
-| Plan a Route | Smart Folders |
-|-----|------|
-| ![Plan a Route](../2026-09-03-ios-5-4/img/plan_route.webp)|![Smart Folders](../2026-09-03-ios-5-4/img/organise_tracks.webp) |
-
-* [**Redesigned "My Places":**](https://osmand.net/blog/osmand-ios-5-4-released/#new-my-places-design) Favorites subfolders, pinned folders and quicker actions.
-* [**Rebuilt "Plan a Route":**](https://osmand.net/blog/osmand-ios-5-4-released/#updated-plan-a-route-interface) Add route and POI points, combine different route types.
-* [**Astronomy Plugin:**](https://osmand.net/blog/osmand-ios-5-4-released/#astronomy-plugin) Star map with a detailed database, visibility graphs and an observation schedule.
-* [**Terrain Shadows:**](https://osmand.net/blog/osmand-ios-5-4-released/#new-terrain-shadows-visualization) A new terrain visualization type.
-* [**Color Palettes:**](https://osmand.net/blog/osmand-ios-5-4-released/#color-palette-for-tracks-and-terrain) Edit the palette for tracks and terrain.
-
----
-
-**[OsmAnd 5.5](https://osmand.net/blog/osmand-ios-5-5-released) (December 2026)**
-*Focus: Search, Widgets and CarPlay*
-
-| Redesigned Search | Popular Places Nearby |
-|-----|------|
-| ![Redesigned Search](@site/static/img/search/history_search_new_ios.webp)|![Popular places nearby](@site/static/img/search/popular_places_ios.webp) |
-
-* [**Free Version:**](https://osmand.net/blog/osmand-ios-5-5-released/#free-version-maps-of-one-region) All maps of one region.
-* [**Redesigned Search:**](https://osmand.net/blog/osmand-ios-5-5-released/#redesigned-search) Explore tab, sorting and search area chips, results on the map.
-* [**Live Activities:**](https://osmand.net/blog/osmand-ios-5-5-released/#live-activities-on-the-lock-screen) Navigation on the Lock Screen and in the Dynamic Island.
-* [**Widget Layouts:**](https://osmand.net/blog/osmand-ios-5-5-released/#separate-widget-layouts-for-portrait-and-landscape) Separate layouts for Portrait and Landscape.
-* [**CarPlay:**](https://osmand.net/blog/osmand-ios-5-5-released/#carplay-updates) Free for everyone, map orientation, Home in one tap.
-* [**New Coordinate Formats:**](https://osmand.net/blog/osmand-ios-5-5-released/#new-coordinate-formats) EPSG systems, Maidenhead and Swiss Grid.
-
----
-
-### Android
-
----
-
-**[OsmAnd 5.3](https://osmand.net/blog/osmand-android-5-3-released) (April 2026)**
-*Focus: Astronomy and 3D Map*
-
-| Astronomy Plugin | Palette Editor |
-|-----|------|
-| ![Astronomy](../2026-04-21-android-5-3/img/astronomy.png)|![Palette Editor](../2026-04-21-android-5-3/img/color_pal.png) |
-
-* [**Astronomy Plugin:**](https://osmand.net/blog/osmand-android-5-3-released/#astronomy-plugin) Paths of the Sun, planets and stars on the map, with time and date selection.
-* [**3D Buildings**](https://osmand.net/blog/osmand-android-5-3-released/#3d-buildings) and [**Globe View**](https://osmand.net/blog/osmand-android-5-3-released/#globe-view).
-* [**Map Screen Layout:**](https://osmand.net/blog/osmand-android-5-3-released/#map-screen-layout) More flexible layout for widgets and map buttons.
-* [**Palette Editor:**](https://osmand.net/blog/osmand-android-5-3-released/#palette-editor-for-terrain--track-visualization) Custom color schemes for tracks and terrain.
-* [**Trip Recording Widgets:**](https://osmand.net/blog/osmand-android-5-3-released/#new-trip-recording-widgets) Average Speed and Moving Time.
-
----
-
-**[OsmAnd 5.4](https://osmand.net/blog/osmand-android-5-4-released) (September 2026)**
-*Focus: Search, Favorites and Media*
-
-| Refreshed Search | Media in Favorites |
-|-----|------|
-| ![Search](../2026-09-04-android-5-4/img/search_ui.webp)|![Media](../2026-09-04-android-5-4/img/media.webp) |
-
-* [**Refreshed Search UI:**](https://osmand.net/blog/osmand-android-5-4-released/#refreshed-search-ui) Sorting, category filters and a cleaner look.
-* [**Photos and Media in Favorites:**](https://osmand.net/blog/osmand-android-5-4-released/#attach-photos-and-media-to-favorites) Attach them to any Favorite.
-* [**Favorites Subgroups:**](https://osmand.net/blog/osmand-android-5-4-released/#subgroups-support-and-pinnable-folders-for-favorites) Subgroups and pinnable folders.
-* [**Eclipses in Astronomy:**](https://osmand.net/blog/osmand-android-5-4-released/#astronomy-added-solar--lunar-eclipses) Solar and lunar.
-* [**New Coordinate Systems:**](https://osmand.net/blog/osmand-android-5-4-released/#coordinates-epsg-systems) EPSG and Maidenhead locator in search, map grid and POI display.
-* [**New Spatial Search:**](https://osmand.net/blog/osmand-android-5-4-released/#new-spatial-search) Find places and search around a place.
-
----
-
-**[OsmAnd 5.5](https://osmand.net/blog/osmand-android-5-5-released) (November 2026)**
-*Focus: Free Android Auto, Search and Sun Shadows*
-
-| Sun Position | Sun Shadows |
-|-----|------|
-| ![Sun position](@site/static/img/map/sun_setting.webp)|![Sun shadows](@site/static/img/map/sun_shadows.webp) |
-
-* [**Free Version:**](https://osmand.net/blog/osmand-android-5-5-released/#free-version-maps-of-one-region) All maps of one region.
-* [**Android Auto:**](https://osmand.net/blog/osmand-android-5-5-released/#android-auto-updates) Free for everyone, destination cards on the dashboard, automatic Free ride, Google Assistant and Gemini.
-* [**Spatial Search by Default:**](https://osmand.net/blog/osmand-android-5-5-released/#spatial-search-is-on-by-default) Search around a place, better ranking, synonyms and suggested corrections.
-* [**Sun Shadows:**](https://osmand.net/blog/osmand-android-5-5-released/#sun-shadows-for-3d-buildings-and-terrain) For 3D buildings and terrain.
-* [**Panoramax Plugin:**](https://osmand.net/blog/osmand-android-5-5-released/#panoramax-plugin) Street-level imagery on the map.
-* [**Media Library:**](https://osmand.net/blog/osmand-android-5-5-released/#media-library) All photos, videos and audio notes in one place.
-
----
-
-### Web
-
-| OsmAnd Web |
-|-----|
-| ![Web](../2026-05-14-web-1-03/img/overview.png)|
-
-**[OsmAnd Web 1.03](https://osmand.net/blog/osmand-web-1.03-released) (May 2026)**
-
-* [**Garmin Connect Integration:**](https://osmand.net/blog/osmand-web-1.03-released/#garmin-connect-integration) Automatic activity sync.
-* [**Smart Folders:**](https://osmand.net/blog/osmand-web-1.03-released/#smart-folders-support) Organize tracks automatically.
-* [**Public Transport Stops**](https://osmand.net/blog/osmand-web-1.03-released/#public-transport-stops) on the map.
-* [**Track Tools:**](https://osmand.net/blog/osmand-web-1.03-released/#track-tools) Redesigned track panel and export of simplified GPX.
-* [**POI Context Menu:**](https://osmand.net/blog/osmand-web-1.03-released/#poi-context-menu-improvements) Opening hours and Wikimedia metadata.
-
-**Also in 2026**
-
-* [**Vector Map:**](https://osmand.net/docs/user/web/web-map#map-type) A new OsmAnd vector map as an alternative to raster tiles. You can select objects directly on the map.
-* **Search Favorites and tracks by name**.
-* **Zoom-to-Fit and Focus mode** for Favorites and tracks.
-* **Drag-and-drop GPX import**.
-* **Activity and year filters** for Travel tracks.
-* **Spatial search with autocomplete**.
-
-## Summary
-
-Thank you for your trust, feedback and support throughout 2026. Every bug report, translation, map edit and review made OsmAnd better. Let's make 2027 another good year on the road, on the trail and under the stars.
+In the new year I would like to wish everyone well-being, calm and peace. In any case, the team (human) works for you, the users (human), and it is important to keep communicating. Write to us with your wishes, and
 
 **Happy New Year 2027!**
 
-*Victor Shcherb & OsmAnd Team*
+*Victor*
 
 _________________
-
-*For more details, check out our past resolutions and achievements:*
-
-- [2026 New Year Resolutions](https://osmand.net/blog/ny-resolutions-2026/)  
-- [2025 New Year Resolutions](https://osmand.net/blog/ny-resolutions-2025/)  
-
-_________________
-
-Please feel free to contact us. We appreciate and welcome every contribution you make to the further development of OsmAnd.
 
 - **Follow**: <LinksSocial/>  
 
