@@ -139,7 +139,7 @@ La siguiente tabla detalla las funciones incluidas en los paquetes gratuitos y d
 | [Plugin de astronomía](../plugins/astronomy.md) — [Explorador de eclipses](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
 | [Color de fondo personalizado de widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Navegación con y sin conexión](../navigation/index.md)<br/>con indicaciones giro a giro | ✔ | ✔ | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔<br/>Actualmente gratis | ✔ | ✔ |
 | [Búsqueda instantánea sin conexión](../search/index.md) | ✔ | ✔ | ✔ |
 | [Grabación de viaje](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Exportar tracks GPX](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -160,7 +160,7 @@ La siguiente tabla detalla las funciones incluidas en los paquetes gratuitos y d
 
 #### *** Android Auto {#-android-auto}
 
-La función [Android Auto](https://www.android.com/auto/) solo funciona para las aplicaciones de OsmAnd de [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
+La función [Android Auto](https://www.android.com/auto/) solo funciona para las aplicaciones de OsmAnd de [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023). Actualmente gratis para todos los usuarios. Siempre incluido en Maps+ y OsmAnd Pro.
 
 
 ### Funciones Pro {#pro-features}

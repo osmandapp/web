@@ -111,7 +111,7 @@ In de lijst staat informatie over de prijzen van OsmAnd-producten voor de VS en 
 | [Astronomie-plugin](../plugins/astronomy.md) — [Offline sterrenkaart](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Aangepaste achtergrondkleur van widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Offline en online navigatie](../navigation/index.md)<br/>met bocht-voor-bocht aanwijzingen | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔<br/>Momenteel gratis | ✔ | ✔ |
 | [Offline direct zoeken](../search/index.md) | ✔ | ✔ | ✔ |
 | [Tochtopname](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX-tracks exporteren](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

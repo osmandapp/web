@@ -140,7 +140,7 @@ Poniższa tabela szczegółowo opisuje funkcje zawarte zarówno w darmowych, jak
 | [Wtyczka Astronomia](../plugins/astronomy.md) — [Eksplorator zaćmień](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
 | [Niestandardowy kolor tła widżetów](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Nawigacja offline i online](../navigation/index.md)<br/>ze wskazówkami zakręt po zakręt | ✔ | ✔ | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔<br/>Obecnie za darmo | ✔ | ✔ |
 | [Błyskawiczne wyszukiwanie offline](../search/index.md) | ✔ | ✔ | ✔ |
 | [Nagrywanie podróży](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Eksport tras GPX](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -161,7 +161,7 @@ Poniższa tabela szczegółowo opisuje funkcje zawarte zarówno w darmowych, jak
 
 #### *** Android Auto {#-android-auto}
 
-Funkcja [Android Auto](https://www.android.com/auto/) działa tylko w aplikacjach OsmAnd z [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
+Funkcja [Android Auto](https://www.android.com/auto/) działa tylko w aplikacjach OsmAnd z [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023). Obecnie za darmo dla wszystkich użytkowników. Zawsze dostępne w Maps+ i OsmAnd Pro.
 
 
 ### Funkcje Pro {#pro-features}
