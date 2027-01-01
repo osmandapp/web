@@ -111,7 +111,7 @@ Na liście znajdują się informacje o cenach produktów OsmAnd dla regionu USA 
 | [Wtyczka Astronomia](../plugins/astronomy.md) — [Mapy nieba offline](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Niestandardowy kolor tła widżetów](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Nawigacja offline i online](../navigation/index.md)<br/>ze wskazówkami zakręt po zakręt | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔<br/>Obecnie za darmo | ✔ | ✔ |
 | [Błyskawiczne wyszukiwanie offline](../search/index.md) | ✔ | ✔ | ✔ |
 | [Nagrywanie podróży](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Eksport tras GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

@@ -113,7 +113,7 @@ import Translate from '@site/src/components/Translate.js';
 | [ملحق علم الفلك](../plugins/astronomy.md) — [خريطة السماء دون اتصال](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [لون خلفية الودجت المخصص](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [الملاحة عبر الإنترنت وغير متصل](../navigation/index.md)<br/>مع توجيهات منعطف بمنعطف | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔<br/>مجاني حاليًا | ✔ | ✔ |
 | [بحث فوري دون اتصال](../search/index.md) | ✔ | ✔ | ✔ |
 | [تسجيل الرحلة](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [تصدير مسارات GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

@@ -111,7 +111,7 @@ La liste ci-dessous contient des informations sur les prix des produits OsmAnd p
 | [Plugin Astronomie](../plugins/astronomy.md) — [Carte du ciel hors ligne](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Couleur d'arrière-plan personnalisée des widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Navigation hors ligne et en ligne](../navigation/index.md)<br/>avec instructions détaillées | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔<br/>Actuellement gratuit | ✔ | ✔ |
 | [Recherche instantanée hors ligne](../search/index.md) | ✔ | ✔ | ✔ |
 | [Enregistrement de trajet](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Exporter des traces GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

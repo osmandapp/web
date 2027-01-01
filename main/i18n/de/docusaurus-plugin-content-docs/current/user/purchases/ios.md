@@ -111,7 +111,7 @@ In der Liste finden Sie Informationen zu den Preisen des OsmAnd-Produkts für di
 | [Astronomie-Plugin](../plugins/astronomy.md) — [Offline-Himmelskarte](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Benutzerdefinierte Widget-Hintergrundfarbe](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Offline- und Online-Navigation](../navigation/index.md)<br/>mit Abbiegehinweisen | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔<br/>Derzeit kostenlos | ✔ | ✔ |
 | [Offline-Sofortsuche](../search/index.md) | ✔ | ✔ | ✔ |
 | [Routenaufzeichnung](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX-Tracks exportieren](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

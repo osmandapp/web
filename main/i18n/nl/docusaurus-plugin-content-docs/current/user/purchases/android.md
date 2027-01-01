@@ -139,7 +139,7 @@ De onderstaande tabel beschrijft de functies die zijn opgenomen in zowel de grat
 | [Astronomie-plugin](../plugins/astronomy.md) — [Verduisteringenverkenner](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
 | [Aangepaste achtergrondkleur van widgets](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Offline en online navigatie](../navigation/index.md)<br/>met bocht-voor-bocht aanwijzingen | ✔ | ✔ | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔<br/>Momenteel gratis | ✔ | ✔ |
 | [Offline direct zoeken](../search/index.md) | ✔ | ✔ | ✔ |
 | [Tochtopname](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX-tracks exporteren](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -160,7 +160,7 @@ De onderstaande tabel beschrijft de functies die zijn opgenomen in zowel de grat
 
 #### *** Android Auto {#-android-auto}
 
-De functie [Android Auto](https://www.android.com/auto/) werkt alleen voor OsmAnd-apps van [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
+De functie [Android Auto](https://www.android.com/auto/) werkt alleen voor OsmAnd-apps van [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023). Momenteel gratis voor alle gebruikers. Altijd inbegrepen in Maps+ en OsmAnd Pro.
 
 
 ### Pro-functies {#pro-features}

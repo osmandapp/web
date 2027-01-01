@@ -139,7 +139,7 @@ Die folgende Tabelle listet die Funktionen auf, die in den kostenlosen und koste
 | [Astronomie-Plugin](../plugins/astronomy.md) — [Finsternis-Explorer](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
 | [Benutzerdefinierte Widget-Hintergrundfarbe](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Offline- und Online-Navigation](../navigation/index.md)<br/>mit Abbiegehinweisen | ✔ | ✔ | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔<br/>Derzeit kostenlos | ✔ | ✔ |
 | [Offline-Sofortsuche](../search/index.md) | ✔ | ✔ | ✔ |
 | [Fahrtaufzeichnung](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX-Tracks exportieren](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -160,7 +160,7 @@ Die folgende Tabelle listet die Funktionen auf, die in den kostenlosen und koste
 
 #### *** Android Auto {#-android-auto}
 
-[Android Auto](https://www.android.com/auto/) Funktion funktioniert nur mit OsmAnd-Apps aus [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
+[Android Auto](https://www.android.com/auto/) Funktion funktioniert nur mit OsmAnd-Apps aus [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023). Derzeit für alle Nutzer kostenlos. In Maps+ und OsmAnd Pro immer enthalten.
 
 
 ### Pro-Funktionen {#pro-features}

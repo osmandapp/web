@@ -111,7 +111,7 @@ Listede, ABD ve Avrupa bölgesi için OsmAnd ürün fiyatları hakkında bilgile
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Çevrimdışı Gökyüzü Haritası](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Özel widget arka plan rengi](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Çevrimdışı ve çevrimiçi navigasyon](../navigation/index.md)<br/>adım adım yol tarifleriyle | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔<br/>Şu anda ücretsiz | ✔ | ✔ |
 | [Çevrimdışı anında arama](../search/index.md) | ✔ | ✔ | ✔ |
 | [Gezi kaydı](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX izlerini dışa aktar](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

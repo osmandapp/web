@@ -140,7 +140,7 @@ Aşağıdaki tabloda, OsmAnd'ın hem ücretsiz hem de ücretli paketlerine dahil
 | [Astronomi eklentisi](../plugins/astronomy.md) — [Tutulma Gezgini](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
 | [Özel widget arka plan rengi](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Çevrimdışı ve çevrimiçi navigasyon](../navigation/index.md)<br/>adım adım yön tarifiyle | ✔ | ✔ | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔<br/>Şu anda ücretsiz | ✔ | ✔ |
 | [Çevrimdışı anlık arama](../search/index.md) | ✔ | ✔ | ✔ |
 | [Yolculuk kaydı](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [GPX izlerini dışa aktarma](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -161,7 +161,7 @@ Aşağıdaki tabloda, OsmAnd'ın hem ücretsiz hem de ücretli paketlerine dahil
 
 #### *** Android Auto {#-android-auto}
 
-[Android Auto](https://www.android.com/auto/) özelliği yalnızca [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) üzerindeki OsmAnd uygulamalarında çalışır.
+[Android Auto](https://www.android.com/auto/) özelliği yalnızca [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023) üzerindeki OsmAnd uygulamalarında çalışır. Şu anda tüm kullanıcılar için ücretsiz. Maps+ ve OsmAnd Pro'ya her zaman dahildir.
 
 
 ### Pro Özellikleri {#pro-features}

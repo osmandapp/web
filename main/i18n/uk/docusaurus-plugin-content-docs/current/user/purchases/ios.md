@@ -111,7 +111,7 @@ import Translate from '@site/src/components/Translate.js';
 | [Плагін «Астрономія»](../plugins/astronomy.md) — [Офлайн-мапа неба](../plugins/astronomy.md#object-information) | **-** | ✔ | ✔ |
 | [Користувацький колір фону віджетів](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Офлайн та онлайн навігація](../navigation/index.md)<br/>з покроковими вказівками | ✔ | ✔ | ✔ |
-| [CarPlay](../navigation/car-play.md) | ✔ | ✔ | ✔ |
+| [CarPlay](../navigation/car-play.md) | ✔<br/>Наразі безкоштовно | ✔ | ✔ |
 | [Офлайн миттєвий пошук](../search/index.md) | ✔ | ✔ | ✔ |
 | [Запис поїздки](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Експорт треків GPX](../personal/tracks/manage-tracks.md#import--export-track) | ✔ | ✔ | ✔ |

@@ -139,7 +139,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 | [ملحق علم الفلك](../plugins/astronomy.md) — [مستكشف الكسوف](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
 | [لون خلفية الودجت المخصص](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [الملاحة بدون اتصال وبالاتصال بالإنترنت](../navigation/index.md)<br/>مع توجيهات منعطف بمنعطف | ✔ | ✔ | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔<br/>مجاني حاليًا | ✔ | ✔ |
 | [بحث فوري بدون اتصال](../search/index.md) | ✔ | ✔ | ✔ |
 | [تسجيل الرحلة](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [تصدير مسارات GPX](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -160,7 +160,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 #### *** Android Auto {#-android-auto}
 
-ميزة [Android Auto](https://www.android.com/auto/) تعمل فقط مع تطبيقات OsmAnd من [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
+ميزة [Android Auto](https://www.android.com/auto/) تعمل فقط مع تطبيقات OsmAnd من [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023). مجاني حاليًا لجميع المستخدمين. ومتضمَّن دائمًا في Maps+ و OsmAnd Pro.
 
 
 ### ميزات Pro {#pro-features}

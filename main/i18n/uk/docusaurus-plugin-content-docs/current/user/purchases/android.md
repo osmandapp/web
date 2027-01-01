@@ -139,7 +139,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 | [Плагін астрономії](../plugins/astronomy.md) — [Дослідник затемнень](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
 | [Користувацький колір фону віджетів](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Офлайн та онлайн навігація](../navigation/index.md)<br/>з поворот-за-поротом напрямками | ✔ | ✔ | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔<br/>Наразі безкоштовно | ✔ | ✔ |
 | [Офлайн миттєвий пошук](../search/index.md) | ✔ | ✔ | ✔ |
 | [Запис поїздки](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Експорт GPX треків](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -160,7 +160,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 #### *** Android Auto {#-android-auto}
 
-Функція [Android Auto](https://www.android.com/auto/) працює тільки для додатків OsmAnd з [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
+Функція [Android Auto](https://www.android.com/auto/) працює тільки для додатків OsmAnd з [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023). Наразі безкоштовно для всіх користувачів. Завжди входить до Maps+ та OsmAnd Pro.
 
 
 ### Pro функції {#pro-features}
