@@ -41,11 +41,10 @@ export default function Home() {
   const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      wrapperClassName={styles.festiveWrapper}
       title={`${siteConfig.title}`}
       description="Offline Mobile Maps &amp; Navigation">
       <HomepageHeader />
-      <main className={styles.festive}>
+      <main>
         <Screenshots altSectionClass='sectionAlt'/>
         <Features />
         <Impressions altSectionClass='sectionAlt'/>

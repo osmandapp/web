@@ -78,6 +78,7 @@ En la lista, hay información sobre los precios del producto OsmAnd para la regi
 
 
 
+<!--
 :::danger 🎄 Rebajas de Navidad
 
 *¡Date prisa! Esta oferta solo está disponible hasta el* **1 de enero (23:59 UTC)**.
@@ -94,7 +95,7 @@ En la lista, hay información sobre los precios del producto OsmAnd para la regi
 | **Precio (EUR)** | €0 | €69.99 / <s>€69.99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
 | **Precio (USD)** | $0 | $69.99 / <s>$69.99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
 
-<!--
+-->
 
 
 |    | OsmAnd Gratis   | [OsmAnd+](#install-osmand-android) /<br/> [Maps+](#install-osmand-android) en la aplicación | Suscripción [Maps+](#install-osmand-android) | [OsmAnd Pro](#install-osmand-android) |
@@ -103,8 +104,6 @@ En la lista, hay información sobre los precios del producto OsmAnd para la regi
 | **Tipo de compra** | **Gratis** | **Compra única** (de por vida) | **Suscripción** (12 meses) | **Suscripción** (1 mes / 12 meses) |
 | **Precio (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 |
 | **Precio (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 |
-
--->
 
 
 

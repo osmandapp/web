@@ -40,6 +40,7 @@ import Translate from '@site/src/components/Translate.js';
 
 
 
+<!--
 :::danger 🎄 Різдвяний розпродаж
 
 *Поспішайте! Ця пропозиція діє лише до* **1 січня (23:59 UTC)**.
@@ -59,7 +60,7 @@ import Translate from '@site/src/components/Translate.js';
 З третього року діє повна ціна.
 :::
 
-<!--
+-->
 
 
 |    | OsmAnd Free   | **Maps+** One-Time | **Maps+** Subscription | **OsmAnd Pro** |**OsmAnd XV** |
@@ -68,8 +69,6 @@ import Translate from '@site/src/components/Translate.js';
 | **Тип покупки** | **Безплатно** | **Одноразова покупка** (Довічно) | **Підписка** (12 місяців) | **Підписка** (1 місяць / 12 місяців) |**Одноразова покупка** (15 років Pro / Довічно Maps+) |
 | **Ціна (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 | €450.00  |
 | **Ціна (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 | $450.00  |
-
--->
 
 
 
