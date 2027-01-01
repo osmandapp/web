@@ -17,7 +17,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 
 ## Overview {#overview}
 
-The **Track Appearance** feature allows users to customize how tracks are displayed on the map. This includes adjusting color, width, line style (Android only), direction indicators, and other visual elements. Customizing track appearance helps differentiate multiple tracks, highlight specific routes, and improve map readability.
+The **Track Appearance** feature allows users to customize how tracks are displayed on the map. This includes adjusting color, width, line style, direction indicators, and other visual elements. Customizing track appearance helps differentiate multiple tracks, highlight specific routes, and improve map readability.
 
 <Tabs groupId="operating-systems" queryString="current-os">
 
@@ -139,9 +139,7 @@ Adjust track width to improve visibility on the map.
 
 ### Line Style {#line-style}
 
-<InfoAndroidOnly />
-
-![Track Appearance Line style Android](@site/static/img/map/line_style_map.webp) ![Track Appearance Line style Android](@site/static/img/map/line_style_andr.webp)  
+![Track Appearance Line style](@site/static/img/map/line_style_map.webp) ![Track Appearance Line style](@site/static/img/map/line_style_andr.webp)  
 
 Line style defines how the track line is drawn on the map.
 
@@ -305,7 +303,7 @@ Bulk appearance customization options:
 
 - **Width** – Adjust the [track line width](#width) using presets or manually.
 
-- **<Translate android="true" ids="gpx_line_style"/>** – Set the track [line style](#line-style) (Android only).  
+- **<Translate android="true" ids="gpx_line_style"/>** – Set the track [line style](#line-style).  
     States: *<Translate android="true" ids="shared_string_unchanged"/>*, &nbsp;*<Translate android="true" ids="shared_string_original"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_solid"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dashed"/>*, &nbsp;*<Translate android="true" ids="gpx_line_style_dotted"/>*.
 
 - **Split interval** – [Set interval](#split-interval) for distance / time markers.  
