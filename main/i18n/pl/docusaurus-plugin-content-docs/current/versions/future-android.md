@@ -34,7 +34,7 @@ OsmAnd codziennie udostępnia kilka gotowych do użycia kompilacji, co pozwala �
 ## Co nowego {#whats-new}
 
 - **[Wyszukiwanie przestrzenne](https://osmand.net/blog/offline-search-video)** jest domyślnie włączone, z dokładniejszym rankingiem, synonimami i sugerowanymi poprawkami błędnie napisanych słów.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** jest bezpłatny dla wszystkich użytkowników i oferuje [sugestie z ostatnich miejsc docelowych](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), automatyczną [Swobodną jazdę](https://osmand.net/docs/user/navigation/auto-car#destination-points) podczas jazdy oraz obsługę [Asystenta Google i Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** jest obecnie bezpłatny dla wszystkich użytkowników i oferuje [sugestie z ostatnich miejsc docelowych](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), automatyczną [Swobodną jazdę](https://osmand.net/docs/user/navigation/auto-car#destination-points) podczas jazdy oraz obsługę [Asystenta Google i Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - **[Darmowa wersja](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** zawiera wszystkie mapy jednego regionu.
 - Nowa **wtyczka Panoramax** ze zdjęciami z poziomu ulicy jako warstwą mapy, filtrowanymi według autora, daty i typu.
 - Realistyczne **[cienie słoneczne](https://osmand.net/docs/user/plugins/topography#sun-position)** rzucane przez budynki 3D i teren oraz regulowane **[Cienie terenu](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** dla Rzeźby 3D.

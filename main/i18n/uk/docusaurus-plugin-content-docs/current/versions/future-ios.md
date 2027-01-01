@@ -28,7 +28,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 ## Що нового {#whats-new}
 
-- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** безплатний для всіх користувачів і отримав нові [налаштування](https://osmand.net/docs/user/navigation/car-play#settings) орієнтації мапи та частоти кадрів, а також кнопку «Дім», доступну одним дотиком із меню навігації.
+- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** наразі безплатний для всіх користувачів і отримав нові [налаштування](https://osmand.net/docs/user/navigation/car-play#settings) орієнтації мапи та частоти кадрів, а також кнопку «Дім», доступну одним дотиком із меню навігації.
 - **[Безплатна версія](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** містить усі мапи одного регіону.
 - Перероблений **[Пошук](https://osmand.net/docs/user/search/search-all)** відкривається як бічна панель поверх мапи, із чипами для сортування, області пошуку та типів POI, а також новою вкладкою **[Дослідити](https://osmand.net/docs/user/search/search-history)** з популярними місцями поблизу та вашою історією.
 - Нові **[формати координат](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, зокрема системи EPSG, локатор Maidenhead і Swiss Grid, з основним форматом і списком бажаних.

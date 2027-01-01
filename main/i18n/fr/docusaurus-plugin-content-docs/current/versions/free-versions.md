@@ -24,7 +24,7 @@ Liens directs vers les versions gratuites d'OsmAnd.
 Date de publication 11/2026 :
 
 - Version gratuite : toutes les cartes d'une région.
-- Android Auto : gratuit pour tous, itinéraire précédent et destinations récentes sur le tableau de bord, trajet libre automatique, Google Assistant et Gemini, sorties de rond-point sur l'écran de la voiture et son propre mode de carte.
+- Android Auto : actuellement gratuit pour tous, itinéraire précédent et destinations récentes sur le tableau de bord, trajet libre automatique, Google Assistant et Gemini, sorties de rond-point sur l'écran de la voiture et son propre mode de carte.
 - Recherche spatiale activée par défaut : recherche autour d'un lieu, meilleur classement, synonymes et suggestions de correction.
 - Ombres du soleil pour les bâtiments 3D et le relief.
 - Plugin Panoramax : imagerie au niveau de la rue sur la carte.

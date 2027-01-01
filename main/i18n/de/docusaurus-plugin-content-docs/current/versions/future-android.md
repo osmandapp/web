@@ -34,7 +34,7 @@ OsmAnd veröffentlicht täglich mehrere gebrauchsfertige Builds, die es Ihnen er
 ## Was ist neu? {#whats-new}
 
 - Die **[räumliche Suche](https://osmand.net/blog/offline-search-video)** ist standardmäßig aktiviert, mit genauerer Rangfolge, Synonymen und Korrekturvorschlägen bei falsch geschriebenen Wörtern.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** ist für alle Nutzer kostenlos und erhält [Vorschläge aus letzten Zielen](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), automatische [Freie Fahrt](https://osmand.net/docs/user/navigation/auto-car#destination-points) während der Fahrt sowie Unterstützung für [Google Assistant und Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** ist derzeit für alle Nutzer kostenlos und erhält [Vorschläge aus letzten Zielen](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), automatische [Freie Fahrt](https://osmand.net/docs/user/navigation/auto-car#destination-points) während der Fahrt sowie Unterstützung für [Google Assistant und Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - Die **[kostenlose Version](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** enthält alle Karten einer Region.
 - Neues **Panoramax-Plugin** mit Straßenansichten als Kartenebene, filterbar nach Beitragendem, Datum und Typ.
 - Realistische **[Sonnenschatten](https://osmand.net/docs/user/plugins/topography#sun-position)** von 3D-Gebäuden und Gelände sowie einstellbare **[Geländeschatten](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** für 3D-Relief.

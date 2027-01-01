@@ -34,7 +34,7 @@ OsmAnd her gün çeşitli Kullanıma Hazır yapılar yayınlayarak yeni özellik
 ## Yenilikler {#whats-new}
 
 - **[Mekansal Arama](https://osmand.net/blog/offline-search-video)** varsayılan olarak etkindir; daha doğru sıralama, eş anlamlılar ve yanlış yazılmış kelimeler için önerilen düzeltmeler sunar.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** tüm kullanıcılar için ücretsizdir ve [son hedeflerden öneriler](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), sürüş sırasında otomatik [Serbest sürüş](https://osmand.net/docs/user/navigation/auto-car#destination-points) ve [Google Assistant ile Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control) desteği kazanır.
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** şu anda tüm kullanıcılar için ücretsizdir ve [son hedeflerden öneriler](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), sürüş sırasında otomatik [Serbest sürüş](https://osmand.net/docs/user/navigation/auto-car#destination-points) ve [Google Assistant ile Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control) desteği kazanır.
 - **[Ücretsiz sürüm](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** bir bölgenin tüm haritalarını içerir.
 - Haritada katman olarak sokak seviyesinde görüntüler sunan, katkıda bulunana, tarihe ve türe göre filtrelenebilen yeni **Panoramax eklentisi**.
 - 3D binalar ve arazi tarafından oluşturulan gerçekçi **[güneş gölgeleri](https://osmand.net/docs/user/plugins/topography#sun-position)** ve 3D Kabartma için ayarlanabilir **[Arazi gölgeleri](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)**.

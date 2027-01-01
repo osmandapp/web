@@ -25,7 +25,7 @@ Direkte Links zu kostenlosen OsmAnd-Versionen.
 Veröffentlichungsdatum 11/2026:
 
 - Kostenlose Version: alle Karten einer Region.
-- Android Auto: kostenlos für alle, vorherige Route und letzte Ziele im Dashboard, automatische Freie Fahrt, Google Assistant und Gemini, Kreisverkehrsausfahrten auf dem Fahrzeugdisplay und ein eigener Kartenmodus.
+- Android Auto: derzeit kostenlos für alle, vorherige Route und letzte Ziele im Dashboard, automatische Freie Fahrt, Google Assistant und Gemini, Kreisverkehrsausfahrten auf dem Fahrzeugdisplay und ein eigener Kartenmodus.
 - Räumliche Suche standardmäßig aktiviert: Suche im Umkreis eines Ortes, bessere Rangfolge, Synonyme und Korrekturvorschläge.
 - Sonnenschatten für 3D-Gebäude und Gelände.
 - Panoramax-Plugin: Bilder auf Straßenebene auf der Karte.

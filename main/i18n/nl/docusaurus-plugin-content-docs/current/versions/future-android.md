@@ -34,7 +34,7 @@ OsmAnd brengt dagelijks verschillende kant-en-klare builds uit, zodat u nieuwe f
 ## Wat is er nieuw {#whats-new}
 
 - **[Spatiaal zoeken](https://osmand.net/blog/offline-search-video)** is standaard ingeschakeld, met nauwkeurigere rangschikking, synoniemen en voorgestelde correcties voor verkeerd gespelde woorden.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** is gratis voor alle gebruikers en krijgt [suggesties op basis van recente bestemmingen](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), automatisch [Vrij rijden](https://osmand.net/docs/user/navigation/auto-car#destination-points) tijdens het rijden en ondersteuning voor [Google Assistant en Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** is momenteel gratis voor alle gebruikers en krijgt [suggesties op basis van recente bestemmingen](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), automatisch [Vrij rijden](https://osmand.net/docs/user/navigation/auto-car#destination-points) tijdens het rijden en ondersteuning voor [Google Assistant en Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - De **[gratis versie](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** bevat alle kaarten van één regio.
 - Nieuwe **Panoramax-plugin** met beelden op straatniveau als kaartlaag, te filteren op bijdrager, datum en type.
 - Realistische **[zonneschaduwen](https://osmand.net/docs/user/plugins/topography#sun-position)** van 3D-gebouwen en terrein, en aanpasbare **[Terreinschaduwen](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** voor 3D-reliëf.

@@ -34,7 +34,7 @@ O OsmAnd lança várias compilações Prontas para Uso diariamente, permitindo q
 ## O que há de novo {#whats-new}
 
 - A **[Pesquisa Espacial](https://osmand.net/blog/offline-search-video)** vem ativada por padrão, com classificação mais precisa, sinônimos e sugestões de correção para palavras escritas incorretamente.
-- O **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** é gratuito para todos os usuários e recebe [sugestões a partir de destinos recentes](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), [Passeio livre](https://osmand.net/docs/user/navigation/auto-car#destination-points) automático durante a condução e suporte ao [Google Assistente e ao Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- O **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** é atualmente gratuito para todos os usuários e recebe [sugestões a partir de destinos recentes](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), [Passeio livre](https://osmand.net/docs/user/navigation/auto-car#destination-points) automático durante a condução e suporte ao [Google Assistente e ao Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - A **[versão gratuita](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** inclui todos os mapas de uma região.
 - Novo **plugin Panoramax** com imagens em nível de rua como camada do mapa, filtradas por colaborador, data e tipo.
 - **[Sombras do sol](https://osmand.net/docs/user/plugins/topography#sun-position)** realistas projetadas por edifícios 3D e pelo terreno, e **[Sombras do terreno](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** ajustáveis para o Relevo 3D.

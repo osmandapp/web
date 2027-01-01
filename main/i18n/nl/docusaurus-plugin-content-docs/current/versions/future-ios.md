@@ -28,7 +28,7 @@ iOS-bètaversies (TestFlight) worden meestal wekelijks geleverd (na een Team Spr
 
 ## Wat is er nieuw {#whats-new}
 
-- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** is gratis voor alle gebruikers en krijgt nieuwe [instellingen](https://osmand.net/docs/user/navigation/car-play#settings) voor kaartoriëntatie en framerate, met Home met één tik beschikbaar in het Navigatiemenu.
+- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** is momenteel gratis voor alle gebruikers en krijgt nieuwe [instellingen](https://osmand.net/docs/user/navigation/car-play#settings) voor kaartoriëntatie en framerate, met Home met één tik beschikbaar in het Navigatiemenu.
 - De **[gratis versie](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** bevat alle kaarten van één regio.
 - Vernieuwd **[Zoeken](https://osmand.net/docs/user/search/search-all)** opent als een zijpaneel over de kaart, met chips voor sorteren, zoekgebied en POI-typen, en een nieuw tabblad **[Verkennen](https://osmand.net/docs/user/search/search-history)** met nabijgelegen populaire plaatsen en uw geschiedenis.
 - Nieuwe **[coördinatenformaten](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, waaronder EPSG-systemen, Maidenhead-locator en Zwitsers coördinatenstelsel, met een primair formaat en een lijst met voorkeursformaten.
