@@ -43,7 +43,7 @@ const pages = ({ t }) => [
         //   name: `🏖️ ${t('web:header_summer_sale')}`,
         //   name: `🍂 ${t('web:header_autumn_sale')}`,
         //   name: `💥 ${t('web:header_black_friday')}`,
-        url: '/pricing',
+        url: '/pricing?utm_source=map&utm_medium=navbar&utm_campaign=pricing',
     },
     {
         name: `🌍 ${t('web:header_map')}`,

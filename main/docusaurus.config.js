@@ -142,7 +142,7 @@ async function createConfig(){
               label: 'Docs',
             },
             { to: '/blog', label: 'Blog', position: 'left'},
-            { to: 'pathname:///pricing', label: '💳 Pricing', position: 'left', className: 'navbar-pricing-link' },
+            { to: 'pathname:///pricing?utm_source=website&utm_medium=navbar&utm_campaign=pricing', label: '💳 Pricing', position: 'left', className: 'navbar-pricing-link' },
             { to: 'pathname:///map', target: '_self', label: '🌍 Map', position: 'left' },
             {
               href: 'https://github.com/osmandapp/',
