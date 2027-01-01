@@ -258,3 +258,15 @@ ul.no-bullets {
     min-width: 0;
   }
 }
+
+/* Pricing button in the navbar */
+.navbar__item.navbar-pricing-link,
+.menu__link.navbar-pricing-link {
+  color: #d96a00;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .navbar__item.navbar-pricing-link,
+[data-theme='dark'] .menu__link.navbar-pricing-link {
+  color: #ffa64d;
+}
