@@ -28,7 +28,7 @@ iOS beta sürümleri (TestFlight) genellikle haftalık olarak (Ekip Sprint demos
 
 ## Yenilikler {#whats-new}
 
-- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** tüm kullanıcılar için ücretsizdir ve harita yönlendirmesi ile kare hızı için yeni [ayarlar](https://osmand.net/docs/user/navigation/car-play#settings) kazanır; Ana ekran, Navigasyon menüsünden tek dokunuşla erişilebilir.
+- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** şu anda tüm kullanıcılar için ücretsizdir ve harita yönlendirmesi ile kare hızı için yeni [ayarlar](https://osmand.net/docs/user/navigation/car-play#settings) kazanır; Ana ekran, Navigasyon menüsünden tek dokunuşla erişilebilir.
 - **[Ücretsiz sürüm](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** bir bölgenin tüm haritalarını içerir.
 - Yeniden tasarlanan **[Arama](https://osmand.net/docs/user/search/search-all)**, haritanın üzerinde bir yan panel olarak açılır; sıralama, arama alanı ve POI türleri için çipler ile yakınlardaki popüler mekanları ve geçmişinizi içeren yeni bir **[Gezin](https://osmand.net/docs/user/search/search-history)** sekmesi sunar.
 - EPSG sistemleri, Maidenhead konum belirleyicisi ve İsviçre Izgarası dahil yeni **[koordinat biçimleri](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**; bir birincil biçim ve tercih edilenler listesi ile.

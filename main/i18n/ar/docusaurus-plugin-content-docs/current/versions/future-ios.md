@@ -28,7 +28,7 @@ import ProFeature from '@site/src/components/buttons/ProFeature.mdx';
 
 ## ما الجديد {#whats-new}
 
-- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** مجاني لجميع المستخدمين ويحصل على [إعدادات](https://osmand.net/docs/user/navigation/car-play#settings) جديدة لاتجاه الخريطة ومعدل الإطارات، مع إمكانية الوصول إلى الصفحة الرئيسية بنقرة واحدة من قائمة التنقل.
+- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** مجاني حاليًا لجميع المستخدمين ويحصل على [إعدادات](https://osmand.net/docs/user/navigation/car-play#settings) جديدة لاتجاه الخريطة ومعدل الإطارات، مع إمكانية الوصول إلى الصفحة الرئيسية بنقرة واحدة من قائمة التنقل.
 - تتضمن **[النسخة المجانية](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** جميع خرائط منطقة واحدة.
 - **[البحث](https://osmand.net/docs/user/search/search-all)** بتصميم جديد يُفتح كلوحة جانبية فوق الخريطة، مع شرائح للترتيب ومنطقة البحث وأنواع POI، وعلامة تبويب **[استكشاف](https://osmand.net/docs/user/search/search-history)** جديدة تتضمن الأماكن الشائعة القريبة وسجلك.
 - **[تنسيقات إحداثيات](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)** جديدة، بما في ذلك أنظمة EPSG ومحدد Maidenhead وشبكة Swiss Grid، مع تنسيق أساسي وقائمة بالتنسيقات المفضلة.

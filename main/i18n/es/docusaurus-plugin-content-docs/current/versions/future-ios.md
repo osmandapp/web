@@ -28,7 +28,7 @@ Las compilaciones beta de iOS (TestFlight) suelen proporcionarse semanalmente (d
 
 ## Novedades {#whats-new}
 
-- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** es gratuito para todos los usuarios y obtiene nuevos [ajustes](https://osmand.net/docs/user/navigation/car-play#settings) de orientación del mapa y frecuencia de fotogramas, con Inicio disponible con un toque desde el menú Navegación.
+- **[CarPlay](https://osmand.net/docs/user/navigation/car-play)** es actualmente gratuito para todos los usuarios y obtiene nuevos [ajustes](https://osmand.net/docs/user/navigation/car-play#settings) de orientación del mapa y frecuencia de fotogramas, con Inicio disponible con un toque desde el menú Navegación.
 - La **[versión gratuita](https://osmand.net/docs/user/purchases/ios#free-and-paid-features)** incluye todos los mapas de una región.
 - La **[Búsqueda](https://osmand.net/docs/user/search/search-all)** rediseñada se abre como un panel lateral sobre el mapa, con chips para la ordenación, la zona de búsqueda y los tipos de PDI, y una nueva pestaña **[Explorar](https://osmand.net/docs/user/search/search-history)** con lugares populares cercanos y su historial.
 - Nuevos **[formatos de coordenadas](https://osmand.net/docs/user/search/search-coordinates#customize-coordinate-format)**, incluidos los sistemas EPSG, el localizador Maidenhead y la cuadrícula suiza, con un formato principal y una lista de formatos preferidos.

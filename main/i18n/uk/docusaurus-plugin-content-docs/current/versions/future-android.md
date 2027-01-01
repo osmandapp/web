@@ -34,7 +34,7 @@ OsmAnd щоденно випускає декілька готових до ви
 ## Що нового {#whats-new}
 
 - **[Просторовий пошук](https://osmand.net/blog/offline-search-video)** увімкнено за замовчуванням, із точнішим ранжуванням, синонімами та пропозиціями виправлень для слів із помилками.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** безплатний для всіх користувачів і отримав [пропозиції на основі нещодавніх пунктів призначення](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), автоматичний режим [Фрирайд](https://osmand.net/docs/user/navigation/auto-car#destination-points) під час водіння та підтримку [Google Assistant і Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** наразі безплатний для всіх користувачів і отримав [пропозиції на основі нещодавніх пунктів призначення](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), автоматичний режим [Фрирайд](https://osmand.net/docs/user/navigation/auto-car#destination-points) під час водіння та підтримку [Google Assistant і Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - **[Безплатна версія](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** містить усі мапи одного регіону.
 - Новий **плагін Panoramax** із зображеннями на рівні вулиці як шаром мапи, з фільтрами за автором, датою та типом.
 - Реалістичні **[сонячні тіні](https://osmand.net/docs/user/plugins/topography#sun-position)** від 3D-будівель і рельєфу та регульовані **[тіні рельєфу](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** для 3D-рельєфу.

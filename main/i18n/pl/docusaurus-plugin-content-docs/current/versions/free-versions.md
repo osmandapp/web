@@ -24,7 +24,7 @@ Bezpośrednie linki do bezpłatnych wersji OsmAnd.
 Data wydania 11/2026:
 
 - Darmowa wersja: wszystkie mapy jednego regionu.
-- Android Auto: bezpłatny dla wszystkich, poprzednia trasa i ostatnie cele na pulpicie, automatyczna Jazda dowolna, Asystent Google i Gemini, zjazdy z ronda na wyświetlaczu samochodu oraz własny tryb mapy.
+- Android Auto: obecnie bezpłatny dla wszystkich, poprzednia trasa i ostatnie cele na pulpicie, automatyczna Jazda dowolna, Asystent Google i Gemini, zjazdy z ronda na wyświetlaczu samochodu oraz własny tryb mapy.
 - Wyszukiwanie przestrzenne domyślnie włączone: wyszukiwanie wokół miejsca, lepszy ranking, synonimy i sugerowane poprawki.
 - Cienie słoneczne dla budynków 3D i terenu.
 - Wtyczka Panoramax: zdjęcia z poziomu ulicy na mapie.

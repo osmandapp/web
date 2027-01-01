@@ -25,7 +25,7 @@ Directe links naar gratis OsmAnd-versies.
 Releasedatum 11/2026:
 
 - Gratis versie: alle kaarten van één regio.
-- Android Auto: gratis voor iedereen, vorige route en recente bestemmingen op het dashboard, automatisch Vrij rijden, Google Assistant en Gemini, afritten van rotondes op het autoscherm en een eigen kaartmodus.
+- Android Auto: momenteel gratis voor iedereen, vorige route en recente bestemmingen op het dashboard, automatisch Vrij rijden, Google Assistant en Gemini, afritten van rotondes op het autoscherm en een eigen kaartmodus.
 - Ruimtelijk zoeken standaard ingeschakeld: zoeken rond een plaats, betere rangschikking, synoniemen en voorgestelde correcties.
 - Zonneschaduwen voor 3D-gebouwen en terrein.
 - Panoramax-plugin: straatbeelden op de kaart.

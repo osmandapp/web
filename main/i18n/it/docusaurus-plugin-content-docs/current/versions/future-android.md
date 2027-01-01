@@ -34,7 +34,7 @@ OsmAnd rilascia ogni giorno diverse build pronte all'uso, permettendoti di segui
 ## Novità {#whats-new}
 
 - La **[Ricerca spaziale](https://osmand.net/blog/offline-search-video)** è attiva per impostazione predefinita, con un ordinamento più accurato, sinonimi e correzioni suggerite per le parole scritte in modo errato.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** è gratuito per tutti gli utenti e include [suggerimenti dalle destinazioni recenti](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), [Guida libera](https://osmand.net/docs/user/navigation/auto-car#destination-points) automatica durante la guida e supporto per [Google Assistant e Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** è attualmente gratuito per tutti gli utenti e include [suggerimenti dalle destinazioni recenti](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions), [Guida libera](https://osmand.net/docs/user/navigation/auto-car#destination-points) automatica durante la guida e supporto per [Google Assistant e Gemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - La **[versione gratuita](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** include tutte le mappe di una regione.
 - Nuovo **plugin Panoramax** con immagini a livello stradale come livello della mappa, filtrate per autore, data e tipo.
 - **[Ombre del sole](https://osmand.net/docs/user/plugins/topography#sun-position)** realistiche proiettate da edifici 3D e terreno, e **[Ombre del terreno](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** regolabili per il Rilievo 3D.

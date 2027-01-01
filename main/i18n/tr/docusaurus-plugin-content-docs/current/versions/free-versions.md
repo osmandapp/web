@@ -25,7 +25,7 @@ OsmAnd'ın en son sürümünü listelenen uygulama mağazalarından ücretsiz ol
 Yayın tarihi 11/2026:
 
 - Ücretsiz sürüm: bir bölgenin tüm haritaları.
-- Android Auto: herkes için ücretsiz; gösterge panelinde önceki rota ve son hedefler, otomatik Serbest sürüş, Google Assistant ve Gemini, araç ekranında döner kavşak çıkışları ve kendine ait harita modu.
+- Android Auto: şu anda herkes için ücretsiz; gösterge panelinde önceki rota ve son hedefler, otomatik Serbest sürüş, Google Assistant ve Gemini, araç ekranında döner kavşak çıkışları ve kendine ait harita modu.
 - Uzamsal Arama varsayılan olarak açık: bir yerin çevresinde arama, daha iyi sıralama, eş anlamlılar ve önerilen düzeltmeler.
 - 3B binalar ve arazi için güneş gölgeleri.
 - Panoramax eklentisi: harita üzerinde sokak düzeyinde görüntüler.

@@ -34,7 +34,7 @@ import InfoAndroidOnly from '@site/src/components/_infoAndroidOnly.mdx';
 ## ما الجديد {#whats-new}
 
 - **[البحث المكاني](https://osmand.net/blog/offline-search-video)** مفعّل افتراضيًا، مع ترتيب أدق للنتائج ومرادفات واقتراحات لتصحيح الكلمات المكتوبة بشكل خاطئ.
-- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** مجاني لجميع المستخدمين ويدعم [اقتراحات من الوجهات الأخيرة](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions)، و[التجوال الحر](https://osmand.net/docs/user/navigation/auto-car#destination-points) التلقائي أثناء القيادة، ودعم [مساعد Google وGemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
+- **[Android Auto](https://osmand.net/docs/user/navigation/auto-car)** مجاني حاليًا لجميع المستخدمين ويدعم [اقتراحات من الوجهات الأخيرة](https://osmand.net/docs/user/navigation/auto-car#dashboard-suggestions)، و[التجوال الحر](https://osmand.net/docs/user/navigation/auto-car#destination-points) التلقائي أثناء القيادة، ودعم [مساعد Google وGemini](https://osmand.net/docs/user/navigation/auto-car#voice-control).
 - تتضمن **[النسخة المجانية](https://osmand.net/docs/user/purchases/android#free-and-paid-features)** جميع خرائط منطقة واحدة.
 - **إضافة Panoramax** الجديدة مع صور على مستوى الشارع كطبقة خريطة، مع التصفية حسب المساهم والتاريخ والنوع.
 - **[ظلال الشمس](https://osmand.net/docs/user/plugins/topography#sun-position)** الواقعية التي تلقيها المباني ثلاثية الأبعاد والتضاريس، و**[ظلال التضاريس](https://osmand.net/docs/user/plugins/topography#terrain-shadows-android)** القابلة للتعديل للتضاريس ثلاثية الأبعاد.

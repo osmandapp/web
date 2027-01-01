@@ -25,7 +25,7 @@ Enlaces directos a las versiones gratuitas de OsmAnd.
 Fecha de lanzamiento 11/2026:
 
 - Versión gratuita: todos los mapas de una región.
-- Android Auto: gratis para todos, ruta anterior y destinos recientes en el panel de control, Modo libre automático, Google Assistant y Gemini, salidas de rotonda en la pantalla del coche y su propio modo de mapa.
+- Android Auto: actualmente gratis para todos, ruta anterior y destinos recientes en el panel de control, Modo libre automático, Google Assistant y Gemini, salidas de rotonda en la pantalla del coche y su propio modo de mapa.
 - Búsqueda espacial activada de forma predeterminada: busca alrededor de un lugar, mejor clasificación, sinónimos y sugerencias de corrección.
 - Sombras del sol para edificios 3D y terreno.
 - Plugin Panoramax: imágenes a nivel de calle en el mapa.
