@@ -56,6 +56,7 @@ Na liście znajdują się informacje o cenach produktów OsmAnd dla regionu USA 
 
 
 
+<!--
 :::danger 🎄 Świąteczna wyprzedaż
 
 *Pospiesz się! Ta oferta jest dostępna tylko do* **1 stycznia (23:59 UTC)**.
@@ -72,7 +73,7 @@ Na liście znajdują się informacje o cenach produktów OsmAnd dla regionu USA 
 | **Cena (EUR)** | €0 | <s>€69,99</s> **€34.99** | <s>€14.99</s> **€7.49** | €5.99 / <s>€39.99</s> **€19.99** |
 | **Cena (USD)** | $0 | <s>$69,99</s> **$34.99** | <s>$14.99</s> **$7.49** | $5.99 / <s>$39.99</s> **$19.99** |
 
-<!--
+-->
 
 
 |    | OsmAnd Free   | [Maps+](#install-osmand-ios) In-App | [Maps+](#install-osmand-ios) Subscription | [OsmAnd Pro](#install-osmand-ios) |
@@ -81,8 +82,6 @@ Na liście znajdują się informacje o cenach produktów OsmAnd dla regionu USA 
 | **Purchase Type** | **Free** | **One-Time Purchase** (Lifetime) | **Subscription** (12 Months) | **Subscription** (1 Month / 12 Months) |
 | **Price (EUR)** | €0 | €69,99 | €14.99 | €5.99 / €39.99 |
 | **Price (USD)** | $0 | $69.99 | $14.99 | $5.99 / $39.99 |
-
--->
 
 
 
