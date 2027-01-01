@@ -10,7 +10,7 @@ The SQLIte format used in OsmAnd is based on the "BigPlanet" SQLite as supported
 
 |Table|Column|Spec and Purpose|
 |:----|:-----|:---------------|
-|"info"|"url"|String. URL template to download tiles with zoom ≣ `{z}` ≣ `{0}`, `{x}` ≣ `{1}`, `{y}` ≣ `{2}`, server name ≣ `{rnd}`|
+|"info"|"url"|String. URL template to download tiles with zoom ≣ `{z}` ≣ `{0}`, `{x}` ≣ `{1}`, `{y}` ≣ `{2}`, server name ≣ `{rnd}`. Since OsmAnd 5.6 also `{zz}` - zoom with 2 digits (`04`, `12`), `{xhex}` / `{yhex}` - x / y as 8-digit lowercase hex numbers (`00000d3e`), for example `https://server/tiles/L{zz}/R{yhex}/C{xhex}.png`|
 ||"randoms"|String. The names of the mirrors of server. Comma-separated. One of these values will randomly replace the placeholder `{rdn}` in "url" field.|
 ||"referer"|String. HTTP Referer. As used for downloading.|
 ||"rule"|String. Supported template:1 (same as empty), wms_tile, yandex_traffic. Adds specific algorithms how tiles will be downloaded. wms_tile is using proxy server such as whoots.mapwarper.net to deal with WMS sources |
