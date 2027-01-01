@@ -140,7 +140,7 @@ The table below details the features included in both the free and paid packages
 | [Astronomy plugin](../plugins/astronomy.md) — [Eclipses Explorer](../plugins/astronomy.md#search) | **-** | ✔ | ✔ |
 | [Custom widget background color](../widgets/configure-screen.md#widget-panel-appearance) | **-** | ✔ | ✔ |
 | [Offline and online navigation](../navigation/index.md)<br/>with turn-by-turn directions | ✔ | ✔ | ✔ |
-| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔ | ✔ | ✔ |
+| [Android Auto](../navigation/auto-car.md) - [***](#-android-auto) | ✔<br/>Currently free | ✔ | ✔ |
 | [Offline instant search](../search/index.md) | ✔ | ✔ | ✔ |
 | [Trip recording](../plugins/trip-recording.md) | ✔ | ✔ | ✔ |
 | [Export GPX tracks](../personal/tracks/manage-tracks.md) | ✔ | ✔ | ✔ |
@@ -161,7 +161,7 @@ The table below details the features included in both the free and paid packages
 
 #### *** Android Auto {#-android-auto}
 
-[Android Auto](https://www.android.com/auto/) feature works only for OsmAnd apps from [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023).
+[Android Auto](https://www.android.com/auto/) feature works only for OsmAnd apps from [Google Play](https://play.google.com/store/apps/dev?id=8483587772816822023). Currently free for all users. Always included in Maps+ and OsmAnd Pro.
 
 
 ### Pro Features {#pro-features}

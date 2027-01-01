@@ -23,7 +23,7 @@ Direct links to free OsmAnd versions.
 Release date 11/2026:
 
 - Free version: all maps of one region.
-- Android Auto: free for everyone, previous route and recent destinations on the dashboard, automatic Free ride, Google Assistant and Gemini, roundabout exits on the car display, and its own map mode.
+- Android Auto: currently free for everyone, previous route and recent destinations on the dashboard, automatic Free ride, Google Assistant and Gemini, roundabout exits on the car display, and its own map mode.
 - Spatial Search on by default: search around a place, better ranking, synonyms, and suggested corrections.
 - Sun shadows for 3D buildings and terrain.
 - Panoramax plugin: street-level imagery on the map.
