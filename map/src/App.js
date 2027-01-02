@@ -4,6 +4,7 @@ import { createTheme, ThemeProvider } from '@mui/material/styles';
 import GlobalFrame from './frame/GlobalFrame';
 import { AppContextProvider } from './context/AppContext';
 import { WeatherContextProvider } from './context/WeatherContext';
+import { ReachabilityContextProvider } from './context/ReachabilityContext';
 import { TravelContextProvider } from './context/TravelContext';
 import { MapContextProvider } from './context/MapContext';
 import { MvtContextProvider } from './context/MvtContext';
@@ -25,6 +26,7 @@ import {
     VISIBLE_TRACKS_URL,
     WEATHER_URL,
     EXPLORE_URL,
+    REACHABILITY_URL,
     TRAVEL_URL,
     SHARE_FILE_URL,
     TRACK_ANALYZER_URL,
@@ -51,6 +53,7 @@ import VisibleTracks from './menu/visibletracks/VisibleTracks';
 import SettingsMenu from './menu/settings/SettingsMenu';
 import ConfigureMap from './menu/configuremap/ConfigureMap';
 import LoginMenu from './login/LoginMenu';
+import ReachabilityMenu from './menu/reachability/ReachabilityMenu';
 import TravelMenu from './menu/travel/TravelMenu';
 import ShareFile from './menu/share/ShareFile';
 import TrackAnalyzerMenu from './menu/analyzer/TrackAnalyzerMenu';
@@ -188,6 +191,7 @@ const App = () => {
                                     { path: NAVIGATE_URL, element: <NavigationMenu /> },
                                     { path: PLANROUTE_URL, element: <PlanRouteMenu /> },
                                     { path: TRAVEL_URL, element: <TravelMenu /> },
+                                    { path: REACHABILITY_URL, element: <ReachabilityMenu /> },
                                     { path: SETTINGS_URL, element: <SettingsMenu /> },
                                     { path: SHARE_FILE_URL, element: <ShareFile /> },
                                     { path: TRACK_ANALYZER_URL, element: <TrackAnalyzerMenu /> },
@@ -213,13 +217,15 @@ const App = () => {
                 <LoginContextProvider key={'login-' + resetKey}>
                     <AppContextProvider key={'app-' + resetKey}>
                         <TravelContextProvider>
-                            <WeatherContextProvider>
-                                <MapContextProvider>
-                                    <MvtContextProvider>
-                                        <RouterProvider router={router} future={{ v7_startTransition: true }} />
-                                    </MvtContextProvider>
-                                </MapContextProvider>
-                            </WeatherContextProvider>
+                            <ReachabilityContextProvider>
+                                <WeatherContextProvider>
+                                    <MapContextProvider>
+                                        <MvtContextProvider>
+                                            <RouterProvider router={router} future={{ v7_startTransition: true }} />
+                                        </MvtContextProvider>
+                                    </MapContextProvider>
+                                </WeatherContextProvider>
+                            </ReachabilityContextProvider>
                         </TravelContextProvider>
                     </AppContextProvider>
                 </LoginContextProvider>

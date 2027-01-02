@@ -25,6 +25,7 @@ import MapStateLayer from './layers/MapStateLayer';
 import HeightmapLayer from './layers/HeightmapLayer';
 import TravelLayer from './layers/TravelLayer';
 import HeatmapLayer from './layers/HeatmapLayer';
+import ReachabilityLayer from './layers/ReachabilityLayer';
 import ShareFileLayer from './layers/ShareFileLayer';
 import TrackAnalyzerLayer from './layers/TrackAnalyzerLayer';
 import { useGpxFileDragMapZone } from '../util/hooks/useGpxFileDragZone';
@@ -252,6 +253,7 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
                 <ShareFileLayer />
                 <TravelLayer />
                 <HeatmapLayer />
+                <ReachabilityLayer />
                 <FavoriteLayer />
                 <ChangeLocationLayer />
                 <WeatherLayer />
