@@ -8,7 +8,7 @@ export default function BlockedAccessError() {
     const { t } = useTranslation();
 
     return (
-        <Box className={styles.block}>
+        <Box id={'se-blocked-access-error'} className={styles.block}>
             <Icon className={styles.icon}>
                 <AccessIcon className={styles.icon} />
             </Icon>

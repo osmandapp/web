@@ -4,9 +4,6 @@ import DialogContent from '@mui/material/DialogContent';
 import DialogContentText from '@mui/material/DialogContentText';
 import DialogActions from '@mui/material/DialogActions';
 import { Button } from '@mui/material';
-import { changeShareTypeFile } from '../../manager/ShareManager';
-import { useContext } from 'react';
-import AppContext from '../../context/AppContext';
 import { Trans, useTranslation } from 'react-i18next';
 
 export default function DeleteShareFileDialog({
@@ -14,14 +11,13 @@ export default function DeleteShareFileDialog({
     setDialogOpen,
     currentType,
     shareTypes,
-    setSelectedShareType,
+    changeShareType,
+    changing,
 }) {
-    const ctx = useContext(AppContext);
     const { t } = useTranslation();
 
     const handleChangeType = async (type) => {
-        await changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: type, ctx });
-        setSelectedShareType(shareTypes[type]);
+        await changeShareType(shareTypes[type]);
         setDialogOpen(false);
     };
 
@@ -38,12 +34,14 @@ export default function DeleteShareFileDialog({
             </DialogContent>
             <DialogActions>
                 {currentType !== shareTypes.request.key && (
-                    <Button onClick={() => handleChangeType(shareTypes.request.key)}>{shareTypes.request.name}</Button>
+                    <Button onClick={() => handleChangeType(shareTypes.request.key)} disabled={changing}>
+                        {shareTypes.request.name}
+                    </Button>
                 )}
                 <Button onClick={() => setDialogOpen(false)} color="primary">
                     {t('shared_string_cancel')}
                 </Button>
-                <Button onClick={() => handleChangeType(shareTypes.private.key)} color="primary">
+                <Button onClick={() => handleChangeType(shareTypes.private.key)} color="primary" disabled={changing}>
                     {t('shared_string_apply')}
                 </Button>
             </DialogActions>

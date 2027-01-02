@@ -22,6 +22,7 @@ import TracksManager, {
     takePointsFromTracks,
     withClosePrev,
     isSameTrack,
+    createShareFilesCache,
 } from './TracksManager';
 import {
     syncCloudTrackInfo,
@@ -31,6 +32,7 @@ import {
     loadInfoData,
 } from './TrackAppearanceManager';
 import isEmpty from 'lodash-es/isEmpty';
+import pickBy from 'lodash-es/pickBy';
 import { OBJECT_TYPE_CLOUD_TRACK, OBJECT_TYPE_FAVORITE, OBJECT_TYPE_LOCAL_TRACK } from '../../context/AppContext';
 import { getFilesForUpdateDetails } from '../../util/hooks/useInitialFilesLoad';
 import { compressFileToBlob } from '../../util/GzipCompression';
@@ -480,11 +482,16 @@ export async function refreshGlobalFiles({
 }) {
     // refresh list-files but skip if uploaded file is already there
     if (currentFileName == null || !ctx.listFiles.uniqueFiles?.find((f) => f.name === currentFileName)) {
+        const oldShareCache = ctx.shareFilesCache;
         const respGetFiles = await apiGet(`${process.env.REACT_APP_USER_API_SITE}/mapapi/list-files`, {});
         const resJson = await respGetFiles.json();
         if (resJson && resJson.uniqueFiles) {
             getFilesForUpdateDetails(resJson.uniqueFiles, ctx.setUpdateFiles);
             ctx.setListFiles(resJson);
+            ctx.setShareFilesCache((cache) => ({
+                ...createShareFilesCache(resJson),
+                ...pickBy(cache, (share, key) => share !== oldShareCache[key]),
+            }));
         }
         if (type === OBJECT_TYPE_FAVORITE) {
             return await updateFavGroups(resJson, ctx, updateMarkers);

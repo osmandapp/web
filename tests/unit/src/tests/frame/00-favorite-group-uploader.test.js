@@ -54,6 +54,7 @@ test('every group of the picked files is saved, the list of favorites is refresh
         setFavLoading: jest.fn(),
         setTrackErrorMsg: jest.fn(),
         setListFiles: jest.fn(),
+        setShareFilesCache: jest.fn(),
         setUpdateFiles: jest.fn(),
         setUpdateMarkers: jest.fn(),
     };

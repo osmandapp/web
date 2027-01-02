@@ -1,5 +1,5 @@
 import { refreshGlobalFiles } from '@map/manager/track/SaveTrackManager';
-import { findGroupByName, TRACK_VISIBLE_FLAG } from '@map/manager/track/TracksManager';
+import { createShareFilesCache, findGroupByName, getShare, TRACK_VISIBLE_FLAG } from '@map/manager/track/TracksManager';
 import { SMART_TYPE } from '@map/menu/share/shareConstants';
 import { apiGet } from '@map/util/HttpApi';
 import { createCtx } from '../../util/fixtures/tracks';
@@ -77,6 +77,19 @@ describe('refreshGlobalFiles', () => {
         expect(ctx.setUpdateFiles).toHaveBeenCalledWith([
             { name: 'Outdated.gpx', type: 'GPX', isError: false, time: 'time' },
         ]);
+    });
+
+    test('the share state follows the new list, not the one kept for a file of the same name', async () => {
+        const uploadedAgain = file('Uploaded again.gpx');
+        const sharedElsewhere = file('Shared elsewhere.gpx', 1000, { share: true });
+        const ctx = createCtx();
+        ctx.shareFilesCache = createShareFilesCache({ uniqueFiles: [file(uploadedAgain.name, 1000, { share: true })] });
+        apiGet.mockResolvedValue({ json: async () => ({ uniqueFiles: [uploadedAgain, sharedElsewhere] }) });
+
+        await refreshGlobalFiles({ ctx });
+
+        expect(getShare(uploadedAgain, ctx)).toBe(false);
+        expect(getShare(file(sharedElsewhere.name), ctx)).toBe(true);
     });
 });
 

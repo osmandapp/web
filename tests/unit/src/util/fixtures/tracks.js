@@ -54,6 +54,7 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
         listFiles: { uniqueFiles },
         gpxFiles,
         shareWithMeFiles: { tracks: {} },
+        shareFilesCache: {},
         tracksGroups: [],
         // useMutator: the callback gets a shallow copy of the previous state and mutates it
         mutateGpxFiles: jest.fn((update) => {
@@ -69,6 +70,7 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
         setSelectedSort: jest.fn(),
         setSmartFoldersCache: jest.fn(),
         setShareWithMeFiles: setter('shareWithMeFiles'),
+        setShareFilesCache: setter('shareFilesCache'),
         setFavorites: setter('favorites'),
         setVisibleTracks: jest.fn(),
         setCurrentObjectType: setter('currentObjectType'),
@@ -77,6 +79,9 @@ export function createCtx({ track, cloud = true, uniqueFiles = [], gpxFiles = {}
         setSelectedGpxFile: setter('selectedGpxFile'),
         setLocalTracks: setter('localTracks'),
         setTrackErrorMsg: setter('trackErrorMsg'),
+        setGpxLoading: jest.fn(),
+        setSmartFoldersLoading: jest.fn(),
+        setUpdateMarkers: jest.fn(),
     };
 
     return ctx;

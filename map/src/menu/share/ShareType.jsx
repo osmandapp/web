@@ -2,22 +2,36 @@ import styles from './share.module.css';
 import { Box, ListItemIcon, ListItemText, MenuItem, Paper, Typography } from '@mui/material';
 import { ExpandMore } from '@mui/icons-material';
 import MenuItemWithLines from '../components/MenuItemWithLines';
-import React, { useRef, useState } from 'react';
+import React, { useContext, useRef, useState } from 'react';
 import ActionsMenu from '../actions/ActionsMenu';
 import DeleteShareFileDialog from './DeleteShareFileDialog';
 import { useTranslation } from 'react-i18next';
+import AppContext from '../../context/AppContext';
+import { changeShareTypeFile } from '../../manager/ShareManager';
 
-export default function ShareType({ selectedShareType, setSelectedShareType, shareTypes }) {
+export default function ShareType({ selectedShareType, shareTypes }) {
+    const ctx = useContext(AppContext);
     const { t } = useTranslation();
     const anchorEl = useRef(null);
     const [openShareTypesMenu, setOpenShareTypesMenu] = useState(false);
     const [openDeleteShareFileDialog, setOpenDeleteShareFileDialog] = useState(false);
+    const [changing, setChanging] = useState(false);
+
+    async function changeShareType(type) {
+        setChanging(true);
+        try {
+            await changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: type.key, ctx });
+        } finally {
+            setChanging(false);
+        }
+    }
 
     return (
         <>
             <MenuItem
                 id={'se-share-type'}
                 className={styles.shareTypeSelect}
+                disabled={changing}
                 onClick={() => setOpenShareTypesMenu(true)}
             >
                 <ListItemIcon className={styles.shareTypeIcon}>{selectedShareType.icon}</ListItemIcon>
@@ -67,12 +81,13 @@ export default function ShareType({ selectedShareType, setSelectedShareType, sha
                                         id={`se-share-type-${item.name}`}
                                         key={item.key}
                                         onClick={() => {
+                                            setOpenShareTypesMenu(false);
+                                            if (item.key === selectedShareType.key) return;
                                             if (item.key === shareTypes.private.key) {
                                                 setOpenDeleteShareFileDialog(true);
                                             } else {
-                                                setSelectedShareType(item);
+                                                changeShareType(item).then();
                                             }
-                                            setOpenShareTypesMenu(false);
                                         }}
                                     >
                                         {item.name}
@@ -89,7 +104,8 @@ export default function ShareType({ selectedShareType, setSelectedShareType, sha
                     setDialogOpen={setOpenDeleteShareFileDialog}
                     currentType={selectedShareType.key}
                     shareTypes={shareTypes}
-                    setSelectedShareType={setSelectedShareType}
+                    changeShareType={changeShareType}
+                    changing={changing}
                 />
             )}
         </>

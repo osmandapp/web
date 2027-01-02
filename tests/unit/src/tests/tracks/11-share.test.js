@@ -1,16 +1,22 @@
+import { act, createElement } from 'react';
 import {
     changeShareTypeFile,
     deleteSharedWithMe,
     getShareFileInfo,
+    groupUsersByAccess,
     saveSharedFileToCloud,
     updateRequests,
     updateUserRequests,
 } from '@map/manager/ShareManager';
-import { loadShareFiles } from '@map/util/hooks/useInitialFilesLoad';
+import { loadShareFiles, useInitialFilesLoad } from '@map/util/hooks/useInitialFilesLoad';
+import { getShare, TRACK_VISIBLE_FLAG } from '@map/manager/track/TracksManager';
 import { apiGet, apiPost } from '@map/util/HttpApi';
+import { createCtx, LOGGED_IN } from '../../util/fixtures/tracks';
+import { mountRoot } from '../../util/reactRoot';
 import { findRequest } from '../../util/requests';
 
 const TRACK = { name: 'Folder/Shared.gpx', type: 'GPX', id: 7 };
+const OTHER_SHARE_FILE = { mainFile: { name: 'Other.gpx', type: 'GPX', id: 8 }, sharedObj: { file: { id: 8 } } };
 
 function response(body) {
     return { ok: true, json: async () => body, text: async () => JSON.stringify(body) };
@@ -31,9 +37,14 @@ function sharedWithMe({ tracks = { uniqueFiles: [] }, favorites = { uniqueFiles:
 function shareCtx({ file = TRACK, sharedObj = null } = {}) {
     const ctx = {
         shareFilesCache: {},
+        setShareFilesCache: jest.fn((update) => {
+            ctx.shareFilesCache = update(ctx.shareFilesCache);
+        }),
         shareFile: { mainFile: file, sharedObj },
         updatedRequestList: [],
-        setUpdatedRequestList: jest.fn(),
+        setUpdatedRequestList: jest.fn((update) => {
+            ctx.updatedRequestList = typeof update === 'function' ? update(ctx.updatedRequestList) : update;
+        }),
         setShareFile: jest.fn((update) => {
             ctx.shareFile = typeof update === 'function' ? update(ctx.shareFile) : update;
         }),
@@ -110,6 +121,30 @@ describe('loadShareFiles', () => {
     });
 });
 
+describe('useInitialFilesLoad', () => {
+    test('a recent track without details is shared as in the file list', async () => {
+        localStorage.setItem(TRACK_VISIBLE_FLAG, JSON.stringify({ old: [TRACK.name], new: [], open: [] }));
+        const uniqueFiles = [{ ...TRACK, details: { share: true } }];
+        apiGet.mockImplementation(async (url) =>
+            response(url.endsWith('/mapapi/list-files') ? { uniqueFiles } : { uniqueFiles: [] })
+        );
+        const ctx = createCtx();
+        function Loader() {
+            useInitialFilesLoad({ ...ctx, ...LOGGED_IN });
+
+            return null;
+        }
+        const view = mountRoot();
+
+        await act(async () => view.root.render(createElement(Loader)));
+        view.unmount();
+
+        const [recentTrack] = ctx.setVisibleTracks.mock.calls[0][0].old;
+        expect(recentTrack.name).toBe(TRACK.name);
+        expect(getShare(recentTrack, ctx)).toBe(true);
+    });
+});
+
 describe('getShareFileInfo', () => {
     test('a file that is not shared is not requested', async () => {
         const ctx = shareCtx();
@@ -128,7 +163,10 @@ describe('getShareFileInfo', () => {
         await getShareFileInfo({ file, ctx });
 
         const { options } = findRequest(apiGet, '/share/get-share-file-info');
-        expect(options.params).toEqual({ fileName: file.name, fileType: 'GPX', createIfNotExists: true });
+        expect(options).toEqual({
+            abortControllerKey: 'share-file-info',
+            params: { fileName: file.name, fileType: 'GPX', createIfNotExists: true },
+        });
         expect(ctx.shareFile.sharedObj).toEqual({ file: { id: 7 } });
     });
 });
@@ -158,6 +196,59 @@ describe('changeShareTypeFile', () => {
 
         expect(ctx.shareFile).toEqual({ mainFile: TRACK, sharedObj: null });
     });
+
+    test('a late answer does not reopen a closed menu or change another file', async () => {
+        for (const answer of [response({ id: 7 }), { ok: true, text: async () => 'file was deleted' }]) {
+            for (const shownLater of [null, OTHER_SHARE_FILE]) {
+                const ctx = shareCtx({ sharedObj: { file: { id: 7 } } });
+                apiGet.mockImplementation(async () => {
+                    ctx.shareFile = shownLater;
+
+                    return answer;
+                });
+
+                await changeShareTypeFile({ file: TRACK, shareType: 'public', ctx });
+
+                expect(ctx.shareFile).toEqual(shownLater);
+            }
+        }
+    });
+
+    test('the share state follows the answer, not the request, even if the menu is closed', async () => {
+        const ctx = shareCtx();
+        const change = async (shareType, ok) => {
+            apiGet.mockImplementation(async () => {
+                ctx.shareFile = null;
+
+                return { ok, text: async () => 'file was deleted' };
+            });
+            await changeShareTypeFile({ file: TRACK, shareType, ctx });
+
+            return !!getShare(TRACK, ctx);
+        };
+
+        expect(await change('request', false)).toBe(false);
+        expect(await change('request', true)).toBe(true);
+        expect(await change('private', false)).toBe(true);
+        expect(await change('private', true)).toBe(false);
+    });
+
+    test('a private track opened from the info panel does not hide the share of other files', async () => {
+        // preparedGpxFile builds the tracks of the info panel without an id
+        const opened = { name: 'favorites.gpx', type: 'GPX' };
+        const ownShared = { name: 'Shared.gpx', type: 'GPX', details: { share: true } };
+        const sameNameFromOther = { ...opened, sharedWithMe: true, details: { share: true } };
+        const sameNameGroup = { ...opened, type: 'FAVOURITES', details: { share: true } };
+        const ctx = shareCtx({ file: opened });
+        apiGet.mockResolvedValue({ ok: true, text: async () => 'file was deleted' });
+
+        await changeShareTypeFile({ file: opened, shareType: 'private', ctx });
+
+        expect(getShare({ ...opened, id: 7, details: { share: true } }, ctx)).toBe(false);
+        expect(getShare(ownShared, ctx)).toBe(true);
+        expect(getShare(sameNameFromOther, ctx)).toBe(true);
+        expect(getShare(sameNameGroup, ctx)).toBe(true);
+    });
 });
 
 describe('access requests', () => {
@@ -179,13 +270,107 @@ describe('access requests', () => {
 
     test('the updated file replaces the current one and the list is cleared', async () => {
         const ctx = shareCtx({ sharedObj: { file: { id: 7 } } });
-        ctx.updatedRequestList = [{ id: 1, type: 'approved' }];
+        ctx.updatedRequestList = [{ id: 1, fileId: 7, type: 'approved' }];
         apiPost.mockResolvedValue(response({ id: 7, requests: [] }));
 
         await updateUserRequests(ctx);
 
-        expect(ctx.setUpdatedRequestList).toHaveBeenCalledWith([]);
+        expect(ctx.updatedRequestList).toEqual([]);
         expect(ctx.shareFile.sharedObj.file).toEqual({ id: 7, requests: [] });
+    });
+
+    test('a late answer does not reopen a closed menu or change another file', async () => {
+        for (const shownLater of [null, OTHER_SHARE_FILE]) {
+            const ctx = shareCtx({ sharedObj: { file: { id: 7 } } });
+            ctx.updatedRequestList = [{ id: 1, fileId: 7, type: 'blocked' }];
+            apiPost.mockImplementation(async () => {
+                ctx.shareFile = shownLater;
+
+                return response({ id: 7, requests: [] });
+            });
+
+            await updateUserRequests(ctx);
+
+            expect(ctx.shareFile).toEqual(shownLater);
+        }
+    });
+
+    test('decisions are sent to the file they were made for, whatever is shown now', async () => {
+        const ctx = shareCtx();
+        ctx.shareFile = null;
+        ctx.updatedRequestList = [
+            { id: 1, fileId: 7, type: 'approved' },
+            { id: 2, fileId: 8, type: 'blocked' },
+        ];
+        apiPost.mockImplementation(async (url, body, options) => response({ id: options.params.fileId }));
+
+        await updateUserRequests(ctx);
+
+        expect(apiPost.mock.calls.map(([, body, { params }]) => [params.fileId, body])).toEqual([
+            [7, { 1: 'approved' }],
+            [8, { 2: 'blocked' }],
+        ]);
+        expect(ctx.updatedRequestList).toEqual([]);
+    });
+
+    test('decisions are not sent twice while the request is running, a failed request can be repeated', async () => {
+        const ctx = shareCtx();
+        ctx.updatedRequestList = [
+            { id: 1, fileId: 7, type: 'approved' },
+            { id: 2, fileId: 8, type: 'blocked' },
+        ];
+        apiPost.mockResolvedValue({ ok: false });
+
+        await Promise.all([updateUserRequests(ctx), updateUserRequests(ctx)]);
+        expect(apiPost).toHaveBeenCalledTimes(2);
+        expect(ctx.updatedRequestList).toHaveLength(2);
+
+        await updateUserRequests(ctx);
+        expect(apiPost).toHaveBeenCalledTimes(4);
+    });
+
+    test('a decision skipped during a failed request gets a new list, so it is sent later', async () => {
+        const ctx = shareCtx();
+        const sent = { id: 1, fileId: 7, type: 'blocked' };
+        const listWithSkipped = [sent, { id: 2, fileId: 7, type: 'approved' }];
+        ctx.updatedRequestList = [sent];
+        apiPost.mockImplementation(async () => {
+            ctx.updatedRequestList = listWithSkipped;
+
+            return { ok: false };
+        });
+
+        await updateUserRequests(ctx);
+
+        expect(ctx.updatedRequestList).toEqual(listWithSkipped);
+        expect(ctx.updatedRequestList).not.toBe(listWithSkipped);
+    });
+
+    test('a user approved while another one is being blocked does not come back to pending', async () => {
+        const first = { id: 1, name: 'first', access: 'PENDING' };
+        const second = { id: 2, name: 'second', access: 'PENDING' };
+        const reader = { id: 3, name: 'reader', access: 'READ' };
+        const ctx = shareCtx({ sharedObj: { file: { id: 7, accessRecords: [first, second, reader] } } });
+        const users = () => groupUsersByAccess(ctx.shareFile.sharedObj.file, ctx.updatedRequestList);
+        const decided = { approved: [second, reader], pending: [], blocked: [first] };
+        ctx.updatedRequestList = [
+            { id: 1, fileId: 7, type: 'blocked' },
+            { id: 2, fileId: 8, type: 'blocked' },
+        ];
+        expect(users()).toEqual({ approved: [reader], pending: [second], blocked: [first] });
+
+        ctx.updatedRequestList = [{ id: 1, fileId: 7, type: 'blocked' }];
+        const blockedFirst = { ...first, access: 'BLOCKED' };
+        apiPost.mockImplementation(async () => {
+            ctx.updatedRequestList = [...ctx.updatedRequestList, { id: 2, fileId: 7, type: 'approved' }];
+            expect(users()).toEqual(decided);
+
+            return response({ id: 7, accessRecords: [blockedFirst, second, reader] });
+        });
+
+        await updateUserRequests(ctx);
+
+        expect(users()).toEqual({ ...decided, blocked: [blockedFirst] });
     });
 
     test('an empty list is not sent', async () => {

@@ -13,19 +13,14 @@ import ShareFileItem from './ShareFileItem';
 import ShareType from './ShareType';
 import UserAccessList from './access/UserAccessList';
 import MenuItemWithLines from '../components/MenuItemWithLines';
-import { changeShareTypeFile, generateLink, updateUserRequests } from '../../manager/ShareManager';
+import { generateLink, groupUsersByAccess, updateUserRequests } from '../../manager/ShareManager';
 import { MAIN_URL_WITH_SLASH, SHARE_FILE_MAIN_URL } from '../../manager/GlobalManager';
 import PublicAccessList from './access/PublicAccessList';
 import PrivateAccessList from './access/PrivateAccessList';
 import ThickDivider from '../../frame/components/dividers/ThickDivider';
 import BlueBtn from '../../frame/components/btns/BlueBtn';
 import SubTitleMenu from '../../frame/components/titles/SubTitleMenu';
-import {
-    APPROVED_ACCESS_TYPE,
-    APPROVED_ACCESS_TYPE_SERVER,
-    BLOCKED_ACCESS_TYPE,
-    PENDING_ACCESS_TYPE,
-} from './shareConstants';
+import { APPROVED_ACCESS_TYPE, BLOCKED_ACCESS_TYPE, PENDING_ACCESS_TYPE } from './shareConstants';
 
 export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, returnToTrack = false }) {
     const ctx = useContext(AppContext);
@@ -59,8 +54,9 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
     const [userGroups, setUserGroups] = useState({});
     const [link, setLink] = useState(null);
     const [generatedUuid, setGeneratedUuid] = useState(null);
-    const [selectedShareType, setSelectedShareType] = useState(initialShareType());
     const [forcedUpdate, setForcedUpdate] = useState(false);
+
+    const selectedShareType = currentShareType();
 
     const userAccess = {
         [APPROVED_ACCESS_TYPE]: {
@@ -80,28 +76,14 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
     useEffect(() => {
         if (ctx.shareFile && !ctx.shareFile.sharedObj) {
             // private file without users
+            setUserGroups({});
+            setGeneratedUuid(null);
             return;
         }
         if (ctx.shareFile?.sharedObj?.file?.accessRecords) {
-            const groupedUsers = {
-                [APPROVED_ACCESS_TYPE]: [],
-                [PENDING_ACCESS_TYPE]: [],
-                [BLOCKED_ACCESS_TYPE]: [],
-            };
-
-            ctx.shareFile.sharedObj.file.accessRecords.forEach((user) => {
-                const userAccess = user.access.toLowerCase();
-                if (APPROVED_ACCESS_TYPE_SERVER.includes(userAccess.toLowerCase())) {
-                    groupedUsers[APPROVED_ACCESS_TYPE].push(user);
-                } else if (userAccess === PENDING_ACCESS_TYPE.toLowerCase()) {
-                    groupedUsers[PENDING_ACCESS_TYPE].push(user);
-                } else if (userAccess === BLOCKED_ACCESS_TYPE.toLowerCase()) {
-                    groupedUsers[BLOCKED_ACCESS_TYPE].push(user);
-                }
-            });
-            setUserGroups(groupedUsers);
+            setUserGroups(groupUsersByAccess(ctx.shareFile.sharedObj.file, ctx.updatedRequestList));
         }
-    }, [ctx.shareFile]);
+    }, [ctx.shareFile, ctx.updatedRequestList]);
 
     useEffect(() => {
         const uuid = generatedUuid ?? ctx.shareFile?.sharedObj?.file?.uuid;
@@ -117,34 +99,8 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
     }, [ctx.shareFile, generatedUuid]);
 
     useEffect(() => {
-        ctx.setShareFilesCache((prev) => {
-            return {
-                ...prev,
-                [ctx.shareFile.mainFile.id]: selectedShareType.key,
-            };
-        });
-        const privateFile = ctx.shareFile && !ctx.shareFile.sharedObj;
-        const publicFile = ctx.shareFile?.sharedObj?.file.publicAccess;
-        const newShareType = selectedShareType.key;
-
-        const shouldChangeShareType =
-            (privateFile && newShareType !== shareTypes.private.key) ||
-            (publicFile && newShareType === shareTypes.request.key) ||
-            (!privateFile && newShareType === shareTypes.public.key);
-
-        if (shouldChangeShareType) {
-            changeShareTypeFile({ file: ctx.shareFile.mainFile, shareType: newShareType, ctx }).then();
-            return;
-        }
-
-        if (selectedShareType.key === shareTypes.private.key) {
-            // process this case in DeleteShareFileDialog
-        }
-    }, [selectedShareType]);
-
-    useEffect(() => {
         updateUserRequests(ctx).then();
-    }, [selectedAccessTab, selectedShareType]);
+    }, [selectedAccessTab, selectedShareType.key]);
 
     useEffect(() => {
         if (forcedUpdate) {
@@ -156,7 +112,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
         return null;
     }
 
-    function initialShareType() {
+    function currentShareType() {
         if (ctx.shareFile && !ctx.shareFile.sharedObj) {
             return shareTypes.private;
         }
@@ -229,11 +185,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
             </AppBar>
             <Box>
                 <ShareFileItem file={ctx.shareFile.mainFile} type={ctx.shareFile.mainFile.type} />
-                <ShareType
-                    selectedShareType={selectedShareType}
-                    setSelectedShareType={setSelectedShareType}
-                    shareTypes={shareTypes}
-                />
+                <ShareType selectedShareType={selectedShareType} shareTypes={shareTypes} />
                 <ThickDivider />
                 <Box>
                     <SubTitleMenu text={t('web:share_users')} />
@@ -262,7 +214,7 @@ export default function ShareFileMenu({ setShowInfoBlock, setCloseShareMenu, ret
                                 <ToggleButton id={'se-pending-tab'} value={PENDING_ACCESS_TYPE}>
                                     {userAccess[PENDING_ACCESS_TYPE].name}
                                 </ToggleButton>
-                                <ToggleButton value={BLOCKED_ACCESS_TYPE}>
+                                <ToggleButton id={'se-blocked-tab'} value={BLOCKED_ACCESS_TYPE}>
                                     {userAccess[BLOCKED_ACCESS_TYPE].name}
                                 </ToggleButton>
                             </ToggleButtonGroup>

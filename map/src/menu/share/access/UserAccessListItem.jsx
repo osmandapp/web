@@ -65,33 +65,20 @@ export default function UserAccessListItem({
         return `${t('web:share_requested')}: ${fmt.MMMdY(d)}`;
     }
 
-    function approveRequest() {
-        if (!user) {
+    function changeAccess(accessType) {
+        const fileId = ctx.shareFile?.sharedObj?.file?.id;
+        if (!user || !fileId) {
             return;
         }
-        userList.splice(userList.indexOf(user), 1);
-        ctx.setUpdatedRequestList((prev) => [
-            ...prev,
-            {
-                id: user.id,
-                type: APPROVED_ACCESS_TYPE,
-            },
-        ]);
-    }
-
-    function blockRequest() {
-        if (!user) {
-            return;
-        }
-        userList.splice(userList.indexOf(user), 1);
-        if (emptyBlockedTab) {
+        if (accessType === BLOCKED_ACCESS_TYPE && emptyBlockedTab) {
             setForcedUpdate(true);
         }
         ctx.setUpdatedRequestList((prev) => [
             ...prev,
             {
                 id: user.id,
-                type: BLOCKED_ACCESS_TYPE,
+                fileId,
+                type: accessType,
             },
         ]);
     }
@@ -136,18 +123,26 @@ export default function UserAccessListItem({
                                     <IconButton
                                         id={'se-approve-access'}
                                         className={styles.approveBtn}
-                                        onClick={approveRequest}
+                                        onClick={() => changeAccess(APPROVED_ACCESS_TYPE)}
                                     >
                                         <ActionDoneIcon />
                                     </IconButton>
-                                    <IconButton className={styles.blockBtn} onClick={blockRequest}>
+                                    <IconButton
+                                        id={'se-block-access'}
+                                        className={styles.blockBtn}
+                                        onClick={() => changeAccess(BLOCKED_ACCESS_TYPE)}
+                                    >
                                         <ActionRemoveIcon />
                                     </IconButton>
                                 </div>
                             )}
                             {type === BLOCKED_ACCESS_TYPE && (
                                 <div>
-                                    <IconButton className={styles.approveBtn} onClick={approveRequest}>
+                                    <IconButton
+                                        id={'se-approve-access'}
+                                        className={styles.approveBtn}
+                                        onClick={() => changeAccess(APPROVED_ACCESS_TYPE)}
+                                    >
                                         <ActionDoneIcon />
                                     </IconButton>
                                     <IconButton className={styles.blockBtn} disabled={true}>
@@ -162,6 +157,6 @@ export default function UserAccessListItem({
                 )}
             </div>
         ),
-        [inView, hoverIconInfo, type, name, userInfo]
+        [inView, hoverIconInfo, type, user, name, userInfo]
     );
 }
