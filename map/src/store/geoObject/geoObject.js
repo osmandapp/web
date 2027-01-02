@@ -19,6 +19,7 @@ export class geoObject extends geoRouter {
                 zoom: false,
                 conceal: false,
                 hidePoints: false,
+                curvyRoads: false,
                 forceApproximation: false,
             },
             points: {

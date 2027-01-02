@@ -3,6 +3,7 @@ import { MapContainer, Marker, ScaleControl, AttributionControl, ZoomControl } f
 import AppContext, { isTrackAnalyzer } from '../context/AppContext';
 import MapContext from '../context/MapContext';
 import NavigationLayer from './layers/NavigationLayer';
+import CurvatureLayer from './layers/CurvatureLayer';
 import WeatherLayer from './layers/WeatherLayer';
 import { createMapHash, formatMapHash } from './util/mapHash';
 import 'leaflet-contextmenu';
@@ -248,6 +249,7 @@ const OsmAndMap = ({ mainMenuWidth, menuInfoWidth }) => {
                 {routersReady && <CloudTrackLayer />}
                 {routersReady && <LocalClientTrackLayer />}
                 {routersReady && <NavigationLayer geocodingData={geocodingData} region={regionData} />}
+                {routersReady && <CurvatureLayer />}
                 <TrackAnalyzerLayer />
                 <ShareFileLayer />
                 <TravelLayer />
