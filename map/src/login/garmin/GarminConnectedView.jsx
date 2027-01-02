@@ -128,7 +128,7 @@ function formatTimeAgo(ms, t) {
     const diffH = Math.floor(diffMin / 60);
     if (diffH < 24) return t('web:garmin_time_h_ago', { n: diffH });
     const diffD = Math.floor(diffH / 24);
-    if (diffD <= 30) return t('web:garmin_time_days_ago', { n: diffD });
+    if (diffD <= 30) return t('web:garmin_time_days_ago', { n: diffD, count: diffD });
 
     return fmt.dMMMM(ms);
 }

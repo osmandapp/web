@@ -602,6 +602,7 @@
   "garmin_type_ride": "الركوب",
   "garmin_type_multi": "متعدد",
   "garmin_save_activity_types_error": "فشل حفظ أنواع الأنشطة. يرجى المحاولة مرة أخرى.",
+  "garmin_disconnect_error": "فشل قطع الاتصال بـ Garmin Connect™. يرجى المحاولة مرة أخرى.",
   "fav_add_address": "إضافة عنوان",
   "editor_undo": "تراجع",
   "editor_redo": "إعادة",

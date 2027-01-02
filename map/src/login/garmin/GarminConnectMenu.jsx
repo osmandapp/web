@@ -1,6 +1,7 @@
 import React, { useCallback, useContext, useEffect, useState } from 'react';
 import { Box } from '@mui/material';
 import { useNavigate, useLocation } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import AppBarWithBtns from '../../frame/components/header/AppBarWithBtns';
 import GarminNotConnectedView from './GarminNotConnectedView';
 import GarminConnectedView from './GarminConnectedView';
@@ -11,13 +12,17 @@ import { INIT_LOGIN_STATE } from '../../manager/LoginManager';
 import { useWindowSize } from '../../util/hooks/useWindowSize';
 import { fetchGarminStatus, disconnectGarmin, fetchAllGarminActivityTypes } from './garminApi';
 import LoginContext from '../../context/LoginContext';
+import AppContext from '../../context/AppContext';
 import gStyles from '../../menu/gstylesmenu.module.css';
 import ColorBlock from '../../frame/components/other/ColorBlock';
 import Loading from '../../menu/errors/Loading';
 import ThickDivider from '../../frame/components/dividers/ThickDivider';
 
 export default function GarminConnectMenu() {
+    const ctx = useContext(AppContext);
     const ltx = useContext(LoginContext);
+
+    const { t } = useTranslation();
 
     const navigate = useNavigate();
     const location = useLocation();
@@ -41,7 +46,6 @@ export default function GarminConnectMenu() {
             setLoading(false);
             return;
         }
-        setLoading(true);
         try {
             const data = await fetchGarminStatus();
             setGarminLinked(!!data?.linked);
@@ -56,11 +60,10 @@ export default function GarminConnectMenu() {
         }
     }, [ltx.loginUser]);
 
+    // location.state is only the first paint: it survives a page reload, so always ask the server
     useEffect(() => {
-        if (!location.state) {
-            refreshStatus().then();
-        }
-    }, [refreshStatus, location.state]);
+        refreshStatus().then();
+    }, [refreshStatus]);
 
     function goBack() {
         navigate(MAIN_URL_WITH_SLASH + LOGIN_URL + location.hash);
@@ -70,7 +73,14 @@ export default function GarminConnectMenu() {
         setConfirmOpen(false);
         setDisconnecting(true);
         disconnectGarmin()
-            .then(() => refreshStatus())
+            .then((ok) => {
+                if (!ok) {
+                    ctx.setNotification({ text: t('web:garmin_disconnect_error'), severity: 'error' });
+                }
+                setLoading(true);
+
+                return refreshStatus();
+            })
             .finally(() => setDisconnecting(false));
     }
 

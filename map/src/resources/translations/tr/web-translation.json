@@ -602,6 +602,7 @@
   "garmin_type_ride": "Sürüş",
   "garmin_type_multi": "Çoklu",
   "garmin_save_activity_types_error": "Etkinlik türleri kaydedilemedi. Lütfen tekrar deneyin.",
+  "garmin_disconnect_error": "Garmin Connect™ bağlantısı kesilemedi. Lütfen tekrar deneyin.",
   "fav_add_address": "Adres ekle",
   "editor_undo": "Geri al",
   "editor_redo": "Yinele",
