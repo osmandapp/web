@@ -40,7 +40,24 @@ async function importWebTranslation(folder) {
     return enWebTranslation;
 }
 
-export async function handleLanguageChange(folder) {
+const LANG_STORAGE_KEY = 'i18nextLng';
+
+// the browser language, mapped to a translation folder
+function detectSystemFolder() {
+    return findTranslationFolder([].concat(new LanguageDetector().detect())[0]);
+}
+
+// no saved choice: the UI follows the browser (system) language
+export function isSystemLanguage() {
+    return !localStorage.getItem(LANG_STORAGE_KEY);
+}
+
+export async function selectSystemLanguage() {
+    localStorage.removeItem(LANG_STORAGE_KEY);
+    await handleLanguageChange(detectSystemFolder(), false);
+}
+
+export async function handleLanguageChange(folder, save = true) {
     const lng = normalizeLang(folder);
     try {
         const translation = await import(`./resources/translations/${folder}/translation.json`);
@@ -55,7 +72,9 @@ export async function handleLanguageChange(folder) {
 
     i18n.addResourceBundle(lng, 'web', await importWebTranslation(folder), true, true);
     await i18n.changeLanguage(lng);
-    localStorage.setItem('i18nextLng', lng);
+    if (save) {
+        localStorage.setItem(LANG_STORAGE_KEY, lng);
+    }
 }
 
 i18n.use(translationParsePlugin)
@@ -63,8 +82,7 @@ i18n.use(translationParsePlugin)
         type: 'languageDetector',
         async: true,
         detect: (callback) => {
-            const detector = new LanguageDetector();
-            const folder = findTranslationFolder([].concat(detector.detect())[0]);
+            const folder = detectSystemFolder();
             const detectedLanguage = normalizeLang(folder);
 
             return import(`./resources/translations/${folder}/translation.json`)
