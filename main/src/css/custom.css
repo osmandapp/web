@@ -270,3 +270,10 @@ ul.no-bullets {
 [data-theme='dark'] .menu__link.navbar-pricing-link {
   color: #ffa64d;
 }
+
+.navbar__item.navbar-pricing-link:hover,
+.menu__link.navbar-pricing-link:hover,
+[data-theme='dark'] .navbar__item.navbar-pricing-link:hover,
+[data-theme='dark'] .menu__link.navbar-pricing-link:hover {
+  color: var(--ifm-navbar-link-hover-color);
+}
