@@ -1,6 +1,6 @@
 import { useCallback, useContext, useEffect } from 'react';
 import AppContext from '../../context/AppContext';
-import TracksManager, { GPX_FILE_EXT } from '../../manager/track/TracksManager';
+import TracksManager, { GPX_FILE_EXT, NFC_FORM } from '../../manager/track/TracksManager';
 import { saveTrackToLocal } from '../../manager/track/SaveTrackManager';
 import useGpxImport from './useGpxImport';
 import i18n from '../../i18n';
@@ -13,7 +13,7 @@ export default function useLocalGpxImport() {
     const readFile = useCallback(async (file, { selected }) => {
         const track = await TracksManager.getTrackData(file);
         if (track) {
-            track.name = file.name.substring(0, file.name.lastIndexOf('.')) || file.name;
+            track.name = (file.name.substring(0, file.name.lastIndexOf('.')) || file.name).normalize(NFC_FORM);
             return { track, selected, name: file.name };
         }
         ctx.setTrackErrorMsg({

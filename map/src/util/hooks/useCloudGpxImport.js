@@ -2,7 +2,7 @@ import { useCallback, useContext } from 'react';
 import { useTranslation } from 'react-i18next';
 import AppContext from '../../context/AppContext';
 import LoginContext from '../../context/LoginContext';
-import { GPX_FILE_EXT, KMZ_FILE_EXT, validName } from '../../manager/track/TracksManager';
+import { GPX_FILE_EXT, KMZ_FILE_EXT, NFC_FORM, validName } from '../../manager/track/TracksManager';
 import {
     createTrackFreeName,
     refreshGlobalFiles,
@@ -27,8 +27,9 @@ export default function useCloudGpxImport() {
                 ctx.trackLoading.filter((lt) => lt.folder === folder).map((lt) => removeFileExtension(lt.name))
             );
             const freeNames = files.map((file) => {
+                // all names go in NFC everywhere
                 const freeName = createTrackFreeName(
-                    removeFileExtension(file.name),
+                    removeFileExtension(file.name).normalize(NFC_FORM),
                     ctx.tracksGroups,
                     folder,
                     null,
