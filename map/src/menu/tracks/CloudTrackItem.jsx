@@ -18,6 +18,8 @@ import TrackActions from '../actions/TrackActions';
 import MenuItemWithLines from '../components/MenuItemWithLines';
 import { useTranslation } from 'react-i18next';
 import FileShareIcon from '../share/FileShareIcon.jsx';
+import PendingRequestsBadge from '../share/PendingRequestsBadge';
+import { getPendingRequestsCount } from '../../manager/ShareManager';
 import DividerWithMargin from '../../frame/components/dividers/DividerWithMargin';
 import ThreeDotsButton from '../../frame/components/btns/ThreeDotsButton';
 import ActionsMenu from '../actions/ActionsMenu';
@@ -38,7 +40,7 @@ export function getTrackInfoText(file, unitsSettings, t) {
     return [distText, time, wptPoints].filter(Boolean).join(' · ');
 }
 
-export default function CloudTrackItem({ id = null, file, visible = null, isLastItem, smartf = null }) {
+export default function CloudTrackItem({ id = null, file, visible = null, isLastItem, smartf = null, onOpen = null }) {
     const ctx = useContext(AppContext);
 
     const [, , mobile] = useWindowSize();
@@ -64,6 +66,7 @@ export default function CloudTrackItem({ id = null, file, visible = null, isLast
 
     const trackInfoText = getTrackInfoText(file, ctx.unitsSettings, t);
     const share = getShare(file, ctx);
+    const pendingCount = getPendingRequestsCount(file, ctx);
 
     useEffect(() => {
         if (ctx.openedPopper && ctx.openedPopper !== anchorEl) {
@@ -86,7 +89,9 @@ export default function CloudTrackItem({ id = null, file, visible = null, isLast
                         <MenuItem
                             className={styles.item}
                             id={id ?? `se-cloud-track-${trackName}`}
-                            onClick={() => toggleVisibility(true, { showInfo: true, zoomToTrack: true })}
+                            onClick={() =>
+                                onOpen ? onOpen() : toggleVisibility(true, { showInfo: true, zoomToTrack: true })
+                            }
                             onMouseEnter={() => visible && setShowMenu(true)}
                             onMouseLeave={() => {
                                 if (visible && !ctx.openedPopper?.current) {
@@ -112,6 +117,7 @@ export default function CloudTrackItem({ id = null, file, visible = null, isLast
                                     {loadingError && ` · Error`}
                                 </Typography>
                             </ListItemText>
+                            {onOpen && <PendingRequestsBadge count={pendingCount} />}
                             {(!visible || showMenu) && (
                                 <div className={visible && styles.menuButtonContainer}>
                                     <ThreeDotsButton

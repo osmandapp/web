@@ -1864,6 +1864,7 @@ const TracksManager = {
 export default TracksManager;
 
 export function resetCloudTracksMenu(ctx) {
+    ctx.setOpenSharedByMe(null);
     if (ctx.openGroups?.length) {
         ctx.setOpenGroups([]);
     }
